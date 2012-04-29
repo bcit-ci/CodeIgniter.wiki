@@ -1,1 +1,1 @@
-Welcome to the CodeIgniter wiki!
+[http://codeigniter.com/wiki/](http://codeigniter.com/wiki/)
