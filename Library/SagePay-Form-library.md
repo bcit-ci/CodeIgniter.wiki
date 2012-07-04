@@ -11,7 +11,6 @@ $config['permitted_uri_chars'] = 'a-z 0-9~%.:_\-?'; // Added ?
 $config['enable_query_strings'] = TRUE;
 
 [b]Usage[/b]
------
 
 All available values that can be passed to Sage Pay are listed in controllers/sagepay_form_example.php
 
