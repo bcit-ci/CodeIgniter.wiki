@@ -1,5 +1,6 @@
 [[Category:Extensions]] | [[Category:Extensions::HMVC]] | [[Category:Module]]
-
+ 
+ 
 [color=red]For the most up to date documentation, read the [url=http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc/wiki/Home]BitBucket Wiki[/url],[/color]
 
 [h3]Support development of Modular Extensions - HMVC[/h3]
