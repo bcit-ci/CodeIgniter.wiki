@@ -1,0 +1,7 @@
+New version of PhotoBox - Built to work outside of HMVC module setup - It's standalone.
+
+Features: reads multiple folders of jpegs representing them as albums
+on-the-fly view/thumb generation or pre-generated
+reads EXIF data (if PHP extension installed) for date stamp and orientation data 
+"image controller" that outputs image data directly from controller method
+mootools slideshow
