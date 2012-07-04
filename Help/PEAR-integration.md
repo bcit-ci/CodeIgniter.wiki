@@ -45,33 +45,51 @@ Open hooks.php and add a hook:
 'filepath' => 'hooks'
 );[/code]
 
-Then write a new hook called 
+Then write a new hook called pear_hook.php:
+[code]&lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
 
+class Pear_hook
+{
+/**
+* includes the directory application\my_classes\ in your includes directory
+*
+*/
+function index()
+{
+// on Apache
+// ini_set('include_path',ini_get('include_path').':'.BASEPATH.'application/pear/');
+ini_set('include_path',ini_get('include_path').';'.BASEPATH.'application/pear/');
+}
+}
 
+?&gt;[/code]
+
+[b]3. Use It![/b]
 create a library called PearLoader.
 [code]system/application/pearLoader.php[/code]
 
 PearLoader.php:
-[code]if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class PearLoader{
-
- private $pear_objects = array();
-
- function load($package, $class){
+  function load($package, $class,$options = null){
+   require_once($package.'/'.$class.'.php');
    $classname = $package."_".$class;
-   if(array_key_exists($classname,$this->pear_objects)){
- return $this->pear_objects[$classname];
+   if(is_null($options)){
+    return new $classname();
+   }else{
+    return new $classname($options);
    }
-   require_once("pear/$package/$class".".php");
-   $this->pear_objects[$classname] = &new;$classname();
-   return $this->pear_objects[$classname];
   }
- }[/code]
+}
+
+?&gt;
+[/code]
 
 Thats it!
 
-[b]Use PearLoader[/b]
 You can use the PearLoader in a codeigniter style. Load the Library and call 
 $this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
 
@@ -86,34 +104,4 @@ The example performes a HTTP_REQUEST to yahoo:
 }
 [/code]
 
-
-
-
-
-
-
-
-
-
-*****************************************
-
-4. PearLoader
-if (!defined('BASEPATH')) exit('No direct script access allowed');
-
-class PearLoader{
-
-  /**
-   * Lädt die angegebene PEAR Klasse
-   */
-  function load($package, $class,$options = null){
-   require_once($package.'/'.$class.'.php');
-   $classname = $package."_".$class;
-   if(is_null($options)){
-    return new $classname();
-   }else{
-    return new $classname($options);
-   }
-  }
-}
-
-5. Use It!
+Thanks to [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com[/url]
