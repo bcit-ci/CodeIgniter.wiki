@@ -149,6 +149,20 @@ $new_user = array(
 echo $this->proxy->http('PUT','api.yourdomain.com/api/users', $new_user, array('X-API-KEY' => 'fooandbarnotencrypted'));
 [/code]
 ============================================================================
+[i][from version 1.0.7][/i]
+[b]Set HTTP Parameter Support(All old feature still there):[/b]
+
+[code]
+// An example of DELETE, with custom HTTP header (like API Key, or anything else) by setting HTTP params (it should be an array!)
+$this->proxy->set_http(array(
+        'head' => array('X-API-KEY' => 'fooandbarnotencrypted'),
+        'body' => array('id' => 1),
+    )
+);
+// Now you have a simple and short line
+echo $this->proxy->http('DELETE','api.yourdomain.com/api/users');
+/* Code End */
+============================================================================
 [i]Hope you find this object useful, Cheers![/i]
 Taufan Aditya A.K.A [b]Toopay[/b]
 
