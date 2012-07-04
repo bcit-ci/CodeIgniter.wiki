@@ -64,6 +64,7 @@ foreach($books as $book)
 echo '</ul>';[/code]
 
 [b]Warning![/b] You cannot use counting_*() and concatenating_*() together.
+[b]Warning![/b] concatenating_*() is only available for MySQL version 4.1 and higher
 
 [h3]Other notable changes[/h3]
 
