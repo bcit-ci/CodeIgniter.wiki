@@ -8,7 +8,7 @@ To see this class in action, [url=http://www.haloweb.co.uk/blog/2009/03/the-halo
 
 [h2]How does it work?[/h2]
 
-Create a file in your libraries file called Permissions.php and then copy the code below in to this file.
+Create a file in your libraries file called Permission.php and then copy the code below in to this file.
 
 Then in your controller you can use the example code below to control permissions for a user.
 
