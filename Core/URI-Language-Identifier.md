@@ -102,8 +102,8 @@ class MY_Language extends CI_Language
 /* Override CI current_url helper (from CI 1.7.0) */
 function current_url()
 {
-    global $CFG, $URI;
-    return $CFG->item('base_url').trim($URI->uri_string(),'/');
+    global $URI;
+    return $URI->config->item('base_url').trim($URI->uri_string(),'/');
 }
 [/code]
 
