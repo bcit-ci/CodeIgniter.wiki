@@ -12,7 +12,12 @@ Here are a few of the features that it provides you, simply by installing the li
     * Simple mechanic for passing data to views and partials.
     * Automatically combines multiple stylesheets and javascript files to speed up page display for the user.
 
-[[File:ocular010.zip]]
+[[File:ocular011.zip]]
+
+[b]Changelog:[/b]
+11-19-07:
+- minor bugfixes.
+- modified to allow AutoPages.
 
 [h2]How to use Ocular[/h2]
 [h3]Getting Started[/h3]
@@ -87,6 +92,36 @@ Passing data into your views is easy. The data is stored in the [i]$this->ocular
 [h2]Displaying your pages.[/h2]
 
 In your controllers, instead of using [i]$this->load->view(‘view_name’)[/i] just call [i]$this->ocular->render();[/i] instead. If you want to use a different template for that page, just pass [i]path/to/layout[/i] into the function. For example, you might call [i]$this->ocular->render(‘admin’)[/i] for your admin pages.
+
+[h2]Auto Pages[/h2]
+As of version 0.11, creating a number of static pages is a breeze. Let's say you want to create a series of help files for your site. First, build a controller called help.php. It just needs a few lines to automate it all for you:
+
+[code]
+&lt;?php
+
+class Help extends Controller {
+
+  function _remap() {
+    // Store our page name
+    if ($this->uri->segment(2)) {
+      $this->ocular->set_view_data('_viewName', $this->uri->segment(2));
+    }
+
+    $this->index();
+  }
+
+  function index() {
+    $this->ocular->render();
+  }
+
+}
+
+?&gt;
+[/code]
+
+Now, just put the html partials that you want displayed for your help files in the [i]views/help/[/i] directory, and they'll immediately be accessible by the name of the partial. 
+
+So, if you had a [i]views/help/formatting.php[/i] file, it could be accessed by going to [i]http://your-site.com/help/formatting[/i].  
 
 [h2]Files[/h2]
 
