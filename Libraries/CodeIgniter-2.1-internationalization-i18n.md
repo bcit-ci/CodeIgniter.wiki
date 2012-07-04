@@ -1,3 +1,8 @@
+[[Category:Internationalization]]
+[[Category:Core::Language]]
+[[Category:Libraries::Internationalization]]
+[[Category:Libraries::Language]]
+
 [b]Internationalization (i18n) for CodeIgniter 2.x[/b] is small modification to: [url]http://maestric.com/doc/php/codeigniter_i18n[/url] to work with CodeIgniter 2.1.
 [h2]Credits:[/h2]
 Original Author: [b]Jérôme Jaglale[/b].
@@ -320,8 +325,3 @@ site_url('css/styles.css');
 
 [h2]Further information and useful modifications[/h2]
 - [url=http://codeigniter.com/forums/viewthread/197965/#930928]Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"[/url]
-
-[[Category:Internationalization]]
-[[Category:Core::Language]]
-[[Category:Libraries::Internationalization]]
-[[Category:Libraries::Language]]
