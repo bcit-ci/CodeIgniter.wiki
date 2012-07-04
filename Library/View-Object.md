@@ -32,7 +32,7 @@ class View
             'directory' => '',
             'module'     => '',
         );
-        $this->data = &$data;            //data is static
+        $this->data =& $data;            //data is static
     }
     
     function load($views, $data = NULL)    //store partials as nested objects
