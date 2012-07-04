@@ -14,7 +14,7 @@ Check the comments in file or the accompanying html manual on how to use the mod
 
 <h3>Download</h3>
 <br />
-[[File:MPTtree_0_1_4.zip]]
+[[File:MPTtree_0_1_4_fix.zip]]
 
 <b>Thread:</b> http://codeigniter.com/forums/viewthread/72706/
 
