@@ -63,3 +63,5 @@ function to_excel($query, $filename='exceloutput')
      }
 }
 ?&gt;[/code]
+
+[[Category:Contributions::Plugins::Files]]
