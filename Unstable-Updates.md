@@ -16,4 +16,6 @@ Issues and bug reports should be noted here: <a href="http://www.codeigniter.com
 
 Enjoy!
 
+[[File:fal_addon_system.zip]]
+
 ---- Iksander
