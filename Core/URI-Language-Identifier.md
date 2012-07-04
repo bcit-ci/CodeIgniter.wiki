@@ -37,13 +37,13 @@ application/libraries/MY_Language.php
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * URI Language Identifier
- * 
- * Adds a language identifier prefix to all site_url links
- * Loads the users language file
- * 
- * version 0.9 (c) Wiredesignz 2008-04-13
- */
+* URI Language Identifier
+* 
+* Adds a language identifier prefix to all site_url links
+* Loads the default language file
+* 
+* version 0.10 (c) Wiredesignz 2008-04-13
+*/
 class MY_Language extends CI_Language
 {
     function MY_Language()
@@ -51,51 +51,58 @@ class MY_Language extends CI_Language
         parent::CI_Language();
         
         global $RTR;
-
-        //get the language array
+        
+        //get the config values
+        $index_page    = $RTR->config->item('index_page');
         $lang_uri_abbr = $RTR->config->item('lang_uri_abbr');
-
-        //get the abbreviation from uri segment
+        
+        //get the language from uri segment
         $lang_abbr = $RTR->uri->segment(1);
 
-        //if abbreviation is invalid reload the page using the default language
+        //if invalid abbreviation reload the page using the default language
         if(!isset($lang_uri_abbr[$lang_abbr]))
         {            
-            $base_url   = $RTR->config->item('base_url');
-            $index_page = $RTR->config->item('index_page');
-            $deft_abbr  = $RTR->config->item('language_abbr');
+            //get the default config values
+            $base_url      = $RTR->config->item('base_url');
+            $deft_abbr     = $RTR->config->item('language_abbr');
             
             //replace an invalid abbreviation with default language abbreviation
             if (strlen($lang_abbr) == 2)
             {
-                $uri_string = str_replace("/{$lang_abbr}/", '/', $RTR->uri->uri_string);
+                $uri_string = str_replace("/{$lang_abbr}/", '', $RTR->uri->uri_string);
             }
             else 
                 //or just get the URI if no abbreviation is found
                 $uri_string = $RTR->uri->uri_string;
             
-            header("Location:".$base_url.$index_page.$deft_abbr.$uri_string);
+            //check and set config index_page value
+            $index_page .= ($index_page) ? '/'.$deft_abbr.'/' : $deft_abbr.'/';
+                
+            header("Location:".$base_url.$index_page.$uri_string);
             exit();
         }
         else
         {
             //get the user language name
             $user_lang = $lang_uri_abbr[$lang_abbr];
-
+        
             //reset config language to match the user language
             $RTR->config->set_item('language', $user_lang);
-            $RTR->config->set_item('language_abbr', $lang_abbr); 
+            $RTR->config->set_item('language_abbr', $lang_abbr);
         
-            //check if this language abbreviation is to be ignored
+            //check for language abbreviation to be ignored
             if ($lang_abbr != $RTR->config->item('lang_ignore'))
             {
-                //append the language abbreviation to the index_page config url
-                $RTR->config->set_item('index_page', $RTR->config->item('index_page').$lang_abbr.'/');
+                //check and set config index_page value
+                $index_page .= ($index_page) ? '/'.$lang_abbr.'/' : $lang_abbr.'/';
+                
+                //append the language abbreviation to the config index_page value
+                $RTR->config->set_item('index_page', $index_page);
             }
-        
+            
             //load the user language file
             parent::load($user_lang, $user_lang);
         }
     }
-}
+} 
 [/code]
