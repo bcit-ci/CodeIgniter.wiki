@@ -75,7 +75,7 @@ class MY_Language extends CI_Language
                 //or just get the URI if no abbreviation is found
                 $uri_string = $RTR->uri->uri_string;
             
-            //check and set config index_page value
+            //check and set the language identifier
             $index_page .= ($index_page) ? '/'.$deft_abbr : $deft_abbr;
                 
             header("Location:".$base_url.$index_page.$uri_string);
@@ -93,7 +93,7 @@ class MY_Language extends CI_Language
             //check for language abbreviation to be ignored
             if ($lang_abbr != $RTR->config->item('lang_ignore'))
             {
-                //check and set config index_page value
+                //check and set the language identifier
                 $index_page .= ($index_page) ? '/'.$lang_abbr.'/' : $lang_abbr.'/';
                 
                 //reset the config index_page value
