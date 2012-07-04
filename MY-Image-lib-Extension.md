@@ -36,5 +36,3 @@ $this->ci->image_lib->initialize($config);
 
 $this->ci->image_lib->adaptive_resize(); //new method
 [/code]
-
-<h2>Source Code</h2>
