@@ -85,6 +85,12 @@ Other useful methods are:
 
 * hasPermission allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
 
+* getUserName returns the name of the logged in user.
+
+* getSecurityRole returns the name of the security role of the logged in user.
+
+* getSecurityRoleId returns the id of the security role of the logged in user.
+
 These methods can be called from the sentry object, i.e. [code]$this->obj->sentry->isValid()[/code], for use in controllers or as a helper method, i.e. [code]isValid()[/code] in views.
 
 [h3] Login sequence [/h3]
