@@ -1,7 +1,7 @@
 [[Category:Contributions::Plugins::Miscellaneous]] | [[Category:Plugin::Geo Locator]]
 
 
-[b]A simple plug-in to get user's geo location details by current/given IP address[/b]
+[b]A simple plug-in to get user's geo location details by current / given IP address[/b]
 
 
 Following plug-in is based on [url=http://ipinfodb.com/ip_location_api.php] IP Address Geolocation XML API[/url]
