@@ -1,5 +1,7 @@
 <h2>Note: This library is no longer maintained</h2>
-<p>It has been replaced by <a href="http://codeigniter.com/wiki/DataMapper_ORM/">Datamapper ORM</a><p>.<br/><br/>
+<p>It has been replaced by <a href="http://codeigniter.com/wiki/DataMapper_ORM/">Datamapper ORM</a><p>.
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 <p>[[Image:dmz4.png]]</p>
 
