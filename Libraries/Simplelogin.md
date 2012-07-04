@@ -1,6 +1,6 @@
 [[Category:Libraries::Authorization]]
 You can download Simplelogin 0.1 here:
-[url]http://www.filepanda.com/get/6bv5rm3b/[/url]
+[[File:simplelogin_0.1.zip]]
 
 Name: Simplelogin 0.1
 License: Simplelogin is released to the public domain.
