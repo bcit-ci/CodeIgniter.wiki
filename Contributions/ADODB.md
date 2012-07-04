@@ -36,8 +36,8 @@ if (!function_exists('_init_adodb_library')) {
             include(APPPATH.'config/database'.EXT);
             $group = 'default';
             $dsn = $db[$group]['dbdriver'].'://'.$db[$group]['username']
-                       .':'.$db[$group]['password'].'@'.$db[$group]['hostname']
-                       .'/'.$db[$group]['database'];
+                   .':'.$db[$group]['password'].'@'.$db[$group]['hostname']
+                   .'/'.$db[$group]['database'];
         }
         
         // $ci is by reference, refers back to global instance
