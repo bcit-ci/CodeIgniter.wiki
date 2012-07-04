@@ -5,9 +5,11 @@ This language class extension allows you to automatically prefix all site urls w
 Somewhere in the site you can provide the user with links allowing them to change their desired language name. http://domain.tld/[color=red][b]en[/b][/color]/controller/method, http://domain.tld/[color=red][b]es[/b][/color]/controller/method, http://domain.tld/[color=red][b]de[/b][/color]/controller/method
  
 [b]application/config/routes.php[/b]
-[code]//route example: http://domain.tld/en/controller => http://domain.tld/controller
+[code]
+//route example: http://domain.tld/en/controller => http://domain.tld/controller
 $route['(\w{2})/(.*)'] = '$2';
-$route['(\w{2})'] = $route['default_controller'];[/code]
+$route['(\w{2})'] = $route['default_controller'];
+[/code]
 
 [b]application/config/config.php[/b]
 [code]
@@ -110,7 +112,7 @@ class MY_Lang extends CI_Lang
            
            /* reset uri segments and uri string */
            $URI->_reindex_segments(array_shift($URI->segments));
-           $URI->uri_string = preg_replace("|^\/?$lang_abbr\/?|", '/', $URI->uri_string);
+           $URI->uri_string = preg_replace("|^\/?$lang_abbr|", '', $URI->uri_string);
            
            /* set config language values to match the user language */
            $config['language'] = $lang_uri_abbr[$lang_abbr];
@@ -139,7 +141,7 @@ class MY_Lang extends CI_Lang
                 if (strlen($lang_abbr) == 2) {
                     
                     /* remove invalid abbreviation */
-                    $URI->uri_string = preg_replace("|^\/?$lang_abbr\/?|", '/', $URI->uri_string);
+                    $URI->uri_string = preg_replace("|^\/?$lang_abbr|", '', $URI->uri_string);
                 }
                 
                 /* redirect */
@@ -150,7 +152,7 @@ class MY_Lang extends CI_Lang
                $IN->set_cookie('user_lang', $default_abbr, -1);
         }
         
-        log_message('debug', "MX_Language_Identifier Class Initialized");
+        log_message('debug', "Language_Identifier Class Initialized");
     }
 }
 
