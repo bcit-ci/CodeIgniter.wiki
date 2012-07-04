@@ -1,4 +1,4 @@
-[[Category:Contributions::Libraries]]
+[[Category:Contributions::Libraries]] | [[Category:Library::SagePay]]
 
 
 [b]Introduction[/b]
