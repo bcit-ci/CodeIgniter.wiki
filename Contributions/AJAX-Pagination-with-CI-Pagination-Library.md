@@ -327,6 +327,8 @@ class Ajax_pagination {
 [/code]
 VIEW: my_data_page.php
 [code]
+<s\cript type="text/javascript" src="path/to/prototype.js"></s\cript>
+<div id="content">
 &lt;?
 $config['first_link'] = 'First';
 $config['div'] = 'content'; //Div tag id
@@ -339,35 +341,6 @@ $this->ajax_pagination->initialize($config);
 print $this->ajax_pagination->create_links();
 //PRINT TABLE
 print $this->table->generate($makeColumns);
-?&gt; 
+?&gt;
+</div> 
 [/code]
-my_data_page Ajax autoloader:
-[code]
-<div id="content">your my_data_page will be displayed here</div>
-
-<div id="response" style="display:none">ajax response</div>
-
-<sc\ript type="text/javascrpt>">new Ajax.Updater('content','index.php/my_data_page',{onLoading:function(request){Element.show('response')}, onComplete:function(request){Element.hide('response')}, method: 'post', parameters:{nothing:'todo'}, evalScripts:true});</sc\ript 
-[/code]
-Addition: Initialize my_data_page in your page loader (i.e: my_page_data_loader.php)
-----------------------------------------
-<b>CONTROLLER: my_data_page_loader.php</b>
-[code]
-&lt;? class My_data_page_loader extends Controller{
-   My_data_page_loader(){
-    parent::Controller;
-  }
-  function index(){
-    $this->load->view('my_data_page_loader');
-  }
-} 
-[/code]
-<b>VIEW: my_data_page_loader.php</b>
-[code]
-<s\cript type="text/javascript" src="path/to/prototype.js"></s\cript>
-
-<div id="content">your my_data_page will be displayed here</div>
-
-<div id="response" style="display:none">ajax response</div>
-
-<sc\ript type="text/javascrpt>">new Ajax.Updater('content','index.php/my_data_page',{onLoading:function(request){Element.show('response')}, onComplete:function(request){Element.hide('response')}, method: 'post', parameters:{nothing:'todo'}, evalScripts:true});</sc\ript>[/code]
