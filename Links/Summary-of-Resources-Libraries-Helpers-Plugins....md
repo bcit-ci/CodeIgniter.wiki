@@ -28,6 +28,8 @@ The user authorization system that handles login and registration of users based
 
 Library: [url=http://codeigniter.com/wiki/Simplelogin/] Simplelogin [/url]
 Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help. Feel free to edit it in any way to suit your needs. It is designed to help if you need it; otherwise, it stays out of your way.
+[url=http://codeigniter.com/forums/viewthread/51095/] Forum[/url]
+
 
 Library: [url=http://codeigniter.com/wiki/Simple_Authorization_Lib/] Simple Authorization Lib [/url]
 
@@ -47,6 +49,10 @@ An attempt to provide the best of all possible session worlds. By Oscar Bajner. 
 
 Library: [url=http://www.codeigniter.com/wiki/PHPSession/] PHPsession [/url]
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). This library also supports ‘flash’ variables, as described in this [url=http://codeigniter.com/forums/viewthread/45062/]forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL. 
+
+Library: [url=http://www.codeigniter.com/wiki/PHPSession/] Yet another session library [/url]
+[url=http://codeigniter.com/forums/viewthread/52747/] Forum [/url]
+
 
 [color=purple][b][i] Filters [/i][/b][/color]
 
