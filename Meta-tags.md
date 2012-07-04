@@ -8,7 +8,7 @@
 $config['doctype'] = 'xhtml';
 $this->load->library('meta_tags');
 $this->meta_tags->initialize($config);
-$this->meta_tags->set_tag('author', 'Per Sikker Hansen');
+$this->meta_tags->set_meta_tag('author', 'Per Sikker Hansen');
 $this->meta_tags->add_robots_rule('NOINDEX');
 $this->meta_tags->add_keyword('php');
 echo $this->meta_tags->generate_meta_tags();
@@ -147,6 +147,7 @@ class Meta_tags {
      */
     function set_meta_tag($name, $content)
     {
+        $this->unset_meta_tag($name);
         $this->tags->$name = $content;
     }
     
@@ -165,6 +166,7 @@ class Meta_tags {
      */
     function add_keyword($keyword)
     {
+        $this->remove_keyword($keyword);
         $this->keywords[] = $keyword;
     }
     
@@ -183,6 +185,7 @@ class Meta_tags {
      */
     function add_robots_rule($rule)
     {
+        $this->remove_robots_rule($rule);
         $this->robots[] = $rule;
     }
     
@@ -299,13 +302,13 @@ $this->meta_tags->initialize(array('doctype'=>'xhtml'));
 $this->meta_tags->set_doctype('html');
 [/code]
 
-<h4>set_tag()</h4>
+<h4>set_meta_tag()</h4>
 <p>Sets a meta tag. If the tag exists, it is overwritten.</p>
 [code]
 $this->meta_tags->set_tag('author', 'Per Sikker Hansen');
 [/code]
 
-<h4>unset_tag()</h4>
+<h4>unset_meta_tag()</h4>
 <p>Removes a meta tag.</p>
 [code]
 $this->meta_tags->unset_tag('author');
