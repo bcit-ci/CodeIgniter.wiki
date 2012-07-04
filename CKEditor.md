@@ -77,4 +77,4 @@ class CKEditor extends Controller {
 [/code]
 
 [h3]More...[/h3]
-For more information or for feature request, please view [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
+For more information or for feature request, please see [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
