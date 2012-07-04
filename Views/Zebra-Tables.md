@@ -1,6 +1,6 @@
 [[Category:Views]]
 
-[b][color=blue]Please feel free to add other methods :-)[/color][/b]
+[color=blue][b]Community:[/b] Please feel free to add other methods :-)[/color]
 
 Zebra tables is a term used to describe tables that have alternating row colours:
 
