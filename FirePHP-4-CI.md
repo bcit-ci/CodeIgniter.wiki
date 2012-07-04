@@ -2,4 +2,4 @@ This is my implementation of some stuff related to FirePHP - extension of the Fi
 
 I have extended the Profiler and Exceptions classes to automatically send their output to FirePHP in a nice and easy matter.
 
-Download [[File:libraries.zip]]
+Download [[File:fb4ci.zip]]
