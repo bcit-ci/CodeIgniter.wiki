@@ -9,20 +9,21 @@ A lighweight and easy-to-use ORM for CodeIgniter. Gas was built specifically for
 [h3]Features[/h3]
 1. Supported databases : cubrid, mssql, mysql, oci8, odbc, postgre, sqlite, sqlsrv.
 2. Support multiple database connection.
-3. Multiple relationship (has_one, has_many, belongs_to, has_and_belongs_to) with custom relationship setting (through, foreign_key, foreign_table, self)
-4. Self-referential and adjacency column/data (hierarchical data).
-5. Various finder method (can chained with most of CI AR syntax) and aggregates.
-6. Validation and auto-mapping input collection, with minimal setup.
-7. Hooks points, to control over your model.
-8. Extensions, to share your common function/library across your model instances.
-9. Transaction, cache, and other CI AR goodness.
+3. Support modular models directories.
+4. Multiple relationship (has_one, has_many, belongs_to, has_and_belongs_to) with custom relationship setting (through, foreign_key, foreign_table, self)
+5. Self-referential and adjacency column/data (hierarchical data).
+6. Various finder method (can chained with most of CI AR syntax) and aggregates.
+7. Validation and auto-mapping input collection, with minimal setup.
+8. Hooks points, to control over your model.
+9. Extensions, to share your common function/library across your model instances.
+10. Transaction, cache, and other CI AR goodness.
 
 [h3]Planned Features[/h3]
 1. Auto-create and auto-synchronize tables (utilize Migration).
 2. Support for tree traversal data.
 3. More useful features, but keep both size and performance for a good use.
 
-[b]NOTE : latest version is v.1.3.1 (also compatible with the latest CI 2.1.0), if you using < v.1.3.0, please update.[/b]
+[b]NOTE : latest version is v.1.3.3 (also compatible with the latest CI 2.1.0), if you using bellow v.1.3.0, please update at least to 1.3.0.[/b]
 
 [i]Cheers.[/i]
 Taufan Aditya A.K.A [b]Toopay[/b]
