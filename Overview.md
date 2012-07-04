@@ -1,7 +1,14 @@
 [color=inherited;display:block;float:left;width:60%]
+[style=left]
 Libraries
 [[Library1]]
 [[Library2]]
+[/style]
+[style=left]
+Libraries
+[[Library1]]
+[[Library2]]
+[/style]
 [/color]
 
 
@@ -10,5 +17,3 @@ Libraries
 [/color]
 
 [style=clear" style="display:block" id="][/style]
-
-[color=red]Yay[color=gree]nay[/color][/color]
