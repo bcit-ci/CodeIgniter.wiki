@@ -33,4 +33,16 @@ $config['fireignition'] = TRUE;
 
 and your controllers needs to extend MY_Controller instead of Controller.
 
-Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [url=http://codeigniter.com/?ACT=51&fid=53&aid=2383_6moVs5pFqSOYBnclWSc3&board_id=2]this[/url].
+Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [url=http://www.neonetsi.com.ar/seppo/fire_ingition.jpg]this[/url].
+
+You can also send special messages using fire ignition and without logging to files using fireignition_message function
+
+[h3]Tips[/h3]
+
+For live sites, you can enable/disabled Fire Ignition in the config file. Also, you can enable it for your IP Address using
+
+[code]
+
+$config['fireignition'] = $_SERVER['REMOTE_ADDR'] == '127.0.0.1';
+
+[/code]
