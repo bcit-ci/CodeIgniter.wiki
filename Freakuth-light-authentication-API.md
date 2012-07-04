@@ -59,6 +59,7 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 
 - [url=http://codeigniter.com/forums/viewreply/234239/]Allowing users to access their profiles[/url]
 - [url=http://codeigniter.com/forums/viewreply/232091/]Putting login in every sidebar menu[/url]
+- [url=http://codeigniter.com/forums/viewreply/232124/]Putting login in every sidebar menu solution#2[/url]
 - [url=http://codeigniter.com/forums/viewreply/231810/]Changing appearance[/url]
 - [url=http://codeigniter.com/forums/viewreply/231966/]PHP4 Issues[/url]
 - [url=http://codeigniter.com/forums/viewreply/231712/]Display a menu to only certain user groups[/url]
