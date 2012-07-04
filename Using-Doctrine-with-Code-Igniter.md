@@ -73,6 +73,9 @@ require_once BASEPATH.'codeigniter/CodeIgniter'.EXT;
 ?&gt;
 [/code]
 
+[h3]Another Method to Bootstrap Doctrine[/h3]
+While the above listed technique is effective, it requires editing index.php, which I would like to avoid (to be sure upgrades are seamless I like to avoid all core CI files). CI provides a "hooks" mechanism that can be used in a much cleaner and easier fashion. This technique is described [url="http://blog.medryx.org/2008/10/04/codeigniter-and-doctrine/"]here[/url]
+
 [h3]Setup Command Line Interface[/h3]
 
 Create the following file: system/application/doctrine and chmod the file so it can be executed. Place the code below in to the doctrine file.
