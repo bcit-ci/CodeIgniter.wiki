@@ -21,7 +21,7 @@ If you extended Config, URI, Router, or Output you can hook lists 1, 2, and 3.
 $hook['classref'] = &$this;
 $hook['method'] = 'sess_write';
 $hook['params'] = '';
-if($this->CI->hooks->add_hook('post_controller', $hook) == false)
+if($GLOBALS['EXT']->add_hook('post_controller', $hook) == false)
     log_message('error', "Presence class could not set a dynamic hook");
 [/code]
 
@@ -43,8 +43,6 @@ class MY_Hooks extends CI_Hooks {
     var $myhooks = array();
     var $my_in_progress = false;
     function MY_Hooks() {
-        $CI = &get;_instance();
-        $CI->hooks = &$this;
         parent::CI_Hooks();
     }
     
