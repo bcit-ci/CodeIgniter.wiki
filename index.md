@@ -1,16 +1,12 @@
-Welcome to the CodeIgniter Wiki!
+Welcome to the Minh Thong Wiki!
 
-Search, browse, add, subscribe to the feeds; the wiki is yours to use to add to your own knowledge and share your knowledge with others!
+Không khí hanh khô và độ ẩm cao trong không khí vào những ngày cuối năm se lạnh sẽ khiến cho làn da vốn nhạy cảm của phụ nữ châu Á dễ dàng bị khô, tróc vẩy, không ăn phấn và rất khó trang điểm
 
-The wiki is intended as a source of contribution for the members, and by the members.  Articles are added, categorized, and modified by the community, with only light moderation by EllisLab staff.
+[h3]Gửi trọn niềm tin vào "Ngân Hàng Nước"[/h3]
 
-We encourage you to post your tutorials, tidbits, examples, and other resources on the wiki and to help expand and clarify existing resources.
-
-[h3]Selected categories & articles[/h3]
-To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
 
 [style=" style="display:block;float:left;width:33%]
-[url=/wiki/Category:Help][color=black;cursor:pointer;font-weight:bold]Help »[/color][/url]
+[url=/thong/help:Help][color=black;cursor:pointer;font-weight:bold]Help »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/FAQ]FAQ[/url]
 [url=/wiki/Category:Help::Tutorials]Tutorials[/url]
 [url=/user_guide/]User Guide[/url]
