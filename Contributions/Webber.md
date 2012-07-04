@@ -59,3 +59,4 @@ Easily contact all your members or a full group of members by using the mass mai
 
 
 [[Category:Contributions::Applications::User administration]]
+[[Category:Contributions::Libraries::Authentication]]
