@@ -7,3 +7,6 @@ Core Features
 - Returns the form to connect to Realex
 - Provides the Payment Response end point which Realex calls after a payment has been processed
 - Provides basic success and failure views which are returned to Realex to display on the Payment page
+
+
+[[Category:Libraries]]
