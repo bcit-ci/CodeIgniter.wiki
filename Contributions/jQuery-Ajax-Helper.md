@@ -94,7 +94,7 @@ B) In your views use the jquery helper functions.  Most are wrappers on top of f
         <p>
             This is a sample Digg Search application that uses my jquery ajax helper for CodeIgniter.
             <br/><br/>
-            Click the "Search Digg" link to the right to view the search form.
+            Click the &quot;Search Digg&quot; link to the right to view the search form.
         </p>
     </div>
 [/code]
