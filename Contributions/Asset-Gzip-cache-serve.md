@@ -50,12 +50,11 @@
         'png'=>'assets/images/'
          );
 [/code]
-[em]assets_folder: folders where assets can be found.[/em]
+[b]assets_folder: folders where assets can be found.[/b]
 [h3]Special Notice[/h3][b]
 after document root e.g.
     IF:   home/www/directory/my_application/cache_folder
     THEN:          directory/my_application/cache_folder 
-    NOTE: home/www will be entered in by _gzip_available()
 [/b]
 [code]
     var $cache_folder = array(
