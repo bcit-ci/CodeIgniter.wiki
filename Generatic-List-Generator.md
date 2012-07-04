@@ -39,8 +39,17 @@ $options = array(
 
 echo generate_list($resource_test, $options, '<li style="{ALTERNATE}">{CONTENT}</li>');[/code]
 
-Will generate:
-[code]<ul><li style="color: red;">something</li><ul><li style="color: red;">a</li><li style="color: blue;">b</li><li style="color: red;">c</li></ul><li style="color: blue;">test</li><li style="color: red;">and something else</li></ul>[/code]
+Will generate (without the spaces/linebreaks):
+[code]<ul>
+  <li style="color: red;">something</li>
+  <ul>
+    <li style="color: red;">a</li>
+    <li style="color: blue;">b</li>
+    <li style="color: red;">c</li>
+  </ul>
+<li style="color: blue;">test</li>
+<li style="color: red;">and something else</li>
+</ul>[/code]
 
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
