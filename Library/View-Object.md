@@ -6,87 +6,104 @@ This library provides you with a view object in which to build your page views f
 Unlike other libraries and the native CI view loader, this view object does not create HTML until you use the render() method.
 
 [h3]Source[/h3]
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * View Object
  * 
  * Renders a layout with partials (blocks) inside.
- * Renders partials only (header,content,footer. etc).
- * Allows a plugin or module to render a partial.
+ * Renders partials only (header, content, footer. etc).
+ * Allows a plugin or module object to render a partial.
  * 
- * The source directory can be specified.
- * Works with Matchbox modules.
+ * @copyright    Copyright (c) Wiredesignz 2010-10-31
+ * @version     0.0.1
  * 
- * Version 2.1.0 Wiredesignz (c) 2008-02-18
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ * 
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ * 
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE.
  **/
 class View
 {
-    var $layout, $data, $partials = array();
+    public $layout;
+    private static $partials = array(), $vars = array();
     
-    function View($file = NULL)            //specify a layout file to use
+    public function __construct($file = NULL, $data = NULL) /* assign a template & data */
     {
         $this->layout = $file;
+        if (is_array($data)) $this->set($data);
+    }
+       
+    public function load($view, $template = NULL, $data = NULL) /* add a partial & data */
+    {
+        if ( ! isset(self::$partials[$view]))
+        {
+            self::$partials[$view] = (is_object($template)) ? $template : new self($template);
+            if (is_array($data)) self::$partials[$view]->set($data);
+        }
         
-        static $data = array(
-            'directory' => '',
-            'module'     => '',
-        );
-        $this->data =& $data;            //data is static
+        return self::$partials[$view];
     }
     
-    function load($views, $data = NULL)    //store partials as nested objects
-       {
-        if (is_array($views))
-        {
-            foreach ($views as $k => $v) 
-            {
-                $this->set($k, $v);
-            }
-        }
-        else $this->set(NULL, $views);
-        
-        if (is_array($data))
-        {
-            $this->data($data);
-        }
+    public function __set($partial, $template = NULL)
+    {
+        return $this->load($partial, $template);
     }
     
-    function set($view, $file)            //create or overwrite a partial
+    public function set($var, $value = NULL) /* store data for this view */
     {
-        $this->partials[$view] = (is_object($file)) ? $file : new View($file);
+        ($var) ? (is_array($var)) ? self::$vars = $var : self::$vars[$var] = $value : NULL;
     }
-    
-    function data($data, $value = NULL)    //store data for this view
+
+    public function __get($partial)
     {
-        if (is_array($data)) 
-        {
-            $this->data = array_merge($this->data, $data);    
-        }
-        elseif ($value != NULL)
-        {
-            $this->data[$data] = $value;
-        }
-    }
-  
-    function fetch($key = NULL)            //returns data value(s)
-    {
-        return ($key) ? (isset($this->data[$key])) ? $this->data[$key] : NULL : $this->data;
+        return (isset(self::$partials[$partial])) ? self::$partials[$partial] : NULL;
     }
         
-    function render($render = FALSE)    // create the page
+    public function get($var = NULL) /* returns data value(s) */
     {
-        if ($this->layout)
+        return ($var) ? (isset(self::$vars[$var])) ? self::$vars[$var] : NULL : self::$vars;
+    }
+        
+    public function __toString()
+    {        
+        return $this->render(TRUE);
+    }
+    
+    public function render($render = FALSE) /* render the view */
+    {
+        $ci = get_instance();        
+        $ci->load->vars(self::$partials);
+        
+    if ($this->layout)
         {
-            $ci = & get_instance();
-            $ci->load->vars($this->partials);
-            return $ci->load->view($this->data['directory'].$this->layout, $this->data, $render, $this->data['module']);
+        return $ci->load->view($this->layout, self::$vars, $render);
         }
         else 
         {
-            foreach($this->partials as $k => $v) 
+            ob_start();
+            
+            foreach(self::$partials as $partial) 
             {
-                $v->render();
+        $partial->render(self::$vars);
             }
+                
+            if ($render) return ob_get_clean();
+            
+            echo ob_get_clean();
         }
     }
 }
@@ -99,7 +116,7 @@ class View
 
 $this->view->layout = 'admin/layout'; //or leave empty to render partials only
 
-$this->view->data(array(              // set the view data
+$this->view->set(array(              // set the view data
     'privileges' => $privileges,
     'catcode'    => -1,
     'page'       => $page,        
