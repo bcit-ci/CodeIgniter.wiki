@@ -8,10 +8,10 @@ For those that use or would like to use those one-time informational messages th
 
 Autoload the helper and now anywhere in your app you can add messages with this syntax:
 [code]
-FlashNotice::add('Your error message goes here', 'error');
-FlashNotice::add('Your successful message goes here');
-FlashNotice::add('You aren't allowed to do that', 'warning');
-FlashNotice::add('Oops', 'error');
+FlashNotice::add("Your error message goes here", 'error');
+FlashNotice::add("Your successful message goes here");
+FlashNotice::add("You aren't allowed to do that", 'warning');
+FlashNotice::add("Oops", 'error');
 FlashNotice::add("I'm bringin' sexy back", 'info');
 // the second parameter is an optional message type which can be
 // any of the predefined values (info, success, warning, error)
