@@ -6,7 +6,7 @@ When SuperModel initializes, it actually turns the fields array into an object s
 
 Each field has a number of options, and some are common to all fields:
 
-[b]$type[/b] - Determines the control type and some other behaviour for the field. See [[SuperModel:Types]] for more information and detailed options for each type.
+[b]$type[/b] - Determines the control type and some other behaviour for the field. See [[SuperModel::Types]] for more information and detailed options for each type.
 
 [b]$label[/b] - The label to show when presenting the option.
 
