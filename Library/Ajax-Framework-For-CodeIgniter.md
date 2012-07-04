@@ -341,7 +341,7 @@ The next example will fire an ajax request and get the html, and set it within t
 <h2>Configuring the framework with other ajax requests</h2>
 If you use your custom code to create ajax request or use some other framework or library, you may also be able to allow it to execute all these commands, here is how:
 
-Each time an ajax request is created, it returns a response text, the framework processes this text to find possible commands to execute, all commands are phrased from an XML format.
+Each time an ajax request is created, it returns a response text, the framework processes this text to find possible commands to execute, all commands are parsed from an XML format.
 
 This is the generic code needed to allow any ajax request to process the commands:
 
