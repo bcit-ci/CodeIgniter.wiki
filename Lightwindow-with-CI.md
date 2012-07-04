@@ -1,4 +1,5 @@
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');?&gt;
 &lt;?
 //This CLASS is enable you to call lightwindow (Lightbox alike) by CI.
@@ -101,4 +102,5 @@ in your view ('my_lightwindow.php')
     
 }
 ?&gt;
-[/code]
+
+```

@@ -6,7 +6,8 @@ The error messages must be added to the validation language file.
 
 All additions are welcome
 [h3]Source[/h3]
-[code]&lt;?php
+```php
+&lt;?php
 class MY_Validation extends CI_Validation
 {
     var $_display_fieldname = array();
@@ -200,10 +201,12 @@ class MY_Validation extends CI_Validation
         return ( ! preg_match("/^([-a-z0-9_- ])+$/i", $str)) ? FALSE : TRUE;
     }
 
-}[/code]
+}
+```
 
 Here's an addition, only returns true if the domain for an e-mail actually has MX or A records
-[code]
+```php
+
 /**
  * Checks if the given domain has e-mailadresses by checking MX an A records
  * on the fly.
@@ -234,10 +237,12 @@ function dns_email($str){
     }
 
 }
-[/code]
+
+```
 
 Here's an addition again. :)
-[code]
+```php
+
 /**
  * Array Rules, apply rauls to array values
  *
@@ -390,4 +395,5 @@ function date_range( $date_range ) {
 private function _check_series_date( $series_date ) { // series date is like as 20080101, date('Ymd');
     return checkdate( intval( substr( $series_date, 4, 2 ) ), intval( substr( $series_date, 6, 2 ) ), intval( substr( $series_date, 0, 4 ) ) );
 }
-[/code]
+
+```

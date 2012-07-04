@@ -1,6 +1,7 @@
 Esta Library ajuda a resolver certos problemas de validação de alguns campos comuns para quem trabalha no Brasil, são eles: CEP, CNPJ, CPF e e-mail. Quem quiser colaborar e colocar mais validações, fique à vontade.
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Library Validar
@@ -143,4 +144,5 @@ class validar {
     }
 }
 ?&gt;
-[/code]
+
+```

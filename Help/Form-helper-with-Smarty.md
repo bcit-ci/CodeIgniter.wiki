@@ -6,23 +6,27 @@ Usage:
 
 Regular form
 
-[code]
+```php
+
 {form url='module/function'}
 
     &lt;input type="submit" /&gt;
 
 {form}
-[/code]
+
+```
 
 Upload Form
 
-[code]
+```php
+
 {form url='module/function' type='upload'}
 
     &lt;input type="submit" /&gt;
 
 {form}
-[/code]
+
+```
 
 Note:
 
@@ -32,7 +36,8 @@ if you use {form} without the url parameter this will close the form.
 Installation
 Create a file "function.form.php" in Smarty-x.y.z/libs/plugins where x.y.z are the version number of Smarty.
  
-[code]
+```php
+
 &lt;?php
 Author: Svetoslav Marinov; svetoslavm [] gmail.com
 Inspired by: http://codeigniter.com/wiki/Use_URL_helper_from_Smarty/
@@ -58,4 +63,5 @@ function smarty_function_form($params, &$smarty)
     }
 }
 ?&gt;
-[/code]
+
+```

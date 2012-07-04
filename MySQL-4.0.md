@@ -10,15 +10,18 @@ If you attempt to connect to a MySQL 4.0 DB, you'll get this error:
 *Unable to set client connection character set: utf8[/quote]
 
 If you look at CI 1.6's database.php (system/application/config/) you'll see two new lines of code at the bottom of the DB config block:
-[code]$db['default']['char_set'] = "utf8";
-$db['default']['dbcollat'] = "utf8_general_ci";[/code]
+```php
+$db['default']['char_set'] = "utf8";
+$db['default']['dbcollat'] = "utf8_general_ci";
+```
 
 These are used to set the character set and collation for the database to which you are connecting.
 
 [h3]Fixing it[/h3]
 This is the adjustment you'll need to (temporarily) make to achieve a connection:
 Open up system/database/drivers/your_driver/your_driver_driver.php Find the db_set_charset() function, in the MySQL driver this is around line 95.  Change it to say:
-[code]function db_set_charset($charset, $collation)
+```php
+function db_set_charset($charset, $collation)
 {
   if($charset == false || $collation == false)
   {
@@ -28,11 +31,14 @@ Open up system/database/drivers/your_driver/your_driver_driver.php Find the db_s
   {
     return @mysql_query("SET NAMES '".$this->escape_str($charset)."' COLLATE '".$this->escape_str($collation)."'", $this->conn_id);
   }
-}[/code]
+}
+```
 
 Then, in your database.php:
-[code]$db['default']['char_set'] = false;
-$db['default']['dbcollat'] = false;[/code]
+```php
+$db['default']['char_set'] = false;
+$db['default']['dbcollat'] = false;
+```
 With this settings, CI keeps compatibility with any version of MySQL.
 
 Test your connection -- you should be good to go.

@@ -3,7 +3,8 @@ To use [[IgnitedRecord]] with [[Modular Extensions - HMVC]] you have to make two
 The changes below is to version 5 of ME.
 
 Add this method to the Controller class (which resides in libraries/Controller.php):
-[code]
+```php
+
     /**
      * Loads the IgnitedRecord class and the Model class, also acts as a wrapper for Loader::model().
      * 
@@ -30,13 +31,16 @@ Add this method to the Controller class (which resides in libraries/Controller.p
         {
             $this->model($model,$name,$db_conn);
         }
-    }[/code]
+    }
+```
 
 In the model() method of the Controller class, you have to add this, right before the return statement:
-[code]
+```php
+
         $CI =& get_instance();
         if( ! isset($CI->$_alias))
         {
             $CI->$_alias = $this->$_alias;
-        }[/code]
+        }
+```
 The code below assigns the models correctly, so IgnitedRecord can find them.

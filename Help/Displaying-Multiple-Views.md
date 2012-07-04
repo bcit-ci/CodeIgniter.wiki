@@ -10,41 +10,53 @@ This method combines the output of all your views sequentially, so for example, 
 
 Find your function (or functions) where you have more than one view call ($this->load->view('', '', '');), and replace them with:
 
-[code]$output  = $this->load->view('your_view', 'your_data', true);
+```php
+$output  = $this->load->view('your_view', 'your_data', true);
 $output .= $this->load->view('your_other_view', 'your_other_data', true);
 $output .= $this->load->view('your_last_view', 'your_last_data', true);
 
-$this->output->set_output($output);[/code]
+$this->output->set_output($output);
+```
 
 As you can see, all the View calls are assigned to the $output variable. Also, *every* View call must have that last bit of TRUE at the end, like so:
 
 Correct:
 
-[code]$output  = $this->load->view('your_view', 'your_data', true);
+```php
+$output  = $this->load->view('your_view', 'your_data', true);
 $output .= $this->load->view('your_other_view', 'your_other_data', true);
 $output .= $this->load->view('your_last_view', 'your_last_data', true);
 
-$this->output->set_output($output);[/code]
+$this->output->set_output($output);
+```
 
 Incorrect:
 
-[code]$output  = $this->load->view('your_view', 'your_data');
+```php
+$output  = $this->load->view('your_view', 'your_data');
 $output .= $this->load->view('your_other_view', 'your_other_data');
 $output .= $this->load->view('your_last_view', 'your_last_data');
 
-$this->output->set_output($output);[/code]
+$this->output->set_output($output);
+```
 
-Also, the first View call must have [code]$output = [/code] before it. Then the View calls after the first one, have to have [code]$output .=[/code] before them.
+Also, the first View call must have ```php
+$output = 
+``` before it. Then the View calls after the first one, have to have ```php
+$output .=
+``` before them.
 
 You can also, alternatively, pass the $output variable to the Output Class that CodeIgniter has (for caching or things like that), like so:
 
-[code]$output  = $this->load->view('your_view', 'your_data', true);
+```php
+$output  = $this->load->view('your_view', 'your_data', true);
 $output .= $this->load->view('your_other_view', 'your_other_data', true);
 $output .= $this->load->view('your_last_view', 'your_last_data', true);
 
 $this->output->set_output($output);
 
-... your output parsing, caching, etc code here ...[/code]
+... your output parsing, caching, etc code here ...
+```
 
 [h3]Method 2 - Embedding views[/h3]
 This method embeds a view within another view.
@@ -52,23 +64,28 @@ This method embeds a view within another view.
 You can have a view that formats a menu, one that displays the contents of an article, and one that contains the overall template.
 
 [b]views/menu.php:[/b]
-[code]<ul>
+```php
+<ul>
 &lt;?php foreach ($items as $url=>$item) {
    echo '<li><a href="'.$url.'">'.$item.'</a></li>';
 }
 ?&gt;
-</ul>[/code]
+</ul>
+```
 
 [b]views/article.php:[/b]
-[code]<div id="article">
+```php
+<div id="article">
 <h1>&lt;?= $title ?&gt;</h1>
 <span class="date">&lt;?= $date ?&gt;</span>
 <span class="author">&lt;?= $author ?&gt;</span>
 <p>&lt;?php echo nl2br( str_replace("\n\n","</p><p>", $body )); ?&gt;</p>
-</div>[/code]
+</div>
+```
 
 [b]views/maintemplate.php:[/b]
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;&lt;?= $title ?&gt; - My Site&lt;/title&gt;
 &lt;link rel="stylesheet" type="text/css" href="/css/main.css" /&gt;
@@ -81,11 +98,13 @@ You can have a view that formats a menu, one that displays the contents of an ar
       <div id="footer">&copy; 2006&lt;?php $endyear = date("Y"); if ($endyear != 2006) echo '-'.$endyear; ?&gt; Me</div>
    </div>
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 To use this in your controller (let's pretend $row is the contents of some article pulled from a database):
 
-[code]$menu['items'] = array("/articles" => "Articles", "/authors" => "Authors");
+```php
+$menu['items'] = array("/articles" => "Articles", "/authors" => "Authors");
 
 $template['title'] = $row['title'];
 $template['menu'] = $this->load->view('menu', $menu, true);
@@ -95,7 +114,8 @@ $article['date'] = $row['date'];
 $article['body'] = $row['body_text'];
 $template['content'] = $this->load->view('article', $article, true);
 
-$this->load->view('maintemplate', $template);[/code]
+$this->load->view('maintemplate', $template);
+```
 
 How this works is the first two views return output, which is added to our $template array. This array is then passed to the final template, where all the rendering happens.
 

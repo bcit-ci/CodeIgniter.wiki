@@ -1,7 +1,8 @@
 In a project for one of my customers, I ran into a problem: traditional WYSIWYG editors fubar'ed the output, resulting in different output in different browsers, total nightmares when somebody copied from MS Word and more trouble. 
 The main reason for this trouble was that a lot of users were able to edit the same pages. In order to overcome this problem, I wrote a custom markup language.
 
-[code]
+```php
+
 [h1]heading 1[h1]
 [h2]heading 2[h2]
 
@@ -15,7 +16,8 @@ __underline__
 
 [sub]subscript[sub]
 [sup]superscript[sup]
-[/code]
+
+```
 
 The parser automatically detects the differnce between line-breaks and paragraphs.
 
@@ -28,7 +30,8 @@ There's one 'hidden' gem, the 'parser' is fully customizable. You can config you
 In my app I also wrote a jquery based WYM editor, to accompany this 'language'. If it proofs to work properly, I'll post it online!
 
 You can also create your own translation set. Pass an array of the following markup into the second parameter:
-[code]
+```php
+
     $custom = array(
         'b'     => array('opening tag', 'closing tag'),
         'i'     => array('opening tag', 'closing tag'),
@@ -41,10 +44,12 @@ You can also create your own translation set. Pass an array of the following mar
     );
 
     echo dyn_code($str, $custom);
-[/code]
+
+```
 
 The parser function
-[code]
+```php
+
 function dyn_code($html, $doctype = 'xhtml') {
     $set['xhtml'] = array(
         'b'     => array('<strong>', '</strong>'),
@@ -100,4 +105,5 @@ function dyn_code($html, $doctype = 'xhtml') {
     
     return $html;
 }
-[/code]
+
+```

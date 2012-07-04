@@ -14,7 +14,8 @@ Copy the file to your application/libraries directory
 Be sure your subclass_prefix config (in config.php), its MY_, else change the MY_Profiler.php name to your subclass_prefix name, also remember to modify class name in the MY_Profiler.php file.
  
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class MY_Profiler extends CI_Profiler
@@ -74,4 +75,5 @@ class MY_Profiler extends CI_Profiler
             return $output;
     }
 }
-[/code]
+
+```

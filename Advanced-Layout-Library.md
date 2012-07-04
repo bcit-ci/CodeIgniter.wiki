@@ -1,5 +1,6 @@
 Example Usage:
-[code]
+```php
+
 class Page extends MY_Controller {
 
     function index(){
@@ -48,11 +49,13 @@ class MY_Controller extends CI_Controller {
 
 /* End of file MY_Controller.php */
 /* Location: ./application/core/MY_Controller.php */
-[/code]
+
+```
 
 
 Library File: ./application/libraries/layout.php
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Layout {
@@ -171,4 +174,5 @@ class Layout {
 
 /* End of file layout.php */
 /* Location: ./application/libraries/layout.php */
-[/code]
+
+```

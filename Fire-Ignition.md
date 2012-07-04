@@ -53,8 +53,10 @@ Then, you will have to load the page, open firebug, go to FirePHP console and vo
 
 For live sites, you can enable/disabled Fire Ignition in the config file. Also, you can enable it for your IP Address using
 
-[code]
+```php
+
 
 $config['fireignition_enabled'] = $_SERVER['REMOTE_ADDR'] == '127.0.0.1';
 
-[/code]
+
+```

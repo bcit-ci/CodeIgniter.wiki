@@ -3,7 +3,8 @@
 To enhance CI's date helper with MySQL DATETIME / DATE functionality just create
 [b]date_helper.php[/b] in your application’s helpers directory, paste the [b]original date_helper.php[/b] in (to keep its functionality) and then add the following code:
 
-[code]/**
+```php
+/**
 * Convert MySQL's DATE (YYYY-MM-DD) or DATETIME (YYYY-MM-DD hh:mm:ss) to timestamp
 *
 * Returns the timestamp equivalent of a given DATE/DATETIME
@@ -66,11 +67,13 @@ function timestamp_to_mysqldatetime($timestamp = "", $datetime = true)
   if(empty($timestamp) || !is_numeric($timestamp)) $timestamp = time();
 
     return ($datetime) ? date("Y-m-d H:i:s", $timestamp) : date("Y-m-d", $timestamp);
-}[/code]
+}
+```
 
 New functions to enhance still more the CI's date helper with MySQL DATETIME / DATE functionality. The procedures continue being the same ones, just add in your date_helper.php, in your application’s helpers directory, the following code:
 
-[code]/**
+```php
+/**
 * Convert timestamp to Human Date
 *
 * Returns the date (format according to given string) of a given timestamp
@@ -127,4 +130,5 @@ function date_to_mysqldatetime($date = "", $datetime = TRUE)
 {
   return timestamp_to_mysqldatetime(date_to_timestamp($date), $datetime);
 }
-[/code]
+
+```

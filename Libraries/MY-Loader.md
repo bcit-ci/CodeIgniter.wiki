@@ -1,6 +1,7 @@
 [[Category:Libraries::Extended]]
 Made the BASEPATH and APPPATH changable
-[code]
+```php
+
 class MY_Loader extends CI_Loader
 {
 
@@ -352,4 +353,5 @@ class MY_Loader extends CI_Loader
 
         
 }
-[/code]
+
+```

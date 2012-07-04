@@ -18,7 +18,8 @@ Don't be silly and try the sample controller before installing the modified libr
 Create a new controller file and call it [b]test.php[/b]
 fill the following codes:
 
-[code]
+```php
+
 &lt;?php
 
 class test extends controller{
@@ -98,7 +99,8 @@ class test extends controller{
 }
 
 ?&gt;
-[/code]
+
+```
 
 [h2]Attention![/h2]
 
@@ -123,7 +125,8 @@ and name them:
 fill the following codes:
 
 [b]MY_Input.php Codes[/b]
-[code]
+```php
+
 &lt;?php
 
 class MY_Input extends CI_Input{
@@ -335,12 +338,14 @@ class MY_Input extends CI_Input{
     }
 }
 ?&gt;
-[/code]
+
+```
 
 
 
 [b]MY_Validation.php[/b]
-[code]
+```php
+
 &lt;?php
 
 class MY_Validation extends CI_Validation{
@@ -653,7 +658,8 @@ var $_value = array();
 
 }
 ?&gt;        
-[/code]
+
+```
 
 
 [b]Congratulations, now you are able to access, validate and redefine assosiative arrays elements with no limits![/b]

@@ -2,7 +2,8 @@ The extended class is a part of my validate library but i release it as a stand 
 
 The methods of this class are input sensitive. The input can come from $_POST or $_GET. Save the code as MY_form_helper.php in the application/helpers directory. And load the form helper as usual.
 
-[code]
+```php
+
 &lt;?php
 
 function form_hidden($name, $value = '')
@@ -112,7 +113,8 @@ function form_radio($data = '', $value = '', $checked = FALSE, $extra = '')
         $data['type'] = 'radio';
         return form_checkbox($data, $value, $checked, $extra);
     }
-[/code]
+
+```
 
 Changes with the CI methods
 

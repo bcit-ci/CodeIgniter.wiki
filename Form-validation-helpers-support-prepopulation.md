@@ -11,7 +11,8 @@ You can:
 
 Casting example:
 
-[code]
+```php
+
 //default behavior of true/false can still be used, when done correctly.
 
 //wrong, is an integer and could generate unwanted outcome
@@ -19,13 +20,15 @@ set_select('field', $value, 1);
 
 //good, is an boolean and will be selected by default 
 set_select('field', $value, TRUE);
-[/code]
+
+```
 
 Some examples of how to use these modifications:
 
 Controller:
 
-[code]
+```php
+
         $this->load->library("Form_validation");
         
         $set = new stdClass();
@@ -42,11 +45,13 @@ Controller:
 
         $this->load->view("footer");
 
-[/code]
+
+```
 
 View:
 
-[code]
+```php
+
 
     &lt;?php
     
@@ -79,12 +84,14 @@ View:
         endfor;
     ?&gt;    
     </select>
-[/code]
+
+```
 
 And here's the source code. Just name it MY_Form_validation.php and place it into your application/libraries folder to be used automatically when loading the Form_validation library.
 
 [b]Update 24-01-2010: Added check on existence of POST data. The pre population will only kick in if there aren't any, so when you'd deselect all of one group, it will return as being turned all off, instead of being pre populated again.[/b]
-[code]
+```php
+
 &lt;?php
 
 /*
@@ -332,4 +339,5 @@ class MY_Form_validation extends CI_Form_validation
 
 /* End of file MY_Form_validation.php */
 /* Location: ./system/application/libraries/MY_Form_validation.php */
-[/code]
+
+```

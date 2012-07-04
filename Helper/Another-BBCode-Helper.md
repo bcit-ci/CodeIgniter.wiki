@@ -8,7 +8,8 @@ This helper can actualy :
 - Clear bbCode tags
 - Generate an array of bbCode buttons that can be clicked to be inserted 
 
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
@@ -248,11 +249,13 @@ function _get_bbcode_to_parse_array()
     return $bbcode_to_parse;
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 And here is the config/bbcode.php file :
 
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*
 | -------------------------------------------------------------------
 | BBCODE
@@ -305,4 +308,5 @@ $bbcode_to_parse = array(
     "#\[q=(.+)\](.+)\[/q\]#isU"                =>        array("<blockquote cite=\"$1\">$2</blockquote>",            "\"$2\" ($1)",        5),
         );
 
-?&gt;[/code]
+?&gt;
+```

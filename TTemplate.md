@@ -9,7 +9,8 @@ If you need to pass data to views, you place the data in [b]$this->stash[/b], in
 
 Example:
 [b]wrapper.php[/b] - wrapper file, in views folder
-[code]
+```php
+
 &lt;html&gt;
 &lt;body&gt;
 <div >&lt;?php $tt->load_template('menus/top') ?&gt;</div>
@@ -17,17 +18,22 @@ Example:
 <div >&lt;?php $tt->load_template('menus/bottom') ?&gt;</div>
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [b]menus/top.php[/b] in views folder
-[code]
+```php
+
 Here is my top menu | <a href="somewhere">Menulink</a>
-[/code]
+
+```
 
 [b]menus/top.php[/b] in views folder
-[code]
+```php
+
 Here is my bottom menu | <a href="somewhereelse">BottomMenulink</a>
-[/code]
+
+```
 
 You must name the content view, upon the folder/controller/method, so in our example let's say we use action path the default controller, '/'.
 
@@ -36,7 +42,8 @@ You must have a view [b]'welcome/index.php'[/b], or setup in the controller the 
 In the first case you must have. Basicly, your view can contain everything, even load other templates.
 
 The TTemplate library must be placed in the [b]config/autoload.php[/b], [b]$autoload['libraries'][/b] array.
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * TTemplate
@@ -196,5 +203,6 @@ class TTemplate
     }
 
 }
-[/code]
+
+```
 Hope this is useful to you, any feedback would appreciated. Emil Dragu<emildragu@yahoo.com>.

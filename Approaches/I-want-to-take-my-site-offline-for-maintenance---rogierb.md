@@ -11,16 +11,19 @@ This approach relies on the build-in hook system.
 First of all we need to enable hooks. If you have already done so, skip to the next step
 
 You have to edit the config.php file to enable hooks. Set the $config['enable_hooks'] to TRUE like so:
-[code]
+```php
+
 $config['enable_hooks'] = TRUE;
-[/code]
+
+```
 You can find the file in the application/config folder
 
 
 [h4]Step two[/h4]
 In the same file a new config item is introduced: $config['is_offline']
 At the bottom ( just before the 'end of config.php') insert the following code:
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | Maintenance site
@@ -34,21 +37,24 @@ At the bottom ( just before the 'end of config.php') insert the following code:
 */
 
  $config['is_offline'] = FALSE;
-[/code]
+
+```
 
 
 [h4]Step three[/h4]
 To let the system know what hook to use we need to edit hooks.php. This is in the application/config folder aswell.
 
 You need to insert the follwing code 
-[code]
+```php
+
 $hook['pre_system'][] = array(
      'class'    => 'site_offline_hook',
      'function' => 'is_offline',
      'filename' => 'site_offline_hook.php',
      'filepath' => 'hooks'
      );
-[/code]
+
+```
 
 [h4]Step four[/h4]
 Almost there. We need to create a new hook-file.
@@ -58,7 +64,8 @@ If there is no such folder, then create it.
 
 Insert the following code into application/hooks/site_offline_hook.php
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -93,7 +100,8 @@ class site_offline_hook {
 
 }
 /* Location: ./system/application/hooks/site_offline_hook.php */
-[/code]
+
+```
 
 [h4]Step five - the final step[/h4]
 You can set you site offline by setting $config['is_offline'] = TRUE;

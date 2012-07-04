@@ -13,7 +13,8 @@ I have whipped up a very simple and easy-to-use library for automatically buildi
 * PHP5. This library uses PHP5's Reflection class to analyze CodeIgniter controllers.
 
 [h2]Sample controller[/h2]
-[code]
+```php
+
 &lt;?php
 
 class Sitemap extends Controller {
@@ -48,13 +49,15 @@ class Sitemap extends Controller {
 }
 
 ?&gt;
-[/code]
+
+```
 
 [h2]Setup[/h2]
 Just copy and paste both of the libraries below into your application/libraries folder:
 
 [h3]Sitemap.php[/h3]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -280,10 +283,12 @@ class Sitemap {
 
 
 }
-[/code]
+
+```
 
 [h3]MY_Parser.php[/h3]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 // ------------------------------------------------------------------------
@@ -343,4 +348,5 @@ class MY_Parser extends CI_Parser {
 }
 // END Sparser Class
 ?&gt;
-[/code]
+
+```

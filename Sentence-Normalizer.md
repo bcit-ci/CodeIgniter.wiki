@@ -16,7 +16,8 @@ The original script can be found here: http://php.net/manual/en/function.ucwords
 
 The Codeigniter Form Validation class allows for custom validation functions. Learn more about this in Codeigniter's documentation on Form Validation: http://codeigniter.com/user_guide/libraries/form_validation.html#callbacks. To implement the Sentence Normalizer function, place the following function in your Controller which is using the Form Validation class. 
 
-[code]function sentence_normalizer($str) {
+```php
+function sentence_normalizer($str) {
     
         $str = preg_replace(array('/[!]+/','/[?]+/','/[.]+/'),
                                        array('!','?','.'),$str);        
@@ -42,13 +43,16 @@ The Codeigniter Form Validation class allows for custom validation functions. Le
         return implode($newtext);
     
     }
-[/code]
+
+```
 
 Then, place the name of the callback when setting your validation rules (callback_sentence_normalizer). For example:
 
-[code]
+```php
+
 $this->form_validation->set_rules('about', 'About', 'required|xss_clean|prep_for_form|strip_tags|callback_sentence_normalizer');
-[/code]
+
+```
 
 The above code sets validation rules for a form field named "about." Validation rules include several standard Codeigniter form validation rules. Note "callback_sentence_normalizer." This calls the sentence normalizer function.
 

@@ -5,7 +5,8 @@ The combination of flexible architecture of CodeIgniter & Drupal's expertise in 
 Library file:
 -------------
 Place it inside /application/libraries/drupalcaptcha.php
-[code]
+```php
+
 &lt;?php
 /**
 * Library for Image captcha
@@ -446,11 +447,13 @@ function set_captcha_image()
 }
 }
 ?&gt;
-[/code]
+
+```
 Controller file:
 ----------------
 Place it inside /application/controllers/captcha.php
-[code]
+```php
+
 &lt;?php
 /**
 * Controller Class which is used for Captcha Image display in user registration
@@ -494,12 +497,14 @@ class Captcha extends Controller {
 /* End of file captcha.php */
 /* Location: ./system/application/controllers/captcha.php */
 ?&gt;
-[/code]
+
+```
 
 View File:
 ----------
 Place it inside /application/views/captcha.php
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 [removed]config->site_url();?&gt;js/jquery.js">[removed]
@@ -596,5 +601,6 @@ captcha_flag=true;
 </table>
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 This will generate a simple captcha image.

@@ -16,7 +16,8 @@ This library is an implementation of the [url=http://www.peters1.dk/webtools/php
 [[Image:3d-pie-chart.png]]
 
 [h3]Controller[/h3]
-[code]$this->load->library('piechart');
+```php
+$this->load->library('piechart');
 
 // Set variables etc
 $this->piechart->showLabel(true);
@@ -39,7 +40,8 @@ $layout['showtitle'] = $layout['title'];
 $layout['body'] = $this->load->view('reports/reports_index', NULL, True);
 $layout['body'] .= '<img src="webroot/images/reports/'.$hash.'.png">';
         
-$this->load->view('layout', $layout);[/code]
+$this->load->view('layout', $layout);
+```
 
 [h3]Download[/h3]
 [[File:Piechart.zip]]

@@ -55,7 +55,8 @@ The diagram below shows the way the request is executed in CI with the filters s
 
 [h3] Example filters configuration [/h3]
 
-[code]
+```php
+
 $filter['auth'] = array(
     'exclude',                   // filter is executed for ALL controllers/action EXCLUDING those below
     array('login/*', 'about/*'), // filter matching rules
@@ -66,7 +67,8 @@ $filter['cache'] = array(
     array('login/index', 'about/*', 'register/form,rules,privacy'),
     array('cache_timeout' => 60, 'cache_storage' => '/tmp/ci_cache')
 );
-[/code]
+
+```
 
 Those lines define two filters - 'auth' and 'cache'.
 
@@ -93,10 +95,12 @@ The combination of 'exclude' and '*' means that the filter will be never applied
 
 To apply specified filter twice or more times in one filter chain use the following syntax:
 
-[code]
+```php
+
 $filter['cache'][] = array('include', array('/'), array('cache_timeout' => 60));
 $filter['cache'][] = array('include', array('/news'), array('cache_timeout' => 1));
-[/code]
+
+```
 
 
 [h3] Filters installation [/h3]
@@ -120,13 +124,16 @@ Now, you are ready to go.
 
 You need to change your application config to enable hooks. Change the appropriate line in the system/application/config/config.php to:
 
-[code]
+```php
+
 $config['enable_hooks'] = TRUE;
-[/code]
+
+```
 
 Here is hooks configuration required to enable filters system &#40;system/application/config/hooks.php&#41;:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*
 | -------------------------------------------------------------------------
@@ -153,14 +160,16 @@ $hook['post_controller'][] = array(
                                 'params'   => array()
                                 );
 ?&gt;
-[/code]
+
+```
 
 
 [h3] Filter configuration file [/h3]
 
 Example filter configuration file &#40;system/application/config/filter.php&#41;:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -179,14 +188,16 @@ Example filter configuration file &#40;system/application/config/filter.php&#41;
 
 $filter['auth'] = array('exclude', array('/', 'login/*'), array());
 ?&gt;
-[/code]
+
+```
 
 
 [h3] Example filter [/h3]
 
 Example filter (system/application/filters/test.php):
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Test filter - logs message on filter enter and exit
@@ -201,7 +212,8 @@ class Test_filter extends Filter {
     }
 }
 ?&gt; 
-[/code]
+
+```
 
 [h3] BUG [/h3]
 

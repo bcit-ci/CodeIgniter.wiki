@@ -5,7 +5,8 @@ As of right now this only supports MySQL, but by no means is it a finished produ
 IMPORTANT: The helper currently expects bridge tables (for many-to-many relationships) to end in "_bridge". So, for users_movies, the bridge table should be called users_movies_bridge.  I'm not saying this is the best naming convention, it's just what I happen to use.
 
 Sample database tables (used in example usage below):
-[code]
+```php
+
 
 CREATE TABLE IF NOT EXISTS `users` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
@@ -50,10 +51,12 @@ CREATE TABLE IF NOT EXISTS `users_tv_shows_bridge` (
   `id` int(11) DEFAULT NULL,
   `uid` int(11) DEFAULT NULL
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
-[/code]
+
+```
 
 Example usage:
-[code]
+```php
+
 // Controller
 
 $this->load->helper('form');
@@ -65,11 +68,13 @@ $this->load->view('form_view',$data);
 &lt;?=form_open()?&gt;
 &lt;?=form_auto_fields('users',$user)?&gt;
 &lt;?=form_close()?&gt;
-[/code]
+
+```
 
 And the helper:
 
-[code]
+```php
+
 function form_auto_fields($table = null, $db_record = null, $exceptions = array(), $vocab = array())
 {
     // table name required
@@ -384,4 +389,5 @@ function form_dropdown($name = '', $options = array(), $selected = array(), $ext
 
     return $form;
 }
-[/code]
+
+```

@@ -1,7 +1,8 @@
 Recently i had some troubles with the uploadify script and security .So i wrote , what i believe that is a better way to work with Uploadify in CI .
 
 STEP 1. I extended the Upload Class as follows :
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 
@@ -71,11 +72,13 @@ class MY_Upload extends CI_Upload{
         return FALSE;
     }  
 }
-[/code]
+
+```
 What the above method does, is just that allows me to skip the mime type checking after the file is uploaded. I made this change in order to avoid changing the mime.php config file, because i really believe is stupid to add application/octet-stream for every file you upload(doing like this is not a check anymore).
 
 STEP 2. I created another library to validate the mime type, after the file is uploaded, what this library does, is actually what Upload class would do in normal circumstances and a bit more, you'll see.
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Uploadify{
@@ -311,11 +314,13 @@ class Uploadify{
 * Uploadify Class End
 **/    
 }
-[/code]
+
+```
 Using uploadify not only that will break your file mime type, but will open another session(other user agent), so usually, you couldn't do further checks before/after the file has been uploaded using the session. With this library, the session data will be passed and we can do checks as we always do . The library will check to see if the user is logged in or if it is an admin . Also it'll check for a security token(we'll talk about this a bit later) .
 
 STEP 3. The uploadify js code :
-[code]
+```php
+
 [removed]
 $(function(){
 &lt;?php 
@@ -355,10 +360,12 @@ $("#upload_image").uploadify({
     });
 });
 &lt;/ script&gt;
-[/code]
+
+```
 So this code, will first send the file to be processed to the process_upload
  controller,the process_upload controller will load the Uploadify library and will do the checks, if everything will be okay, will post the filearray variable to process_method method from process_upload controller :
-[code]
+```php
+
 &lt;?php if(! defined('BASEPATH')) exit('No direct script access allowed') ;
 
 
@@ -401,10 +408,12 @@ class Process_upload extends MY_Controller{
      }
 
 }
-[/code] 
+
+``` 
 
 STEP 4. During this example, we used a token algorithm, for avoiding CSRF attacks, so this is the logic for it , i placed it in MY_Controller because i use it often, you can create a library if you want .
-[code]
+```php
+
     public function set_token()
     {
         $token      = sha1(uniqid(rand(), TRUE));
@@ -435,12 +444,14 @@ STEP 4. During this example, we used a token algorithm, for avoiding CSRF attack
         }
         return FALSE;
     }
-[/code]
+
+```
 Now, in your controller you will set the token with $this->set_token(); and you will verify it with $this->valid_token(TRUE);
 Once you set your token, it can be accessible in your views with $token['input'] which will generate the input field, and $token['value'] that will show your token value .
 
 Same token algorithm can be used into your forms as follows : 
-[code]
+```php
+
 function my_form_template()
 { 
   if(!empty($_POST))
@@ -452,7 +463,8 @@ function my_form_template()
   $this->data['token'] = $this->set_token();
   $this->load->view('my-view-with-secure-form',$this->data);
 }
-[/code]
+
+```
 
 
 Even if i am not to good at explaining things, i hope the above lines makes sense and will help you in the future .

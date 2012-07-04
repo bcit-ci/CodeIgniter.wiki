@@ -19,7 +19,8 @@ This is where NGSession steps in. It stores any userdata also in the database, i
 
 [h2]Required database structure[/h2]
 Example Mysql:
-[code]
+```php
+
 CREATE TABLE `ci_sessions` (
   `session_id` varchar(40) NOT NULL default '0',
   `ip_address` varchar(16) NOT NULL default '0',
@@ -28,7 +29,8 @@ CREATE TABLE `ci_sessions` (
   `session_data` text,
   PRIMARY KEY  (`session_id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
-[/code]
+
+```
 Note: 
 - The table is similar to the orginal CI session table definition, execpt that it adds a field session_data to keep userdata and flash variables.
 - When using DBSession, the table is pretty much the same. So NGSession will not require any additional database config.
@@ -38,7 +40,8 @@ Note:
 <h2>Example configuration (config.php)</h2>
 In fact these are the orginal CI (version 1.6) configuration options.
 "$config['sess_use_database']" defines wether to use cookie or database mode.
-[code]
+```php
+
 $config['sess_cookie_name']            = 'ci_session';
 $config['sess_expiration']            = 7200;
 $config['sess_encrypt_cookie']        = FALSE;
@@ -47,7 +50,8 @@ $config['sess_match_ip']            = TRUE;
 $config['sess_match_useragent']        = TRUE;
 $config['sess_use_database']        = TRUE;
 $config['sess_time_to_update']        = 300;
-[/code]
+
+```
 
 <h2>Usage</h2>
 - Simply replace CI's session.php with this one.
@@ -59,7 +63,8 @@ $config['sess_time_to_update']        = 300;
 - Set $config['sess_use_database'] = TRUE: All data should be stored in the database. The cookie should only contain the session_id.
 
 Example controller:
-[code]
+```php
+
 class Main extends Controller {
 
 
@@ -70,17 +75,21 @@ class Main extends Controller {
         // this starts a session if none exists
         $this->load->library('session');
     }
-[/code]
+
+```
 Now the session data can be set/get like:
-[code]
+```php
+
     // setter
     $this->session->set_userdata('user_id', $user_id);
     // getter
     if (!$this->session->userdata('user_id')) {}
-[/code]
+
+```
 
 <h2>Methods</h2>
-[code]
+```php
+
 set_userdata($newdata = array(), $newval = '')
 unset_userdata($newdata = array())
 all_userdata()
@@ -88,7 +97,8 @@ all_userdata()
 set_flashdata($newdata = array(), $newval = '')
 keep_flashdata($key)
 flashdata($key)
-[/code]
+
+```
 See the codeignitor documentation for more details.
 
 
@@ -97,7 +107,8 @@ Assumption:
 $this->table_user: tablename of table that holds the user / user_id's
 $this->field_user_id: name of the field that holds the user_id
 Note: Uses CI 1.6 activerecord syntax and PHP5 syntax 
-[code]
+```php
+
 
     /**
      * Validate login using credentials (typically email/password or username/password)
@@ -157,7 +168,8 @@ Note: Uses CI 1.6 activerecord syntax and PHP5 syntax
     }
 }
 
-[/code]
+
+```
 
 <h2>Support</h2>
 Pls visit the [url=http://codeigniter.com/forums/viewthread/70541/]codeignitor forum [/url]

@@ -24,7 +24,8 @@ and so on...
 
 Here is the code that makes this happen:
 
-[code]
+```php
+
     function increase_string($str)
     {
         $len = strlen($str);
@@ -64,10 +65,13 @@ Here is the code that makes this happen:
         }
         return chr($ord);
     }
-[/code]
+
+```
 
 To use it you simply call it like this:
-[code]$this->increase_string("a");[/code]
+```php
+$this->increase_string("a");
+```
 
 It will return "b".  Likewise, if you send it "snfiz", it will return "snfiA".
 

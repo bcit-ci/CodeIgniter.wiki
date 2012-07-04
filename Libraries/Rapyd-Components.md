@@ -17,7 +17,8 @@ Rapyd has a widget oriented architecture (grids, forms, tables, etc..) and is fo
 
 [[Image:datafilter.gif]]
 
-[code]
+```php
+
 $filter = new datafilter_library();
 $filter->label = 'Article Filter';
 
@@ -29,14 +30,16 @@ $filter->field('input','title','Title')->attributes(array('style' => 'width:170p
 $filter->field('radiogroup','public','Public')->options(array("y"=>"Yes", "n"=>"No"));
 $filter->buttons('reset','search');
 $filter->build();
-[/code]
+
+```
 
 
 [h4]datagrid[/h4]
 
 [[Image:datagrid.gif]]
 
-[code]
+```php
+
 $grid = new datagrid_library();
 $grid->label = 'Article List';
 $grid->per_page = 10;
@@ -48,7 +51,8 @@ $grid->column('body','Body')->callback('escape');
 
 $grid->build();
 
-[/code]
+
+```
 
 
 
@@ -56,7 +60,8 @@ $grid->build();
 
 [[Image:dataedit.gif]]
 
-[code]
+```php
+
 
 $edit = new dataedit_library();
 $edit->label = 'Manage Article';
@@ -73,7 +78,8 @@ $edit->field('editor','body','Description')->rule('required');
 $edit->buttons('modify','save','undo','back');
 $edit->build();
 
-[/code]
+
+```
 
 
 Online download / Support site:

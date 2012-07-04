@@ -24,17 +24,20 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
 - written for PHP5 ([b]not[/b] PHP4 compatible)
 
 [h3]Usage[/h3]
-[code]$this->load->library('form');
+```php
+$this->load->library('form');
 $this->form->load('login'); // Relative to APPPATH/data/forms/, ".xml" appended
 if ($data = $this->form->post_data()) {
   print_r($data);
 }
 else {
   print $this->form->build();
-}[/code]
+}
+```
 
 [h3]Library Code[/h3]
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /***
  * Form library for CodeIgniter
@@ -486,10 +489,12 @@ class Form {
 }
 
 ?&gt;
-[/code]
+
+```
 
 [b]Sample Form:[/b]
-[code]&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+```php
+&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
 &lt;form action="user/login" name="user_login"&gt;
   <fieldset name="User Login">
     <username rules="trim|required|min_length[4]|max_length[32]|xss_clean">
@@ -507,4 +512,5 @@ class Form {
       </submit>
     </fieldset>
   </fieldset>
-&lt;/form&gt;[/code]
+&lt;/form&gt;
+```

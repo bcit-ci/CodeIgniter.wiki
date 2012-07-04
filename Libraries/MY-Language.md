@@ -1,7 +1,8 @@
 [[Category:Libraries::Extended]]
 If you want to add your own methods, go ahead
 
-[code]
+```php
+
 class MY_Language extends CI_Language
 {
     // sqllang variables
@@ -265,4 +266,5 @@ class MY_Language extends CI_Language
     }
     
 }
-[/code]
+
+```

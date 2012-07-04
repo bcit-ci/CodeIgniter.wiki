@@ -22,7 +22,8 @@ All of the sample code assumes you ARE NOT using a .htaccess file, and also assu
 [b]Step 2:[/b] Make sure CI works as expected before moving forward
 [b]Step 3:[/b] Put the unzipped amfphp package into your libraries folder
 [b]Step 4:[/b] Create your amf_gateway.php in 'controllers'
-[code]
+```php
+
 &lt;?php
 /*
 * This file replaces the need for gateway.php
@@ -47,11 +48,13 @@ class Amf_gateway extends Controller
   }
   
 }
-[/code]
+
+```
 [b]Step 5:[/b] Create a standard CI model or use an existing one
 [b]Step 6:[/b] Drop in the amfci_db.php file provided into 'libraries/amfphp/services/amfci_db.php'
 [b]Step 7:[/b] Create AMFPHP Service in 'libraries/amfphp/services' folder using the template provided
-[code]
+```php
+
 &lt;?php
 /*
 * This file is a service for AMFPHP - called from flash
@@ -77,11 +80,13 @@ class your_model_service extends your_model
     return $something;
   }
 }
-[/code]
+
+```
 
 [b]Step 8:[/b] Add the amfci.php library to your library folder
 [quote]The amfci library is used by amf_gateway controller that replaces the default gateway.php file, by creating an instance of the gateway as $this->gateway, and settign the needed options[/quote]
-[code]
+```php
+
 &lt;?php
 /*
 * This file is the new amfphp library for CI
@@ -121,10 +126,12 @@ class Amfci
       $this->gateway->service();
   } 
 }
-[/code]
+
+```
 
 [b]Step 9:[/b] Connect and call from flash
-[code]
+```php
+
 package com.page12.hello_world {
     import flash.display.MovieClip;
     import fl.events.*;
@@ -161,7 +168,8 @@ package com.page12.hello_world {
         }
     }
 }
-[/code]
+
+```
 
 [b]Step 10:[/b] Send us beer money
 

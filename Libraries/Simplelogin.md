@@ -42,13 +42,15 @@ login, logout, create, delete
 I debated about putting create and delete in the library. Simplelogin is basically designed to allow users to get up and running quickly with a login system &#40;it is simply designed to help you manage user logins, not write your login forms, not editing users, not remembering your users, etc. - those extras should be handled with Models, Views, and Controllers you setup yourself&#41;. Although I think that create and delete should fall in the "do it yourself" category, I figured it would probably be best for new users to see the basic concept (besides, advanced users can just ignore those methods if they want).
 
 To check if a user is logged in, you just do something like this:
-[code]
+```php
+
 if($this->session->userdata('logged_in')) {
 //User is logged in
 } else {
 //User is not logged in
 }
-[/code]
+
+```
 
 
 ************************
@@ -73,7 +75,8 @@ Please keep in mind that you are using this library at your own risk. Please dir
 
 
 [i]Here's the code if you want to see it without downloading:[/i]
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Simplelogin Class
@@ -278,6 +281,7 @@ class Simplelogin
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [[Category:Libraries::Authentication]]

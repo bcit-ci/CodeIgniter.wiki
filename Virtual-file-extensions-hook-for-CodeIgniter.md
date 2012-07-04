@@ -2,15 +2,18 @@
  
 Original: \system\libraries\Router.php
  
-[code]$this->uri->_fetch_uri_string();
+```php
+$this->uri->_fetch_uri_string();
  
 // Is there a URI string? If not, the default controller specified in the "routes" file will be shown.
-if ($this->uri->uri_string == '')[/code]
+if ($this->uri->uri_string == '')
+```
  
  
 Newone:  \system\libraries\Router.php
  
-[code]$this->uri->_fetch_uri_string();
+```php
+$this->uri->_fetch_uri_string();
  
 //Start the looking for formats 
 $FORMATS=array('json','js','xml','pdf');
@@ -24,12 +27,15 @@ foreach($FORMATS as $format)
             $this->uri->uri_string = str_ireplace(".$format",'',$this->uri->uri_string);
 break;
         }
-//Finish looking for formats[/code]
+//Finish looking for formats
+```
  
  
 // Is there a URI string? If not, the default controller specified in the "routes" file will be shown.
-[code]if ($this->uri->uri_string == '')
-{[/code]
+```php
+if ($this->uri->uri_string == '')
+{
+```
 This is useful for asking our application for an specific filenames with their extension, but ended is php  whos create the content dynamically. This new Routing hook allow us to ask to a query to be json (for example)  like it would be a .json file like:
  
 http://localhost/ajaxapp/module/file.json
@@ -48,7 +54,8 @@ And will put the $CI->router->format to the specific  format. The formats I care
  
 So we could decide to show the wanted output like for example return a json outoput or a table made in html, like this:
  
-[code]//Controller function example
+```php
+//Controller function example
 function get_data()
 {
 $data['title']="Polymorphic urls behavior";
@@ -63,7 +70,8 @@ $data['content']=$query->result();
 $this-load->view('generic_tables',$data);  //The html standard output (.php archives)
 };
  
-}[/code]
+}
+```
  
 This is a example of a functionality that’s could be request by ajax or by a normal request(html). Not all  functions could need  this issue, only use it when you have different ways to output this; for example some function will have the case 'xml': instruction for "based xml Ajax call" or for a regular  RSS and the arguments defines the rest.
 Thanks to anybody who reads this article, I hope it would be useful for you. I will thanks feedback to [email=eliecerhdz@gmail.com]me[/email].

@@ -22,7 +22,8 @@ For more information on QRCode images and what you can do with them, check out [
 Either create a new config file for the qrcode configs or add them to
 your existing config.php file.
 
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | QR Image Config
@@ -45,13 +46,15 @@ your existing config.php file.
 $config['qrcode_data_path']    = '/path/to/your/home/system/libraries/data/';
 $config['qrcode_image_path']    = '/path/to/your/home/system/libraries/image/';
 $config['qrcode_save_path']     = '/path/to/your/home/images/qrs/';
-[/code]
+
+```
 
 
 [b]SETTING UP THE CONTROLLER[/b]
 In the controller that you'll be using to generate the QRCode image, you'll need to create an array to pass the data to the helper function:
 
-[code]
+```php
+
 $data = 'this is a test';
 $filename = 'qrImage.jpg';
 $qrdata = array(
@@ -62,7 +65,8 @@ $qrdata = array(
     't' => 'J',
     'f' => $filename
 );
-[/code]
+
+```
 
 The variables represented above are:
 
@@ -81,7 +85,8 @@ In addition, there are structured append items m of n that are experimental:
 
 Once your array is set, simply pass it to the [em]qrencode()[/em] function:
 
-[code]
+```php
+
 $data = 'this is a test';
 $filename = 'qrImage.jpg';
 $qrdata = array(
@@ -93,19 +98,24 @@ $qrdata = array(
     'f' => $filename
 );
 qrencode($qrdata);
-[/code]
+
+```
 
 You can then reference the image as you normally would:
 
-[code]
+```php
+
 $path = $this->config->item('qrcode_save_path');
 $data['qrimage'] = $path . $filename;
 $this->load->view('yourpage',$data);
-[/code]
+
+```
 
 Which of course allows you to do this:
 
-[code]<img src="&lt;?=$qrimage?&gt;" alt="QRCode Image" />[/code]
+```php
+<img src="&lt;?=$qrimage?&gt;" alt="QRCode Image" />
+```
 
 
 [b]GET THE FILE[/b]

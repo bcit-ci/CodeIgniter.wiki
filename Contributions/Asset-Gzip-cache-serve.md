@@ -11,26 +11,33 @@ This helper can be used if you wish
 [[File:gz_asset_helper_example.zip]]
 
 The only area you need to change is the settings area at the beginning of the  class.
-[code]    var $debug = FALSE;[/code]
+```php
+    var $debug = FALSE;
+```
 
 set for true to output all the settings instead of the asset
 
 Hence the name [color=red]debug[/color]
-[code]    var $headers = array();
+```php
+    var $headers = array();
     var $target_file = array();
-    var $sysValues = array();[/code]
+    var $sysValues = array();
+```
 
 set some arrays for storing values
-[code]    var $set =  array(
+```php
+    var $set =  array(
         'VERSION' => '0.75',
         'path2assets' => APPPATH, 
         'asset_exp' => 25920000,
         'uri' => '',
-        );[/code]
+        );
+```
 
 path2assests: is the path to your assets folders
 asset_exp: is the expiry date of the cached asset (in milliseconds)
-[code]    var $asset_types = array(
+```php
+    var $asset_types = array(
         "htm"  => "text/html",
         "html" => "text/html",
         "js"   => "text/javascript",
@@ -41,17 +48,20 @@ asset_exp: is the expiry date of the cached asset (in milliseconds)
         "jpeg" => "image/jpeg",
         "png"  => "image/png",
         "txt"  => "text/plain"        
-        );[/code]
+        );
+```
 
 asset_types: asset content [url=http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html]types[/url]
-[code]    var $assets_folder = array(
+```php
+    var $assets_folder = array(
         'js'=>'assets/js/',
         'css'=>'assets/css/',
         'gif'=>'assets/images/',
         'jpg'=>'assets/images/',
         'jpeg'=>'assets/images/',
         'png'=>'assets/images/'
-         );[/code]
+         );
+```
 
 assets_folder: folders where assets can be found.
 [h3]Special Notice[/h3]
@@ -59,7 +69,8 @@ after document root e.g.
     IF:   home/www/directory/my_application/cache_folder
     THEN:          directory/my_application/cache_folder 
 
-[code]    var $cache_folder = array(
+```php
+    var $cache_folder = array(
         'js'=>'system/cache/',
         'css'=>'system/cache/',
         'gif'=>'system/cache/',
@@ -67,12 +78,14 @@ after document root e.g.
         'jpeg'=>'system/cache/',
         'png'=>'system/cache/',
         'swf'=>'system/cache/'    
-    );[/code]
+    );
+```
 
 cache_folder: the folders that the assets will be cached
 
 [h2]The rest of the class you don't need to change[/h2]
-[code]&lt;?php
+```php
+&lt;?php
 
 function krunch()
 {
@@ -260,6 +273,7 @@ function _debugger( $temp=array() )
 }  
 
 }//end Krunch
-[/code]
+
+```
 
 [[Category:Contributions::Helpers::Miscallenous]]

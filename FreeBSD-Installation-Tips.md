@@ -7,9 +7,11 @@ Full details can be found here: [url]http://www.freshports.org/www/codeigniter/[
 With the ports system, package installation is as easy as:
 
 
-[code]
+```php
+
 cd /usr/ports/www/codeigniter && make install clean
-[/code]
+
+```
 
 
 The port does have some configuration knobs so you can choose your back-end database, whether an Apache config file should be installed and whether CI is installed on a production or development machine.

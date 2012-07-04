@@ -9,7 +9,8 @@ This helper is meant to ease the creation of various well known microformats.  C
 hCard is a simple, open, distributed format for representing people, companies, organizations, and places, using a 1:1 representation of the properties and values of the vCard standard ([url=http://www.ietf.org/rfc/rfc2426.txt]RFC2426[/url]) in semantic XHTML. hCard is one of several open microformat standards suitable for embedding in (X)HTML, Atom, RSS, and arbitrary XML.
 [h4]Usage[/h4]
 The hCard help will accept data either in distinct variable references (for example hCard ("Firstname", "Middlename", "Lastname", "Organizationname"), or more commonly in an array (see below).
-[code]$hCard_data = array (
+```php
+$hCard_data = array (
     'given_name' => 'Firstname',
     'middle_name' => 'Middlename',
     'family_name' => 'Lastname',
@@ -28,9 +29,11 @@ The hCard help will accept data either in distinct variable references (for exam
     'title' => 'title', 
 );
 
-echo hCard($hCard_data);[/code]
+echo hCard($hCard_data);
+```
 The output of the above will be:
-[code]<div class="vcard">
+```php
+<div class="vcard">
     <a href="http://yoursite.com" class="fn n">
         <img src="/images/your_photo.png" alt="avatar" class="photo" />
         <span class="given-name">Firstname</span>
@@ -50,22 +53,26 @@ The output of the above will be:
     <div id="tel"></div>
     <a class="url" href="aim:goim?screenname=aimname">AIM</a>
     <a class="url" href="ymsgr:sendIM?yimname">YIM</a>
-</div>[/code]
+</div>
+```
 [h3]license()[/h3]
 Rel-License is a simple, open, format for indicating content licenses which is embedable in (X)HTML, Atom, RSS, and arbitrary XML.  Currently, the following licenses can be automatically generated: 
 
 Code Igniter License Agreement (of course), every Creative Commons 2.5 license, GNU General Public License (version 2), GNU Lesser General Public License (version 2.1), Mozilla Public License (Version 1.1), Apache License (version 2.0), and W3C SOFTWARE NOTICE AND LICENSE.
 [h4]Usage[/h4]
 license ('license type', 'optional text');
-[code]echo license('lgpl');
+```php
+echo license('lgpl');
 // will output
 <a rel="license" href="http://www.gnu.org/licenses/lgpl.html">GNU Lesser General Public License (version 2.1)</a>
 
 echo 'We release our code under a ' . license('ci', 'Code Igniter') . ' license.';
 // will output
-We release our code under a <a rel="license" href="http://www.codeigniter.com/user_guide/license.html">Code Igniter</a> license.[/code]
+We release our code under a <a rel="license" href="http://www.codeigniter.com/user_guide/license.html">Code Igniter</a> license.
+```
 Save the following as [b]system/helpers/microformats_helper.php[/b]
-[code]&lt;?php
+```php
+&lt;?php
 //  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
@@ -300,4 +307,5 @@ function array_search_recursive($needle, $haystack, $key_lookin="")
 return $path;
 }
 
-?&gt;[/code]
+?&gt;
+```

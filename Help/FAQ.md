@@ -64,13 +64,17 @@ Turn on [url="http://codeigniter.com/user_guide/general/profiling.html"]profilin
 
 [b]Answer 2[/b]
 You can do this before your query:
-[code]
+```php
+
 $this->db->_compile_select();
-[/code]
+
+```
  .. and then this, once you've run the query:
-[code]
+```php
+
 $this->db->last_query();
-[/code]
+
+```
 
 
 
@@ -78,18 +82,22 @@ $this->db->last_query();
 [i][color=grey](Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)[/color][/i]
 
 This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
-[code]
+```php
+
 $foo = $this->db->insert_id();
-[/code]
+
+```
 
 
 [h3]How do I do a COUNT('foo') using the Active Record functions?[/h3]
 You need to use the SQL [b]AS[/b] feature, where you assign a new name to a piece of data.
 For example:
-[code]
+```php
+
 $this->db->select("COUNT('foo') AS foo_count", FALSE);
 // Run your query, and then use the foo_count variable.
-[/code]
+
+```
 Refer to the CI User Manual's section on [url="/user_guide/database/active_record.html"]Active Record Class[/url] for more information.
 
 
@@ -183,7 +191,8 @@ The obvious problem is that a second parameter on the URL will be interpreted as
 
 [b]Long answer[/b] - using [b]_remap()[/b] you can work some magic.  This code is supplied courtesy of [url="/forums/viewthread/135187/#668213"]Colin Williams[/url]
 
-[code]
+```php
+
 function  _remap ( $method )  {
   $param_offset = 2;
 
@@ -201,7 +210,8 @@ function  _remap ( $method )  {
   // Call the determined method with all params
   call_user_func_array(array($this, $method), $params);
 }
-[/code]
+
+```
 
 
 [h3]How do I call one Controller's methods from a different Controller?[/h3]
@@ -223,11 +233,13 @@ It's likely that the method you want to call should simply be relocated - this m
 
 If you absolutely positively have to do this (and remember - you shouldn't) you can do the old [b]$CI = get_instance()[/b] trick.  Phil explains it in [url="/forums/viewthread/152108/"]this thread[/url] but loosely it is simply this:
 
-[code]
+```php
+
 $ci =& get_instance();
 $ci->load->model('Mymodel');
 $ci->mymodel->mymethod(); 
-[/code]
+
+```
 
 
 
@@ -264,16 +276,20 @@ The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your
 
 [h3]Is there a way to cycle $this->input->post() items?[/h3]
 There are no CodeIgniter functions to do this, but you can accomplish this easily with a construct such as this one.  The result of this function is a [b]$safe_post_array[/b] that contains all posted data that has passed your own [url="/user_guide/libraries/input.html"]Input Class[/url] rules.
-[code]
+```php
+
 foreach (array_keys($_POST) as $key)  {
    $safe_post_array[$key] = $this->input->post($key);
    }
-[/code]
+
+```
 
 You can also do something neat like this, if you want to pull all the data out of $_POST into your own array, cleaning it as it comes across:
-[code]
+```php
+
 $data['fields'] = xss_clean($_POST);
-[/code]
+
+```
 
 
 
@@ -297,13 +313,15 @@ This is a hugely common problem, and 99 times out of ten it's because you are co
 [b]First[/b] - look at the page source in your browser - this is the [b][i]most important and most useful thing[/i][/b] you can examine.  It'll give you very strong hints immediately as to what's going wrong.  You can cut-n-paste the img src component into another browser, and then start modifying it until you find a path that works.
 
 [b]Second[/b] - utilise the CI helpers, if you're not already.  For example, if you keep your images at [b][i]/assets/images[/i][/b] then you can pull [b][i]foo.jpg[/i][/b] in with this code (modify to taste) in your view:
-[code]
+```php
+
 &lt;?php
     $foovar = "foo.jpg";
     $img_array = array ("src"=> "/assets/images/". $foovar, "border"=>"0");
     echo anchor (img($img_array));
 ?&gt;
-[/code]
+
+```
 
 
 
@@ -327,12 +345,14 @@ Do a search on the Intergoogle for some tutorials - there are bucketloads of the
 For example, [url="http://choosedaily.com/1052/9-ways-to-integrate-ajax-with-codeigniter/"]this page shows 9 ways to integrate AJAX with CodeIgniter[/url] (assuming the link is still alive).
 
 A neat trick suggested by [b][url="/forums/viewthread/135024/#666385"]eoinmcg[/url][/b] is to put this function into your [b][url="/wiki/MY_Controller"]MY_Controller[/url][/b]:
-[code]
+```php
+
 function _is_ajax() 
     {
         return (isset($_SERVER['HTTP_X_REQUESTED_WITH']) && ($_SERVER['HTTP_X_REQUESTED_WITH'] == 'XMLHttpRequest'));
     }
-[/code]
+
+```
 
 You can then call [b]$this->_is_ajax()[/b] in your controllers if you want different courses of action based on the type of query for that particular method.
 
@@ -463,10 +483,12 @@ Alternatively, consult the [url="http://codeigniter.com/user_guide/libraries/uri
 
 
 Alternatively, you can query the CI Routing class directly, using these functions:
-[code]
+```php
+
 $this->router->class;
 $this->router->method;
-[/code]
+
+```
 
 
 

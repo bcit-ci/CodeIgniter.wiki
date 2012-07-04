@@ -21,7 +21,9 @@ More information can be found at [url]http://us.php.net/manual/en/sqlite.install
 
 [h3] Getting Started [/h3]
 Create a /sqlite/ subdirectory, as in: 
-[code] CodeIgniter/system/database/sqlite/ [/code] 
+```php
+ CodeIgniter/system/database/sqlite/ 
+``` 
 
 Open your [strong]system/application/config/database.php[/strong] file for editing.
 
@@ -48,10 +50,12 @@ And you also do not have to create the file first, but instead it will create it
 You <strong>MUST</strong> ensure that PHP has proper read/write permissions to that directory or else it will cause errors.  
 I recommend using 774 for Linux or g+w and change the group to the correct user.
 In Ubuntu, the group is <strong>www-data</strong> and you would use this:
-[code]
+```php
+
 chgrp www-data blog.sdb
 chmod g+w blog.sdb
-[/code]
+
+```
 
 You can find your user/group for PHP by using phpinfo() and look under the apache2handler section.
 

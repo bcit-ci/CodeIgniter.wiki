@@ -7,7 +7,8 @@ Helper: [url]http://pastebin.com/f72c7d780[/url]
 
 Here is a simple example
 
-[code]&lt;?php
+```php
+&lt;?php
 /**
 * Ajax Test Controller
 */
@@ -30,4 +31,5 @@ class Test extends Controller
 
 
 /* End of test.php */
-/* Location: ./system/application/controllers/test.php */[/code]
+/* Location: ./system/application/controllers/test.php */
+```

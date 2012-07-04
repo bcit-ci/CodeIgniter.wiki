@@ -6,7 +6,8 @@ Works identically the same as the existing core class with no extra params requi
 
 Everything you'll need or need to know is in the code comments. Enjoy... feel free to expand on it and repost it, or whatever.
 
-[code]
+```php
+
 &lt;?php
 /*
 |-------------------------------------------------------------------------------------------------
@@ -198,4 +199,5 @@ class MY_Language extends CI_Language {
         return $return;
     }
 }
-[/code]
+
+```

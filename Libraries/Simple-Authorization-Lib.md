@@ -28,7 +28,8 @@ Now you can:
   $this->authorization->get_userdata_item('first_name')
 
 [b]Library class file - Authorization.php:[/b]
-[code]
+```php
+
 &lt;?php
 
 class Authorization
@@ -333,10 +334,12 @@ function set_userdata_item($key, $value, $remember = false)
 }
 
 ?&gt;
-[/code]
+
+```
 
 [b]Library config file - authorization.php:[/b]
-[code]
+```php
+
 &lt;?php
 
 $obj =& get_instance();
@@ -415,10 +418,12 @@ $config['admin_area']['login_page'] = 'admin/login';
 $config['admin_area']['control_string'] = 'control_string_admin';
 
 ?&gt;
-[/code]
+
+```
 
 [b]Init Library file - init_authorization.php:[/b]
-[code]
+```php
+
 &lt;?php
 
 $obj =& get_instance();
@@ -437,7 +442,8 @@ $obj->authorization = new Authorization($params);
 $obj->ci_is_loaded[] = 'authorization';
 
 ?&gt;
-[/code]
+
+```
 
 [[Category:Libraries::Authentication]]
 [[Category:Libraries::Authorization]]

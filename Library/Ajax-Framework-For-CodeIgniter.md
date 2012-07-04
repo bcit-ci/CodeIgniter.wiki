@@ -40,7 +40,8 @@ Full support for friendly URLS.
 Friendly URLS are supported, but not required to use Cjax. 
 You may access your controllers in any of the following ways; these examples make use of controller file application/response/test.php.
 
-[code]
+```php
+
 //ajax.php?controller=$controller&function;=$function
 ajax.php?controller=test&function=test
 //ajax.php?$controller/$function
@@ -52,7 +53,8 @@ ajax.php/$controller/$function
 
 #This one requires mod_rewrite
 ajax/test/test
-[/code]
+
+```
 
 The last url above, will require you to enable mod_rewrite in your server and rename the accompanied file htaccess.txt  [[File:htaccess.txt]] to .htacccess
 
@@ -62,7 +64,8 @@ Creating controllers works the same way as your regular controllers. You may als
 
 <h3>Example</h3>
 application/response/test.php
-[code]class test extends CI_Controller {
+```php
+class test extends CI_Controller {
 
     function test()
     {
@@ -70,7 +73,8 @@ application/response/test.php
     }
 
 }
-[/code]
+
+```
 You may use your ajax controller the same way you would use any other CI controller including the creation of any dependencies.
 
 
@@ -81,15 +85,18 @@ Cjax uses URL query string to pass parameters into the controller by using funct
 Example of passing parameters in followed order.
 
 URL: 
-[code]
+```php
+
 ajax.php?test/test/arg1/someID
 // this also applies to mod_rewrite urls such as: ajax/test/test/arg1/someID
-[/code]
+
+```
 The  above URL is passing two parameters arg2 and someID, test/test indicates the controller and the method.  To access these parameters use function arguments:
 
 <h3>Example</h3>
 application/response/test.php
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($arg1, $arg2)
     {
@@ -100,7 +107,8 @@ application/response/test.php
     //prints  arg1
     //        someID
 }
-[/code]
+
+```
 
 You can pass unlimited number of parameters, and access them through function parameters in the same order they are passed.  
 
@@ -110,7 +118,9 @@ You can pass unlimited number of parameters, and access them through function pa
 A less Organized way to pass parameters that may accept any order within the URL: 
 
 URL:
-[code]ajax.php?controller=test&function=test&a=Hello&b=World&c=Hello World[/code]
+```php
+ajax.php?controller=test&function=test&a=Hello&b=World&c=Hello World
+```
 
 The previous URL, makes use of common URL, and passes three parameters to the controller.
 
@@ -119,7 +129,8 @@ This methods accepts any alphabetic letter in respective order to pass parameter
 
 <h3>Example</h3>
 application/response/test.php
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($a, $b, $c)
     {
@@ -133,7 +144,8 @@ application/response/test.php
     //        World
     //        Hello World
 }
-[/code]
+
+```
 
 
 <h2>Advanced Usage</h2>
@@ -148,17 +160,21 @@ So far you have experienced the basic power of this framework through a php envi
 
 To initialize the JavaScript library included with Cjax,  have the <b>$ajax</b> Object do it for you, simply in the <b>HEAD</b> of the HTML page do:
 
-[code]
+```php
+
 &lt;head&gt;
 &lt;?php echo $ajax->init(); ?&gt;
 &lt;/head&gt;
-[/code]
+
+```
 $ajax->init() will print the script tag of cjax.js. As of version 5.0-beta, By default the minified version of cjax.js is invoked, but you can change that by passing false in the init function, eg:  $ajax->init(false), then the full version would be used.
 
 - OR - a work around for using init() function -
 
 Simply include file in the head of your HTML document:
-[code]cjax/core/js/cjax-[version].min.js[/code]
+```php
+cjax/core/js/cjax-[version].min.js
+```
 
 Replace [version] with the current  version of the framework you are using (for full none minified version remove the '.min' suffix).
 
@@ -183,22 +199,30 @@ This allows you to create all your ajax framework code in a php environment, rat
 Within your main controller, include file ajaxfw.php
 
 in your main controller:
-[code]$this->load->file&#40;FCPATH.'ajaxfw.php'&#41;;[/code]
+```php
+$this->load->file&#40;FCPATH.'ajaxfw.php'&#41;;
+```
 
 Then you can make full use of the ajax framework in a local scope within your controller. 
 
 You may instantiate ajax by using the following method:
 
-[code]$ajax = ajax();[/code]
+```php
+$ajax = ajax();
+```
 
 
 
 [b]Important:[/b] 
 As of Cjax version 4.1RC1 you may instantiate Cjax as Follows:
-[code]$ajax = ajax();[/code]
+```php
+$ajax = ajax();
+```
 
 If you are using a previous version, you will need to do it this way:
-[code]$ajax = CJAX::getInstance();[/code]
+```php
+$ajax = CJAX::getInstance();
+```
 
 
 
@@ -206,12 +230,15 @@ If you are using a previous version, you will need to do it this way:
 
 Now lets make some anchors fire an ajax request, and handle the hello request with the server.
 
-[code]$ajax->Exec&#40;'achor1',$ajax->call('ajax.php?test/test/Hello'&#41;);[/code]
+```php
+$ajax->Exec&#40;'achor1',$ajax->call('ajax.php?test/test/Hello'&#41;);
+```
 
 The above line will create an event listener ajax request attached to  click event to a DOM element with id 'anchor1'.
 
 Same result using Jquery:
-[code]
+```php
+
 $(document).ready(function(){
  $('#achor1').click(function(){
   $.get('ajax.php?test/test/Hello', function(response) {
@@ -219,7 +246,8 @@ $(document).ready(function(){
   })
  });
 }); 
-[/code]
+
+```
 
 
 In your view file.. lets add that anchor:
@@ -227,11 +255,13 @@ In your view file.. lets add that anchor:
 
 
 views/test.php
-[code]
+```php
+
 &lt;body&gt;
 <a id='anchor1' href='#'>Anchor 1</a>
 &lt;/body&gt;
-[/code]
+
+```
 
 When you click on the link, it will fire the ajax request directed to: ajax.php?test/test/Hello.
 
@@ -251,7 +281,8 @@ At this point we are within the  ajax server side scope, so we do not need to in
 
 
 
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($hello)
     {
@@ -259,20 +290,24 @@ At this point we are within the  ajax server side scope, so we do not need to in
         $ajax->success($hello);
     }
 }
-[/code]
+
+```
 
 The word [b]Hello[/b] is passed through the ajax call parameter, and we make use of the ajax messaging api to display a success message in the middle screen. 
 
 Each message function is pre-configured to stay on the screen for three seconds, but you may change that with a second parameter, lets try 10 seconds:
 
-[code]$ajax->success($hello, 10);[/code]
+```php
+$ajax->success($hello, 10);
+```
 
 
 You may  use any of these messaging API functions:
 
 
 Try them.. one at a time.
-[code]
+```php
+
 $ajax->success($hello);
 
 $ajax->error($hello);
@@ -280,12 +315,14 @@ $ajax->error($hello);
 $ajax->info($hello);
 
 $ajax->warning($hello);
-[/code]
+
+```
 
 You cannot use more than one message API at the same time because the next message will remove the previous, and you will not be able to see them, except the last one.
 
 Cjax has a handy function that allows you to by pass this behavior, the wait() function. You may call wait() each time one of them is fired as follow:
-[code]
+```php
+
 $ajax->success($hello);
 
 $ajax->wait(3);
@@ -299,7 +336,8 @@ $ajax->info($hello);
 $ajax->wait(3);
 
 $ajax->warning($hello);
-[/code]
+
+```
 
 You will be able to see each one of the message for three seconds. There is no real world use for this, but it is a demonstration of the usage of timeouts. You may use timeouts for most API functions within the framework.
 
@@ -311,10 +349,12 @@ First have your HTML form ready.
 
 In your view or controller, then you do this:
 
-[code]
+```php
+
 //(5.0-RC1+)
 $ajax->button_id = $ajax->form('ajax.php?form/submit'); 
-[/code]
+
+```
 
 "button_id", is the DOM HTML id of your submit button inside your HTML form. You may use an image or a link or a submit button to submit.
 
@@ -323,9 +363,11 @@ As per the example above, indicates you would need to create a controller file a
 You may access the values of the form in your Ajax controller through $_REQUEST, or $_POST or CI input sanitation function, you may also access your form values in the controllers parameters if you use a,b,c,d,e,f etc in your form fields ids. 
 
 Before 5.0-RC1, this is how you would accomplish this:
-[code]
+```php
+
 $ajax->Exec&#40;'button_id', $ajax->form('ajax.php?form/submit','form_id'&#41;); 
-[/code]
+
+```
 
 
 <h2>Recursive Ajax Requests</h2>
@@ -333,7 +375,8 @@ $ajax->Exec&#40;'button_id', $ajax->form('ajax.php?form/submit','form_id'&#41;);
 Using the same [b]Hello[/b] Application, we'll create recursive ajax requests, each 5 seconds.
 
 
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($hello)
     {
@@ -344,7 +387,8 @@ Using the same [b]Hello[/b] Application, we'll create recursive ajax requests, e
         $ajax->call("ajax.php?test/test/hello");
     }
 }
-[/code]
+
+```
 
 The above example will trigger ajax requests to the same method, recursively every 5 seconds. 
 
@@ -355,7 +399,8 @@ You can update any div, span containers or text/HTML elements on the page using 
 
 <h3>Example</h3>
 application/response/test.php
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test()
     {
@@ -365,12 +410,14 @@ application/response/test.php
     }
 
 }
-[/code]
+
+```
 
 In CJAX 5.0+ You can update elements this way:
 
 application/response/test.php
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test()
     {
@@ -380,7 +427,8 @@ application/response/test.php
     }
 
 }
-[/code]
+
+```
 
 You may also update any other inputs or elements using the method above.
 
@@ -394,7 +442,8 @@ You may also update any other inputs or elements using the method above.
 One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging.
 
 <h3>Basic use of OverlayCotent()</h3>
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($hello)
     {
@@ -402,7 +451,8 @@ One of the fancy features of Cjax is how  easy is to create overlays without muc
         $ajax->overlayContent($hello);
     }
 }
-[/code]
+
+```
 
 Above is the raw basic use of an overlay, you may pass any html or template in the first parameter, and it will show it in  the overlay.
 
@@ -411,7 +461,8 @@ Now lets show some configuration  and customization:
 You may control, how transparent the overlay is, color, and position within the screen, top and left positioning.
 
 <h3>Overlay using Options</h3>
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($hello)
     {
@@ -425,12 +476,14 @@ You may control, how transparent the overlay is, color, and position within the 
         $ajax->overlayContent($hello, $options);
     }
 }
-[/code]
+
+```
 
 You may  also format the dialog message within the overlay as follows (you maybe still pass the options if desired.):
 
 <h3>Overlay using formatting</h3>
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($hello)
     {
@@ -441,7 +494,8 @@ You may  also format the dialog message within the overlay as follows (you maybe
         $ajax->overlayContent($html);
     }
 }
-[/code]
+
+```
 
 <h3>Fetching a URL</h3>
 
@@ -450,7 +504,8 @@ The overLay() function fetches a URL and places the response html inside the ove
 The next example will fire an ajax request and get the html, and set it within the overlay.
 
 <h3>Overlay URL</h3>
-[code]class controller_test extends CI_Controller {
+```php
+class controller_test extends CI_Controller {
 
     function test($hello)
     {
@@ -466,7 +521,8 @@ The next example will fire an ajax request and get the html, and set it within t
         echo "some html fetched through ajax";
     }
 }
-[/code]
+
+```
 
 
 <h2>Configuring the framework with other ajax requests</h2>
@@ -479,11 +535,13 @@ This is the generic code needed to allow any ajax request to process the command
 
 after you have created the request, use the response text as such:
 
-[code]
+```php
+
 if(typeof CJAX != 'undefined') {
     CJAX.process_all(response); // your response text goes here
 }
-[/code]
+
+```
 
 <h3>Jquery</h3>
 The Ajax Framework is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
@@ -519,13 +577,17 @@ Plugins can be executed on page load, or within every ajax request.
 
         
          
-[code]         function YourPlugin() {}[/code]
+```php
+         function YourPlugin() {}
+```
 
 
 [b]Call your plugin[/b]
 
      
-[code]    $ajax->YourPlugin()[/code]
+```php
+    $ajax->YourPlugin()
+```
 
 
     3. Replace "YourPlugin" with the name of your plugin
@@ -534,11 +596,14 @@ Plugins can be executed on page load, or within every ajax request.
 
 
          
-[code]        $ajax->YourPlugin('pass strings', array('pass'=>'arrays'))[/code]
+```php
+        $ajax->YourPlugin('pass strings', array('pass'=>'arrays'))
+```
 
 
 [b]        Acess parameters in your JavaScript Plugin[/b]
-[code]                    //cjax/plugins/YourPlugin.js
+```php
+                    //cjax/plugins/YourPlugin.js
                     function YourPlugin(str, arr) {
                          
                          //YOUR CUSTOM CODE HERE
@@ -547,7 +612,8 @@ Plugins can be executed on page load, or within every ajax request.
                          for(item in arr&#41; {
                               alert(item+ ' '+arr[item]&#41;;
                           }
-                     }[/code]
+                     }
+```
           Arrays are converted to Json objects, that is how you would access them.
 
 Creating a plugin, couldn't be easier...

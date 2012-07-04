@@ -19,7 +19,8 @@ See the comments at the top of the file for more info.
 
 [h3]Example:[/h3]
 Controller:
-[code]class Test extends Controller {
+```php
+class Test extends Controller {
 
     function Test()
     {
@@ -35,7 +36,8 @@ Controller:
         
         $this->parser->parse('test', $data);
     }
-}[/code]
+}
+```
 
 Template(view):
 [quote]Today is {adate|date_format} and this link is no more... {alink|strip_tags|lower}.[/quote]

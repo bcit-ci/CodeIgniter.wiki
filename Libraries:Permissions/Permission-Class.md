@@ -20,7 +20,8 @@ The SQL is at the bottom of the page. You will need this.
 
 [h3]Library[/h3]
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 *    Permission Class
@@ -241,11 +242,13 @@ class Permission {
     }    
     
 }
-[/code]
+
+```
 
 [h3]Example Controller[/h3]
 
-[code]
+```php
+
 class Example extends Controller {
 
     // set defaults
@@ -294,11 +297,13 @@ class Example extends Controller {
 
 
 }
-[/code]
+
+```
 
 [h3]SQL[/h3]
 
-[code]
+```php
+
 
 
 # Dump of table permission_groups
@@ -334,4 +339,5 @@ CREATE TABLE `permissions` (
   PRIMARY KEY  (`permissionID`),
   UNIQUE KEY `key` (`key`)
 ) ENGINE=MyISAM AUTO_INCREMENT=68 DEFAULT CHARSET=latin1;
-[/code]
+
+```

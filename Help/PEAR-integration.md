@@ -21,33 +21,46 @@ PEAR is a community-driven project governed by its developers. PEAR's governing 
 [h4]PEAR and Codeigniter[/h4]
 [b]1. Preparation[/b]
 To use some of PEARs Libraries in Codeigniter you need to create a new folder.
-[code]system/application/pear[/code]
+```php
+system/application/pear
+```
 You must copy the PEAR.php to this directory. 
-[code]system/application/pear/PEAR.php[/code]
+```php
+system/application/pear/PEAR.php
+```
 
 Then you copy some more PEAR-Directories and Classes. Pay attention to dependencies!
 Example:
-[code]system/application/pear/HTTP/Request.php
+```php
+system/application/pear/HTTP/Request.php
 system/application/pear/Net/Socket.php
-system/application/pear/Net/URL.php[/code]
+system/application/pear/Net/URL.php
+```
 
 [b]2. Enable Hooks[/b]
 [b]Note: the purpose of the hook is to set the include path to include the path to PEAR. As an alternative to a hook, you could put the same ini_set() function in your config.php file or the main CI index.php file.[/b]
 
 You need to enable hooks inside the config.php:
-[code]$config['enable_hooks'] = TRUE;[/code]
+```php
+$config['enable_hooks'] = TRUE;
+```
 
 Open hooks.php and add a hook:
-[code]$hook['pre_controller'][] = array(
+```php
+$hook['pre_controller'][] = array(
   'class' => 'Pear_hook',
   'function' => 'index',
   'filename' => 'pear_hook.php',
   'filepath' => 'hooks'
-);[/code]
+);
+```
 
 Then create a new file called pear_hook.php:
-[code]system/application/hooks/pear_hook.php[/code]
-[code]&lt;?php
+```php
+system/application/hooks/pear_hook.php
+```
+```php
+&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Pear_hook{
@@ -61,14 +74,18 @@ class Pear_hook{
   }
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 [b]3. Use It![/b]
 create a library called PearLoader.
-[code]system/application/libraries/Pearloader.php[/code]
+```php
+system/application/libraries/Pearloader.php
+```
 
 Pearloader.php:
-[code]&lt;?php
+```php
+&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Pearloader{
@@ -84,7 +101,8 @@ class Pearloader{
 }
 
 ?&gt;
-[/code]
+
+```
 
 Thats it!
 
@@ -92,7 +110,8 @@ You can use the Pearloader in a codeigniter style. Load the Library and call
 $this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
 
 The example performes a HTTP_REQUEST to yahoo:
-[code]function example(){
+```php
+function example(){
  $url = 'http://www.yahoo.com';
  $this->load->library('pearloader');
  $http_request = $this->pearloader->load('HTTP','Request');
@@ -100,7 +119,8 @@ The example performes a HTTP_REQUEST to yahoo:
  $http_request->sendRequest();
  echo $http_request->getResponseBody();
 }
-[/code]
+
+```
 
 Thanks to [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com[/url]
 

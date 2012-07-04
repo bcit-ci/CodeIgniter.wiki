@@ -16,7 +16,8 @@ Each level can also include a css and js folder.  This is useful so you can over
 
 For the system to work you need to create at least a document.php, header.php, content.php, and footer.php in the root of your template folder.
 
-[code]
+```php
+
 /templates
   - document.php
   - content.php
@@ -30,14 +31,16 @@ For the system to work you need to create at least a document.php, header.php, c
   --- /viewProduct
   ----- document.php
   ----- viewProduct.php
-[/code]
+
+```
 
 
 You can pass variables, set custom areas, and override the templates at any point too.   so for some code:
 
 We chose to call it "view" so that we don't confuse anybody internally who is used to working with views.  Also, we still use CI views, but we use them as reusables for our modules.  Those views then get passed into variables to use in the template.
 
-[code]
+```php
+
 //Load the lib
 $this->load->library('view'&#41;;
 
@@ -58,7 +61,8 @@ $this->view->override("content", "customTemplate.php");
 
 //Render for AJAX
 $this->view->render(TRUE); // will render just the content file without the outer templates
-[/code]
+
+```
 
 Future:
 Pulling the JS/CSS minifying and even variable parsing/caching

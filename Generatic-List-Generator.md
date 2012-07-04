@@ -30,7 +30,8 @@ Takes multiple values that will alternate to replace the {ALTERNATE} tag.
 Takes an array that contains array with 2 values like this [i]array(method_name, object_name)[/i], if there's no such method in the object or the object isn't set it also checks the general namespace for a function by the method_name. When called it passes the level and the number to the called function. It replaces a tag by the function name uppercase: {METHOD_NAME}
 
 The following example:
-[code]$this->load->helper('generate_list');
+```php
+$this->load->helper('generate_list');
 $resource_test = array(array('something'=>array('a','b','c')),'test','and something else');
 
 $options = array(
@@ -39,10 +40,12 @@ $options = array(
     'alternate'=>array('color: blue;', 'color: red;')
 );
 
-echo generate_list($resource_test, $options, '<li style="{ALTERNATE}">{CONTENT}</li>');[/code]
+echo generate_list($resource_test, $options, '<li style="{ALTERNATE}">{CONTENT}</li>');
+```
 
 Will generate (without the spaces/linebreaks):
-[code]<ul>
+```php
+<ul>
   <li style="color: red;">something</li>
   <ul>
     <li style="color: red;">a</li>
@@ -51,13 +54,15 @@ Will generate (without the spaces/linebreaks):
   </ul>
   <li style="color: blue;">test</li>
   <li style="color: red;">and something else</li>
-</ul>[/code]
+</ul>
+```
 
 
 [b]The contents of"generate_list_helper.php" (updated december 10, 1:49 GMT)[/b]
 Bugfix (11/20): added a str_replace at the end that replaces any double added $option['link'], should be prevented but don't have the time to figure out a decent patch.
 Bugfix (12/10): moved the foreach loop for external functions within and outside classes, which now detects if the expected class is the current controller. Though it still wouldn't handle a class correctly for which the classname and the variablename within CI aren't the same. (for example: a library "Example" would be instantiated on $this->example)
-[code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 function generate_list($resource, $options, $template)
 {
@@ -222,4 +227,5 @@ function generate_list($resource, $options, $template)
 }
 
 /* End of file generate_list_helper.php */
-/* Location: ./system/application/helpers/generate_list_helper.php */[/code]
+/* Location: ./system/application/helpers/generate_list_helper.php */
+```

@@ -43,7 +43,8 @@ http://domain.com/nl/nieuws
 
 [b]4) Using multi-language text with parameters[/b]
 
-[code]
+```php
+
 
 // dutch
 $lang['news'] = "nieuws";
@@ -73,7 +74,8 @@ echo lang('news_items', '', array('123','456'));
 
 // OR use i18n() to replace lang(), they are the same, just added for name compatibility
 
-[/code]
+
+```
 
 
 [b]Used ideas from:[/b]
@@ -89,7 +91,8 @@ Others:
 
 [b]application/config/routes.php[/b]
 
-[code]
+```php
+
 
 $route['^(\w{2})/(.*)$'] = '$2';
 $route['^(\w{2})$'] = $route['default_controller'];
@@ -100,7 +103,8 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 
 // Urls end
 
-[/code]
+
+```
 
 The part "Urls" is only for the controllers (or modules).
 
@@ -109,7 +113,8 @@ The part "Urls" is only for the controllers (or modules).
 
 The language setting $config['language'] in config.php is not used, because it is also in this file and overrides the one in config.php
 
-[code]
+```php
+
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -154,12 +159,14 @@ $config['language_debug'] = TRUE;
 /* End of file language.php */
 /* Location: ./system/application/config/language.php */
 
-[/code]
+
+```
 
 
 [b]application/libraries/MY_Config.php[/b]
 
-[code]
+```php
+
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -209,12 +216,14 @@ class MY_Config extends CI_Config {
 /* End of file MY_Config.php */
 /* Location: ./system/application/libraries/MY_Config.php */
 
-[/code]
+
+```
 
 
 [b]application/libraries/MY_Language.php[/b]
 
-[code]
+```php
+
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -491,14 +500,16 @@ class MY_Language extends CI_Language {
 /* End of file MY_Language.php */
 /* Location: ./system/application/libraries/MY_Language.php */
 
-[/code]
+
+```
 
 
 [b]application/helper/MY_language_helper.php[/b]
 
 Added "param" and "language" to lang() and the new function i18n()
 
-[code]
+```php
+
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -551,11 +562,13 @@ function i18n($line, $id = '', $param = '', $language = '')
 /* End of file MY_language_helper.php */
 /* Location: ./system/application/helpers/MY_language_helper.php */
 
-[/code]
+
+```
 
 Examples:
 
-[code]
+```php
+
 
 // in the language files dutch and english
 
@@ -578,14 +591,16 @@ echo lang('time_met_you', '', '3rd', 'nl');
 // prints if english: Dit is de 3e keer dat ik jouw heb ontmoet
 // prints if dutch: This is the 3rd time I met you
 
-[/code]
+
+```
 
 
 [b]application/helpers/MY_url_helper.php[/b]
 
 Added "language" to current_url() and new function i18n_url()
 
-[code]
+```php
+
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -636,11 +651,13 @@ function current_url($language = '')
 /* End of file MY_url_helper.php */
 /* Location: ./system/application/helpers/MY_url_helper.php */
 
-[/code]
+
+```
 
 Examples:
 
-[code]
+```php
+
 
 // in the language files
 
@@ -675,4 +692,5 @@ echo anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link');
 
 // prints: <a href="test123/test123/test123">Link</a>
 
-[/code]
+
+```

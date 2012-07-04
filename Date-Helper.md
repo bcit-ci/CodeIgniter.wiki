@@ -2,18 +2,21 @@ I added my own little function to CI's "Date" helper file that assists with quic
 
 Simple usage: include the date helper file as you normally would, then pass a date to setDate() along with a format (currently 'short', 'long,' or 'notime'):
 
-[code]
+```php
+
 $this->include->helper('date');
 
 $date = "2009-06-15":
 $shortdate = setDate($date, 'short'); # returns '06 / 15 / 2009 - 9:32AM'
 $longdate = setDate($date, 'long'); # returns 'June 15, 2009 - 9:32AM'
 $notime = setDate($date, 'notime'); # returns '06 / 15 / 2009'
-[/code]
+
+```
 
 Here's the snippet: 
 
-[code]
+```php
+
 /**
  * More simplified date stuff
  * by Bob Sawyer / Pixels and Code
@@ -40,4 +43,5 @@ if ( ! function_exists('setDate'))
         return $newdate;
     }
 }
-[/code]
+
+```

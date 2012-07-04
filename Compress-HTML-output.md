@@ -1,6 +1,7 @@
 To remove useless whitespace from generated HTML, define a 'display_override' hook:
 
-[code]
+```php
+
 $CI =& get_instance();
 $buffer = $CI->output->get_output();
  
@@ -18,13 +19,15 @@ $buffer = preg_replace($search, $replace, $buffer);
  
 $CI->output->set_output($buffer);
 $CI->output->_display();
-[/code]
+
+```
 
 Compatible with CI caching mechanism (compressed HTML is cached).
 
 Same thing but with HTML Tidy (PHP 5 only):
 
-[code]
+```php
+
 $CI =& get_instance();
 $buffer = $CI->output->get_output();
  
@@ -40,7 +43,8 @@ tidy_clean_repair($buffer);
  
 $CI->output->set_output($buffer);
 $CI->output->_display();
-[/code]
+
+```
 
 Reference: [url]http://maestric.com/en/doc/php/codeigniter_compress_html[/url]
 

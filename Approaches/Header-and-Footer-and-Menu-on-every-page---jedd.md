@@ -31,7 +31,8 @@ Let's work backwards from the end result - I think this will make more sense.
 
 This is roughly what my [color=green][b]primary view file &#40;default.php&#41;[/b][/color] looks like.  Note that this is what [b]all[/b] my pages are rendered through.
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 &lt;?php
@@ -98,7 +99,8 @@ This is roughly what my [color=green][b]primary view file &#40;default.php&#41;[
 
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 
 Now let's look at what goes into one of those view snippets that I'm echo'ing there.  My top view contains three divs, generated separately, so not a good candidate example.  My menu is lengthy, but most people understand menus, and I happen to generate a slightly different menu if the logged in user is [b]admin-equiv[/b], so it's probably a quite instructive choice.
@@ -106,10 +108,12 @@ Now let's look at what goes into one of those view snippets that I'm echo'ing th
 
 
 In [color=green][b]MY_Controller[/b][/color] I have the following code:
-[code]
+```php
+
 $tmp_data['menu_data'] = $this->_generate_menu_data();
 $this->data['main_menu_view'] = $this->load->view ('common/create_table_main_menu', $tmp_data, TRUE);
-[/code]
+
+```
 
 Things to note here:
 
@@ -126,23 +130,27 @@ You'll also notice that in the [b]primary view[/b] file, shown earlier, there is
 You might be asking - [i]But how do I generate my actual interesting and different-on-each page data?![/i] -- and it's a good question, and shows that you've been paying some attention.
 
 The hint is in the code above - in my [b]primary view[/b] file, where I do this:
-[code]
+```php
+
 <div id="div_main_content">
      &lt;?php echo $main_content_view;  ?&gt;
 </div>
-[/code]
+
+```
 
 So, in each of my normal Controllers, my logic is heading towards the generation of a [b]$this->data['main_content_view'][/b] variable, which is then passed out to the primary view, and it gets displayed just like the other prepared data.
 
 Here's a [i]very basic[/i] example from one of my  [color=green][b]Controller's index methods[/b][/color] that I haven't worked out what I want to do in yet - it's a place-holder, in other words, but demonstrates the situation nicely enough:
 
-[code]
+```php
+
 $disptext  = "Location stuff happens in here somewhere.";
 $disptext .= "<br />";
 
 $this->data['main_content_view'] = $disptext;
 $this->load->view ('default', $this->data);
-[/code]
+
+```
 
 Of course, in some of my more complex methods I'm actually building up my [b]$disptext[/b] from a  calls to several different views (generating tables usually) but the principle remains the same, and isn't substantively different from the 'conventional' approach.
 
@@ -151,7 +159,8 @@ Of course, in some of my more complex methods I'm actually building up my [b]$di
 
 For the sake of completeness I'll show you now my private  [color=green][b]MY_Controller functions[/b][/color] to generate my menu data - though it's perhaps not hugely germane to this subject, it does show how you can generate subtly different information on each page load, depending on certain conditions.
 
-[code]
+```php
+
 private function  _generate_menu_data ()  {
     $menu_data_array = array (
                         "Lobby" => array (
@@ -188,4 +197,5 @@ private function  _generate_menu_data ()  {
     /// Otherwise, the boring ol' menu gets delivered.
     return ($menu_data_array);
     } 
-[/code]
+
+```

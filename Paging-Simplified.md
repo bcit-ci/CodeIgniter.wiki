@@ -19,7 +19,8 @@ Here's another example:
 http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
 
 [h2]Example Controller Code[/h2]
-[code]
+```php
+
 $this->load->plugin('paging');
 
 $query = $this->db->get('items');
@@ -37,7 +38,8 @@ $this->data['items'] = $this->db->limit(Page::$perpage, Page::$offset)->get('ite
 // show the view
 $this->load->view('items_view', $this->data);
 
-[/code]
+
+```
 
 [h2]Customizing the links[/h2]
 
@@ -47,7 +49,8 @@ Paging Simplified will automatically use the tag configuration in your paginatio
 
 Just copy/paste the following code and save it as [b]paging_pi.php[/b] in your [b]application/plugins[/b] folder. (I made this a plugin so I could us it as a static class rather than having it attached to [b]$this[/b].
 
-[code]
+```php
+
 &lt;?php
 
 /**
@@ -258,4 +261,5 @@ class Page {
 }
 
 
-[/code]
+
+```

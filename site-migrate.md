@@ -20,7 +20,8 @@ For each view file you want to stop auto-loading, just write a controller method
 This is a parent/child controller combination to help you migrate html/php sites. It supports nested views and (when enabled in CI config.php file) even GET queries.
 
 Base controller - the parent class
-[code]&lt;?php
+```php
+&lt;?php
 // DESCRIPTION: 
 // use _remap() method to call up view files
 // via uri if they exist in a subdir of views dir
@@ -98,11 +99,13 @@ class Site_migrate_base extends CI_Controller {
 }
 
 /* End of file site_migrate_base.php */
-/* Location: ./system/application/controllers/site_migrate_base.php */[/code]
+/* Location: ./system/application/controllers/site_migrate_base.php */
+```
 
 extended controller - the child class
 
-[code]&lt;?php
+```php
+&lt;?php
 
 require_once('Site_migrate_base.php');
 
@@ -121,11 +124,14 @@ class Site_migrate extends Site_migrate_base {
 }
 
 /* End of file site_migrate.php */
-/* Location: ./system/application/controllers/site_migrate.php */[/code]
+/* Location: ./system/application/controllers/site_migrate.php */
+```
 
 Routes: 
 This is not required, but if you want to remove the site_migrate string from the URI, you can use routes. You can use the following "catchall" route to send all URIs to the site_migrate controller. Other routing techniques are discussed in the forum thread attached to this wiki page.
 
 NOTE: if you use this "catchall" route, be careful because it routes EVERYTHING into the site_migrate controller! see [url=http://codeigniter.com/forums/viewthread/155803/]this thread where a chdir error was being thrown[/url] when the dev using site_migrate made a separate, new controller outside of site_migrate but forgot about the catchall.
 
-[code]$route['(:any)'] = 'site_migrate/$1';[/code]
+```php
+$route['(:any)'] = 'site_migrate/$1';
+```

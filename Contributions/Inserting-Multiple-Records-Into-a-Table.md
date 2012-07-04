@@ -17,24 +17,28 @@ This solution has successfully prepared a 10,000 row insertion (complete with es
 [h3]Example Usage[/h3]
 An example call would look like:
 
-[code]
+```php
+
 /* Prepare some fake data (10000 rows, 40,000 values total) */
 $rows = array_fill(0, 10000, array("That's", "All", "Folks!", 0));
 
 /* Execute the base class method that is now available, insert_rows() */
 $this->insert_rows('table_name', array('ColA', 'ColB', 'ColC', 'ColD'), $rows);
-[/code]
+
+```
 
 Which would produce and execute:
 
-[code]
+```php
+
 INSERT INTO table_name (`ColA`, `ColB`, `ColC`, `ColD`)
 VALUES
 ('That\'s', 'All', 'Folks!', 0),
 ('That\'s', 'All', 'Folks!', 0),
  ... 997 More Times ...
 ('That\'s', 'All', 'Folks!', 0)
-[/code]
+
+```
 
 [h3]Implementing[/h3]
 To add this functionality to your models, you will be extending the model class, which you can read more about here: [url=http://codeigniter.com/user_guide/general/core_classes.html]Extending The Core[/url]
@@ -45,7 +49,8 @@ Create a new class in application/libraries. Name it MY_Model.php . Insert the f
 
 [b]Note:[/b] There is an assumption that you have not changed the configuration value 'subclass_prefix'. If you have, use your custom subclass prefix instead of 'MY_'.
 
-[code]
+```php
+
 
 class MY_Model extends Model {
 
@@ -105,23 +110,28 @@ class MY_Model extends Model {
         $name = "`$name`";
     }
 }
-[/code]
+
+```
 
 In the model in which you would like use this new functionality, replace the typical extension of the Model class, which looks like:
 
-[code]
+```php
+
 class Messages extends Model
 {
 ...
-[/code]
+
+```
 
 with:
 
-[code]
+```php
+
 class Messages extends MY_Model
 {
 ...
-[/code]
+
+```
 
 Once you do this, you can use the insert_rows() method . Documentation of the function is provided in the PHPDoc block.
 

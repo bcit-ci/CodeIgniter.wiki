@@ -13,7 +13,8 @@ No file to download here, you'll have to change the files manually.
 In your system directory (or whatever, if somebody has a better idea...), create cidip directory.
 Copy index.php to cidip/cidip_index.php
 At the top of the new file, add those lines:
-[code]// WARNING: This is not an original CI file
+```php
+// WARNING: This is not an original CI file
 // those first lines are a hack to Code Igniter
 
 // backuping query string
@@ -22,21 +23,31 @@ $query_string = urlencode($_SERVER['QUERY_STRING']);
 $_GET = array();
 // let's use CI a bit to recover our $_GET array
 $_SERVER['PATH_INFO'] = '/cidip/recover_get_array/'.$query_string;
-[/code]
+
+```
 
 Change this line
-[code]$system_folder = "..";[/code]
+```php
+$system_folder = "..";
+```
 
-One could comment out [code]error_reporting(E_ALL);[/code] if it ever becomes annoying in the external app (DokuWiki).
+One could comment out ```php
+error_reporting(E_ALL);
+``` if it ever becomes annoying in the external app (DokuWiki).
 
-Change the last line to [code]require_once BASEPATH.'cidip/cidip_CodeIgniter'.EXT;[/code]
+Change the last line to ```php
+require_once BASEPATH.'cidip/cidip_CodeIgniter'.EXT;
+```
 
 Copy codeigniter/CodeIgniter.php to cidip/cidip_CodeIgniter.php
-In section Send the final rendered output to the browser (around line 238), comment out [code]$OUT->_display();[/code]
+In section Send the final rendered output to the browser (around line 238), comment out ```php
+$OUT->_display();
+```
 
 [h4]ci_dip controller[/h4]
 Add the CI_dip controller to your controllers directory. It will basically reconstruct $_GET or $_REQUEST arrays. The controller's file name should be "cidip.php"
-[code]&lt;?php
+```php
+&lt;?php
 class CIdip extends Controller {
 
     function CIdip()
@@ -57,7 +68,8 @@ class CIdip extends Controller {
         }
     }
 }
-?&gt;[/code]
+?&gt;
+```
 [h3]Usage[/h3]
 Simply 'require' cidip_index.php where you need CI in your external app.
 You may have to do that with an absolute path, to avoid bad surprises.
@@ -77,6 +89,8 @@ I personnaly disabled the login process of the external app (in the config file 
 [h4][u]THE[/u] little trick[/h4]
 Most of the external apps you will integrate uses the auth system very early,
 so you will often have CI functions available everywhere in the external code
-(useful in templates to integrate our header or footer views with [code]&lt;?php $obj =& get_instance();echo $obj->load->view('footer',null,true); ?&gt;[/code]
+(useful in templates to integrate our header or footer views with ```php
+&lt;?php $obj =& get_instance();echo $obj->load->view('footer',null,true); ?&gt;
+```
 
 NOTE: Short tags are not processed by CI here.

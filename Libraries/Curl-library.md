@@ -16,12 +16,15 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 
 [h3]Examples[/h3]
 
-[code]$this->load->library('curl');[/code]
+```php
+$this->load->library('curl');
+```
 
 [h4]Simple calls[/h4]
 These do it all in one line of code to make life easy. They return the body of the page, or FALSE on fail.
 
-[code]// Simple call to remote URL
+```php
+// Simple call to remote URL
 echo $this->curl->simple_get('http://example.com/');
 
 // Simple call to CI URI
@@ -32,14 +35,16 @@ $this->curl->simple_post('controller/method', array('foo'=>'bar'));
 
 $this->curl->simple_get('http://example.com', array(CURLOPT_PORT => 8080));
 $this->curl->simple_post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFERSIZE => 10));
-[/code]
+
+```
 
 
 [h4]Advanced calls[/h4]
 
 These methods allow you to build a more complex request.
 
-[code]// Start session (also wipes existing/previous sessions)
+```php
+// Start session (also wipes existing/previous sessions)
 $this->curl->create('http://example.com/');
 
 // Option & Options
@@ -80,6 +85,7 @@ $this->curl->error_string;
 // Information
 $this->curl->info; // array
 
-[/code]
+
+```
 
 [[Category:Contributions::Libraries::Networking]]

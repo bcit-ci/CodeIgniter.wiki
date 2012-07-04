@@ -4,13 +4,19 @@ Google AJAX Libraries library is a one line code for loading CDN hosted, compres
 
 [size=3][b]Usage[/b][/size]
 Load the library as normal:
-[code]$this->load->library('google_load');[/code]
+```php
+$this->load->library('google_load');
+```
 
 [size=3][b]Loading[/b][/size]
 To load one library: 
-[code]$this->google_load->load("jquery")[/code]
+```php
+$this->google_load->load("jquery")
+```
 To load multiple libraries:
-[code]$this->google_load->load("jquery,jqueryui,mootools,scriptaculous,yui")[/code]
+```php
+$this->google_load->load("jquery,jqueryui,mootools,scriptaculous,yui")
+```
 
 Google load also has a development environment where you can make the output code easier to read and a benchmark function. You can also turn compression of the libraries off.
 

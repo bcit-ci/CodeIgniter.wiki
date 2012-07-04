@@ -9,12 +9,15 @@ Also, There is a bug in the primary key adding using DBForge detailed here:  htt
 The fix for this issue is included in the quoted files.
 
 Usage:
-[code]
+```php
+
 $this->dbforge->add_key('key_name', FALSE, TRUE);
-[/code]
+
+```
 
 File: ./system/database/DB_forge.php
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /*
     - add_key method was altered to allow fulltext support via boolean
@@ -388,13 +391,15 @@ class CI_DB_forge {
 
 /* End of file DB_forge.php */
 /* Location: ./system/database/DB_forge.php */
-[/code]
+
+```
 
 
 
 
 File: ./system/database/drivers/mysql/mysql_forge.php
-[code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /*
     - Bug fixed with DBForge handling primary keys in the _create_table() method
     - Added Fulltext key as well as forcing MyISAM if fulltext keys are used
@@ -678,4 +683,5 @@ class CI_DB_mysql_forge extends CI_DB_forge {
 
 /* End of file mysql_forge.php */
 /* Location: ./system/database/drivers/mysql/mysql_forge.php */
-[/code]
+
+```

@@ -8,7 +8,8 @@ The original HTML Purifier package [url=http://htmlpurifier.org/]http://htmlpuri
 
 htmlpurifier_helper.php
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 function purify($dirty_html)
@@ -40,10 +41,12 @@ function purify($dirty_html)
 
 }
 ?&gt;
-[/code]
+
+```
 From the controller:
 
-[code]
+```php
+
 &lt;?php
     public function cleanmyhtml()
     {
@@ -54,4 +57,5 @@ From the controller:
     }
 
 ?&gt;
-[/code]
+
+```

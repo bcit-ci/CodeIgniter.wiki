@@ -26,14 +26,17 @@ Another solution would be to use a dedicated page/controller that just outputs t
 
 To install HierarchicalMVC, just add the HierarchicalMVC.php file provided below in [b]application/libraries[/b]
 To use the library, just load and call the controller with it's parametters as you would normally do in the browser url:
-[code]
+```php
+
 $this->load->library('HierarchicalMVC');
 $this->hierarchicalmvc->get_page('welcome');
-[/code]
+
+```
 This line of code loads the contents of the default "welcome" controller that comes with CI at the position wher the line was called.
 
 [b]application/libraries/HierarchicalMVC.php[/b]
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
  /**
   * HierarchicalMVC Class
@@ -164,13 +167,15 @@ class HierarchicalMVC extends CI_Loader
 
 /* End of file HierarchicalMVC.php */
 /* Location: ./system/application/library/HierarchicalMVC.php */
-[/code]
+
+```
 
 [h3]HierarchicalMVC Speed[/h3]
 
 So how fast is it and what are the performance drawbacks?
 To get an idea on the speed improvements that this library could bring over the [[Fragment_Caching]] approach I downloaded CI 1.7.3 and while in the default controller I made some benchmarks using ab command in Ubuntu Linux (ApacheBench) on my laptop:
-[code]
+```php
+
 /* Requests per second using different approaches */
 'A) Welcome page cached:'                               345.25
 'B) Welcome page no-cache:'                             191.09
@@ -191,7 +196,8 @@ All tests were made using 2 controllers (the default welcome controller and copy
 By this we show the actual time taken by the CI internals and library processing and not
 some dumb database fetch.
  */
-[/code]
+
+```
 
 So what are the conclusions of this small test?
 * Try to not use [[Fragment_Caching]] or HierarchicalMVC that much if the included modules/view partials do not use cache as it will slow the overall page rendering time (seen in test G and H).

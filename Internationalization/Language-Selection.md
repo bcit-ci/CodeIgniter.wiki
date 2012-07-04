@@ -36,10 +36,12 @@ All files necessary for the Language Selection are here:
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
 
   2. Modify your 'application/config/autoload.php' file:
-[code]...
+```php
+...
 $autoload['libraries'] = array('session','lang_detect');
 ...
-$autoload['config'] = array('lang_detect');[/code]
+$autoload['config'] = array('lang_detect');
+```
 
   3. Modify your [b]'application/config/lang_detect.php'[/b] file:
 Assign the standard ISO language code and optionally the ISO country code (that the browser sends) to the name of the respective language directory in the array [b]$config['lang_avail'][/b].
@@ -50,12 +52,15 @@ And set one of the language-country codes as default value to [b]$config['lang_d
   5. Modify all [b]'application/language/<language>/lang_lang.php[/b] files of the supported languages so that the tool tips of the flag image buttons show up correctly.
 
   6. Insert the language selection view element into your view file:
-[code]...
+```php
+...
 &lt;?=$this->load->view('elements/language');?&gt;
-...[/code]
+...
+```
 
   7. Ensure that your web page is rendered in [b]UTF-8[/b] character encoding:
-[code]&lt;?php
+```php
+&lt;?php
 // get selected language
 $_lang = $this->config->item('lang_selected');
 // send raw HTTP headers to set the content type for MS IE
@@ -65,7 +70,8 @@ $this->output->set_header('Content-Type: text/html; charset=UTF-8');
 &lt;head&gt;
   &lt;meta http-equiv='Content-Type' content='text/html; charset=UTF-8'/&gt;
   &lt;meta http-equiv='content-language' content='&lt;?=$_lang;?&gt;'/&gt;
-...[/code]
+...
+```
 
   8. And last but not least - write the texts in your language files in [b]UTF-8[/b] character encoding.
 

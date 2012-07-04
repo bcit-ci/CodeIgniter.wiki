@@ -14,7 +14,8 @@ Here are the functions required:
 
 The _manageFields function is an internal function called using xajax:
 
-[code]
+```php
+
 /**
  * @author        Bob Beauchamp
  * @link        http://www.codeigniter.com/wiki/Generate_a_form_from_a_DB_table/
@@ -43,11 +44,13 @@ function _manageFields($table){
   $objResponse->addAssign($table."manageFields","innerHTML", ul($displayFields));
   return $objResponse->getXML();
 }
-[/code]
+
+```
 
 The _addTabletoManagementTable function in an internal function called using xajax:
 
-[code]
+```php
+
 /**
  * @author        Bob Beauchamp
  * @link        http://www.codeigniter.com/wiki/Generate_a_form_from_a_DB_table/
@@ -73,11 +76,13 @@ function _addTableToManagementTable($table){
   $objResponse->addAssign($table."manageToggle","innerHTML", $display);
   return $objResponse->getXML();
 }
-[/code]
+
+```
 
 Simple xajax toggle for table management
 
-[code]
+```php
+
 /**
  * @author        Bob Beauchamp
  * @link        http://www.codeigniter.com/wiki/Generate_a_form_from_a_DB_table/
@@ -125,11 +130,13 @@ function _toggleManagement($table,$field = FALSE){
   }
   return $objResponse->getXML();
 }
-[/code]
+
+```
 
 This is the function you want to reference from your browser in order to start the magic rolling.
 
-[code]
+```php
+
 /**
  * @author        Bob Beauchamp
  * @link        http://www.codeigniter.com/wiki/Generate_a_form_from_a_DB_table/
@@ -174,11 +181,13 @@ function managetables(){
   $data['content'] = ul($displayTables);
   $this->load->view('managetables',$data);
 }
-[/code]
+
+```
 
 I have made this an internal function so I can just call it from other functions and have it return the basic form elements.  Can work as a url-addressable function with some minor tweaks.  This function depends on the table being passed into to already being in the management tables (see SQL code below).  I have debated making it automatically suck the table and fields into the management tables but have not yet taken that step since I like to be a bit more hands-on with this kind of thing.
 
-[code]
+```php
+
 /**
  * @author        Bob Beauchamp
  * @link        http://www.codeigniter.com/wiki/Generate_a_form_from_a_DB_table/
@@ -356,11 +365,13 @@ function _formBuilder($table,$values=array(),$valuesAsHidden=FALSE){
   }
   return $retval;
 }
-[/code]
+
+```
 
 Here is the SQL (exported from mySQL) to create the management tables:
 
-[code]
+```php
+
 -- 
 -- Table structure for table `Management_fields`
 -- 
@@ -383,11 +394,13 @@ CREATE TABLE `Management_tables` (
   `AllowManagement` tinyint(1) NOT NULL default '1',
   PRIMARY KEY  (`TableName`)
 ) TYPE=MyISAM;
-[/code]
+
+```
 
 My simple view for the "managetables" function:
 
-[code]
+```php
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
 &lt;head&gt;
@@ -397,4 +410,5 @@ My simple view for the "managetables" function:
 &lt;?=$content;?&gt;
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```

@@ -2,21 +2,26 @@ I prefer to have more flexibility in the error levels I choose to log than ERROR
 
 What my library does is this: Look for a new config item containing an array of Log levels, which could contain, some, all, or none, of the default log levels, as well as allow you to create your own log levels. For instance: 
 
-[code]
+```php
+
 $config['show_in_log']= array('ERROR','CUSTOM_LOG_MSG','MY_MESSAGE');
-[/code]
+
+```
 Would display any messages created by using log_message('ERROR', 'msg'); log_message('CUSTOM_LOG_MSG','msg'); log_message('MY_MESSAGE','msg); 
 
 Also, if you add this library and set the array to empty 
-[code]
+```php
+
 $config['show_in_log']=array();
-[/code]
+
+```
 All messages of all levels will be logged. Deleting that config item completely will default to the standard log_threshold config item. 
 
 *****************************
 To use this yourself, add this library to your library folder (this assumes 'MY_' is your controller override prefix) and add the config item  found way down at the bottom to your primary config file. 
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -149,9 +154,11 @@ class MY_Log extends CI_Log {
     }
 
 }
-[/code] 
+
+``` 
 And add this to your config: 
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | CUSTOM Error Logging
@@ -163,4 +170,5 @@ And add this to your config:
 | 'ERROR','DEBUG','INFO' are the system defaults. 
 */
 $config['show_in_log']= array('DEBUG','ERROR','INFO');
-[/code]
+
+```

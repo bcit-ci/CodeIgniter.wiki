@@ -2,7 +2,8 @@ OpenID sure seems promising, right? But it's a mountain of work to implement, un
 
 This great service is free for up to 6 providers. I've made a CI library for it. When using the library, OpenID authentication becomes as easy as this (in a start controller):
 
-[code]
+```php
+
 function login()
 {
     $this->load->library('openidrpx');
@@ -25,7 +26,8 @@ function openidverify()
         }
     }
 }
-[/code]
+
+```
 
 [[File:openidrpx-0.92a.zip]]
 

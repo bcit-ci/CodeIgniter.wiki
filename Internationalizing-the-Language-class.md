@@ -16,24 +16,33 @@ As a result of loading these files, the ./ru/warnings_lang.php will not be loade
 Usage:
 
 - To load a file, use the following syntax:
-    [code]$this->lang->load('info','ru');[/code]
+    ```php
+$this->lang->load('info','ru');
+```
 
 - To get a line from the loaded file:
-[code]$this->lang->line('loading','ru');[/code]
+```php
+$this->lang->line('loading','ru');
+```
 
   You can also do the following:
 
-[code]$this->lang->line('loading','en-US');
-$this->lang->line('loading','ru');[/code]
+```php
+$this->lang->line('loading','en-US');
+$this->lang->line('loading','ru');
+```
 
  If you set your default language to "en-US" in the config.php file, then you can rewrite the above as:
-[code]$this->lang->line('loading');
-$this->lang->line('loading','ru');[/code]
+```php
+$this->lang->line('loading');
+$this->lang->line('loading','ru');
+```
 
 --------------------------------------------------------------------
 The modified Language.php file from CodeIgniter 1.5.4 distribution:
 --------------------------------------------------------------------
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -188,7 +197,8 @@ class CI_Language {
 }
 // END Language Class
 ?&gt;
-[/code]
+
+```
 --------------------------------------------------------------------------------------
 
 If you want to use "en-US" or "ru" or "en-GB", make sure that the folders inside the "language" folder are named respectively.

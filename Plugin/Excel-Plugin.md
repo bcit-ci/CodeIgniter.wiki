@@ -2,23 +2,28 @@
 
 The following plugin will generate a tab-delimited file, and feed it to the client as an Excel file.
 
-[code]
+```php
+
 $this->load->plugin('to_excel');
 $this->db->use_table('tablename');
 $this->db->select('field1', 'field2');
 // run joins, order by, where, or anything else here
 $query = $this->db->get();
 to_excel($query, ['filename']); // filename is optional, without it, the plugin will default to 'exceloutput' 
-[/code]
+
+```
 So you could run:
-[code]
+```php
+
 to_excel($query, 'myfile'); // outputs myfile.xls
 to_excel($query); // outputs exceloutput.xls
 // you could also use a model here
 to_excel($this->model_name->functioncall());
-[/code]
+
+```
 /system/plugins/to_excel_pi.php
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -62,6 +67,7 @@ function to_excel($query, $filename='exceloutput')
           echo "$headers\n$data";  
      }
 }
-?&gt;[/code]
+?&gt;
+```
 
 [[Category:Contributions::Plugins::Files]]

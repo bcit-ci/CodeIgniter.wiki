@@ -6,14 +6,17 @@
 [b]Q: How can I load a module from within a view?[/b]
 [b]A:[/b] Put the following line in your view file
 
-[code]
+```php
+
 &lt;?php echo modules::run('module/controller/method') ?&gt;
-[/code]
+
+```
 
 You may return a value as the output of a module controller or you can output a view or simply use echo, because the output is buffered and returned it can be used as needed. 
 
 Example:
-[code]
+```php
+
 &lt;?php
 class Blog extends Controller {
 
@@ -31,17 +34,20 @@ class Blog extends Controller {
         echo $some_data;    //echo CAN be used if needed.
     }
 }
-[/code]
+
+```
 
 [b]Q: How can I load a model in a controller of a module?[/b]
 [b]A:[/b] Take the following code as an example:
 
-[code]
+```php
+
 // Loading a model
 $this->load->model('mymodelname');
 // Using a model
 $this->mymodelname->function();
-[/code]
+
+```
 
 mymodelname = The name of the model you want to load.
 function = The function of the model you want to use.

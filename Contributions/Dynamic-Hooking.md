@@ -17,17 +17,20 @@ If you extended Config, URI, Router, or Output you can hook lists 1, 2, and 3.
 
 
 [b]Example[/b]
-[code]
+```php
+
 $hook['classref'] = &$this;
 $hook['method'] = 'sess_write';
 $hook['params'] = '';
 if($GLOBALS['EXT']->add_hook('post_controller', $hook) == false)
     log_message('error', "Presence class could not set a dynamic hook");
-[/code]
+
+```
 
 [b]Files[/b]
 MY_Hooks.php
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * MY_Hooks Class
@@ -131,7 +134,8 @@ class MY_Hooks extends CI_Hooks {
         return TRUE;
     }
 }
-[/code]
+
+```
 
 If there are any bugs and question feel free to pm/email me.
 [b]Author:[/b] [url=http://codeigniter.com/forums/member/90431/]dazoe[/url]

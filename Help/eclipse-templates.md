@@ -11,7 +11,8 @@ NB: make sure there are no spaces before or after the code in your templates oth
 
 
 1: controller
-[code]
+```php
+
 &lt;?php 
 class ${Foo} extends Controller {
     
@@ -27,10 +28,12 @@ class ${Foo} extends Controller {
 }
 /* End of file foo.php */ 
 /* Location: ./system/application/controllers/foo.php */
-[/code]
+
+```
 
 2: Model
-[code]
+```php
+
 &lt;?php
 class ${Foo_model} extends Model
 {
@@ -62,11 +65,13 @@ class ${Foo_model} extends Model
 }
 /* End of file foo_model.php */ 
 /* Location: ./system/application/models/foo_model.php */
-[/code]
+
+```
 
 3. Library
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class ${Classname}
@@ -80,4 +85,5 @@ class ${Classname}
 }
 /* End of file class.php */ 
 /* Location: ./system/application/libraries/class.php */
-[/code]
+
+```

@@ -3,7 +3,8 @@
 
 This is a simple plugin to create excel output.
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
 * Excel library for Code Igniter applications
@@ -43,8 +44,11 @@ function _writeRow($row, $h, $isHeader=false) {
             echo '<td>'.utf8_decode(@$row[$r]).'</td>';
     }
     echo '</tr>';
-}[/code]
+}
+```
 
 Example usage
 
-[code]to_excel($this->model->getUsersAsArray());[/code]
+```php
+to_excel($this->model->getUsersAsArray());
+```

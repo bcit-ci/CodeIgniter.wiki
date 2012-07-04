@@ -14,7 +14,9 @@ The text in your articles will be formatted automatically.  Any text separated w
 
 To create a link to an article you'll use double brackets, like this:
 
-[code]A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.[/code]
+```php
+A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.
+```
 
 Which would display this:
 
@@ -34,16 +36,22 @@ To edit an article click on the [strong]edit link[/strong]. This puts the articl
 
 Assigning an article to a category is easily accomplished with [strong]wiki syntax[/strong]. For example, to assign an article a category called [strong]sandwiches[/strong] you would click on the [strong]edit link[/strong] to enter the article's edit mode and add the following anywhere in the article:
 
-[code]&#91;&#91;Category:Sandwiches&#93;&#93;[/code]
+```php
+&#91;&#91;Category:Sandwiches&#93;&#93;
+```
 
 This would automatically assign the article to the [strong]Sandwiches[/strong] category. If the category doesn't exist, the wiki will create it automatically. To add multiple categories just add an additional category like so:
 
-[code]&#91;&#91;Category:Sandwiches&#93;&#93;
-&#91;&#91;Category:Peanut Butter&#93;&#93;[/code]
+```php
+&#91;&#91;Category:Sandwiches&#93;&#93;
+&#91;&#91;Category:Peanut Butter&#93;&#93;
+```
 
 This would assign the article to the [strong]Sandwiches[/strong] and [strong]Peanut Butter[/strong] categories. And finally, you can add sub-categories. For example, let's say you want to create a "breakfast" sub-category for the main (also called "parent") [strong]Sandwiches[/strong] category. The following would do that:
 
-[code]&#91;&#91;Category:Sandwiches::Breakfast&#93;&#93;[/code]
+```php
+&#91;&#91;Category:Sandwiches::Breakfast&#93;&#93;
+```
 
 Now the article is assigned to the [strong]Sandwiches[/strong] parent category and the [strong]Breakfast[/strong] sub-category.
 

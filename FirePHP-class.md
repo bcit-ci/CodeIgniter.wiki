@@ -6,15 +6,18 @@ It is php5 only.
 There are some known bugs around logging some custom objects. Also I've noticed that large arrays do not seem to print to the console. This may be due to a bug in Firephp or a limitation to the allowed size of http headers.?
 
 Usage:
-[code]
+```php
+
 $this->load->library('console');
 $this->console->log('woot'); // prints 'woot' to the firebug console
 $this->console->log(array('foo'=>'bar'), 'warn'); // prints array contents as a warning
 $this->console->log('woot', 'error', true); // prints 'woot' as an error and also writes it to the CI log file
-[/code]
+
+```
 
 Anyway, here is the code:
-[code]
+```php
+
 &lt;?php
 class Console {
 
@@ -86,6 +89,7 @@ class Console {
 
 /* End of file console.php */
 /* Location: application/libraries/console.php */
-[/code]
+
+```
 
 UPDATE: just fixed the print out of arrays/objects to the log file &#40;now uses print_r&#41;.

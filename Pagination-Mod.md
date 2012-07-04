@@ -2,7 +2,8 @@ I modified the Pagination class because I needed it to use page number in the li
 
 Here is the code:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -215,4 +216,5 @@ class CI_Pagination {
 }
 // END Pagination Class
 ?&gt;
-[/code]
+
+```

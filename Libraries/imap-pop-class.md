@@ -10,7 +10,8 @@ try this out in a controller after dropping the file named imap_pop.php into the
 
 gmail settings example
 ----------------
-[code]
+```php
+
 $this->load->library('imap_pop');
 // settings for gmail, you must have 
 // SSL support compiled into PHP
@@ -27,12 +28,14 @@ $em = $this->imap_pop->grab_email_as_array(1);
 $this->imap_pop->close();
 }
 print_r($em);
-[/code]
+
+```
 
 
 "normal" pop3 example
 -------------------
-[code]
+```php
+
 $this->load->library('imap_pop');
 // this is your pop server host and domain name
 $config['server']='pop.domain.com:110';
@@ -49,7 +52,8 @@ $em = $this->imap_pop->grab_email_as_array(1);
 $this->imap_pop->close();
 }
 print_r($em);
-[/code]
+
+```
 
 A version of this class with support for plaintext file attachments (i.e. .html, .php, .txt).
 Also, contains license terms (X11, the "MIT" license)

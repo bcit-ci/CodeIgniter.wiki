@@ -1,6 +1,8 @@
 [[Category:Plugin::Community]] | [[Category:Plugin::Statistics]]
 
-This is a plugin for recording some simple stats about page views. I autoload the simplestats plugin below and call [code]log_site(1);[/code] from the controllers class constructor.
+This is a plugin for recording some simple stats about page views. I autoload the simplestats plugin below and call ```php
+log_site(1);
+``` from the controllers class constructor.
 
 [CODE]&lt;?php
 function log_site($zone)

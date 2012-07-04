@@ -5,13 +5,16 @@ is.gd's API documentation is found at http://74.208.111.132/gb/is.gd/api_info.ph
 TODO: we can verify that the shorted url points correctly by getting the headers returned by a curl request. When requesting the shortened URL, we should get HTTP 301 redirect header from is.gd, with the location parameter set to the original long URL.  We need only request the headers back from is.gd in our curl request, not the actual page, so verification should be fairly quick and painless.
 
 use :
-[code]
+```php
+
 &lt;?php 
 anchor(isgdURL($longurl));
 ?&gt;
-[/code]
 
-[code]
+```
+
+```php
+
 /**
  * @category helpers
  * @author  Nathan Letsinger
@@ -100,4 +103,5 @@ function isgdURL($url)
         $ci =& get_instance();
         return (method_exists($ci->input, 'xss_clean')) ? $ci->input->xss_clean($shrunkURL) : $url ;
 }
-[/code]
+
+```

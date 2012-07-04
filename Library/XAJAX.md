@@ -14,7 +14,8 @@ Note: This doc is obsolete
 
 To set this up, put xajax.php (originally called xajax.inc.php - removed the .inc to be more Codeigniter-like) and xajaxResponse.inc.php (I left the .inc in here, since it’s included by xajax.php) in your application/libraries/ folder. Create an application/init/init_xajax.php file:
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if ( ! class_exists('xajax'))
 {
@@ -25,7 +26,8 @@ $obj =& get_instance();
 $obj->xajax = new xajax();
 $obj->ci_is_loaded[] = 'xajax';
 
-?&gt;[/code]
+?&gt;
+```
 
 You also need to put xajax.js somewhere web-accessable, I used a top-level folder called "/js". You'll need to reference this file when called xajax::getjavascript()
 
@@ -35,7 +37,8 @@ You also need to put xajax.js somewhere web-accessable, I used a top-level folde
 
 Here’s an example controller method showing it working:
 
-[code]class testxajax extends controller {
+```php
+class testxajax extends controller {
   function index() {
     function test_function($number) {
       $objResponse = new xajaxResponse();
@@ -55,24 +58,30 @@ Here’s an example controller method showing it working:
 
     $this-&gt;load-&gt;view('template', $template);
   }
-}[/code]
+}
+```
 
 For this example, you also need view called ‘template’ that echos $xajax_js in the head, and $content in the body. You'll have to modify the path in the getjavascript() call if you put xajax.js somewhere else.
 
 [h3]For those of you who don't want to define the function within the code..[/h3]
 If you tried the example above but didn't like how you have to define the function "test_function" within the
 index() function, you can do that as well by just changing the line:
-[code]
+```php
+
     $this->xajax->registerFunction("test_function");
-[/code]
+
+```
 to:
-[code]
+```php
+
 $this->xajax->registerFunction(array('test_function',&$this,'test_function'));
-[/code]
+
+```
 
 Here's the example above, with slightly altered (and cleaner) code:
 
-[code]
+```php
+
 
 Class Testajax Extends Controller 
 {
@@ -102,7 +111,8 @@ Class Testajax Extends Controller
 
 }
 
-[/code]
+
+```
 
 [b]Couple of caveats:[/b]
 

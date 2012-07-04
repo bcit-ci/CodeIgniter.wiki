@@ -6,7 +6,8 @@ You will be able to add events on a Specific date in the Calendar Class
 example:
 
 
-[code]
+```php
+
                $data = array(
 
                //year
@@ -29,12 +30,14 @@ example:
              );
 
 echo $this->calendar->generate('','',$data);
-[/code]
+
+```
 
 
 
 if you have your own modifications on the file system/libraries/Calendar.php you can just look for this part :
-[code]
+```php
+
                     if (isset($data[$day]))
                     {
                         // Cells with content
@@ -47,10 +50,12 @@ if you have your own modifications on the file system/libraries/Calendar.php you
                         $temp = ($is_current_month == TRUE AND $day == $cur_day) ? $this->temp['cal_cell_no_content_today'] : $this->temp['cal_cell_no_content'];
                         $out .= str_replace('{day}', $day, $temp);
                     }
-[/code]
+
+```
 
 and Replace it with :
-[code]
+```php
+
                     if (isset($data[$year][$month][$day]))
                     {
                         // Cells with content
@@ -63,14 +68,16 @@ and Replace it with :
                         $temp = ($is_current_month == TRUE AND $day == $cur_day) ? $this->temp['cal_cell_no_content_today'] : $this->temp['cal_cell_no_content'];
                         $out .= str_replace('{day}', $day, $temp);
                     }
-[/code]
+
+```
 
 
 
 
 or you can just replace whats in the file system/libraries/Calendar.php with this :
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -548,7 +555,8 @@ class CI_Calendar {
 
 /* End of file Calendar.php */
 /* Location: ./system/libraries/Calendar.php */
-[/code]
+
+```
 
 
 Hope you like it ;)

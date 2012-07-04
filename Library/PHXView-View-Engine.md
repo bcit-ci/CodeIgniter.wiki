@@ -13,7 +13,8 @@ This is a View engine that wraps the built in CI engine and allows the use of co
 [b]Create a layout file:[/b]
 
 File name: application/views/layouts/default.php
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;&lt;/head&gt;
 &lt;body&gt;
@@ -22,19 +23,23 @@ File name: application/views/layouts/default.php
 
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [b]Create a view file:[/b]
 
 File name: application/views/testphxview.php
-[code]
+```php
+
 Hi, I'm the rendered view file.
-[/code]
+
+```
 
 [b]Create a controller:[/b]
 
 File name: application/controller/test.php
-[code]
+```php
+
 &lt;?php
 
 class Test extends Controller
@@ -47,10 +52,12 @@ class Test extends Controller
 }
 
 ?&gt;
-[/code]
+
+```
 
 What you should receive as output when you visit /test is:
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;&lt;/head&gt;
 &lt;body&gt;
@@ -59,14 +66,16 @@ Hi, I'm the rendered view file.
 
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [h3]More Complicated Usage:[/h3]
 [b]Create a layout class:[/b]
 Notes: Layout and component classes have one requirement.  They must implement a Render method that accepts a data array as the first parameter and an engine array as the second parameter by reference.  The engine array is used to reference back to the phxview engine for the final rendering. Also the file name and class name should be the same.
 
 File name: application/layouts/default.php
-[code]
+```php
+
 &lt;?php
 
 class default
@@ -80,12 +89,14 @@ class default
 }
 
 ?&gt;
-[/code]
+
+```
 
 [b]Create a layout file:[/b]
 
 File name: application/views/layouts/default.php
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;&lt;/head&gt;
 &lt;body&gt;
@@ -96,19 +107,23 @@ File name: application/views/layouts/default.php
 
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [b]Create a view file:[/b]
 
 File name: application/views/testphxview.php
-[code]
+```php
+
 Hi, I'm the rendered view file.
-[/code]
+
+```
 
 [b]Create a controller:[/b]
 
 File name: application/controller/test.php
-[code]
+```php
+
 &lt;?php
 
 class Test extends Controller
@@ -121,10 +136,12 @@ class Test extends Controller
 }
 
 ?&gt;
-[/code]
+
+```
 
 When visiting /test you should receive the following output.
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;&lt;/head&gt;
 &lt;body&gt;
@@ -135,4 +152,5 @@ When visiting /test you should receive the following output.
 
 &lt;/body&gt;
 &lt;/html&gt; 
-[/code]
+
+```

@@ -36,7 +36,8 @@ The original concept:
 [h3]Variable Session Times[/h3]
 
 * Locate the _sess_run() function.  Add this at the start of the function:
-[code]
+```php
+
 $session_id_ttl = $this->object->config->item('sess_expiration');
         
         if (is_numeric($session_id_ttl))
@@ -50,14 +51,21 @@ $session_id_ttl = $this->object->config->item('sess_expiration');
                 $this->session_id_ttl = (60*60*24*365*2);
             }
         }
-[/code]
+
+```
 
 * Remove the number set at the top of the class implementation:
-[code]var $session_id_ttl;[/code]
+```php
+var $session_id_ttl;
+```
 
-* Add [code]$this->object =& get_instance();[/code] to the top of the Native_session() function
+* Add ```php
+$this->object =& get_instance();
+``` to the top of the Native_session() function
 
-* It should now pick up the [code]$config['sess_expiration'] = 7200;[/code] line in your config.php file.
+* It should now pick up the ```php
+$config['sess_expiration'] = 7200;
+``` line in your config.php file.
 
 - Added by HushPe
 
@@ -65,7 +73,8 @@ $session_id_ttl = $this->object->config->item('sess_expiration');
 
 Contents of system/application/libraries/native_session.php:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
@@ -308,11 +317,13 @@ class Native_session {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 Contents of system/application/init/init_native_session.php:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -333,14 +344,16 @@ $obj->session = new Native_session();
 $obj->ci_is_loaded[] = 'session';
 
 ?&gt;
-[/code]
+
+```
 
 [h3]Modifications for Version 1.5 [/h3]
 CodeIgniter changes the way libraries are created and used in Version 1.5. To upgrade your Native_session library, do the following:
 * Remove the init/init_native_session.php file. This file is no longer used by CodeIgniter.
 * Rename the libraries/native_session.php file to libraries/Session.php
 * Rename the Class in libraries/Session.php and Class Constructor to Session as follow:
-[code]
+```php
+
 // class  Native_session {         // USE THE LINE BELOW INSTEAD
 class  CI_Session {
     var $session_id_ttl = 360; // session id time to live (TTL) in seconds
@@ -352,13 +365,16 @@ class  CI_Session {
         log_message('debug', "Native_session Class Initialized");
         $this->_sess_run();
    }
-[/code]
+
+```
 
 * In your application code, change your native session loading code as follows:
-[code]
+```php
+
       // $this->load->library('Native_session');      //  USE THE LINE BELOW INSTEAD
       $this->load->library('session');
-[/code]
+
+```
 
 [h3]Downloads[/h3]
 

@@ -24,7 +24,8 @@ b) In [b].application/config/config.php[/b] set to blank
 [pre]$config['index_page'] = ””[/pre]
 
 [h3]2. Create [b]application/core/MY_Lang.php[/b]:[/h3]
-[code]
+```php
+
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 
 // Originaly CodeIgniter i18n library by Jérôme Jaglale
@@ -206,7 +207,8 @@ class MY_Lang extends CI_Lang {
 
 /* End of file MY_Lang.php */
 /* Location: ./application/core/MY_Lang.php */
-[/code]
+
+```
 
 Add your languages to the "$language" array. [b]The first language will be the default language[/b].
 
@@ -222,7 +224,8 @@ Add "admin" to the "$special" array.
 Now, links to "admin" won't be prefixed by the current language.
 
 [h3]3. Create [b]application/core/MY_Config.php[/b]:[/h3]
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 // Originaly CodeIgniter i18n library by Jérôme Jaglale
@@ -262,11 +265,13 @@ class MY_Config extends CI_Config {
 
 /* End of file MY_Config.php */
 /* Location: ./application/core/MY_Config.php */ 
-[/code]
+
+```
 
 [h3]4. Replace original Language helper[/h3]
 In case you are going to use [b]placeholders[/b] (add dynamic variables to your language strings), you'll need to modify the language helper in order to substitute each placeholder ("%s") with its correspondent value.
-[code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
  function lang($line, $id = '')
  {
@@ -307,27 +312,33 @@ In case you are going to use [b]placeholders[/b] (add dynamic variables to your 
  }
 
 /* End of file MY_language_helper.php */
-/* Location: ./application/helpers/MY_language_helper */[/code]
+/* Location: ./application/helpers/MY_language_helper */
+```
 
 [h3]5. Add routes[/h3]
 Add these lines to [b]./application/config/routes.php[/b]:
-[code]// URI like '/en/about' -> use controller 'about'
+```php
+// URI like '/en/about' -> use controller 'about'
 $route['^(en|de|fr|nl)/(.+)$'] = "$2";
 
 // '/en', '/de', '/fr' and '/nl' URIs -> use default controller
-$route['^(en|de|fr|nl)$'] = $route['default_controller'];[/code]
+$route['^(en|de|fr|nl)$'] = $route['default_controller'];
+```
 where [b]en|de|fr|nl[/b] are the same languages as in your "MY_Lang"'s "$languages" array.
 
 [h3]6. Creating languages files[/h3]
 As explained in [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class user guide[/url]. Read this carefully to learn how to load, store and write language files.
 
 You can add [b]placeholders[/b] inside your strings. For instance, if you like to add the "username" to a string, you can by writing this lang string:
-[code]$lang['welcome'] = "Welcome, %s.";[/code]
+```php
+$lang['welcome'] = "Welcome, %s.";
+```
 
 See [b]8. Create View[/b] for further reference.
 
 [h3]7. Create Controller[/h3]
-[code]&lt;?php
+```php
+&lt;?php
 class About extends Controller {
  
  function index()
@@ -345,22 +356,29 @@ class About extends Controller {
 }
  
 /* End of file about.php */
-/* Location: ./application/controllers/about.php */[/code]
+/* Location: ./application/controllers/about.php */
+```
 
 [h3]8. Create View[/h3]
 To fetch a lang line or add an anchor:
-[code]<p>&lt;?=lang('about.gender')?&gt;</p>
+```php
+<p>&lt;?=lang('about.gender')?&gt;</p>
  
-<p>&lt;?=anchor('music','Shania Twain')?&gt;</p>[/code]
+<p>&lt;?=anchor('music','Shania Twain')?&gt;</p>
+```
 
 Read [url=http://codeigniter.com/user_guide/helpers/language_helper.html]CodeIgniter's Language Helper user guide[/url] to learn more on how to fetch language lines.
 
 
 In case you use placeholders inside your language strings, you can use them like this:
-[code]<p>&lt;?php $username = "John Doe";
-echo lang('welcome', $username)?&gt;</p>[/code]
+```php
+<p>&lt;?php $username = "John Doe";
+echo lang('welcome', $username)?&gt;</p>
+```
 
-This should appear like: [code]Welcome, John Doe.[/code] (Using the language string of step 6)
+This should appear like: ```php
+Welcome, John Doe.
+``` (Using the language string of step 6)
 
 
 
@@ -370,18 +388,24 @@ That's all. Try it, it should work!
 - You might need to [b]translate some of CodeIgniter's language files[/b] in system/language. Example: if you're using the “Form Validation” library for French pages, translate system/language/form_validation_lang.php to system/application/language/french/form_validation_lang.php.
 
 - Links to internal pages are prefixed by the current language, but links to files are not:
-[code]site_url('about/my_work');
+```php
+site_url('about/my_work');
 // http://mywebsite.com/en/about/my_work
 
 site_url('css/styles.css');
-// http://mywebsite.com/css/styles.css[/code]
+// http://mywebsite.com/css/styles.css
+```
 
 - Get the current language:
-[code]$this->lang->lang();
-// en[/code]
+```php
+$this->lang->lang();
+// en
+```
 
 - Switch to another language:
-[code]anchor($this->lang->switch_uri('fr'),'Display current page in French');[/code]
+```php
+anchor($this->lang->switch_uri('fr'),'Display current page in French');
+```
 
 [h2]Further information and useful modifications[/h2]
 - [url=http://codeigniter.com/forums/viewthread/197965/#930928]Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"[/url]

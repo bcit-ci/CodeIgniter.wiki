@@ -5,7 +5,8 @@ This is a very basic library and can be improved substantially
 
 Name : Gearman_library.php
 path: system/application/libraries
-[code]
+```php
+
 &lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed gearman');
 /**
  * Class to utilize Gearman http://gearman.org/
@@ -120,11 +121,13 @@ class Gearman_library
 
 }
 ?&gt;
-[/code]
+
+```
 Config file for Gearman
 Name : gearman.php
 path: system/application/config
-[code]
+```php
+
 
 &lt;?php
 /**
@@ -134,12 +137,15 @@ $config['gearman_server'] = array('127.0.0.1');
 $config['gearman_port'] = array('4730');
 
 ?&gt;
-[/code]
+
+```
 
 Example of use
 
-[code]
+```php
+
 $this->load->library('gearman_library');
 $this->gearman_library->gearman_client();
 $this->gearman_library->do_job_background('identifier',serialize($params));
-[/code]
+
+```

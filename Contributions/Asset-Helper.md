@@ -23,7 +23,8 @@ This folder structure should make sense to you. Basically you have your generic 
 
  
 [b]Useage[/b]
-[code]$this->load->helper('asset');
+```php
+$this->load->helper('asset');
 
 // Load a css file from the main asset css folder
 css_asset('filename.css');
@@ -37,7 +38,8 @@ js_asset_url('filename.js', 'modulename');
 // Want something other than a image, css or js?
 // The third param here tells us what the type is, typename being the folder its kept in.
 other_asset_url('banner.swf', '', 'flash');
-[/code]
+
+```
 
 
 Download File: [[File:asset_helper.zip]]

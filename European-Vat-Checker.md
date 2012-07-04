@@ -3,16 +3,19 @@
 [color=gray][b]@depends on:[/b][/color] http://codeigniter.com/wiki/Curl_library/
 
 [b]Config:[/b]
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 $config['vat_checker_requester_ms']  = 'PT';
 $config['vat_checker_requester_iso'] = 'PT';
 $config['vat_checker_requester_vat'] = '000000000';
-[/code]
+
+```
 
 [b]Library:[/b]
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * European vat validation
@@ -176,4 +179,5 @@ class Vat_checker
         return (preg_match($regex,$vat));
     }
 }
-[/code]
+
+```

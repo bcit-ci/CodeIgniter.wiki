@@ -11,7 +11,8 @@ Copy the code and create a file as [em]geo_location_pi.php[/em], Place the file 
 
 
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -93,4 +94,5 @@ if (!function_exists('get_geolocation')) {
 }
 /* End of file geo_location_pi.php */
 /* Location: ./system/plugins/geo_location_pi.php */
-[/code]
+
+```

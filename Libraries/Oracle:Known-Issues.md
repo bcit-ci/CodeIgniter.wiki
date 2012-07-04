@@ -6,13 +6,15 @@ Not all of the parameters in [strong]application/config/database.php[/strong] ar
 
 An example of connection parameters for the latter case:
 
-[code]
+```php
+
 $db['default']['hostname'] = '(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=dbhost.example.com)(PORT=1521))(CONNECT_DATA=(SID=dbsid)))';
 $db['default']['username'] = 'dbuser';
 $db['default']['password'] = 'dbpassword';
 $db['default']['database'] = ''; // not used by this Oracle driver
 $db['default']['dbdriver'] = 'oci8';
-[/code]
+
+```
 
 In this case, the appropriate values need to be set for the [strong]HOST[/strong], [strong]PORT[/strong], and [strong]SID[/strong] keywords in the [strong]hostname[/strong] parameter.
 
@@ -20,7 +22,8 @@ In this case, the appropriate values need to be set for the [strong]HOST[/strong
 If you run two different queries in the same script you can run into the problem, that both queries return the same result.
 
 [h4]Example[/h4]
-[code]
+```php
+
 $this->load->database();
 $query1 = $this->db->query("SELECT * FROM table1");
 $result1 = $query1->result(); // Returns Value of table 1
@@ -28,12 +31,14 @@ $query1->free_result();
 
 $query2 = $this->db->query("SELECT * FROM table2");
 $result2 = $query2->result(); // Also returns Value of table 1
-[/code]
+
+```
 
 [h4]Solution[/h4]
 In file [strong]codeigniter/database/driver/oci8/oci8_driver.php[/strong] you should change the lines
 
-[code]
+```php
+
 function _set_stmt_id($sql)
     {
         if ( ! is_resource($this->stmt_id))
@@ -41,13 +46,16 @@ function _set_stmt_id($sql)
             $this->stmt_id = ociparse($this->conn_id, $this->_prep_query($sql));
         }
     }
-[/code]
+
+```
 to
-[code]
+```php
+
 function _set_stmt_id($sql)
     {
         $this->stmt_id = ociparse($this->conn_id, $this->_prep_query($sql));
     }
-[/code]
+
+```
 
 [[Category:Library::Database::Oracle]] | [[Category:Libraries::Database::Oracle]] | [[Category:Contributions::Libraries::Database::Oracle]]

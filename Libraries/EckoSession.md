@@ -7,7 +7,9 @@ This class works with CI >= 1.71 (maby also with lower versions)
 
 The usage is the same as the bundled Code Igniter session class. So you use it like described in the user guide:
 
-[code]http://codeigniter.com/user_guide/libraries/sessions.html[/code]
+```php
+http://codeigniter.com/user_guide/libraries/sessions.html
+```
 
 Features:
    * Supports native PHP-Session-Handling
@@ -18,7 +20,8 @@ Features:
 
 This class uses the same configuration directives than the original session class. So don't forget to set inside your 'config.php' :
 
-[code]$config['sess_cookie_name'] = 'mysite';
+```php
+$config['sess_cookie_name'] = 'mysite';
 $config['sess_expiration'] = 7200;
 $config['sess_use_database'] = TRUE;
 $config['sess_table_name'] = 'ci_sessions';
@@ -26,24 +29,29 @@ $config['sess_match_ip'] = TRUE;
 $config['sess_match_useragent'] = FALSE;
 $config['cookie_prefix'] = "";
 $config['cookie_domain'] = "";
-$config['cookie_path'] = "/";[/code]
+$config['cookie_path'] = "/";
+```
 
 Additionally there are the folowing directives:
-[code]$config['sess_gc_probability']    = 0;
-$config['sess_gc_divisor'] = 0;[/code]
+```php
+$config['sess_gc_probability']    = 0;
+$config['sess_gc_divisor'] = 0;
+```
 Set to 0 the defaults (php.ini) are used for Garbage Collection.
 
 [h3]3.) Database[/h3]
 
 Here is the table schema needed by the new session class :
 
-[code]    CREATE TABLE `ci_sessions` (
+```php
+    CREATE TABLE `ci_sessions` (
       `session_id` varchar(32) NOT NULL default '',
       `fingerprint` varchar(32) NOT NULL default '',
       `session_data` blob NOT NULL,
       `session_expire` int(11) NOT NULL default '0',
       PRIMARY KEY  (`session_id`)
-    ) ENGINE=MyISAM DEFAULT CHARSET=latin1; [/code]
+    ) ENGINE=MyISAM DEFAULT CHARSET=latin1; 
+```
 
 [h3]4.) Installing the package[/h3]
 
@@ -51,7 +59,9 @@ Just get the zip [[File:EckoSession_1.0.2.zip]].
 
 Move the file [b]Session.php[/b] in your [b]application/libraries[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "session" in the core autoload array :
 
-[code]$autoload['libraries'] = array('database', 'session');[/code]
+```php
+$autoload['libraries'] = array('database', 'session');
+```
 
 [h3]5.) Inside working[/h3]
 
@@ -59,7 +69,8 @@ Using this class, the cookie only stores a unique session identifier. Everything
 
 [h3]6.) Contents of /application/libraries/Session.php:[/h3]
 
-[code]
+```php
+
 &lt;?php
 /**
  The EckoTools Session Library
@@ -582,7 +593,8 @@ function _gc($maxlifetime)
 }
 ?&gt;
 
-[/code]
+
+```
 [[Category:Session]][[Category:Libraries::Session]]
 
 [[Category:Contributions::Libraries::PHP]]

@@ -31,13 +31,16 @@ In your autoload.php file, you need to autoload the ‘Ocular’ library, and th
 
 Once the files are installed, you should create the basic template for your site. This could include things like the header and footer that are common throughout the site. Wherever you want your content to be inserted, just add the following line:
 
-[code]&lt;?= ocular::yield() ?&gt;[/code]
+```php
+&lt;?= ocular::yield() ?&gt;
+```
 
 The yield() function will automatically insert a view based on the controller and function listed in the uri. If you’re writing a blog, you might have a uri that looks like: [i]http://www.my-app.com/blog/post/id[/i]. Ocular will look in the views directory for a directory named [i]blog[/i] and a view named [i]post.php[/i]. This view will be automatically inserted.
 
 A sample application.php view file might look like this:
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
   &lt;title&gt;My Great App&lt;/title&gt;
@@ -52,25 +55,30 @@ A sample application.php view file might look like this:
   </div>
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 
 [h3]The Blog Post view[/h3]
 
 The file [i]views/blog/posts.php[/i] might look something like this:
 
-[code]
+```php
+
 <div class="posts">
   {blog_entries}
     &lt;?= render_partial("post") ?&gt;
   {/blog_entries}
 </div>
-[/code]
+
+```
 
 
 There are two important things to note from this. The first is that we’re using Code Igniter’s built-in Template Parser class to render our individual posts. The second is the action that is called for each blog entry in the loop:
 
-[code]&lt;?= render_partial("post") ?&gt;[/code]
+```php
+&lt;?= render_partial("post") ?&gt;
+```
 
 This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named [i]views/blog/_post.php[/i].
 
@@ -99,7 +107,8 @@ In your controllers, instead of using [i]$this->load->view(‘view_name’)[/i] 
 [h2]Auto Pages[/h2]
 As of version 0.11, creating a number of static pages is a breeze. Let's say you want to create a series of help files for your site. First, build a controller called help.php. It just needs a few lines to automate it all for you:
 
-[code]
+```php
+
 &lt;?php
 
 class Help extends Controller {
@@ -120,7 +129,8 @@ class Help extends Controller {
 }
 
 ?&gt;
-[/code]
+
+```
 
 Now, just put the html partials that you want displayed for your help files in the [i]views/help/[/i] directory, and they'll immediately be accessible by the name of the partial. 
 
@@ -129,7 +139,8 @@ So, if you had a [i]views/help/formatting.php[/i] file, it could be accessed by 
 [h2]Remap Example[/h2]
 In the forums, I've often seen people trying to accomplish some magical routing that swaps the order of the id and function in the url. This might be for a users page where you want the url to look like: http://www.your-site.com/user/username/edit. That's fairly easy to fix with the _remap function, but causes a slight hiccup with Ocular. Using the same technique we used for static pages, we can make the magic work like this:
 
-[code]
+```php
+
 function _remap($method) {
   if (method_exists($this, $method) ) {
     // No nickname/id/username provided
@@ -148,7 +159,8 @@ function _remap($method) {
     $this->$method($this->uri->segment(2));
   }
 }
-[/code]
+
+```
 
 Then, to use your username that you passed into your function, simply use the PHP func_get_args() function.
 
@@ -156,7 +168,8 @@ Then, to use your username that you passed into your function, simply use the PH
 
 The following files are included as a part of the library. The paths shown are where the files should be placed within your project.
 
-[code]
+```php
+
 + public
   + images - the default image location
   + javascripts - the default javascript location
@@ -172,7 +185,8 @@ The following files are included as a part of the library. The paths shown are w
       - Ocular.php: The main library. Takes care of rendering the pages in an intelligent way.
   + helpers
     - ocular_helper.php: Provides functions that can be used within your views to add stylesheets, images, javascript, render partial views, and more. 
-[/code]
+
+```
 
 [h4]ToDo[/h4]
 

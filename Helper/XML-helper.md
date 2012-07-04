@@ -7,7 +7,8 @@ Four methods to easily generate XML
 
 
 Example
-[code]
+```php
+
 $this->load->helper('xml');
  
 $dom = xml_dom();
@@ -18,17 +19,20 @@ $author = xml_add_child($book, 'author', 'Dan Simmons');
 xml_add_attribute($author, 'birthdate', '1948-04-04');
  
 xml_print($dom);
-[/code]
+
+```
 
 generates
 
-[code]
+```php
+
 &lt;?xml version="1.0"?&gt;
 <book>
   &lt;title&gt;Hyperion&lt;/title&gt;
   <author birthdate="1948-04-04">Dan Simmons</author>
 </book>
-[/code]
+
+```
 
 
 Jérôme Jaglale

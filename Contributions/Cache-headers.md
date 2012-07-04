@@ -21,7 +21,8 @@ This extension is more memory efficient as the current (1.7.0) caching system, s
  Create a file in application/libraries named MY_Output.php ( as described in the user guide ) and copy/paste the following code:
 
 
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
  * MY_Output
@@ -160,4 +161,5 @@ class MY_Output extends CI_Output {
         return TRUE;
         
     }
-}[/code]
+}
+```

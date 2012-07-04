@@ -15,7 +15,9 @@ Teksten i dine artikler formateres automatisk. Enhver tekst separeret med to lin
 
 For at tilføje et link til en artikel, skal du bruge dobbelte firkantede klammer, som her:
 
-[code]A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.[/code]
+```php
+A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.
+```
 
 Hvilket ville vise dette:
 
@@ -35,16 +37,22 @@ Klik på [strong]edit linket[/strong] for at redigere en artikel. Dette sætter 
 
 At tildele en artikel en kategori er let opnået med [strong]wiki syntaks[/strong]. For eksempel, for at tildele en artikel kategorien [strong]sandwiches[/strong] skal du klikke på [strong]edit linket[/strong] for at starte artiklens redigerings-mode og tilføje følgende et vilkårigt sted i artiklen:
 
-[code]&#91;&#91;Category:Sandwiches&#93;&#93;[/code]
+```php
+&#91;&#91;Category:Sandwiches&#93;&#93;
+```
 
 Dette vil automatisk tildele artiklen til [strong]Sandwiches[/strong] kategorien. Hvis kategorien ikke eksisterer vil wikien automatisk oprette den. For at oprette flere kategorier skal du blot tilføje en ekstra kategori, som her:
 
-[code]&#91;&#91;Category:Sandwiches&#93;&#93;
-&#91;&#91;Category:Peanut Butter&#93;&#93;[/code]
+```php
+&#91;&#91;Category:Sandwiches&#93;&#93;
+&#91;&#91;Category:Peanut Butter&#93;&#93;
+```
 
 Dette vil tildele artiklen til [strong]Sandwiches[/strong] og [strong]Peanut Butter[/strong] kategorierne. Sidst men ikke mindst kan du tilføje underkategorier. For eksempel, lad os antage at du vil oprette en morgenmads underkategori til hoved (også kaldet "forælder") [strong]Sandwiches[/strong] kategori. Følgende ville gøre netop dette:
 
-[code]&#91;&#91;Category:Sandwiches::Morgenmad&#93;&#93;[/code]
+```php
+&#91;&#91;Category:Sandwiches::Morgenmad&#93;&#93;
+```
 
 Nu er artiklen tildelt til [strong]Sandwiches[/strong] forælder kategorien og [strong]Morgenmad[/strong] underkategorien.
 

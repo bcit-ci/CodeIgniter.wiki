@@ -1,4 +1,5 @@
-[code]
+```php
+
 &lt;?php
 if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -27,9 +28,11 @@ if ( ! function_exists('bbcode'))
         return preg_replace($find, $replace, $str);  
     }
 }
-[/code]
 
-[code]
+```
+
+```php
+
 Features
 
 [b][/b] Bold
@@ -37,7 +40,8 @@ Features
 http://url/ Url
 <img src="" alt="" /> Image
 \n <br> New lines!
-[/code]
+
+```
 
 Improve :)
 

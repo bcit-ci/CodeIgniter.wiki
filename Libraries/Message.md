@@ -21,13 +21,16 @@ Requires:
 Use of the Message system is quite minimal:
 
 [h4]Load/Autoload Libraries[/h4]
-[code]
+```php
+
 $this->load->library('message');
-[/code]
+
+```
 
 [h4]Examples[/h4]
 [h3]Setting a Message[/h3]
-[code]
+```php
+
 // an error
 $this->message->set('You forgot a required field.', 'error');
 
@@ -36,65 +39,83 @@ $this->message->set('Your account will expire in 5 days.', 'notice', TRUE);
 
 // a success message after a redirect in a specific group
 $this->message->set('Your subscription has been received.', 'success', TRUE, 'newsletter');
-[/code]
+
+```
 
 [h3]Retreiving Messages and Outputting as HTML[/h3]
 In your View:
-[code]
+```php
+
 $this->message->display();
-[/code]
+
+```
 
 If the message was set in the controller without redirecting, this will display the following:
 
-[code]
+```php
+
 <div class="messages-error">
    <p>You forgot a required field.</p>
 </div>
-[/code]
+
+```
 
 Or after a redirect:
 
-[code]
+```php
+
 <div class="messages-notice">
    <p>Your account will expire in 5 days.</p>
 </div>
-[/code]
+
+```
 
 To display a group of messages, do this in your view where you want them to display:
 
-[code]
+```php
+
 $this->message->display('my_group');
-[/code]
+
+```
 
 And if you want to set a wrapper, it requires an array with 2 paramaters.  In this example we'll set the group to FALSE, which will give us all non-grouped messages:
 
-[code]
+```php
+
 $this->message->display(FALSE, array('<div id="messages">', '</div>'));
-[/code]
+
+```
 
 You can also set a default wrapper in a config file.  Make a file message.php in your /application/config/ folder, with the following code:
 
-[code]
+```php
+
 $config['wrapper'] = array('<div id="messages">', '</div>');
-[/code]
+
+```
 
 You can get an array of all messages, or just messages of a certain type, and get them by group.
 
 This will get all success messages:
 
-[code]
+```php
+
 $messages = $this->message->get('success');
-[/code]
+
+```
 
 This will get all messages in a group:
 
-[code]
+```php
+
 $message = $this->message->get(FALSE, 'newsletter');
-[/code]
+
+```
 
 [h2]Library 'Message.php'[/h2]
 Put this in your /application/libraries/ folder:
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -168,4 +189,5 @@ class CI_Message {
     }
 
 }
-[/code]
+
+```

@@ -10,7 +10,8 @@ It is working for CI 1.7.1.  It's a drop in replacement, all standard session me
 It seems to work with CI 1.7.0, too.
 [/EDIT]
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -624,6 +625,7 @@ class CI_Session
 
 /* End of file Session.php */
 /* Location: ./system/application/libraries/Session.php */
-[/code]
+
+```
 
 Hope this helps anyone having the same problems we did.

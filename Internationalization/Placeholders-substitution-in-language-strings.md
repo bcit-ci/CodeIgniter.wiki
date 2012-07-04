@@ -2,7 +2,8 @@
 
 From time to time is useful to have an ability to modify language string from language file dynamically. I'm using the following functions:
 
-[code]
+```php
+
 &lt;?
 $lang['user_logged_out'] = "User %s has been logged out";
 
@@ -36,17 +37,21 @@ function str_replace_first($search_for, $replace_with, $in)
     }
 }
 ?&gt;
-[/code]
+
+```
 
 Example:
-[code]
+```php
+
 &lt;?=lang($lang['user_logged_out'], $username);?&gt;
-[/code]
+
+```
 
 Messages than sound more naturally. I believe this helps someone and it would by nice if something like this could be part of language class in standard CI distro.
 
 Other solution is to extend CI_Language class and replace the original line() method:
-[code]
+```php
+
    /**
      * Fetch a single line of text from the language array
      * Replace argument placeholders with values
@@ -80,4 +85,5 @@ Other solution is to extend CI_Language class and replace the original line() me
             return sprintf($line_string, $args);     
         }
     }
-[/code]
+
+```

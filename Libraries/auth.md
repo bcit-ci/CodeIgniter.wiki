@@ -36,14 +36,16 @@ Create the necessary tables in your database importing the following file:
 * [url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
 
 Create the db_session table in your DB:
-[code]CREATE TABLE IF NOT EXISTS `ci_sessions` (
+```php
+CREATE TABLE IF NOT EXISTS `ci_sessions` (
 session_id varchar(40) DEFAULT '0' NOT NULL,
 ip_address varchar(16) DEFAULT '0' NOT NULL,
 user_agent varchar(50) NOT NULL,
 last_activity int(10) unsigned DEFAULT 0 NOT NULL,
 session_data text default '' not null,
 PRIMARY KEY (session_id)
-);[/code]
+);
+```
 
 [b]Files:[/b]
 The zip file contains the Auth and the DBSession library files. Simple unzip them to your Code Igniter location.  The zip file contains the correct directory structure for a standard Code Igniter installations.
@@ -64,7 +66,9 @@ A system account has been provided with the database scripts.  It has a user nam
 
 [h3]Usage:[/h3]
 Use of the Auth system is as easy as calling the [b]check()[/b] method as follows:
-[code]$this->authlib->check();[/code]
+```php
+$this->authlib->check();
+```
 The check() method determines if a user is logged on and if not redirects them to a login page.  You can use the check() method either in the controller constructor in order to secure an entire controller such as an admin controller or from individual actions.  The check() method only ever returns a true value.
 
 [h3]Other useful methods are:[/h3]
@@ -76,7 +80,9 @@ The check() method determines if a user is logged on and if not redirects them t
 * [b]getSecurityRoleId()[/b] returns the id of the security role of the logged in user.
 
 These methods can be called from the auth object, i.e.
-[code]$this->authlib->isValidUser()[/code]
+```php
+$this->authlib->isValidUser()
+```
 for use in controllers or as a helper method, i.e. isValidUser() in views.
 
 [h2]Download[/h2]
@@ -89,7 +95,11 @@ The relevant [strike][url=http://www.codeigniter.com/forums/viewthread/2586/]for
 
 [h4]Notes[/h4]
 Bugfix for 1.5.2 - 2007-04-06: On system/application/controllers/auth.php on line 159 it must be 
-[code]$this->load->vars($data)[/code]instead of [code]$this->load->setdata($data)[/code]
+```php
+$this->load->vars($data)
+```instead of ```php
+$this->load->setdata($data)
+```
 
 Bugfix: On system/application/libraries/Authlib.php
 Add a hashed password to autologin cookie.
@@ -98,8 +108,12 @@ download: [[File:authlib_cookie.zip]]
 
 Bugfix - 2008-08-24
 in file \system\application\controllers\auth.php, line 232
-should be: [code]$this->validation->set_message('username_duplicate_check', (omissis...));[/code]
-instead of:  [code]$this->validation->set_message('username_check', (omissis...));[/code]
+should be: ```php
+$this->validation->set_message('username_duplicate_check', (omissis...));
+```
+instead of:  ```php
+$this->validation->set_message('username_check', (omissis...));
+```
 
 Moreover, throughout the code (in \Controllers\auth.php and in Helpers\auth_helper.php and in most of views) a mix of Sentry and Auth language fields are used.
 I solved creating a copy of language\english\sentry_lang.php named auth_lang.php.

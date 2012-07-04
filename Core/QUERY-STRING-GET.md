@@ -6,7 +6,11 @@ Briefly, it depends on if you want it site wide or for a few pages.
 
 [h4]If you only need it in a few pages:[/h4]
 1) Set your config item 'uri_protocol' to 'PATH_INFO'.
-[code]$config['uri_protocol'] = "PATH_INFO";[/code]
+```php
+$config['uri_protocol'] = "PATH_INFO";
+```
 
 2) Use this line to rebuild the $_GET array (in your controller)
-[code]parse_str($_SERVER['QUERY_STRING'],$_GET);[/code]
+```php
+parse_str($_SERVER['QUERY_STRING'],$_GET);
+```

@@ -28,22 +28,30 @@ O ponto em que seu iHook será acionada é determinado por você no momento em q
 
 [h2]Como usar o iHook?[/h2]
 Por ser uma Library, o iHook deve ser carregado sempre que desejar usá-lo, chamando:
-[code]$this->load->library('Ihook');[/code]
+```php
+$this->load->library('Ihook');
+```
 
 Para criar um ponto de iHook, use:
-[code]$this->ihook->create('welcome');[/code]
+```php
+$this->ihook->create('welcome');
+```
 Neste caso, nosso ihook chama-se welcome.
 
 Sempre que desejarmos executar uma ação neste ponto, basta usarmos:
-[code]$this->ihook->execute('welcome', 'meuprimeiroihook', 'testando');[/code]
+```php
+$this->ihook->execute('welcome', 'meuprimeiroihook', 'testando');
+```
 
 O iHook irá carregar automaticamente a função TESTANDO da Library MEUPRIMEIROHOOK que você terá criado dentro da pasta libraries.
 
 [h2]Alterando variáveis[/h2]
 Além de executar uma ação, você também pode usar o iHook para alterar variáveis internas de seu código.
 Para isto, ao criar um iHook informando um parâmetro de entrada:
-[code]$titulo = "Titulo Antes do iHook";
-$titulo = $this->ihook->create('welcome', $titulo);[/code]
+```php
+$titulo = "Titulo Antes do iHook";
+$titulo = $this->ihook->create('welcome', $titulo);
+```
 Neste exemplo, a variável $titulo será enviada ao seu ihook, que poderá alterá-la e então devolver a variável alterada ao código original para continuar a execução.
 
 [h2]Download[/h2]

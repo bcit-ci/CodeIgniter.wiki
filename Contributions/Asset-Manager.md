@@ -12,7 +12,9 @@ The files used are:
 - application>libraries>Assets.php
 
 And you just need to add in a simple route in our application>config>routes.php file.
-[code]$route["asset/:any"] = "asset_controller/index";[/code]
+```php
+$route["asset/:any"] = "asset_controller/index";
+```
 
 An then wherever you set your assets path to in your config file &#40;see below&#41; you need to create the folder (in this code it is in our root). Here would be the default directory structure.
 [pre]assets/public/images
@@ -32,7 +34,8 @@ assets/shared/flash[/pre]
 
 [h2]The files[/h2]
 [b]application>config>assets.php[/b]
-[code]&lt;?php
+```php
+&lt;?php
 $config["assets_folder"] = "assets";
 $config["assets_path"] = $_SERVER["DOCUMENT_ROOT"]."/".$config["assets_folder"];
 $config["default_level"] = "public";
@@ -47,10 +50,12 @@ $config["asset_types"] = array(
                                 "js"        =>    "js",
                                 "css"        =>    "css"
                                 );
-?&gt;[/code]
+?&gt;
+```
 
 [b]application>controllers>asset_controller.php[/b]
-[code]&lt;?php
+```php
+&lt;?php
 
 class Asset_controller extends Controller {
     function Asset_controller()
@@ -74,10 +79,12 @@ class Asset_controller extends Controller {
         require_once($files_path.$file.$ext);
     }
 }
-?&gt;[/code]
+?&gt;
+```
 
 [b]application>libraries>Assets.php[/b]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Assets {
     
@@ -162,12 +169,14 @@ class Assets {
     }
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 [h2]Onto the fun stuff[/h2]
 Now lets take a look at how we would actually go about using this asset manager. You can use the functions below in any controller, view, or model as long as you load the asset library.
 
-[code]&lt;?php
+```php
+&lt;?php
 $this->load->library("assets");
 
 /*
@@ -216,7 +225,8 @@ $this->assets->load("style.css");
 $this->assets->load("calendar.css","shared");
 echo $this->assets->display_header_assets();
 // Javascript will work too but won't render in this wiki
-?&gt;[/code]
+?&gt;
+```
 
 Well, there you have it. I hope that this helps someone out there as it has saved me tons of time.
 

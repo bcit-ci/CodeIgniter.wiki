@@ -39,7 +39,8 @@ Changes:
 
 [h3] Configuration [/h3]
   The original config entry for CI session is amended as follows:
-[code]
+```php
+
 | Session Variables
 |--------------------------------------------------------------------------
 |
@@ -84,7 +85,8 @@ $config['sess_gc_probability']      = 10;
 $config['sess_http_only']           = FALSE;
 $config['sess_send_hdr']            = '';
 
-[/code]
+
+```
 [h3]Modifications of original CI implementation [/h3]
 The session variable "last_visit" is removed and replaced with "session_start"
 

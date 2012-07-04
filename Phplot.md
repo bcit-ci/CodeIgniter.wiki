@@ -14,7 +14,8 @@ Here are the following things need to be done in order to integrate PHPlot with 
 
 
 <b>graph.php</b>
-[code]
+```php
+
 &lt;?php if(!defined('BASEPATH')) exit('No direct script access allowed'); 
   // Phplot 
   // Purpose, phplot Invokation complicated because of the wrapper to simplify bitten
@@ -240,13 +241,15 @@ Here are the following things need to be done in order to integrate PHPlot with 
     }
   } 
 ?&gt;  
-[/code]
+
+```
 
 5) Create the controller file named graphtest.php , as follows :
 
 <b>graphtest.php</b>
 
-[code]
+```php
+
 &lt;?php 
   class Graphtest extends Controller { 
     // Constructor 
@@ -348,13 +351,15 @@ Here are the following things need to be done in order to integrate PHPlot with 
     }
   }
 ?&gt;
-[/code]
+
+```
 
 6) Create the new file named graph_index.php, place in view directory, for output purpose with the following contents:
 
 <b>graph_index.php</b>
 
-[code]
+```php
+
 <h2>&lt;?=$title?&gt;</h2>
 
 <h3>&lt;?=$graph_url1?&gt;</h3>
@@ -365,7 +370,8 @@ Here are the following things need to be done in order to integrate PHPlot with 
 <h3>&lt;?=$graph_url2?&gt;</h3>
 &lt;?=$graph_img2?&gt;
 
-[/code]
+
+```
 
 <b>Download the example files</b>
 

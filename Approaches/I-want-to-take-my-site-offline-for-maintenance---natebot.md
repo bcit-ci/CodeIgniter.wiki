@@ -12,7 +12,8 @@ If you are using the mod_rewrite method to hide the index.php in your url as det
 
 I use a slightly different [i].htaccess[/i] file but to the same effect.
 
-[code]
+```php
+
 RewriteEngine On
 
 # In my case all CI files are outside this web root, so we can
@@ -26,7 +27,8 @@ RewriteRule .* index.php/$0 [L]
 # Uncomment line below to send site to offline status
 #RewriteRule .* offline.php [L]
 
-[/code]
+
+```
 
 To take your site offline, simply SSH into your web node and un-comment the last line in the above [i].htaccess[/i] file. 
 

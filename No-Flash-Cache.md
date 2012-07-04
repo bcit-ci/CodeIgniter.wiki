@@ -1,18 +1,21 @@
 Modify the Output class' function _write_cache() to prevent your flashdata from getting stuck in a cache file.  Save as system/application/libraries/MY_Output.php.
 
 Lines added:
-[code]
+```php
+
     // Na-ah-ah! no flashing allowed in the cache;
         $userdata = $CI->session->all_userdata();
         foreach ($userdata as $k => $v)
             {
                 if (strpos($k,'flash:') !== FALSE) return;
             }
-[/code]
+
+```
 
 
 [size=4]MY_Output[/size]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -73,4 +76,5 @@ class MY_Output extends CI_Output {
         log_message('debug', "Cache file written: ".$cache_path);
     }
 }
-[/code]
+
+```

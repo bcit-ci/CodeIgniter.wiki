@@ -9,7 +9,8 @@ Before you define the validation rules, test the posted submit button or other h
 Here's an example :
 
 [b]The view (view.tpl) :[/b]
-[code]<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+```php
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 &lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
 &lt;head&gt;
 &lt;meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" /&gt;
@@ -52,11 +53,13 @@ Here's an example :
 &lt;/form&gt;
 <p>&lt;?php echo $this->validation->error_string; ?&gt;</p>
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 [b]The controller :[/b]
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Test extends Controller {
 
@@ -87,4 +90,5 @@ class Test extends Controller {
     }
   }
 }
-?&gt;[/code]
+?&gt;
+```

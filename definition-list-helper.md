@@ -2,22 +2,27 @@ This is an extension of the HTML_helper to include definition list <dl> capabili
 
 The function dList() can be called with an array in the following format:
 
-[code]$list = array(
+```php
+$list = array(
      array('dt' => $result['user']),
      array('dd' => array($result['role'],$result['email'])
-))[/code]
+))
+```
 which would produce:
-[code]
+```php
+
 <dl>
   <dt>Brad</dt>
   <dd>Grad Student</dd>
   <dd>brad@codeigniter.com</dd>
 </dl>
-[/code]
+
+```
 
 Also, if you would like to make a definition list at the end of a series of regular list items, you may stick the definition list array at the end of a series of ordered or unordered list arrays.  This function will not allow any other lists to be nested within a definition list.
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -161,4 +166,5 @@ if ( ! function_exists('_list'))
 
 /* End of file MY_html_helper.php */
 /* Location: ./system/application/helpers/MY_html_helper.php */
-[/code]
+
+```

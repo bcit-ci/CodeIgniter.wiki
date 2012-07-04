@@ -1,5 +1,6 @@
 [[Category:Library::Community]] | [[Category:Library::Loader]]
-[code]
+```php
+
 &lt;?
     /*****************************************************************
     | biz_Loader.php
@@ -378,4 +379,5 @@
     }
 ?&gt;
 
-[/code]
+
+```

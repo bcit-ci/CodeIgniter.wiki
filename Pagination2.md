@@ -11,17 +11,20 @@ http://domain/index.php/admin/list/index/50[b]/ID/asc[/b]
 As the library will not consider it.
 
 However using the code at the bottom, you can specify the information like: 
-[code]
+```php
+
 $config['post_url'] = $data['order'].'/'.$data['orderDir'];
 $this->pagination2->initialize($config);
-[/code]
+
+```
 
 This version works with 1.5.3 - 1.5.4
 
 Hopefully something like this can be merge with the released CI, so I don't have to worry about updates. :)
 
 <strong>Pagination2.php</strong>
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -244,4 +247,5 @@ class CI_Pagination2 {
 }
 // END Pagination Class
 ?&gt;
-[/code]
+
+```

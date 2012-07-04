@@ -4,7 +4,8 @@
 <p>Here follows prototypes for usage and configuration. Scroll to the bottom for a full function reference.</p>
 
 <h4>Example of usage:</h4>
-[code]
+```php
+
 $config['doctype'] = 'xhtml';
 $this->load->library('meta_tags');
 $this->meta_tags->initialize($config);
@@ -12,32 +13,38 @@ $this->meta_tags->set_meta_tag('author', 'Per Sikker Hansen');
 $this->meta_tags->add_robots_rule('NOINDEX');
 $this->meta_tags->add_keyword('php');
 echo $this->meta_tags->generate_meta_tags();
-[/code]
+
+```
 
 <h4>Configuration:</h4>
 <p>Configurations can be passed to the library constructor or the initialize() method if you are autoloading the library, and default values can optionally be stored in config.php</p>
 
 <p>Configurations stored in config.php should follow this prototype:</p>
-[code]
+```php
+
 $config['meta_tags']['doctype'] = 'xhtml';
 $config['meta_tags']['tags'] = array('tagname'=>'tagcontent', 'another tag'=>'some other content');
 $config['meta_tags']['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
 $config['meta_tags']['keywords'] = array('great', 'php', 'framework');
-[/code]
+
+```
 
 <p>While configurations passed to the initialize() method or the constructor follow a slightly different pattern:</p>
-[code]
+```php
+
 $config['doctype'] = 'xhtml';
 $config['tags'] = array('tagname'=>'tagcontent', 'another tag'=>'some other content');
 $config['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
 $config['keywords'] = array('great', 'php', 'framework');
-[/code]
+
+```
 
 <h3>Installation</h3>
 <p>Installation is easy. Copy the code below into a file called meta_tags.php and place it in application/libraries on your server. The code is fully documented, so you shouldn't have to worry too much about how it works.</p>
 
 <h3>The library</h3>
-[code]
+```php
+
 &lt;?php
 
 /**
@@ -283,62 +290,81 @@ class Meta_tags {
 
 /* End of file meta_tags.php */
 /* Location: ./system/application/libraries/meta_tags.php */
-[/code]
+
+```
 
 <h3>Function reference</h3>
 <p>The methods of the library are explained here, with examples and corresponding configuration keys.</p>
 
 <h4>initialize()</h4>
 <p>The initializing method, called by the constructor when the library is loaded and can be optionally called by a controller. This is useful if you're autoloading the library but need to pass custom configurations. The method takes one optional parameter, $config, which should be an array conforming to the prototype stated at the top of this document. If no array is passed, it will get the configurations from config.php (if any)</p>
-[code]
+```php
+
 $this->meta_tags->initialize(); //no config array
 $this->meta_tags->initialize(array('doctype'=>'xhtml'));
-[/code]
+
+```
 
 <h4>set_doctype()</h4>
 <p>Changes the doctype. The doctype is either 'xhtml' or 'html' and is used by the library to determine how the meta tags should look, enabling generation of valid (x)html at your leisure. The default doctype is XHTML.</p>
-[code]
+```php
+
 $this->meta_tags->set_doctype('html');
-[/code]
+
+```
 
 <h4>set_meta_tag()</h4>
 <p>Sets a meta tag. If the tag exists, it is overwritten.</p>
-[code]
+```php
+
 $this->meta_tags->set_meta_tag('author', 'Per Sikker Hansen');
-[/code]
+
+```
 
 <h4>unset_meta_tag()</h4>
 <p>Removes a meta tag.</p>
-[code]
+```php
+
 $this->meta_tags->unset_meta_tag('author');
-[/code]
+
+```
 
 <h4>add_keyword()</h4>
 <p>Adds a keyword to the keywords array if it does not exist.</p>
-[code]
+```php
+
 $this->meta_tags->add_keyword('CodeIgniter');
-[/code]
+
+```
 
 <h4>remove_keyword()</h4>
 <p>Removes a keyword from the keywords array.</p>
-[code]
+```php
+
 $this->meta_tags->remove_keyword('CodeIgniter');
-[/code]
+
+```
 
 <h4>add_robots_rule()</h4>
 <p>Adds a rule for ROBOTS to follow(or nofollow...)</p>
-[code]
+```php
+
 $this->meta_tags->add_robots_rule('ALL');
-[/code]
+
+```
 
 <h4>remove_robots_rule()</h4>
 <p>Removes a rule from the robots array.</p>
-[code]
+```php
+
 $this->meta_tags->remove_robots_rule('ALL');
-[/code]
+
+```
 
 <h4>generate_meta_tags()</h4>
 <p>Runs through the arrays built by configuration as well as methods, implodes and wraps in (x)html, returning the compiled meta tags as a string, ready to echo from a view.</p>
-[code]
+```php
+
 $data['meta_tags'] = $this->meta_tags->generate_meta_tags();
-[/code]
+
+```

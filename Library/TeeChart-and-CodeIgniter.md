@@ -37,7 +37,8 @@ If you're using the Eval version you will need to download the PHPExpress loader
 
 Create a new Controller called "teechart" which will be used to load the TeeChart library, to setup the Chart and load the view.
 
-[code]
+```php
+
 &lt;?php
 
 class TeeChart extends Controller {
@@ -95,13 +96,15 @@ class TeeChart extends Controller {
     }
 }
 ?&gt; 
-[/code]
+
+```
 
 [h3]View[/h3]
 
 Now we just have to create the view called "chart_view" which will output the generated file.
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 &lt;style type="text/css"&gt;
@@ -134,7 +137,8 @@ h2 {
 <img src="&lt;?php echo  base_url(). $chart?&gt;"/>
 &lt;/body&gt;
 &lt;/html&gt; 
-[/code]
+
+```
 
 [h3]Output[/h3]
 

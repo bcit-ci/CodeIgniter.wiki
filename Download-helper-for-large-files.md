@@ -1,7 +1,8 @@
 I created a Download helper (CI 2.0) for LARGE files (without increasing your php.ini settings).
 
 MY_download_helper.php (place it in, application > helpers)
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Force Download
@@ -122,6 +123,7 @@ if ( ! function_exists('readfile_chunked'))
 
 /* End of file MY_download_helper.php */
 /* Location: ./application/helpers/MY_download_helper.php */
-[/code]
+
+```
 
 Use it like: [b]force_download('test.txt', './uploads/test.txt');[/b]

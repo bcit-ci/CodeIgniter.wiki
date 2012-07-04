@@ -14,7 +14,8 @@ Extract ZIP files in CodeIgniter without installing any PECL extensions for PHP.
 
 [h3]Usage[/h3]
 
-[code]$this->load->library('unzip');
+```php
+$this->load->library('unzip');
 
 // Optional: Only take out these files, anything else is ignored
 $this->unzip->allow(array('css', 'js', 'png', 'gif', 'jpeg', 'jpg', 'tpl', 'html', 'swf'));
@@ -23,4 +24,5 @@ $this->unzip->allow(array('css', 'js', 'png', 'gif', 'jpeg', 'jpg', 'tpl', 'html
 $this->unzip->extract('uploads/my_archive.zip');
 
 // or specify a destination directory
-$this->unzip->extract('uploads/my_archive.zip', '/path/to/directory/);[/code]
+$this->unzip->extract('uploads/my_archive.zip', '/path/to/directory/);
+```

@@ -1,7 +1,8 @@
 I have created Uploader class used for uploading XML and Image files, using the CI's upload class methods and using Exceptions for better error handling. 
 In order to get it work, you need to create uploads folder in your root folder where you have installed CI or if you have different name for it, you can change the class to suit your needs.
 In your application/libraries folder create new file called Uploader.php and in it place this code:
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 //CodeIgniter improved class to upload XML and Image files.
@@ -253,10 +254,12 @@ class Uploader
 
 //Instantiate singleton object
 $uploader = Uploader::getSingleton();
-[/code]
+
+```
 
 Then in your application/controllers folder, create new controller home.php with the following code:
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Home extends Controller
@@ -319,10 +322,12 @@ class Home extends Controller
         }
     }
 }
-[/code]
+
+```
 
 And in your application/views folder, create the welcome_message.php file.
-[code]
+```php
+
 &lt;?php if(!defined('BASEPATH')) exit('No direct script acess is allowed'); ?&gt;
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html &gt;
@@ -337,7 +342,8 @@ And in your application/views folder, create the welcome_message.php file.
         &lt;?php echo form_close(); ?&gt;
     &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 Exceptions are very powerful way of handling errors, you can suppress the PHP errors and generate your own and handle them as you wish.
 Comments, suggestions and questions are always welcome on:

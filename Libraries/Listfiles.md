@@ -2,7 +2,8 @@
 List all files in given directory that match a given extension(s).
 
 application/libraries/Listfiles.php
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 class Listfiles{
     var $dir= '.';
@@ -59,9 +60,12 @@ class Listfiles{
     }
 }
 ?&gt;
-[/code]
+
+```
 in your controller:
-[code]
+```php
+
 $this->load->library('listfiles', array('jpg', 'jpeg', 'csv'));
 $data['files'] = $this->listfiles->getFiles('dir/to/search');
-[/code]
+
+```

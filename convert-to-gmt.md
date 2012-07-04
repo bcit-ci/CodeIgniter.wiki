@@ -15,7 +15,8 @@ IMPLEMENTATION:
 
 1. Copy the code below and paste it into  /application/helpers/MY_date_helper.php file.
 
-[code]
+```php
+
 // ------------------------------------------------------------------------
 
 /**
@@ -47,19 +48,22 @@ function convert_to_gmt($time = '', $timezone = 'UTC', $dst = FALSE)
     
     return $time;
 }
-[/code]
+
+```
 
 ==================================
 USAGE:
 ==================================
 In your controller:
 
-[code]
+```php
+
 $timezone = 'UM8';
 $local_timestamp = '1140153693';
 $daylight_saving = TRUE;
 
 $gmt_conversion = convert_to_gmt($local_timestamp, $timezone, $daylight_saving);
-[/code]
+
+```
 
 And voila! You have your time in GMT.

@@ -14,10 +14,12 @@ This package includes ReadMe and with Quick Start guide.
 [b]Topic:[/b] [url=http://codeigniter.com/forums/viewthread/96365/]Here[/url]
 
 [size=4][u][b]Changelog[/b][/u][/size]
-[code]
+```php
+
 Version 1.0:
       Script is released.
-[/code]
+
+```
 
 
 [size=6][b][[File:recaptcha.zip|DOWNLOAD]][/b][/size]

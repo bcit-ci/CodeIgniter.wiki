@@ -9,14 +9,17 @@ Download the code from the [url=http://www.ngcoders.com/projax/]Projex Website[/
 then also copy the projax.php file to your CI/libraries folder
 
 open your CI/libraries/projax.php file and change the includes to look like this:
-[code]
+```php
+
 include("JavaScript.php");
 include("Prototype.php");
 include("Scriptaculous.php");
-[/code]
+
+```
 
 Then create a test page in your CI/controller/test.php
-[code]
+```php
+
     function ajax()
     {
         $this->tpl['tpljs'][]  = 'prototype';
@@ -34,7 +37,8 @@ Then create a test page in your CI/controller/test.php
         for($i=1900;$i<2006;$i++)$ret_val.=(strstr($i,$_POST['dob']))?'<li>'.$i.'</li>':'';
         echo '<ul>'.$ret_val.'</ul>';
     }
-[/code]
+
+```
 
 
 [url=http://codeigniter.com/forums/viewthread/46307/]Forum Link[/url]

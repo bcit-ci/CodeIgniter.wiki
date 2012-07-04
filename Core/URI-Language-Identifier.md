@@ -5,14 +5,17 @@ This language class extension allows you to automatically prefix all site urls w
 Somewhere in the site you can provide the user with links allowing them to change their desired language name. http://domain.tld/[color=red][b]en[/b][/color]/controller/method, http://domain.tld/[color=red][b]es[/b][/color]/controller/method, http://domain.tld/[color=red][b]de[/b][/color]/controller/method
  
 [b]application/config/routes.php[/b]
-[code]
+```php
+
 //route example: http://domain.tld/en/controller => http://domain.tld/controller
 $route['(\w{2})/(.*)'] = '$2';
 $route['(\w{2})'] = $route['default_controller'];
-[/code]
+
+```
 
 [b]application/config/config.php[/b]
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | Default Language
@@ -34,10 +37,12 @@ $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english", "ja" => "
 /* hide the language segment (use cookie) */
 $config['lang_ignore'] = TRUE;
 
-[/code]
+
+```
 
 [b]application/core/MY_Lang.php[/b]
-[code]
+```php
+
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 /**
 * Language Identifier
@@ -173,7 +178,8 @@ function t($line) {
     global $LANG;
     return ($t = $LANG->line($line)) ? $t : $line;
 }
-[/code]
+
+```
 
 [h3]Notes[/h3]
 Added translation helper t() to the library.

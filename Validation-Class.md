@@ -1,12 +1,14 @@
 I have a small fix to make validation class more flexible.
 
-[code]
+```php
+
 ...
 &lt;form&gt;
     &lt;input type="text" name="search[query]"&gt;
 &lt;/form&gt;
 ...
-[/code]
+
+```
 
 In this case validation class is not really helpful as we can declare as a rule 
 just field in the first level array. What if you want to have n level array ?
@@ -15,25 +17,32 @@ just field in the first level array. What if you want to have n level array ?
 
 [b]1.[/b] Add just after : 
 
-[code]
+```php
+
 class CI_Validation {
 ...
-[/code]
+
+```
 
 new var
 
-[code]
+```php
+
 var $_inputdata            = array();
-[/code]
+
+```
 
 
 [b]2.[/b] Replace all $_POST vars to : (ctrl+h)
-[code]$this->_inputdata[/code]
+```php
+$this->_inputdata
+```
 
 
 [b]3.[/b] You need to add this function into Validation library : (system/libraries/Validation.php)
 
-[code]
+```php
+
     function parse_rules($data)
     {
         if( ! is_array($data))
@@ -48,12 +57,14 @@ var $_inputdata            = array();
             }
         }
     }
-[/code] 
+
+``` 
 
 
 [b]4.[/b] in [i]set_rules()[/i] function add one line just before foreach :
 
-[code]
+```php
+
     function set_rules($data, $rules = '')
     {
         if ( ! is_array($data))
@@ -71,19 +82,23 @@ var $_inputdata            = array();
             $this->_rules[$key] = $val;
         }
     }
-[/code]
+
+```
 
 [b]Sample : [/b]
 
-[code]
+```php
+
 ...
 &lt;form&gt;
     &lt;input type="text" name="search[query]"&gt;
 &lt;/form&gt;
 ...
-[/code]
 
-[code]
+```
+
+```php
+
     $rules['search,query']  = "required"; 
     // You can add n level array i.e. $rules['level1,level2,level3,level4,...']
     // what will be in fact $_POST['level1']['level2']['level3']['level4'][...]
@@ -93,4 +108,5 @@ var $_inputdata            = array();
     if ($this->CI->validation->run() !== FALSE) {
          echo 'OK';
     }
-[/code]
+
+```

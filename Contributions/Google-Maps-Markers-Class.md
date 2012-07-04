@@ -10,7 +10,8 @@ All you really need to do to make this class work is to provide an array of mark
 
 
 Here is an example controller to it's simplest expression:
-[code]
+```php
+
 $this->load->library('google_maps_markers'); // load the class
 $this->google_maps_markers->initialize();   // initialize the class
         
@@ -23,4 +24,5 @@ $markers = array (  // provide some markers with appropriate information
             "contentString" => "<h1>Home</h1>Where Google Maps Markers Class was written" ) );
 $data['google_maps_markers'] = $this->google_maps_markers->create_map($markers);
 $this->load->view('container_google_maps_markers', $data); // load the view
-[/code]
+
+```

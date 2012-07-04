@@ -2,7 +2,8 @@
 
 Code Igniter supports use of multidimensional arrays as parameters to a table template.
 [h3]Example[/h3]
-[code]<table class="tbl" >
+```php
+<table class="tbl" >
     <thead>
     <tr>
         {fields}
@@ -19,4 +20,5 @@ Code Igniter supports use of multidimensional arrays as parameters to a table te
             </tr>
         {/rows}
     </tbody>
-</table>[/code]
+</table>
+```

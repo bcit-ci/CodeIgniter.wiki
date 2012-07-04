@@ -16,7 +16,8 @@ Benefits
 
 Ok first of all, the updated /system/libraries/Pagination.php file.
 
-[code]
+```php
+
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -313,13 +314,15 @@ class CI_Pagination {
 /* End of file Pagination.php */
 /* Location: ./system/libraries/Pagination.php */
 
-[/code]
+
+```
 
 
 Secondly, a new pagination plugin to keep our controller files a bit cleaner
 So, make a new file here /system/plugins/pagination_pi.php
 
-[code]&lt;?php
+```php
+&lt;?php
 
 /**
  * Initalises pagination config settings and returns the create_links string.
@@ -416,11 +419,13 @@ function get_offset($cur_page_seg, $per_page_val)
      
      return $offset;
 }
-?&gt;[/code]
+?&gt;
+```
 
 Thirdly, our controller file. To use the pagination, add this to the controller.
 
-[code]
+```php
+
         $this->load->model('My_Model', 'sql', TRUE);
         
         //********************SET UP PAGINATION VALUES****************************
@@ -445,11 +450,13 @@ Thirdly, our controller file. To use the pagination, add this to the controller.
         $data['pagination'] = init_paginate($cur_page_seg, $total_rows, $per_page, $per_page_seg, $data['pbase_url']); 
                 
         $this->load->view('path/to/controller', $data);
-[/code]
+
+```
 
 Fourthly, an example function from out model file.
 
-[code]
+```php
+
     function get_records($offset, $limit)
     {
                //add where clause processing here if required
@@ -470,21 +477,25 @@ Fourthly, an example function from out model file.
         else
             return $this->db->get('my_table');
     }
-[/code]
+
+```
 
 Fifthly, our view file. Wherever you want the pagination to be, add this:
 
-[code]
+```php
+
 <div class="pagination" align="left">
     &lt;?php echo $pagination;?&gt;    
 </div>
 &lt;!-- this is the number of records part - an example only --&gt;
 <div align="right"><a href="&lt;?=$pbase_url;?&gt;/10">10</a> | <a href="&lt;?=$pbase_url;?&gt;/20">20</a></div>
-[/code]
+
+```
 
 Sixthly, and also lastly, here is an example css file
 
-[code]
+```php
+
 div.pagination 
 {
     padding: 3px;
@@ -522,7 +533,8 @@ div.pagination span.disabled
     border: 1px solid #EEE;
     color: #DDD;
 }
-[/code]
+
+```
 
 
 Hope it helps someone out there!

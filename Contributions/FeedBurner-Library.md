@@ -20,7 +20,8 @@ Please note that this class requires PHP 5.1.0 with SimpleXML and libxml and the
 
 [b]How to use :[/b]
 
-[code]
+```php
+
 &lt;?php
  
 class Test extends Controller {
@@ -48,12 +49,14 @@ class Test extends Controller {
  
 /* End of file test.php */
 /* Location: ./system/application/controllers/test.php */
-[/code]
+
+```
 
 
 [b]Library's code (system/application/libraries/Feedburner.php):[/b]
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed'); 
 
 /**
@@ -243,4 +246,5 @@ class Feedburner {
 }
 
 ?&gt;
-[/code]
+
+```

@@ -2,7 +2,8 @@ This pagination library builds upon JoostV's MY_Pagination library which offers 
 
 Here's the library file:
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed.');
 
 /**
@@ -196,13 +197,15 @@ class MY_Pagination extends CI_Pagination
 
 /* End of File: my_pagination.php */
 /* Location: ./system/application/libraries/MY_pagination.php */
-[/code]
+
+```
 
 Using the library is very easy. Here's some example code to help you understand how everything works.
 
 First we have our controller (I've already autoloaded the pagination library (see User Guide or just peek into application/config/autoload.php and look for the libraries section and add in "pagination".
 
-[code]
+```php
+
 function index()
 {
         // load the pagination library
@@ -224,11 +227,13 @@ function index()
         $this->load->view('items_list', $data);
 }        
 
-[/code]
+
+```
 
 The view file "items_list" spits out our items into a basic table and has pagination links at both the top and bottom of the table:
 
-[code]
+```php
+
 &lt;?php
 if ($items)
 {
@@ -266,17 +271,20 @@ else
         echo '<p>No items found.</p>';
 }
 ?&gt;
-[/code]
+
+```
 
 The "items_list" view loads the "pagination" view twice, which contains:
 
-[code]
+```php
+
 echo '<div class="results_info">';
 echo '<p class="results_message">';
 echo $results_message;
 echo '.</p>';
 echo $pagination_links;
 echo '</div>';
-[/code]
+
+```
 
 It seems like a nice compact solution to an annoying problem.

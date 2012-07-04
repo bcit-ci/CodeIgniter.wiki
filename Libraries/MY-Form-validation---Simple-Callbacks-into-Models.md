@@ -31,25 +31,31 @@ Let's say we want to assign the [b]_validate_authcode[/b] callback to the [b]aut
 
 [b]callback__validate_authcode[/b]
 _validate_authcode callback is located in the requested [b]Controller[/b] (the default CI's callback behavior)
-[code]
+```php
+
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode');
-[/code]
+
+```
 
 
 
 [b]callback__validate_authcode_model[admin][/b]
 _validate_authcode callback is located in the [b]'admin' Model[/b]
-[code]
+```php
+
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode_model[admin]'); 
-[/code]
+
+```
 
 
 
 [b]callback__validate_authcode_model[public][/b]
 _validate_authcode callback is located in the [b]'public' Model[/b]
-[code]
+```php
+
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode_model[public]'); 
-[/code]
+
+```
 
 
 
@@ -70,7 +76,8 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 
 [b]Snippet from MY_Form_validation.php[/b]
 
-[code]
+```php
+
 // Call the function that corresponds to the rule
 if ($callback === TRUE)
 {
@@ -124,12 +131,14 @@ if ($callback === TRUE)
                 return;
         }
 }
-[/code]
+
+```
 
 
 [b]Snippet from CI's native Form_validation.php (Lines 580 - 606)[/b]
 
-[code]
+```php
+
 // Call the function that corresponds to the rule
 if ($callback === TRUE)
 {
@@ -157,7 +166,8 @@ if ($callback === TRUE)
                 return;
         }
 }
-[/code]
+
+```
 
 
 

@@ -13,7 +13,8 @@ OAuthr is a flexible library that handles your OAuth requests using PHP's cURL l
 <h3>Config-file</h3>
 The config allows you to customize OAuthrs default settings used for requests. It is located at application/config/oauth.php. A blank config looks like this:
 
-[code]
+```php
+
 // Default parameters to be sent on each OAuth request
 $config['oauthr_params'] = array('oauth_consumer_key'     => '',
                                  'oauth_signature_method' => '',
@@ -26,7 +27,8 @@ $config['oauthr_consumer_secret'] = '';
 // Private key used during building RSA-SHA1 signatures.
 // ** Required if you are using the RSA-SHA1 signature method **
 $config['oauthr_private_key']     = '';
-[/code] 
+
+``` 
 
 <i>oauthr_params</i> contains the default parameters that will be sent along with the request. You can add/remove parameters as you like, keep in mind though that according to OAuth standards, the three default parameters above are required for a valid OAuth request. 
 
@@ -40,11 +42,13 @@ Note: <i>oauth_signature_method</i> only allows one of the following three value
 
 OAuthr aims to be only as complex as the user wants. A request can be made in as little as 2 lines of code, but it can also be greatly customized before execution. Here is a basic example of using the library using just the default config settings:
 
-[code]
+```php
+
 $this->load->library('oauthr');
 
 $response = $this->oauthr->request('http://term.ie/oauth/example/request_token.php');
-[/code]
+
+```
 
 Simple as that! The response contains an array of information, for more info check the 'Response' segment below.
 
@@ -53,7 +57,8 @@ Besides the request method, the library offers 2 more methods that allows for cu
 <h4>&raquo; add_param($param, $val) { ... }</h4>
 This method allows you to add/replace parameters to be sent along with your request. If you declare a parameter that is already defined, it is overwritten. Remember the 'oauth_version' => '1.0' parameter from the config? Declaring a new OAuth version will overwrite that current parameter. Like so:
 
-[code]
+```php
+
 $this->oauthr->add_param('oauth_version', '2.0');
 
 // add_param also allows arrays as input! Like so:
@@ -61,13 +66,15 @@ $params = array('oauth_version' => '2.0',
                 'somethingelse' => 'blah');
 
 $this->oauthr->add_param($params);
-[/code]
+
+```
 
 <h4>&raquo; add_opt($opt, $val) { ... }</h4>
 This method allows you to add/replace cURL options that are set before a request.
 As with add_param, any options already defined are overwritten. One difference here though is that $opt should be a <i>constant</i>, <i>not</i> a variable. Like so:
 
-[code]
+```php
+
 $this->oauthr->add_opt(CURLOPT_BUFFERSIZE, 200); // This will work
 $this->oauthr->add_opt('CURLOPT_BUFFERSIZE', 200); // This will NOT work!
 
@@ -76,12 +83,14 @@ $opts = array(CURLOPT_BUFFERSIZE     => 200,
               CURLOPT_CONNECTTIMEOUT => 0);
 
 $this->oauthr->add_opt($opts);
-[/code]
+
+```
 
 <h4>&raquo; request($url, $method = 'POST') { ... }</h4>
 One thing to note regarding the request method is that it by default uses the 'POST' HTTP method to transfer your request. If you wish to change it to 'GET', simply add that as your second parameter. Let's take a look at a more "complex" request:
 
-[code]
+```php
+
 $this->load->library('oauthr');
 
 $opts = array(CURLOPT_BUFFERSIZE     => 200,
@@ -97,7 +106,8 @@ $this->oauthr->add_param($params);
 $response = $this->oauthr->request('http://term.ie/oauth/example/request_token.php', 'GET');
 
 var_dump($response);
-[/code]
+
+```
 
 Note here that we call the add_param and add_opt methods <i>before</i> the request method, as we obviously want these settings to apply before the request is made.
 

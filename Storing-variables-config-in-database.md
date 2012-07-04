@@ -4,15 +4,18 @@
 Simplifies storing variables in database, for example configuration variables.
 This library is for php5 only.
 
-[code]
+```php
+
 CREATE TABLE IF NOT EXISTS `config` (
   `key` varchar(255) NOT NULL,
   `value` text NOT NULL,
   PRIMARY KEY  (`key`)
 )
-[/code]
 
-[code]
+```
+
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Dbvars Library
@@ -88,4 +91,5 @@ class Dbvars {
     }    
 }
 ?&gt;
-[/code]
+
+```

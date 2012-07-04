@@ -12,7 +12,8 @@ Version 1.0 (05.08.2009): Initial release
 [url=http://codeigniter.com/forums/viewthread/125350/]phpBB3 library at codeigniter.com forums[/url]
 
 [h2]Code[/h2]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter phpBB3 Library
@@ -322,13 +323,15 @@ class Phpbb_library
 }
 
 /* End of file phpbb_library.php */
-/* Location: ./application/libraries/phpbb_library.php */[/code]
+/* Location: ./application/libraries/phpbb_library.php */
+```
 
 [h2]Usage example[/h2]
 
 This really short and simple example will display the username, user ID and the groups which the currently logged-in user belongs to (I'm sure you get the idea).
 
-[code]&lt;?php
+```php
+&lt;?php
 
 class Phpbb_library_test extends Controller
 {
@@ -362,4 +365,5 @@ class Phpbb_library_test extends Controller
     }
 }
 
-?&gt;[/code]
+?&gt;
+```

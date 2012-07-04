@@ -4,7 +4,8 @@ This library requires PHP 5, JSON, and cURL to function.  For this library to wo
 
 This library is very easy to use.  Here is a basic Engage controller (which is used as the token URL).
 
-[code]
+```php
+
 class Engage_login extends Controller{
     function __construct(){
         parent::__construct();
@@ -26,7 +27,8 @@ class Engage_login extends Controller{
         print_r($response);
     }
 }
-[/code]
+
+```
 
 Basically, the token is passed to the library, then the authinfo method is called.  That method returns the user's info (as per the Engage API).  After that it's up to you.  In my example the user's profile is saved in flashdata then the page redirects to the users page.
 

@@ -16,7 +16,8 @@ Rename the [b]index.php[/b] file in the application's root directory - to, say, 
 
 This alone will take you off the air.  For added points, you can pop in a temporary file - either index.php or index.html (both should work equally well), with contents like this (adjust to taste)
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;
@@ -27,4 +28,5 @@ Site off air temporarily
 The site is off the air temporarily - please try again in an hour.
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```

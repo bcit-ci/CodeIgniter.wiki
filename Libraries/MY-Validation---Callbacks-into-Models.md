@@ -1,16 +1,19 @@
 [[Category:Libraries::Validation]] | [[Category:Libraries::Community]]
  
 Setting Up:
-[code]
+```php
+
         $this->validation->set_rules(array(
             'username'    => 'trim|required|callback_users_model->is_unique[username]',
             'password'    => 'trim|required|matches[confirm]',
         ));
 
-[/code]
+
+```
 
 The callback function in users_model
-[code]
+```php
+
     /**
      * Validation callback
      **/
@@ -20,12 +23,14 @@ The callback function in users_model
         return (bool)(!$this->findBy("{$field} = '{$value}'"));
     }
 
-[/code]
+
+```
  
 This is a more advanced version of the previous callbacks into models extension. You must pass the calling object to the Validation class. ie: $this->validation->run($this); 
  
 application/libraries/MY_Validation.php
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -264,4 +269,5 @@ class MY_Validation extends CI_Validation
         return FALSE;
     }
 }
-[/code]
+
+```

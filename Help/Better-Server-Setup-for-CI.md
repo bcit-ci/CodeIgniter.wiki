@@ -24,7 +24,8 @@ Fortunately, this is easy to do with CI!
 
 Assuming that your home folder is named "homefolder", the basic CI installation on most web servers gives you this folder structure:
 
-[code]
+```php
+
   homefolder
     public_html
       index.php
@@ -34,11 +35,13 @@ Assuming that your home folder is named "homefolder", the basic CI installation 
         codeigniter
         fonts
         etc...
-[/code]
+
+```
 
 What we want is this:
 
-[code]
+```php
+
   homefolder
     app
       controllers
@@ -55,53 +58,68 @@ What we want is this:
       index.php
       css
       etc...
-[/code]
+
+```
 
 The steps to set this up, from the default setup folder, are quite simple:
 
 1. Move the [i]system[/i] folder from the [i]public_html[/i] directory up one level to your home directory.
 
-[code]
+```php
+
   ~# mv public_html/system .
-[/code]
+
+```
 
 2. Move the [i]system/application[/i] folder up one level to  your home directory.
 
-[code]
+```php
+
   ~# mv system/application ./app
-[/code]
+
+```
 
 3. Rename the [i]system[/i] folder to [i]ci[/i] (or whatever you want; something more descriptive is good)
 
-[code]
+```php
+
   ~# mv system ci
-[/code]
+
+```
 
 4. Edit the [i]index.php[/i] file in your public_html directory, and change the following lines:
 
 From: 
 
-[code]
+```php
+
   $system_folder = "system";
-[/code]
+
+```
 
 ..to..
 
-[code]
+```php
+
   $system_folder = "../ci";
-[/code]
+
+```
 
 ..and then change:
 
-[code]
+```php
+
   $application_folder = "application";
-[/code]
+
+```
 
 ..to..
 
-[code]
+```php
+
   $application_folder = "../app";
-[/code]
+
+```
 
 And that's it!
 

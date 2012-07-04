@@ -7,20 +7,23 @@ I have modified their code slightly and put it in a nice, pretty CodeIgniter wra
 
 The following table is required for the caching functionality of the library.
 
-[code]
+```php
+
 CREATE TABLE geocode_cache (
 id int(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
 lng double NOT NULL,
 lat double NOT NULL,
 query varchar(255) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL
 );
-[/code]
+
+```
 
 Then, all you need to do is copy the GMap.php and JSMin.php files to your code igniter library directory.
 
 A quick tutorial. To generate a very basic map, with a marker generated from an address?
 
-[code]
+```php
+
 $this->load->library('GMap');
 
 $this->gmap->GoogleMapAPI();
@@ -40,11 +43,13 @@ $data['map'] = $this->gmap->printMap();
 $data['sidebar'] = $this->gmap->printSidebar();
 
 $this->load->view('template',$data);
-[/code]
+
+```
 
 Your template file should look similar to the following?
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;Map Test&lt;/title&gt;
@@ -57,7 +62,8 @@ Your template file should look similar to the following?
 &lt;?php echo $sidebar; ?&gt;
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 This library supports almost every feature present in the new google maps api version 3 and as such is incredibly full featured.
 

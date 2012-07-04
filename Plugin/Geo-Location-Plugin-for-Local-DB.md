@@ -14,7 +14,8 @@ Which is based on [url=http://ipinfodb.com/ip_location_api.php] IP Address Geolo
 - Copy the code and create a file as [em]geo_location_db_pi.php[/em], Place the file into your system/plugins folder.
 
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Geo Location Plugin for Local DB
@@ -123,4 +124,5 @@ if (!function_exists('get_geolocation')) {
 }
 /* End of file geo_location_db_pi.php */
 /* Location: ./system/plugins/geo_location_db_pi.php */
-[/code]
+
+```

@@ -4,7 +4,8 @@ Note that errors configured with this new method will be displayed [b]regardless
 
 Here's the code which you can save in [b]application/libraries/MY_Validation.php[/b], or, if you're already extending Validation, add this method to your extension.
 
-[code]&lt;?php
+```php
+&lt;?php
 
 class MY_Validation extends CI_Validation {
 
@@ -31,7 +32,8 @@ class MY_Validation extends CI_Validation {
       }     
    }
    
-}[/code]
+}
+```
 
 [size=4][b]How to use set_errors()[/b][/size]
 
@@ -39,7 +41,8 @@ This extension creates a [b]$this->validation->set_errors()[/b] method. Because 
 
 Consider this in a controller:
 
-[code]
+```php
+
 [...]
       // Run Validation
       if (!$this->validation->run())
@@ -52,15 +55,18 @@ Consider this in a controller:
          {
             $form['error'] = $this->validation->error_string;
 [...]
-[/code]
+
+```
 
 Just like the set_fields and set_rules methods, set_errors accepts an array where the keys correspond to your input field names, and values are the errors you want to display. (Tip: Always use the language library to allow your custom errors be translated. My example above omits this behavior for sake of brevity.)
 
 Also note that your supplied messages get sprintf'd, so you can include the submitted value in your error!
 
-[code]$this->validation->set_errors(array('email' => "'%s' is not a valid email address."));
+```php
+$this->validation->set_errors(array('email' => "'%s' is not a valid email address."));
 
-// "'colin@website' is not a valid email address."[/code]
+// "'colin@website' is not a valid email address."
+```
 
 [i]Remember to use %1$s if the field value appears more than once in your message.[/i]
 

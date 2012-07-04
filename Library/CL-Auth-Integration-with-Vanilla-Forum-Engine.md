@@ -36,16 +36,19 @@ in [b]/conf/database.php[/b], add the following lines before the closing php bra
 
 replace "YOUR USER TABLE NAME HERE" with the actual name of your User table. I used a prefix for my user table, but the default CL auth table is "users".
 
-[code]
+```php
+
 //Integrate with CI here
 $DatabaseTables['User'] = 'YOUR USER TABLE NAME HERE';
 include 'ci_integration_database.php';
 // End CI integration
-[/code]
+
+```
 
 Now you must create the [b]CI_integration_database.php[/b]. In this file you are going to map the appropriate columns of your user table to Vanilla's DB schema.
 
-[code]
+```php
+
 &lt;?php
 // Vanilla-CI Authentication Integration
 
@@ -71,12 +74,14 @@ $DatabaseColumns['User']['active_time'] = 'active_time';
 $DatabaseColumns['User']['modified'] = 'modified';
 
 ?&gt;
-[/code]
+
+```
 
 Now you have to add the extra columns in Vanilla's user table to your User table. Hope I didn't mix anyone up there. It's simple, just run the following SQL code in your favorite Mysql Database management software, most likely it will be phpmyadmin, (Pay close attention to the warning):
 WARNING: The "users" in this script should be replaced by your table name if it is something besides "users". 
 
-[code]
+```php
+
 ALTER TABLE users
 ADD RoleID int(2) NOT NULL default '3',
 ADD StyleID int(3) NOT NULL default '1',
@@ -109,11 +114,13 @@ ADD SendNewApplicantNotifications enum('1','0') NOT NULL default '0',
 ADD KEY `user_role` (`RoleID`),
 ADD KEY `user_style` (`StyleID`),
 ADD KEY `user_name` (`username`); 
-[/code]
+
+```
 
 Now you have to give your CI user the same Superadmin rights as the Vanilla Superadmin you created when you first installed Vanilla. Use the following SQL to achieve this and remember that we still need to change the "users" name here if our table uses a different name for "users".
 
-[code]
+```php
+
 update users set
     RoleID=(select RoleID from LUM_User where id=1),
     StyleID=(select StyleID from LUM_User where id=1),
@@ -143,7 +150,8 @@ update users set
     Preferences=(select Preferences from LUM_User where id=1),
     SendNewApplicantNotifications=(select SendNewApplicantNotifications from LUM_User where id=1)
     where id=1; 
-[/code]
+
+```
 
 [b]Now for the business end of it all.[/b]
 
@@ -151,15 +159,18 @@ The authenticator class is the class that makes the magic happen in Vanilla. It 
 
 Add the following to [b]/conf/settings.php[/b]
 
-[code]
+```php
+
 // CI integration
 $Configuration['AUTHENTICATION_MODULE'] = 'People/People.Class.CI_Authenticator.php';
 $Configuration['SAFE_REDIRECT'] = '../index.php/auth/';
-[/code]
+
+```
 
 Now we must create the [b]People.Class.CI_Authenticator.php[/b]. We are going to place this file in the [b]/library/People/[/b] folder.
 
-[code]
+```php
+
 &lt;?php
 /*
 * Copyright 2003 Mark O'Sullivan
@@ -309,7 +320,8 @@ class Authenticator {
    }
 }
 ?&gt;
-[/code]
+
+```
 
 Finally, we need to place one final touch on it all. Go to your "[b]themes[/b]" folder in Vanilla. Make a copy of the "[b]vanilla[/b]" folder found there. Name this copy whatever you would like, for our purposes we will call this folder "[b]Vanilla_2[/b]". This will provide you with a new theme/styling template that you can use to make changes to the look and feel of your forum. 
 
@@ -317,7 +329,8 @@ Go back to the "[b]themes[/b]" folder, make a copy of the [b]head.php[/b], [b]me
 
 Now open up the [b]menu.php[/b] in your new theme folder and find the section at the top that looks like this:
 
-[code]
+```php
+
 echo '<div id="Session">';
     if ($this->Context->Session->UserID > 0) {
         echo str_replace('//1',
@@ -327,11 +340,13 @@ echo '<div id="Session">';
         echo $this->Context->GetDefinition('NotSignedIn').' (<a >Context->Configuration['SIGNIN_URL'], 'ReturnUrl='.GetRequestUri()).'">'.$this->Context->GetDefinition('SignIn').'</a>)';
     }
     echo '</div>';
-[/code]
+
+```
 
 Replace it all with the following:
 
-[code]
+```php
+
 ?&gt; 
 
 &lt;?php echo '<div id="Session">'; ?&gt;
@@ -350,7 +365,8 @@ Replace it all with the following:
 &lt;?php  echo '</div>'; ?&gt; 
 
 &lt;?php
-[/code]
+
+```
 
 If you've installed CL Auth and Codeigniter properly, then you should now be able to log into CL Auth using [b]Your Website URL/auth/login[/b] and have your session/cookie carry over to Vanilla.
 

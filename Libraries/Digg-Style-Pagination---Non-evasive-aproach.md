@@ -7,7 +7,8 @@ I personally liked it very much and helped a lot, but i wanted a different appro
 
 The only thing needed is to create a file named MY_Pagination.php and place it under the application/libaries folder so it gets loaded automatically when the Pagination library is loaded. Open that file and copy/paste the following code:
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -229,14 +230,16 @@ class MY_Pagination extends CI_Pagination
 
 }
 ?&gt;
-[/code]
+
+```
 
 This will replace the create_links() function that the Pagination library uses to generate the page links.
 You're done! You now have Digg like functionality in the pagination. It will work exactly the same as the default lib so you don't have to change anything.
 
 If you want to add the look, you can create a css file with the code that woopsicle kindly provided:
 
-[code]
+```php
+
 div.pagination
 {
     padding: 3px;
@@ -274,15 +277,18 @@ div.pagination span.disabled
     border: 1px solid #EEE;
     color: #DDD;
 }
-[/code]
+
+```
 
 And then 
 
-[code]
+```php
+
 <div class="pagination">
 &lt;?=$this->pagination->create_links();?&gt;
 </div>
-[/code]
+
+```
 
 Thats all, hope it helps. If you have anything to add/optimize please do.
 

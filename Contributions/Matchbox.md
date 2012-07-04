@@ -31,9 +31,13 @@ To access your controller, you go to [b]http://example.com/index.php/MODULE-NAME
 Where things start to get interesting, is when you need to load resources  or helpers from your controllers. If the resource is located in the same module or in your application directory, they can be loaded as usual (unless [b]strict mode[/b] is enabled, which is explained futher down the page).
 
 However, if you need to load resource from another module than the one the controller resides in you'll have to tell Matchbox what module to look inside. You do this by either adding the module name as the last argument when using regular load calls.
-[code]$this->load->model('blog_model', '', FALSE, 'my_other_module');[/code]
+```php
+$this->load->model('blog_model', '', FALSE, 'my_other_module');
+```
 Or alternatively, you can prefix the load call with 'module_', in which case the module name is the first argument.
-[code]$this->load->module_model('my_other_module', 'blog_model');[/code]
+```php
+$this->load->module_model('my_other_module', 'blog_model');
+```
 
 [h3]Configuration files in modules[/h3]
 You can also make custom routes.php and autoload.php configuration files for your modules. Simply copy a regular CodeIgniter routes.php or autoload.php into your modules config directory and edit them to your liking.
@@ -47,7 +51,9 @@ You can configure your Matchbox installation by editing the [b]application/confi
 
 [h3]Module directories[/h3]
 By default, modules are located only in [b]APPPATH/modules/[/b], however this can be configured using the 'paths' config item in the matchbox configuration file. So if you want modules in both your application and system folders change the config item to the following.
-[code]$config['paths'] = array(APPPATH.'modules', BASEPATH.'modules');[/code]
+```php
+$config['paths'] = array(APPPATH.'modules', BASEPATH.'modules');
+```
 
 [h3]Caller Detection[/h3]
 Matchbox is able to determine where a certain load call originates from using backtraces. What this means, is that even your request starts in a regular controller, and that controller loads a library in a module and that library attempts to load a model, Matchbox will now that the calling library is located in a certain module and attempt to find the model accordingly.
@@ -55,13 +61,17 @@ Matchbox is able to determine where a certain load call originates from using ba
 [b]However[/b], if you have, say, a custom view library that you call instead of the regular loading of views, and that library is located in your application folder then if a module controller calls said library to load a view in the same module, then Matchbox will think that the view is located in your application directory, because the final view request comes from the custom view library located in the application folder.
 
 To remedy this, you can add your custom view library the the [b]caller[/b] configuration array in the matchbox configuration file.
-[code]$config['callers'] = array(APPPATH.'libraries/Custom_view_lib.php');[/code]
+```php
+$config['callers'] = array(APPPATH.'libraries/Custom_view_lib.php');
+```
 
 [h3]Strict mode[/h3]
 In the Matchbox configuration file is a [b]strict[/b] config item than can be either TRUE or FALSE.
 
 By default strict mode is disabled. This means that Matchbox will do several additional checks when performing searches for controllers and other resources. For instance, when the uri only contains a module name, Matchbox will attempt to find a controller with the same name as the module, but not with strict mode enabled. More importantly, with strict mode enabled, $this->load->something calls will only search for resources in the current module (and system directory) but not in the application directory. So if a module controller needs to load a helper from the application directory you must specifically do it like so:
-[code]$this->load->module_helper(APPPATH, 'some_helper')[/code]
+```php
+$this->load->module_helper(APPPATH, 'some_helper')
+```
 
 The simple reason why you'd want to have strict mode enabled is that it speeds up your application. So you might wanna have strict mode enabled during development, and then go through your code and enable it for production.
 

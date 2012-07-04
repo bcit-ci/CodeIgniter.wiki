@@ -2,7 +2,8 @@
 
 Use this helper to parse strings and turn BBCode style tags into basic HTML with settings available to offer protection from reprobate types who post enormous images.
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -63,4 +64,5 @@ return preg_replace($find, $replace, $str);
 
 }
 
-?&gt;[/code]
+?&gt;
+```

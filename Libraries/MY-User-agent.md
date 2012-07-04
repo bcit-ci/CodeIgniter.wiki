@@ -1,6 +1,7 @@
 [[Category:Libraries::Extended]]
 add the methods you think are useful
-[code]
+```php
+
 class MY_User_agent extends CI_User_agent
 {
     function MY_User_agent()
@@ -21,4 +22,5 @@ class MY_User_agent extends CI_User_agent
         }
     }
 }
-[/code]
+
+```

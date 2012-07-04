@@ -41,35 +41,49 @@ The variables are divided into three sections : page parts, general variables an
 
 - [b]Part parts[/b] : 
 there are two prefixes used:
--- [b]partials_[/b] :  this is a comma delimited string which holds the variable names     used in the master pages. The second part has to be the file name of the master view file, for example[code]$config['partials_layout'] = 'header,main,footer';[/code]
--- [b]part_[/b] : these variables define the default view files, for example [code]$config['part_main'] = 'main';[/code]
+-- [b]partials_[/b] :  this is a comma delimited string which holds the variable names     used in the master pages. The second part has to be the file name of the master view file, for example```php
+$config['partials_layout'] = 'header,main,footer';
+```
+-- [b]part_[/b] : these variables define the default view files, for example ```php
+$config['part_main'] = 'main';
+```
 1.5 behaviour for part_ :
 use the prefixes view/ and ctrl/ for the value.
-[code]$config['part_main'] = 'view/main';[/code]
+```php
+$config['part_main'] = 'view/main';
+```
 
 - [b]general and partial variables[/b] : 
 the prefix used for these variables is var_. A general variable has 3 sections and a partial variables 4. the second section is the master view file and the third section is the partial view file. The last section is always the variable name used in the view file&#40;s&#41;.
 general example : 
-[code]$config['var_layout_pagetitle'] = 'Welcome';[/code]
+```php
+$config['var_layout_pagetitle'] = 'Welcome';
+```
 partial example : 
-[code]$config['var_layout_main_title'] = 'Hello';[/code]
+```php
+$config['var_layout_main_title'] = 'Hello';
+```
 
 [b]The general variable gets overwritten by the partial variable with the same name and the partial variable gets overwritten by the controller variable for that partial.[/b]
-[code]// config
+```php
+// config
 $config['var_layout_title'] = 'Hello';
 $config['var_layout_main_title'] = 'Hello partial';
 // controller
 $vars['main']['title'] = 'Hello controller';
-// shows Hello controller[/code]
+// shows Hello controller
+```
 
 tip : if you have several variables with the same content or same filestructure make a variable and use that instead of defining each variable seperate.
-[code]$emptystr = '';
+```php
+$emptystr = '';
 $config['var_layout_main_input1'] = $emptystr;
 $config['var_layout_main_input2'] = $emptystr;
 
 $deepview = 'folder1/folder2/folder3/view';
 $config['var_layout_'.deepview.'_input1'] = '';
-$config['var_layout_'.deepview.'_input2'] = '';[/code]
+$config['var_layout_'.deepview.'_input2'] = '';
+```
 
 [h4]views/layout.php[/h4]
 As this master view file is defined as default in the library. For now the master view file can only be changed in the controllers. 
@@ -80,21 +94,31 @@ I explained the use of the config file above so now we are going to explore how 
 In the config/autoload.php file add Simpleview to the libraries array and simpleview to the config array.
 
 To view the page with the default configuration just add 
-[code]$this->simpleview->view();[/code]
+```php
+$this->simpleview->view();
+```
 1.5
-[code]$this->simpleview->viewpage();[/code]
+```php
+$this->simpleview->viewpage();
+```
 
 The view method has two arguments: $vars and $parts
 - $vars is an array that can be used for general and partial variables. General variables have as the first key an empty string, for the partial variables the first key is the variable name used in the master view file. The second key is the variable name.
-[code]$var['']['pagetitle'] = 'Welcome 2';
-$var['main']['input1'] = 'name';[/code]
+```php
+$var['']['pagetitle'] = 'Welcome 2';
+$var['main']['input1'] = 'name';
+```
 
 - $parts is an array where the first key is the variable name used in the master view file. A predefined variable master is used to switch the master view file.
-[code]$parts['main'] = 'main2';
-$parts['master'] = 'layout2';[/code]
+```php
+$parts['main'] = 'main2';
+$parts['master'] = 'layout2';
+```
 1.5
-[code]$parts['main'] = 'view/main2';
-$parts['master'] = 'layout2';[/code]
+```php
+$parts['main'] = 'view/main2';
+$parts['master'] = 'layout2';
+```
 
 the $vars array is the first argument and the $parts array the second.
 

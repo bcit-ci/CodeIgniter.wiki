@@ -52,9 +52,11 @@ In general, the process is simple:
 You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as [b]INSERTs[/b]) do not return a database object, so you can't free() them.  With [i]very many[/i] INSERTs this can really bite you, as CI defaults to saving all your queries.
 
 An [i]undocumented[/i] CI feature is available to turn this off:
-[code]
+```php
+
 $this->db->save_queries = false;
-[/code]
+
+```
 
 There may be performance (caching) issues associated with disabling this across the board - ie. caution and experimentation is indicated.
 
@@ -71,22 +73,28 @@ Turn on [url="http://codeigniter.com/user_guide/general/profiling.html"]profilin
 
 [b]Answer 2[/b]
 You can do this before your query:
-[code]
+```php
+
 $this->db->_compile_select();
-[/code]
+
+```
  .. and then this, once you've run the query:
-[code]
+```php
+
 $this->db->last_query();
-[/code]
+
+```
 
 
 
 [h3]How do I do a COUNT('foo') using the Active Record functions?[/h3]
 You need to use the SQL [b]AS[/b] feature, where you assign a new name to a piece of data, viz:
-[code]
+```php
+
 $this->db->select("COUNT('foo') AS foo_count", FALSE);
 // Run your query, and then use the foo_count variable.
-[/code]
+
+```
 Refer to the CI User Manual's section on [url="/user_guide/database/active_record.html"]Active Record Class[/url] for more information.
 
 
@@ -97,16 +105,19 @@ Refer to the CI User Manual's section on [url="/user_guide/database/active_recor
 If you JOIN two tables that share an identically named column, your result set will include only one column with that name.
 
 The simple answer is to use the [b]AS[/b] feature, as described for the previous [b]COUNT('foo') AS foo_count[/b] question.  This works best when you are SELECTING specific columns.  For example:
-[code]
+```php
+
 $this->db->select ("foo.id AS foo_id, bar.id AS bar_id, ... ");
 
 // Results will include: foo_id, bar_id
-[/code]
+
+```
 
 In [i]general[/i] terms you should strive to specify all your SELECT fields - it reduces load on the database and network, memory requirements, and (arguably) also contentions and bugs.  SELECT(*) constructs are, by definition, heavier.  However there are times when, for various reasons, you want to use a SELECT(*).
 
 You can work around the problem by redefining your AS casts [i]after[/i] the SELECT(*) - these have been shown in separate function calls to highlight what we're doing here.
-[code]
+```php
+
 // A select("*") is the assumed default, but ONLY ABSENT any other ->select() calls
 $this->db->select ("*");
 
@@ -137,7 +148,8 @@ Array
     [1] => Array
         (
 . . .
-[/code]
+
+```
 
 To clarify:
  1.  The [b][id][/b] field should be ignored - the contents is predictable, as it will reflect the most recent JOINed table with an [b]id[/b] column - but using it will inspire ambiguity.  We basically just discard it for the sake of coding consistency and clarity.
@@ -151,21 +163,27 @@ To clarify:
 [h3]How do I emulate a [b]BETWEEN[/b] clause using AR?[/h3]
 
 With MySQL you can do a query like this:
-[code]
+```php
+
 SELECT ‘whatever’ FROM ‘tablename’ WHERE ‘field_name’ BETWEEN ‘lower_value’ AND ‘higher_value’;
-[/code]
+
+```
 
 There's two obvious ways you can effect this with AR:
-[code]
+```php
+
 // First
 $this->db->where('field_name >=', $lower_value);
 $this->db->where('field_name <=', $higher_value);
-[/code]
 
-[code]
+```
+
+```php
+
 // Second
 $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
-[/code]
+
+```
 
 
 
@@ -178,9 +196,11 @@ $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
 [i][color=grey](Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)[/color][/i]
 
 This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
-[code]
+```php
+
 $foo = $this->db->insert_id();
-[/code]
+
+```
 
 
 
@@ -190,9 +210,11 @@ $foo = $this->db->insert_id();
 [h3]How can I tell if an UPDATE was successful, or how many rows were updated?[/h3]
 
 The [url="/user_guide/database/helpers.html"]AR Helpers[/url] page suggests this construct will work for you:
-[code]
+```php
+
 $x = $this->db->affected_rows();
-[/code]
+
+```
 
 Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] provides some cautionary words for MySQL users.  Specifically:
 [quote][i]"When using UPDATE, MySQL will not update columns where the new value is the same as the old value. This creates the possibility that mysql_affected_rows() may not actually equal the number of rows matched, only the number of rows that were literally affected by the query."
@@ -208,17 +230,21 @@ Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]
 [h3]How can I tell if a DELETE was successful, or how many rows were deleted?[/h3]
 
 The [url="/user_guide/database/helpers.html"]AR Helpers[/url] page suggests this construct will work for you:
-[code]
+```php
+
 $x = $this->db->affected_rows();
-[/code]
+
+```
 
 This page also provides a caveat for MySQL users.  The affected_rows() function lives in (system/database/drivers/mysql/mysql_driver.php) and is simply this:
-[code]
+```php
+
     function affected_rows()
     {
         return @mysql_affected_rows($this->conn_id);
     }
-[/code]
+
+```
 
 Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] reveals the underlying function has its own caveats.  Btw, the [i]delete hack[/i] mentioned is located at line 47 of the [b]mysql_driver.php[/b] file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
 

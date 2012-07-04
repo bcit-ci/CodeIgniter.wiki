@@ -40,30 +40,36 @@ I was unable to get HMAC signatures to work with google so I ended up going with
 
 
 Here is the first call to load the library (I put my key and secret into a config file for easy access and changing):
-[code]
+```php
+
 
 $params['key'] = $this->config->item('google_consumer_key');
 $params['secret'] = $this->config->item('google_consumer_secret');
 $this->load->library('google_oauth', $params);
 
-[/code]
+
+```
 
 
 You can change the signing algorithm and http method by setting the following in your params array.
 
-[code]
+```php
+
 $params['method'] = "POST";
 $params['algorithm'] = "HMAC-SHA1";
-[/code]
+
+```
 
 If you do not define these parameters they default to GET and RSA-SHA1 respectively. 
 
 
 Next we will start by getting a request token 
-[code]
+```php
+
 $service_url = $this->google_oauth->get_request_token(site_url("/user/youtube_access"));
 redirect($service_url);
-[/code]
+
+```
 You need to specify a url to redirect back to after the user has authorized the request token. This method will return a url to the service you wish to authenticate with all you need to do is redirect to the service url. 
 
 NOTE: If you are using HMAC signing then the get_request_token method will return an array with keys "token_secret" and "redirect". You will want to temporarily store the token secret value as you will use it in the access step. Then redirect to the "redirect" value. 
@@ -73,18 +79,22 @@ After this things go out of your hands your user is presented with a page to log
 
 
 Assuming we are successful the service redirect back to our site to the url we specified. In this case its http://www.example.com/index.php/user/youtube_access but at the end of this url they have tacked on an oauth_token and oauth_verifier. I tried using all kinds of things to get at these but since CI doesn't offer much support for GET I was finally successful with parsing $_SERVER['REQUEST_URI']. Anyway if you are able to get at these variables you can pass them into the access method if not it will attempt to get them itself so its probably best if you just let it do its thing. We need to reload the library since we left our site.
-[code]
+```php
+
 $params['key'] = $this->config->item('google_consumer_key');
 $params['secret'] = $this->config->item('google_consumer_secret');
 
 $this->load->library('google_oauth', $params);
 $oauth = $this->google_oauth->get_access_token();
-[/code]
+
+```
 
 NOTE: If you are using HMAC signing you need to specify the token_secret you got from the request step as the second parameter of this method. So 
-[code]
+```php
+
 $oauth = $this->google_oauth->get_access_token(false, $token_secret);
-[/code]
+
+```
 
 
 
@@ -95,7 +105,8 @@ Now you have an access token and can make google service requests on your users 
 
 
 Here are both methods from my controller (I use RSA signing):
-[code]
+```php
+
 public function youtube_request()
 {
     $params['key'] = $this->config->item('google_consumer_key');
@@ -118,11 +129,13 @@ public function youtube_access()
         
     redirect(site_url());
 }
-[/code]
+
+```
 
 If you were going to use HMAC signing it would look like this:
 
-[code]
+```php
+
 
 public function youtube_request()
 {
@@ -156,7 +169,8 @@ public function youtube_access()
     redirect(site_url());
 }
 
-[/code]
+
+```
 
 Let me know if you have any questions in the comments. I will be releasing a YouTube api once I get the code cleaned up a bit that will incorporate the OAuth access token you retrieve. So keep an eye out for that.
 

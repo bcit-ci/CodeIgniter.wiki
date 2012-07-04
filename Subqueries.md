@@ -4,23 +4,30 @@ It supports SELECT, JOIN, FROM (and other statements, I guess).  It also support
 DOWNLOAD (From GitHub): [url=https://github.com/NTICompass/CodeIgniter-Subqueries]https://github.com/NTICompass/CodeIgniter-Subqueries[/url]
 
 Example 1 (SELECT):
-[code]
-SELECT `word`, (SELECT `number` FROM (`numbers`) WHERE `numberID` = 2) AS number FROM (`words`) WHERE `wordID` = 3
-[/code]
+```php
 
-[code]
+SELECT `word`, (SELECT `number` FROM (`numbers`) WHERE `numberID` = 2) AS number FROM (`words`) WHERE `wordID` = 3
+
+```
+
+```php
+
 $this->db->select('word')->from('words')->where('wordID', 3);
 $sub = $this->subquery->start_subquery('select');
 $sub->select('number')->from('numbers')->where('numberID', 2);
 $this->subquery->end_subquery('number');
-[/code]
+
+```
 
 Example 2 (FROM):
-[code]
-SELECT `test`, `test2` FROM ((SELECT 3 AS test) AS testing, (SELECT 4 AS test2) AS testing2)
-[/code]
+```php
 
-[code]
+SELECT `test`, `test2` FROM ((SELECT 3 AS test) AS testing, (SELECT 4 AS test2) AS testing2)
+
+```
+
+```php
+
 $this->db->select('test');
 $sub = $this->subquery->start_subquery('from');
 $sub->select('3 AS test', false);
@@ -29,7 +36,8 @@ $this->db->select('test2');
 $sub = $this->subquery->start_subquery('from');
 $sub->select('4 AS test2', false);
 $this->subquery->end_subquery('testing2');
-[/code]
+
+```
 
 Methods:
 [quote]start_subquery($statement, $join_type, $join_on) - Opens a subquery, and returns a DB object.  Call all active record methods on this object.

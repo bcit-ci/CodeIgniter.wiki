@@ -1,7 +1,8 @@
 Adjusting the storages paths of the CI cache can be labor-intensive, so I decided to make it a little less expensive.  Make this mod to MY_Output and you should be able to plug in Suffix Cache, Slightly Better Caching, or make any other adjustments to the CI caching conventions -- all from one spot.
 
 I've included snippets for the two Cache libraries mentioned above.
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -141,10 +142,12 @@ class MY_Output extends CI_Output {
 
 /* End of file MY_Output.php */
 /* Location: ./system/application/libraries/MY_Output.php */
-[/code]
+
+```
 
 Make edits to _display_cache() and _write_cache like so:
-[code]
+```php
+
     // --------------------------------------------------------------------
     
     /**
@@ -183,8 +186,10 @@ Make edits to _display_cache() and _write_cache like so:
             return FALSE;
         }
 // etc...
-[/code]
-[code]
+
+```
+```php
+
     /**
      * Write a Cache File
      *
@@ -221,4 +226,5 @@ Make edits to _display_cache() and _write_cache like so:
             return;
         }
 //  etc...
-[/code]
+
+```

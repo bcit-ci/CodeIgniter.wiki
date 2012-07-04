@@ -20,19 +20,22 @@ In order to make use of this library simply copy and paste this class into a php
 [h2]Example[/h2]
 The below code demonstrates how you would use the RSSParser class
 
-[code]  //Load the shiny new rssparse
+```php
+  //Load the shiny new rssparse
   $this->load->library('RSSParser', array('url' => 'http://link.to/rss.xml', 'life' => 2));
   //Get six items from the feed
   $data = $this->rssparser->getFeed(6);
 
   foreach ($data as $item) :
     // do stuff with $item['title'], $item['description'], etc.
-  endforeach;[/code]
+  endforeach;
+```
 
 The constructor expects the url of the rss feed, and the lifetime of the cache file in minutes. The getFeed function expects the number of feed items you would like to retrieve.
 
 [h2]Source[/h2]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
  * This class is written based entirely on the work found below
@@ -188,4 +191,5 @@ class RSSParser
 
 }
 
-?&gt;[/code]
+?&gt;
+```

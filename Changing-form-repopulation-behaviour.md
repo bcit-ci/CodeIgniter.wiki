@@ -4,7 +4,8 @@ I have noticed many posts about the repopulation of selects, checkboxes and radi
 It relates to the library form_validation and the helper form_helper and the methods set_select() and form_dropdown().
 
 [b]Reference example code:[/b]
-[code]
+```php
+
 # controller : register
 // load helper/library
 $this->load->library('form_validation');
@@ -35,12 +36,15 @@ else
 </select>
 // ... other view info
 
-[/code]
+
+```
 
 [b]Frequently encountered problems:[/b]
 - form_dropdown() cannot be used with set_select() and therefore values will always be re-populated with default data.
 - If the select item is not defined in the form validation rules repopulation does not occur. The fix is to add a 'dummy' rule (if it is not required).
-[code]$this->form_validation->set_rule('interests[]','Interests','');[/code]
+```php
+$this->form_validation->set_rule('interests[]','Interests','');
+```
 - The behaviour for set_select() and repopulation is set to repopulate the values with initial default values if the validation is incorrect. An example would be if we set the default for "food" to be selected. If the user selects "chess" and submits the form and the form is not valid then the value of "food" is used to repopulate the form when the user has selected "chess".
 
 In short it is difficult to create a solution without having to write a custom helper or callback function to validate multiple selects. This is especially true if the list of values are dynamically created or is very long - since each option must be declared and repopulated manually. 
@@ -55,7 +59,8 @@ The solution is described below:
 1. Create a file in your application/helpers directory called [b]MY_form_helper[/b].
 2. Copy the [b]form_dropdown()[/b] function in the form_helper file &#40;system/helpers&#41;.
 3. Look for the following two lines of code.
-[code]
+```php
+
 # Inside your application/helpers/MY_form_helper : form_dropdown()
 // .....
 $multiple = (count($selected) > 1 && strpos($extra, 'multiple') === FALSE)//...
@@ -64,10 +69,12 @@ $multiple = (count($selected) > 1 && strpos($extra, 'multiple') === FALSE)//...
 
 $form = '<select name="'.$name.'"'.$extra.$multiple.">\n"; //....
 // .....
-[/code]
+
+```
 
 4. Insert the following code.
-[code]
+```php
+
 # Insert the following code
 //-------------------------
 // Check post if post is not empty
@@ -94,7 +101,8 @@ $form = '<select name="'.$name.'"'.$extra.$multiple.">\n"; //....
     }
 
 
-[/code]
+
+```
 
 The post values for the select will override the default values which is how the user expects the form to behave (repopulate the form with their selected values). If you prefer to override to the default values you can use the original method. 
 
@@ -106,14 +114,16 @@ Notes
 
 [b]Example Usage:[/b]
 In the reference example above, the following could be used.
-[code]
+```php
+
 $options = array('chess'=>'Chess','food'=>'Food','php'=>'PHP!');
 $defaults = array('food'); // I want to set to 'food' for the example
 // Example, i want to set food as the default value
 echo form_dropdown('interests[]',$options,$defaults,'multiple="multiple"');
 // OR
 echo form_multiselect('interests[]',$options,$defaults);
-[/code]
+
+```
 [/quote]
 
 It may be possible to extend this approach for the checkboxes but at the moment I have not investigated this idea. Also it may not be the most elegant solution but from my testing so far it seems to work very well.

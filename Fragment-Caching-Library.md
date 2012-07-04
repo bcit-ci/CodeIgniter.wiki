@@ -5,7 +5,8 @@ Ok, here goes: this is a library to add page-fragment caching capabilities to co
 
 Usage: fragment caching is invoked via start/end markers in the view.
 
-[code]
+```php
+
 // some un-cached markup & code
 // some more un-cached markup & code
 
@@ -15,12 +16,14 @@ Usage: fragment caching is invoked via start/end markers in the view.
 &lt;? } $this->cache_fragment->end();?&gt;
 
 // even more un-cached markup & code
-[/code]
+
+```
 
 
 The library: Place it in libraries/Cache_fragment.php
 
-[code]
+```php
+
 &lt;?php
 // Fragment caching library for CI
 // =============================================================================
@@ -81,10 +84,13 @@ class Cache_fragment{
     }
 }
 ?&gt;
-[/code]
+
+```
 
 Of course, you can either add 'cache_fragment' to the autoload, or do:
-[code]$this->load->library('cache_fragment');[/code]
+```php
+$this->load->library('cache_fragment');
+```
 
 
 [b]Note[/b]: The name of the cache is derived from the full URL + the line number that called the cache, that way, multiple caches may exist on the page, each kept in a separate cache-file, with separate expiration times, this is probably the only semi clever bit in this library.

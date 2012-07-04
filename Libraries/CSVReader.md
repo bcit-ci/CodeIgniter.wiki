@@ -15,7 +15,8 @@ Updated to use the more reliable fgetcsv() native function in a php4 compatible 
 
 [h3]The library code[/h3]
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CSVReader Class
  * 
@@ -97,6 +98,7 @@ class CSVReader {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [[Category:Contributions::Libraries::Files]]

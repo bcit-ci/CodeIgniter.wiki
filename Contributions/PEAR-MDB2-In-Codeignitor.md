@@ -12,16 +12,21 @@
 <b>Step 3</b> : Create one directory named 'pear' in application folder.
 
 <b>Step 4</b> : Unzip the attached file in the same folder i.e : 
-[code]application/pear[/code]
+```php
+application/pear
+```
         what is in the attachment?? nothing but just a MDB2 files with all supported database driver, provided by pear.php.net with latest version. So that's you wont need to copy each driver separately in that folder.
     Now your file structure like 
-[code]application/pear/MDB2/MDB2.php //(mdb2 class file)
-application/pear/MDB2/MDB2/ //(all database driver in it)[/code]
+```php
+application/pear/MDB2/MDB2.php //(mdb2 class file)
+application/pear/MDB2/MDB2/ //(all database driver in it)
+```
 
 <b>Step 5</b> : Create file named 'Mdb2loader.php' in application/libraries folder.
     Add below code in the same file
 
-    [code]&lt;?php
+    ```php
+&lt;?php
         if (!defined('BASEPATH')) exit('No direct script access allowed');
     class Mdb2loader{        
       function connectdb(){
@@ -34,13 +39,15 @@ application/pear/MDB2/MDB2/ //(all database driver in it)[/code]
         return $mdb2;    
     }
 }
-?&gt;[/code]
+?&gt;
+```
     HERE adjust $dsn value as per your setting
 
 <b>Setp 6</b> : Create new controller name Welcome
 Add below codes in that file
 
-[code]&lt;?php
+```php
+&lt;?php
 class Welcome extends Controller {
 private $db2;
     function __construct()
@@ -67,7 +74,8 @@ private $db2;
         echo "</table>";
         $sql->free();
     }
-}[/code]
+}
+```
 Adjust the database table name in above query.
 
 <b>Done :: now check the working status of your controller</b>

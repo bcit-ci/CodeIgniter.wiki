@@ -60,10 +60,14 @@ If you wish to use it with the Filter system, see the [[Filters_system]] wiki.
 [h3] Configuration [/h3]
 
 Autoload the following core libraries by editing the $autoload['core'] array in your application\autoload.php config:
-[code]'database', 'nativesession', 'sentry'[/code]
+```php
+'database', 'nativesession', 'sentry'
+```
 
 Autoload the following helpers by editing the $autoload['helper] array in your application\autoload.php config:
-[code]'array', 'form', 'sentry', 'url'[/code]
+```php
+'array', 'form', 'sentry', 'url'
+```
 
 Almost all the configuration for the sentry system can be done via the application\sentry.php.  Almost anything from table and field names to views to security can be configured without any code changes to the sentry system.
 
@@ -77,11 +81,15 @@ A system account has been provided with the database scripts.  It has a user nam
 
 Use of the Sentry system is as easy as calling the check() method as follows:
 
-[code]$this->obj->sentry->check();[/code]
+```php
+$this->obj->sentry->check();
+```
 
 Make sure you declare a definition for obj as follows:
 
-[code]$this->obj =& get_instance();[/code]
+```php
+$this->obj =& get_instance();
+```
 
 The check() method determines if a user is logged on and if not redirects them to a login page.  You can use the check() method either in the controller constructor in order to secure an entire controller such as an admin controller or from individual actions.  The check() method only ever returns a true value.
 
@@ -99,7 +107,11 @@ Other useful methods are:
 
 * getSecurityRoleId returns the id of the security role of the logged in user.
 
-These methods can be called from the sentry object, i.e. [code]$this->obj->sentry->isValid()[/code], for use in controllers or as a helper method, i.e. [code]isValid()[/code] in views.
+These methods can be called from the sentry object, i.e. ```php
+$this->obj->sentry->isValid()
+```, for use in controllers or as a helper method, i.e. ```php
+isValid()
+``` in views.
 
 [h3] Login sequence [/h3]
 

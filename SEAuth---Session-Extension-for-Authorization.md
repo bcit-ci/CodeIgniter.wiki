@@ -1,9 +1,11 @@
 Hey everybody.  This my my first bit of code to share, so please go easy on me ;) I was looking for something REALLY simple to do user validation / authorization.  I didn't see it.  So I made an extension to the Session class.
 
 It works like this:
-[code]$this->session->login($username,$password);
+```php
+$this->session->login($username,$password);
 $this->session->logout();
-$this->session->auth($privilege_type_needed);[/code]
+$this->session->auth($privilege_type_needed);
+```
 
 [b]Login[/b] checks the user name and password, then loads the privileges in to the cookie. 
 
@@ -23,7 +25,8 @@ It has a config file called auth.php that needs the following:
 [b]$privilege[/b] - This is an array of boolean records to indicate if the user has permission to access various types of content.[/quote]
 
 Here is a [b]SUPER[/b] simple login page:
-[code]      function login(){
+```php
+      function login(){
       $data = array();
       $data['user'] = $this->input->post('user');
       $data['password'] = $this->input->post('password');
@@ -34,17 +37,21 @@ Here is a [b]SUPER[/b] simple login page:
           else {show_error('Bad User Name or Password');}
         } else {$this->load->view('view_login');}
       }
-[/code]
+
+```
 
 Here is a [b]SUPER[/b] simple logout page:
-[code]      function logout(){
+```php
+      function logout(){
         $this->session->logout();
       echo "logged out";
       }
-[/code]
+
+```
 
 Here is a [b]SUPER[/b] simple admin page (with session authorization):
-[code]      function admin(){
+```php
+      function admin(){
         $user_is_admin = $this->session->auth('user_admin');
       if ($user_is_admin) {
         $this->load->view('view_admin');
@@ -53,13 +60,15 @@ Here is a [b]SUPER[/b] simple admin page (with session authorization):
         show_error('Permission Denied');
       }
       }
-[/code]
+
+```
 
 I threw together the program quickly over the past two hours or so and tested it.  It works great so far.  I like it because it doesn't add too much extra code.  Just make sure the session library is loaded and you're done.  I didn't feel it was significant enough to need another library (though it could be made in to one in minutes).
 
 
 
-[code]
+```php
+
 Install instructions:
 
 1. Install auth.php in to the /application/configs directory 
@@ -69,12 +78,14 @@ Install instructions:
 3. Update the config.php according to the directions in the auth.php
 
 4. Setup the session database
-[/code]
+
+```
 
 
 
 [b][u]/application/config/auth.php[/u][/b]
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /*
 | -------------------------------------------------------------------
@@ -168,12 +179,14 @@ CREATE TABLE IF NOT EXISTS `auth` (
 
 /* End of file auth.php */
 /* Location: ./system/application/config/auth.php */
-[/code]
+
+```
 
 
 
 [b][u]/application/libraries/My_Session.php[/u][/b]
-[code]
+```php
+
 &lt;?php
 /*
 | -------------------------------------------------------------------
@@ -271,6 +284,7 @@ class MY_Session extends CI_Session {
     }
 ///////////////////////////////////////////////////////////////////////////////
 }
-[/code]
+
+```
 
 Enjoy!

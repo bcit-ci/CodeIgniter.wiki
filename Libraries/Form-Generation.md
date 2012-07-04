@@ -33,7 +33,8 @@ Form Generation Class integrates the native form helper (with two added function
 
 Inside a controller you have to add all inputs. the add_input method will receive an associative array with the field attributes. If no ID is setted, it will be copied from Name. The validation position will be passed to the valdiation class. The label will also be the field name for the validation fields.
 
-[code]
+```php
+
 $this->load->library('form_generation');
 $this->form_generation->add_input(array(
     "type" => "text",
@@ -50,25 +51,29 @@ $this->form_generation->add_input(array(
     "maxlength" => "100",
     "validation" => "required|min_length[4]"
 ));
-[/code]
+
+```
 
 Inside the view you have to use the open() method for the form and then print each field using get_input method.
 
-[code]
+```php
+
 &lt;?php echo $this->form_generation->open(); ?&gt;
 &lt;?php echo $this->form_generation->get_label("name"); ?&gt;
 &lt;?php echo $this->form_generation->get_input("name"); ?&gt;
 &lt;?php echo $this->form_generation->get_label("pass"); ?&gt;
 &lt;?php echo $this->form_generation->get_input("pass"); ?&gt;
 &lt;?php echo $this->form_generation->close(); ?&gt;
-[/code]
+
+```
 
 [h4]Type: Select[/h4]
 
 For the select inputs you need to pass an associative array in the "OPTIONS" position.
 
 Example
-[code]
+```php
+
 $this->form_generation->add_input(array(
     "type" => "select",
     "name" => "location",
@@ -82,14 +87,16 @@ $this->form_generation->add_input(array(
         "Af" => "Africa"
     )
 ));
-[/code]
+
+```
 
 [h4]Type: Linked select[/h4]
 
 For this inputs, it is necesary the OPTIONS position having a two dimensions array. The first level is the parent value and the second is the value for that position.
 
 Example
-[code]
+```php
+
 $this->form_generation->add_input(array(
     "type" => "linked_select",
     "name" => "country",
@@ -123,13 +130,15 @@ $this->form_generation->add_input(array(
         )
     )
 ));
-[/code]
+
+```
 
 [h4]Type: Checkbox and Radio[/h4]
 
 For a checked radio/checkbox you can pass an array position called checked with true/false value .
 
-[code]
+```php
+
 $this->form_generation->add_input(array(
     "type" => "checkbox",
     "name" => "accept",
@@ -147,7 +156,8 @@ $this->form_generation->add_input(array(
     "value" => "m",
     "label" => "Male"
 ));
-[/code]
+
+```
 
 [h4]Loading posted values[/h4]
 The submitted values will overwrite the input value as default, except for the password field types.
@@ -155,7 +165,8 @@ The submitted values will overwrite the input value as default, except for the p
 [h3]Fixes[/h3]
 I can't re-upload the class, and there are two small things to change.
 Line 379-381 (get_textarea method) should be overwritten with
-[code]
+```php
+
 function get_textarea($id) {
     $att = $this->_inputs[$id];
     if (isset($att['value'])) {
@@ -165,17 +176,20 @@ function get_textarea($id) {
     unset($att['type']);
     return form_textarea($att,$value);
 }
-[/code]
+
+```
 
 Line 391-396 (get_linked_select)
-[code]
+```php
+
 function get_linked_select($id) {
     $data = array($this->_inputs[$id]['name'],$this->_inputs[$id]['parent'],$this->_inputs[$id]['options'],isset($this->_inputs[$this->_inputs[$id]['parent']]['value']) ? $this->_inputs[$this->_inputs[$id]['parent']]['value'] : "",isset($this->_inputs[$id]['value']) ? $this->_inputs[$id]['value'] : "");
     $parse = $this->_inputs[$id];
     unset($parse['name'],$parse['parent'],$parse['options'],$parse['parent'],$parse['value'],$parse['type']);
     return form_linked_dropdown($data[0],$data[1],$data[2],$data[3],$data[4],parse_form_attributes($parse,array()));
 }
-[/code]
+
+```
 
 download: [[File:form_generation.zip]]
 

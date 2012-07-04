@@ -21,35 +21,45 @@ The user authorization system that handles login and registration of users. It u
 
 [h3]Requires and installation:[/h3]
 1. Check for line in "system/application/config/autoload.php"
-[code]$autoload['libraries'] = array('database', 'session');
-$autoload['helper'] = array('url'); [/code]
+```php
+$autoload['libraries'] = array('database', 'session');
+$autoload['helper'] = array('url'); 
+```
 
 2. Then check settings in "system/application/config/auconfig.php"
 
 3. Create (if need) file "system/application/config/email.php"
    and insert you REAL setting:
-[code]&lt;?php
+```php
+&lt;?php
   $config['protocol'] = 'smtp';
   $config['smtp_host'] = 'smtp.provider.com';  
   $config['smtp_user'] = '';
   $config['smtp_pass'] = ''; 
-?&gt;[/code]
+?&gt;
+```
 
 4. In main controller insert line:
-[code]$this->load->library('aulib');        // load AU library
+```php
+$this->load->library('aulib');        // load AU library
 echo $this->aulib->getLoginLink();    // show login/logoff
 echo $this->aulib->getManagerLink();  // show back-end link (if need)
-[/code]
+
+```
 
 5. Check permission for page:
 You can use function:
-[code]isLogged()            // is user logged
+```php
+isLogged()            // is user logged
 isGroup($group_name)  // is user in specified group
 isRole($role_name)    // is user have specified role
 denyAccess()          // show deny access page
-[/code]
+
+```
 
 For example:
 
-[code]if ( !$this->aulib->isRole('admin') ) 
-          $this->aulib->denyAccess();[/code]
+```php
+if ( !$this->aulib->isRole('admin') ) 
+          $this->aulib->denyAccess();
+```

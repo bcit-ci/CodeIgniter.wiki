@@ -25,14 +25,20 @@ Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]].
 Warning! This driver can not work with current CI versions 1.7.x.
 
 Create a /pdo/ subdirectory, as in: 
-[code] CodeIgniter/system/database/drivers/pdo/ [/code] 
+```php
+ CodeIgniter/system/database/drivers/pdo/ 
+``` 
 
 Unzip pdo_sqlite_driver.zip into the new directory [b]/pdo/[/b].
 
 Un-comment the PHP5 PDO database interface drivers in PHP.ini 
-[code]extension=php_pdo.dll[/code]
+```php
+extension=php_pdo.dll
+```
 and
-[code]extension=php_pdo_sqlite.dll[/code]
+```php
+extension=php_pdo_sqlite.dll
+```
 
 Re-start the web server e.g. Apache.
 
@@ -60,13 +66,15 @@ For connect to SQLite3 database, use next steps.
 3. In application database config [APPPATH]/config/database.php
    set next settings:
 
-[code]
+```php
+
 $db['default']['hostname'] = '';
 $db['default']['username'] = '';
 $db['default']['password'] = '';
 $db['default']['database'] = 'sqlite:'.APPPATH.'db/base.db';
 $db['default']['dbdriver'] = 'pdo';
-[/code]
+
+```
 
 Enjoy.
 
@@ -103,8 +111,12 @@ SQLite has <strong> No </strong> user access control - other than file system pe
 
 [h3]CodeIgniter PDO SQLite Implementation[/h3]
 
-SQLite3 [strong]requires[/strong] the PHP5 PDO database interface drivers; [code]extension=php_pdo.dll[/code] and 
-[code]extension=php_pdo_sqlite.dll[/code] must be un-commmented in PHP.ini.  
+SQLite3 [strong]requires[/strong] the PHP5 PDO database interface drivers; ```php
+extension=php_pdo.dll
+``` and 
+```php
+extension=php_pdo_sqlite.dll
+``` must be un-commmented in PHP.ini.  
 
 [h4] A 'gotcha' to look out for - Windows Only [/h4]
 
@@ -112,6 +124,10 @@ This code is great, but a thing to look out for for any 'newbs' to PHP/CodeIgnit
 
 You may have a situation where you get an unexplainable error message of [pre]SQLSTATE[HY000] [14] unable to open database file[/pre]
 
-If so, check in config/database.php that your [code] $db['default']['database'] [/code] setting value is enclosed in single quotes. Double quotes (the default) will cause escaping and should you (like me) have a sequence of characters like [code] c:\xa [/code] ..., etc. the \xa will be escaped into a new-line character, causing a weird database path to be provided and the database will never be found.
+If so, check in config/database.php that your ```php
+ $db['default']['database'] 
+``` setting value is enclosed in single quotes. Double quotes (the default) will cause escaping and should you (like me) have a sequence of characters like ```php
+ c:\xa 
+``` ..., etc. the \xa will be escaped into a new-line character, causing a weird database path to be provided and the database will never be found.
 
 Thanks to all for this great article.

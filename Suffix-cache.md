@@ -8,11 +8,15 @@ This function grabs the suffix from the URI, allowing you to (for example) serve
 
 You can also manually set your URI suffix, which can then be used (for example) to send different output formats based on the requested URL.
 
-[code]$suffix = $this->uri->suffix();[/code]
+```php
+$suffix = $this->uri->suffix();
+```
 
 You can pass in a default value to be returned if there is no URI suffix:
 
-[code]$suffix = $this->uri->suffix('html');[/code]
+```php
+$suffix = $this->uri->suffix('html');
+```
 
 [size=5]Header caching[/size]
 
@@ -22,7 +26,8 @@ and sent to the requesting user's browser, along with any headers set via $this-
 Note: Headers sent via a direct header() call are not cached.
 
 [size=4]MY_URI[/size]
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * MY_URI Class
@@ -88,10 +93,12 @@ class MY_URI extends CI_URI {
 
 /* End of file MY_URI.php */
 /* Location: ./system/application/libraries/MY_URI.php */
-[/code]
+
+```
 
 [size=4]MY_Output[/size]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -391,4 +398,5 @@ class MY_Output extends CI_Output {
 
 /* End of file MY_Output.php */
 /* Location: ./system/application/libraries/MY_Output.php */
-[/code]
+
+```

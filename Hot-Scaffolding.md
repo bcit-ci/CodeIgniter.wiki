@@ -2,7 +2,8 @@ Develop a simple scaffolding for CRUD operations on tables.
 It works this way:
 Suppose you want to edit a master table:
 
-[code]
+```php
+
 /*
 -----
 users
@@ -13,11 +14,13 @@ name
 
 ---
 */
-[/code]
+
+```
 
 and want that your crud appears related to:
 
-[code]
+```php
+
 /*
 ----
 category
@@ -25,7 +28,8 @@ category
 id
 name
 */
-[/code]
+
+```
 
 then this library is sufficient that you create a controller and configured as you want to see your crud.
 
@@ -36,7 +40,8 @@ could be:
 
 /system/controllers/users.php
 
-[code]
+```php
+
 &lt;?php
 
 class users extends Controller {
@@ -107,7 +112,8 @@ class users extends Controller {
 }
 ?&gt;
 
-[/code]
+
+```
 
 
 clever! crud you already have a warm relationship with which you can customize to your liking.
@@ -118,7 +124,8 @@ install the following file:
 
 /system/libraries/libscaffolding.php
 
-[code]
+```php
+
 &lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -648,10 +655,12 @@ class libscaffolding {
 }
 ?&gt;
 
-[/code]
+
+```
 You must install this model
 /system/models/advanced.php
-[code]
+```php
+
 &lt;?php
 
 class advanced extends Model 
@@ -704,7 +713,8 @@ class advanced extends Model
     
 }
 ?&gt;
-[/code]
+
+```
 
 presto, the library has more functions to better use, you can fit your needs
 bye!

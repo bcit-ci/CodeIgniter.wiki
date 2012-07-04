@@ -6,15 +6,22 @@ To use it:
 
 In your view:
 - To set notice:
-[code]setflash("Write notice","notice");[/code]
+```php
+setflash("Write notice","notice");
+```
 - To set error:
-[code]setflash("Write error information","error");[/code]
+```php
+setflash("Write error information","error");
+```
 - To display notices on the page:
-[code]&lt;?=flash();?&gt;[/code]
+```php
+&lt;?=flash();?&gt;
+```
 
 You can use any other notice types in second parameter as this will result in class name of block element. Style #flash using CSS as you wish.
 
-[code]&lt;?php
+```php
+&lt;?php
 function flash() {
     $flash = $_SESSION["flash"];
     unset($_SESSION["flash"]);
@@ -29,11 +36,14 @@ function flash() {
 function setflash($error="An error has occurred",$type="error") {
     return $_SESSION["flash"][$type] = $error;
 }
-?&gt;[/code]
+?&gt;
+```
 
 You may use script.aculo.us and Prototype to automatically hide notice after few seconds.
 
 e.g.
-[code]window.onload = setTimeout("new Effect.Fade('flash')",7000);[/code]
+```php
+window.onload = setTimeout("new Effect.Fade('flash')",7000);
+```
 
 If you have any other ideas, please contact me at stefan@cleverleap.com or visit www.cleverleap.com.

@@ -27,7 +27,8 @@ Note: I developed this helper using jQuery 1.3.1
 
 4) Place autocomplete.php in your application/hooks/ folder.
 5) Edit your application/config/hooks.php and add:
-[code]
+```php
+
     $hook['pre_system'][] = array(
                                 'class'    => 'Autocomplete',
                                 'function' => 'override_get',
@@ -35,7 +36,8 @@ Note: I developed this helper using jQuery 1.3.1
                                 'filepath' => 'hooks',
                                 'params'   => array()
                                 );
-[/code]
+
+```
 6) Download jQuery Autocomplete plugin: http://bassistance.de/jquery-plugins/jquery-plugin-autocomplete/
 7) Setup these asset files on your server:
         /path/to/your/jquery.autocomplete.css
@@ -55,7 +57,8 @@ B) In your views use the jquery helper functions.  Most are wrappers on top of f
     search term, click submit on the form and have the results appear in a submodal dialog box:
     
     search_form.php view:
-[code]
+```php
+
     
     <p>Search for Digg stories:</p>
     <div class="search-form">
@@ -69,11 +72,13 @@ B) In your views use the jquery helper functions.  Most are wrappers on top of f
         &lt;?=ajax_form_close()?&gt;
         &lt;?=simple_callback_dialog('formDiggSearch', array('modal'=>true,'height'=>400,'width'=>580))?&gt;
     </div>
-[/code]        
+
+```        
     Then you just need to process the POST in your controller (ex. Diggsearch->search_digg()) as you would for a normal POST
     and load the results view. For instance: 
     
-[code]    
+```php
+    
     function search_digg() {
         ini_set('user_agent', 'SampleCIjQueryHelperApp/1.0');
         $data['searchbox']=$this->input->post('searchbox', true);
@@ -82,11 +87,13 @@ B) In your views use the jquery helper functions.  Most are wrappers on top of f
         $this->load->view('diggsearch/search_results',$stories);
     }
     // update the app key to your domain.  example.com won't work.
-[/code]    
+
+```    
     Similarly, you may have an anchor that when the user clicks it, you want to slide down the search form:
     
     index.php view snippet:
-[code]
+```php
+
     <div style="margin-left:20%;width:800px;">
         <h1>Search Digg Sample CodeIgniter WebApp using jQuery Helper</h1>
         <div style="float:right;">
@@ -100,16 +107,19 @@ B) In your views use the jquery helper functions.  Most are wrappers on top of f
             Click the &quot;Search Digg&quot; link to the right to view the search form.
         </p>
     </div>
-[/code]
+
+```
 
 C) Ajax autocomplete input:
 
     You need to write a controller method that will output the return data one per line. I find the best way is to 
     get a single dimension array variable with your data and then:
 
-[code]  
+```php
+  
         echo implode("\n",$singleDimensionalArray);
-[/code]
+
+```
         
     The autocomplete pre_system hook is required because the autocomplete plugin passes 3 query parameters in its 
     GET request:  "q", "limit", and "timestamp".  The hook will detect these and clear the query string and put them in
@@ -121,7 +131,8 @@ C) Ajax autocomplete input:
     Back to the example of the Digg search form.  Say you want to suggest stories as the user is typing in the searchbox input.
     You'll need to make this change to your search_form.php view:
     
-[code]    
+```php
+    
     <p>Search for Digg stories:</p>
     <div class="search-form">
         &lt;?=ajax_form_open('diggsearch/search_digg', array('id'=>'formDiggSearch'))?&gt;
@@ -134,11 +145,13 @@ C) Ajax autocomplete input:
         &lt;?=ajax_form_close()?&gt;
         &lt;?=simple_callback_dialog('formDiggSearch', array('modal'=>true,'height'=>400,'width'=>580))?&gt;
     </div>    
-[/code]
+
+```
     
     Then you will need to create a Diggsearch->suggest() method that returns the matches one per line:
 
-[code]    
+```php
+    
     function suggest() {
         ini_set('user_agent', 'SampleCIjQueryHelperApp/1.0');
         $diggApiResponse = file_get_contents&#40;"http://services.digg.com/search/stories?query=". urlencode($this->input->post('q', true&#41;)."&appkey=http://example.com&type=json");
@@ -149,7 +162,8 @@ C) Ajax autocomplete input:
         }
         echo implode("\n", $suggestions);
     }  
-[/code]
+
+```
     
     Note: You need to change the app key to your domain.  example.com will not work.  Also don't abuse the Digg api.  You can get your IP banned. 
         This is just for a learning example.  Also, some web hosts don't allow URL fetching with file_get_contents.
@@ -157,7 +171,8 @@ C) Ajax autocomplete input:
 
 Here is the contents of jquery_helper.php:
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /*
 By Brodie Hodges, Oct 22, 2009.
@@ -475,7 +490,8 @@ if ( ! function_exists('_format_jquery_options')) {
 }
 
 ?&gt;
-[/code]
+
+```
 
 I welcome your comments.
 

@@ -18,7 +18,8 @@ Please take a look at the example controller, model and view code below to get a
 
 [b]/controllers/departments.php[/b]
 
-[code]
+```php
+
 function add(){
   $layout['title'] = 'Add Department';
   $layout['body'] = $this->load->view('departments/departments_add', NULL, True);
@@ -87,14 +88,16 @@ function save(){
 
   }
 
-}[/code]
+}
+```
 
 
 [h3]Model[/h3]
 
 [b]/models/departments_model.php[/b]
 
-[code]
+```php
+
 function Get($id = NULL){
   $this->db->select('*');
   $this->db->from('departments');
@@ -144,13 +147,15 @@ function Edit($id, $data){
   } else {
     return false;
   }
-}[/code]
+}
+```
 
 
 [h3]View[/h3]
 
 
-[code]&lt;?php
+```php
+&lt;?php
 if(!isset($department_id)){
   $department_id = @field($this->uri->segment(3, NULL), $this->validation->department_id, 'X');
 }
@@ -204,23 +209,28 @@ echo form_open(
   &lt;?php echo form_submit(array('value' => 'Save')) ?&gt; 
   &nbsp;&nbsp; 
   &lt;?php echo anchor('departments', 'Cancel') ?&gt;
-</div>[/code]
+</div>
+```
 
 
 [h3]Field() function - Script[/h3]
 
 [b]/scripts/field.php[/b]:
 
-[code]function field($validation, $database = NULL, $last = ''){
+```php
+function field($validation, $database = NULL, $last = ''){
   $value = (isset($validation)) ? $validation : ( (isset($database)) ? $database : $last);
   return $value;
-}[/code]
+}
+```
 
 Please note that the application/scripts directory functionality has been deprecated. Rather, put the function here:
 [b]/application/helpers/field_helper.php[/b]
 
 then, in your controller do:
-[code]$this->load->helper('field');[/code]
+```php
+$this->load->helper('field');
+```
 
 
 ===Other Resources about "CRUD"====

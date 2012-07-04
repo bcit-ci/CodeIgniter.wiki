@@ -10,11 +10,13 @@ Vb_auth library is useful to create, maintain or utilize user sessions authentic
 
 It can be used in situations like this:
 
-[code]
+```php
+
 http://example.com/        // domain root or your CodeIgniter Project
 http://example.com/myci    // optional place for your CodeIgniter project root
 http://example.com/forums  // your vBulletin installation
-[/code]
+
+```
 
 [h3]Features[/h3]
 [h4]Session cookie authorization[/h4]
@@ -35,14 +37,17 @@ Drop the project files to their respective folders in your CI project
 
 [h4]Step 2.[/h4]
 Edit your config/vb_auth.php by adding the proper vBulletin license info and the location of your installed vBulletin forum:
-[code]
+```php
+
 $config['vb_auth']['vblicense'] = 'YOUR VB LINCESE KEY'; 
 $config['vb_auth']['forum_url'] = 'http://example.com/forums/';
-[/code]
+
+```
 
 [h4]Step 3.[/h4]
 Edit your config/database.php by adding a secondary database definition like this:
-[code]
+```php
+
 $db['vbulletin']['hostname'] = "localhost";
 $db['vbulletin']['username'] = "username";
 $db['vbulletin']['password'] = "password";
@@ -55,15 +60,18 @@ $db['vbulletin']['cache_on'] = FALSE;
 $db['vbulletin']['cachedir'] = "";
 $db['vbulletin']['char_set'] = "utf8";
 $db['vbulletin']['dbcollat'] = "utf8_general_ci";
-[/code]
+
+```
 
 [b]Important![/b] Make sure that you reconfigure your default database [b]not to use persistent database connection[/b] otherwise CI will not be able to handle this dual DB solution.
 
 [h4]Step 4.[/h4]
 Optional, but recommended to autoload vb_auth in your config/autoload.php like this:
-[code]
+```php
+
 $autoload['libraries'] = array('database','vb_auth');
-[/code]
+
+```
 [h3]How to use[/h3]
 Once you installed and properly configured vb_auth, you can simply use it anywhere in your application.
 
@@ -73,16 +81,19 @@ vb_auth->is_admin() returns true if the current user is a vB admin
 
 [h3]Examples[/h3]
 [h4]In a controller[/h4]
-[code]
+```php
+
 if( $this->vb_auth->is_logged_in()){
     $data['user']$this->vb_auth->username;        
     $this->load->view('logged_in_as',$data);
 } else {
     $this->load->view('not_logged_in');
 }        
-[/code]
+
+```
 [h4]In a view[/h4]
-[code]
+```php
+
 &lt;?php
 $CI =& get_instance();
 if ( ! $CI->vb_auth->is_logged_in()) {
@@ -92,6 +103,7 @@ if ( ! $CI->vb_auth->is_logged_in()) {
     $this->load->view('blocks/vb_logout_box',$data);
 }
 ?&gt;
-[/code]
+
+```
 
 [[Category:Contributions::Libraries::Authentication]]

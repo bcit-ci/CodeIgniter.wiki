@@ -6,7 +6,8 @@ This wraps up mootools to make is easier to use with the helpers.  Hopefully som
 
 [b]NB:[/b] This was written when Mootools r83 was around.  I haven't tested with with v1 release, so it may or may not work.  With some minor tweaks I suspect it would work like a charm.
 
-[code]
+```php
+
 // For AJAX Forms
 function ajax_me(url, item_id, loading, container) {
     
@@ -74,14 +75,16 @@ function ajax_remove_item(url, item_id) {
     
 }
 
-[/code]
+
+```
 
 
 [h3]Mootools Helper[/h3]
 
 You'll notice it's very simple, and basically a drop in for form_open but for Mootools.  In my quick testing this fails gracefully BUT you need to account for it with your controller.
 
-[code]
+```php
+
 &lt;?php
 
     // Mootools Ajax form
@@ -102,35 +105,41 @@ You'll notice it's very simple, and basically a drop in for form_open but for Mo
     }
     
 ?&gt;
-[/code]
+
+```
 
 I'm be bad here and assume you've already included the helper and you don't need hand-holding.  Here is how you implement it into a view.
 
 [b]Repeating form (that is the form stays there after you've submitted)[/b]
-[code]
+```php
+
 &lt;?=form_open_ajax_repeat('mycontroller', array('id' => 'formname'), NULL, 'loading', 'returned_data');?&gt;
     &lt;input type="text" name="input_name" id="input_name" /&gt; &lt;input type="submit" value="add" /&gt;
      <div id="loading"><img src='&lt;?=base_url()?&gt;assets/loading.gif' alt='loading...' /> loading...</div>    
 &lt;/form&gt;
 
 <div id="returned_data"></div>
-[/code]
+
+```
 
 [b]Non-repeating form (that is the form goes away after you've submitted)[/b]
-[code]
+```php
+
 &lt;?=form_open_ajax('mycontroller', array('id' => 'formname'), NULL, 'loading', 'returned_data');?&gt;
     &lt;input type="text" name="input_name" id="input_name" /&gt; &lt;input type="submit" value="add" /&gt;
      <div id="loading"><img src='&lt;?=base_url()?&gt;assets/loading.gif' alt='loading...' /> loading...</div>    
 &lt;/form&gt;
 
 <div id="returned_data"></div>
-[/code]
+
+```
 
 [h3]Removing items from a list[/h3]
 
 This is how you remove items from a list (it saves back to the server).  I've use a table (since it's correct for showing lists of data effectively) - I don't want to start WW3 over DIVs vs Tables (there is a forum topic about that already!).
 
-[code]
+```php
+
 <tr id="unique_id_for_each_item">
         <td>
             &lt;a href='#' onclick="ajax_remove_item('&lt;?=base_url()?&gt;/delete/item_id', 'unique_id_for_each_item');" id='unique_id_for_each_item_delete'&gt;
@@ -138,4 +147,5 @@ This is how you remove items from a list (it saves back to the server).  I've us
         </td>
         <td>Your dynamic text goes here ;)</td>
     </tr>
-[/code]
+
+```

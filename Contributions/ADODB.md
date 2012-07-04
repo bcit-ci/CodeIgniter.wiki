@@ -13,7 +13,8 @@ I really like some of the features in it, [url=http://phplens.com/lens/adodb/doc
 
 [h3]Source[/h3]
 [b]system/application/init/init_adodb.php[/b]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if (!function_exists('_init_adodb_library')) {
     function _init_adodb_library(&$ci) {
@@ -67,15 +68,18 @@ $obj =& get_instance();
 _init_adodb_library($obj);
 $obj->ci_is_loaded[] = 'adodb';
 
-?&gt;[/code]
+?&gt;
+```
 [h3]Usage[/h3]
 By default, it will create an "adodb" object ($this->adodb) that is connected to the database defined in application/config/database.php (currently hardcoded to use the 'default' group). Alternatively, you can create an application/config/adodb.php file:
 
-[code]&lt;?php
+```php
+&lt;?php
 $config['adodb']['dsn'] = 'mysql://user:pass@localhost/dbname';
 $config['adodb']['db_var'] = true;
 $config['adodb']['debug'] = false;
-?&gt;[/code]
+?&gt;
+```
 
 All values are optional.
 
@@ -84,13 +88,17 @@ All values are optional.
 [b]debug[/b] sets ADOdb debug mode, defaults to false.
 
 You can get going very fast:
-[code]$this->load->library('adodb');
+```php
+$this->load->library('adodb');
 $row = $this->adodb->getrow('SELECT * FROM users WHERE user_id = 1');
-echo 'hello '.$row['firstname'];[/code]
+echo 'hello '.$row['firstname'];
+```
 
 You can also of course auto-load this like any other library, by adding it to the 'core' array in application/config/autoload.php:
 
-[code]$autoload['core'] = array('adodb');[/code]
+```php
+$autoload['core'] = array('adodb');
+```
 
 [h3]Notes[/h3]
 [h4]Patch Notice[/h4]

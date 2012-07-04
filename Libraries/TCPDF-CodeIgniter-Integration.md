@@ -6,19 +6,26 @@
 [h2]Making TCPDF work with CodeIgniter[/h2]
 
 1) Create a [b]3rdparty[/b] folder inside your application folder:
-[code]application/3rdparty[/code]
+```php
+application/3rdparty
+```
 
 2) [url=http://sourceforge.net/project/showfiles.php?group_id=128076]Download TCPDF[/url] and extract it into the [b]3rdparty[/b] folder you just created. You should now have:
-[code]application/3rdparty/tcpdf/...[/code]
+```php
+application/3rdparty/tcpdf/...
+```
 
 3) Download the [url=http://codeigniter.com/wiki/5b16a3c51a694839b3470eaa8d838b2e/]TCPDF integration library[/url] and install it in your application folder:
-[code]application/config/tcpdf.php
-application/libraries/pdf.php[/code]
+```php
+application/config/tcpdf.php
+application/libraries/pdf.php
+```
 
 4) Configure the tcpdf.php config file as needed
 
 5) Test controller:
-[code]
+```php
+
 class pdf_test extends Controller {
 
     function pdf_test()
@@ -47,4 +54,5 @@ class pdf_test extends Controller {
         $this->pdf->Output('example_001.pdf', 'I');        
     }
 }
-[/code]
+
+```

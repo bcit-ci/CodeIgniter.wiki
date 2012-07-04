@@ -11,7 +11,8 @@ Here are the steps I followed:
 [b]3. Move 'smileys' folder somewhere public on your webserver[/b]
 [b]4. In your configuration file, you will need something like those as follows:[/b]
 
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | BBCode Smiley Paths
@@ -32,21 +33,26 @@ $config['bbcode_smiley_url'] = 'http://example.com/images/smileys';
 |
 */
 $config['bbcode_url_detection'] = TRUE;
-[/code]
+
+```
 
 [b]5. Then, in your controller, you'll need the following lines for setting the library up (I use it in the constructor of my forum controllers)[/b]
 
-[code]
+```php
+
         $this->load->library('bbcode');
         
         $this->bbcode->SetSmileyDir( $this->config->item('bbcode_smiley_dir') );
         $this->bbcode->SetSmileyURL( $this->config->item('bbcode_smiley_url') );
         $this->bbcode->SetDetectURLs( $this->config->item('bbcode_url_detection') );
         $this->bbcode->SetAllowAmpersand(true);
-[/code]
+
+```
 
 [b]6. Finally, you can then call the bbcode parser on content:[/b]
-[code]$messagehtml = $this->bbcode->Parse($message);[/code]
+```php
+$messagehtml = $this->bbcode->Parse($message);
+```
 
 [b]Final thoughts[/b]
 

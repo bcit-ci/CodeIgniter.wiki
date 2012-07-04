@@ -7,7 +7,8 @@ Essentially this inflection class has been able to produce more search results t
 The example will only provide the inflector (plural or singular) as more controller work would be necessary to determine the use of such a class as in my case for searching. 
 
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 
 /**
@@ -227,11 +228,13 @@ class Inflector
 }
 
 
-?&gt;[/code]
+?&gt;
+```
 
 [b]Example Usage[/b]
 
-[code]
+```php
+
 // LOAD LIBRARY
 $this->load->library('Inflector'); 
 
@@ -241,4 +244,5 @@ $plural = $this->inflector->pluralize($keyword);
 // Singularize keyword
 $singular = $this->inflector->singularize($keyword); 
 
-[/code]
+
+```

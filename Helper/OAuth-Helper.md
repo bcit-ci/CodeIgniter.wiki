@@ -24,20 +24,25 @@ And here is a helpful tool google provides to see what your OAuth header should 
 [url]http://googlecodesamples.com/oauth_playground/[/url]
 
 To generate the authorization header portion, something like this:
-[code]
+```php
+
 Authorization: OAuth oauth_version="1.0", oauth_nonce="3bb1d3ad600bc8132081261ffe5b4f01", oauth_timestamp="1283674744", oauth_consumer_key="example.com", oauth_callback="http://googlecodesamples.com/oauth_playground/index.php", oauth_signature_method="RSA-SHA1", oauth_signature="Tk6KiZltHoH/41xMmI2UyCXTA8BgzMFbFEAGCKBPDKqI8Rsjg/UYqh+Edi/KY2UoqCwxb3K+WYNGSaaUy/klzQ1/lSIXgXcVjI7QP7Bc6/xMmBauj/eWVjnEWJ2mbcfhIE1LrkJbqUjUsFnel2yGvwCykHS+A4mFM3y3xEtuJ8s="
-[/code]
+
+```
 
 You would make a token request call like this:
-[code]
+```php
+
 echo get_auth_header('https://www.google.com/accounts/OAuthGetRequestToken', 'example.com', './path/to/private/cert', array('oauth_callback'=>urlencode('http://googlecodesamples.com/oauth_playground/index.php')));
-[/code]
+
+```
 It should be noted though that google requires an addtional "scope" parameter which does not go in with the authorization parameters but does get signed with them. The best way to understand how to put that in the header is to check out the oauth playground. So this example will not work in real life if authenticating with google.
 
 
 To build a full (working) request header for the google youtube api and connect using cURL do this:
 
-[code]
+```php
+
 $baseurl = 'https://www.google.com/accounts/OAuthGetRequestToken';
 $auth = build_auth_array($baseurl, 'example.com', './path/to/private/cert', array('scope'=>urlencode('https://gdata.youtube.com')));
 $str = '';
@@ -55,7 +60,8 @@ curl_setopt($ch, CURLOPT_HTTPHEADER, array("Authorization: OAuth {$str}"));
 $response = curl_exec&#40;$ch&#41;;
 curl_close($ch);
 return $response;
-[/code]
+
+```
 
 
 

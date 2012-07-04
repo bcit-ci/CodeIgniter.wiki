@@ -12,10 +12,12 @@ Sparks is a view library designed to solve two problems:
 
 Write your templates with the following syntax:
 
-[code]
+```php
+
 &lt;?php echo('This block is cachable'); ?&gt;
 <$?php echo('This block is not cachable'); ?$>
-[/code]
+
+```
 
 Thus, non-cacheable PHP blocks have an extra $ in the start and end tags.
 
@@ -31,13 +33,15 @@ Your controller will have the following structure:
 
 Also, within your templates you can use the sparks helpers:
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;body&gt;
 &lt;?php sparks_include('another/view/file.php');?&gt;
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 This inserts a 'part' into the view.
 
@@ -45,7 +49,8 @@ This inserts a 'part' into the view.
 
 Controller:
 
-[code]
+```php
+
 class Test extends Controller {
     
     function index()
@@ -77,11 +82,13 @@ class Test extends Controller {
         
     }
 } 
-[/code]
+
+```
 
 Template view file: (wrapper)
 
-[code]
+```php
+
 &lt;html&gt;
 &lt;body&gt;
 
@@ -91,16 +98,19 @@ Template view file: (wrapper)
 
 &lt;/body&gt;
 &lt;/html&gt; 
-[/code]
+
+```
 
 Content page view file:
 
-[code]
+```php
+
 <h4>Content file. Todays headline: &lt;?= $headline ?&gt;</h4>
 
 Username <$?= $username ?$> <br/>
 Cache file generated at: &lt;?= $generate_time ?&gt;, this page generated at: <$?= $view_time ?$> 
-[/code]
+
+```
 
 This example demonstrates automatically wrapping files with a 'wrapper template'. The default template can be configured from config/sparks.php if you want.
 
@@ -108,7 +118,8 @@ This example demonstrates automatically wrapping files with a 'wrapper template'
 
 In the first pass, when the cache file is written, the php view file is eval'ed and the <$? ?$> tags are rewritten as &lt;? ?&gt; tags. I.e. the cache file for the example is:
 
-[code]
+```php
+
 
 &lt;html&gt;
 &lt;body&gt;
@@ -122,7 +133,8 @@ Cache file generated at: 11343243255, this page generated at: &lt;?= $view_time 
 
 &lt;/body&gt;
 &lt;/html&gt; 
-[/code]
+
+```
 
 Viewing the cache file simply includes this file.
 

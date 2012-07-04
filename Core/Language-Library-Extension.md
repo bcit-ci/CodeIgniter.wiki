@@ -1,7 +1,8 @@
 [[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Language]] 
 I created this language library extension for times when I might need to add a few parameters to a language line. This is most useful when you need to display a hash or some other non-language-specific value in your text.
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class MY_Language extends CI_Language
@@ -24,6 +25,7 @@ class MY_Language extends CI_Language
 }
 //  ./system/application/libraries/MY_Language.php
 ?&gt;
-[/code]
+
+```
 
 Use standard sprintf notation in your language files and call using either an array of parameters or a single parameter.

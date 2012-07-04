@@ -8,7 +8,8 @@ Adds a parameter, $fail_gracefully, which controls if a CI error page is display
 [h3]The Patch[/h3]
 Here is the new load() function, for system/libraries/config.php:
 
-[code]/**
+```php
+/**
      * Load Config File
      *
      * @access   public
@@ -51,11 +52,13 @@ Here is the new load() function, for system/libraries/config.php:
 
         log_message('debug', 'Config file loaded: config/'.$file.EXT);
         return true;
-    } // END load()[/code]
+    } // END load()
+```
 
 Or if you prefer, a unified diff version (you can apply by saving it as 'config.patch', then running 'patch < config.patch' in the main directory (where system is a subdirectory):
 
-[code]--- CodeIgniter_1.3.3/system/libraries/Config.php       2006-04-03 18:54:22.000000000 -0400
+```php
+--- CodeIgniter_1.3.3/system/libraries/Config.php       2006-04-03 18:54:22.000000000 -0400
 +++ system/libraries/Config.php 2006-05-12 15:46:13.000000000 -0400
 @@ -53,30 +53,59 @@
          *
@@ -102,4 +105,5 @@ Or if you prefer, a unified diff version (you can apply by saving it as 'config.
 
                 log_message('debug', 'Config file loaded: config/'.$file.EXT);
 +               return true;
-        }// END load()[/code]
+        }// END load()
+```

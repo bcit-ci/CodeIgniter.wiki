@@ -7,7 +7,8 @@ Also to make a Class with the most used functions in building a webmail service.
 EDIT... (by sophistry) A full wrapper class can be found at this page:
 [url=http://codeigniter.com/wiki/imap_pop_class/]http://codeigniter.com/wiki/imap_pop_class/[/url]
 
-[code]
+```php
+
 
 &lt;?php
 
@@ -46,9 +47,11 @@ EDIT... (by sophistry) A full wrapper class can be found at this page:
     }
 
 ?&gt;
-[/code]
 
-[code]
+```
+
+```php
+
 
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -89,7 +92,8 @@ EDIT... (by sophistry) A full wrapper class can be found at this page:
 
 ?&gt;
 
-[/code]
+
+```
 
 
 /* mail_view */
@@ -101,7 +105,8 @@ Total messages: 13
 Quota: 8.27 Mb / 10 Mb (82.67%)
 
 
-[code]
+```php
+
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
@@ -125,6 +130,7 @@ Quota: 8.27 Mb / 10 Mb (82.67%)
 &lt;/body&gt;
 &lt;/html&gt;
 
-[/code]
+
+```
 
 [[Category:Libraries::Email]]

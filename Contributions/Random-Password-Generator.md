@@ -4,7 +4,8 @@
 
 This helper will help you get a random password, written by [url=http://www.twitter.com/bjornbjorn]bjornbjorn[/url].
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 
@@ -45,7 +46,8 @@ if ( ! function_exists('get_random_password'))
     }
 
 }
-[/code]
+
+```
 
 
 [[Category:Contributions::Helpers::Miscallenous]]

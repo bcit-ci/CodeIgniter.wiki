@@ -27,7 +27,8 @@ The $config['subclass_prefix'] variable is set in [b]application/config/config.p
 In any case, this explains why it's usually called the [b]MY_Controller[/b] approach.
 
 So, create your file - [b]application/libraries/MY_Controller.php[/b] - and fill it with this code:
-[code]
+```php
+
 &lt;?php
 
 class  MY_Controller  extends  Controller  {
@@ -37,7 +38,8 @@ class  MY_Controller  extends  Controller  {
         }
 
     }
-[/code]
+
+```
 
 Save and quit.  Obviously this file doesn't actually [i]do anything useful[/i] but we'll get back to that in a minute.
 
@@ -50,7 +52,8 @@ Modifying your existing Controller
 
 We'll now modify one of your Controllers to work via the MY_Controller.  The following code partial is obviously not a fully functional Controller - I'm just showing enough so you know what you have to change.  Here we're using the Controller [b]Forum[/b].  CodeIgniter encourages users to stick with the PHP4 (constructor name is the same as class name) syntax, but both formats are shown here.
 
-[code]
+```php
+
 // Consider these lines in a normal PHP5 Controller:
 class  Forum  extends  Controller  {
     function  __construct()  {
@@ -62,10 +65,12 @@ class  Forum  extends  Controller  {
     function  Forum()  {
         parent::Controller();
         }
-[/code]
+
+```
 
 Now, change the relevant lines to look like this:
-[code]
+```php
+
 // Modify them to look like this instead (for PHP5):
 class  Forum  extends  MY_Controller  {
     function  __construct()  {
@@ -77,7 +82,8 @@ class  Forum  extends  MY_Controller  {
     function  Forum()  {
         parent::MY_Controller();
         }
-[/code]
+
+```
 
 Now test your application - it will work exactly the same as it did previously.  MY_Controller [i]is[/i] being loaded - the extra processing time would be difficult to detect, so you'll just have to trust me here.
 
@@ -96,7 +102,8 @@ Putting useful stuff in MY_Controller
 Usually people are looking for a way of making functions accessible across all their Controllers - and so we'll make a very simple function in your [b]MY_Controller[/b] to demonstrate how this can work.
 
 Edit your [b]application/libraries/MY_Controller.php[/b] file again, and modify it to look like this:
-[code]
+```php
+
 &lt;?php
 
 class  MY_Controller  extends  Controller  {
@@ -142,7 +149,8 @@ class  MY_Controller  extends  Controller  {
         }  // end-function  pretty_date ()
 
     }  // end-class MY_Controller
-[/code]
+
+```
 
 
 [h2]
@@ -153,14 +161,16 @@ The pretty_date() function above is particularly useful for ISO8601 timestamps t
 
 Edit your functioning Controller and add in a reference to this function.  I'll assume you're using $this->data for your view data, and that you have a view file you can use this in.  You'll see that we simply use the [b]$this->[/b] prefix, which will look in the parent controller (in this case MY_Controller) for a matching method or attribute.
 
-[code]
+```php
+
 // somewhere in one of your application's Controller files
     ...
     $this->data['friendly_date'] = $this->pretty_date ("2009-05-31T16:42:07");
     ...
     $this->load->view ('your_view', $this->data);
     ...
-[/code]
+
+```
 
 In your view you can now [b]echo $friendly_date[/b] - so go and make that change to your view file and then reload your web page to confirm that it's all tickety-boo.
 

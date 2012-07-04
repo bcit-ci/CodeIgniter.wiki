@@ -25,16 +25,20 @@ and "footer"
 
 Simply create a new file in 'application/core' named 'MY_Loader.php' and add
 the following content:
-[code]
+```php
 
-[/code]
+
+
+```
 You can embellish with more comprehensive comments (you might want to copy
 those from the original function as a starting point), but I've kept it
 brief here on purpose.
 
 Then simply call "view()" in your controller as you normally would for your
 content:
-[code]$this->load->view('content', $data);[/code]
+```php
+$this->load->view('content', $data);
+```
 
 [b]What's Going On[/b]
 As seasoned coders will easily see, we've derived a new class from

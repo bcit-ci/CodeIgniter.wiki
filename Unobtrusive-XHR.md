@@ -4,20 +4,25 @@ This is achieved by overloading the view() function in the Loader class. If a re
 
 In your controller you just call the view function as normal.
 
-[code]
+```php
+
 $this->load->view('action', $view_data);
-[/code]
+
+```
 
 If the request was made with XHR, the hook kicks in and the alternate view will be loaded instead. It'd be equivalent to manually calling the view below. The benefit is that this differentiation between XHR and normal requests is automagically handled for you globally on every method in every controller - wherever a view is loaded.
 
-[code]
+```php
+
 $this->load>view('action.json.php', $view_data);
-[/code]
+
+```
 
 If a different extension than [b]json[/b] is required, it can optionally be configured in the file.
 
 [b]To use:[/b] Copy and Paste the code below and save it to ~/system/application/libraries/MY_Loader.php
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -100,4 +105,5 @@ class MY_Loader extends CI_Loader {
 
 /* End of file MY_Loader.php */
 /* Location: ./system/application/libraries/My_Loader.php */
-[/code]
+
+```

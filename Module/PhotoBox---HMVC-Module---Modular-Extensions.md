@@ -10,7 +10,8 @@ You first need to install the [url=http://codeigniter.com/wiki/Modular_Extension
 Then, create a module folder named "photobox" and in that module directory put three new directories: controllers, views, and photobox (yes, another directory called photobox). Make this photobox sub-directory writeable by the webserver. This is where you will dump your full size images and where thumbnails can be written/cached by the module.
 
 Name this controller photobox.php (so HMVC/ME calls it automatically):
-[code]&lt;?php
+```php
+&lt;?php
 
 class Photobox extends Controller {
     
@@ -108,9 +109,11 @@ class Photobox extends Controller {
 }
 
 /* End of file photobox.php */
-/* Location: ./system/application/modules/photobox/controllers/photobox.php */[/code]
+/* Location: ./system/application/modules/photobox/controllers/photobox.php */
+```
 
-The view file called index.php:[code]&lt;html&gt;
+The view file called index.php:```php
+&lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;&lt;?php echo $heading ?&gt;&lt;/title&gt;
 
@@ -146,14 +149,17 @@ h1 {
 &lt;?php endforeach; ?&gt;
 
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 You should have:
-[code]/* 
+```php
+/* 
 modules/photobox/controllers/photobox.php
 modules/photobox/views/index.php
 modules/photobox/photobox/a_bunch_of_jpgs_here
-*/[/code]
+*/
+```
 
 [h3]Usage[/h3]
 1. Make sure you have a working HMVC / Modular Extensions install.

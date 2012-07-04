@@ -15,7 +15,8 @@
 [h2]Source:[/h2] ([i]from [[File:OpenID-Library.zip]][/i])
 
 libraries/Openid.php
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * OpenID Library
@@ -227,10 +228,12 @@ class Openid{
         }
 }
 ?&gt;
-[/code]
+
+```
 
 config/openid.php
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 $config['openid_storepath'] = 'tmp';
@@ -240,10 +243,12 @@ $config['openid_optional'] = array('fullname', 'email');
 $config['openid_request_to'] = 'test/check';
 
 ?&gt;
-[/code]
+
+```
 
 language/english/openid_lang.php
-[code]
+```php
+
 &lt;?php
 
 $lang['openid_cancel'] = "Verification cancelled.";
@@ -264,10 +269,12 @@ $lang['openid_redirect_failed'] = 'Could not redirect to server: %s';
 $lang['openid_storepath_failed'] = 'Could not create the FileStore directory %s. Please check the effective permissions.';
 
 ?&gt;
-[/code]
+
+```
 
 controller/test.php
-[code]
+```php
+
 &lt;?php
 
 class Test extends Controller {
@@ -414,10 +421,12 @@ class Test extends Controller {
 
 }
 ?&gt;
-[/code]
+
+```
 
 views/view_openid.php
-[code]
+```php
+
 &lt;html&gt;
   &lt;head&gt;&lt;title&gt;PHP OpenID Authentication Example&lt;/title&gt;&lt;/head&gt;
   &lt;style type="text/css"&gt;
@@ -486,10 +495,12 @@ views/view_openid.php
     </div>
   &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 views/view_policy.php
-[code]
+```php
+
 &lt;html&gt;
   &lt;head&gt;&lt;title&gt;PHP OpenID Policy Example&lt;/title&gt;&lt;/head&gt;
   &lt;body&gt;
@@ -499,4 +510,5 @@ views/view_policy.php
     </p>
   &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```

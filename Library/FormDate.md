@@ -13,21 +13,28 @@ FormDate is a class that creates select and option tags for date and time elemen
 [h3]Example[/h3]
 
 Load and instantiate in controller
-[code]$this->load->library('formdate');
-$formdate = new FormDate();[/code]
+```php
+$this->load->library('formdate');
+$formdate = new FormDate();
+```
 
 Set options
-[code]$formdate->setLocale('nl_BE');
+```php
+$formdate->setLocale('nl_BE');
 $formdate->year['start'] = 1950;
 $formdate->year['end'] = 2006;
-$formdate->month['values'] = 'numbers';[/code]
+$formdate->month['values'] = 'numbers';
+```
 
 Make formdate available in the view
-[code]$data['formdate'] = $formdate;
-$this->load->view('index', $data);[/code]
+```php
+$data['formdate'] = $formdate;
+$this->load->view('index', $data);
+```
 
 Display in view
-[code]
+```php
+
 &lt;form&gt;
 <label>Name</label>
 &lt;input type="text" /&gt;
@@ -39,13 +46,15 @@ Display in view
 
 &lt;input type='button' /&gt;
 &lt;/form&gt;
-[/code]
+
+```
 
 [h3]Date Validation[/h3]
 
 Date validations are easy to do with php's built in [url=http://be2.php.net/checkdate/]checkdate()[/url]. Put this function in a validation callback, feed it with the month, day and year from your POST array and it will return bool true if valid.
 
-[code]
+```php
+
 function valid_date()
 {
     if (!checkdate($this->input->post('month'), $this->input->post('day'), $this->input->post('year')))
@@ -54,20 +63,23 @@ function valid_date()
         return FALSE;
      }
 }
-[/code]
+
+```
 
 [h3]More than one FormDate field per page[/h3]
 
 To add more than one date field per page you can use the configuration variable prefix to name them differently.
 
-[code]
+```php
+
 $startdate= new FormDate();
 $startdate->config['prefix']="start_";
 ...
 $enddate= new FormDate();
 $enddate->config['prefix']="end_";
 ..
-[/code]
+
+```
 
 Would create date fields as: start_year, start_month, start_day and end_year, end_month, end_day
 

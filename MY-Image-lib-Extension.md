@@ -9,18 +9,21 @@ It crops an images.  The difference between this extension and the native crop i
 
 <h2>How do I use it?</h2>
 You use it by calling it like you would a native method.  Only difference is you must pass two new config values.
-[code]
+```php
+
 $config['ar_width'] = 200;
 $config['ar_height'] = 100;
 $config['width'] = 200;
 $config['height'] = 100;
-[/code]
+
+```
 
 It is recomended that the ar_width/ar_height are the same as width/height.
 
 <h2>Can I see a usage example?</h2>
 
-[code]
+```php
+
 $this->load->library('image_lib');
         
 $config['image_library'] = 'gd2';
@@ -35,4 +38,5 @@ $config['new_image'] = '/path/to/saved/image/imagename.jpg';
 $this->ci->image_lib->initialize($config);
 
 $this->ci->image_lib->adaptive_resize(); //new method
-[/code]
+
+```

@@ -14,13 +14,18 @@ If we take a look on a popular application on the web today, the blog, you see p
 This is where layouts step in. They control in which data format the provided is shown. There is no need to regulate this from within your controller (but you could ofcourse) as the appropiate format is automatically determined from the url. This makes adding rss feeds to your blog quite easy. It's just a questing of writing the code for the generating the feed code itself and nothing more.
 
 Compare the following urls:
-[code]http://someurl/blog/latest/10[/code]
+```php
+http://someurl/blog/latest/10
+```
 Shows the latest 10 blog posts in the standard way. Showing a menu, a sidebar, an header, etc... Nice for humans. Consider the following url:
-[code]http://someurl/blog/latest.rss/10[/code]
+```php
+http://someurl/blog/latest.rss/10
+```
 Here the code automagically selects the correct layout (rss) when you request a view from within your controller. The only thing you have to specify is which view should be loaded. I'll tackle that problem in an other article.
 <h3>Usage</h3>
 <h4>Controller</h4>
-[code]
+```php
+
 &lt;?php
 class Blog extends MY_Controller {
   public function post() {
@@ -28,11 +33,13 @@ class Blog extends MY_Controller {
   }
 }
 ?&gt;
-[/code]
+
+```
 
 <h4>View</h4>
 /views/xhtml/blog/post.php
-[code]
+```php
+
 &lt;?php
 //Do some preprocessing here
 //Maybe include an header or something
@@ -44,18 +51,22 @@ $this->view('xhtml/_header'); // here we have to specify the layout in the path 
 &lt;?php
 // Do something like including a footer
 ?&gt;
-[/code]
+
+```
 
 /views/rss/blog/post.php
-[code]
+```php
+
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <channel>
 </channel>
-[/code]
+
+```
 Ofcourse you should be using the DOMDocument here.
 
 <h4>Directory</h4>
-[code]
+```php
+
 views
 D  rss
 D    blog
@@ -63,13 +74,15 @@ F      post.php
 D  xhtml
 D    blog
 F      post.php
-[/code]
+
+```
 
 Wow, this looks fabulous! How do I use it?
 
 Add the following code to you copy of CI:
 <h3>Code</h3>
-[code]
+```php
+
 class MY_Controller extends Controller {
   protected $layout = 'xhtml';
 
@@ -106,6 +119,7 @@ class MY_Controller extends Controller {
     $this->load->view($this->layout.DIRECTORY_SEPARATOR.$aView, $aData);
   }
 }
-[/code]
+
+```
 
 Well, that's really all there is to it. If you have any questions, feel free to ask them in the discussion topic.

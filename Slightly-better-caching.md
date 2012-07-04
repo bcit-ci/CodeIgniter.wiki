@@ -6,7 +6,8 @@ I have extended the Output class to serve multiple versions of the same page to 
 
 [b]The implementation[/b]: Download the class ([[File:MY_Output.zip]]) and move it into the application/libraries directory. Now you need to add two configuration options to your application/config/config.php file:
 
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | Cache page type source
@@ -20,7 +21,8 @@ $config['cache_type_source'] = array(':user:','type');
 |--------------------------------------------------------------------------
 */
 $config['cache_data_source'] = array(':user:');
-[/code]
+
+```
 
 The first one determines where to find the user type in the $_SESSION. In this example $_SESSION[':user:']['type'] will be used for that purpose.
 
@@ -28,8 +30,10 @@ The second one determines where to find all user specific data in the $_SESSION.
 
 Now change your application so that all user data is stored in the $_SESSION (for instance, use PHP native session implementations from the wiki). Whenever you want to output this data inside your views, use tokens instead. For instance (very crude example):
  
-[code]&lt;?php if ( isset($SESSION[:user:]) ): ?&gt;
+```php
+&lt;?php if ( isset($SESSION[:user:]) ): ?&gt;
     Hi {cached::name}. You are logged in as {cached::type}.
 &lt;?php else: ?&gt;
     You are not logged in.
-&lt;?php endif ?&gt;[/code]
+&lt;?php endif ?&gt;
+```

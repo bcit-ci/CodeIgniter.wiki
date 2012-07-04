@@ -1,6 +1,7 @@
 This is my first item of contribution, so I might need a bit of guidance. This is a replacement for the default set_value() form helper that supports indexes in form elements. The index must be predefined, so my_field[] will not work, however my_field[2] will.
 
-[code]
+```php
+
 &lt;?php
 function set_value($field = '', $default = '')
 {
@@ -31,6 +32,7 @@ function set_value($field = '', $default = '')
     return form_prep($OBJ->set_value($field, $default));
 }
 ?&gt;
-[/code]
+
+```
 
 [[Category:Contributions::Helpers::Form]]

@@ -18,7 +18,8 @@ Create a MY_Controller.php, insert the class that follows and store it in
 [h3]Download[/h3]
 [[File:MY_Controller_2.zip]]
 
-[code]
+```php
+
 &lt;?php
 /**
  * This library extends the default controller and adds some useful extra features.
@@ -384,10 +385,12 @@ class MY_Controller extends Controller {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 Create a file default.php insert the foolowing code and store it in [b]APPPATH/views/templates/[/b] folder:
-[code]
+```php
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html &gt;
 &lt;head&gt;
@@ -440,12 +443,14 @@ Create a file default.php insert the foolowing code and store it in [b]APPPATH/v
 </div>
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [h3]Example[/h3]
 
 A controller should look like this:
-[code]
+```php
+
 &lt;?php
 class SomeController extends MY_Controller{
       
@@ -460,7 +465,8 @@ class SomeController extends MY_Controller{
       }
 }
 ?&gt;
-[/code]
+
+```
 
 As you can see here it shouldn't change the structure or the way that you are usually writing a controller.
 For more portability you can use a config file to configure the MY_Controller class in which default template will be using, or which position should register an more. it's up to you.

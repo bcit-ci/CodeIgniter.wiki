@@ -3,7 +3,8 @@ This is a library that parses XML from the Freshbooks API.  The only thing you n
 XML_POST_USER = Your Freshbooks Token
 XML_POST_URL = Your Freshbooks API URL
 
-[code]
+```php
+
 &lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Freshbooks {
@@ -57,11 +58,13 @@ class Freshbooks {
 }
 
 ?&gt;
-[/code]
+
+```
 
 Then create a controller that send a request XML to the function:
 
-[code]
+```php
+
 &lt;?
 
 class Update_billing extends Controller {
@@ -82,4 +85,5 @@ class Update_billing extends Controller {
         echo $result;
     }
 }
-[/code]
+
+```

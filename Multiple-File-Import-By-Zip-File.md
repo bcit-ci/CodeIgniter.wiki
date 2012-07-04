@@ -2,7 +2,8 @@ I got a bit sick of seeing multiform inputs in many different cms's where you ha
 
 So first we have a the primary function.
 
-[code]
+```php
+
 function import_zip()
  {
  $this->form_validation->set_message('required', 'The Field %s is Required');
@@ -106,10 +107,12 @@ function import_zip()
    }
   }
  }
-[/code]
+
+```
 
 Okay So you may notice we have configured gallery thumbnail sizes which are loaded from the config file. So that file is below
-[code]
+```php
+
 &lt;?php
 if (!defined("BASEPATH")) exit("No direct script access allowed");
 $config["normal_maxwidth"] = '1024';
@@ -119,12 +122,14 @@ $config["thumbnail_maxwidth"] = '100';
 $config["thumbnail_maxheight"] = '75';
 $config["thumbnail_quality"] = '70';
 ?&gt;
-[/code]
+
+```
 
 That way you can customize these settings for whatever projects you use this for. You can also easily extend this to create different sized thumbnails. So if you want to make a 3rd group of sizes you can pretty easy.
 
 The relevant model functions are below. These can be customized for your database of course.
-[code]
+```php
+
 function get_categories()
 {
 $cat = $this->db->get('gallery_categories');
@@ -150,10 +155,12 @@ $array = array(
 $this->db->set($array);
 $this->db->insert('gallery_photos');
 }
-[/code]
+
+```
 
 And lastly the view file below.
-[code]
+```php
+
 <div class="form-horizontal">
 &lt;?php echo $error?&gt;
 &lt;?php echo form_open_multipart('gallery_admin/import_zip/');?&gt;
@@ -185,6 +192,7 @@ And lastly the view file below.
  </fieldset>
 &lt;?php echo form_close();?&gt;
 </div>
-[/code]
+
+```
 
 Hopefully someone finds this handy. :)

@@ -6,7 +6,8 @@ From conversations with 'native' PHP programmers, I discovered they don't often 
 
 For those programmers, and me among them, I have written this tiny object, it does not, i regret to say, keep things in memory, but at least it is written to be file-system friendly:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 class Appvar
     {
@@ -59,23 +60,30 @@ class Appvar
         }
     }
 ?&gt;
-[/code]
+
+```
 
 [b]Usage[/b]
 * Put this code into Appvar.php in your libraries folder.
 * If needed, change the $appVarPath variable to a path of your choice, remember to make sure PHP has write-privileges to that path. The object will write and read this file, which is basically a serialized array.
 * Load the object using 'autoload' /or/ within the controller:
-[code]
+```php
+
 $this->load->library('Appvar');
-[/code]
+
+```
 * Setting a variable:
-[code]
+```php
+
 $this->appvar->set('<variable_name>', '<variable_value>');
-[/code]
+
+```
 * Getting a variable:
-[code]
+```php
+
 $this->appvar->get('<variable_name>');
-[/code]
+
+```
 * Variable value can be a number, a string or any object you may need to persist over pages.
 
 Hope you find this object useful.

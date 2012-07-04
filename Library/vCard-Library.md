@@ -6,7 +6,8 @@ The little explanation:
 
 The PHP vCard Class Library (applications/libraries/Vcard.php):
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /*
 /*
@@ -342,11 +343,13 @@ class Vcard
     
 }
 ?&gt;
-[/code]
+
+```
 
 The controller example:
 
-[code]
+```php
+
 &lt;?php
 
 class exportvcard extends Controller {
@@ -485,18 +488,21 @@ class exportvcard extends Controller {
 
 /* End of file exportvcard.php */
 /* Location: ./system/application/controllers/exportvcard.php */
-[/code]
+
+```
 
 
 And finally the vcard view, with a simple href to the exportvcard/linkvcard function:
 
-[code]
+```php
+
 <p>Export vCard :</p>
 
 &lt;?php echo anchor("exportvcard/linkvcard",'Export Carlos vCard'); ?&gt; 
 
 <p><br />Page rendered in {elapsed_time} seconds</p>
-[/code] 
+
+``` 
 
 
 I hope this would be usefull for everyone.

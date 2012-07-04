@@ -13,7 +13,8 @@ Basically, you can add two types of data:
 
 Example use: place this in your controller (of course you would normally collect the data from a database, making the code much cleaner than it is in this example)
 [b]CONTROLLER[/b]
-[code]
+```php
+
 function write_xml() {
     // Load XML writer library
     $this->load->library('MY_Xml_writer');
@@ -55,10 +56,12 @@ function write_xml() {
     
     // Print the XML to screen
     $xml->getXml(true);
-}[/code]
+}
+```
 
 This will produce the following XML:
-[code]
+```php
+
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <my_store>
     <cars>
@@ -77,7 +80,8 @@ This will produce the following XML:
             <model>&lt;![CDATA[Soft tail]]></model>
         </bike>
     </bikes>
-</my_store>[/code]
+</my_store>
+```
 
 [b]EXTRA OPTIONS[/b]
 Before you call initiate() you can set some XML settings if you wish:
@@ -94,7 +98,8 @@ $this->load->view('xml_template', $data);
 
 [b]LIBRARY SOURCE CODE[/b]
 MY_Xml_writer.php
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Class used to write XMl document.
@@ -326,7 +331,8 @@ class MY_Xml_writer extends XMLWriter
             }
         }
     }
-} [/code]
+} 
+```
 
 Enjoy!
 Joost van Veen

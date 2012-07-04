@@ -11,7 +11,8 @@ This is some base rule to use this library
 
 To see more clearly just read the source code
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Template extends CI_Parser {
@@ -137,16 +138,19 @@ class Template extends CI_Parser {
 }
 
 ?&gt;
-[/code]
+
+```
 
 End then, to use this library this is the code u have to write out
 
-[code]
+```php
+
 $this->template->set_judul('My E-Commerce')
         ->set_css('style')
         ->set_parsial('template_file','view_file',$data)
         ->set_parsial('topmenu','top_view',$data)
         ->render('store',$data);
-[/code]
+
+```
 
 This code is not 100% tested. so I'll make a change if this library have a bug.

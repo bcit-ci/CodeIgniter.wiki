@@ -8,9 +8,11 @@ The data could be retrieved and organized as needed from a CSV file through the 
 
 Here is an example of CSV file that I use:
 
-[code]line;français;english
+```php
+line;français;english
 Checkout;Commander;Checkout
-Remove item;Retirer l'article;Remove item[/code]
+Remove item;Retirer l'article;Remove item
+```
 
 The first column name ([em]line[/em]) must be strictly respected.
 
@@ -18,7 +20,8 @@ The first column name ([em]line[/em]) must be strictly respected.
 
 You have probably noticed that I do not prefix item names as recommended in the [url=http://www.codeigniter.com/user_guide/libraries/language.html]language[/url] manual page and that I extensively use spaces. In case of missing definition, it allows to display an [em]understandable[/em] (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Internationalization helper
  * 
@@ -44,7 +47,8 @@ function i18n($p_Item, $p_Param = null) {
         return $line;
     }
 }
-?&gt;[/code]
+?&gt;
+```
 
 [h3]Requirements[/h3]
 
@@ -53,7 +57,8 @@ function i18n($p_Item, $p_Param = null) {
 
 [h3]The library code[/h3]
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * LangBuilder Class
  * 
@@ -133,4 +138,5 @@ class LangBuilder {
         }
     }    
 }
-?&gt;[/code]
+?&gt;
+```

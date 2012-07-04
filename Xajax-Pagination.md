@@ -4,7 +4,8 @@ I hope this will useful for you, this works for me.
 Any improve will be welcomed.
 
 1)Xajax_pagination Class (It is based on Pagination Class of CI)
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * CodeIgniter
@@ -252,10 +253,12 @@ class Xajax_pagination {
 
 /* End of file xajax_pagination.php */
 /* Location: ./application/libraries/xajax_pagination.php */
-[/code]
+
+```
 
 2)Contoller
-[code]
+```php
+
 &lt;?php
 class Users extends Controller {
      var $customConfig;
@@ -303,16 +306,20 @@ function paginar($offset){
  }
 }
 
-[/code]
+
+```
 3)Views
 users_view
-[code]
+```php
+
 <div class="grid" id="grid">
           &lt;?php echo $usuarios_grid; ?&gt;
 </div>
-[/code]
+
+```
 users_grid 
-[code]
+```php
+
 <table cellpadding="4" cellspacing="0" border="0" width="100%">
     <tr class="header">
         <th>First Name</th>
@@ -336,7 +343,8 @@ users_grid
 <div id="paginador">
 &lt;?php echo $links_pager; ?&gt;
 </div>
-[/code]
+
+```
 
 I wrote this very quickly maybe you can found some typo issues.
 

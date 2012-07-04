@@ -8,7 +8,8 @@ This could easily be done in each controller, but I decided to write a small hel
 
 [b]NOTE:[/b] The "if" statement also includes a check for the script being located in a subdomain path.  This is for a "dev" and "staging" setup where the the dev and staging servers are subdomains of the main URL.  This is specific to MediaTemple's (dv) v3.0 servers using Plesk.
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /** 
@@ -56,7 +57,8 @@ if (! function_exists('ip_bouncer'))
         }
     }
 }
-[/code]
+
+```
 
 
 [[Category:Contributions]]

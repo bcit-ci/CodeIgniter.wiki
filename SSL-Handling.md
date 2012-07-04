@@ -6,13 +6,17 @@ We're going to use mod_rewrite to specify entry and exit points for areas of our
 
 An entry:
 
-[code]RewriteCond %{SERVER_PORT} 80 
+```php
+RewriteCond %{SERVER_PORT} 80 
 RewriteCond %{REQUEST_URI} controller/function
-RewriteRule ^(.*)$ https://www.yourdomain.com/controller/function[R=301,L][/code]
+RewriteRule ^(.*)$ https://www.yourdomain.com/controller/function[R=301,L]
+```
 
 An exit:
-[code]RewriteCond %{SERVER_PORT} !80 
+```php
+RewriteCond %{SERVER_PORT} !80 
 RewriteCond %{REQUEST_URI} controller/function
-RewriteRule ^(.*)$ http://www.yourdomain.com/controller/function[R=301,L][/code]
+RewriteRule ^(.*)$ http://www.yourdomain.com/controller/function[R=301,L]
+```
 
 Duplicate the code for various entry and exit points.

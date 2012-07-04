@@ -3,7 +3,8 @@ I have been toying around for weeks on the best solution on how to check for ses
 Today I played around with creating a helper function that will do just that.
 
 Helper File &#40;session_helper.php&#41;
-[code]
+```php
+
 &lt;?php
     //Function returns the CI instance
     //================================
@@ -45,10 +46,12 @@ Helper File &#40;session_helper.php&#41;
 
 /* End of file session_helper.php */
 /* Location: /application/helpers/session_helper.php */
-[/code]
+
+```
 
 Controller (admin_panel.php)
-[code]
+```php
+
 &lt;?php
     Class Admin_panel extends Controller {
         function Admin_panel() {
@@ -67,7 +70,8 @@ Controller (admin_panel.php)
 
 /* End of file admin_panel.php */
 /* Location: /application/controllers/admin_panel.php */
-[/code]
+
+```
 
 Take note that I am auto loading my helper file in autoload.php
 

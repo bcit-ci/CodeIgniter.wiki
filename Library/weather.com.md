@@ -1,5 +1,6 @@
 [[Category:Library::Community]] | [[Category:Library::Weather]]
-[code]&lt;?php
+```php
+&lt;?php
 /**
 * Weather Script for CodeIgniter
 *
@@ -247,4 +248,5 @@ class Weather
     }
 }
 
-?&gt;[/code]
+?&gt;
+```

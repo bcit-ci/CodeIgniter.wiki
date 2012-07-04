@@ -22,7 +22,8 @@ Download and place the ckeditor_helper.php file into the CodeIgniter’s system/
 [[File:CKEditor-1.2.zip]]
 
 [h3]The controller[/h3]
-[code]
+```php
+
 &lt;?php
 
 class Ckeditor extends Controller {
@@ -86,10 +87,12 @@ class Ckeditor extends Controller {
         
     }
 }
-[/code]
+
+```
 
 [h3]The view[/h3]
-[code]
+```php
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html &gt;
 &lt;head&gt;
@@ -100,7 +103,8 @@ class Ckeditor extends Controller {
     &lt;?php echo display_ckeditor($ckeditor); ?&gt;
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [h3]More...[/h3]
 For more information or for feature request, please see [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
@@ -118,7 +122,8 @@ Tested in:
 2. Unzip into system\plugins\ it looks like this: \htdocs\example\system\plugins\ckeditor
 3. cp .\system\plugins\ckeditor\ckeditor_php5.php .\system\application\libraries\ckeditor.php
 4. load the library:
-[code]
+```php
+
 &lt;?php
 class Content extends MY_Controller {
 
@@ -132,9 +137,11 @@ class Content extends MY_Controller {
         $this->ckeditor->ToolbarSet = 'Basic';
     }
 
-[/code]
+
+```
 5. Put the editor into the view file
-[code]
+```php
+
 &lt;?=form_open("content")?&gt;
 <table width="100%" cellpadding="0" cellspacing="0">
     <tr>
@@ -142,6 +149,7 @@ class Content extends MY_Controller {
     </tr>
 </table>
 &lt;?=form_close()?&gt;
-[/code]
+
+```
 
 Thats all.. Good luck. ;)

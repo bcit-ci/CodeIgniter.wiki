@@ -11,7 +11,8 @@ What's new?
 It's works with database store enabled only!
 
 [b]SQL[/b]
-[code]
+```php
+
 create table ci_sessions (
 session_id varchar(40) default '0' not null primary key,
 ip_address varchar(16) default '0' not null,
@@ -19,10 +20,12 @@ user_agent varchar(50) not null,
 last_activity integer default 0 not null,
 private text default '' not null
 );
-[/code]
+
+```
 
 [b]Reference[/b]
-[code]
+```php
+
 function system&#40;$item&#41; // get CI standart session information
 function _sess_regenerate_allow() // you can override it for your regenerate allow
 function private_data($item) // get your private item
@@ -31,13 +34,16 @@ function set_private_data($newdata,$newval) // set your private item with argume
 function set_public_data($newdata,$newval) // set your public item with arguments as CI set_userdata
 function unset_private_data($items) // delete items (array) from private data
 function unset_public_data($items) // delete items (array) from public data
-[/code]
+
+```
 
 [b]CI standart[/b]
-[code]
+```php
+
 function set_flashdata(...)
 function flashdata(...)
-[/code]
+
+```
 
 [b]How to install[/b]
 1. replace CI session class & edit your code with special Secure Native Session reference
@@ -48,7 +54,8 @@ P.S.
 not include GMT time parameter, current 'local'
 Discuss - http://codeigniter.com/forums/viewthread/86472/
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class CI_Session {
@@ -453,4 +460,5 @@ class CI_Session {
     function _serialize_private() {
         return array('private' => serialize($this->userdata['private']));
     }
-}[/code]
+}
+```

@@ -14,14 +14,17 @@ To use Textile in Code Igniter is very simple - just take the [b]classTextile.ph
 
 Add the following line immediately after the opening &lt;?php tag:
 
-[code]if (!defined('BASEPATH')) exit('No direct script access allowed');[/code]
+```php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+```
 
 Textile is now ready to load into your controllers and models or in [b]config/autoload.php[/b].
 
 [h3]Using Textile - basic example[/h3]
 
 [b]Controller[/b]
-[code]
+```php
+
 function index(){
   // Load library
   $this->load->library('Textile');
@@ -36,23 +39,27 @@ function index(){
   // Load final view
   $this->load->view('layout', $layout);
 }
-[/code]
+
+```
 
 [b]View:[/b] text/example.php
 
-[code]h3. This is a subhead
+```php
+h3. This is a subhead
 
 p{color:red}. This is some text of dubious character. Isn't the use of "quotes" just lazy writing -- and theft of 'intellectual property' besides? I think the time has come to see a block quote.
 
 * This is a list item
 * So is this
-* And this one, too![/code]
+* And this one, too!
+```
 
 [b]Output[/b]
 
 The resulting page will contain a Size 3 heading, a red-coloured paragraph of text, and an unordered list:
 
-[code]<h3>This is a subhead</h3>
+```php
+<h3>This is a subhead</h3>
 
 <p style="color:red">This is some text of dubious character. Isn't the use of "quotes" just lazy writing -- and theft of 'intellectual property' besides? I think the time has come to see a block quote.</p>
 
@@ -60,7 +67,8 @@ The resulting page will contain a Size 3 heading, a red-coloured paragraph of te
 <li>This is a list item</li>
 <li>So is this</li>
 <li>And this one, too! </li>
-</ul>[/code]
+</ul>
+```
 
 [h3]Using Textile - best practice[/h3]
 
@@ -76,7 +84,8 @@ Consider the following basic example code.
 
 [b]Database table structure[/b]
 
-[code]
+```php
+
 CREATE TABLE `pages` (
 `page_id` INT NOT NULL ,
 `title` VARCHAR( 100 ) NOT NULL ,
@@ -84,13 +93,15 @@ CREATE TABLE `pages` (
 `html` LONGTEXT NOT NULL ,
 PRIMARY KEY ( `page_id` )
 );
-[/code]
+
+```
 
 
 
 [b]Controller or model function to fetch page title and HTML[/b]
 
-[code]function GetPage($page_id){
+```php
+function GetPage($page_id){
   $query_str = "SELECT title,html FROM pages WHERE page_id='$page_id' LIMIT 1";
   $query = $this->db->query($query_str);
   if($query->num_rows() == 1){
@@ -98,25 +109,29 @@ PRIMARY KEY ( `page_id` )
   } else {
     return false;
   }
-}[/code]
+}
+```
 
 
 
 [b]Controller function to show page[/b]
 
-[code]
+```php
+
 function page($id){
   $page = $this->GetPage($id);
   $layout['title'] = $page->title;
   $layout['body'] = $page->html;
   $this->load->view('layout', $layout);
-}[/code]
+}
+```
 
 
 
 [b]Function to handle update from form[/b]
 
-[code]
+```php
+
 function UpdatePage($id){
   if($this->input->post('textile')){
     // Form submitted
@@ -128,4 +143,5 @@ function UpdatePage($id){
     $query_str = $this->db->update_string('pages', $data, $where);
     $this->db->query($query_str);
   }
-}[/code]
+}
+```

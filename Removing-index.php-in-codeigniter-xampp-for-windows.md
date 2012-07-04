@@ -11,9 +11,11 @@ To create .htaccess file in windows:
 [quote]
 Example:
 [b]Command Prompt
-[code]
+```php
+
 C:\xampp\htdocs\site_folder
-[/code]
+
+```
 [/b]
 [/quote]
 
@@ -22,9 +24,11 @@ C:\xampp\htdocs\site_folder
 [quote]
 Example:
 [b]Command Prompt
-[code]
+```php
+
 C:\xampp\htdocs\site_folder copy con .htaccess
-[/code]
+
+```
 [/b]
 [/quote]
 
@@ -33,10 +37,12 @@ C:\xampp\htdocs\site_folder copy con .htaccess
 [quote]
 Example:
 [b]Command Prompt
-[code]
+```php
+
 C:\xampp\htdocs\site_folder copy con .htaccess
 |
-[/code]
+
+```
 [/b]
 [/quote]
 
@@ -44,7 +50,8 @@ C:\xampp\htdocs\site_folder copy con .htaccess
 
 [quote]
 [color=blue]
-[code]
+```php
+
 RewriteEngine On
 
 # Put your installation directory here:
@@ -60,7 +67,8 @@ RewriteCond %{REQUEST_FILENAME} !-d
 # For reuests that are not actual files or directories,
 # Rewrite to index.php/URL
 RewriteRule ^(.*)$ index.php/$1 [PT,L]
-[/code]
+
+```
 [/color]
 [/quote]
 
@@ -87,7 +95,9 @@ then use
 
 ^Z will appear on the cmd line
  
-     [b] [code] ^Z [/code][/b]
+     [b] ```php
+ ^Z 
+```[/b]
 
 7.) Press [enter]. The .htaccess file is now saved in your site_folder not as a text file but as a .htaccess file.
 
@@ -102,13 +112,17 @@ Example:
 C:\xampp\apache\conf\httpd.conf[/quote]
 
 2.) Search for the line
-[code]
+```php
+
  #LoadModule rewrite_module modules/mod_rewrite.so
-[/code]
+
+```
 3.) Uncomment the line, into:
-[code]
+```php
+
 LoadModule rewrite_module modules/mod_rewrite.so
-[/code]
+
+```
 4.) Save Changes.
 
 [color=green] [b] ***STEP 3: [/b] Configure config in you site_folder (codeigniter) folder[/color]
@@ -121,10 +135,14 @@ C:\xampp\htdocs\site_folder\system\application\config
 [/quote]
 
 2.) Change 
-[code]
+```php
+
 $config['index_page'] = "index.php";
-[/code]
+
+```
 to
-[code]
+```php
+
 $config['index_page'] = "";
-[/code]
+
+```

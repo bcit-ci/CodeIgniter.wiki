@@ -25,19 +25,23 @@ These are the things I tend to do / adopt / setup:
 [h3]my .htaccess file - to remove the annoying index.php from the URL[/h3]
 
 This is documented in the CI user guide already, but there's a fair bit of choice on the format for your .htaccess file.  This is what mine looks like:
-[code]
+```php
+
 # jedd 2009-02 - obviates requirement for index.php in URLs
 RewriteEngine on
 RewriteCond $1 !^(index\.php|files|assets|robots\.txt)
 RewriteRule ^(.*)$ ./index.php/$1 [L]
-[/code]
+
+```
 
 Observations ... I have directories in my root called [b]files[/b] and [b]assets[/b] that I don't want CI messing with, and you can easily add more in there as you need.  I call ./index.php - but you could hard code the PATH in there if you prefer (I like it this way as I never have to change it for a new project).
 
 And don't forget to change the the [b]config/config.php[/b] file:
-[code]
+```php
+
 $config['index_page'] = "";
-[/code]
+
+```
 
 
 
@@ -74,7 +78,8 @@ It is a script, that uses the PHP command line interpreter, that runs through yo
 
 All that's required on your end is to put in those comment blocks that you've probably seen used everywhere already - they look like this.  If you don't put these blocks in, you'll still get some useful pages out of phpdoc, but they won't be [i]as[/i] useful.
 
-[code]
+```php
+
 /**
  * Forum
  *
@@ -86,7 +91,8 @@ All that's required on your end is to put in those comment blocks that you've pr
  * @author      jedd
  * @link        http://my.web.site/trac/pdb
  **/
-[/code]
+
+```
 
 With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have [i]your[/i] code doco make sense without overloading it with the framework's methods and classes.  In my case I want CI's Controller and Model, but none of the other CI libraries included in my documentation set.
 
@@ -94,7 +100,8 @@ My phpdoc shell script (for Debian GNU/Linux, but would work on any distro I gue
 
 I run this manually, but it's an ideal candidate for a cron job - the thing takes about 4 seconds on a 2Ghz box with 2GB.
 
-[code]
+```php
+
 #!/bin/bash
 phpdoc -d /var/www/devel/pdb/app \
         -f /var/www/devel/pdb/system/libraries/Model.php \
@@ -106,7 +113,8 @@ phpdoc -d /var/www/devel/pdb/app \
 
 #  stuff I might put back in later ...
 #  --output "HTML:frames:phpedit" \
-[/code]
+
+```
 
 
 

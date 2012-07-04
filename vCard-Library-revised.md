@@ -5,7 +5,8 @@ The vcard.zip file includes a sample controller with usage examples as well as t
 
 
 Here is the library:
-[code]
+```php
+
 &lt;?php  if( ! defined('BASEPATH')) exit('No direct script access allowed'); 
 /**
 * CodeIgniter vCard  library
@@ -392,10 +393,12 @@ class Vcard
 
 }
 
-[/code]
+
+```
 
 And here is the sample controller:
-[code]
+```php
+
 &lt;?php
 /**
 * CodeIgniter vCard  library
@@ -555,6 +558,7 @@ class App extends Controller {
 /* End of file app.php */
 /* Location: ./system/application/controllers/app.php */
 
-[/code]
+
+```
 
 I hope someone will find these changes to the original work useful.

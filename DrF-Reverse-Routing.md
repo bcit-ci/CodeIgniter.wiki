@@ -10,12 +10,15 @@ DrF Reverse Routing is an extension of the URL Helper that overrides the site_ur
 
 [h2]Usage[/h2]
 - place MY_url_helper.php in your system/application/helpers folder
-- include the URL helper in your controller [code]$this->load->helper( 'url' );[/code]
+- include the URL helper in your controller ```php
+$this->load->helper( 'url' );
+```
 - use URL Helper's functions as you normally would
 
 [h2]Example[/h2]
 - setup a Test Controller
-[code]
+```php
+
 &lt;?php
 class Test extends Controller{
     
@@ -36,13 +39,16 @@ class Test extends Controller{
 
 }
 ?&gt;
-[/code]
+
+```
 - create a route for the test function
-[code]
+```php
+
 ...
 $route['foo/(:any)'] = 'test/testFunc/$1';
 ...
-[/code]
+
+```
 - Go to [b]http://www.example.com/index.php/test/redirect[/b]. Replace example.com with your server name
 - You should be redirected to [b]http://www.example.com/index.php/foo/bar[/b]
 
@@ -55,7 +61,8 @@ $route['foo/(:any)'] = 'test/testFunc/$1';
 
 [h2]Code[/h2]
 system/application/helpers/MY_url_helper.php
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -195,4 +202,5 @@ system/application/helpers/MY_url_helper.php
     }
 
 
-[/code]
+
+```

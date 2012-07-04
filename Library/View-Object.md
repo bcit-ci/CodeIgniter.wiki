@@ -6,7 +6,8 @@ This library provides you with a view object in which to build your page views f
 Unlike other libraries and the native CI view loader, this view object does not create HTML until you use the render() method.
 
 [h3]Source[/h3]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -116,12 +117,14 @@ class View
         }
     }
 }
-[/code]
+
+```
 
 [h3]Usage[/h3]
 
 [h4]Example usage in controller[/h4]
-[code]$this->load->library('view');         // or autoload
+```php
+$this->load->library('view');         // or autoload
 
 $this->view->layout = 'admin/layout'; //or leave empty to render partials only
 
@@ -140,10 +143,12 @@ $this->view->content = 'admin/'.$page;
 $this->view->load('footer', 'common/footer');
 
 $this->view->render();               // create the view or
-$example = $this->view->render(TRUE) // assign to a variable[/code]
+$example = $this->view->render(TRUE) // assign to a variable
+```
 
 [h4]Example usage in layout using partials[/h4]
-[code]&lt;?php $header->render(); ?&gt;
+```php
+&lt;?php $header->render(); ?&gt;
 
 &lt;body&gt;
    &lt;?php echo $menu; ?&gt;
@@ -152,4 +157,5 @@ $example = $this->view->render(TRUE) // assign to a variable[/code]
    </div>
 &lt;/body&gt;
 
-&lt;?php $footer->render(); ?&gt;[/code]
+&lt;?php $footer->render(); ?&gt;
+```

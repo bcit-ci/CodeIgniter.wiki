@@ -1,7 +1,8 @@
 [b]Introduction[/b]
 
 Twitter Apps are all the rage these days. When displaying a tweet, there is actually a lot of information that comes back from twitter's servers, and It's always plain text. This helper simply parses the tweet, and converts the plain-text into marked up embedable code. 
-[code]
+```php
+
 
 if (!function_exists('parse_tweet'))
     {
@@ -15,12 +16,15 @@ if (!function_exists('parse_tweet'))
         }
     } 
 
-[/code]
+
+```
 
 [b]Usage[/b]
 
 Simply pass this helper a tweet, and it returns the text with hyperlinks embedded.
 
-[code]
+```php
+
 $parsed_tweet = parse_tweet($tweet_text);
-[/code]
+
+```

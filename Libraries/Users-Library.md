@@ -8,7 +8,8 @@ Place the Users.php file inside of your system/application/library/ folder.
 You also need the [[Db_session]] library installed.
 
 [h3]Database[/h3]
-[code]
+```php
+
 CREATE TABLE `users` (
   `id` int(11) NOT NULL auto_increment,
   `username` varchar(25) NOT NULL default '',
@@ -25,31 +26,39 @@ CREATE TABLE `users` (
   `password` varchar(255) NOT NULL default '',
   PRIMARY KEY  (`id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=3 ;
-[/code]
+
+```
 
 [h3]Usage[/h3]
 As with all Code Igniter libraries, you must load it before you use it.
-[code]$this->load->library('users');[/code]
+```php
+$this->load->library('users');
+```
 
 To check if a user is logged in:
-[code]
+```php
+
 //Check if the user is logged in
 if(!$this->users->isLoggedIn())
 {
      redirect('user/login');
 }
-[/code]
+
+```
 
 To login a user:
-[code]
+```php
+
 if( !$this->users->login($this->input->post('username'),$this->input->post('password')) )
 {
      $error = 'error logging in';
 }
-[/code]
+
+```
 
 To register a user:
-[code]
+```php
+
 if(!$this->users->register($username,$password,$email))
 {
     $error = $this->users->last_error;
@@ -58,27 +67,35 @@ else
 {
     redirect('user/registered');
 }
-[/code]
+
+```
 
 To log a user out:
-[code]
+```php
+
 $this->users->logout();
-[/code]
+
+```
 
 To grab information about a user:
-[code]
+```php
+
 echo $this->users->getInfo($this->users->user,'fname');
-[/code]
+
+```
 [b]Note:[/b] the second parameter is a reference to the database field containing the data. You may not request the password field.
 
 To update a user's information:
-[code]
+```php
+
 $data = 'Billy';
 $this->users->updateInfo($username,'fname',$data);
-[/code]
+
+```
 
 To validate a user's password:
-[code]
+```php
+
 $userdata = unserialize($this->ci->encrypt->decode($this->ci->db_session->userdata('user')));
             
 if( $this->_validatePass($userdata['username'],$userdata['password']) )
@@ -86,27 +103,33 @@ if( $this->_validatePass($userdata['username'],$userdata['password']) )
      $this->user = $userdata['username'];
      return true;
 }
-[/code]
+
+```
 [b]Note:[/b] This function was built to only be used by internal functions, however there are some cases where it would be useful.
 
 To recover a user's password:
-[code]
+```php
+
 $stored_password = $this->users->recoverPassword($email);
 //send an email
-[/code]
+
+```
 [b]Note:[/b] This function needs work. Ideally a new password would be put in a temporary field in the database.
 
 To get the current logged in user:
-[code]
+```php
+
 echo $this->users->user;
-[/code]
+
+```
 
 
 
 
 
 [h3]Sample Controller[/h3]
-[code]
+```php
+
 &lt;?php
 class User extends Controller {
 
@@ -258,6 +281,7 @@ class User extends Controller {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [[Category:Libraries::Authentication]]

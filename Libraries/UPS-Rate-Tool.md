@@ -17,7 +17,8 @@ Brian Gottier
 1) [b]CodeIgniter 1.7.2[/b]
 2) PHP versions greater than 5.2.0
 
-[code]
+```php
+
 &lt;?php
 class United_parcel_service
 {
@@ -155,11 +156,13 @@ class United_parcel_service
         }
     }
 }
-[/code]
+
+```
 
 [b]Usage[/b]
 
-[code]
+```php
+
 &lt;?php
 // parameters are in order
 // 1. Zip code shipping TO
@@ -171,7 +174,8 @@ class United_parcel_service
 // 7. The insured value of the package in US dollars
 $this->load->library('United_parcel_service');
 $this->united_parcel_service->get_rate(60504,'',1,6,6,6,99);
-[/code]
+
+```
 
 
 
@@ -182,7 +186,8 @@ Enjoy,
 Dan Frist
 twitter.com/danfrist
 
-[code]
+```php
+
 &lt;?php
 /*
 
@@ -403,7 +408,8 @@ class United_parcel_service
     }
 }
 
-[/code]
+
+```
 
 [h3]Wiki Categories[/h3]
 

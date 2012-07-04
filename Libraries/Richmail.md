@@ -21,7 +21,8 @@ The directories inside this archive should look familiar enough to you to know
 where to put the files...
 
 [b]Usage example:[/b]
-[code]
+```php
+
 ;
 // Load Richmail library instead of 'email':
 $this->load->library('richmail');
@@ -42,7 +43,8 @@ $this->richmail->inline($message);
 // This is like Email again:
 $this->richmail->message($message);
 $this->richmail->send();
-[/code]
+
+```
 
 [b]Notes:[/b]
 
@@ -64,7 +66,8 @@ This is the same Richmail class but updated to work with Code Igniter 1.5.3
 
 Just drop it into the /application/libraries directory and use as you would use the email class.
 
-[code]
+```php
+
 $this->load->library('email');
 $email_config = array
 (
@@ -90,4 +93,5 @@ $this->email->inline($email_message);
 // This is like Email again:
 $this->email->message($email_message);
 $this->email->send(); 
-[/code]
+
+```

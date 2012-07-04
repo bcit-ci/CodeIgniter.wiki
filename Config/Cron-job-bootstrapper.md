@@ -9,14 +9,20 @@ This is a simple bootstrapper file that you can use to directly run your CodeIgn
 2) Set the CRON_CI_INDEX constant to the full absolute file/path of your CodeIgniter index.php file
 
 3) Make this file directly executable:
-[code]chmod a+x cron.php[/code]
+```php
+chmod a+x cron.php
+```
 
 [h2]Usage[/h2]
 You can use this file to call any controller function:
-[code]./cron.php --run=/controller/method [--show-output] [--log-file=logfile] [--time-limit=N] [--server=http_server_name][/code]
+```php
+./cron.php --run=/controller/method [--show-output] [--log-file=logfile] [--time-limit=N] [--server=http_server_name]
+```
 
 [h3]Command options[/h3]
-[code]--run=/controller/method[/code]
+```php
+--run=/controller/method
+```
 (Required) The controller and method you want to run.
 
 [pre]--show-output[/pre]
@@ -35,20 +41,26 @@ You can use this file to call any controller function:
 [h3]Troubleshooting[/h3]
 
 [b]"I get this error when I try to execute ./cron.php:"[/b]
-[code]Invalid interpreter: /usr/bin/php^M[/code]
+```php
+Invalid interpreter: /usr/bin/php^M
+```
 
 This is caused by not having UNIX-style line breaks, which usually happens by copying files created on other operating systems. Use this command to convert the line breaks to UNIX format:
 
-[code]
+```php
+
 mv cron.php cron.old
 tr -d '\15\32' < cron.old > cron.php
 rm cron.old
-[/code]
+
+```
 
 [b]cron.php bombs around line 111:[/b]
-[code]require(CRON_CI_INDEX);           // Main CI index.php file[/cron]
+```php
+require(CRON_CI_INDEX);           // Main CI index.php file[/cron]
 This would only happen if you don't have the path to your application's main [b]index.php[/b] defined correctly at line 24:
-[code]define('CRON_CI_INDEX', '/var/www/vhosts/intranet/index.php');   // Your CodeIgniter main index.php file[/code]
+[code]define('CRON_CI_INDEX', '/var/www/vhosts/intranet/index.php');   // Your CodeIgniter main index.php file
+```
 
 [b]"I don't get any errors or output and the script doesn't seem to run. What would cause this?"[/b]
 Apparently some authentication libraries, such as Michael Wales' Erkana authentication library, cause this sort of behaviour (it's possible that any code that depends on sessions could cause this). Just use some conditional logic testing to see if the CRON constant is defined before auto-loading any authentication libraries.
@@ -56,7 +68,8 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 
 [h2]The script[/h2]
 
-[code]
+```php
+
 #!/usr/bin/php
 &lt;?php
 
@@ -186,4 +199,5 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 echo "\n\n";
 
 ?&gt;
-[/code]
+
+```

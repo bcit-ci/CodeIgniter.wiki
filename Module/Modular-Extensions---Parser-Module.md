@@ -2,7 +2,8 @@
 
 This parser module is designed for use with the [[Modular_Extensions_-_HMVC]] system.
 It allows the use of function calls from inside parsed templates.
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Parser Module for Modular Extensions - HMVC
@@ -97,4 +98,5 @@ class Parser extends Controller
         return $match;
     }
 } 
-[/code]
+
+```

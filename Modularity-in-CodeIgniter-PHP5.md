@@ -19,7 +19,8 @@ This is a plugin so no core hacking is required. Simply download [b][url=http://
 
 [h3]Views[/h3]
 
-[code]
+```php
+
 # Display a view -- old way
 $this->load->view('myview', $data);
 # new way
@@ -29,33 +30,39 @@ View::show('myview', $data);
 $pagetext = $this->load->view('myview', $data, TRUE);
 # new way
 $pagetext = View::parse('myview', $data);
-[/code]
+
+```
 
 [h3]Libraries[/h3]
 
-[code]
+```php
+
 # Do something with a library -- old way
 $this->load->library('mylibrary');
 $this->library->do_something();
 
 # new way
 Libs('mylibrary')->do_something();  // the library automatically loads if needed
-[/code]
+
+```
 
 [h3]Models[/h3]
 
-[code]
+```php
+
 # Fetch data with a model -- old way
 $this->load->model('mydatamodel');
 $this->mydatamodel->do_something();
 
 # new way
 Models('mydatamodel')->do_something();  // the model automatically loads if needed
-[/code]
+
+```
 
 [h3]Databases[/h3]
 
-[code]
+```php
+
 # Query a database -- old way (default database)
 $this->load->database();
 $query = $this->db->query($sql);
@@ -72,11 +79,13 @@ $query2 = $dbh2->query($sql);
 # new way
 $query1 = DB('db1')->query($sql);
 $query2 = DB('db2')->query($sql);
-[/code]
+
+```
 
 [h3]Inside libraries, helpers, or views[/h3]
 
-[code]
+```php
+
 # old way
 $CI =& get_instance();
 $CI->load->model('mymodel');
@@ -84,4 +93,5 @@ $CI->mymodel->do_something();
 
 # new way -- no calling get_instance()!
 Models('mymodel')->do_something();
-[/code]
+
+```

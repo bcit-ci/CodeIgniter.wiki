@@ -6,7 +6,8 @@ I have added two more features to it:
 1) echo a "language string" (key) when it isn't exists rather than echoing null
 so we can realize which lang strings hasn't translated yet
 e.g: 
-[code]
+```php
+
 //when we use the following line of code
 echo $this->lang->line("lang_string_key"); 
 
@@ -14,13 +15,15 @@ echo $this->lang->line("lang_string_key");
 //NORMAL OUTPUT: false
 //but  
 //MODIFIED OUTPUT: !-- lang_string_key --!
-[/code]
+
+```
 
 2)Many times i wanted to pass some variables into some translated lines.
 So i have added a second optional variable that pass a value or an array to be inserted inside the translated line
 
 e.g:
-[code]
+```php
+
 //in some language file we add a line as the one that follows
 $lang['some_line'] = "Hello $1, do you want some $2?";
 
@@ -28,10 +31,12 @@ $lang['some_line'] = "Hello $1, do you want some $2?";
 echo $this->lang->line('some_line', array('George', 'tea'));
 
 //the output should be: "Hello George, do you want some tea?";
-[/code]
+
+```
 
 The actual library is the following:
-[code]
+```php
+
 class MY_Language extends CI_Language{
 
     function line($line, $params=null){
@@ -68,4 +73,5 @@ class MY_Language extends CI_Language{
         return $return;
     }
 }
-[/code]
+
+```

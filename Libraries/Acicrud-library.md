@@ -13,7 +13,8 @@ Please note that currently, Acicrud can fully (and only) manage a table for whic
 Some exemples are available below :
 
 [h3]Creating a Model[/h3]
-[code]
+```php
+
 &lt;?php
 
 class Exemple extends Acicrud {
@@ -30,10 +31,12 @@ class Exemple extends Acicrud {
 }
 
 ?&gt;
-[/code]
+
+```
 
 [h3]Reading a row[/h3]
-[code]
+```php
+
 &lt;?php
  
 $this->load->model('exemple');
@@ -60,10 +63,12 @@ object(stdClass) (4) {
 }
 */
  
-?&gt;[/code]
+?&gt;
+```
 
 [h3]Reading 10 rows[/h3]
-[code]
+```php
+
 &lt;?php
  
 $this->load->model('exemple');
@@ -94,9 +99,11 @@ try {
     echo $e->getMessage();
 }
  
-?&gt;[/code]
+?&gt;
+```
 [h3]Creating a row (with form_validation)[/h3]
-[code]
+```php
+
 &lt;?php
  
 class Form extends Controller {
@@ -127,9 +134,11 @@ class Form extends Controller {
         }
     }
     }
-?&gt;[/code]
+?&gt;
+```
 [h3]Deleting a row[/h3]
-[code]
+```php
+
 &lt;?php
  
 class Element extends Controller {
@@ -158,4 +167,5 @@ class Element extends Controller {
     }
  
 }
-?&gt;[/code]
+?&gt;
+```

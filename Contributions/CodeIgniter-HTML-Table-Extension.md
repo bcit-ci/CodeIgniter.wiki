@@ -7,7 +7,8 @@ This class is an extension of the HTML Table class its purpose is to allow the c
 
 Note: this is using the MY_ prefix you would need to change it based on your config.  
 
-[code]
+```php
+
 &lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class MY_Table extends CI_Table
@@ -221,12 +222,14 @@ class MY_Table extends CI_Table
 ?&gt;
 
 /* Location: ./system/application/libraries/MY_Table.php */ 
-[/code]
+
+```
 
 This allows you to generate the table in many different ways.  When no columns are specified to be combined then it just renders the same way as CI_Table.
 
 To call:
-[code]
+```php
+
 $this->load->library('table');
 $table_data = array(
     array('abc', 'def', 'ghi'),
@@ -239,66 +242,85 @@ $table2 = $this->table->generate($table_data);
 
 echo $table1;
 echo $table2;
-[/code]
+
+```
 Would produce:
-[code]
+```php
+
 abc | def | ghi
 jkl | mno | pqr
 stu | vwx | yza
-[/code]
+
+```
 and
-[code]
+```php
+
 abc     | ghi
 jkl+mno | pqr
 stu+vwx | yza
-[/code]
+
+```
 
 This will also work with a CI SQL query result using the field names.
 So you can combine columns like this:
-[code]
+```php
+
 $this->table->set_columns_to_merge(array('id'=>'name'), '#');
-[/code]
+
+```
 Would produce a table that looks like this:
-[code]
+```php
+
 id    | job       | date
 1#bob | developer | 2009-11-12
 2#joe | lawyer    | 2009-10-31
 3#sam | teacher   | 2009-09-15
-[/code]
+
+```
 Note that the merged column header does not get combined only the table cells do.  The column header will always be the first merging columns' header.
 
 To hide a column add an array to the set_columns_to_hide method passing an array with the name of the column(s) we wish to hide:
-[code]
+```php
+
 $this->table->set_columns_to_hide(array('job'));
-[/code]
+
+```
 Using the previous example would produce a table that looks like this:
-[code]
+```php
+
 id    | date
 1#bob | 2009-11-12
 2#joe | 2009-10-31
 3#sam | 2009-09-15
-[/code]
+
+```
 
 If you would like to format a column you must first create a function that accepts the value of the table cell you wish to change. Make sure the function always returns a value.  If no operation was done on the value then you will most likely want to return it.
 
 This function will reformat a date value using codeigniters mdate function. For the sake of simplicity lets assume I have already loaded the date helper.
-[code]
+```php
+
 function formatDate($value)
 {
     $newValue = mdate('%m/%d/%Y', mysql_to_unix($value));
     if($newValue)$value = $newValue;
     return $value;
 }
-[/code]
+
+```
 Now, still using the example above we would use the set_columns_to_format method passing an array with the name of the column as the key and the name of the format function as the value:
-[code]
+```php
+
 $this->table->set_columns_to_format(array('date' => 'formatDate'));
-[/code]
+
+```
 Which would produce:
-[code]
+```php
+
 id    | date
 1#bob | 11/12/2009
 2#joe | 10/31/2009
 3#sam | 09/15/2009
-[/code]
+
+```
 Note formatting only works on individual columns.We could not combine the name and date columns then use a single formatting function to change them both.  We would need two formatting functions one that changed the name and one that changed the date then merge them.

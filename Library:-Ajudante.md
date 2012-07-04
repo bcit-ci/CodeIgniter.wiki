@@ -1,6 +1,7 @@
 Para quem trabalha no Brasil, agora pode ter um ajudante que retorna valores comuns como os meses do ano ou mesmo os estados.
 
-[code]
+```php
+
 &lt;?php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 class Ajudante {
@@ -118,4 +119,5 @@ class Ajudante {
       return $return;
     }
 ?&gt;
-[/code]
+
+```

@@ -1,7 +1,8 @@
 [[Category:Libraries]]
 [h3]Info[/h3]
 This is a first release of the CI Template Library for Zend Studio. How it works? Simply ... instead of write a lot of code like:
-[code]
+```php
+
 class News extends Controller 
 {
     function News()
@@ -14,9 +15,12 @@ class News extends Controller
         // your own code
     }
 }
-[/code]
+
+```
 You only need type:
-[code]cicontroller[/code]
+```php
+cicontroller
+```
 And all the code will be wrote.
 
 By now I only add templates for almost all Database Class Functions and some others like Controller, Models and load Config Items.

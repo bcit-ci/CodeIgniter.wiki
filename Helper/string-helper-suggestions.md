@@ -1,6 +1,7 @@
 [[Category:helper]]
 
-[code]
+```php
+
 /**
  * Code Igniter String Helpers
  *
@@ -28,4 +29,5 @@ function rstrstr($haystack,$needle)
 {
     return substr($haystack, 0,strpos($haystack, $needle));
 }
-[/code]
+
+```

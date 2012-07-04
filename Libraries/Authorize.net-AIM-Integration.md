@@ -6,18 +6,21 @@ Download the following file:
 Then unzip/add to application/libraries
 
 Just add the following config to your application/config/config.php file
-[code]
+```php
+
  $config['at_login']    = "xxxxxxxxxx"; //your login
  $config['at_password']    = "xxxxxxxxxxxx"; //your transaction key
  $config['at_test']    = 1; //Set to 0 for live transactions
  $config['at_debug']    = 1; //Set to 0 for live transactions
  $config['at_site'] = 'https://test.authorize.net/gateway/transact.dll'; //comment for live trans
  //$config['at_site'] = 'https://secure.authorize.net/gateway/transact.dll'; //uncomment for live trans
-[/code]
+
+```
 
 Call it from you controller or wherever like this:
 
-[code]
+```php
+
 public function validate()
 {
         $this->load->library('my_payment');
@@ -41,7 +44,8 @@ public function validate()
         
         print_r($result);
 }
-[/code]
+
+```
 
 File located here:
 [[File:My_payment.php.zip]]

@@ -4,7 +4,8 @@ Suppose you want to make a page that shows the first 500 words of your text, and
 
 So an auto-tag-closing word_limiter() function would be helpful. Here's how to do it. In the text_helper file, enter this function:
 
-[code]function closeTags($string)
+```php
+function closeTags($string)
 {
     // coded by Constantin Gross <connum at googlemail dot com> / 3rd of June, 2006
     // (Tiny little change by Sarre a.k.a. Thijsvdv)
@@ -40,9 +41,11 @@ So an auto-tag-closing word_limiter() function would be helpful. Here's how to d
 
 //and finally
 return $string . $tagstoclose;
-}[/code]
+}
+```
 Then change the word_limiter() function to this:
-[code]function word_limiter($str, $n = 100, $end_char = '…')
+```php
+function word_limiter($str, $n = 100, $end_char = '…')
 {
     if (strlen($str) < $n)
     {
@@ -65,4 +68,5 @@ Then change the word_limiter() function to this:
     $str = closeTags($str);
     return trim($str).$end_char;
 }
-[/code]And that closes the tags in the correct order! :)
+
+```And that closes the tags in the correct order! :)

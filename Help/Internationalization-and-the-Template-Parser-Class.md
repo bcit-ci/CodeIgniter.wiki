@@ -7,7 +7,8 @@ CodeIgniter, like so many other things, makes this task simple through the use o
 This tutorial aims to show you a quick, yet effective way of utilizing the CodeIgniter Template Parser class with the various language files your application may require. It is no way intended to be a thorough implementation of I18N and localization.
 
 To begin, lets start with a generic controller:
-[code]&lt;?php
+```php
+&lt;?php
 
 class Example extends Controller {
     function Example() {
@@ -19,14 +20,16 @@ class Example extends Controller {
 
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 The first step in utilizing the language and template parser classes is to load them. The language class itself is actually part of the CodeIgniter core functionality and is automatically loaded, so you need not worry about loading it manually. The template parser, however, is an optional component and therefore you must take the responsibility of loading it yourself so that it may be used. There are two ways that this can be done.
 
 The first option, and the one that we will use for illustrative purposes, is to load it directly within our controller. Preferably, you will want to do this in the controller's constructor so that it is available in each of our methods, which will save us the trouble of repeating code unnecessarily.
 
 Let's revisit our controller to illustrate how this method is accomplished:
-[code]&lt;?php
+```php
+&lt;?php
 
 class Example extends Controller {
 
@@ -42,7 +45,8 @@ class Example extends Controller {
 
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 As you can see, loading the template parser for use is straightforward. Also, you will notice, as I mentioned beforehand, that we have indeed placed it into the controller's constructor. The template parser will now be available to all of our methods, including our [b]index()[/b] method.
 
@@ -51,7 +55,8 @@ The other option at our disposal is a bit more constructive and will help you to
 To automatically load the class each time the application is initialized, we will add the following to our [b]autoload.php[/b] configuration file found in the [b]/system/application/config[/b] directory.
 
 Open [b]autoload.php[/b] and add find this section:
-[code]/*
+```php
+/*
 | -------------------------------------------------------------------
 |  Auto-load Libraries
 | -------------------------------------------------------------------
@@ -63,9 +68,11 @@ Open [b]autoload.php[/b] and add find this section:
 |    $autoload['libraries'] = array('database', 'session', 'xmlrpc');
 */
 
-$autoload['libraries'] = array();[/code]
+$autoload['libraries'] = array();
+```
 And, we'll alter it as shown below:
-[code]/*
+```php
+/*
 | -------------------------------------------------------------------
 |  Auto-load Libraries
 | -------------------------------------------------------------------
@@ -77,7 +84,8 @@ And, we'll alter it as shown below:
 |    $autoload['libraries'] = array('database', 'session', 'xmlrpc');
 */
 
-$autoload['libraries'] = array('parser');[/code]
+$autoload['libraries'] = array('parser');
+```
 
 We can now effectively forget about loading the template parser each time it is needed because CodeIgniter will automatically make it available for us.
 
@@ -94,16 +102,19 @@ We'll start with a single file that should be named [b]example_lang.php[/b] to f
 I have a tendency to name files based on the views that will make use of them. Additionally, if a file will be used by multiple views I prefer to give it a descriptive name that is both sensible and easy to remember.
 
 Let's create our language file:
-[code]&lt;?php
+```php
+&lt;?php
 $lang['title'] = "Example";
 $lang['description'] = "CodeIgniter makes using multiple languages easy!";
 $lang['homepage'] = "Return to the homepage.";
-?&gt;[/code]
+?&gt;
+```
 
 In our language file, we've defined three phrases that we can now use in our view. Before we do this, however, we have to load them into the template parser class.
 
 Alter the controller like so:
-[code]&lt;?php
+```php
+&lt;?php
 
 class Example extends Controller {
 
@@ -129,7 +140,8 @@ class Example extends Controller {
 
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 Our first task here is to load the language file. This is done with [b]$this->lang->load[/b] followed by two parameters: the filename (without the extension) and the language (which is the name of the subdirectory we created earlier) to be used.
 
@@ -140,7 +152,8 @@ Lastly, we pass the [b]$data[/b] array to the parser. By default, the parser wil
 Now, in order to make use of these variables we must create a view to insert them into. You may have noticed that in the last line of our previous edit, our parser requires two parameters. The first is the name of the view to parse and the second is an array of variable pairs that will be replaced when the view is rendered. We will create the specified view now.
 
 Create a new file in your views folder named [b]example.php[/b] and insert the following:
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 
     &lt;head&gt;
         &lt;title&gt;{title}&lt;/title&gt;
@@ -152,7 +165,8 @@ Create a new file in your views folder named [b]example.php[/b] and insert the f
         <a href="">{homepage}</a>
     &lt;/body&gt;
     
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 You can guess from our view above that our variable pairs will be replaced as mentioned once the view is rendered.
 
@@ -161,7 +175,8 @@ This is all that is necessary in order to support multiple languages while using
 On that note, I'd like to leave you with a clever trick that will simplify this task even further.
 
 As your application grows, so will - in theory - the number of phrases that you will likely need to provide translations for. Furthermore, having to feed them separately into the template parser will quickly become quite unpleasant. Here is how to load them all into the parser in one easy step:
-[code]&lt;?php
+```php
+&lt;?php
 
 class Example extends Controller {
 
@@ -185,6 +200,7 @@ class Example extends Controller {
 
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 We've removed the lines where we've specified our variable pairs and effectively replaced it with a single declaration that specifies all of our language strings at once. This solution works the same way as the last one did. Try it out!

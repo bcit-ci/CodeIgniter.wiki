@@ -2,7 +2,8 @@ If you want use form->open() without setting the action while still caching the 
 
 [size=4]Output Modification[/size]
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -92,4 +93,5 @@ class MY_Output extends CI_Output {
 
 /* End of file MY_Output.php */
 /* Location: ./system/application/libraries/MY_Output.php */
-[/code]
+
+```

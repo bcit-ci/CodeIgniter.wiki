@@ -23,7 +23,8 @@ Forum Discussion:[url=http://codeigniter.com/forums/viewthread/67250/]Here[/url]
  * [b]language/english/recaptcha_lang[/b] - language entries
 <h3>Configuration</h3>
 <h4>config/recaptcha</h4>
-[code]$config['recaptcha'] = array(
+```php
+$config['recaptcha'] = array(
   'public'=>'YOUR PUBLIC KEY',
   'private'=>'YOUR PRIVATE KEY',
   'RECAPTCHA_API_SERVER' =>'http://www.google.com/recaptcha/api',
@@ -31,9 +32,11 @@ Forum Discussion:[url=http://codeigniter.com/forums/viewthread/67250/]Here[/url]
   'RECAPTCHA_VERIFY_SERVER' =>'www.google.com',
   'RECAPTCHA_SIGNUP_URL' => 'https://www.google.com/recaptcha/admin/create',
   'theme' => 'white'
-);[/code]
+);
+```
 <h4>controller</h4>
-[code]  function index()
+```php
+  function index()
   {
     $this->load->library('recaptcha');
     $this->load->library('form_validation');
@@ -51,7 +54,8 @@ Forum Discussion:[url=http://codeigniter.com/forums/viewthread/67250/]Here[/url]
       //valid codes can be found here:http://code.google.com/apis/recaptcha/docs/customization.html#i18n
       $this->load->view('recaptcha_demo',array('recaptcha'=>$this->recaptcha->get_html()));
     }
-  }[/code]
+  }
+```
 
 Feel free to check out the other files in the library and visit the discussion to ask questions.
 That's it!

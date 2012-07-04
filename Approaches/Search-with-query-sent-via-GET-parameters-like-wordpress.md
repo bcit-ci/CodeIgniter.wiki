@@ -8,33 +8,42 @@ The problem: Codeigniter removes the contents of $_GET for security reasons (I g
 
 In this example the text input box is named "s":
 
-[code]
+```php
+
 &lt;input type='text' name='s' value='$searchStr'&gt;
-[/code]
+
+```
 
 After typing in the searchbox the words "duffy duck" and click the search button you will go to an url like this: http://www.myserver.com/my_controller/my_function/[color=green][b]?s=duffy+duck[/b][/color]
 
 The browser does this automaticly if you set method="get" in the form. But codeigniter form_open() doesnt support this so you will have to write the form manually:
 
-[code]
+```php
+
 echo '&lt;form method="get" action="'. base_url() . 'my_controller/my_function/"&gt;'
-[/code]
+
+```
 
 Use $_SERVER['REQUEST_URI'] to get the full text of the url and explode() to extract what you need:
 
-[code]
+```php
+
 $array = explode('?s=',  $_SERVER['REQUEST_URI']);
-[/code]
+
+```
 
 Then urldecode it and addslashes for security (you can xss_clean it too) 
 
-[code]
+```php
+
 $searchStr = isset($array[1]) ? addslashes($this->input->xss_clean(urldecode(trim($arr[1])))) : '';
-[/code]
+
+```
 
 You can figure out the rest yourself.
 
-[code]
+```php
+
 function search() {
 
     $this->load->helper('url');   //required for base_url()
@@ -54,4 +63,5 @@ function search() {
     ... find data in database and display it
     */
 }
-[/code]
+
+```

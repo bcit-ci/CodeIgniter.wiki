@@ -1,7 +1,8 @@
 CI generator for crud (bash and php) 0.1
 
 cicrud.sh
-[code]
+```php
+
 #!/bin/bash
 # CICRUD 0.1 By Vladimir Grubor (grubor@gmail.com)
 # 2008.12.08
@@ -134,10 +135,12 @@ echo '}' >> $MODEL
 #echo '?&gt;' >> $MODEL
 echo "/* End of file $MODELNAME.php */" >> $MODEL
 echo "/* Location: ./application/models/$MODELNAME.php */" >> $MODEL
-[/code]
+
+```
 
 cicrud.php
-[code]
+```php
+
 #!/usr/bin/php -q
 &lt;?
 # CICrud 0.1
@@ -322,4 +325,5 @@ if ($mvc && $folder && $table)
 }
 else die("Error: no arguments. Use php cicrud.php [(m)odel|(c)ontroller|(v)iew|(a)ll] [CI project folder] [table] [fields]\n");
 ?&gt;
-[/code]
+
+```

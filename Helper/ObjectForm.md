@@ -8,11 +8,13 @@ I've reuse the form helper documentation for most of methods description, as the
 
 [h3]Object oriented[/h3]
 The first big difference is that I've coded it as a class instead of a serie of function, because I prefer the object syntax even a views. So once you've loaded the helper, you've to instanciate a [b]Form[/b] object:
-[code]
+```php
+
 $this->load->helper('objform');
 $viewdata['form'] = new Form();
 ...
-[/code]
+
+```
 Then you can use the public methods, which are for most of them equivalents to the original form helper.
 
 The second big difference is that its methods don't have the double [i]list of parameters/one array[/i] syntax. The second one isn't useful for me (it may be for you of course :-)).
@@ -24,69 +26,101 @@ Dates are in iso format so no ambiguity ;-) (I'm french, my natural format is dd
 [h3]Methods list[/h3]
 
 [h4]open()[/h4]
-[code]open($action, $post = true, $name = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+open($action, $post = true, $name = '', $id = false, $attributes = null, $append = true)
+```
 Creates an opening form tag with a base URL [b]built from your config preferences[/b]. It will optionally let you choose between the get and post methods, and add attributes. The last three parameters are common to all element definition methods, see [b]The 3 magic parameters[/b] at the end for an explaination of their use.
 
 [h4]open_multipart()[/h4]
-[code]open_multipart($action, $name = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+open_multipart($action, $name = '', $id = false, $attributes = null, $append = true)
+```
 This method is absolutely identical to the open() method above except that it adds a multipart attribute, which is necessary if you would like to use the form to upload files with. The post method is also automatically set.
 
 [h4]close()[/h4]
-[code]close($append = false)[/code]
+```php
+close($append = false)
+```
 Produces a closing &lt;/form&gt; tag. The only advantage to using this function is it permits you use the last of the 3 common parameters, and being consistent with the helper usage.
 
 [h4]hidden()[/h4]
-[code]hidden($name, $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+hidden($name, $value = '', $id = false, $attributes = null, $append = true)
+```
 Lets you generate hidden input fields.
 
 [h4]text()[/h4]
-[code]text($name = '', $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+text($name = '', $value = '', $id = false, $attributes = null, $append = true)
+```
 Lets you generate a standard text input field.
 
 [h4]password()[/h4]
-[code]password($name = '', $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+password($name = '', $value = '', $id = false, $attributes = null, $append = true)
+```
 This method is identical in all respects to the text() method above except that is sets it as a "password" type.
 
 [h4]upload()[/h4]
-[code]upload($name = '', $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+upload($name = '', $value = '', $id = false, $attributes = null, $append = true)
+```
 This method is identical in all respects to the text() method above except that is sets it as a "file" type, allowing it to be used to upload files.
 
 [h4]textarea()[/h4]
-[code]textarea($name = '', $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+textarea($name = '', $value = '', $id = false, $attributes = null, $append = true)
+```
 [b]This method isn't finished yet, I'll edit the document when it's be done (the rows and cols should be accessible as parameters).[/b]
 
 [h4]dropdown()[/h4]
-[code]dropdown($name = '', $options = array(), $selected = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+dropdown($name = '', $options = array(), $selected = '', $id = false, $attributes = null, $append = true)
+```
 Lets you create a standard drop-down field. The first parameter will contain the name of the field, the second parameter will contain an associative array of options, and the third parameter will contain the value you wish to be selected.
 
 [h4]listbox()[/h4]
-[code]listbox($name = '', $options = array(), $size = -1, $selected = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+listbox($name = '', $options = array(), $size = -1, $selected = '', $id = false, $attributes = null, $append = true)
+```
 This method is identical in all respects to the dropdown() method above except that is sets it as a "plain" select element, passing it the number of element displayed ($size).
 
 [h4]checkbox()[/h4]
-[code]checkbox($name = '', $value = '', $checked = true, $id = false, $attributes = null, $append = true)[/code]
+```php
+checkbox($name = '', $value = '', $checked = true, $id = false, $attributes = null, $append = true)
+```
 Lets you generate a checkbox field. The third parameter can be a string value instead of a boolean, and will be in this case compared to the value parameter.
 
 [h4]radio()[/h4]
-[code]radio($name = '', $value = '', $selected = false, $id = false, $attributes = null, $append = true)[/code]
+```php
+radio($name = '', $value = '', $selected = false, $id = false, $attributes = null, $append = true)
+```
 This method is identical in all respects to the checkbox() method above except that is sets it as a "radio" type.
 
 [h4]submit()[/h4]
-[code]submit($name = '', $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+submit($name = '', $value = '', $id = false, $attributes = null, $append = true)
+```
 Lets you generate a standard submit button.
 
 [h4]reset()[/h4]
-[code]reset($name = '', $value = '', $id = false, $attributes = null, $append = true)[/code]
+```php
+reset($name = '', $value = '', $id = false, $attributes = null, $append = true)
+```
 This method is identical in all respects to the submit() method above except that is sets it as a "reset" type.
 
 [h3]Other helper methods[/h3]
 
 [h4]post()[/h4]
-[code]post($item, $default = '')[/code]
+```php
+post($item, $default = '')
+```
 Shortcut to get $_POST[] items, providing a default value if not set.
 
 [h4]protect()[/h4]
-[code]protect($str)[/code]
+```php
+protect($str)
+```
 Protect values from html processing (it's a strict equivalent to form_prep() from the form helper).
 
 [h3]The 3 magic parameters[/h3]
@@ -113,19 +147,26 @@ If $append is a string, it will be use 'as is'. If it's a boolean and is false, 
 
 [h3]The id prefix[/h3]
 To avoid id conflicts, you may want to distinguish ids from form names, but it's not cool to loose the 'magic id generation' just for this reason. So you can specify a prefix that will be added to all element ids. This's done by giving an argument to the object constructor:
-[code]Form($prefix = '')[/code]
+```php
+Form($prefix = '')
+```
 
 For example, this:
-[code]$form = new Form('create_');
+```php
+$form = new Form('create_');
 ...
 $form->open('user/create', true, 'form', true);
-[/code]
+
+```
 will generate
-[code]
-&lt;form method="post" action="http://your.site-url.com/user/create" name="form" id="create_form"&gt;[/code]
+```php
+
+&lt;form method="post" action="http://your.site-url.com/user/create" name="form" id="create_form"&gt;
+```
 
 [h3]The complete class[/h3]
-[code]&lt;?php
+```php
+&lt;?php
 
 /**
  * The Form class is an alternative to the CI provided form helper, in an
@@ -593,18 +634,22 @@ class Form {
     }
 
 }
-?&gt;[/code]
+?&gt;
+```
 [h3]A little modification for supporting multiple selection in listbox()[/h3]
 [b]riri[/b]:[em]this section could be removed as I integrated your modification ;-)[/em]
-[code]// After modification ...
+```php
+// After modification ...
 // $default_selected_array will make option A and C to be selected as default.
 $options = array ( 1=> "option A", 2 => "option B", 3 => "option C");
 $default_selected_array = array (1, 3);  // maybe comes from some db querying results
 
-$form->listbox('example', $options, -1, $default_selected);[/code]
+$form->listbox('example', $options, -1, $default_selected);
+```
 
 [h4] _input_set() [/h4]
-[code]    function _input_set($should, $have, $put) {     
+```php
+    function _input_set($should, $have, $put) {     
         //------------------
         if (is_array($have)) {
             $have = in_array($should, $have);   // exam if value exists in array $should
@@ -614,10 +659,12 @@ $form->listbox('example', $options, -1, $default_selected);[/code]
             $have = ($have === $should);
         }
         return ($have) ? ' ' . $put . '="' . $put . '"' : '';
-    }[/code]
+    }
+```
 
 [h4]listbox()[/h4]
-[code]    function listbox($name = '', $options = array(), $size = -1, $selected = '', $attributes = null, $id = false, $append = true) {
+```php
+    function listbox($name = '', $options = array(), $size = -1, $selected = '', $attributes = null, $id = false, $append = true) {
         if (!(is_array($attributes))) {
             $attributes = array();
         }
@@ -633,4 +680,5 @@ $form->listbox('example', $options, -1, $default_selected);[/code]
         }
         //------------------
         return $this->dropdown($name, $options, $selected, $attributes, $id, $append);
-    }[/code]
+    }
+```

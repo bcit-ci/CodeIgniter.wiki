@@ -23,7 +23,8 @@ FX_Error.php, and FX_constants.php in CI's application/libraries/
 directory. Time: 5 minutes tops.
 
 3) Drop this class extension into the same directory with FX.php (CI's application/libraries/ directory).
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*------------------------------------------------------------------*/
@@ -48,7 +49,8 @@ class CIFX extends FX {
 }
 
 ?&gt;
-[/code]
+
+```
 This class extension for FX.php lets CI load FX.php with an array as an
 argument. External libraries like FX.php need no direct modifications to integrate with CI properly - just extend them with a wrapper function that accepts arrays and passes them on.
 
@@ -60,7 +62,8 @@ Time: Another 5 minutes, tops.
 
 
 4) Make a file called CIFX.php (the same name as the class so CI can load it automatically) and put it in CI's application/config/ directory. It should contain the data that is normally found in server_data.php in the FX.php distribution but formatted like a PHP file like this:
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -75,7 +78,8 @@ $config['dataType']='FMPro5/6'; // or FMPro7
 $config['dataURLType']='http';
 
 ?&gt;
-[/code]
+
+```
 CI will load this data and pass it to the new CIFX.php class constructor
 for you - it can do that because the names are the same. Time: 5 more minutes.
 
@@ -83,7 +87,8 @@ for you - it can do that because the names are the same. Time: 5 more minutes.
 5) Almost there... make a "controller" file called "search.php" and put
 it in the application/controllers/ directory with this PHP code (modify
 the database, layout and field data):
-[code]
+```php
+
 &lt;?php
 
 class Search extends Controller {
@@ -115,7 +120,8 @@ function id($id)
 }
 }
 ?&gt;
-[/code]
+
+```
 This AddDBParam example assumes you have a database with the fieldname
 'id' - you, of course, can change that to suit. I suggest just pointing
 the FX requests to a database you've already got set up and working.
@@ -124,15 +130,19 @@ code and fire it up.
 
 
 6) Point your browser to:
-[code]
+```php
+
 http://example.com/path_to_CI/index.php/search/id/1
-[/code]
+
+```
 Note: if you followed the CI install instructions on how to use an
 .htaccess file to use mod_rewrite for nice urls, then you can drop the
 index.php and just use:
-[code]
+```php
+
 http://example.com/path_to_CI/search/id/1
-[/code]
+
+```
 CI takes the URL segments and loads one as a controller file &#40;search&#41;, calls one as a function (id), and passes the last one as a variable (1) for your id() controller function to use as a search parameter. Nice and sweet. It's a great way of organizing projects!
 
 Let me know if you have problems with this. I'd like to get a little

@@ -5,7 +5,8 @@ Copy smiley_helper.php from system/helper to system/application/helper, so your 
 
 Step 2:
 Replace the function js_insert_smiley with this
-[code]
+```php
+
 function js_insert_smiley($form_name = '', $form_field = '')
     {
         return <<<EOF
@@ -44,4 +45,5 @@ function js_insert_smiley($form_name = '', $form_field = '')
 [removed]
 EOF;
     }
-[/code]
+
+```

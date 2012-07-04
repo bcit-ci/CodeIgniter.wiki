@@ -22,21 +22,27 @@ First I downloaded [url=http://httpd.apache.org/download.cgi]Apache[/url], [url=
 There's alot of options that you can make to lower the resources used by the install, but I won't venture into that - there's book about it, thick books...
 
 The nice trick with my setup is that by using vhosts (virtual hosts) I have an easily accessible setup for my different projects (not necessarily related to CI), right now I have these cool urls;
-[code]http://blog.stardust
+```php
+http://blog.stardust
 http://forum.stardust
-http://gallery.stardust[/code]
+http://gallery.stardust
+```
 These are made by the usage of Apache's [url=http://httpd.apache.org/docs/2.2/vhosts/]vhosts[/url] and the windows hosts (C:\WINDOWS\system32\drivers\etc\hosts) file you can make nice URL's, but that's not the point - really, it makes it alot easier to separate projects and expand/incorporate them.
 
 To make a new "host", you first add it to the hosts file like this
-[code]127.0.0.1   mynew.site[/code]
+```php
+127.0.0.1   mynew.site
+```
 then you add it to the Apache vhost configuration file &#40;httpd-vhosts.conf&#41;, like this.
-[code]
+```php
+
 <VirtualHost *:80>
   ServerName mynew.site
   DocumentRoot d:/www/php/mynew.site
   ErrorLog logs/mynew-error_log
 </VirtualHost>
-[/code]
+
+```
 another then... reload apache and you're set to use [url=http://mynew.host[/url] Code Igniter projects.
 
 This may not make alot of sense on why to use a setup like this, but when you have 10-15 projects/forks/tests running on your can it makes life easier...
@@ -45,7 +51,8 @@ Below are my configuration settings...
 I hope this is of use :-)
 
 [h3]My httpd.conf[/h3]
-[code]
+```php
+
 #----- Base Setup -----------------------------------------------------------
 ServerRoot "d:/dev/apache"
 Listen *:80
@@ -129,10 +136,12 @@ DefaultType text/plain
 #----- Extra Configurations -------------------------------------------------
 Include conf/extra/httpd-vhosts.conf
 
-[/code]
+
+```
 
 [h3]My httpd-vhosts.conf[/h3]
-[code]
+```php
+
 NameVirtualHost *:80
 
 <VirtualHost *:80>
@@ -146,18 +155,23 @@ NameVirtualHost *:80
     DocumentRoot d:/www/php/blog
     ErrorLog logs/blog.stardust-error_log
 </VirtualHost>
-[/code]
+
+```
 
 [h3]My hosts file[/h3]
-[code]
+```php
+
 127.0.0.1       stardust
 127.0.0.1    blog.stardust
 127.0.0.1       localhost
-[/code]
+
+```
 
 [h3]My php.ini[/h3]
 This is the two things I've altered.
-[code]
+```php
+
 doc_root = "c:\dev\www"
 extension_dir = "d:\dev\php\ext"
-[/code]
+
+```

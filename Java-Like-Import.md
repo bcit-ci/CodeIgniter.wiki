@@ -3,22 +3,27 @@ This is a primitive java like import for CI.
 [b]CAUTION [/b]: It may produce unpredictable result If you have two class with the same name (even if you put it in a different file/package).
 
 You must enable hooks first at yout config.php
-[code]
+```php
+
 $config['enable_hooks'] = TRUE;
-[/code]
+
+```
 
 Add a hooks configuration at hooks.php
-[code]
+```php
+
 $hook['pre_system'] = array(
                           'class'    => '',
                           'function' => 'fake',
                           'filename' => 'ClassLoader.php',
                           'filepath' => 'hooks'
                       );
-[/code]
+
+```
 
 Create ClassLoader.php under hooks directory
-[code]
+```php
+
 &lt;?php
 function fake(){
     // do nothing
@@ -39,13 +44,15 @@ function import($class, $package = 'package')
 
 }
 ?&gt;
-[/code]
+
+```
 
 Create a folder named 'package' under application directory. This directory is the home for your own class.
 
 Example: We create a class BaseController on package/com/company/project/controller/BaseController.php
 
-[code]
+```php
+
 &lt;?php
 // extends CI Controller
 class BaseController extends Controller {
@@ -57,10 +64,12 @@ class BaseController extends Controller {
 }
 
 ?&gt;
-[/code]
+
+```
 
 At your regular controller you can import base controller like this:
-[code]
+```php
+
 &lt;?php
 
 import('com.company.project.controller.BaseController');
@@ -77,4 +86,5 @@ class Homepage extends BaseController{
     }
 }
 ?&gt;
-[/code]
+
+```

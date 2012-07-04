@@ -6,7 +6,8 @@ Library to integrate CI with Mollom. Mollom is a spam detection/prevention libra
 Leverage's the PHP Mollom library from http://mollom.crsolutions.be
 
 Config:
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -37,10 +38,12 @@ Config:
     /* how long in minutes to cache the Mollom servers for, leave as 0 to not cache at all */
     $config['mollom_cacheServers'] = 30;
 ?&gt;
-[/code]
+
+```
 
 Mollom.php
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -250,26 +253,32 @@ class CI_Mollom {
 }
 // END Mollom Class
 ?&gt;
-[/code]
+
+```
 
 To use:
-[code]
+```php
+
 $this->load->library('mollom');
 $captcha = $this->mollom->getCaptchaHTML();
-[/code]
+
+```
 Then use $captcha in your view.
 
 To validate:
-[code]
+```php
+
 $rules = array(
 'captcha' => "trim|required|callback_verify_captcha",
 };
 $this->validation->set_rules($rules);
 $this->validation->run();
-[/code]
+
+```
 
 Validation callback:
-[code]
+```php
+
     function verify_captcha($answer) {
         $valid = $this->mollom->checkCaptcha($answer);
         if ($valid)  {
@@ -279,6 +288,7 @@ Validation callback:
             return false;
         }
     }
-[/code]
+
+```
 
 Pretty simple & easy!

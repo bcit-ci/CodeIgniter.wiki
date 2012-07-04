@@ -5,7 +5,8 @@ At this time, CodeIgniter (1.3.3) does not support fragment caching. To overcome
 This technique involves breaking out a fragment into its own method, and from within the main view, referencing the URL of the fragment with a [b]require()[/b] statement.
 
 [b]controllers/fragment.php[/b]
-[code]
+```php
+
 &lt;?php
 
 class Fragment Extends Controller {
@@ -27,17 +28,22 @@ $this->load->view('cached_time_view',$data);
 }
 
 ?&gt;
-[/code]
+
+```
 
 
 [b]views/time_view.php[/b]
-[code]
+```php
+
 <p>The current time is: &lt;?=$current_time;?&gt;.</p>
 &lt;?php require('http://localhost/index.php/fragment/cached_time');?&gt;
-[/code]
+
+```
 
 
 [b]views/cached_time_view.php[/b]
-[code]
+```php
+
 <p>The cached time is: &lt;?=$cached_time;?&gt;.</p>
-[/code]
+
+```

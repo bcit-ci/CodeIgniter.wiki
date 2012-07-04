@@ -1,6 +1,7 @@
 Still to come...
 
-[code]
+```php
+
     /**
      * Update/serve a cached file
      *
@@ -100,4 +101,5 @@ Still to come...
         return TRUE;
     }
 
-[/code]
+
+```

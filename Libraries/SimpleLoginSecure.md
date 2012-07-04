@@ -20,7 +20,8 @@ Copy [em]SimpleLoginSecure.php[/em] and the entire [em]phpass-0.1[/em] directory
 
 Create your database table using the following SQL sample.  You can also edit the hash length and portability constants at the top of [em]SimpleLoginSecure.php[/em].
 
-[code]CREATE TABLE `users` (
+```php
+CREATE TABLE `users` (
   `user_id` int(10) unsigned NOT NULL auto_increment,
   `user_email` varchar(255) NOT NULL default '',
   `user_pass` varchar(60) NOT NULL default '',
@@ -29,14 +30,16 @@ Create your database table using the following SQL sample.  You can also edit th
   `user_last_login` datetime NULL default NULL,
   PRIMARY KEY  (`user_id`),
   UNIQUE KEY `user_email` (`user_email`)
-) DEFAULT CHARSET=utf8;[/code]
+) DEFAULT CHARSET=utf8;
+```
 
 
 <h3>Use</h3>
 
 The methods exposed by SimpleLogin-Secure are identical to those of Simplelogin.
 
-[code]// load the library
+```php
+// load the library
 $this->load->library('SimpleLoginSecure');
 
 // create a new user
@@ -56,7 +59,8 @@ if($this->session->userdata('logged_in')) {
 $this->simpleloginsecure->logout();
 
 // delete by user ID
-$this->simpleloginsecure->delete($user_id);[/code]
+$this->simpleloginsecure->delete($user_id);
+```
 
 <h3>Credits</h3>
 

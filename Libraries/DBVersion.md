@@ -7,7 +7,8 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 [b]2.[/b] Dump your current database structure and relevant data to a file, it will be version 0 of the DB.
 
 [b]3.[/b] Create a XML file that will be used to store the changes you make. Here's a template file with full syntax:
-[code]
+```php
+
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <dbversion>
     <version id="1">
@@ -28,27 +29,32 @@ DBVersion is a database versioning tool, used to keep track of database changes.
         <dropColumn name="table.column" />
     </version>
 </dbversion>
-[/code]
+
+```
 [b]4.[/b] Save the XML file together with the sql dump.
 
 [b]5.[/b] Check out the configuration file for the CIDBVersion library, point it to the XML file and make sure you have a DB user that can ALTER, CREATE and DROP.
 
 [b]6.[/b] Execute a Dry run of the library, testing what the sql output looks like. Here's an example (from a controller) how to run it:
-[code]
+```php
+
 $this->load->library('CIDBVersion');
 $this->cidbversion->DryRun();
-[/code]
+
+```
 The default DB adapter will highlight the SQL when a column, table or index doesn't exist. Some warnings can be ignored if many versions are executed and the later versions operates on structures that doesn't exist yet.
 
 [b]7.[/b] If the xml validates and the output looks good, get ready to update! It's very simple as well, here's a code snippet:
-[code]
+```php
+
 $this->load->library('CIDBVersion');
 
 if(!$this->cidbversion->LatestDBVersion())
 {
   $this->cidbversion->Synchronize();
 } 
-[/code]
+
+```
 As you see, the LatestDBVersion() method can be used to test if the DB is up-to-date.
 
 [b]8.[/b] For every new version you make on your database, update the XML file with a new version element, and corresponding actions. Also, update the dbversion table with a new version field.

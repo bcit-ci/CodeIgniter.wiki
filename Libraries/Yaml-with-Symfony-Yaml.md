@@ -23,9 +23,11 @@ Tested with codeigniter versions:
 
 
 To load this library:
-[code]
+```php
+
 $this->load->library('yaml');
-[/code]
+
+```
 
 
 [h3]Method Summary[/h3]
@@ -33,18 +35,23 @@ $this->load->library('yaml');
 [strong]load[/strong]
 Loads YAML into a PHP array.
 * @param string $input Path of YAML file or string containing YAML
-[code]
+```php
+
 $input = APPPATH . 'directory/filename.yml';
 $this->yaml->load($input); // return array
-[/code]
+
+```
 
 
 [strong]dump[/strong]
 Dumps a PHP array to a YAML string.
 * @param integer $inline - The level where you switch to [url=http://en.wikipedia.org/wiki/YAML#Basic_components_of_YAML]inline[/url] YAML
 
-[code]$this->yaml->dump($array, $inline); // return string[/code]
-[code]
+```php
+$this->yaml->dump($array, $inline); // return string
+```
+```php
+
 $array = array(
    'one' => array (
          'id' => 1,
@@ -66,10 +73,12 @@ $array = array(
 );
 $inline = 2;
 $this->yaml->dump($array, $inline);
-[/code]
+
+```
 
 Returns this YAML string representing the original PHP array:
-[code]
+```php
+
 one:
   id: 1
   username: administrator
@@ -84,7 +93,8 @@ two:
   email: manager@domain.com.mx
   fullname: 'Jane Doe'
   role: 2
-[/code]
+
+```
 
 
 [strong]write_yml[/strong]
@@ -92,26 +102,36 @@ Save a file with a YAML string Dumped from a PHP array.
 * @param string  $file   File name
 * @param array   $array  PHP array
 * @param string  $path   Optional specific directory path to save the file
-[code]$this->yaml->write_yml($file, $array, $path = '');[/code]
-[code]
+```php
+$this->yaml->write_yml($file, $array, $path = '');
+```
+```php
+
 $path = APPPATH.'fixtures';
 $this->yaml->write_yml('temp.yml', $array, $path);
-[/code]
-[code]
+
+```
+```php
+
 $file = APPPATH.'fixtures/temp.yml';
 $this->yaml->write_yml($file, $array);
-[/code]
+
+```
 In both cases the file is saved to: [em]application/fixtures/temp.yml[/em]
 
 
 [strong]getSpecVersion[/strong]
 Gets the YAML specification version to use.
-[code]$this->yaml->getSpecVersion() // return string[/code]
+```php
+$this->yaml->getSpecVersion() // return string
+```
 
 
 [strong]setSpecVersion[/strong]
 Sets the YAML specification version to use.
-[code]$this->yaml->setSpecVersion($version) // return void[/code]
+```php
+$this->yaml->setSpecVersion($version) // return void
+```
 
 [strong]Note:[/strong] Default Yaml specification version is 1.2
 

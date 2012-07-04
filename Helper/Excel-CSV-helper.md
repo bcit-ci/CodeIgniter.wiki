@@ -5,7 +5,8 @@
 [url=http://maestric.com/en/doc/php/codeigniter_csv]Usage examples[/url]
 
 
-[code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 // ------------------------------------------------------------------------
 
@@ -105,4 +106,5 @@ if ( ! function_exists('query_to_csv'))
 }
 
 /* End of file csv_helper.php */
-/* Location: ./system/helpers/csv_helper.php */[/code]
+/* Location: ./system/helpers/csv_helper.php */
+```

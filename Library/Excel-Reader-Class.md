@@ -4,7 +4,8 @@ This library reads an Excel formatted spreadsheet document.  Currently it only w
 
 The library is made for CI 1.5 or newer and currently does not depend on any other CI libraries or helpers.  Just place the library file in the libraries folder and load it as normal.  Its usage is a bit limited right now, once the spreadsheet is read you can access each worksheet as a two-dimensional array.  Currently this array is a jagged array, that is, it only reflects the cells from the worksheet that contain data, not the empty ones.  I'll be adding more options for accessing data soon but for now this is the intended usage:
 
-[code]
+```php
+
 // Load the spreadsheet reader library
 $this->load->library('excel_reader');
 
@@ -14,10 +15,12 @@ $this->excel_reader->read('path/to/file.xls');
 
 // Get the contents of the first worksheet
 $worksheet = $this->excel_reader->worksheets[0];
-[/code] 
+
+``` 
 
 Excel_reader.php:
-[code]
+```php
+
 &lt;?php
 
 /**
@@ -633,6 +636,7 @@ class Excel_reader
 
 ?&gt;
 
-[/code]
+
+```
 
 Please post any feedback to this thread: [url=http://www.codeigniter.com/forums/viewthread/47299/]http://www.codeigniter.com/forums/viewthread/47299/[/url]

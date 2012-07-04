@@ -8,14 +8,17 @@ This class was originally written independent of CodeIgniter but also works nice
 
 Loading the class:
 
-[code]
+```php
+
 // modify application/config/autoload.php
 $autoload['libraries'] = array('registry');
-[/code]
+
+```
 
 Using the class:
 
-[code]
+```php
+
 // store a value
 $value = 'Hello World!' // mixed, can be anything
 $this->registry->set('mykey', $value);
@@ -36,6 +39,7 @@ $this->registry
     ->set('mykey1', $value1)
     ->set('mykey2', $value2)
 ;
-[/code]
+
+```
 
 [[Category:Contributions::Libraries::Miscallenous]]

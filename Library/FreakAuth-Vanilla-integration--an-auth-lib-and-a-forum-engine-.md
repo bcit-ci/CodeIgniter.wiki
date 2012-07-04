@@ -11,12 +11,17 @@ The following steps are based on [url=http://lussumo.com/docs/doku.php?id=vanill
 [h3]Vanilla Installation[/h3]
 First, you will run the Vanilla installation and put all of the Vanilla tables into your existing database. In the step 3 of the Vanilla Installation Wizard, you have to set up some administrative stuff. Since we now use FAL, this admin won't be used after integration has succeeded.
 [b]WARNING[/b]: if testing with a weak local mysql account with a blank password,
-you'll have to be sure to have this line in [b]/conf/database.php[/b][code]$Configuration['DATABASE_PASSWORD'] = '';[/code]
+you'll have to be sure to have this line in [b]/conf/database.php[/b]```php
+$Configuration['DATABASE_PASSWORD'] = '';
+```
 
 [h4]Database Mapping[/h4]
-In [b]/conf/database.php[/b], add this line:[code]include  FAL_integration_database.php';[/code]
+In [b]/conf/database.php[/b], add this line:```php
+include  FAL_integration_database.php';
+```
 Now create the [b]FAL_integration_database.php[/b], where we will tell Vanilla the right table and columns.
-[code]// Vanilla-FreakAuth light Integration
+```php
+// Vanilla-FreakAuth light Integration
 
 // Map to the FAL user table
 $DatabaseTables['User'] = 'fa_user';
@@ -35,12 +40,14 @@ $DatabaseColumns['User']['forgotten_password_code'] = 'forgotten_password_code';
 $DatabaseColumns['User']['last_visit'] = 'last_visit';
 $DatabaseColumns['User']['created'] = 'created';
 $DatabaseColumns['User']['modified'] = 'modified';
-[/code]
+
+```
 
 [h4]Other Needed Columns[/h4]
 Now you have to add all of the fields from the Vanilla User table, that your [i]fa_user[/i] table doesn't already have.
 VANILLA (LUM_User)
-[code]+-------------------------------+---------------+------+-----+---------------------+---------------+
+```php
++-------------------------------+---------------+------+-----+---------------------+---------------+
 | Field                         | Type          | Null | Key | Default             | Extra         |
 +-------------------------------+---------------+------+-----+---------------------+---------------+
 | UserID                        | int(10)       |      | PRI | NULL                | auto_increment|
@@ -74,10 +81,12 @@ VANILLA (LUM_User)
 | Discovery                     | text          | YES  |     | NULL                |               |
 | Preferences                   | text          | YES  |     | NULL                |               |
 | SendNewApplicantNotifications | enum('1','0') |      |     | 0                   |               |
-+-------------------------------+---------------+------+-----+---------------------+---------------+[/code]
++-------------------------------+---------------+------+-----+---------------------+---------------+
+```
 
 FAL (fa_user)
-[code]+-------------------------+--------------+------+-----+---------------------+----------------+
+```php
++-------------------------+--------------+------+-----+---------------------+----------------+
 | Field                   | Type         | Null | Key | Default             | Extra          |
 +-------------------------+--------------+------+-----+---------------------+----------------+
 | id                      | int(11)      |      | PRI | NULL                | auto_increment |
@@ -91,9 +100,11 @@ FAL (fa_user)
 | last_visit   *          | datetime     | YES  |     | NULL                |                |
 | created      *          | timestamp    | YES  |     | CURRENT_TIMESTAMP   |                |
 | modified     *          | timestamp    | YES  |     | 0000-00-00 00:00:00 |                |
-+-------------------------+--------------+------+-----+---------------------+----------------+[/code]
++-------------------------+--------------+------+-----+---------------------+----------------+
+```
 Thanks to this script:
-[code]ALTER TABLE fa_user
+```php
+ALTER TABLE fa_user
  ADD RoleID int(2) NOT NULL default '3',
  ADD StyleID int(3) NOT NULL default '1',
  ADD CustomStyle varchar(255) default NULL,
@@ -124,9 +135,11 @@ Thanks to this script:
  
  ADD KEY `user_role` (`RoleID`),
  ADD KEY `user_style` (`StyleID`),
- ADD KEY `user_name` (`user_name`);[/code]
+ ADD KEY `user_name` (`user_name`);
+```
 Now you have to give to the FAL superadmin the settings of the Vanilla superadmin you just created.
-[code]update fa_user set
+```php
+update fa_user set
     RoleID=(select RoleID from LUM_User where id=1),
     StyleID=(select StyleID from LUM_User where id=1),
     CustomStyle=(select CustomStyle from LUM_User where id=1),
@@ -154,17 +167,21 @@ Now you have to give to the FAL superadmin the settings of the Vanilla superadmi
     Discovery=(select Discovery from LUM_User where id=1),
     Preferences=(select Preferences from LUM_User where id=1),
     SendNewApplicantNotifications=(select SendNewApplicantNotifications from LUM_User where id=1)
-    where id=1;[/code]
+    where id=1;
+```
 
 [h4]Auth Class[/h4]
 Eventually, you will need to write a new Authenticator class, to make Vanilla use your existing session management code.
 
 In [b]conf/settings.php[/b], please add:
-[code]// FAL integration
+```php
+// FAL integration
 $Configuration['AUTHENTICATION_MODULE'] = 'People/People.Class.FAL_Authenticator.php';
-$Configuration['SAFE_REDIRECT'] = '../index.php/auth/';[/code]
+$Configuration['SAFE_REDIRECT'] = '../index.php/auth/';
+```
 The file [b]People.Class.FAL_Authenticator.php[/b] must be created in [b]library/People/[/b].
-[code]&lt;?php
+```php
+&lt;?php
 /*
 * Copyright 2003 Mark O'Sullivan
 * This file is part of People: The Lussumo User Management System.
@@ -262,7 +279,8 @@ class Authenticator {
          false); // fail silently
    }
 }
-?&gt;[/code]
+?&gt;
+```
 
 [b]Visual Stuff[/b]
 Do as the Vanilla docs suggest:

@@ -25,16 +25,19 @@ Modify the Router.php at Library
 
 \system\libraries\Router.php
 Original:
-[code]
+```php
+
 // Fetch the complete URI string
         $this->uri->_fetch_uri_string();
 
         // Is there a URI string? If not, the default controller specified in the "routes" file will be shown.
         if ($this->uri->uri_string == '' )
-[/code]
+
+```
 To this:
 
-[code]
+```php
+
 // Fetch the complete URI string
         $this->uri->_fetch_uri_string();
 
@@ -52,7 +55,8 @@ To this:
         
         // Is there a URI string? If not, the default controller specified in the "routes" file will be shown.
         if ($this->uri->uri_string == '' )
-[/code]
+
+```
 
 Now if the URL contain the ‘ajax/’ part, the CI object set a param, and all the rest will work like a normal way in CI.
 
@@ -60,7 +64,8 @@ Now if the URL contain the ‘ajax/’ part, the CI object set a param, and all 
 Now we need to set up the javascript.
 After the loading of Jquery, we need 2 functions:
 First: We need to set up all the <a> href param to the AJAX call, and browser URL to handle the browser bookmarking functions:
-[code]
+```php
+
 function processLinks() {
     //All of a tag in the DOM
     $("a").each(function() {
@@ -75,11 +80,13 @@ function processLinks() {
         $(this).attr('onClick','location.hash="'+$(this).attr('href')+'";return false;');
     });
 }
-[/code]
+
+```
 You’ll see, after this function call, the <a> tag will not do any page load, only set the browser url with hash (no way to set the browser url before the hash without page loading/refresh!)
 
 Now set up the hash handler
-[code]
+```php
+
 function hashChange() {
     //Check the hash change
     if (hash != (hash = document.location.hash)) {
@@ -104,18 +111,22 @@ function hashChange() {
     //checking the url hash change
     setTimeout('hashChange()',100);
 }
-[/code]
+
+```
 Now we need to run this functions at first page load:
-[code]
+```php
+
 var hash='';
 $(document).ready(function(){
     processLinks();
     hashChange();
 });
-[/code]
+
+```
 If everything set up and works, you can distinguish the page render by URL, and you can easily bulid a page, when you need an AJAX call result or full page render.
 Like this somewhere in your page render:
-[code]
+```php
+
 function Page_render(&$data)
     {
         $data['final_display']='';
@@ -132,7 +143,8 @@ function Page_render(&$data)
         }
         $this->load->view('main_page_render_view',$data);
     }
-[/code]
+
+```
 All the rest is the same old working with CI.
 This is a small procedure example, you can extend with form handling (serialize all the forms data, and send to the prepared url with jquery), or bulid IE browser navigate button support with invisible iframe method.
 Take care to extend the JS, if you send a new container with the AJAX result - as you see in the downloadable sample app at the bottom.

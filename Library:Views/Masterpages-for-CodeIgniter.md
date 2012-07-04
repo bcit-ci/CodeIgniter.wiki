@@ -3,7 +3,8 @@
 Note: This is a PHP5 library.
 
 application/libraries/MasterPage.php
-[code]
+```php
+
 &lt;?php if ( ! defined ( 'BASEPATH' ) ) exit ( 'No direct script access allowed.' );
 /**
  * @author Kim Johansson <hagbarddenstore@gmail.com>
@@ -73,12 +74,14 @@ class MasterPage {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [b]Usage: [/b]
 
 In the controller:
-[code]
+```php
+
 class MyController extends Controller {
     public function __construct ( ) {
         parent::__construct ( );
@@ -95,11 +98,13 @@ class MyController extends Controller {
         $this->masterpage->show ( );
     }
 }
-[/code]
+
+```
 
 The masterpage:
 application/views/masterpage_default.php
-[code]
+```php
+
 &lt;html&gt;
     &lt;head&gt;
         &lt;title&gt;&lt;/title>
@@ -110,12 +115,15 @@ application/views/masterpage_default.php
 <mp:Content />
     &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 The viewfile:
 application/views/content_index.php
-[code]
+```php
+
         <h1>Hello world!</h1>
-[/code]
+
+```
 
 That's about it, if you want to know more, just email me at hagbarddenstore _at_ gmail _dot_ com.

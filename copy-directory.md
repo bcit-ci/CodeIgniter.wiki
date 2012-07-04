@@ -1,6 +1,7 @@
 My first contribution :).... My function to copy all directory's content, use it as you want but the best way would be to include it in the directory helper because it uses directory_map function or to load both directory helper and whatever helper this function would be in
 
-[code]
+```php
+
 /**
  * Copy a whole Directory
  *
@@ -34,4 +35,5 @@ if(!function_exists('directory_copy'))
         }
     }
 }
-[/code]
+
+```

@@ -1,7 +1,8 @@
 This may help.
 It uses Nick Husher’s <a href="http://codeigniter.com/forums/viewthread/104787/">assets management idea</a> and is set to jun jquery, you can change that.
 
-[code]
+```php
+
 if ( ! function_exists('_insert_js')){    
   function _insert_js( $JQ = 'unknown', $debug = FALSE ){
     $js = array();
@@ -20,16 +21,21 @@ if ( ! function_exists('_insert_js')){
   return ob_get_clean();
   }
 }
-[/code]
+
+```
 
 In my controller I use…
 
-[code]
+```php
+
 $initialize_js = _insert_js( array('/scripts/my_other_script.js') );
 $this->load->view('my_view',$initialize_js);
-[/code]
+
+```
 
 and in my view…
-[code]
+```php
+
 &lt;?php echo $initialize_js; ?&gt; 
-[/code]
+
+```

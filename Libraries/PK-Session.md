@@ -4,7 +4,8 @@ A MY_Session that includes a method to create a session cookie that expires when
 
    * Create MY_Session.php in your system\application\libraries folder and paste the following code.
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * MY_Session Class
@@ -75,18 +76,23 @@ class MY_Session extends CI_Session {
     }
     
 } 
-[/code]
+
+```
 
 [h3]Example[/h3]
 
    * In your view, create a input[type="checkbox"]
 
-[code]
+```php
+
 &lt;input type="checkbox" name="remember_me" id="remember" value="true" /&gt;
-[/code]
+
+```
 
    * In your controller, call cookie_monster
 
-[code]
+```php
+
     $this->session->cookie_monster($this->input->post('remember_me') ? FALSE : TRUE);
-[/code]
+
+```

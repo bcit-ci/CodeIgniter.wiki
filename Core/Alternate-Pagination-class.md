@@ -7,7 +7,8 @@ This alternate pagination lib (Requires PHP5) uses page numbers in the URI as op
 This is the library init code
 
 [b]application/init/init_altpage.php[/b]
-[code]&lt;?php if (!defined('BASEPATH')) exit('Direct access not permitted!');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('Direct access not permitted!');
 
 if (! class_exists('Altpage')){
   include_once(APPPATH.'libraries/Altpage'.EXT);
@@ -17,13 +18,15 @@ $obj =& get_instance();
 $obj-&gt;altpage = new Altpage();
 $obj-&gt;ci_is_loaded[] = 'altpage';
 
-?&gt;[/code]
+?&gt;
+```
 
 [h3]The Library[/h3]
 This is the lib itself. 
 
 [b]application/libraries/altpage.php[/b]
-[code]&lt;?php
+```php
+&lt;?php
 /* CI License & stuff */
 class Altpage {
 
@@ -98,13 +101,15 @@ class Altpage {
   }
 }
   
-?&gt;[/code]
+?&gt;
+```
 
 [h3]Example Controller[/h3]
 Here's the simple controller 
 
 [b]application/controllers/testpagination.php[/b]
-[code]&lt;?php
+```php
+&lt;?php
 
 class Testpagination extends Controller {
   
@@ -120,7 +125,8 @@ class Testpagination extends Controller {
   }
 }
 
-?&gt;[/code]
+?&gt;
+```
 
 [h3]Example View[/h3]
 
@@ -129,7 +135,8 @@ Here's the example view in [url=http://course-works.com/customized-paper]customi
 [url=http://www.unitransservice.org]English Translations[/url]
 
 [b]application/views/pgtest.php[/b]
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
  &lt;head&gt;
   &lt;title&gt;Alternate Pagination Class For CI&lt;/title&gt;
   &lt;style&gt;
@@ -184,4 +191,5 @@ if (isset($pagination)):
 endif;
 ?&gt;
  &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```

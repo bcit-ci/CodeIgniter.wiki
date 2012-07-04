@@ -1,5 +1,6 @@
 [[Category:Helper::Community]] | [[Category:Helper::Phone Numbers]]
-[code]/**
+```php
+/**
  * CodeIgniter My Text Helpers
  *
  * @package    CodeIgniter
@@ -32,4 +33,5 @@ function phone ($str)
     $strPhone = "(".$strArea.") ".$strPrefix."-".$strNumber;
     
     return ($strPhone);
-}[/code]
+}
+```

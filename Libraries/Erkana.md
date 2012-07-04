@@ -5,7 +5,9 @@ My goal with this library was to create a small set of methods and helpers that 
 
 To use the library, after installation, include the following in your controller methods (or in the constructor). The helper will be loaded automatically:
 
-[code]$this->load->library('Erkanaauth');[/code]
+```php
+$this->load->library('Erkanaauth');
+```
 
 The library only has one requirement - you have a table (users) with an id field. If you would like to use the role system, you’ll need a table (roles) with 2 fields (id and name). 
 
@@ -14,7 +16,8 @@ The library only has one requirement - you have a table (users) with an id field
 [h4]try_login($condition = array())[/h4]
 This method attempts to log the user in using an array of conditions. Upon success it will store the user’s ID in a session variable. A great way to use this method is within the callback of a login form:
 
-[code]
+```php
+
 function login() {
   $this->load->library('validation');
   // Validation Rules and Fields
@@ -35,7 +38,8 @@ function _check_login($username) {
     return FALSE;
   }
 }
-[/code]
+
+```
 
 [h4]try_session_login()[/h4]
 
@@ -43,50 +47,60 @@ This method will attempt to see if the user is currently logged in by checking i
 
 This function is great for the pages within your admin area that are protected:
 
-[code]function index() {
+```php
+function index() {
   if (!$this->erkanaauth->try_session_login()) {
     redirect('admin/login');
   }
-}[/code]
+}
+```
 
 [h4]logout()[/h4]
 
 The simplest of all the methods - it merely logs the user out be setting their user ID session variable to FALSE. This method does not return anything (as the chance for failure is virtually impossible).
 
-[code]
+```php
+
 function logout() {
   $this->erkanaauth->logout();
   redirect('admin/login');
 }
-[/code]
+
+```
 
 [h4]getField($field = ”)[/h4]
 
 This method is also a helper (therefore it can be used in either the controller or the view). It simply returns a field from the users table and is great for returning a username, date created, whether the user is active, etc. The example below is from a view file:
 
-[code]
+```php
+
 Welcome, &lt;?= getField('username'); ?&gt;!
-[/code]
+
+```
 
 [h4]getRole()[/h4]
 
 This method is also a helper (therefore it can be used in either the controller or the view). It returns the user’s role. A user’s role is defined as an integer within the role_id field of the users table, and corresponds to a name field (VARCHAR) within the roles table. The example below comes from a view:
 
-[code]<ul id="nav">
+```php
+<ul id="nav">
   <li>&lt;?= anchor('admin/pages', 'Pages'); ?&gt;</li>
   &lt;? if (getRole() == 'admin') { ?&gt;
     <li>&lt;?= anchor('admin/users', 'Users'); ?&gt;</li>
   &lt;? } ?&gt;
-</ul>[/code]
+</ul>
+```
 
 Once again, this library requires a table named users with an ID field - any other information is yours to define (may I recommend a username, email, password, and created_on field)? If you would like to use the getRole() method/helper, you will need a table named roles with id and name fields (you can use the following SQL query):
 
-[code]CREATE TABLE `roles` (
+```php
+CREATE TABLE `roles` (
   `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT,
   `name` varchar(10) collate latin1_general_ci NOT NULL,
   PRIMARY KEY  (`id`),
   UNIQUE KEY `name` (`name`)
-);[/code]
+);
+```
 
 [h3]Download[/h3]
 

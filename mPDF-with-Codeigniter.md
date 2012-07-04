@@ -15,19 +15,25 @@ copy mpdf/mpdf.php to CI library..
 and Open mpdf.php to change some row...
 
 Original:
-[code]if (!defined('_MPDF_PATH')) define('_MPDF_PATH','');[/code]
+```php
+if (!defined('_MPDF_PATH')) define('_MPDF_PATH','');
+```
 
 Change:
-[code]if (!defined('_MPDF_PATH')) define('_MPDF_PATH','mpdf/');[/code]
+```php
+if (!defined('_MPDF_PATH')) define('_MPDF_PATH','mpdf/');
+```
 i place mpdf outside of my CI application
 [b]Step 4[/b]
 that is ready to use..
 in Controller
-[code]
+```php
+
 $this->load->library('mpdf');
 $this->mpdf->WriteHTML('<p>Hello There</p>');
 $this->mpdf->Output();
-[/code]
+
+```
 [b]Step 5[/b]
 Enjoy ^_^
 

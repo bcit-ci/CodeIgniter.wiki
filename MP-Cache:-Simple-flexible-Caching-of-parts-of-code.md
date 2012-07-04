@@ -8,7 +8,8 @@ I wanted to implement caching but neither solution provided with CodeIgniter doe
 
 So I thought of another way which probably isn’t either new or very special, but it works like a charm. It works by putting the part of the output you want to cache in an array and serializing that array into a custom file that would be accessable from every page/controller/model/etc…
 
-A code example:[code]$this->load->library('MP_Cache');
+A code example:```php
+$this->load->library('MP_Cache');
 
 $example = $this->mp_cache->get('example');
 if ($example === false)
@@ -17,11 +18,14 @@ if ($example === false)
     $example = $this->my_model->get_pages_from_db();
     
     $this->mp_cache->write($example, 'example');
-}[/code]
+}
+```
 
 Where the get() function either returns the cached values unserialized to the variable or returns false if there’s no cache. If it returns false the following code would be executed and the values would be cached afterwards (with the write() function).
 
-Other functions would include delete_all() for deleting all the cache (or all cache files within a certain directory when specified), and delete() for deleting specific caches. The above example would need the cache to be deleted when an update to the db occurs, so in keeping with the example I’d add the following code to my update function within “my_model”:[code]$this->mp_cache->delete('example');[/code]
+Other functions would include delete_all() for deleting all the cache (or all cache files within a certain directory when specified), and delete() for deleting specific caches. The above example would need the cache to be deleted when an update to the db occurs, so in keeping with the example I’d add the following code to my update function within “my_model”:```php
+$this->mp_cache->delete('example');
+```
 
 It might solve problems like:
 - Compared to DB caching: Reusable. Some parts (like your site menu’s) is the same on every page and probably doesnt need to be cached for each individual page (even highlighting the current page should’t be a problem with this solution).
@@ -52,11 +56,14 @@ Deletes the full cache if no $dirname is set. Deletes a subdirectory and everyth
 [b]INSTALLATION REQUIREMENTS[/b]
 - Just put the library code in a file [i]MP_Cache.php[/i] and put it in your [i]application/libraries[/i] directory.
 - You can load the library with [i]$this->load->library('MP_Cache')[/i]
-- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory relative to your application directory. For example:[code]$config['mp_cache_dir'] = APPPATH.'mp_cache/';[/code]
+- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory relative to your application directory. For example:```php
+$config['mp_cache_dir'] = APPPATH.'mp_cache/';
+```
 
 [b]THE LIBRARY[/b]
 Credit goes to the CodeIgniter folks, most of the code was copy-pasted from the Output class & the DB Cache files.
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class MP_Cache
 {
@@ -185,4 +192,5 @@ class MP_Cache
         $this->ci->load->helper('file');
         if (file_exists($this->path.$dirname)) delete_files($this->path.$dirname, TRUE);
     }
-}[/code]
+}
+```

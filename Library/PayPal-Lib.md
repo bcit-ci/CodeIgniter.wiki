@@ -21,23 +21,30 @@ Several people have had some problems getting the IPN function to work with this
 
 [b][u]Controller:[/b][/u] paypal.php Around Line 90:
 ** Change: 
-[code]$data['pp_info'] = $this->input->post();[/code]
+```php
+$data['pp_info'] = $this->input->post();
+```
 ** to: 
-[code]$data['pp_info'] = $_POST;[/code]
+```php
+$data['pp_info'] = $_POST;
+```
 
 [b][u]Library:[/b][/u] Paypal_Lib.php Around Line 153:
 ** Change:
-[code]if ($this->CI->input->post())
+```php
+if ($this->CI->input->post())
         {
             foreach ($this->CI->input->post() as $field=>$value)
             { 
                 $this->ipn_data[$field] = $value;
                 $post_string .= $field.'='.urlencode(stripslashes($value)).'&'; 
             }
-        }[/code]
+        }
+```
 
 ** To:
-[code]if (isset($_POST))
+```php
+if (isset($_POST))
         {
             foreach ($_POST as $field=>$value)
             {       // str_replace("\n", "\r\n", $value)
@@ -49,7 +56,8 @@ Several people have had some problems getting the IPN function to work with this
                 $post_string .= $field.'='.urlencode(stripslashes($value)).'&';
 
             }
-        } [/code]
+        } 
+```
 
 If you are experiencing problem when testing this library on paypal sandbox with the following error log message  :
 IPN Response from Paypal Server:
@@ -61,11 +69,15 @@ Cache Control: private
 Connection: close
 
 Please change Paypal_Lib.php around line 164 
-[code]
+```php
+
 $fp = fsockopen&#40;$url_parsed['host'],"80",$err_num,$err_str,30&#41;;
-[/code] 
+
+``` 
 ***to :
 
-[code]
+```php
+
 $fp = fsockopen&#40;'ssl://www.sandbox.paypal.com',443,$err_num,$err_str,30&#41;; 
-[/code]
+
+```

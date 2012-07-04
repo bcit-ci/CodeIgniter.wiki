@@ -6,7 +6,8 @@ There are two useful components on this page:
 
 [b]Watermark Studios[/b] originally published a country code array in [url="http://codeigniter.com/forums/viewthread/141781/"]thread 141781[/url] on 2010-01-17:
 
-[code]
+```php
+
 $config['country_list'] = array(
 "AF"=>"Afghanistan",
 "AL"=>"Albania",
@@ -231,7 +232,8 @@ $config['country_list'] = array(
 "YE"=>"Yemen",
 "ZM"=>"Zambia",
 "ZW"=>"Zimbabwe");
-[/code]
+
+```
 
 
 [b]Watermark Studios[/b] published, in [url="http://codeigniter.com/forums/viewthread/141730/"]thread 141730[/url], the following code that can be used within a helper.
@@ -243,13 +245,16 @@ The helper function takes four parameters:
  4) Show all countries (TRUE = show all, FALSE = only show top countries)
 
 Example usage:
-[code]
+```php
+
 echo country_dropdown('country', array('US','CA','GB','DE','BR','IT','ES','AU','NZ','HK'));
 // Returns a list of ALL countries, with the listed 10 shown at the top of the list
-[/code]
+
+```
 
 And the helper code is thus:
-[code]
+```php
+
 
 function  country_dropdown ( $name="country", $top_countries=array(), $selection=NULL, $show_all=TRUE )  {
     // You may want to pull this from an array within the helper
@@ -292,4 +297,5 @@ function  country_dropdown ( $name="country", $top_countries=array(), $selection
     $html .= "</select>";
     return $html;
     }
-[/code]
+
+```

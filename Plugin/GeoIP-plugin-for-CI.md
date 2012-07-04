@@ -2,7 +2,8 @@
 
 Plugin to Geo locate users based on IP
 
-[code]
+```php
+
 &lt;?php (defined('BASEPATH') OR defined('SYSPATH')) or die('No direct access allowed.');
 
     /*
@@ -181,6 +182,7 @@ Plugin to Geo locate users based on IP
     }
     
 ?&gt;
-[/code]
+
+```
 
 [[Category:Contributions::Plugins::Miscellaneous]]

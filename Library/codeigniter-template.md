@@ -14,13 +14,16 @@ After downloading the codeigniter-template package from BitBucket, unpack it to 
 
 
 0. Open up application/config/autoload.php and add 'template' to the libraries array htat are being autoloaded. For example:
-[code]
+```php
+
 $autoload['libraries'] = array('database', 'template');
-[/code]
+
+```
 
 1. Create the directory applications/views/base/ and add a layout.php file
 including a basic html layout such as:
-[code]
+```php
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html &gt;
 &lt;head&gt;
@@ -30,22 +33,26 @@ including a basic html layout such as:
         &lt;?php echo $template['body']; ?&gt;
     &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 
 
 2. Create the directory applications/views/basic/partials and add a header.php file
 in there including your css and metadata stuff, for example:
-[code]
+```php
+
 &lt;title&gt;&lt;?php echo $template['title'];?&gt; | Example Site &lt;/title&gt;
 &lt;meta http-equiv="content-type" content="text/html; charset=utf-8" /&gt;
-[/code]
+
+```
 
 
 
 
 3. Now in some global code (this could be a post_controller_constructor Hook or [url=/wiki/MY_Controller_-_how_to_extend_the_CI_Controller/]MY_Controller[/url]) add to the constructor the template configuration, for example:
-[code]
+```php
+
     function __construct()
     {
         parent::Controller();
@@ -56,16 +63,19 @@ in there including your css and metadata stuff, for example:
         $this->template->set_partial('header', 'partials/header', FALSE);
         
     }
-[/code]
+
+```
 
 
 
 
 
 4. in your controller, if you are using MY_Controller you should extend MY_Controller not Controller. For the index function you should use this code to display your view:
-[code]
+```php
+
         $this->template->build('body', $data);
-[/code]
+
+```
 where index is the view file application/views/index.php or if you are currently using a modular system like Modular Separation it will look in application/modules/modulename/views/index.php.
 
 

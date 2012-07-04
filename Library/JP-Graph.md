@@ -9,14 +9,17 @@ This is a brief summary of how to integrate the JpGraph charting library with Co
 [b]1)[/b] Download JpGraph (I used version 2.14 for PHP5) and copy the contents of the "src" folder to the "system/plugins/jpgraph" directory.
 [b]2)[/b] Create a directory "temp" in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
 [b]3)[/b] If you use mod_rewrite, add the "temp" directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
-[code]RewriteEngine on
+```php
+RewriteEngine on
 RewriteRule ^$ /index.php [L]
 RewriteCond $1 !^(index\.php|img|css|temp|js|video_files|robots\.txt|favicon\.ico)
-RewriteRule ^(.*)$ /index.php/$1 [L][/code]
+RewriteRule ^(.*)$ /index.php/$1 [L]
+```
 [h4]Create the CI Files[/h4]
 [b]1)[/b] Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
 
-[code]&lt;?php
+```php
+&lt;?php
 function linechart($ydata, $title='Line Chart')
 {
     require_once("jpgraph/jpgraph.php");
@@ -38,10 +41,12 @@ function linechart($ydata, $title='Line Chart')
     
     return $graph; // does PHP5 return a reference automatically?
 }
-?&gt;[/code]
+?&gt;
+```
 
 [b]2)[/b] Create the Controller (system/application/controllers/chart.php):
-[code]&lt;?php
+```php
+&lt;?php
 
 class Chart extends Controller {
 
@@ -75,10 +80,12 @@ class Chart extends Controller {
         $this->load->view('chart_view', $data);
     }
 }
-?&gt;[/code]
+?&gt;
+```
 
 [b]3)[/b] Create the View (system/application/views/chart_view.php):
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;body&gt;
 &lt;head&gt;
 &lt;title&gt;&lt;?=$title?&gt;&lt;/title&gt;
@@ -86,7 +93,8 @@ class Chart extends Controller {
 <h1>&lt;?=$heading?&gt;</h1>
 <img src="&lt;?= base_url(). "/>
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 That’s it!  On my configuration, I run the file as http://charting/chart (using an apache virtual host, mod_rewrite, and $config[’base_url’] = “http://charting”; and $config[’index_page’] = “”;
 
@@ -97,7 +105,8 @@ This tutorial was useful but some updates had to be made for the changes in code
 • copied contents of the src folder to "application/libraries/jpgraph"
 • created a file "application/libraries/Jpgraph.php"
 
-[code]
+```php
+
 &lt;?php
 class Jpgraph {
     function linechart($ydata, $title='Line Chart')
@@ -122,13 +131,20 @@ class Jpgraph {
         return $graph; // does PHP5 return a reference automatically?
     }
 }
-[/code]
+
+```
 • in my controller construct
-[code]$this->load->library('jpgraph');[/code]
+```php
+$this->load->library('jpgraph');
+```
 • and instead of
 
-[code]$graph = linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required[/code]
+```php
+$graph = linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required
+```
 
 call the function as so:
 
-[code]$graph = $this->jpgraph->linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required[/code]
+```php
+$graph = $this->jpgraph->linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required
+```

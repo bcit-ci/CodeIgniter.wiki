@@ -12,16 +12,19 @@ Using it in Code Igniter is very easy, but it is necessary to edit some lines of
 
 [b]First[/b], download the code from [url=http://xinha.python-hosting.com/]Xinha web site[/url] and copy the xinha folder in the root of Code Igniter, as
 
-[code]htdocs
+```php
+htdocs
 |-----CodeIgniter
    |------xinha
    |------system
     |------- controllers
-    |-------- etc[/code]
+    |-------- etc
+```
 
 [b]Second[/b], you need to create the plugin code as
 
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
  * Print the javascript
@@ -95,12 +98,14 @@ function javascript_xihna( $textarea )
  ob_end_clean(); 
  return $r;
 }
-?&gt;[/code]
+?&gt;
+```
 and save it in the plugins folder as xinha_pi.php. The file uses the data in config file of CodeIgniter to link the javascript and css files at the xinha area.
 
 And finally, add a controller
 
-[code]&lt;?php
+```php
+&lt;?php
 class  Editor extends Controller{
  
  function index()
@@ -110,11 +115,13 @@ class  Editor extends Controller{
   $dati['xinha_java']= javascript_xihna(array('txt')); // this line for the xinha
   $this->load->view('xinha', $dati);
  }
-?&gt;[/code]
+?&gt;
+```
 
 and the view file
 
-[code]<!DOCTYPE BHTML PUBLIC "-//BC//DTD BHTML 3.2 Final//EN">
+```php
+<!DOCTYPE BHTML PUBLIC "-//BC//DTD BHTML 3.2 Final//EN">
 &lt;html&gt;
 &lt;head&gt;
 &lt;meta http-equiv="Content-Type" content="text/html; charset=utf-8" /&gt;
@@ -140,16 +147,22 @@ echo form_textarea($data);
 &lt;input type="Submit"&gt;
 &lt;/form&gt;
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 Note: you need to activate CI form_helper to use function form_textarea().
 
-In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] points to txt textarea, but if you need two xinha areas, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
+In the controller the ```php
+$dati['xinha_java']= javascript_xihna(array('txt')); 
+``` points to txt textarea, but if you need two xinha areas, edit the line as ```php
+$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); 
+``` and modify the view.
 
 At this point, configure the Image Manager plug in of Xinha, located at /yourfolder/xinha/plugins/ImageManager/config.inc.php. Modify the lines 59 and 77 as needed for your site.
 
 If the path of the image in the textarea is not set to an absolute url (a full path like: http://www.nnn.com/folderimages/im.jpg), you need to add a simple function in the plugin file. Add this code
-[code]/**
+```php
+/**
  * Return the content of xinha with the absolute path of the image
  *
  * @param  string  $textarea  Name of textarea to turn in xinha area
@@ -160,10 +173,13 @@ function return_xihna( $textarea ){
  $baseurl = $obj->config->item('base_url', 1);
  return str_replace('src=\"','src=\"'.$baseurl,$textarea);
 }
-[/code]
+
+```
 and use it in the function for retrieve the data, in this mode
 
-[code]$dati['xinha_java']= return_xihna('txt');[/code]
+```php
+$dati['xinha_java']= return_xihna('txt');
+```
 where the argument is the name of textarea turned in xinha area.
 
 For download the code and xinha, you go at [url=http://www.andreabersi.com/Saibal/AutoIndex/]http://www.andreabersi.com/Saibal/AutoIndex/[/url] 

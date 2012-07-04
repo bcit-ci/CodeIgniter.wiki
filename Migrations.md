@@ -62,7 +62,8 @@ We numbered it 001 as it's the first migration we created and chose a meaningful
 
 Then we open our editor and start coding for a change:
 
-[code]
+```php
+
 &lt;?php
 class Create_articles_schema {
 
@@ -114,7 +115,8 @@ class Create_articles_schema {
 }
 
 ?&gt;
-[/code]
+
+```
 
 Both functions: [b]create_table[/b] and [b]drop_table[/b] are defined in the dbutil helper. If you do not want to use this helper, you can always call get_instance() to retrieve the CI instance and call each query in the traditional way.
 
@@ -139,7 +141,8 @@ Imagine that later on the table name "articles" is no longer considered appropia
 A new migration is required for this change. 
 
 [b]002_rename_articles.php[/b]
-[code]
+```php
+
 &lt;?php
 class Rename_articles {
 
@@ -161,7 +164,8 @@ class Rename_articles {
 
 }
 ?&gt;
-[/code]
+
+```
 
 It becomes obvious that by abstracting schema changes in this way, there is a huge gain in code clarity and portability
 

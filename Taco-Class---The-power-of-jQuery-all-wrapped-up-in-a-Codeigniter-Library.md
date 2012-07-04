@@ -16,7 +16,8 @@ This class simply generates an xml file that allows you to take control of your 
 
 
 Where the magic happens
-[code]
+```php
+
 &lt;?php if (!defined('ABSPATH')) exit('No direct script access allowed');
 
 /**
@@ -153,7 +154,8 @@ class Taco{
     }
 }/* &lt;!-- Taco --&gt;*/
 ?&gt;
-[/code]
+
+```
 For this to work you need the [url=http://jquery.com]JQUERY [/url]library and the Taconite library from [url=http://malsup.com/jquery/taconite]malsup.com[/url] added to your [VIEW] file.
 
 [b]The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.[/b]
@@ -162,17 +164,22 @@ This example shows how you can easily manipulate the structure of the DOM. The m
 
 [color=red][size=3]In the view file[/size][/color]
 
-[code]<div id="example1" style="background-color: #ffa; padding:10px; border:1px solid #ccc"> 
+```php
+<div id="example1" style="background-color: #ffa; padding:10px; border:1px solid #ccc"> 
     This is the <span style="color:#800">structure example</span> div. 
 </div>
-[/code]
+
+```
 The following code is used in the view to request example1: 
-[code]
+```php
+
 $('#MYBUTTON').click(function() {$.get('http://findmeonthe.net/TACONITE/index.php/taco_example/example1'); });
-[/code]
+
+```
 
 [color=red][size=3]In the controller the php code[/size][/color]
-[code]
+```php
+
 function example1()
         {
           $this->taco->set('after', '#example1', 'This text will go AFTER the example div.');
@@ -181,10 +188,12 @@ function example1()
           $this->taco->set('append', '#example1', '<div>This div is APPENDED</div>');
           $this->taco->output();    
         }
-[/code]
+
+```
 
 [color=red][size=3]The browser ouput is[/size][/color]
- [code]
+ ```php
+
  <div>This div will go BEFORE the example div.</div>
 <div id="example1" style="border: 1px solid rgb(204, 204, 204); padding: 10px; background-color: rgb(255, 255, 170);"> 
         This is the <span style="border: 1px dashed rgb(0, 0, 255);">
@@ -192,4 +201,5 @@ function example1()
                         </span> div. 
                         <div>This div is APPENDED</div>
 </div>This text will go AFTER the example div.</div>
-[/code]
+
+```

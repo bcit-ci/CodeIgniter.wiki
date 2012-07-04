@@ -5,17 +5,20 @@ Much complaints about not being able to extend the CI database class. In the doc
 [h4]The solution comes in 3 simple steps:[/h4]
  
 [b]1)[/b] Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
-[code]&lt;?php
+```php
+&lt;?php
 
 class MY_Loader extends CI_Loader {
 
 }
       
 ?&gt;
-[/code]
+
+```
  
 [b]2)[/b] Add the following function to your MY_Loader class:
-[code]     /**
+```php
+     /**
      * Database Loader
      *
      * @access    public
@@ -59,12 +62,16 @@ class MY_Loader extends CI_Loader {
             $CI->db = $db;
             // Assign the DB object to any existing models
             $this->_ci_assign_to_models();
-    }[/code]
+    }
+```
 
-[b]Please note[/b] if you are using CI 2.x.x then you need to comment out the last statement:- [code]//$this->_ci_assign_to_models();[/code]
+[b]Please note[/b] if you are using CI 2.x.x then you need to comment out the last statement:- ```php
+//$this->_ci_assign_to_models();
+```
 
 [b]3)[/b] Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!). Put this file also in your applications libraries directory:
-[code]&lt;?php
+```php
+&lt;?php
 
 class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 
@@ -78,13 +85,17 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
   }
 
 }
-?&gt;[/code]
+?&gt;
+```
  
 [b]Congrats, now you can use your own db functions![/b]
-Eg. get_first($table), the sample function from above, now fetches the first entry from your table:[code]$this->db->get_first('sometable');[/code]
+Eg. get_first($table), the sample function from above, now fetches the first entry from your table:```php
+$this->db->get_first('sometable');
+```
 [h4]Other Example Functions[/h4]
 (put them also in your Extended DB driver class)
-[code]    /**
+```php
+    /**
     * nests like, where statements
     * order in select clause is WHERE - LIKE
     * so WHERE a=0 OR ((WHERE b=0 AND c LIKE '%me%') OR m LIKE '%us') AND f LIKE '%nobody%
@@ -113,11 +124,13 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
             }
         }
         return $this;
-      }[/code]
+      }
+```
 
 [h4]Extending DB_Cache functionality[/h4]
 You can use the same trick to extend the functionality of the DB_Cache library. Copy the DB_Cache.php file from the system/libraries directory to your APPPATH/libraries directory. Then add this to your MY_Loader library:
-[code]    /**
+```php
+    /**
      * Database Loader extension, to load our version of the caching engine
      *
      * @access    public
@@ -138,4 +151,5 @@ You can use the same trick to extend the functionality of the DB_Cache library. 
 
         // call the parent method to retain the CI functionality
         parent::database($params, $return, $active_record);
-    }[/code]abase_Drivers
+    }
+```abase_Drivers

@@ -12,7 +12,8 @@ Welcome to RA_Session, using native PHP sessions and two great features.
 I've tried to keep the CI's function names in tact so it will work with all your current scripts - without having to change and modify mass amounts of code [posted below].
 
 Functions
-[code]
+```php
+
 $this->load->library('RA_Session');    //To start a sesssion
 $this->ra_session->sess_destroy;    //Destory the session (or log out the user) - does not remove persistant_session state or the remember me state
 
@@ -66,7 +67,8 @@ $this->ra_session->sess_id()        //Returns the Native Session ID
         // $string - regnereate the session with a session id = $string
         // 'NEW' - regenerate the session with a newly generated id
         **************************************************/
-[/code]
+
+```
 
 If you wish to use the Persistant Session option - you should consider having your  $sess_length (at the top of this file, or set in your config.php file) to 0. Zero defaults to close this session on browser exit.  Anything higher and you'll get some unexpected results.
 
@@ -91,7 +93,8 @@ Joe_Archer from the community forums pointed out a problem in the code not sessi
 *direct changes to the library
 ***
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -605,4 +608,5 @@ class RA_Session {
     }
 }
 ?&gt;
-[/code]
+
+```

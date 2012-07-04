@@ -7,11 +7,15 @@ This class works with the new CodeIgniter v1.4 ! (and 1.5)
 
 The usage is the same as the bundled Code Igniter session class. So you use it like :
 
-[code]$this->db_session->set_userdata('info', 'some thing interesting');[/code]
+```php
+$this->db_session->set_userdata('info', 'some thing interesting');
+```
 
 and get back data like :
 
-[code]$foo = $this->db_session->userdata('info');[/code]
+```php
+$foo = $this->db_session->userdata('info');
+```
 
 This class supports so called "flashdata" variables, which are variables that persist only for the next request. More information at [[Native_session]].
 
@@ -19,7 +23,8 @@ This class supports so called "flashdata" variables, which are variables that pe
 
 This class uses the same configuration directives than the original session class. So don't forget to set inside your 'config.php' :
 
-[code]$config['sess_cookie_name'] = 'mysite';
+```php
+$config['sess_cookie_name'] = 'mysite';
 $config['sess_expiration'] = 7200;
 $config['sess_use_database'] = TRUE;
 $config['sess_table_name'] = 'ci_sessions';
@@ -27,20 +32,23 @@ $config['sess_match_ip'] = TRUE;
 $config['sess_match_useragent'] = FALSE;
 $config['cookie_prefix'] = "";
 $config['cookie_domain'] = "";
-$config['cookie_path'] = "/";[/code]
+$config['cookie_path'] = "/";
+```
 
 [h3]3/ Database[/h3]
 
 Here is the table schema needed by the new session class :
 
-[code]CREATE TABLE IF NOT EXISTS `ci_sessions` (
+```php
+CREATE TABLE IF NOT EXISTS `ci_sessions` (
 session_id varchar(40) DEFAULT '0' NOT NULL,
 ip_address varchar(16) DEFAULT '0' NOT NULL,
 user_agent varchar(50) NOT NULL,
 last_activity int(10) unsigned DEFAULT 0 NOT NULL,
 session_data text default '' not null,
 PRIMARY KEY (session_id)
-);[/code]
+);
+```
 
 [h3]4/ Installing the package[/h3]
 
@@ -50,10 +58,14 @@ Just get the zip [[File:db_sessions.zip]] .
 Move the file [b]DB_Session.php[/b] in your [b]application/libraries[/b] directory, and (for CI < 1.5) the file [b]init_db_session.php[/b] inside your [b]application/init[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
 
 For ci < 1.5:
-[code]$autoload['core'] = array('database','db_session');[/code]
+```php
+$autoload['core'] = array('database','db_session');
+```
 
 For ci > 1.5
-[code]$autoload['libraries'] = array('database', 'db_session');[/code]
+```php
+$autoload['libraries'] = array('database', 'db_session');
+```
 
 For CI 1.5 the init_db_session.php files is not needed.  Simply rename the DB_Session.php file to Session.php and change the class name constructor function to Session. Then of course autoload or load session.
 

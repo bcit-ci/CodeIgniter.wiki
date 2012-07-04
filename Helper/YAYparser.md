@@ -35,14 +35,17 @@ Copy and paste the code below into a new file called [b]yayparser_helper.php[/b]
 
 Just load the YAYparser helper, then you can use the yayparser() function to parse YAML strings into PHP arrays:
 
-[code]$this->load->helper('yayparser');
+```php
+$this->load->helper('yayparser');
 $data = yayparser($text);
 print_r($data);
-[/code]
+
+```
 
 <h2>Code:</h2>
 
-[code]&lt;?php
+```php
+&lt;?php
 /*
  * Created on 2008 May 31
  * by Martin Wernstahl <m4rw3r at gmail dot com>
@@ -205,6 +208,7 @@ if(!function_exists('YAYPARSER_trim')){
         $value = trim($value);
     }
 }
-?&gt;[/code]
+?&gt;
+```
 [[Category:Contributions:Helpers]]
 [[Category:Helper]]

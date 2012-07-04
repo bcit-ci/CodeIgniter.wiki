@@ -10,11 +10,14 @@ Therefore the problem is to make the  [i][b]$_POST[/b][/i] array values persiste
 My way of doing this is involves extending the session class with an adaption of the code posted in this thread [url=http://www.codeigniter.com/forus/viewthread/337/]http://www.codeigniter.com/forums/viewthread/337/[/url] by Kelvin Luck.
 
 First, update your database with the following SQL:
-[code]ALTER TABLE `ci_sessions` ADD `lastpost_data` TEXT[/code]
+```php
+ALTER TABLE `ci_sessions` ADD `lastpost_data` TEXT
+```
 
 then add the following code to the session class code (system/libraries/Session.php)
 
-[code]// --------------------------------------------------------------------
+```php
+// --------------------------------------------------------------------
 
 // Code to facilitate transfer of $_POST array to and from session database
 // Based on code by Kelvin Luck published here http://www.codeigniter.com/forums/viewthread/337/
@@ -155,13 +158,16 @@ $this->object->db->query($this->object->db->update_string($this->session_table, 
 // END last_post
 
 // End added code to facilitate transfer of $_POST array to and from session database
-[/code]
+
+```
 
 Now you have a new method you can call
 
-[code]
+```php
+
 $this->session->get_last_post(); // (the parameter defaults to TRUE) 
-[/code]
+
+```
 
 If [i][b]get_last_post()[/b][/i] is passed [i][b]TRUE[/b][/i] parameter or left void then the [i][b]lastpost_data[/b][/i] field in the sessions database will be cleared before the a new  [i][b]$_POST[/b][/i] array is inserted ( [i][b]$_POST[/b][/i] is left unmodified)
 If the function is passed  [i][b]FALSE[/b][/i] parameter then the existing [i][b]lastpost_data[/b][/i] will be amalgamated with the fresh  [i][b]$_POST[/b][/i] data (exising keys are updated new ones added) and this amalgam is passed back into  [i][b]$_POST[/b][/i] for the application to use.

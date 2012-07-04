@@ -1,6 +1,7 @@
 Porting Freetag to CI. This is a work in progress, so use at own risk. Please feel free to make any suggestions or bug fixes as needed. Please also make notes at the bottom of the changes you've made (if any).
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /* This is a port of Freetag for use with CodeIgniter. Original license info below. */
@@ -1296,11 +1297,13 @@ class Freetag {
 
 }
 ?&gt;
-[/code]
+
+```
 
 MySQL Datbase schema for Freetag:
 
-[code]
+```php
+
 -- MySQL dump 9.11
 -- Freetag Structure v2.02
 --
@@ -1328,4 +1331,5 @@ CREATE TABLE freetagged_objects (
   KEY `tagger_id_index` (`tagger_id`),
   KEY `object_id_index` (`object_id`)
 ) TYPE=MyISAM;
-[/code]
+
+```

@@ -3,7 +3,8 @@ This will generate CRUD code and output to one single page. All you need to do i
 
 libraries/CRUD_Buster.php
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*****
   * Code_Generator quickly creates CRUD forms
@@ -735,11 +736,13 @@ EOD;
 }
 
 ?&gt;
-[/code]
+
+```
 
 application/controllers/crud.php
 
-[code]
+```php
+
 &lt;?php
 
 class Crud extends MY_Controller {
@@ -800,11 +803,13 @@ class Crud extends MY_Controller {
 
 }
 ?&gt;
-[/code]
+
+```
 
 views/crud_buster/code_create.php
 
-[code]
+```php
+
 <h1>Create a form</h1>
 
 <table>
@@ -874,10 +879,13 @@ views/crud_buster/code_create.php
     
 &lt;/form&gt;
 </table>
-[/code]
+
+```
 
 views/crud_buster/code_view.php
 
-[code]
+```php
+
 &lt;?php echo $code; ?&gt;
-[/code]
+
+```

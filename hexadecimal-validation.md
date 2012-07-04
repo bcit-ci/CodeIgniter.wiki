@@ -1,6 +1,7 @@
 Part of my project I needed hexadecimal validation so I write these function. You guys may need this too enjoy!  Suggestion are welcome.
 
-[code]
+```php
+
 &lt;?php
 // ------------------------------------------------------------------------
 /**
@@ -38,11 +39,13 @@ function charAt($str, $pos)
       return (substr($str, $pos, 1));
    }
 ?&gt;
-[/code]
+
+```
 
 This helper funcrion can be changed for a simple regexp. So
 
-[code]
+```php
+
 &lt;?php
 // ------------------------------------------------------------------------
 /**
@@ -59,4 +62,5 @@ function is_hex($entry)
   return (bool) preg_match ('/[^0-9a-fA-F]/', $entry);
 }
 ?&gt;
-[/code]
+
+```

@@ -12,7 +12,8 @@ The usage is simple:
 
 [h3]Example[/h3]
 1. Set up validation:
-[code]
+```php
+
     function _setup_validation()
     {
         $this->load->library('validation');
@@ -42,11 +43,13 @@ The usage is simple:
         $this->validation->set_fields($fields);
         $this->validation->set_rules($rules);
     }
-[/code]
+
+```
 
 2. When rendering the form, define your validation rules and then call special function from our Validation (sub)class to generate a corresponding js script:
 
-[code]
+```php
+
     function index()
     {
         $this->_setup_validation();
@@ -54,23 +57,27 @@ The usage is simple:
         $data['javascript'] = $this->validation->javascript();
         $this->load->view('register', $data);
     }
-[/code]
+
+```
 
 3. In your view, use 'javascript' variable to inject the contents of our validation (js) script:
 
-[code]
+```php
+
 &lt;html&gt;
     &lt;head&gt;
         &lt;title&gt;Account Registration&lt;/title&gt;
         &lt;?= @$javascript ?&gt;
     &lt;/head&gt;
     ...
-[/code]
+
+```
 
 
 4. Once the form has been submitted, process it as usual:
 
-[code]
+```php
+
     function submit()
     {
         $this->_setup_validation();
@@ -80,12 +87,14 @@ The usage is simple:
 
         $this->load->view('sucess');
     }
-[/code]
+
+```
 
 
 Here's [b]MY_Validation.php[/b] in its entirety:
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 // ------------------------------------------------------------------------
@@ -256,4 +265,5 @@ function display_alert&#40;errors&#41; {
 }
 
 ?&gt;
-[/code]
+
+```

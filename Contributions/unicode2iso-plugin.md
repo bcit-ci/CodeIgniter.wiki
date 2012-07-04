@@ -9,7 +9,8 @@ You have to set manually in $retrieve all HTML elements wich you allow to be ret
 
 [b]How to use :[/b]
 
-[code]
+```php
+
 &lt;?php
  
 $this->load->plugin('unicode2iso');
@@ -17,12 +18,14 @@ $this->load->plugin('unicode2iso');
 echo unicode2iso($yourString);
  
 ?&gt;
-[/code]
+
+```
 
 
 [b]Plugin's code :[/b]
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -59,4 +62,5 @@ echo unicode2iso($yourString);
     }
 
 ?&gt;
-[/code]
+
+```

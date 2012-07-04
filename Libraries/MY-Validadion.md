@@ -4,7 +4,8 @@ Instead of using callbacks to add rules you can add rules by extending the valid
 
 All additions are welcome
 
-[code]
+```php
+
 &lt;?php
 class MY_Validation extends CI_Validation
 {
@@ -82,4 +83,5 @@ class MY_Validation extends CI_Validation
     }
     
 }
-[/code]
+
+```

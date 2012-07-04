@@ -33,12 +33,15 @@ Supports automatic scaling of plot area by axis labels size
 
 [h3]Basic usage[/h3]
 From your controller
-[code] $params = array('width' => 450, 'height' => 250, 'margin' => 15, 'backgroundColor' => '#eeeeee');
-$this->load->library('chart', $params);[/code]
+```php
+ $params = array('width' => 450, 'height' => 250, 'margin' => 15, 'backgroundColor' => '#eeeeee');
+$this->load->library('chart', $params);
+```
 
 From your Controller function
 
-[code]function graph()
+```php
+function graph()
 {
   $data_2001 = array(43,163,56,21,0,22,0,5,73,152,123,294);
   $data_2002 = array(134,101,26,46,22,64,0,28,8,0,50,50);
@@ -59,7 +62,8 @@ From your Controller function
   $this->chart->plot('./images/file.png');
 
   $this->load->view('graph');
-}[/code]
+}
+```
 
 [h3]Demo and Documentation[/h3]
 There is an online demo available at [url=http://bleakview.orgfree.com/]Panaci[/url]

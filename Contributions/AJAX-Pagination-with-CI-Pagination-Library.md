@@ -1,5 +1,6 @@
 Ajax_pagination.php : put in system/libraries/
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -273,10 +274,12 @@ class Ajax_pagination {
 }
 // END Pagination Class
 ?&gt;
-[/code]
+
+```
 
 //CONTROLLER: my_data_page.php
-[code]
+```php
+
 &lt;? class My_data_page extends Controller{
     function My_data_page(){
        parent::Controller();
@@ -324,9 +327,11 @@ class Ajax_pagination {
     }
 } 
 ?&gt;
-[/code]
+
+```
 VIEW: my_data_page.php
-[code]
+```php
+
 <s\cript type="text/javascript" src="path/to/prototype.js"></s\cript>
 <div id="content">
 &lt;?
@@ -343,6 +348,7 @@ print $this->ajax_pagination->create_links();
 print $this->table->generate($makeColumns);
 ?&gt;
 </div> 
-[/code]
+
+```
 
 [[Category:Contributions::Libraries::Pagination]]

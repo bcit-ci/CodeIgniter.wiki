@@ -5,7 +5,8 @@ Download with example from [url]http://mrak7.com/download/CI/share-helper.zip[/u
 p.s. sorry for wiki parser, [removed] some code ;-)
 
 [h3]Source[/h3]
-[code]
+```php
+
 &lt;?php
 
 /**
@@ -154,10 +155,12 @@ DOT;
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [h3]Example[/h3]
-[code]
+```php
+
 &lt;?
 // in Controller
 $url    = 'http://rockufa.ru';
@@ -178,4 +181,5 @@ $image    = 'http://rockufa.ru/forum/Smileys/rockufa/qut.gif';
     &lt;?=share_button('buzz',        array('url'=>$url, 'image'=>$image, 'text'=>$text))?&gt;
     &lt;?=share_button('vkontakte',array('url'=>$url))?&gt;
 </p>
-[/code]
+
+```

@@ -17,41 +17,51 @@ Below is an overview of different usages:
 
 [b]Minify JS file[/b]
 
-[code]
+```php
+
 $this->load->driver('minify');
 $file = 'test/js/colorbox.js';
 echo $this->minify->js->min($file);
-[/code]
+
+```
 
 [b]Minify CSS file[/b]
 
-[code]
+```php
+
 $this->load->driver('minify');
 $file = 'test/css/colorbox.css';
 echo $this->minify->css->min($file);
-[/code]
+
+```
 
 [b]Minify and combine an array of files.[/b] Useful if you need files to be in a certain order.
 
-[code]
+```php
+
 $this->load->driver('minify');
 $this->minify->combine_files(array('test/css/calendar.css', 'test/css/colorbox.css');
-[/code]
+
+```
 
 [b]Minify and save a physical file[/b]
 
-[code]
+```php
+
 $this->load->driver('minify');
 $file = 'test/css/colorbox.css';
 $contents = $this->minify->js->min($file);
 $this->minify->save_file&#40;$contents, 'test/css/all.css'&#41;;
-[/code]
+
+```
 
 [b]Minify an entire directory.[/b] The second param is an array of ignored files.
 
-[code]
+```php
+
 $this->load->driver('minify');
 $this->minify->combine_directory('test/css/, array('all.css'));
-[/code]
+
+```
 
 [[Category:Contributions]] | [[Category:Contributions::Libraries]] |

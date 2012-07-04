@@ -11,29 +11,35 @@ This function will return a valid doctype statement based on the language and DT
 This helper defaults to XHTML1 STRICT if no parameters are passed to it.
 
 [h4]Example[/h4]
-[code]// Output XHTML1 STRICT doctype
+```php
+// Output XHTML1 STRICT doctype
 xhtml_doctype();
 
 // Output HTML4 FRAMESET doctype
 xhtml_doctype('html4', 'frameset');
 
 // Error - there is no XHTML 1.1 STRICT doctype, output comment and XHTML 1.1 DTD
-xhtml_doctype('xhtml11', 'strict');[/code]
+xhtml_doctype('xhtml11', 'strict');
+```
 
 [h4]xhtml_html($xmlns)[/h4]
 This function will return an xHTML1 STRICT HTML tag with the namespace parameter. This helper defaults to http://www.w3.org/1999/xhtml if no parameters are passed to it.
 [h4]Example[/h4]
-[code]// Use http://www.w3.org/1999/xhtml Namespace
+```php
+// Use http://www.w3.org/1999/xhtml Namespace
 xhtml_html();
 
 // Use http://xmlns.com/wot/0.1/ Namespace
-xhtml_html('http://xmlns.com/wot/0.1/');[/code]
+xhtml_html('http://xmlns.com/wot/0.1/');
+```
 
 [h4]xhtml_contentType($charset)[/h4]
 This function will return an XHTML1 STRICT META tag for the Content-Type charset encoding. This helper defaults to utf-8 if no parameters are passed to it.
 [h4]Example[/h4]
-[code]// Use utf-8
+```php
+// Use utf-8
 xhtml_contentType();
 
 // Use ISO-8859-1
-xhtml_contentType('ISO-8859-1');[/code]
+xhtml_contentType('ISO-8859-1');
+```

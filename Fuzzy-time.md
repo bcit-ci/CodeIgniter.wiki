@@ -10,7 +10,8 @@ This page should consolidate the various ways, often hidden deep in the forums, 
 
 [b]ebot[/b] posted a [url="http://codeigniter.com/forums/viewthread/131830/#650456"]relative timeline[/url] function you can drop straight into your helper.
 
-[code]
+```php
+
 if ( ! function_exists('when'))
 {
     function when($dt,$precision=2)
@@ -60,4 +61,5 @@ if ( ! function_exists('when'))
 
     return $output;
 }
-[/code]
+
+```

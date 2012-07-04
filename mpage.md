@@ -2,7 +2,8 @@ You know, django is a good python framework.And in django, you can master page.
 For example:
 
 base.html (Our layout page)
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;head&gt;&lt;title>{% block title %}{%endblock%}&lt;/title&gt;&lt;/head&gt;
 &lt;body&gt;
 text text text
@@ -10,21 +11,25 @@ lorem ipsom dolar is amet bla bla bla
 {% block content  %}{% endblock%}
 
 Footer code bla bla
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 a page simple.html
 We can include layout page like this
-[code]{% extends 'base.html'%}
+```php
+{% extends 'base.html'%}
 # after
 {%block title%}Page Title{%endblock%}
-{%block content%}This is the content{%endblock%}[/code]
+{%block content%}This is the content{%endblock%}
+```
 
 
 OK.We use that in page with mPage library:
 
 You can add this to your construct function or a function :D
 of course into your controller
-[code]
+```php
+
 $this->load->library("mpage");
 // Defining base page
 $this->mpage->base("base"); # Will be: views/base.php
@@ -36,11 +41,13 @@ $data['second'] = "php is the best";
 // not $this->load->view("simple", $data);
 $this->mpage->render("simple", $data);
 }
-[/code]
+
+```
 
 And last base.php and simple.php in views directory
 base.php:
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;
 <block=title></block>
@@ -51,20 +58,24 @@ text text text
 lorem ipsom dolar is amet bla bla bla
 <block=content></block>
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 simple.php
-[code]
+```php
+
 <block=title>Page Title</block>
 <block=content>This is the content</block>
-[/code]
+
+```
 
 If you don't know master page you can look at to google :P
 Finally sorry for my bad english
 Alpcan AYDIN - alpcanaydin1992@gmail.com
 
 And mPage.php:
-[code]
+```php
+
 &lt;?php
 /**
  * @author: Alpcan AYDIN <alpcanaydin1992@gmail.com>
@@ -174,7 +185,8 @@ class mPage {
 }
 
 ?&gt;
-[/code]
+
+```
 
 
 [b]IMPORTANT:[/b] If you take a session error, change text encoding(UTF-8 to ANSI) mpage.php

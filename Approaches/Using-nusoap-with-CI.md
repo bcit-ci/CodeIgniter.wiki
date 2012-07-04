@@ -12,7 +12,8 @@ I renamed the lib folder: [quote]application/libraries/[strong]lib[/strong][/quo
 Now I have a function in my controller called [color=green]soap_test[/color].
 
 Code:
-[code]
+```php
+
 class MyController extends Controller {
      function test_soap(){
          require_once(APPPATH.'libraries/nusoap/nusoap'.EXT); //includes nusoap
@@ -23,4 +24,5 @@ class MyController extends Controller {
          echo $result;
      }
 }
-[/code]
+
+```

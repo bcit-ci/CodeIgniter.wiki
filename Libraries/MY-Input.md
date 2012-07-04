@@ -3,7 +3,8 @@
 Additional/overwritten methods for the Input library.
 
 Add the methods you find useful
-[code]
+```php
+
 class MY_Input extends CI_Input
 {
 
@@ -144,4 +145,5 @@ class MY_Input extends CI_Input
     }
 
 }       
-[/code]
+
+```

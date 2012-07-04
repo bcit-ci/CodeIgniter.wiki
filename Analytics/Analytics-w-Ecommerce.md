@@ -6,7 +6,8 @@ I have created a library based on the Analytics helper posted by manilodisan. I 
 
 Usage:
 In your controller.php
-[code]
+```php
+
 
     $this->load->library('Analytics_Lib');
     
@@ -25,10 +26,12 @@ In your controller.php
     $data['analytics'] = $this->analytics_lib->generate();
 
     $this->load->view('page',$data);
-[/code]
+
+```
 
 In your view ie page.php
-[code]
+```php
+
     &lt;html&gt;
         &lt;head&gt;
         &lt;title&gt;Site Name&lt;/title&gt;
@@ -38,12 +41,14 @@ In your view ie page.php
         Body Goes Here
         &lt;/body&gt;
     &lt;html&gt;
-[/code]
+
+```
 
 If you already copied and pasted the Analytics code from your Dashboard, you can add just the ecommerce snippets by the method show below:
 
 In your controller.php
-[code]
+```php
+
     $this->load->library('Analytics_Lib');
     
     //Add transaction detail to code
@@ -59,10 +64,12 @@ In your controller.php
     $data['addItem'] = $this->analytics_lib->getItem();
 
     $this->load->view('page',$data);
-[/code]
+
+```
 
 In your view page.php
-[code]
+```php
+
     &lt;html&gt;
         &lt;head&gt;
         &lt;title&gt;Site Name&lt;/title&gt;
@@ -82,4 +89,5 @@ pageTracker._trackPageview();
         Body Goes Here
         &lt;/body&gt;
     &lt;html&gt;
-[/code]
+
+```

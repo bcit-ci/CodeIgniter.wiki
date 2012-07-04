@@ -6,7 +6,8 @@ I got tired of writing multiple lines of code each time I used the URI library f
 I usually set this helper to autoload in the config so that it's always available. I often pass & retrieve success messages & similar simple messages with this. It only cuts down on a few lines of code, but makes me a lot more excited about using URIs to pass name/variable pairs rather than using segments. . Save this to your helper folder with whatever name you'd like to use. I personally use 'uri_helper'  Like any helper, when you call it to load use something like the following: $this->load->helper('uri_message'); 
 
 
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 // this helper simply gets & sets associative URI name/variable pairs
 
 /* returns the content of $var from the URI. 
@@ -73,11 +74,13 @@ function set_uri_array($user_array){
 }
 }
 ?&gt;
-[/code]
+
+```
 
 Xwero in the forums suggested that I combine the set_uri_array & the set_uri into one function. Personally, I like keeping them separate just because at a glance It's easier for me to identify what I'm trying to do when they're kept separate. That being said, if you'd prefer one function for both you could use this (untested) code that's based on his comments; 
 
-[code]
+```php
+
 if ( ! function_exists('set_uri'))
 {
 function set_uri($data,$value=null)
@@ -102,4 +105,5 @@ function set_uri($data,$value=null)
   return $CI->uri->assoc_to_uri($array);
 }
 }
-[/code]
+
+```

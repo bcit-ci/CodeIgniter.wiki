@@ -2,7 +2,8 @@
 
 This is a modified version of Table libray based CI 1.7.1. The main purpose is to support tfoot tag. The usage is same as set_heading() method in this class.
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -483,4 +484,5 @@ class CI_Table {
 
 /* End of file Table.php */
 /* Location: ./system/libraries/Table.php */
-[/code]
+
+```

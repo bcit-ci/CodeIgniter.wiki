@@ -59,10 +59,14 @@ total 92
 [h3]Usage[/h3]
 
 Default gregorian calendar ( The calendar that is common in most countries)
-[code]$this->load->library('Calendar');
-echo $this->calendar->generate();[/code]
+```php
+$this->load->library('Calendar');
+echo $this->calendar->generate();
+```
 
 Persian calendar
-[code]$config=array("base_calendar"=>"persian");
+```php
+$config=array("base_calendar"=>"persian");
 $this->load->library('Calendar',$config);
-echo $this->calendar->generate();[/code]
+echo $this->calendar->generate();
+```

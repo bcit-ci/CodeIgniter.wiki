@@ -10,7 +10,8 @@ Functions:
 
 Hope this is useful to others.
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -129,6 +130,7 @@ function card_number_valid ($card_number) {
     return ($sum % 10 == 0);
 }
 ?&gt;
-[/code]
+
+```
 
 Note: If the BSD license isn't appropriate for your project send the author an email at jim@tuxit.com.au.  I'm happy to discuss alternative licensing.

@@ -7,7 +7,8 @@ Extends the functionality of the CI_Log class by allowing users to choose which 
 Create a file named Log.php in application/libraries/ and paste the script below into it:
 
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -142,24 +143,29 @@ class CI_Log {
 
 /* End of file Log.php */
 /* Location: ./system/libraries/Log.php */
-[/code]
+
+```
 
 
 Next, open config.php and edit the value of the $config['log_threshold'] variable:
 
 
-[code]
+```php
+
 // pass an array containing the threshold values you want to log
 $config['log_threshold'] = array(1, 3);
 
 // this will log only informational messages
 $config['log_threshold'] = array(3);
-[/code]
+
+```
 
 
 [b]Note:[/b] If you wish to retain the original functionality of the $config['log_threshold'] variable, simply pass an integer as the value:
 
 
-[code]
+```php
+
 $config['log_threshold'] = 3;
-[/code]
+
+```

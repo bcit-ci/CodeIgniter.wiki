@@ -1,22 +1,27 @@
 [h3]1. Download Doctrine into the application/libraries folder.[/h3]
 
-[code]
+```php
+
 cd /path/to/ci/install/
 svn co http://svn.doctrine-project.org/tags/1.1.0-RC1 system/application/libraries/doctrine
-[/code]
+
+```
 
 This should download the entire doctrine project with tools, vendor and docs directories. This will allow you to run the command line out of the `sandbox` directory. If you're running off a different release or have a different directory structure at the very least you need the following Doctrine files:
 
-[code]
+```php
+
 system/application/libraries/doctrine/lib/Doctrine.php
 system/application/libraries/doctrine/lib/Doctrine/
-[/code]
+
+```
 
 [h3]2. Add the config file[/h3]
 
 Create a new file in `system/application/config/` named `doctrine.php`. This file should contain the following:
 
-[code]
+```php
+
 &lt;?php
 
 define('DOCTRINE_PATH', APPPATH . 'libraries' . DIRECTORY_SEPARATOR . 'doctrine' . DIRECTORY_SEPARATOR . 'lib');
@@ -33,7 +38,8 @@ spl_autoload_register(array('Doctrine', 'autoload'));
 Doctrine_Manager::connection('mysql://root:root@127.0.0.1/test');
 Doctrine_Manager::getInstance()->setAttribute('model_loading', 'conservative');
 Doctrine_Manager::getInstance()->setAttribute(Doctrine::ATTR_VALIDATE, Doctrine::VALIDATE_ALL);
-[/code]
+
+```
 
 This is pieced together from the sandbox example and uses the default MAMP database settings. You'll probably need to change at least the MySQL settings but possibly the paths as well. Additionally if you plan on using the CLI then you'll want to replace out all instances of `APPPATH` with the full path.
 
@@ -41,14 +47,17 @@ This is pieced together from the sandbox example and uses the default MAMP datab
 
 In `system/application/libraries/` you'll need to edit `MY_Loader.php`. If the file doesn't exist create it with the following shell:
 
-[code]
+```php
+
 class MY_Loader extends CI_Loader {
 }
-[/code]
+
+```
 
 Then, once you have a `MY_Loader.php` add the `doctrine()` method to the `MY_Loader` class. After you're done it should resemble the following:
 
-[code]
+```php
+
 &lt;?php
 
 class MY_Loader extends CI_Loader {
@@ -77,13 +86,15 @@ class MY_Loader extends CI_Loader {
         return $this->doctrine_manager;
     }
 }
-[/code]
+
+```
 
 [h3]4. Using Doctrine[/h3]
 
 Now that Doctrine is installed you'll have to set up your database tables and models manually. You can read the documentation and use the command line to automatically create things via YML. In effect you'll need something like the following in your models (you should be able to guess the MySQL table based on the hasColumn calls):
 
-[code]
+```php
+
 &lt;?php
 
 class Song extends Doctrine_Record {
@@ -98,11 +109,13 @@ class Song extends Doctrine_Record {
         
     }
 }
-[/code]
+
+```
 
 With that set up you can use Song in your controller something like this:
 
-[code]
+```php
+
 &lt;?php
 
 class Welcome extends Controller {
@@ -115,13 +128,15 @@ class Welcome extends Controller {
     }
     
 }
-[/code]
+
+```
 
 [h3]5. Using Migrations[/h3]
 
 First you'll need to set up the command line interface of Doctrine by creating a file named `doctrine` in your `system/application/` directory. In it place the following code. ALSO, make sure you replaced out all instances of APPPATH in your `config/doctrine.php` with the full application path as noted above.
 
-[code]
+```php
+
 #!/usr/bin/env php
 &lt;?php
 chdir(dirname(__FILE__));
@@ -138,19 +153,23 @@ $config = array('data_fixtures_path'  =>  DATA_FIXTURES_PATH,
 
 $cli = new Doctrine_Cli($config);
 $cli->run($_SERVER['argv']);
-[/code]
+
+```
 
 Then you'll need to create a database table to store the current migrated version, so run this query on your CI database:
 
-[code]
+```php
+
 CREATE TABLE `migration_version` (
   `version` int(11) default NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
-[/code]
+
+```
 
 Finally, create the actual migration in a file named `001_create_songs.class.php` inside `system/application/migrations/` and add the following:
 
-[code]
+```php
+
 &lt;?php
 
 class CreateSongs extends Doctrine_Migration_Base {
@@ -181,6 +200,7 @@ class CreateSongs extends Doctrine_Migration_Base {
         $this->dropTable('songs');
     }
 }
-[/code]
+
+```
 
 Note that the documentation incorrectly specifies which class to extend, the above is correct do not follow the documentation as of 16 Jan 2009 ([url]http://trac.phpdoctrine.org/ticket/1805#comment:3[/url])

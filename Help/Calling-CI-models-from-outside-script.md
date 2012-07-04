@@ -18,7 +18,8 @@ Also, there's a good example of how to integrate CI and AMFPHP in the previously
 The system consists of 3 files.
 
 [b]config_constants.php:[/b]
-[code]
+```php
+
 &lt;?php
 /**
  * This file is pretty much index.php with a few modifications
@@ -136,10 +137,12 @@ if ( ! defined('E_STRICT'))
 
 ?&gt;
 
-[/code]
+
+```
 
 [b]ci_model_remote_open.php:[/b]
-[code]
+```php
+
 &lt;?php
 /**
  * This file is just a cannibalization of "system/codeigniter/CodeIgniter.php"
@@ -218,10 +221,12 @@ $CI = load_class('Controller');
 require_once(BASEPATH.'libraries/Model'.EXT);
 
 ?&gt;
-[/code]
+
+```
 
 [b]ci_model_remote_close.php[/b]
-[code]
+```php
+
 &lt;?php
 /**
  * Again, cannibalized from the end of "system/codeigniter/CodeIgniter.php",
@@ -242,10 +247,12 @@ if (class_exists('CI_DB') AND isset($CI->db))
 }
 
 ?&gt;
-[/code]
+
+```
 
 And the following is a sample usage inside a script (although it's kind of raw):
-[code]
+```php
+
 &lt;?php
 
 // open the model remote
@@ -269,7 +276,8 @@ print "</pre>";
 require_once('ci_model_remote_close.php');
 
 ?&gt;
-[/code]
+
+```
 
 Notice that you are not restricted even in loading a model from the application/models folder. You can even create models somewhere outside that inherit from Model in the standard CI way and they will know how to use the database defined in CI and do the usual stuff.
 

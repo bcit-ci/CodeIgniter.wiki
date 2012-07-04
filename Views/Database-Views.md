@@ -5,7 +5,8 @@ http://code.google.com/p/tamer/
 
 How would you like it if you could save your views in the database?
 You could save all your views in the db or just views you would like to give users access to change. I also save my flat files like Privacy Policy, ToS, About Us and success page etc in the db.
-[code]
+```php
+
 CREATE TABLE `view` (
   `id` int(11) NOT NULL auto_increment,
   `slug` varchar(20) NOT NULL,
@@ -23,10 +24,12 @@ CREATE TABLE `view` (
 INSERT INTO `view` (`id`, `slug`, `Title`, `Body`, `Groups`) VALUES (1, 'privacy_policy', 'Privacy Policy', '<h1>&lt;?=$this->title?&gt;</h1>\r\n', 1),
 (2, 'about', 'About Us', '<h1>&lt;?=$this->title?&gt;</h1>', 1),
 (3, 'terms_of_service', 'Terms of Service', '<h1>&lt;?=$this->title?&gt;</h1>', 1);
-[/code]
+
+```
 
 Controller file called pages.php: 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Pages extends Controller {
@@ -176,10 +179,12 @@ class Pages extends Controller {
     }
 }
 ?&gt;
-[/code]
+
+```
 I saved this in a helper file and do autoload
 arrays_helper.php
-[code]
+```php
+
 /************************** START UNSET/DEL IDS ****************************
 *  Removes id, *_id and also first and last date fields from database array
 ****************************************************************************/
@@ -207,7 +212,8 @@ function unsetids($array)
     }
     return $array;
 }
-[/code]
+
+```
 
 
 [[Category:Help::TipsAndTricks]]

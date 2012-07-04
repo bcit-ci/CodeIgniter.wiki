@@ -5,7 +5,8 @@ The discount works by both quantity and total items. You could even add another 
 First create a configuration file with the following contents.
 
 You can call this whatever you like, but I called it payment_config.php
-[code]
+```php
+
 &lt;?php
 if (!defined("BASEPATH")) exit("No direct script access allowed");
 $config['discount_multiple_items'] = '2';
@@ -14,13 +15,15 @@ $config['hst_tax'] = '7';
 $config['flat_shipping'] = true;
 $config['flat_shipping_price'] = '15.00';
 ?&gt;
-[/code]
+
+```
 
 The MY_Cart extension below uses a product database to extract the actual coded pricing. So you will want to update those lines to link your products to your database. The query used in the example below is a very dirty query I suggest only extracting the information you need rather than the entire products table.
 
 Now Create another new file called MY_Cart.php and paste the following in this file. Most of the updates take place in the _save_cart() function.
 
-[code]
+```php
+
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 /* The MX_Controller class is autoloaded as required */
 class MY_Cart extends CI_Cart
@@ -293,10 +296,12 @@ class MY_Cart extends CI_Cart
  }
     
 }
-[/code]
+
+```
 
 For a view file you can use this as a starting point show_cart.php
-[code]
+```php
+
 &lt;?
 $hst_tax = $this->config->item('hst_tax');
 $hst_calc = 100 - $hst_tax;
@@ -389,6 +394,7 @@ $hst_dec = '0.'.$hst_calc;
 &lt;?php echo $this->cart->total_items();?&gt;
 </table>
 </div>
-[/code]
+
+```
 
 Well that's it hope you find it helpful. :)

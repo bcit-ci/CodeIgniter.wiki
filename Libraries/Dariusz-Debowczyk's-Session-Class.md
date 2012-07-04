@@ -13,7 +13,8 @@ Name it Session.php
 
 Either autoload "session" in config/autoload.php or load session in your controller via $this->load->library("session");
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 //>  makes dw cs4 happy
 
@@ -277,4 +278,5 @@ class CI_Session {
     }
 }
 
-[/code]
+
+```

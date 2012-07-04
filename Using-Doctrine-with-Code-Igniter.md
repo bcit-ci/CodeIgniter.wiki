@@ -9,7 +9,8 @@ The best way to learn about Doctrine is to read about it in the manual. Here are
 
 First we must get the source of Doctrine from svn and place it in the system/database folder.
 
-[code]
+```php
+
 $ cd system/database
 $ svn co http://svn.phpdoctrine.org/branches/0.10/lib doctrine
 $ cd ..
@@ -20,7 +21,8 @@ $ svn propedit svn:externals database
 
 // In your favorite editor add the following line
 // doctrine http://svn.phpdoctrine.org/branches/0.10/lib
-[/code]
+
+```
 
 Check [url=http://www.doctrine-project.org/download]Doctrine download page[/url] for the latest version
 
@@ -28,18 +30,23 @@ Check [url=http://www.doctrine-project.org/download]Doctrine download page[/url]
 
 Now we must setup the configuration for Doctrine and load it in system/application/config/database.php
 
-[code]
+```php
+
 $ vi application/config/database.php
-[/code]
+
+```
 
 The code below needs to be added under this line of code
 
-[code]
+```php
+
 $db['default']['cachedir'] = "";
-[/code]
+
+```
 
 Add this code
-[code]
+```php
+
 // Create dsn from the info above
 $db['default']['dsn'] = $db['default']['dbdriver'] . 
                         '://' . $db['default']['username'] . 
@@ -58,22 +65,27 @@ Doctrine_Manager::connection($db['default']['dsn'], $db['default']['database']);
 
 // Load the models for the autoloader
 Doctrine::loadModels(realpath(dirname(__FILE__) . '/..') . DIRECTORY_SEPARATOR . 'models');
-[/code]
+
+```
 
 Now we must make sure system/application/config/database.php is included in your front controller. Open your front controller in your favorite text editor.
 
-[code]
+```php
+
 $ cd ..
 $ vi index.php
-[/code]
+
+```
 
 Change the last 2 lines of code of index.php with the following
 
-[code]
+```php
+
 require_once APPPATH.'config/database.php';
 require_once BASEPATH.'codeigniter/CodeIgniter'.EXT;
 ?&gt;
-[/code]
+
+```
 
 [h3]Another Method to Bootstrap Doctrine[/h3]
 While the above listed technique is effective, it requires editing index.php, which I would like to avoid (to be sure upgrades are seamless I like to avoid all core CI files). CI provides a "hooks" mechanism that can be used in a much cleaner and easier fashion. This technique is described [url="http://blog.medryx.org/2008/10/04/codeigniter-and-doctrine/"]here[/url]
@@ -82,22 +94,27 @@ While the above listed technique is effective, it requires editing index.php, wh
 
 Create the following file: system/application/doctrine and chmod the file so it can be executed. Place the code below in to the doctrine file.
 
-[code]
+```php
+
 $ vi system/application/doctrine
-[/code]
+
+```
 
 Place this code in system/application/doctrine
 
-[code]
+```php
+
 #!/usr/bin/env php
 &lt;?php
 chdir(dirname(__FILE__));
 include('doctrine.php');
-[/code]
+
+```
 
 Now create the following file: system/application/doctrine.php. Place the code below in to the doctrine.php file.
 
-[code]
+```php
+
 &lt;?php
 require_once('config/database.php');
 
@@ -111,11 +128,13 @@ $config = array('data_fixtures_path'  =>  dirname(__FILE__) . DIRECTORY_SEPARATO
 
 $cli = new Doctrine_Cli($config);
 $cli->run($_SERVER['argv']);
-[/code]
+
+```
 
 Now we must create all the directories for Doctrine to use
 
-[code]
+```php
+
 // Create directory for your yaml data fixtures files
 $ mkdir system/application/fixtures
 
@@ -127,11 +146,13 @@ $ mkdir system/application/schema
 
 // Create directory to generate your sql to create the database in
 $ mkdir system/application/sql
-[/code]
+
+```
 
 Now you have a command line interface ready to go. If you execute the doctrine shell script with no argument you will get a list of available commands
 
-[code]
+```php
+
 $ cd system/application
 $ ./doctrine 
 Doctrine Command Line Interface
@@ -158,16 +179,20 @@ Doctrine Command Line Interface
 ./doctrine migrate
 ./doctrine rebuild-db
 $ 
-[/code]
+
+```
 
 On Microsoft Windows, call the script via the PHP binary (because the script won't invoke it automatically:
-[code]> php.exe doctrine[/code]
+```php
+> php.exe doctrine
+```
 
 [h3]Start Using Doctrine[/h3]
 
 It is simple to start using Doctrine now. First we must create a yaml schema file.
 
-[code]
+```php
+
 ---
 User:
   columns:
@@ -175,18 +200,22 @@ User:
       type: string(255)
     password:
       type: string(255)
-[/code]
+
+```
 
 Now if you run the following command it will generate your models in system/application/models
 
-[code]
+```php
+
 $ ./doctrine generate-models-yaml
 generate-models-yaml - Generated models successfully from YAML schema
-[/code]
+
+```
 
 Now check the file system/application/models/generated/BaseUser.php
 
-[code]
+```php
+
 &lt;?php
 
 /**
@@ -233,29 +262,35 @@ class UserTable extends Doctrine_Table
     return $query->execute();
   }
 }
-[/code]
+
+```
 
 Now we can create some sample data to load in to our application(this step requires you have a valid database configured and ready to go. The build-all-reload task will drop and recreate the database, create tables, and load data fixtures
 
 Create a file in system/application/fixtures/users.yml
 
-[code]
+```php
+
 $ vi fixtures/users.yml
-[/code]
+
+```
 
 Add the following yaml to the file
 
-[code]
+```php
+
 ---
 User:
   jwage:
     username: jwage
     password: test
-[/code]
+
+```
 
 Now run the build-all-reload task to drop db, build models, recreate
 
-[code]
+```php
+
 $ ./doctrine build-all-reload
 build-all-reload - Are you sure you wish to drop your databases? (y/n)
 y
@@ -264,11 +299,13 @@ build-all-reload - Generated models successfully from YAML schema
 build-all-reload - Successfully created database named: "jwage_codeigniter"
 build-all-reload - Created tables successfully
 build-all-reload - Data was successfully loaded
-[/code]
+
+```
 
 Now we are ready to use Doctrine in our actual actions. Lets open our system/application/views/welcome_message.php and somewhere add the following code somewhere.
 
-[code]
+```php
+
 $user = new User();
 $user->username = 'zYne-';
 $user->setPassword('password');
@@ -286,4 +323,5 @@ foreach ($users as $user)
 {
   echo $user->username;
 }
-[/code]
+
+```

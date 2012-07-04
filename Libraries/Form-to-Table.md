@@ -7,19 +7,26 @@ If you need help or even better have improvements let me know, please.
 [url=http://www.codeigniter.com/forums/viewthread/50690/]I watch this forum thread[/url]
 [h3]Usage[/h3]
 This will create a row with a single item and the key will be the heading:
-[code]$form['Group'] = '&lt;input type="text" name="group" /&gt;';[/code]
+```php
+$form['Group'] = '&lt;input type="text" name="group" /&gt;';
+```
 This will create a row with two itens and the second keys will be the headings:
 Note the [1]. Numeric keys will be multi item rows. You can add as many items to a row as you need.
-[code]$form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
-$form[1]['Group'] = '&lt;input type="text" name="group" /&gt;';[/code]
+```php
+$form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
+$form[1]['Group'] = '&lt;input type="text" name="group" /&gt;';
+```
 3 items:
-[code]$form[2]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
+```php
+$form[2]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
 $form[2]['Group'] = '&lt;input type="text" name="group" /&gt;';
-$form[2]['Template'] = '&lt;input type="text" name="Template" /&gt;';[/code]
+$form[2]['Template'] = '&lt;input type="text" name="Template" /&gt;';
+```
 
 This will create the form and the table:
 [em][b]Note[/b] the two 'not intended' lines, that is all it takes to wrap the table.[/em]
-[code]function addPage()
+```php
+function addPage()
 {
         $data =  form_open('admin/addPage', $attributes);
         $form['Title'] = '&lt;input type="text" name="Title" value="" maxlength="200" size="50" /&gt;';
@@ -31,10 +38,12 @@ $this->load->library('table');
 $data .= $this->table->form_table($form);
         $data .= '&lt;/form&gt;';
         $this->load->view('layout/blank', $data);
-}[/code]
+}
+```
 [h3]Source[/h3]
 [b]/system/application/libraries/MY_Table.php[/b]
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class MY_Table extends CI_Table {
     
@@ -91,10 +100,12 @@ class MY_Table extends CI_Table {
     
 }
 
-?&gt;[/code]
+?&gt;
+```
 [h3]Example[/h3]
 Here is one more sample with hidden fields and radio buttons:
-[code]function Form()
+```php
+function Form()
 {
     $action = $this->uri->segment(3);
     $checkYes = $checkNo = FALSE;
@@ -122,4 +133,5 @@ Here is one more sample with hidden fields and radio buttons:
     $this->tpl['body'] .= '<div style="text-align: right;">&lt;input type="submit" name="submit_vehicle" value="Submit" /&gt;</div>';
     $this->tpl['body'] .= '&lt;/form&gt;';
     $this->load->view('layout/blank', $this->tpl);
-}[/code]
+}
+```

@@ -7,15 +7,18 @@ This file extends the original class and turns the original DB Pear layer into s
 Apart from the database functions I also changed the fetchURL function since it didn't work on my host (I emailed him and it's fine now but I left the function intact). Instead of file_get_contents&#40;&#41; it now uses Curl to get the data.
 
 ps database functions are not necessary for the functioning of this class, they do speed it up. You need to make this table. The name of the table might be adjusted within the class. See the original website.
-[code]        CREATE TABLE GEOCODES (
+```php
+        CREATE TABLE GEOCODES (
           address varchar(255) NOT NULL default '',
           lon float default NULL,
           lat float default NULL,
           PRIMARY KEY  (address)
-        );[/code]
+        );
+```
 
 The actual CI library
-[code]
+```php
+
 
 require('GoogleMapAPI.class.php');
 
@@ -88,12 +91,14 @@ function CiGoogleMapAPI(){
                 return true;
           }
      }
-[/code]
+
+```
 
 When that's done we can begin loading the library and the code to show something. The example is taken from the original website and adapted to CI. It should work, I haven't tested it. Hopefully it shows [url]http://www.phpinsider.com/php/code/GoogleMapAPI/demo/[/url]
 
 More functions to use in the library are available here[url]http://www.phpinsider.com/php/code/GoogleMapAPI/[/url]
-[code]
+```php
+
 &lt;?PHP
 $this->load->library('Cigooglemapapi');
 $this->cigooglemapapi->setAPIKey('yourapikey'); 
@@ -124,7 +129,8 @@ $this->cigooglemapapi->addMarkerByAddress('3457 Holdrege St Lincoln NE 68502',"V
     </table>
     &lt;/body&gt;
     &lt;/html&gt;
-[/code]
+
+```
 
 I hope it's clear. The database class could be abstracted more with ActiveRecord, feel free to do so if you can.
 

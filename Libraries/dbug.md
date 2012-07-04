@@ -8,7 +8,8 @@ Create system/application/libraries/dbug/dbug.php and copy source from above
 
 2. Create init_dbug.php in map init with this code :
 
-[code]
+```php
+
 &lt;?php
 if (!defined('BASEPATH'))
     exit ('No direct script access allowed');
@@ -22,14 +23,17 @@ $obj = & get_instance();
 $obj->dbug = new PhpDump();
 $obj->ci_is_loaded[] = 'dbug';
 ?&gt;
-[/code]
+
+```
 
 
 3. Usage :
-[code]
+```php
+
 $this->load->library('dbug');
 ...
 $this->dbug->dump("test");
-[/code]
+
+```
 
 [[Category:Contributions::Libraries::PHP]]

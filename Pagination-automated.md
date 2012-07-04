@@ -7,14 +7,17 @@ Extends CI's pagination class (http://codeigniter.com/user_guide/libraries/pagin
 This MY_Pagination class library is loaded automatically when you load CI's pagination lib. It sets some variables for configuration of the pagination class dynamically, depending on the URI. And it returns the pagination HTML without having to set a lot of data. This makes CI pagination a lot easier to use.
 
 [b]Example use (in controller):[/b]
-[code]
+```php
+
 $count = $this->db->count_all_results('my_table');
 $results_per_page = 10;
 $this->data['pagination'] = $this->pagination->get_pagination($count, $results_per_page);
-[/code]
+
+```
 
 [b]Here's the entire library[/b]
-[code]
+```php
+
 if (! defined('BASEPATH'))
     exit('No direct script access allowed');
 
@@ -180,4 +183,5 @@ class MY_Pagination extends CI_Pagination
         }
     }
 }
-[/code]
+
+```

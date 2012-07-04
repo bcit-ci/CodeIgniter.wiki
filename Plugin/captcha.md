@@ -2,7 +2,8 @@
 
 In the new Code Igniter the older plugin for generate captcha don't exist; i have simply transform this old plugin in a library:
 The code of captcha library
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
@@ -356,11 +357,13 @@ function create_captcha($data = '', $img_path = '', $img_url = '', $font_path = 
 }
 }
 ?&gt;
-[/code]
+
+```
 
 For us ethe librarie (put it in the application librarie) create a db table as this code
 
-[code]
+```php
+
     CREATE TABLE captcha (
      captcha_id bigint(13) unsigned NOT NULL auto_increment,
      captcha_time int(10) unsigned NOT NULL,
@@ -369,11 +372,13 @@ For us ethe librarie (put it in the application librarie) create a db table as t
      PRIMARY KEY (captcha_id),
      KEY (word)
     )
-[/code]
+
+```
 
 In the controller:
 
-[code]
+```php
+
 function prova(){
         $this->load->library('captcha');
         $this->load->library('validation');
@@ -435,10 +440,12 @@ function prova(){
             }
 
         }
-[/code]
+
+```
 
 and the view as
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;My Form&lt;/title&gt;
@@ -465,4 +472,5 @@ and the view as
 
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```

@@ -1,13 +1,16 @@
 [[Category:Libraries::Validation]] | [[Category:Libraries::Community]]
  
 Setting Up:
-[code]
+```php
+
         $this->form_validation->set_rules('username','User Name', 'trim|required|callback_users_model->is_unique[username]');
 
-[/code]
+
+```
 
 The callback function in users_model
-[code]
+```php
+
     /**
      * Validation callback
      **/
@@ -17,7 +20,8 @@ The callback function in users_model
         return (bool)(!$this->findBy("{$field} = '{$value}'"));
     }
 
-[/code]
+
+```
  
 This is a more advanced version of the previous callbacks into models extension. You may pass the calling object to the Validation class. ie: $this->form_validation->run($this); If not it wil use the CI super object by default.
 
@@ -26,7 +30,8 @@ Note: At line 95, a 'NULL' value is inserted as the fourth argument.  That trans
 Brad
 
 application/libraries/MY_Form_validation.php
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -386,4 +391,5 @@ class MY_Form_validation extends CI_Form_validation
 
 /* End of file MY_Form_validation.php */
 /* Location: ./system/application/libraries/MY_Form_validation.php */
-[/code]
+
+```

@@ -10,10 +10,12 @@ This library has one dependency and that is on the oauth_helper I wrote it can b
 
 
 To load this library you would make a call like this
-[code]
+```php
+
 $params = array('key'=>'CONSUMER_KEY', 'secret'=>'CONSUMER_SECRET');
 $this->load->library('twitter_oauth', $params);
-[/code] 
+
+``` 
 
 Where the consumer key and consumer secret are the values that twitter provides for you. I would keep them in a config file so that you can easily access them.
 
@@ -21,33 +23,40 @@ Where the consumer key and consumer secret are the values that twitter provides 
 After you have loaded the library there are only two methods to call and you must call then in the correct order. The first method will get a request token from twitter. The second will turn your request token into an access token.
 
 First we need to get a request token.
-[code]
+```php
+
 $response = $this->twitter_oauth->get_request_token(site_url("user/twitter_access"));
-[/code]
+
+```
 
 The parameter you pass to this method is the full path to the token access step. The response given back by this method is an array and it contains two values the first has a key of "token_secret" and is the token secret that belongs to this request token. You need to store this value in the session or somewhere that you can then retrieve it in the twitter_access method. The second has a key of "redirect" and you need to then redirect to the url it specifies. 
 
 So the next lines should look like this
-[code]
+```php
+
 $this->session->set_userdata('token_secret', $response['token_secret']);
 redirect($response['redirect']);
-[/code]
+
+```
 
 The user is now take to a page on twitter where they will be asked to allow or deny your application. If they deny it then they are saying they do not want your application to make api request on their behalf. If they allow it then the page will redirect back to your application to the page you specified in the parameter. It will also return some parameters in the URL these are the authorized request token and the token verifier. You can attempt to pull these out of the url and pass them into the get_access_token method but the library will also try to do that so you can probably just leave it be. There is however one parameter you need to supply, the token secret you had stored from the request method.
 
 NOTE: You also have to reload the library.
 
 Here is the code:
-[code]
+```php
+
 $params = array('key'=>'CONSUMER_KEY', 'secret'=>'CONSUMER_SECRET');
 $this->load->library('twitter_oauth', $params);
 $response = $this->twitter_oauth->get_access_token(false, $this->session->userdata('token_secret'));
-[/code]  
+
+```  
 
 The response array returned by this method contains all of the data you need including the access token and token secret as well as some additional data. You need to store the access token and token secret as they are what you use to make authenticated requests to twitter. 
 
 That's all here are the complete methods
-[code]
+```php
+
 function request_token()
 {
     $params = array('key'=>'CONSUMER_KEY', 'secret'=>'CONSUMER_SECRET');
@@ -64,7 +73,8 @@ function access_token()
     $response = $this->twitter_oauth->get_access_token(false, $this->session->userdata('token_secret'));
     $this->_store_in_db($response);
 }
-[/code]
+
+```
 
 
 
@@ -72,7 +82,8 @@ Here is the full library, if you would rather download a copy you can do so at m
 [url]http://jimdoescode.blogspot.com/2010/10/twitter-oauth-codeigniter-library-that.html[/url]
 
 
-[code]
+```php
+
 
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -222,6 +233,7 @@ class twitter_oauth
 // ./system/application/libraries
 ?&gt;
 
-[/code]
+
+```
 
 Have fun.

@@ -12,7 +12,8 @@ so.. go it!!
 
 <b>Controller</b>
 
-[code]
+```php
+
 function import_msn()
     {    
         $this->load->model('modemsn','import_msg');
@@ -22,13 +23,15 @@ function import_msn()
         echo $this->set_msg('failed');
         }
     }
-[/code]
+
+```
 
 Now, supose what you send in the form the parameters the account e-mail and password.. i load the model.. in the model have the code for conect to msn and extract the contacts.
 
 <b>Model</b>
 
-[code]
+```php
+
 .
 .
 .
@@ -68,7 +71,8 @@ function grabber_msn()
     
     
     }
-[/code]
+
+```
 
 <b>Explanation</b>
 So.. in the model i make a array for send the data account the user.. this array send whit parameter to the library whe its load.

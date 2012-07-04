@@ -34,7 +34,8 @@ When i develop some project, i need to have a simple way to call another control
 
 For now, enjoy!
 
-[code]
+```php
+
 // Simple way to use this library
 // In any controller, put this line...
 ...
@@ -54,7 +55,8 @@ $json_var = $this->proxy->site('http://ip2country.sourceforge.net/ip2c.php?ip='.
 $this->load->library('proxy');
 $this->proxy->controller('your_target_controller_name/target_function/some_id');
 ...
-[/code]
+
+```
 ============================================================================
 [i][from version 1.0.1][/i]
 [b]MORE FEATURES(All old feature still there):[/b]
@@ -68,7 +70,8 @@ $this->proxy->controller('your_target_controller_name/target_function/some_id');
 7. NO NEED FANCY CURL STUFF DEPEDENCIES! PURE PHP.
 8. Cookie support.
 9. Log and error flag.
-[code]
+```php
+
 $this->load->library('proxy');
 //Set proxy call
 $this->proxy->set_proxy('proxy_host',80,'username','password');
@@ -80,7 +83,8 @@ $this->proxy->head('codeigniter.com',TRUE);
 $this->proxy->set_delay(5);
 $this->proxy->set_useragent($this->session->userdata('user_agent'));
 $this->proxy->site('twitter.com',TRUE);
-[/code]
+
+```
 ============================================================================
 [i][from version 1.0.2][/i]
 cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
@@ -91,18 +95,21 @@ cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
 1. Get Crawled web content.
 2. Maintained css path, js path, image, anchor tag and form at rendered option.
 
-[code]
+```php
+
 // Get crawled page of CodeIgniter Forums...
 $this->load->library('proxy');
 $this->proxy->crawl('codeigniter.com/forums',TRUE);
-[/code]
+
+```
 ============================================================================
 [i][from version 1.0.4][/i]
 [b]MORE FEATURES(All old feature still there):[/b]
 
 1. Google Geocoding Functionality.
 
-[code]
+```php
+
 $this->load->library('proxy');
 // Generate json response by address
 $map_data = $this->proxy->geocode('1600 Amphitheatre Parkway, Mountain View, CA');
@@ -110,7 +117,8 @@ $map_data = $this->proxy->geocode('1600 Amphitheatre Parkway, Mountain View, CA'
 $map_data = $this->proxy->geocode(array('40.714224','-73.961452'));
 // Generate xml response by latlng and set sensor to TRUE
 $map_data = $this->proxy->geocode(array(40.714224,-73.961452),'XML',TRUE);
-[/code]
+
+```
 ============================================================================
 [i][from version 1.0.5][/i]
 Fixing URL Schema Builder bug for multiple call
@@ -120,7 +128,8 @@ Fixing URL Schema Builder bug for multiple call
 
 HTTP (GET, POST, PUT, DELETE), REST and HTTP Authentfication.
 
-[code]
+```php
+
 /* [USAGE] Basic http structure : */
 /* $this->proxy->http($method, $destination_url, $request_parameter, $request_header_parameter); */
 // $method is HTTP method : 'GET', 'POST', 'PUT', 'DELETE'
@@ -148,12 +157,14 @@ $new_user = array(
     'confirm_password' => 'secret',
 );
 echo $this->proxy->http('PUT','api.yourdomain.com/api/users', $new_user, array('X-API-KEY' => 'fooandbarnotencrypted'));
-[/code]
+
+```
 ============================================================================
 [i][from version 1.0.7][/i]
 [b]Set HTTP Parameter Support(All old feature still there):[/b]
 
-[code]
+```php
+
 // An example of DELETE, with custom HTTP header (like API Key, or anything else) by setting HTTP params (it should be an array!)
 $this->proxy->set_http(array(
         'head' => array('X-API-KEY' => 'fooandbarnotencrypted'),
@@ -162,7 +173,8 @@ $this->proxy->set_http(array(
 );
 // Now you have a simple and short line
 echo $this->proxy->http('DELETE','api.yourdomain.com/api/users');
-[/code]
+
+```
 ============================================================================
 [i]Hope you find this object useful, Cheers![/i]
 Taufan Aditya A.K.A [b]Toopay[/b]

@@ -3,7 +3,8 @@ Sometimes we need to create different objects but with the same behavior. For ex
 For simplification development I've created model which has basic methods for creating, deleting, moving up/down and updating.
 
 Here is example showing how we can create entity like text blocks:
-[code]
+```php
+
 &lt;?php
 include_once("SchemeModel.php");
 
@@ -55,11 +56,13 @@ class TextBlockModel extends SchemeModel {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 
 And here is more complex schema with relations:
-[code]
+```php
+
         $this->_setSchema(array(
             "club" => array(
                 "fields" => array(
@@ -132,7 +135,8 @@ And here is more complex schema with relations:
                 "position" => array("announcement_id")
             )
         ));
-[/code]
+
+```
 
 
 

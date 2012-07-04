@@ -12,12 +12,16 @@ Copy the file to application/libraries/
 
 In your config, set one of the following values for uri_protocol.
 
-[code]$config['uri_protocol']    = "AUTO"; // Works for web and command line
-$config['uri_protocol']    = "CLI"; // Command line only[/code]
+```php
+$config['uri_protocol']    = "AUTO"; // Works for web and command line
+$config['uri_protocol']    = "CLI"; // Command line only
+```
 
 Or to have it working on web with a specific uri type and command line at the same time,  change path info to any of the normal CI uri types.
 
-[code]$config['uri_protocol']    = isset($_SERVER['REQUEST_URI']) ? 'PATH_INFO' : 'CLI';[/code]
+```php
+$config['uri_protocol']    = isset($_SERVER['REQUEST_URI']) ? 'PATH_INFO' : 'CLI';
+```
 
 
 cd into your CI set-up and run index.php like below.

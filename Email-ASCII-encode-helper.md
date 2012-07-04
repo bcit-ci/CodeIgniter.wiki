@@ -1,6 +1,7 @@
 For basic spam protection I did set up a helper that
 encodes email addresses in ASCII.
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Encodes (ASCII) email addresses for basic spam protection
@@ -70,4 +71,5 @@ if ( ! function_exists('encode_email'))
 
 /* End of file email_encode_helper.php */
 /* Location: ./system/application/helpers/email_encode_helper.php */
-[/code]
+
+```

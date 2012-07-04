@@ -3,12 +3,14 @@ Feel free to improve it here, but PLEASE fill the 'notes' field below to explain
 
 [h3]documentation[/h3]
 An url like http://www.your-site.com/index.php/browser/[b]virtual_root[/b]/[b]path[/b] will allow people to browse directories and files that are under [b]path[/b] from [b]absolute_path[/b]. You define an [b]absolute_path[/b] (in the file system of the server) for a [b]virtual_root[/b] with this array 
-[code]
+```php
+
 var $roots = array(
     'virtual_root' => 'absolute_path',
     //...
     );
-   [/code]
+   
+```
 This may allow us to browse files that are outside your web root, forcing the browsing via CI, and allowing us full control on accesses (not provided for the moment).
 
 
@@ -27,7 +29,8 @@ This may allow us to browse files that are outside your web root, forcing the br
 
 
 [h3]the controller[/h3]
-[code]
+```php
+
 &lt;?php
 
 // may only work if this controller is not in a subfolder
@@ -138,10 +141,12 @@ class Browser extends Controller {
         }
     }
 }
-[/code]
+
+```
 
 [h3]the view[/h3]
-[code]
+```php
+
 <h1>&lt;?=$virtual_root?&gt;</h1>
 <h2>&lt;?='/'.$path_in_url?&gt;</h2>
 &lt;?php
@@ -152,4 +157,5 @@ class Browser extends Controller {
     if (!empty($files)) foreach( $files as $file )
         echo anchor($prefix.$file['name'], $file['name']).'<br>';
 ?&gt;
-[/code]
+
+```

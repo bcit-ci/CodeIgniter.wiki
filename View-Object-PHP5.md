@@ -2,7 +2,8 @@ This is a PHP5 object oriented View library.
 
 You can add a master template from which you can load View Objects as partials or you can use the View Object to render partials only. (ie: header, menu, content, sidebar, footer)
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * View Object
@@ -91,58 +92,72 @@ class View
         }
     }
 } 
-[/code]
+
+```
 
 [size=5]Usage:[/size]
  
 Load the View library from application/libraries.
-[code]
+```php
+
 
 $this->load->library('view');
 
-[/code]
+
+```
 
 Add a master layout (template) file
-[code]
+```php
+
 
 $this->view->layout = 'master_layout_file';    // or leave this empty to render partials only
 
-[/code]
+
+```
 
 Add data to the master template view
-[code]
+```php
+
 
 $this->view->set($data);
 
-[/code]
+
+```
 
 [size=5]Regions:[/size]
 
 Add a partial file and (optional) $data 
-[code]
+```php
+
 
 $header = $this->view->load('header', 'header_file', $data);
 
-[/code]
+
+```
 
 Partials are View objects too, so you can add partials to partials
-[code]
+```php
+
 
 $header->load('sub_header', 'sub_header_file', $data);
 
-[/code]
+
+```
 
 Add data to any partial
-[code]
+```php
+
 
 $header->set($data);
 
-[/code]
+
+```
 
 [size=5]Rendering:[/size]
 
 Render your View
-[code]
+```php
+
 
 $this->view->render();
 
@@ -150,10 +165,12 @@ $this->view->render();
 
 echo $this->view
 
-[/code]
+
+```
 
 Rendering your partials inside your master template 
-[code]
+```php
+
 
 &lt;?php $header->render(); ?&gt;
 
@@ -161,19 +178,23 @@ Rendering your partials inside your master template
 
 &lt;?php echo $header; ?&gt;
 
-[/code]
+
+```
 
 [size=5]Objects:[/size]
  
 The View Object can use other objects (including modules) to render a partial. Simply add a render() method to your object and load it like any partial.
-[code]
+```php
+
 
 $this->view->load('login', $this->object);
 
-[/code]
+
+```
 
 When the View Object is called to render it will in turn call your Object->render() method.
-[code]
+```php
+
 
 $login->render(); // = $this->object->render();
 
@@ -181,12 +202,14 @@ $login->render(); // = $this->object->render();
 
 &lt;?php echo $login; ?&gt;
 
-[/code]
+
+```
 
 [size=5]Add Regions to Regions:[/size]
  
 Content parts can be added to as you go, simply create a partial, and use the returned object to add as many sub-partials as are needed.
-[code]
+```php
+
 
 $content = $this->view->load('content');
 
@@ -195,12 +218,14 @@ foreach ($sub_contents as $part)
     $content->load($part->id, $part->partial, $part->data);
 }
 
-[/code]
+
+```
 
 [size=5]Create Independent Regions:[/size]
  
 View Objects can also be created independently, they can have their own partials and then they can be added to the master view.
-[code]
+```php
+
 
 $content = new View();
 
@@ -210,4 +235,5 @@ $content->load('part3','partial_file',$article_3);
 
 $this->view->load('content', $content);
 
-[/code]
+
+```

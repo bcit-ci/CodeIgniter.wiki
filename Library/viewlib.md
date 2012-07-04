@@ -15,7 +15,8 @@ It is not very difficult what this class will do for you but it saves some time 
 It will be very easy to use this class. I will give you some examples to explain it.
 
 first we have to set some defaults in the config file. 
-[code]//template config
+```php
+//template config
 $config['theme'] = "Default/";
 $config['masterTemplate'] = 'template/master.php';
 $config['pageHeader'] = 'template/header.php';
@@ -28,7 +29,8 @@ $config['adminPageHeader'] = 'header.php';
 $config['adminPageFooter'] = 'footer.php';
 $config['adminLeftCol'] = 'left_col.php';
 $config['adminRightCol'] = 'right_col.php';
-[/code]
+
+```
 
 the admin templates are placed in the folder:
  
@@ -37,7 +39,8 @@ application_path/views/$config['theme']/template_admin
 All other templates need to be placed in the $config['theme']  folder in the views folder. 
 now we have done this we can create or first controller:
 
-[code]class About extends Controller {
+```php
+class About extends Controller {
 
  function About()
  {
@@ -49,10 +52,12 @@ now we have done this we can create or first controller:
   $data['title'] = "About the Code Igniter Sample Application";
   $this->load->view('content/index', $data);
  }
-}[/code]
+}
+```
 this like you should do it the normal way. using Viewlib will be like this
 
-[code]class About extends Controller {
+```php
+class About extends Controller {
 
  function About()
  {
@@ -66,7 +71,8 @@ this like you should do it the normal way. using Viewlib will be like this
   $this->viewlib->setdata($data);   
     $this->viewlib->view('content/forum/reply');
  }
-}[/code]
+}
+```
  
 Notice we have replaced the load->view for ViewLib. From now our content place in the folder  
 application_path/views/$config['theme']/content will be shown in our theme.
@@ -75,7 +81,8 @@ That's all fox.
 Ooh! I have forgotten something important. THE CODE of the LIB.
 
 [h3]Source[/h3]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 class Viewlib{
  var $right_data;
  var $footer_data;
@@ -178,4 +185,5 @@ class Viewlib{
   echo '&lt;meta http-equiv="refresh" content="0;url='.site_url($refresh).'" /&gt;';
  }
 }
-?&gt;[/code]
+?&gt;
+```

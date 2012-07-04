@@ -9,7 +9,8 @@ This library also supports 'flash' variables, as described in [url=http://codeig
 [h3]FILES[/h3]
 
 [b]application/init/init_phpsession.php[/b]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if ( ! class_exists('PhpSession'))
 {
@@ -20,10 +21,12 @@ $obj =& get_instance();
 $obj->phpsession = new PhpSession();
 $obj->ci_is_loaded[] = 'phpsession';
 
-?&gt; [/code]
+?&gt; 
+```
 
 [b]application/libraries/phpsession.php[/b]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Phpsession {
 var $_flash = array();
@@ -106,7 +109,8 @@ var $_flash = array();
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [h3]EXAMPLES[/h3]
 
@@ -115,20 +119,27 @@ Like any CI library, you can either autoload it:
 [b]configs/autoload.php[/b]
 
 For CI 1.4.x
-[code]
+```php
+
 $autoload['core'] = array('phpsession');
-[/code]
+
+```
 For CI 1.5.x because $autoload['core'] is deprecated in this version
-[code]$autoload['libraries'] = array('phpsession');[/code]
+```php
+$autoload['libraries'] = array('phpsession');
+```
 
 Or, load it manually inside any controller method:
 
-[code]$this->load->library('phpsession');[/code]
+```php
+$this->load->library('phpsession');
+```
 
 
 [h4]Example of usage from controller method:[/h4]
 
-[code]
+```php
+
 function mymethod() {
    $this->load->library('phpsession');
    // save a variable to the session
@@ -152,7 +163,8 @@ function mymethod() {
 
    // rest of your method
    $this->load->view('myview');
-}[/code]
+}
+```
 
 
 [h4]Example use of flash variables:[/h4]
@@ -160,13 +172,16 @@ function mymethod() {
 When accessing a page that requires a login, redirect to a login page, and then upon successful login, return to the original page.
 
 At the top of any page that requires a login (or in the constructor of the controller, if the whole thing requires login), I have:
-[code]
+```php
+
 $this->phpsession->flashsave('returnurl', $this->uri->uri_string() );
 redirect('user/login');
-[/code]
+
+```
 
 User::login() is my login controller, and the relevant part of the code to make use of the flash variables is:
-[code]
+```php
+
 if ($login_successful) {
    if ($url = $this->phpsession->flashget('returnurl') ) {
       redirect($url);
@@ -176,6 +191,7 @@ if ($login_successful) {
 } else {
    $this->phpsession->flashkeep('returnurl');
 }
-[/code]
+
+```
 
 This makes it so when they go to a password-required page, eg, "foo/bar", they are redirected to the login page. Upon successful login, they are redirected back to "foo/bar", which makes for a nice user experience - eg, they can bookmark that page, and even if they need to login, they don't have to navigate there again.

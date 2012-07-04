@@ -11,11 +11,13 @@ etc…
 
 Usage is as follows:
 
-[code]
+```php
+
 $this->load->library('twitter');
 $this->twitter->auth('someuser','somepass');
 $this->twitter->update('My awesome tweet!');
-[/code]
+
+```
 
 As long as you call the auth() method before anything else in the class, everything should work fine.
 

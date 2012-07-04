@@ -1,6 +1,7 @@
 [h3]useful php funciton helpers.[/h3]
 
-[code]
+```php
+
 &lt;?php
 if (! function_exists('load_js')) {
     function load_js($js='') {
@@ -40,4 +41,5 @@ if (! function_exists('load_css')) {
     }
 }
 ?&gt;
-[/code]
+
+```

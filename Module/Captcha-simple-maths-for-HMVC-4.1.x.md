@@ -14,19 +14,25 @@ After you download the file, extract the kcs_captcha_module folder from the atta
 
 [h3]Usage[/h3]
 1. Make sure that it is set in your app/config/config.php
-[code]    $config['language']    = "english"; //(or hungarian, or whatever else you made)[/code]
+```php
+    $config['language']    = "english"; //(or hungarian, or whatever else you made)
+```
 also make sure the session library is in the autoload.php config or you loaded it before calling these.
 
 2. In your view, (or controller, but make sure to pass the results to the view) that creates the page where you want the captcha to be printed call:
-[code]&lt;?php echo modules::run('kcs_captcha_module') ?&gt;[/code]
+```php
+&lt;?php echo modules::run('kcs_captcha_module') ?&gt;
+```
 this saves the results in a session variable, and also returns the question (equation) in the chosen language. 
 Also create a form, with an input text box, that post to an other (or the same, you decide) controller.
 
 3. In a controller where you want to check whether the user entered a valid value call
-[code]if ( modules::run('kcs_captcha_module', $this->input->post('form_element_for_results_given_by_user'), 'validate') ) {
+```php
+if ( modules::run('kcs_captcha_module', $this->input->post('form_element_for_results_given_by_user'), 'validate') ) {
   echo 'OK';
 } else {
  echo 'NOT OK';
-}[/code]
+}
+```
 
 That's all :)

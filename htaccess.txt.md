@@ -1,4 +1,5 @@
-[code]
+```php
+
 <IfModule mod_rewrite.c>
  RewriteEngine On
 
@@ -9,4 +10,5 @@
 
 RewriteRule  ^/?ajax/(.*)$ ajax.php?$1 [NC,QSA,L]
 </IfModule>
-[/code]
+
+```

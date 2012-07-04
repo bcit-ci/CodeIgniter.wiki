@@ -2,7 +2,8 @@ A wiki is for collaboration right. I suggest we extend the validation library he
 
 =================[size=4]Rule Reference[/size]========================
 [size=3]CI_Validation[/size]
-[code]
+```php
+
 required     No     Returns FALSE if the form element is empty.      
 matches     Yes     Returns FALSE if the form element does not match the one in the parameter.     matches[form_item]
 min_length     Yes     Returns FALSE if the form element is shorter then the parameter value.     min_length[6]
@@ -14,19 +15,23 @@ alpha_dash     No     Returns FALSE if the form element contains anything other 
 numeric     No     Returns FALSE if the form element contains anything other than numeric characters.      
 valid_email     No     Returns FALSE if the form element does not contain a valid email address.      
 valid_ip     No     Returns FALSE if the supplied IP is not valid.
-[/code]
+
+```
 
 [size=3]MY_Validation[/size]
-[code]
+```php
+
 no_space     No     Returns FALSE if the supplied post contains spaces.
-[/code]
+
+```
 
 
 =================[size=4]Code[/size]========================
 
 [size=3]no_space[/size]
 [url=http://codeigniter.com/forums/member/41074/]Author: TaMeR[/url]
-[code]
+```php
+
 /**
 * Error if there is a space
 * @author        TaMeR / Dennis T. Kaplan
@@ -36,12 +41,14 @@ function no_space($str)
 {
     return ( ! preg_match("#\s#", $str)) ? FALSE : TRUE;
 }
-[/code]
+
+```
 
 
 =================[size=4]Language[/size]========================
 [size=3]English[/size]
-[code]
+```php
+
 
 $lang['required']         = "The %s field is required.";
 $lang['isset']            = "The %s field must have a value.";
@@ -56,14 +63,16 @@ $lang['alpha_dash']        = "The %s field may only contain alpha-numeric charac
 $lang['numeric']        = "The %s field must contain a number.";
 $lang['matches']        = "The %s field does not match the %s field.";
 
-$lang['no_space']        = "The %s field may not contain spaces.";[/code]
+$lang['no_space']        = "The %s field may not contain spaces.";
+```
 
 
 =================[size=4]Code[/size]========================
 
 [size=3]valid_country[/size]
 [url=http://codeigniter.com/forums/member/49849/]Author: Higher Logic[/url]
-[code]
+```php
+
 /**
 * Checks for a valid country code
 * If valid, will return the country name
@@ -337,4 +346,5 @@ function valid_country($country_code = '') {
     }
 
     unset($cc);
-}[/code]
+}
+```

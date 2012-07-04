@@ -6,12 +6,14 @@ Now onto the meat ...
 
 My project called for a specific configuration of sites and applications:
 
-[code]
+```php
+
 site #1: one application
 site #2: has both frontend and backend applications
      (will also operate on wildcard sub-domains)
 site #3: uses ssl with one application
-site #4: one application (internal access)[/code]
+site #4: one application (internal access)
+```
 
 All 4 sites are heavily related ... and will often want to use the same models, libraries, helpers, views etc. Unfortunately CI doesn't give me a place to store these resources cross-application, and I really didn't feel comfortable editing or extending the core CI classes. That might have made upgrading the framework painful with later releases. I like the idea of just 'dropping in' a new system folder without worry.
 
@@ -45,7 +47,8 @@ My situation is unique to me perhaps. I happen to own the box my sites are being
 I literally matched symbolic links to parent folders exactly ... EXCEPT for the (local) application's 'controllers' folder, which was really the meat of each website. 
 
 It might be easier to show you the following folder hierarchy I used:
-[code]
+```php
+
 application/
     my global application folder, where most the code goes
 CodeIgniter_1.5.4/
@@ -66,11 +69,13 @@ www_site2/
 www_site3/
     the site root for site #3
 www_site4/
-    the site root for site #4[/code]
+    the site root for site #4
+```
 
 [b]A closer look at my (GLOBAL) application folder:[/b]
 
-[code]
+```php
+
 cache
     SMARTY SPECIFIC FOLDER with write access
 config
@@ -95,11 +100,13 @@ templates
 templates_c
     SMARTY SPECIFIC FOLDER with write access
 views
-    standard codeigniter[/code]
+    standard codeigniter
+```
 
 [b]A closer look at my (LOCAL) application folders (EACH SITE HAS ITS OWN):[/b]
 
-[code]
+```php
+
 cache
     symbolic link to parent
 config
@@ -124,29 +131,34 @@ templates
 templates_c
     symbolic link to parent
 views
-    symbolic link to parent[/code]
+    symbolic link to parent
+```
 
 [b]A closer look at my individual site's ROOT folders[/b]
 
-[code]    
+```php
+    
 .htaccess
     (see below)
 index.php
     links to (local) application folder and global system folder
     system folder can be changed in one place to reference a new CI install
 applications
-    mostly contains symbolic links, but has a legit controllers folder[/code]
+    mostly contains symbolic links, but has a legit controllers folder
+```
         
 [b]A closer look at my sites individual .htaccess files:[/b]
 
-[code]
+```php
+
 Options +SymLinksIfOwnerMatch
     
 <IfModule mod_rewrite.c>
     RewriteEngine on
     RewriteCond $1 !^(index\.php|common|robots\.txt)
     RewriteRule ^(.*)$ /index.php/$1 [L]
-</IfModule>[/code]
+</IfModule>
+```
 
 
 [b]TWEAKAGE:[/b]
@@ -157,23 +169,30 @@ A few small edits I made along the way.
 
 Since I have a single CI config file for multiple applications/sites I had to make a small change to the way the $config[base_url] was captured. It now prefixes the URL with the proper protocol if SSL is in use on that site.
 
-[code]$config['base_url']    = (isset($_SERVER['HTTPS']) ? 'https://' : 'http://').$_SERVER['HTTP_HOST']."/";[/code]
+```php
+$config['base_url']    = (isset($_SERVER['HTTPS']) ? 'https://' : 'http://').$_SERVER['HTTP_HOST']."/";
+```
 
 instead of 
 
-[code]$config['base_url']    = "http://".$_SERVER['HTTP_HOST']."/";[/code]
+```php
+$config['base_url']    = "http://".$_SERVER['HTTP_HOST']."/";
+```
 
 [b]For Smarty.[/b]
 
 In my (global) applications autoload.php file, I add the following:
 
-[code]$autoload['libraries'] = array('mySmarty');[/code]
+```php
+$autoload['libraries'] = array('mySmarty');
+```
 
 Then I create a class file in my (global) application/libraries folder (remember to edit the smarty path) 
 
 Found on the CI forums, thx to the author whoever you are!
 
-[code]
+```php
+
 if (!defined('APPPATH')) exit('No direct script access allowed');
 
 require_once(APPPATH . "../../Smarty_2.6.18/libs/Smarty.class.php");
@@ -222,7 +241,8 @@ class MySmarty extends Smarty{
     }
 
 }
-[/code]
+
+```
 
 [color=red]I hope this is helpful for some, I appreciated having the forums as a resource to gather information from. CodeIgniter has a great community here. [/color]
 

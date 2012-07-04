@@ -5,11 +5,14 @@ This is a small template class that I am currently using on a university project
 [h3]Setup[/h3]
 Open [b]config/autoload.php[/b] and add [[template]] as shown below.
 
-[code]$autoload['libraries'] = array('template');[/code]
+```php
+$autoload['libraries'] = array('template');
+```
 
 [h3]Source[/h3]
 [b]application/libraries/Template.php[/b]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Template Class
@@ -68,19 +71,23 @@ class Template {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [b]application/views/about.php[/b]
-[code]
+```php
+
 <h1>Small Template Library</h1>
 
 <p>You just called your first template!</p>
 
 <p><br />Page rendered in {elapsed_time} seconds</p>
-[/code]
+
+```
 
 [h4]application/views/main.php[/h4]
-[code]
+```php
+
 &lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;&lt;?=$title;?&gt;&lt;/title&gt;
@@ -111,10 +118,12 @@ h1 {
 
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 
 [b]application/controller/home.php[/b]
-[code]
+```php
+
 &lt;?php
 
 class Home extends Controller {
@@ -134,16 +143,21 @@ class Home extends Controller {
     }
 }
 ?&gt;
-[/code]
+
+```
 
 [h3]Usage[/h3]
 Calling multiple views is easy:
 
-[code]$partials = array('content'=>'article','head'=>'header','footer'=>'footer');[/code]
+```php
+$partials = array('content'=>'article','head'=>'header','footer'=>'footer');
+```
 [em]Key[/em] in the array above is the PHP var (i.e. &lt;?=$content;?&gt; ) that should match the var in your master template.
 [em]Value[/em] is the filename to call from your views directory.
 
-[code]$this->template->load('main', $partials, $data);[/code]
+```php
+$this->template->load('main', $partials, $data);
+```
 [em]Main[/em] in the above code is the Master Template file.
 [em]Partials[/em] is view array.
 [em]Data[/em] passes array data just like a view call.

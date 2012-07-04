@@ -14,21 +14,27 @@ For more information on Google Visualization: [url]http://code.google.com/apis/v
 -1/29/2010
 Added set_colors() method.  Accepts strings or arrays of colors which can be color names or hexidecimal.  
 Example: 
-[code]$this->gvis->set_colors('Pink', '#00d600', 'd66800'); [/code]
+```php
+$this->gvis->set_colors('Pink', '#00d600', 'd66800'); 
+```
 
 <b>Usage</b>
 Add the gVis Library to your "libraries" folder
 
 Add the Google AJAX Library to the header of your page:
-[code]
+```php
+
 &lt;head&gt;
 //remove $ before the script
      <$script type='text/javascript' src='http://www.google.com/jsapi'></$script>
 &lt;/head&gt;
-[/code]
+
+```
 
 Next call the class: 
-[code]$this->load->library('gvis'); [/code]
+```php
+$this->load->library('gvis'); 
+```
 
 Choose your visualization.  The available visualizations so far are:
 -AnnotatedTimeLine
@@ -49,7 +55,9 @@ Choose your visualization.  The available visualizations so far are:
 
 [i]Please note some of the visualizations require special parameters. Example: GepMap requires country names or abbreviations.[/i]
 
-[code]$this->gvis->set_visualization('ColumnChart'); [/code]
+```php
+$this->gvis->set_visualization('ColumnChart'); 
+```
 
 Set your column headers.  First parameter is the column type, second parameter is column title.
 Available Column types: 
@@ -57,13 +65,16 @@ Available Column types:
 -date
 -number
 
-[code]
+```php
+
 $this->gvis->set_heading('date', 'Sent Date'); 
 $this->gvis->set_heading('number', 'Surveys Sent'); 
-[/code]
+
+```
 
 Add your data: 
-[code]
+```php
+
 $this->gvis->add_row('1/20/2010', 26); 
 $this->gvis->add_row('1/21/2010', 36); 
 $this->gvis->add_row('1/22/2010', 85); 
@@ -71,22 +82,27 @@ $this->gvis->add_row('1/23/2010', 13);
 $this->gvis->add_row('1/24/2010', 74); 
 $this->gvis->add_row('1/25/2010', 24); 
 $this->gvis->add_row('1/26/2010', 56); 
-[/code]
+
+```
 
 Generate your visualization:
-[code]
+```php
+
     $googleVisualization = $this->gvis->generate(); 
-[/code]
+
+```
 
 There are also optional parameters to be set:
-[code]
+```php
+
     $this->gvis->set_height(integer);    // default: 200
     $this->gvis->set_width(integer);        // default: 450 
     $this->gvis->set_title('string');    // default: ''
     $this->gvis->set_is3D(boolean);        // default false
     $this->gvis->set_legend(string);    // default: right, options: top, bottom, left, right, none
     $this->gvis->set_colors(string or array);   //default: ''
-[/code]
+
+```
 
 There is still lots to be done on this.  I would like to add more validation for the different visualizations, and add more optional parameters.
 

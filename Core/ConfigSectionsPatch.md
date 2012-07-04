@@ -7,15 +7,19 @@
 Instead of having different sections for one config file, the identical behaviour can be created by changing:
 
 config/adodb.php:
-[code]
+```php
+
 $config['dsn'] = 'mysql://.....';
-[/code]
+
+```
 
 to:
 
 config/adodb.php:
-[code]
+```php
+
 $config['adodb']['dsn'] = 'mysql://.....';
-[/code]
+
+```
 
 This item is still accessable as an array with $config->item('adodb');

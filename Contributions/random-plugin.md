@@ -9,7 +9,8 @@ It's composed by two functions, the first help you to generate random strings, a
 
 [b]How to use :[/b]
 
-[code]
+```php
+
 &lt;?php
  
 $this->load->plugin('random');
@@ -18,12 +19,14 @@ echo generate(32);
 echo generateInt(8);
  
 ?&gt;
-[/code]
+
+```
 
 
 [b]Plugin's code :[/b]
 
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
  
 /**
@@ -100,4 +103,5 @@ echo generateInt(8);
     } 
  
 ?&gt;
-[/code]
+
+```

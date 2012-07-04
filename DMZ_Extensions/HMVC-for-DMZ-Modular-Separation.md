@@ -26,7 +26,8 @@ Copy the original datamapper.php file from libraries directory and paste on your
 
 
 Replace this:
-[code]
+```php
+
     public static function autoload($class)
     {
         // Don't attempt to autoload CI_ or MY_ prefixed classes
@@ -77,11 +78,13 @@ Replace this:
             }
         }
     }
-[/code]
+
+```
 
 
 1. For this:
-[code]
+```php
+
     public static function autoload($class)
     {
         // Don't attempt to autoload CI_ or MY_ prefixed classes
@@ -153,7 +156,8 @@ Replace this:
             }
         }
     }
-[/code]
+
+```
 
 
 

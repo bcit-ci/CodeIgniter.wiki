@@ -17,14 +17,16 @@ The nested sets approach involves giving each node of the tree two integer refer
 This is the heart of the machine; the model class that actually does the reading, writing and manipulation of the tree. It is [strong]not[/strong] intended to be used directly by your controllers, rather to be extended by another model class that you write in order to give it the "character" required. In this sense, it really ought to be an abstract class, which is how I wrote it in the first place before remembering that PHP4.x doesn't support abstract classes. Consequently, I've rewritten it a little to make it compatible with PHP4.x installations. PHP5 users can use it as it is, a concrete class, or mod it back to being an abstract class as they see fit. 
 
 This base class is extended in the usual fashion:
-[code]
+```php
+
 class Categories_model extends Nested_sets_model 
 {
         function Categories_model() {
                parent::Model();
         }
 }
-[/code]
+
+```
 
 The extending class should provide the properties for the table name to use, as well as identifying the column names of the left value, the right value and the primary key (where appropriate).
 
@@ -49,7 +51,8 @@ I've started a forum topic for this package to help with providing feedback, cri
 It's been mentioned a few times on the forum, so here are some sample queries to help emulate retrieving parent node data 'adjacency list' style (parentid, parentname etc). These queries use the included category_demo data to illustrate the technique. Naturally, you'll need to modify them to suit your own implementation / database schema
 
 Select parentid and parentname for each row in the tree
-[code]
+```php
+
 SELECT     cat.categoryname       AS name,
            cat.categoryid,
            parent.categoryname  AS parentname,
@@ -65,11 +68,13 @@ FROM       categories_demo    AS cat
             )
 
 ORDER BY cat.leftval ASC;
-[/code]
+
+```
 
 
 Get the level (depth) of each node
-[code]
+```php
+
 
 SELECT     cat.categoryname,
            cat.categoryid,
@@ -80,7 +85,8 @@ WHERE      cat.leftval BETWEEN parent.leftval AND parent.rightval
 GROUP BY   cat.categoryid
 ORDER BY   cat.leftval;
 
-[/code]
+
+```
 
 
 
@@ -88,19 +94,23 @@ ORDER BY   cat.leftval;
 PHP4.x users will need to modify the private function declarations at the bottom of Nested_sets_model.php by removing the "private" keyword. 
 
 [strong]e.g.[/strong]
-[code]
+```php
+
 private function _setNewNode() 
 {
      ...
 }
-[/code]
+
+```
 should become
-[code]
+```php
+
 function _setNewNode()
 {
     ...
 }
-[/code]
+
+```
 
 [h3]Further Reading[/h3]
 [url=http://dev.mysql.com/tech-resources/articles/hierarchical-data.html]Excellent article on MySQL.com[/url]

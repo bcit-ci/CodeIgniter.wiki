@@ -5,7 +5,8 @@ The purpose of the gchart helper is to provide functions to help with the use of
 Currently, the only function in the helper is extendedencode(). To use the gChart api, one generates a series of HTTP GET parameters attached to a google url, which returns an image. The most complicated part of generating this url is encoding the data that represents the chart. This helper makes that easy.
 
 [h3]Source[/h3]
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter
@@ -74,12 +75,16 @@ function extendedencode($data, &$maxvalue='notspecified')
     }
     return $ret;
 }
-?&gt;[/code]
+?&gt;
+```
 [h3]Usage[/h3]
 Here's an example of how to use this helper to generate a chart. To begin using it, add the following code to your controller:
-[code]$this->load->helper( 'gchart' );[/code]
+```php
+$this->load->helper( 'gchart' );
+```
 Next, add the following bit of code to your view where you would like to display the chart:
-[code]&lt;?php 
+```php
+&lt;?php 
 
 $encoded_data = extendedencode(array(0, 1, 2, 3, 4, 5, 6), &maxvalue;); 
 
@@ -95,7 +100,8 @@ echo <<< EOS
 EOS;
 
 
-?&gt;[/code]
+?&gt;
+```
 The above code generate this url as the img src:
 [url=http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA]http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA[/url]
 
@@ -104,7 +110,8 @@ Which looks like this:
 The Google Chart API is pretty awesome. The above really doesn't do it justice. You should read the [url=http://code.google.com/apis/chart/]Google documentation[/url].
 
 Here's a more complicated example:
-[code]&lt;?php 
+```php
+&lt;?php 
 
 $encoded = extendedencode(array(3.6, 1, 2, 1.5, 4.0, 5.6, 2.3), &$maxvalue);
 $halfmaxvalue = $maxvalue / 2;
@@ -128,7 +135,8 @@ EOS;
 
 print $chart;
 
-?&gt;[/code]
+?&gt;
+```
 The above code generates this url as the img src:
 [url=http://chart.apis.google.com/chart?cht=bvg&chs=300x400&chd=e:mZKqVVQAqq7uYi&chts=b1946c,20&chxt=x,x,y,y&chxl=0:|Jan|Feb|Mar|Apr|May|June|July|1:||Months||2:|0|3|6|3:||||(in bazillions)|Traffic||&chf=c,ls,0,FFFFFF,.5,EEEEEE,.5]http://chart.apis.google.com/chart?cht=bvg&chs=300x400&chd=e:mZKqVVQAqq7uYi&chts=b1946c,20&chxt=x,x,y,y&chxl=0:|Jan|Feb|Mar|Apr|May|June|July|1:||Months||2:|0|3|6|3:||||(in bazillions)|Traffic||&chf=c,ls,0,FFFFFF,.5,EEEEEE,.5[/url]
 Which looks like this:

@@ -15,14 +15,17 @@ To install this extension, simply copy the file into your "application/libraries
 
 Usage:
 
-[code]
+```php
+
 //gather uploaded file array
 $file = $this->input->file&#40;"user_file"&#41;;
-[/code]
+
+```
 
 [[File:SM_Input.zip]]
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -183,4 +186,5 @@ class SM_Input extends CI_Input
         return $this->_files;
     }
 }
-[/code]
+
+```

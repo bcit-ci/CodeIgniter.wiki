@@ -6,7 +6,8 @@ Then I realize that I don't need CI to generate the links for me, but I just nee
 
 So I made the following code which you can insert in a CodeIgniter plugin.
 
-[code]
+```php
+
 
 &lt;?
 
@@ -62,13 +63,16 @@ function paging($page,$rp,$total,$limit)
 
 ?&gt;
 
-[/code]
+
+```
 
 You have to pass 4 parameters:
 
 $page is the current page, this is the number of the current page and not the limit and start values usually used in sql queries. you can convert it into a start for sql query like so:
 
-[code]$start = (($page-1) * $rp);[/code]
+```php
+$start = (($page-1) * $rp);
+```
 
 $rp is results per page.
 $total is the total number of results.
@@ -76,7 +80,9 @@ $limit is the number of page values you want to display, this will allow you lim
 
 You can then pass it to a variable, and it will return an array. with the following values:
 
-[code]$paging = paging($page,$rp,$total,$limit);[/code]
+```php
+$paging = paging($page,$rp,$total,$limit);
+```
 
 $paging['start'] = starting page value.
 $paging['end'] = ending page value
@@ -90,11 +96,14 @@ The last three values can be use for something like: Displaying 1 to 10 of 100 i
 
 In CI you can pass it on to a $data which you can use for views like so:
 
-[code]$data['pg'] = $paging;[/code]
+```php
+$data['pg'] = $paging;
+```
 
 You can then use it like this.
 
-[code]
+```php
+
                             <div class="pages">
                                     <div class="inside">
                                     <a href="&lt;?=site_url('models/page/'.$pg['first'])?&gt;" title="Go to First Page" class="first"><span>&laquo;</span></a>
@@ -112,7 +121,8 @@ You can then use it like this.
                                     <a href="&lt;?=site_url('models/page/'.$pg['last'])?&gt;" title="Go to Last Page" class="last"><span>&raquo;</span></a>
                                     </div>
                             </div>
-[/code]
+
+```
 
 This is just a simple links example. As I said you can get really creative on how you want to display your paging. You can simply change it to a select box.
 
@@ -132,7 +142,8 @@ I created a plugin (as you suggested) in my system/application/plugins/ folder, 
 
 Here it is:
 
-[code]
+```php
+
     function pagination($link, $paging_data) {
         $links = "";
         
@@ -163,18 +174,22 @@ Here it is:
         
         return $links;
     }
-[/code]
+
+```
 
 I have a class named Components in which I have functions for creating navigational menus and other components/modules for my site, so I included here this tiny function. So now I am using it like this:
 
 Load the Components library in the controller:
-[code]
+```php
+
 $this->load->library('components');
-[/code]
+
+```
 
 
 Including it into a view:
-[code]
+```php
+
 $paging_current_page = ...;
 $paging_results_per_page = 10;
 $paging_total = ...;
@@ -183,10 +198,13 @@ $paging_limit = 6;
 $data['pagination_links'] = $this->components->pagination("categories/view/page", paging($paging_current_page, $paging_results_per_page, $paging_total, $paging_limit));
 
 $this->load->view('views/categories', $data);
-[/code]
+
+```
 
 And in the 'categories' view, where I need to show the links, I have the following:
 
-[code]
+```php
+
 &lt;?= $pagination_links ?&gt;
-[/code]
+
+```

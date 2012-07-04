@@ -13,18 +13,22 @@ So I created this library to try and ease the process. The library can perform t
 [h3]Usage[/h3]
 [h4]Load asset on the fly[/h4]
 To load an asset on the fly takes just one line of code.
-[code]
+```php
+
 // $level is ONE of the following public/admin/shared
 // $type is ONE of the following css/js
 // $name Name of file with extension
 $this->assets->load($level,$type,$name);
-[/code]
+
+```
 
 [h4]Output assets[/h4]
 In the view file between the html HEAD tags include this line.
-[code]
+```php
+
 // $level is ONE of the following public/admin
-$this->assets->link($level);[/code]
+$this->assets->link($level);
+```
 
 [h4]Config Settings[/h4]
 There are several settings used to set-up the library. All are explained in full in the actual config file. In short you can set-up the default assets/asset locations & asset caching settings.

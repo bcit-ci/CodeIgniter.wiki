@@ -9,7 +9,8 @@ After trying to install Xajax newest version in CI and found a view articles her
 [b]2.[/b]After unzipping the downloaded folder, move all files and sub folders under folder [b]xajax_core/[/b] to [b]/application/libraries[/b]
 [b]3.[/b]Rename the file [b]xajax.inc.php[/b] to [b]xajax.php[/b] to look more like a codeigniter file.
 [b]4.[/b]Create the folder [b]/application/init[/b] and place a newly created that you should call: init_ajax.php
-[code]//example of init_ajax file
+```php
+//example of init_ajax file
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 if ( ! class_exists('xajax'))
 {
@@ -20,15 +21,19 @@ $obj =& get_instance();
 $obj->xajax = new xajax();
 $obj->ci_is_loaded[] = 'xajax';
 
-?&gt;[/code]
+?&gt;
+```
 [b]5.[/b] Copy the folder [b]xajax_js/[/b] and all its contents to the main root folder of your web application ([em]example httpdocs/[/em]), and do not change the folder name.
 [b]6.[/b] OPTIONAL - If you are using mod_rewrite which was my case, add the xajax_js in your .htaccess rule to look something like this:
-[code]RewriteEngine on
+```php
+RewriteEngine on
 RewriteBase /
 RewriteCond $1 !^(index\.php|img|css|public|tmp|download|javascript|rte|document|xajax_js|robots\.txt)
-RewriteRule ^(.*)$ /index.php/$1 [L] [/code]
+RewriteRule ^(.*)$ /index.php/$1 [L] 
+```
 
-[b]7.[/b] If you need to test it, create a controller testxajax and write this code inside[code]&lt;?php
+[b]7.[/b] If you need to test it, create a controller testxajax and write this code inside```php
+&lt;?php
 class Testxajax extends Controller
 {
  
@@ -58,9 +63,11 @@ class Testxajax extends Controller
    
  
 }
-?&gt;[/code]
+?&gt;
+```
 [b]8.[/b] Then create a index file in the view folder and place this inside, in my case I place it under the template folder in my view folder.
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;head&gt;
     &lt;title&gt;Xajax 0.5 test&lt;/title&gt;
     &lt;?=$xajax_js?&gt;
@@ -69,7 +76,8 @@ class Testxajax extends Controller
 &lt;body&gt;
   <h1>&lt;?=$content?&gt;</h1>
 &lt;/body&gt;
-&lt;/html&gt;[/code]     
+&lt;/html&gt;
+```     
 [b]9.[/b] And you are done you should be able to view a working example of xajax.
 
 [h3]Notes[/h3]

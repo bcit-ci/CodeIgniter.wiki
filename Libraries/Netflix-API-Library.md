@@ -16,7 +16,8 @@ This library will let you interact with the Netflix API and perform actions such
 You can get an oauth access token for the API by using controller methods similar to these:
 
 
-[code]
+```php
+
 public function request_netflix()
 {
    $params['key'] = 'NETFLIX CONSUMER KEY';
@@ -38,7 +39,8 @@ public function access_netflix()
    $this->_store_in_db($oauth['oauth_token']);
    $this->_store_in_db($oauth['oauth_token_secret']);
 }
-[/code]
+
+```
 
 
 Once you have an access token and token secret you can now make authenticated requests on the users behalf. These tokens do not expire so you should only need to perform this action once per user. 
@@ -46,20 +48,23 @@ Once you have an access token and token secret you can now make authenticated re
 After you have a token and token secret you can now pass those to the library when it is loaded like this.
 
 
-[code]
+```php
+
 $params['key'] = 'NETFLIX CONSUMER KEY';
 $params['secret'] = 'NETFLIX CONSUMER SECRET';
 $params['access'] = array('oauth_token'=>urlencode('ACCESS TOKEN'),
                           'oauth_token_secret'=>urlencode('ACCESS TOKEN SECRET'));
 
 $this->load->library('netflix', $params);
-[/code]
+
+```
 
 
 Now that the library is loaded with the correct credentials you can call any of the methods below.
 
 
-[code]
+```php
+
 $this->netflix->search_title($title, array $params = array());
 $this->netflix->search_title_autocomplete($title);
 $this->netflix->all_titles(array $params = array());
@@ -78,7 +83,8 @@ $this->netflix->get_rental_history($id, $instant_watched = false, array $params 
 $this->netflix->get_title_rating($id, $title_refs, $predicted = false);
 $this->netflix->set_title_rating($id, $title_ref, $rating, $ratingId = false);
 $this->netflix->get_recommendations($id, array $params = array());
-[/code]
+
+```
 
 
 For further documentation or if you have any questions you can reach me at my blog 

@@ -21,17 +21,20 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - Made some changes to regenerate_id() method to shorten code and a fix potential bug there
 
 [h2]Required Database Structure[/h2]
-[code]
+```php
+
 CREATE TABLE sessions (                                                                                                                           
 session_id varchar(32) NOT NULL,                                                                                                                  
 session_last_access int(10) unsigned,                                                                                                             
 session_data text,                                                                                                                                
 PRIMARY KEY (session_id)                                                                                                                          
 );
-[/code]
+
+```
 
 [h2]Example Configuration (/system/application/config/config.php)[/h2]
-[code]
+```php
+
 $config['sess_cookie_name']            = 'CISESSION';
 $config['sess_expiration']            = 7200;
 $config['sess_encrypt_cookie']        = FALSE;
@@ -40,7 +43,8 @@ $config['sess_match_ip']            = TRUE;
 $config['sess_match_useragent']        = TRUE;
 $config['sess_use_database']        = TRUE;
 $config['sess_time_to_update']        = 300; 
-[/code]
+
+```
 
 [h2]Usage[/h2]
 - Place the code in a file named Session.php in your /system/application/libraries/ directory.
@@ -51,7 +55,8 @@ $config['sess_time_to_update']        = 300;
 [b]April 10, 2008:[/b] Added ability for values to be retrieved from objects in the session
 
 [h2]Code[/h2]
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
@@ -512,4 +517,5 @@ class CI_Session {
 
 }
 ?&gt;
-[/code]
+
+```

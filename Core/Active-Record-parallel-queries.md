@@ -3,7 +3,8 @@
 This is a replacement of the [b]system/database/DB_active_rec.php[/b] file, allowing you to use several CI Active Record threads at the same time without overlapping. See the relevant [url=http://codeigniter.com/forums/viewthread/54113/]forum thread[/url].
 
 Sample code:
-[code]$this->db->set_identifier('my_first_query');
+```php
+$this->db->set_identifier('my_first_query');
 $this->db->from('blabla');
 $this->db->where('blibli');
 
@@ -15,40 +16,48 @@ $this->db->set_identifier('my_first_query');
 $first_query = $this->db->get();
 
 $this->db->set_identifier('my_second_query');
-$second_query = $this->db->get();[/code]
+$second_query = $this->db->get();
+```
 
 It's fully backward compatible, and you could use it also this way (adding two lines around the code to protect from other AR calls):
 
-[code]$this->db->set_identifier("my unique string that I won't use twice unless it's really clean");
+```php
+$this->db->set_identifier("my unique string that I won't use twice unless it's really clean");
 $query = $this->db->getwhere('a_table', array('id' => $id));
 $result = $query->first_row();
-$this->db->set_identifier('default');[/code]
+$this->db->set_identifier('default');
+```
 
 Some apps (like Rapyd in dataset.php around line 253) tweak some AR variables without using the public functions. You'll have to hack them if you want to use the new [b]DB_active_rec.php[/b]. For example in Rapyd, the lines
 
-[code]// ...
+```php
+// ...
 $this->db->ar_limit = FALSE;
 // ...
 $this->db->ar_select = array('COUNT(*) AS totalrows');  
 // ...
 $this->db->ar_orderby = array();
 // ...
-$this->db->ar_order = FALSE;[/code]
+$this->db->ar_order = FALSE;
+```
 
 becomes
 
-[code]// ...
+```php
+// ...
 $this->db->ar_limit['default'] = FALSE;
 // ...
 $this->db->ar_select['default'] = array('COUNT(*) AS totalrows');  
 // ...
 $this->db->ar_orderby['default'] = array();
 // ...
-$this->db->ar_order['default'] = FALSE;[/code]
+$this->db->ar_order['default'] = FALSE;
+```
 
 Here is a piece of the code of this new file.
 
-[code]&lt;?php
+```php
+&lt;?php
 /**
  * Active Record Class
  *
@@ -141,7 +150,8 @@ class CI_DB_active_record extends CI_DB_driver {
             $this->ar_set           [$identifier] = array();
         }
         return $this;
-    }[/code]
+    }
+```
 
 [h3]Download[/h3]
 [[File:DB_active_rec.zip]]

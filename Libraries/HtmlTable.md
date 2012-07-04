@@ -7,7 +7,8 @@ HTML Table Extension integrates the original HTML Table Library.
 Although it is a extention it generate very simple tables. If there is a need it can become more flexible i think.
 
 It generate full HTML-Table like this:
-[code]
+```php
+
 <table ...> &lt;!-- start the table --&gt;
   <thead>  &lt;!-- one row for table header --&gt;
     <tr>
@@ -33,14 +34,17 @@ It generate full HTML-Table like this:
     </tr>
   </tfoot>
 </table>
-[/code]
+
+```
 
 [h3]Version[/h3]
 [b]0.1[/b] based on CI 1.7.1 Date: May 2009.
 
 [h3]Installation[/h3]
 Copy the code below into a file called [b]MY_Table.php[/b] and place it in the [b]/application/libraries[/b] folder. Like every extention you can activate it through the table class
-[code]$this->load->library('table');[/code]
+```php
+$this->load->library('table');
+```
 or via autoload.php.
 
 
@@ -64,7 +68,8 @@ To set the footing. Works exactly like "set_heading".
 To set the subheading. Works exactly like "set_heading".
 
 [h3]file: MY_Table.php[/h3]
-[code]&lt;?php
+```php
+&lt;?php
 /**
 * Based on the original library
 *
@@ -349,7 +354,8 @@ class MY_Table extends CI_Table {
 }
 
 /* End of file MY_Table.php */
-/* Location: ./system/application/libraries/MY_Table.php */[/code]
+/* Location: ./system/application/libraries/MY_Table.php */
+```
 
 [[Category:Libraries::HTML]]
 [[Category:Libraries::HTML Table Extension]]

@@ -14,21 +14,25 @@ DO NOT EDIT SUBMITTED CODE. IF YOU THINK OF A BETTER IMPROVEMENT, MARK THE CURRE
 ****************************************************************************************************
 
 [b][color=red]BEFORE:[/color][/b] 10000 iterations take about [b]0.0873 seconds[/b]
-[code]
+```php
+
 function reduce_double_slashes($str)
 {
  return preg_replace("#([^:])//+#", "\\1/", $str);
 }
-[/code]
+
+```
 
 
 [b][color=green]AFTER:[/color][/b] 10000 iterations take about [b]0.0429 seconds[/b]
-[code]
+```php
+
 function reduce_double_slashes($str)
 {
  return preg_replace('#(?<!:)//+#', '/', $str); // twice as fast, woot!
 }
-[/code]
+
+```
 ****************************************************************************************************
 
 
@@ -45,13 +49,17 @@ function reduce_double_slashes($str)
 [b][color=red]NOT APPROVED BY:[/color][/b] 
 ****************************************************************************************************
 [b][color=red]BEFORE:[/color][/b]
-[code]
+```php
+
 //put the original code here
-[/code]
+
+```
 
 
 [b][color=green]AFTER:[/color][/b]
-[code]
+```php
+
 //put the replaced code here
-[/code]
+
+```
 ****************************************************************************************************

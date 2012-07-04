@@ -9,7 +9,8 @@ Original author: David Cassidy - Thanks David!
 # Uses the updated Gravatar URL format.
 # Includes secondary function quickly generate the entire <img> tag with the Gravatar URL.
 
-[h3]Source[/h3][code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h3]Source[/h3]```php
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter Gravatar Helper
@@ -67,11 +68,18 @@ function gravatar_img($email, $size = null, $rating = null, $default = 'mm')
     return '<img src="'.gravatar($email, $size, $rating, $default).'" alt="Gravatar" />';
 }
 
-?&gt;[/code]
+?&gt;
+```
 [h3]Usage[/h3]
-Using the gravatar helper in your applications is very simple and straightforward. To begin using it, add the following code to your controller: [code]$this->load->helper( 'gravatar' );[/code] Next, add the following bit of code to your view where you would like to display the URL for the gravatar:[code]&lt;?php echo gravatar( "you@domain.com" ); ?&gt;[/code]The above, will return the URL of the gravatar for the specified email address. 
+Using the gravatar helper in your applications is very simple and straightforward. To begin using it, add the following code to your controller: ```php
+$this->load->helper( 'gravatar' );
+``` Next, add the following bit of code to your view where you would like to display the URL for the gravatar:```php
+&lt;?php echo gravatar( "you@domain.com" ); ?&gt;
+```The above, will return the URL of the gravatar for the specified email address. 
 
-You can optionally just get the full <img> tag, add the following bit of code to your view where you would like to display the <img> tag with the URL for the gravatar:[code]&lt;?php echo gravatar_img( "you@domain.com" ); ?&gt;[/code]The above, will return the <img> tag with the URL of the gravatar for the specified email address. 
+You can optionally just get the full <img> tag, add the following bit of code to your view where you would like to display the <img> tag with the URL for the gravatar:```php
+&lt;?php echo gravatar_img( "you@domain.com" ); ?&gt;
+```The above, will return the <img> tag with the URL of the gravatar for the specified email address. 
 
 Optionally, you may want to specify some additional parameters to impose limitations on the gravatar image.
 
@@ -81,7 +89,15 @@ Optionally, you may want to specify some additional parameters to impose limitat
 
 [h4]Default[/h4]The default parameter allows you to specify the URL to an image that will be used as the default if the query fails to locate a gravatar for the given email address. Additionally, if a user's gravatar exceeds the rating limit defined by the "rating" parameter, this is the image that will instead be shown. [b]Defaults to: "mm" (user silhouette)[/b]
 [h3]Example[/h3]Below is an example illustrating the use of these optional parameters.
-[code]&lt;?php echo gravatar( "you@domain.com", "40", "PG", "http://www.domain.com/default.gif" ); ?&gt;[/code]
-In turn, the results would be:[code]http://gravatar.com/0ee5f81c11737062773c780c611ab0d5&r=PG&s=40&d=http://www.domain.com/default.gif[/code]
-Typically, you would use the examples above to construct an <IMG> element to display a user's gravatar like so:[code]<img src="&lt;?php echo gravatar( " alt="Gravatar">[/code]
-Or if you don't need any fancy formatting of the <img> tag, you can do:[code]&lt;?php echo gravatar_img( "you@domain.com" ); ?&gt;[/code]
+```php
+&lt;?php echo gravatar( "you@domain.com", "40", "PG", "http://www.domain.com/default.gif" ); ?&gt;
+```
+In turn, the results would be:```php
+http://gravatar.com/0ee5f81c11737062773c780c611ab0d5&r=PG&s=40&d=http://www.domain.com/default.gif
+```
+Typically, you would use the examples above to construct an <IMG> element to display a user's gravatar like so:```php
+<img src="&lt;?php echo gravatar( " alt="Gravatar">
+```
+Or if you don't need any fancy formatting of the <img> tag, you can do:```php
+&lt;?php echo gravatar_img( "you@domain.com" ); ?&gt;
+```

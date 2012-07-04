@@ -4,7 +4,8 @@ I have decided to build a versatile caching system for individual variables (as 
 Here is the Var_cache Library. It is a very simple idea.  If there is some variable that you only want to have the system calculate once a day, or once an hour, or once every 6 minutes, etc., you can do that with this class.  It stores certain variables in a table (which is named in a config file and will automatically create for you using CodeIgniter's dbforge library).  Each variable has it's own expiration date.  When the class is loaded, it pulls the unexpired data from the table and is ready for use.
 
 Here is a usage example:
-[code]
+```php
+
 if (!$count = $this->var_cache->get_var('user_count')) {
     $query = $this->db->query("SELECT COUNT(*) AS count FROM my_users_tbl");
         
@@ -12,7 +13,8 @@ if (!$count = $this->var_cache->get_var('user_count')) {
             
     $this->var_cache->set_var('recipe_count',$count);
 }
-[/code]
+
+```
 
 Note, the above example could also be accomplished with CodeIgniter's built-in cache_on() and cache_off() methods, but you can imagine this with many different variable caches, each with different expiration dates or with calculations done on them after being retrieved from the database that you do not want to repeat, etc.
 
@@ -21,7 +23,8 @@ Note, the above example could also be accomplished with CodeIgniter's built-in c
 Instructions:
 
 Make the file /system/applications/Var_cache.php:
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -104,29 +107,38 @@ class Var_cache {
             $CI->db->insert($this->table_name,$data);
     }
 }
-[/code]
+
+```
 
 Make the file /system/applications/config/var_cache.php:
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 // The name of the directory where templates are located.
 $config['var_cache_table_name'] = 'var_cache';
-[/code]
+
+```
 
 Finally, to use it load the class with:
-[code]
+```php
+
 $this->load->library('Var_cache');
-[/code]
+
+```
 or use autoload.php
 
 Once loaded, to set a variable:
-[code]
+```php
+
 $this->var_cache->set_var('my_var',$calculated_value,$expiration_in_minutes);
-[/code]
+
+```
 and to get a variable:
-[code]
+```php
+
 $this->var_cache->get_var('my_var');
-[/code]
+
+```
 
 Note: the values are VARCHAR(255).  If you have a need to store larger amounts of data (i.e. pre-parsed text for a web page, etc.), change the table's field "value" appropriately.

@@ -6,7 +6,8 @@ So here's how to implement it in your own project.
 1) Get a copy from [url=http://code.google.com/p/dompdf/]http://code.google.com/p/dompdf/[/url]
 
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/helpers/dompdf
-3) Create the plugin.  I've named it "dompdf_helper.php"[code]
+3) Create the plugin.  I've named it "dompdf_helper.php"```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 function pdf_create($html, $filename='', $stream=TRUE) 
 {
@@ -22,8 +23,10 @@ function pdf_create($html, $filename='', $stream=TRUE)
     }
 }
 ?&gt;
-[/code]
-4) use it in your controllers like this[code]
+
+```
+4) use it in your controllers like this```php
+
 function pdf()
 {
      $this->load->helper(array('dompdf', 'file'));
@@ -35,7 +38,8 @@ function pdf()
      write_file&#40;'name', $data&#41;;
      //if you want to write it to disk and/or send it as an attachment    
 }
-[/code]
+
+```
 [i]A few notes:[/i]
 - It is PHP 5 only.  Sorry, I know that goes against what CI is doing here... but the level of support for CSS in the other projects wasn't acceptable for my app
 - You might find that there is limited or no support for a specific CSS style you want (ie: floating) and you'll need to work around with old-school tables.  Ugh <shutter>..... Sorry for that...
@@ -46,8 +50,12 @@ Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/4511
 
 
 [i]Another small note: [/i]
-[code]$this->load->helper('file'); [/code]
-needed if you use [code]write_file&#40;&#41;[/code] above.
+```php
+$this->load->helper('file'); 
+```
+needed if you use ```php
+write_file&#40;&#41;
+``` above.
 
 
 [h3]Related[/h3]

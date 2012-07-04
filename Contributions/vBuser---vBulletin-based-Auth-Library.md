@@ -38,7 +38,8 @@ Upload the vBuser files to their respective folders from [b]application/[/b]
 [size=4][b]Step 2.[/b][/size]
 Add the following to the config file:  [b]hooks.php[/b]
 
-[code]     
+```php
+     
 /**
  *    vBuser Auth Check
  *
@@ -53,7 +54,8 @@ Add the following to the config file:  [b]hooks.php[/b]
         'filepath' => 'hooks'
     );
 
-[/code]
+
+```
   
 
 
@@ -81,9 +83,11 @@ User data will be stored in an array  [b]$this->vbuser->info;[/b]
 
 
 You can get a user's avatar url with:
-[code]
+```php
+
 $this->vbuser->getAvatar($this->vbuser->info['userid']);
-[/code]
+
+```
 
 
 

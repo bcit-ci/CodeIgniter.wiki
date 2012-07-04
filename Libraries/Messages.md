@@ -17,14 +17,17 @@ Requires:
 Use of the Message system is as easy as calling the [b]add()[/b] method as follows:
 
 [h4]Load/Autoload Libraries[/h4]
-[code]
+```php
+
 $this->load->library('session');
 $this->load->library('messages');
-[/code]
+
+```
 
 [h4]Examples[/h4]
 [h3]Adding a Message[/h3]
-[code]
+```php
+
 // an error
 $this->messages->add('You did not  tell us your name!', 'error');
 
@@ -37,16 +40,20 @@ $this->messages->add('You are now logged in!', 'success');
 } else {
 $this->messages->add('You are not logged in.', 'warning');
 }
-[/code]
+
+```
 
 [h3]Retrieving Messages and Outputting as HTML[/h3]
 In your Controller:
-[code]
+```php
+
 // NOTE: calling this function also clears the message stack!
 $messages = $this->messages->get();
-[/code]
+
+```
 In your Template:
-[code]
+```php
+
 &lt;style type="text/css"&gt;
 /* Content Elements: Messages */
 #messages{
@@ -107,11 +114,13 @@ if (is_array($messages)):
 endif;
 ?&gt;
 </div>
-[/code]
+
+```
 
 [h2]Library 'Messages.php'[/h2]
 Put this in your /application/libraries/ folder:
-[code]
+```php
+
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -215,4 +224,5 @@ class Messages
         return $return;
     }
 }
-[/code]
+
+```

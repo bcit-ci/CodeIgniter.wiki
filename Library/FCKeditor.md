@@ -7,11 +7,14 @@ Place your FCKeditor files in your CI base directory (in this example I've put t
 
 Copy FCKeditor's PHP connector class &#40;/FCKeditor/fckeditor.php&#41; to your application's libraries folder (/system/application/libraries), edit 'fckeditor.php' and add the following line to the top:
 
-[code]if (!defined('BASEPATH')) exit('No direct script access allowed');[/code]
+```php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+```
 
 Now create an initialization file that corresponds to your FCKeditor PHP connector class.  In your 'application/init' folder create a file called 'init_fckeditor.php' and add the following code:
 
-[code]&lt;?php
+```php
+&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if ( ! class_exists('FCKeditor'))
@@ -23,21 +26,26 @@ $obj =& get_instance();
 $obj->fckeditor = new FCKeditor('FCKEDITOR1');
 $obj->ci_is_loaded[] = 'fckeditor';
 ?&gt;
-[/code]
+
+```
 
 The FCKeditor connector class should now be available in CI. Now simply load the library from your controller using:
 
-[code]
+```php
+
 $this->load->library('fckeditor');
-[/code]
+
+```
 
 And in your view file load the FCKeditor using the following:
 
-[code]
+```php
+
 $this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';
 $this->fckeditor->Value        = 'This is some <strong>sample text</strong>. You are using <a href="http://www.fckeditor.net/">FCKeditor</a>.' ;
 $this->fckeditor->Create() ;
-[/code]
+
+```
 
 
 That's it! Hope this helps.
@@ -51,7 +59,8 @@ Since CI 1.5 works a bit different with libraries this is how you would do it in
 
 1) change the class and constructor to "Fckeditor" so the beginning of the code looks like this
 
-[code]
+```php
+
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Fckeditor
@@ -83,28 +92,35 @@ class Fckeditor
     }
 
 
-[/code]
+
+```
 
 2) Change the filename from fckeditor.php to Fckeditor.php
 
 3) Put this into your controller 
-[code]$this->load->library('fckeditor','FCKEDITOR1');[/code]
+```php
+$this->load->library('fckeditor','FCKEDITOR1');
+```
 
 4) Put this code inside a form element in your view
-[code]
+```php
+
 &lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
       $this->fckeditor->ToolbarSet = 'Default';
       echo $this->fckeditor->Create() ;
 ?&gt;
-[/code]
+
+```
 
 This is BaseBath that worked for my setup. You can choose a "Basic" or "Default" view for a simple or more advanced toolbar. Edit the appearance and many other things in fckconfig.js
 
 5) This is how you can retreive the POST var after submitting
 
-[code]
+```php
+
 $wysiwyg= $this->input->post('FCKEDITOR1');
-[/code]
+
+```
 
 Update by shocki
 
@@ -112,20 +128,24 @@ Update by shocki
 
 Few things you may wanna know when you're following the steps described as above:
 (1) Due to the change of CI's loader class, you have to load the fckeditor library this way:
-[code]
+```php
+
 $this->load->library('fckeditor',array('instanceName' => 'content'));
-[/code]
+
+```
 
 (2) For the same reason, you have to modify "system/application/libraries/fckeditor.php"
 find the contructor of the class and make these changes:
-[code]
+```php
+
 function __construct( $array )
 {
     $this->InstanceName    = $array['instanceName'] ;
     .....
     .....
 }
-[/code]
+
+```
 
 updated by hSATAC@gmail.com
 
@@ -133,7 +153,8 @@ updated by hSATAC@gmail.com
 
 An alternative approach is to call the function that generates the HTML for the rich-text editor from within your controller, and simply pass this through to your view file in the $data array:
 
-[code]
+```php
+
 $this->load->library('fckeditor', 'FCKEDITOR1');
 
 $this->fckeditor->BasePath = 'system/plugins/fckeditor/';
@@ -142,13 +163,15 @@ $this->fckeditor->ToolbarSet = 'Basic';
 $data['fck1'] = $this->fckeditor->CreateHtml();
         
 $this->load->view('mypage', $data);
-[/code]
+
+```
 
 [h3]TIP: Multiple editor instances on the same page[/h3]
 
 To create multiple instances of the FCKeditor widget on a single page, the InstanceName property of the fckeditor object must be changed:
 
-[code]
+```php
+
 $this->load->library('fckeditor', 'FCKEDITOR1');
 
 $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
@@ -161,31 +184,37 @@ $this->fckeditor->InstanceName = 'FCKEDITOR2';
 $data['fck2'] = $this->fckeditor->CreateHtml();
 
 $this->load->view('mypage', $data);
-[/code]
+
+```
 
 Here we have instantiated the object with an InstanceName of 'FCKEDITOR1', set some config options, and generated the HTML. Then we simply change the InstanceName to 'FCKEDITOR2' and re-generate the HTML - all other settings remain the same.
 
 You can then retrieve the contents of the editors on submission from the $_POST array as normal:
 
-[code]
+```php
+
 $first_box = $this->input->post('FCKEDITOR1');
 $second_box = $this->input->post('FCKEDITOR2');
-[/code]
+
+```
 
 [h3]TIP: Avoiding 404s[/h3]
 
 When you get an 404 error by trying to load the fck-editor. change:
-[code]
+```php
+
 &lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
 //to
 $this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';
 ?&gt;
-[/code]
+
+```
 
 [h3]TIP: Config initialisation[/h3]
 
 To use a config like the config initalisation for the pagination core Class add the following code to your fckeditor library which you created like above
-[code]
+```php
+
     // --------------------------------------------------------------------
     
     /**
@@ -208,10 +237,12 @@ To use a config like the config initalisation for the pagination core Class add 
             }        
         }
     }
-[/code]
+
+```
 
 from now you can initialize your FCK-editor like this:
-[code]
+```php
+
        $this->load->library('fckeditor','article_content'); 
         
          
@@ -222,7 +253,8 @@ from now you can initialize your FCK-editor like this:
         $FCK_config['Value'] = "";
         $this->fckeditor->initialize($FCK_config);
 
-[/code]
+
+```
 
 Note: XSS filtering may result in an empty post being returned.
 

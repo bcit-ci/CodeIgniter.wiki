@@ -6,7 +6,8 @@
 * Put the include/TinyAjax.php and TinyAjaxBehavior.php into system/application/libraries/
 * Put the include/TinyAjax.js into the "top-level directory"/js directory
 * Put the following code into system/application/init/init_tinyajax.php
-[code]&lt;?php if(!defined('BASEPATH')) exit('No direct script access aellowed');
+```php
+&lt;?php if(!defined('BASEPATH')) exit('No direct script access aellowed');
 
 if (!class_exists('TinyAjax'))
 {
@@ -19,11 +20,13 @@ $obj->tinyajax = new TinyAjax();
 $obj->tinyajax->setScriptPath('../../js');
 $obj->tinyajax->setRequestType('post');
 
-?&gt;[/code]
+?&gt;
+```
 
 [h3]Example of use[/h3]
 A simple multiplication example. Here is the Controller.
-[code]&lt;?php
+```php
+&lt;?php
 class Ajax extends Controller {
     
     function Ajax()
@@ -46,10 +49,12 @@ class Ajax extends Controller {
         $this->load->view('ajax_multiply');
     }    
 }
-?&gt;[/code]
+?&gt;
+```
 
 And here is the ajax_multiply.php views file:
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;head&gt;
 &lt;? $this->tinyajax->drawJavaScript(false,true); ?&gt;
 &lt;/head&gt;
@@ -60,11 +65,13 @@ And here is the ajax_multiply.php views file:
     &lt;input type="text" id="third_id" value=""&gt; 
     &lt;input type="button" value=" * " onclick="ajax_multiply()"&gt;
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```
 
 [h3]Example with Behavior[/h3]
 Add this code to the controller:
-[code]    
+```php
+    
     function ajax_multiplyb($x, $y) 
     {
       $res = $x * $y;
@@ -84,10 +91,12 @@ Add this code to the controller:
         $this->tinyajax->process();
         $this->load->view('ajax_multiplyb');
     }
-[/code]
+
+```
 
 And the views file ajax_multiplyb.php look  like this:
-[code]&lt;html&gt;
+```php
+&lt;html&gt;
 &lt;head&gt;
 &lt;? $this->tinyajax->drawJavaScript(false,true); ?&gt;
 &lt;/head&gt;
@@ -100,4 +109,5 @@ And the views file ajax_multiplyb.php look  like this:
     <br/>
     <div id="result_div">&nbsp;</div>
 &lt;/body&gt;
-&lt;/html&gt;[/code]
+&lt;/html&gt;
+```

@@ -36,7 +36,8 @@ Instead they ask a mapper (in IgnitedRecord, the model is the mapper) to fetch, 
 
 <h2>Example</h2>
 
-[code]
+```php
+
 $this->load->model('ignitedrecord/ignitedrecord');
 
 $this->post = IgnitedRecord::factory('posts');
@@ -51,7 +52,8 @@ foreach($posts as $post){
     echo $post->title;
     echo $post->user_username;
 }
-[/code]
+
+```
 
 <h2>Download</h2>
 

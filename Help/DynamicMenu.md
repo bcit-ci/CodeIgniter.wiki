@@ -14,16 +14,21 @@ Will show/hide sub-menus depending on in which, uri->segment the user is browsin
 Just add it in to autoload.
 
 I call it from the view file like this:
-[code]
+```php
+
 $menu = $this->menu->mkmenu();
-[/code]
+
+```
 I use a header.php and footer.php so I have to do this only once in my header.php. In any case where ever in the view file you like to have your menu you would enter this:
 [i]Make sure you also load the html helper for ul[/i]
-[code]
+```php
+
 &lt;?=ul($menu,array('class' => 'Navbar','id' => 'Navbar'));?&gt;
-[/code]
+
+```
 And here you create your menu
-[code]
+```php
+
 class Menu
 {
     function setVars()
@@ -73,10 +78,12 @@ class Menu
         return $menutmp;
     }
 }
-[/code]
+
+```
 
 Here is the style code:
-[code]
+```php
+
 #HeaderNav {
 border: 1px solid #000000;
 background: #333333;
@@ -141,7 +148,8 @@ border: 1px solid #000000;
 background: #333333;
 color: #ffffff;
 }
-[/code]
+
+```
 
 If you make an improvement or have questions post them here:
 

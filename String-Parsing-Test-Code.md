@@ -1,6 +1,7 @@
 This code tests the speed of various parsing techniques. It is here in the wiki because the forum does not accept PHP files. enjoy. link from this thread: [url=http://codeigniter.com/forums/viewthread/83428/P15/]http://codeigniter.com/forums/viewthread/83428/P15/[/url]
 
-[code]&lt;?php
+```php
+&lt;?php
 error_reporting(E_ALL);
 
 $marker_in_string = 1;
@@ -169,4 +170,5 @@ function microtime_float()
 function p($x){echo '<pre>';print_r($x);echo '</pre>';}
 
 ?&gt;
-[/code]
+
+```

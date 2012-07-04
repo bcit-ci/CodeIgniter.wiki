@@ -10,18 +10,25 @@ Build your table normally (see the user guide).
 
 To set widths, create an array of widths and assign them to the table:
 
-[code]$this->table->set_widths($widths_array); [/code]
+```php
+$this->table->set_widths($widths_array); 
+```
 
 To set classes for each table cell in the table columns, create an array of classes and assign them to the table:
 
-[code]$this->table->set_classes($classes_array); [/code]
+```php
+$this->table->set_classes($classes_array); 
+```
 
 To set IDs for all the table rows, add a 'row_id' => $value to each row of your table data. It will appear as #tr-$value -- i.e., if row_id = 45, it will appear as #tr-45. 
 
-[code]$tabledata[] = array('row_id' => $row_id_value, ...);[/code]
+```php
+$tabledata[] = array('row_id' => $row_id_value, ...);
+```
  
 
-[code]
+```php
+
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class MY_Table extends CI_Table {
@@ -202,4 +209,5 @@ class MY_Table extends CI_Table {
     
 
 }
-[/code]
+
+```

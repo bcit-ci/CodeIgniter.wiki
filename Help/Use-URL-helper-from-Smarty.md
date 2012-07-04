@@ -4,7 +4,8 @@ Some time ago I wrote some very small plugins for Smarty, which allow me to use 
 
 So I decided to share them: 
 function.site_url.php 
-[code]
+```php
+
 &lt;?php
 function smarty_function_site_url($params,&$smarty) 
 {
@@ -20,9 +21,11 @@ function smarty_function_site_url($params,&$smarty)
     else return site_url($params['url']);
 }
 ?&gt; 
-[/code]
+
+```
 function.base_url.php 
-[code]
+```php
+
 &lt;?php
 function smarty_function_base_url($params,&$smarty) {
     if (!function_exists('base_url')) {
@@ -36,7 +39,8 @@ function smarty_function_base_url($params,&$smarty) {
     
 }
 ?&gt; 
-[/code]
+
+```
 
 Installation: just drop these two files in smarty’s plugin folder. 
 

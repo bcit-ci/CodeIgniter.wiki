@@ -11,7 +11,8 @@ It's impossible to write something like this, but stay as flexible like CodeIgni
 
 I use [[ADODB]] as a database backend instead of CI's database library, because it is a bit more mature and full featured. If you want to use CI's database library, you'll have to rewrite some of this, however there is no reason that the two cannot co-exist.
 [h3]Basic layout[/h3]
-[code]&lt;?php
+```php
+&lt;?php
 
 class user_model extends SuperModel {
   var $fields = array(
@@ -49,7 +50,8 @@ class user_model extends SuperModel {
     'fulllist' = array('username');
   );
 }
-?&gt;[/code]
+?&gt;
+```
 
 For more information on fields, see [[SuperModel::Fields]]. For types and their corresponding HTML controls, see [[SuperModel::Controls]].
 

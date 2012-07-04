@@ -54,13 +54,15 @@ Feel free to add a few sample data into the database.
 Create a user for the database.  Try avoiding using the 'root' (sa) account to ensure a level of security is maintained.
 
 [h3]Code Igniter Database Configuration[/h3]
-Using a default CI installation, open the system/application/config/database.php file:[code]
+Using a default CI installation, open the system/application/config/database.php file:```php
+
 $db['default']['hostname'] = "localhost";
 $db['default']['username'] = "username"; //don't use root
 $db['default']['password'] = "password";
 $db['default']['database'] = "database";
 $db['default']['dbdriver'] = "mysql"; //there are other drivers available!
-[/code]
+
+```
 I will assume you can configure the rest of CI, so I'm not going to discuss that.  I prefer to autoload the database, so go ahead and do that.
 
 [h3]Where do I go now?[/h3]
@@ -86,7 +88,8 @@ Here's the easiest approach that I've found:
 
 [h4]The view(s)[/h4]
 I've gone ahead with an ultra-super-simple view.  It's almost insulting; but bear with me.
-application/views/layout/main.php[code]
+application/views/layout/main.php```php
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
 &lt;head&gt;
@@ -99,32 +102,38 @@ application/views/layout/main.php[code]
 <div>&lt;?= $content ?&gt;</div>
 &lt;/body&gt;
 &lt;/html&gt;
-[/code]
+
+```
 You can see that there are three variables:
 title - the page title
 current_page - a header tag indicating the page title
 navigation - a block for page navigation
 content - a block for code fragments
 
-application/views/navigation/nav_main.php[code]
+application/views/navigation/nav_main.php```php
+
 <ul id="navigation">
   <li>&lt;?= anchor("","Home") ?&gt;</li>
   <li>&lt;?= anchor("links","Links") ?&gt;</li>
 </ul>
-[/code]
+
+```
 I'm using the URL helper in that view to make my links
 
 Finally, some content:
-application/views/content/link_list.php[code]
+application/views/content/link_list.php```php
+
 &lt;?php foreach($links as $link): ?&gt;
 <p>&lt;?= anchor($link->link_url,$link->link_title) ?&gt;&lt;?= anchor('edit/'.$link->id,"Edit") ?&gt;</p>
 &lt;?php endforeach; ?&gt;
-[/code]
+
+```
 Notice the similarity between this view and the database?
 
 [h4]The controller[/h4]
 Let's use the controller to put some of it together:
-application/controllers/welcome.php[code]
+application/controllers/welcome.php```php
+
 
 //function Welcome() (php4, php5 below)
 function __construct()
@@ -143,7 +152,8 @@ function index()
   );
   $this->load->view('layout/main',$data);
 }
-[/code]
+
+```
 Notice that I'm setting the keys of the $data array to be the same as the variable names I used in the view pages.  You'll also notice that I did something special with the navigation variable - I loaded a view into it.
 Loading a view with "true" as the third argument returns a processed string rather than loading the view to the page.  This enables multiple view pages placed into a common layout! :)
 
@@ -151,7 +161,8 @@ You'll also notice that I left the 'content' blank. (I'll get to that in a minut
 
 [h4]The model[/h4]
 To get the list of links from the database, we need to build a model:
-application/models/links.php (lowercase 'L' for the file name)[code]
+application/models/links.php (lowercase 'L' for the file name)```php
+
 &lt;?php
 //capital L for class name
 class Links extends Model {
@@ -166,11 +177,13 @@ class Links extends Model {
   }
 }
 ?&gt;
-[/code]
+
+```
 This model provides a simple function - get_links - to get all records from the links database we created earlier.
 
 Now, let's update the controller:
-application/controllers/welcome.php[code]
+application/controllers/welcome.php```php
+
 function index() 
 {
   $this->load->model('links');
@@ -183,7 +196,8 @@ function index()
   );
   $this->load->view('layout/main',$data);
 }
-[/code]
+
+```
 Now I've gotten the data from the database and put it into the $links['links'] array.  At the same time, I've also loaded another view snippet into the $data['content'] array - but the second argument is the $links array instead of an empty string.
 
 If you reload the page, you should see a list of all the links you entered into your database!

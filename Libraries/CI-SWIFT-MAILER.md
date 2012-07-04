@@ -52,7 +52,8 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 [h3]
 5) enable hooks in your [b]application/config/config.php[/b] file
 [/h3]
-[code]
+```php
+
 /*
 |--------------------------------------------------------------------------
 | Enable/Disable System Hooks
@@ -63,25 +64,29 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 |
 */
 $config['enable_hooks'] = TRUE;
-[/code]
+
+```
 
 [h3]
 6) add the following lines in [b]application/config/hooks.php[/b]
 [/h3]
-[code]
+```php
+
 $hook['pre_controller'][] = array(
                                 'class'    => 'MyClasses',
                                 'function' => 'index',
                                 'filename' => 'MyClasses.php',
                                 'filepath' => 'hooks'
                                 );
-[/code]
+
+```
 
 [h3]
 7) in your [b]system/application/hooks/[/b] create a new file called [b]MyClasses.php[/b] with the following inside
 [/h3]
 
-[code]
+```php
+
 &lt;?php
 
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -101,13 +106,15 @@ class Myclasses
 }
 
 ?&gt;
-[/code]
+
+```
 
 [h3]
 8) build a controller to test that every works fine ([url=http://www.swiftmailer.org/wikidocs/v3/basic]example taken here[/url])
 [/h3]
 
-[code]
+```php
+
 &lt;?php
 class Mail extends Controller 
 {
@@ -136,7 +143,8 @@ class Mail extends Controller
 }
 
 ?&gt;
-[/code]
+
+```
 
 [h3]
 9) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
@@ -144,19 +152,23 @@ class Mail extends Controller
 
 [b]IMPORTANT NOTICE: [/b]
 use the examples in the documentation, but change
-[code]
+```php
+
 //Load in the files we'll need
 require_once "lib/Swift.php";
 require_once "lib/Swift/Connection/SMTP.php";
-[/code]
+
+```
 
 to 
 
-[code]
+```php
+
 //Load in the files we'll need
 require_once "Swift.php";
 require_once "Swift/Connection/SMTP.php";
-[/code]
+
+```
 
 [h3]
 10) HAPPY CODING!

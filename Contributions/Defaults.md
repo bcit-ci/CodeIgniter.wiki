@@ -4,7 +4,8 @@ A while ago i was wild about [url=http://codeigniter.com/forums/viewthread/80439
 [b]The code[/b]
 
 config/defaults.php :
-[code]
+```php
+
 &lt;?php
 // set suffixes for the models
 $config['default_model_suffix'] = '_model';
@@ -14,10 +15,12 @@ $config['default_do_validation'] = TRUE;
 $config['default_set_vars'] = TRUE;
 // set master view
 $config['default_master_view'] = '';
-[/code]
+
+```
 
 hooks/defaults.php :
-[code]
+```php
+
 &lt;?php
 
 class Defaults
@@ -94,12 +97,14 @@ class Defaults
         }
     }
 }
-[/code]
+
+```
 
 [b]Installation[/b]
 _ config/config.php setting enable_hooks to true
 _ config/hooks.php
-[code]
+```php
+
 $hook['post_controller_constructor'] = array('class'    => 'Defaults',
                                 'function' => 'model',
                                 'filename' => 'defaults.php',
@@ -109,7 +114,8 @@ $hook['post_controller'] = array('class'    => 'Defaults',
                                 'function' => 'view',
                                 'filename' => 'defaults.php',
                                 'filepath' => 'hooks');
-[/code]
+
+```
 
 [b]Usage[/b]
 If you use the config file as it is you can create following file structure

@@ -11,7 +11,8 @@
 - Import the unzipped file &#40;hostip_current.sql&#41; into your database.
 - Create a file called [b]Geolocater.php[/b] in [b]./system/libraries/[/b] and paste the follow code into the file.
 
-[code]
+```php
+
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -115,16 +116,19 @@ class CI_Geolocater {
 // END CI_Geolocater class
 
 ?&gt;
-[/code]
+
+```
 
 
 [size=4]Useage[/size]
 The following code shows how to use:
 
-[code]
+```php
+
 $this->load->library('geolocater');
 $obj_geolocation = $this->geolocater->getlocation('192.168.1.1', TRUE);
-[/code]
+
+```
 
 The 2 params are ('STRING:IP ADDRESS', 'BOOLEAN:GET CITY').
 By default the class always gets the country.

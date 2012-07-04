@@ -3,7 +3,8 @@ The idea of this library is to make all of those display related chunks of code 
 
 This template lib was originally designed for plain old CodeIgnitor, but now it is been modified to work with [url=http://codeigniter.com/wiki/Modular_Separation]Zack's Modular Seperation[/url]. Im sure with a few small changes (perhaps with none, who knows?!) it can work fine without modules.
 
-[code]
+```php
+
 // Simple useage
 $this->template->title('Something');
 $this->template->create('viewname', $data);
@@ -33,7 +34,8 @@ $this->template->extra_head('&lt;meta name="keywords" content="bla, bla, bla " /
 // Extra Head combines well with my asset helper
 // http://codeigniter.com/wiki/Asset_Helper/
 $this->template->extra_head( css_asset('blog.css') );
-[/code]
+
+```
 
 Download this Library! - [[File:Template_Lib.zip]]
 

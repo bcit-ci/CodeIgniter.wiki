@@ -12,7 +12,8 @@ $this->table->add_anchor($id_column_name, $value_column_name, $path);
 $this->table->remove_column($id_column_name);
 
 Usage examples:
-[code]
+```php
+
 &lt;?php
         $this->table->add_row(array('John', 'red', 'small'));
         $this->table->add_row(array('Mary', 'blue', 'medium'));
@@ -53,10 +54,12 @@ Usage examples:
         echo $this->table->generate();
         echo "--------------";
 ?&gt;
-[/code]
+
+```
 The code to add into your Library folder:
 
-[code]
+```php
+
 &lt;?php 
 /**
  * Some helpers
@@ -152,4 +155,5 @@ Class MY_Table extends CI_Table {
     }
     
 }
-[/code]
+
+```

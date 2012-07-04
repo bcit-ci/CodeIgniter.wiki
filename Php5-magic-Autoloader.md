@@ -1,8 +1,10 @@
 [b]Advantages[/b]
 
-[code]
+```php
+
 define('PROGRESS', 'less work for myself :)');
-[/code]
+
+```
 
 * [color=red]Get Everything Everywhere[/color]: No more get_instance() for use CI inside model, library, helper, or view
 * [color=red]Lazy-load support[/color]: No more $this->load->something(). Resources automatically loads (only first time, only if needed)

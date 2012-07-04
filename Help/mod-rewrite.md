@@ -21,7 +21,8 @@ You need to perform the following steps to get this working:
 
 Create a new file named .htaccess and put it in your web directory
 
-[code]
+```php
+
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
@@ -55,7 +56,8 @@ Create a new file named .htaccess and put it in your web directory
 
     ErrorDocument 404 /index.php
 </IfModule>
-[/code]
+
+```
 
 The above configuration behaves as follows:
 
@@ -78,29 +80,45 @@ Note: Most Windows editors will assume that you are attempting to save an .htacc
 Note: If your site is placed in subfolder specify the path in the "RewriteBase /subfolder/" line.
 
 Note: When using the above example on some systems it may be necessary to specify the uri_protocol configuration value to achieve reliable results. (Otherwise values with periods that are passed via URI will be converted to underscores in CodeIgniter 1.7.1 eg: some.value becomes some_value)
-[code]$config['uri_protocol'] = 'QUERY_STRING';[/code]
+```php
+$config['uri_protocol'] = 'QUERY_STRING';
+```
 
 [h3]2. Set $config['index_page']  to an empty string[/h3]
-Open your [code]system/application/config/config.php[/code] and find the line that assigns $config['index_page'] a value, usually:
-[code]$config['index_page'] = "index.php";[/code]
+Open your ```php
+system/application/config/config.php
+``` and find the line that assigns $config['index_page'] a value, usually:
+```php
+$config['index_page'] = "index.php";
+```
 
 and change it to:
 
-[code]$config['index_page'] = '';[/code]
+```php
+$config['index_page'] = '';
+```
 
 Save the file.
 
 [h3]3. Make sure your apache has mod_rewrite activated[/h3]
 This means that the apache must be configured to load the mod_rewrite module (or it might have it compiled-in). For module inclusion, usually you have to look for a line like this in httpd.conf or a file loaded by it (hint: use some quick file search utility to grep files with lines containing 'rewrite' string):
 
-[code]LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so[/code]
+```php
+LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so
+```
 
 If you're running Apache2 type
-[code]a2enmod[/code] in the console and when prompted [code]rewrite[/code] to enable mod_rewrite.
+```php
+a2enmod
+``` in the console and when prompted ```php
+rewrite
+``` to enable mod_rewrite.
 
 On a Windows machine this line might look this way:
 
-[code]LoadModule rewrite_module modules/mod_rewrite.so[/code]
+```php
+LoadModule rewrite_module modules/mod_rewrite.so
+```
 
 If it is commented out (# in front), make sure to uncomment it and save the file. Checking if the corresponding module exists may be a good idea as well (but it usually does).
 
@@ -109,26 +127,30 @@ This means that apache is explicitly configured to allow .htaccess files to over
 
 It seems to be sufficient if you add these two lines to your <Directory> section where you configure the document root for your CI application:
 
-[code]
+```php
+
 <Directory "/some/absolute/path/htdocs">
 ...
 Options FollowSymLinks
 AllowOverride FileInfo
 ...  
 </Directory>
-[/code]
+
+```
 
 There might be other Options listed, just make sure you have [b]FollowSymLinks[/b] as well.
 
 Should you get a 500 Internal Server Error, try the following syntax:
-[code]
+```php
+
 <Directory "/some/absolute/path/htdocs">
 Options Indexes Includes FollowSymLinks MultiViews
 AllowOverride AuthConfig FileInfo
 Order allow,deny
 Allow from all
 </Directory>
-[/code]
+
+```
 
 [h3]5. Restart apache and test your application[/h3]
 
@@ -137,31 +159,43 @@ Allow from all
 Doesn't work? Ehrrr... well, do not give up; equip yourself with patience, double check all steps above and if it still does not work, post on the forum giving all details of your setup.
 
 [h3]How does URL rewriting work?[/h3]
-[code]
+```php
+
 <IfModule mod_rewrite.c>
 ...
 </IfModule>
-[/code]
+
+```
 Do what is inside only if Apache has the mod_rewrite feature (by in place compilation, or loaded module).
-[code]
+```php
+
 RewriteEngine On
-[/code]
+
+```
 Activate the URL rewriting engine, if not already done (in main Apache configuration file.
-[code]
+```php
+
 RewriteBase /
-[/code]
+
+```
 Define the part of the URL that won't change nor be used for rewriting. In fact, this part will be removed before processing, and prepended after processing. This's a good way to use subfolder-independent rewrite rules. For example, if your CodeIgniter index.php is placed in a virtual host directory, like /tests/, set RewriteBase to /tests/.
-[code]
+```php
+
 RewriteCond %{REQUEST_FILENAME} !-f
-[/code]
+
+```
 Condition to meet for RewriteRule activation. Here, we test if the requested filename does not exist.
-[code]
+```php
+
 RewriteCond %{REQUEST_FILENAME} !-d
-[/code]
+
+```
 Same as above, but we test for directory existence.
-[code]
+```php
+
 RewriteRule ^(.*)$ index.php/$1 [L]
-[/code]
+
+```
 If RewriteCond conditions are met, this rule will be applied. It inserts index.php before the requested URI. The $1 represents the part of string enclosed by parentheses in left expression. The [L] means that this rule is the last one if rule is applied (thus stopping rewriting).
 
 [h2]Configuring mod_rewrite in the httpd.conf file[/h2]
@@ -170,15 +204,18 @@ The Apache mod_rewrite docs say [quote]While URL manipulations in per-server con
 
 You can add something like this to your httpd.conf:
 
-[code]<IfModule mod_rewrite.c>
+```php
+<IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteCond %{REQUEST_URI} !^(/index\.php|/img|/js|/css|/robots\.txt|/favicon\.ico)
 RewriteRule ^(.*)$ /index.php/$1 [L]
-</IfModule>[/code]
+</IfModule>
+```
 
 [h2]Configuring mod_rewrite and virtual hosting with Apache 2.2[/h2]
 
-[code]<VirtualHost *>
+```php
+<VirtualHost *>
         ServerName www.mydomain.com
         DocumentRoot /path/to/ci/directory
         <Directory /path/to/ci/directory>
@@ -188,7 +225,8 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
                 RewriteCond %{REQUEST_FILENAME} !-d
                 RewriteRule ^(.*)$ index.php/$1 [L]
         </Directory>
-</VirtualHost>[/code]
+</VirtualHost>
+```
 
 [h2]Apache 2.2 Shared Host .htaccess to protect application and system folders[/h2]
 
@@ -196,7 +234,8 @@ First, you will need to remove all .htaccess files from the system and applicati
 
 Second, place an .htaccess file with the following code in it.
 
-[code]
+```php
+
 <IfModule mod_rewrite.c>
  
  # Enable URI Rewriting
@@ -213,7 +252,8 @@ Second, place an .htaccess file with the following code in it.
  RewriteRule ^(.*)$ index.php/$1 [L] 
 
 </IfModule>
-[/code]
+
+```
 
 If all is well, requests to the server should treat the application and system directories as if they don't exist and process all requests through index.php.
 Use this method only if you can not edit your virtual host settings directly.
