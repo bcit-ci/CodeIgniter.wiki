@@ -60,6 +60,18 @@ in there including your css and metadata stuff, for example:
 
 4. in your controller, if you are using MY_Controller you should extend MY_Controller not Controller. For the index function you should use this code to display your view:
 [code]
-        $this->template->build('index', $data);
+        $this->template->build('body', $data);
 [/code]
 where index is the view file application/views/index.php or if you are currently using a modular system like Modular Separation it will look in application/modules/modulename/views/index.php.
+
+
+
+
+5. the reference to the 'body' in the build() method above represents the view called body.php inside the module's views/ directory and so you should create it and add some content there
+
+
+
+
+[h4] Contact [/h4]
+Liran Tal <liran.tal@gmail.com>
+For any updates, improvements and bugs
