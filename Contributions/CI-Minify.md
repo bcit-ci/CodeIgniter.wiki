@@ -25,7 +25,7 @@ echo $this->minify->js->min($file);
 [code]
 $this->load->driver('minify');
 $file = 'test/css/colorbox.css';
-echo $this->minify->js->min($file);
+echo $this->minify->css->min($file);
 [/code]
 
 [b]Minify and combine an array of files.[/b] Useful if you need files to be in a certain order.
