@@ -82,4 +82,8 @@ $this->db->like('field',$this->input->post('queryString'));
 return $this->db->get('table', 10);    
 [/code]
 
+
+<b>Example</b>
+http://yfrog.com/9hscreensnapzp
+
 Enjoy!
