@@ -3,7 +3,7 @@
 
 DBVersion is a database versioning tool, used to keep track of database changes. It can also be used to make sure your development and production database are synchronized!
 [h2]Installation instructions[/h2]
-[b]1.[/b] Download DBVersion here: [[File:dbversionci-0.95.zip]], unzip contents to the application folder.
+[b]1.[/b] Download DBVersion here: [[File:dbversionci-0.96.zip]], unzip contents to the application folder.
 
 [b]2.[/b] Dump your current database structure and relevant data to a file, it will be version 0 of the DB.
 
@@ -13,7 +13,7 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 <dbversion>
     <version id="1">
         &lt;!-- Actions --&gt;
-        <createColumn name="customer.personalnr" type="varchar(20)" after="column" />
+        <createColumn name="customer.personalnr" type="varchar(20)" default="123" after="column" />
         <createIndex name="table.indexname" columns="column1,column2" primary="true" unique="true" />
         <dropColumn name="table.column" />
         <dropIndex name="table.indexname" />
