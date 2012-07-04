@@ -73,7 +73,7 @@ $DatabaseColumns['User']['modified'] = 'modified';
 ?&gt;
 [/code]
 
-Now you have to add the columns that are missing from Vanilla's user table to your User table. Hope I didn't mix anyone up there. It's simple, just run the following SQL code in your favorite Mysql Database management software, most likely it will be phpmyadmin, (Pay close attention to the warning):
+Now you have to add the extra columns in Vanilla's user table to your User table. Hope I didn't mix anyone up there. It's simple, just run the following SQL code in your favorite Mysql Database management software, most likely it will be phpmyadmin, (Pay close attention to the warning):
 WARNING: The "users" in this script should be replaced by your table name if it is something besides "users". 
 
 [code]
