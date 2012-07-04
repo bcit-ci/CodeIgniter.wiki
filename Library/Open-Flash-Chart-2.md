@@ -5,3 +5,4 @@ The file contains all you need (PHP5 only): [[File:ci_ofc2_factory.zip|ci_ofc2_f
 Just copy the contents of the ‘application’ folder into your application folder and the contents of the ‘www’ folder into your web root. It should work out of the box.
 
 [[Category:Contributions::Libraries::Charting|]]
+[[Category:Library::Charts|]]
