@@ -828,7 +828,6 @@ Enjoy ...
 (Kenzie)
 [h4]pdo_driver.php:[/h4]
 [code]    /**
-    /**
      * Field data query
      *
      * Generates a platform-specific query so that the column data can be retrieved
