@@ -100,7 +100,7 @@ class View
 } 
 [/code]
 
-[size=4]Usage:[/size]
+[size=5]Usage:[/size]
 
 Load the View library from application/libraries.
 [code]
@@ -162,7 +162,7 @@ Inside your master template
 
 [/code]
 
-[size=4]Objects[/size]
+[size=5]Objects[/size]
 The View Object can use other objects (including modules) to render a partial. Simply add a render() method to your object and load it like any partial.
 [code]
 
