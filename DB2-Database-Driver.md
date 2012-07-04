@@ -21,17 +21,18 @@ $db['default']['dbdriver'] = "db2u";
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-<b>DB2 Cataloged Connections</b>
-<b>Download</b>: [[File:db2c_v2.zip]]
+<b>DB2 Cataloged Connections - Updated by David Bates 05/19/2009</b>
+<b>Download</b>: [[File:db2c.zip]]
 
-Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 4 elements are defined properly in your database config file. All 4 elements are required to successfully connect, and use, especially the database name element. You'll notice that hostname is not really required, seeing as your database has been cataloged, simply enter a dummy value or 'localhost' to remind yourself of this.
+Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 4 elements are defined properly in your database config file. All 4 elements are required to successfully connect, and use, especially the database name element. You'll notice that hostname is not really required, seeing as your database has been cataloged, simply enter a dummy value or 'localhost' to remind yourself of this.  If you want to use the options array provide the desired options in the 'options' array segement.  The option show below is specifically for os/400 - i5/OS.
 
 $db['default']['username'] = "username";
 $db['default']['password'] = "password";
 $db['default']['database'] = "DBNAME";
 $db['default']['dbdriver'] = "db2c";
+$db['default']['options'] = array('i5_lib' => 'TSTDTA');
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>Download [[File:db2u_v2.zip]] (DB2 Uncataloged or Remote Driver)</b>
-<b>Download [[File:db2c_v2.zip]] (DB2 Cataloged Driver)</b>
+<b>Download [[File:db2c.zip]] (DB2 Cataloged Driver)</b>
