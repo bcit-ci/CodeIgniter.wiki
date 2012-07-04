@@ -106,6 +106,34 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
 
 
 
+
+
+
+[h2]Images[/h2]
+
+[i]Embedding graphic images, that kind of thing[/i]
+
+[h3]When I load an image in my code, it doesn't appear on the rendered page?[/h3]
+
+This is a hugely common problem, and 99 times out of ten it's because you are confused about paths.  This is very much a PHP / HTML problem, not a CodeIgniter one, but the following hints might help you resolve this.
+
+[b]First[/b] - look at the page source in your browser - this is the [b][i]most important and most useful thing[/i][/b] you can examine.  It'll give you very strong hints immediately as to what's going wrong.  You can cut-n-paste the img src component into another browser, and then start modifying it until you find a path that works.
+
+[b]Second[/b] - utilise the CI helpers, if you're not already.  For example, if you keep your images at [b]/assets/images[/b] then you can pull [b]foo.jpg[/b] in with this code (modify to taste) in your view:
+[code]
+&lt;?php
+    $foovar = "foo.jpg";
+    $img_array = array ("src"=> "/assets/images/". $foovar, "border"=>"0");
+    echo anchor (img($img_array));
+?&gt;
+[/code]
+
+
+
+
+
+
+
 [h2]Site moves and platform differences[/h2]
 
 [i]Relocating from GNU/Linux to Windows, changing databases engines, that kind of thing[/i]
