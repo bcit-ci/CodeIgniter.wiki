@@ -3,7 +3,7 @@
 This one is packed and it uses new version of validation class.
 [i]reCAPTCHA [b]2[/b][/i] is rewritten version of old reCAPTCHA and it uses new version of validation class (form_validation).
 
-[quote][b][u]Important![/u][/b] You must have account on reCAPTCHA.NET to get public and private keys. Without keys, this addon won't work!![/quote]
+[style=codeblock][b][u]Important![/u][/b] You must have account on reCAPTCHA.NET to get public and private keys. Without keys, this addon won't work!![/style]
 
 This package includes ReadMe and with Quick Start guide.
 
