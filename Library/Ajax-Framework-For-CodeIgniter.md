@@ -174,7 +174,7 @@ OR - a work around for that -
 Simply include file in the head of your HTML document:
 [code]cjax/core/js/cjax-[version].min.js[/code]
 
-Replace [version] with the current  version of the framework you are using.
+Replace [version] with the current  version of the framework you are using (for full version none minified remove the '.min' suffix.
 
 
 <h3>Event Request</h3>
