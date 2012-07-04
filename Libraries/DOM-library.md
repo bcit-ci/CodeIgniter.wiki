@@ -54,7 +54,7 @@ For root elements (to be valid XML you must have a root element!):
 $root = $this->domlib->domRoot('root', $doc);
 [/CODE]
 
-The first parameter sets the name of the element, and the second parameter appends the root element to the DOMDocument.
+The first parameter sets the name of the element, and the second parameter appends the root element to the DOMDocument; the third parameter sets the [b]value[/b] of the element.
 
 For regular elements you would do this:
 [CODE]
@@ -70,7 +70,14 @@ Now say you wanted an attribute on your element, you would do this:
 $this->domlib->domAttribute('id', $somelement, 'uniqueId');
 [/CODE]
 
-This, so far, is what our document on output would look like this:
+Now to output all of this as an XML file we would do this:
+[CODE]
+$this->domlib->save('example.xml');
+[/CODE]
+
+The parameter is simply a string for the name (including extension) you wish to save the Document as or to. If it does not exist it will create it, if it does exist it will overwrite it (if it has the permissions to do so).
+
+This, so far, is what our document on output would look like if you opened up the XML file:
 [CODE]
 &lt;?xml version="1.0" encoding="ISO-8859-1"?&gt;
 <root>
