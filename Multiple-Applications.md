@@ -3,11 +3,11 @@
 CodeIgniter is distributed with one application in mind, but is ready to accommodate multiple applications on a given site. However, because the [color=blue]/application/[/color] folder is inside of the [color=blue]/system/[/color] folder, this leads some to think you need to have multiple installations of the system files. Let's look at how this can be done.
 
 Support for multiple applications is simply a matter of:
-[code]
+[b]
 * having multiple application folders
 * having one front controller (index.php) per application,
     or some other crafty way of mimicking this.
-[/code]
+[/b]
 
 Let's start by reviewing CodeIgniter's default file layout (currently v1.5.3). When you download the distribution and extract the archive, you end up with this layout:
 [code]
@@ -61,7 +61,7 @@ or like this:
 
 So long as you update your index.php files to map to the correct folders, everything will continue to work correctly.
 
-[size=3][color=red]Review & Some Final Thoughts[/color][/size]
+[size=4][color=red]Review & Some Final Thoughts[/color][/size]
 Now you know how to:
 - create multiple application folders
 - rearrange the folders without breaking the framework
