@@ -22,6 +22,7 @@ The pros of the latter is that it's a simple and immediately effective change, a
 
  [b]o[/b]  [[I want to take my site offline for maintenance - jedd | Jedd's take]] - using CLI and a file/name swap,
  [b]o[/b]  [[I want to take my site offline for maintenance - rogierb | Rogierb's take]] - using a pre-system hook
+ [b]o[/b]  [[I want to take my site offline for maintenance - natebot | Natebot's take]] - using .htaccess
  [b]o[/b]  [[I want to take my site offline for maintenance - your-CI-login-name-goes-here | {Your CI login-name goes here} take?]] - description of your approach goes here ...
 
 
