@@ -166,7 +166,7 @@ To initialize the JavaScript library included with Cjax, include file in the hea
 
 OR
 
-You can have the $ajax object do it for you, simply in the <b>HEAD</b> of the HTML page do:
+You can have the [code]$ajax[/code] object do it for you, simply in the <b>HEAD</b> of the HTML page do:
 
 [code]echo $ajax->init();[/code]
 
