@@ -127,7 +127,6 @@ class Example extends Controller
 
 [h3]Download and further information[/h3]
 
-You can download it here: [url=http://www.orchadea.com/dl/domlib.php.zip]domlib.php.zip[/url]
-[i]Note: you should save it by right-clicking and selecting 'Save link as'[/i]
+Download is not available, I am having hosting issues - if there is enough demand for it, or someone is willing to host it, PM me through the forums! (Iksander)
 
 The forum topic is here: [url=http://codeigniter.com/forums/viewthread/50082/]DOMLib thread[/url]
