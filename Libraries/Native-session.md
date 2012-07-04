@@ -184,3 +184,5 @@ $obj->ci_is_loaded[] = 'session';
 
 ?&gt;
 [/code]
+
+[[Category:Libraries]]
