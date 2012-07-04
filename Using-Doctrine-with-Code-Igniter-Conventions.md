@@ -14,7 +14,7 @@ system/application/libraries/doctrine/lib/Doctrine/
 
 [h3]2. Add the config file[/h3]
 
-Create a new file in [url]system/application/config/[/url] named `doctrine.php`. This file should contain the following:
+Create a new file in `system/application/config/` named `doctrine.php`. This file should contain the following:
 
 [code]
 define('DOCTRINE_PATH', APPPATH . 'libraries' . DIRECTORY_SEPARATOR . 'doctrine' . DIRECTORY_SEPARATOR . 'lib');
@@ -36,7 +36,7 @@ This is pieced together from the sandbox example and uses the default MAMP datab
 
 [h3]3. Install the custom loader[/h3]
 
-In [url]system/application/libraries/[/url] you'll need to edit `MY_Loader.php`. If the file doesn't exist create it with the following shell:
+In `system/application/libraries/` you'll need to edit `MY_Loader.php`. If the file doesn't exist create it with the following shell:
 
 [code]
 class MY_Loader extends CI_Loader {
@@ -106,7 +106,7 @@ class Welcome extends Controller {
 
 [h3]5. Using Migrations[/h3]
 
-First you'll need to set up the command line interface of Doctrine by creating a file named `doctrine` in your [url]system/application/[/url] directory. In it place the following code. ALSO, make sure you replaced out all instances of APPPATH in your `config/doctrine.php` with the full application path as noted above.
+First you'll need to set up the command line interface of Doctrine by creating a file named `doctrine` in your `system/application/` directory. In it place the following code. ALSO, make sure you replaced out all instances of APPPATH in your `config/doctrine.php` with the full application path as noted above.
 
 [code]
 #!/usr/bin/env php
@@ -135,7 +135,7 @@ CREATE TABLE `migration_version` (
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 [/code]
 
-Finally, create the actual migration in a file named `001_create_songs.class.php` inside [url]system/application/migrations/[/url] and add the following:
+Finally, create the actual migration in a file named `001_create_songs.class.php` inside `system/application/migrations/` and add the following:
 
 [code]
 &lt;?php
