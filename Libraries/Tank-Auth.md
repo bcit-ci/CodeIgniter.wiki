@@ -32,6 +32,7 @@ The key points of the library are:
   * CAPTCHA support (CI-native and reCAPTCHA are available).
   * HTML or plain-text emails.
 
+
 Tank Auth is tested in CI 1.7.0, but should be working for above version.
 
 
