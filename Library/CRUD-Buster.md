@@ -6,7 +6,7 @@ libraries/CRUD_Buster.php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*****
   * Code_Generator quickly creates CRUD forms
-  * @author     Kevin Sawicke
+  * @author     KMScreative
   * @email      webmaster@kmscreative.com
   * @filename   CRUD_Buster.php
   * @title      CRUD_Buster
