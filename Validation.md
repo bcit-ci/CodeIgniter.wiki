@@ -15,8 +15,9 @@ numeric     No     Returns FALSE if the form element contains anything other tha
 valid_email     No     Returns FALSE if the form element does not contain a valid email address.      
 valid_ip     No     Returns FALSE if the supplied IP is not valid.
 [/code]
-[code]
+
 [size=3]MY_Validation[/size]
+[code]
 no_space     No     Returns FALSE if the supplied post contains spaces.
 [/code]
 
