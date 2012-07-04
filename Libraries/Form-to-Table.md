@@ -31,29 +31,66 @@ function addPage()
 [/code]
 
 [[Form to Table]]
-Just save this in a helper file:
+Just save this in a libraries file as MY_Table.php
 [code]
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+class MY_Table extends CI_Table {
+    
+    function __construct()
+    {
+        parent::CI_Table();
+    }
+
     function form_table($form)
     {
         $return = '<table style="width: auto;"><tr><td>';
-        $this->load->library('table');
-        $this->table->set_template(table_form());
+        $this->set_template($this->form_table_tmpl());
         foreach($form as $k=>$v){
             if(is_numeric($k)){
                 $head = array_keys($v);
-                $this->table->set_heading($head);
-                $return .= $this->table->generate($v);
+                $this->set_heading($head);
+                $return .= $this->generate($v);
             }else{
-                $this->table->set_heading($k);
-                $this->table->add_row($v);
-                $return .= $this->table->generate();
+                $this->set_heading($k);
+                $this->add_row($v);
+                $return .= $this->generate();
             }
             
-            $this->table->clear();
+            $this->clear();
         }
         $return .= '</td></tr></table>';
         return $return;
     }
+    
+    
+    function form_table_tmpl()
+    {
+        return array (
+            'table_open'          => '<table class="form">',
+            
+            'heading_row_start'   => '<tr class="form">',
+            'heading_row_end'     => '</tr>',
+            'heading_cell_start'  => '<th class="form">',
+            'heading_cell_end'    => '</th>',
+            
+            'row_start'           => '<tr class="form">',
+            'row_end'             => '</tr>',
+            'cell_start'          => '<td class="form">',
+            'cell_end'            => '</td>',
+            
+            'row_alt_start'       => '<tr class="form">',
+            'row_alt_end'         => '</tr>',
+            'cell_alt_start'      => '<td class="form">',
+            'cell_alt_end'        => '</td>',
+            
+            'table_close'         => '</table>'
+            );
+    }
+    
+}
+
+?&gt;
 [/code]
 
 
@@ -64,33 +101,6 @@ table.form {
 }
 [/code]
 
-This is the template, which only adds the class="form" value:
-[code]
-function table_form()
-{
-    return array (
-        'table_open'          => '<table class="form">',
-        
-        'heading_row_start'   => '<tr class="form">',
-        'heading_row_end'     => '</tr>',
-        'heading_cell_start'  => '<th class="form">',
-        'heading_cell_end'    => '</th>',
-        
-        'row_start'           => '<tr class="form">',
-        'row_end'             => '</tr>',
-        'cell_start'          => '<td class="form">',
-        'cell_end'            => '</td>',
-        
-        'row_alt_start'       => '<tr class="form">',
-        'row_alt_end'         => '</tr>',
-        'cell_alt_start'      => '<td class="form">',
-        'cell_alt_end'        => '</td>',
-        
-        'table_close'         => '</table>'
-        );
-}
-
-[/code]
 
 
 If you need help or even better have improvements let me know, please.
