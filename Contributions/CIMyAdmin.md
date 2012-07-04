@@ -1,6 +1,6 @@
 [[Category:Contributions::Applications::Database]]
-[b][color=green][url=http://cimyadmin.net/wiki/Download/] Essential Release 03.b2[/url] is out. (Apr 11th, 2009, 10:39PM)[/color][/b]
 [h3]Developmental replacement for PHPMyAdmin built on the Code Igniter Framework.[/h3]
+[h4][color=green]Latest release: [url=http://cimyadmin.net/wiki/Download/]03.b2[/url] (Apr 11th, 2009, 10:39PM)[/color][/h4]
 The days of [b]PHPMyAdmin[/b] are numbered, and the count-down just reached 0. I appreciate what [b]PHPMyAdmin[/b] has done for the community, but all good things must come to an end. With death, comes rebirth. [b]CIMyAdmin[/b] is the new child. A cleaner, faster, better, stronger MySQL Administration tool. [b]CIMyAdmin[/b] is built on the light-weight [url= http://codeigniter.com/] Code Igniter Framework[/url]. it is designed with  simplicity, elegance, and power in mind. It isn't tied to stigmas of the past, and in looking to the future, supports the latest and greatest of technologies. For those of you running on legacy systems, you're limited to legacy software.
 
 It's time for a breath of fresh air. It's time for [url=http://cimyadmin.net/]CIMyAdmin[/url]!
