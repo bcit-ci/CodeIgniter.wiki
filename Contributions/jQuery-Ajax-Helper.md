@@ -7,7 +7,7 @@ for it for CodeIgniter. So, I decided to write my own and contribute back to the
 Setup:
 
 
-1) You can download the files here: [[File:jquery-helper.zip]]
+1) You can download the files here: [[File:jquery-helper-v0.2.zip]]
 
 2) Place jquery_helper.php in your application/helpers/ folder.
 
