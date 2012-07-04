@@ -1,4 +1,4 @@
-[[Category:Libraries]]
+[[Category:Libraries::AMF]]
 This is a clean Codeigniter AMFPHP Library, we do not use Zend, Hooks, bootstraps or hacks - really, we promise.
 
 At first glance there is a lot to digest, but it is actually a pretty simple installation and is basically just replacing the gateway file with a CI controller
