@@ -3,6 +3,8 @@ Code Igniter Richmail Library version 0.1
 By Jan Willem Penterman <jw@shapers.nl> (Genoil on codeigniter.com)
 September 29, 2006
 
+[[File:richmail-0.1.zip]]
+
 Features:
 -------------
 This library extends the Email library, adding the following functions:
