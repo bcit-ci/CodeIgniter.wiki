@@ -51,29 +51,4 @@ private $db2;
     }
 
     function index(){
-        $sql = $this->db2->query('SELECT * FROM db_table');
-        if (PEAR::isError($sql)) {
-            die($sql->getMessage());
-        }
-
-        echo "<table>";
-        while (($row = $sql->fetchRow())) {
-                echo "<tr>";
-                echo "<td>".$row['0']."</td>";
-                echo "<td>".$row['1']."</td>";
-                echo "<td>".$row['2']."</td>";
-            echo "</tr>";        
-        }
-        echo "</table>";
-        $sql->free();
-    }
-}[/code]
-Adjust the database table name in above query.
-
-<b>Done :: now check the working status of your controller</b>
-
-[h3]Download[/h3]
-[[File:MDB2.zip]]
-
-[h3]Category[/h3]
-[[Category:Database]]
+        $sql = $this->db2->query('SELECT * FROM db_tabl
