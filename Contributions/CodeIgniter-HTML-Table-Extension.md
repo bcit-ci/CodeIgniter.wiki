@@ -275,9 +275,8 @@ id    | date
 2#joe | 2009-10-31
 3#sam | 2009-09-15
 [/code]
-This will also work on already merged columns.
 
-If you would like to format a column you must first create a function that accepts the value of a table cell and always returns a value.  If no operation was done on the value then you should just return it.
+If you would like to format a column you must first create a function that accepts the value of the table cell you wish to change. Make sure the function always returns a value.  If no operation was done on the value then you will most likely want to return it.
 
 This function will reformat a date value using codeigniters mdate function. For the sake of simplicity lets assume I have already loaded the date helper.
 [code]
@@ -299,4 +298,4 @@ id    | date
 2#joe | 10/31/2009
 3#sam | 09/15/2009
 [/code]
-Note formatting only works on individual columns.
+Note formatting only works on individual columns.We could not combine the name and date columns then use a single formatting function to change them both.  We would need two formatting functions one that changed the name and one that changed the date then merge them.
