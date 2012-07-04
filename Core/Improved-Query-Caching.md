@@ -207,3 +207,32 @@ $this->db->cache_delete_all();
 $this->db->cache_delete_all($mode);
 //$mode can either be "controller", "model", "table" or "key".
 ?&gt;[/code]
+ 
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
+ 
+[size=4][b]These are the functions I either added or modified in DB_driver.php:[/b][/size]
+
+[code]function CI_DB_driver($params)
+function controller_cache_on()
+function controller_cache_single($controller_name = NULL, $controller_function = NULL)
+function model_cache_single($model_name = NULL, $model_function = NULL)
+function table_cache_single($table_names = NULL)
+function ar_table_cache_on($table_names = array())
+function key_cache_on($key_name = NULL)
+function controller_cache_delete($controller_name = '', $controller_function = '')
+function model_cache_delete($model_name = '', $model_function = '')
+function table_cache_delete($table_name = '')
+function key_cache_delete($key_name = NULL)
+function cache_on() //Deprecated
+function cache_off()
+function cache_delete($segment_one = '', $segment_two = '') //Deprecated
+function cache_delete_all()[/code]
+ 
+[size=4][b]And these are the functions I either added or modified in DB_cache.php:[/b][/size]
+
+[code]function read($sql)
+function write($sql, $object)
+function _get_tables_from_ar()
+function delete_cache_files($mode = NULL, $criteria = NULL, $cache_dir = NULL, &$cache_files = array())
+function delete($segment_one = '', $segment_two = '')
+function delete_all($mode = '')[/code]
