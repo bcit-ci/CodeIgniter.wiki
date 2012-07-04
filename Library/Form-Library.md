@@ -11,7 +11,7 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
 
 [b]Example Usage:[/b]
 [code]$this->load->library('form');
-$this->form->load('login') // Path is relative to APPPATH/data/forms/, ".xml" automatically appended
+$this->form->load('login') // Relative to APPPATH/data/forms/, ".xml" appended
 if ($data = $this->form->post_data()) {
   print_r($data);
 }
