@@ -157,7 +157,7 @@ class MY_Table extends CI_Table
                         if(array_key_exists($cell_key, $this->merge_columns))
                         {
                             $cell .= $this->merged_delimiter;
-                            $cell .= $this->_format_cell($cell_key, $row[$this->merge_columns[$cell_key]]);
+                            $cell .= $this->_format_cell($this->merge_columns[$cell_key], $row[$this->merge_columns[$cell_key]]);
                         }
                         $out .= $cell;
                         $out .= $this->template['cell_'.$name.'end'];
@@ -299,4 +299,4 @@ id    | date
 2#joe | 10/31/2009
 3#sam | 09/15/2009
 [/code]
-Note formatting only works on merged cells after they have been merged so were you to merge the name column and the date column the format date function would fail.
+Note formatting only works on individual columns.
