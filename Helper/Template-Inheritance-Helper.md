@@ -4,7 +4,7 @@
 
 [h3]CONFIGURATION:[/h3]
 
-
+[pre]
 If you are using Code Igniter, you shouldn't have to do anything
 
 
@@ -24,7 +24,7 @@ If you don't do this, you'll have add the path to your files to your extend() ca
 
 Then just include this file somehow. Cod Igniter users can drop it into their 'helpers' - dir
 and make sure that it gets loaded (via autoload or manually).
-
+[/pre]
 
 
 [h3]QUICK TUTORIAL:[/h3]
