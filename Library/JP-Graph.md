@@ -1,6 +1,6 @@
 [[Category:Library]] | [[Category:Library::External]] | [[Category:Library::Charts]]
 
-[h3]Introduciton[/h3]
+[h3]Introduction[/h3]
 This is a brief summary of how to integrate the JpGraph charting library with CodeIgniter. JpGraph is a comprehensive charting package with support for over 15 chart types. The [url=http://www.aditus.nu/jpgraph/]source code is available[/url] for download (there are separate versions for PHP4 and PHP5).  Keep in mind that JpGraph has a very large codebase, so be sure to include only the specific libraries you need for each chart.
 
 [i]Note: This example was tested using Windows, Apache 2 w/mod_rewrite, PHP 5.1, CodeIgniter 1.5.2[/i]
@@ -84,10 +84,51 @@ class Chart extends Controller {
 &lt;title&gt;&lt;?=$title?&gt;&lt;/title&gt;
 &lt;/head&gt;
 <h1>&lt;?=$heading?&gt;</h1>
-<img src="&lt;?= base_url(). "$graph"?&gt;"/>
+<img src="&lt;?= base_url(). "/>
 &lt;/body&gt;
 &lt;/html&gt;[/code]
 
 That’s it!  On my configuration, I run the file as http://charting/chart (using an apache virtual host, mod_rewrite, and $config[’base_url’] = “http://charting”; and $config[’index_page’] = “”;
 
 There are clearly many improvements that can be made to the code (e.g. models, more dynamic plugin structure, etc.).
+
+[h3]Update for Codeigniter 2+[/h3]
+This tutorial was useful but some updates had to be made for the changes in codeigniter 2+ with the removal of the plugins folder.
+• copied contents of the src folder to "application/libraries/jpgraph"
+• created a file "application/libraries/Jpgraph.php"
+
+[code]
+&lt;?php
+class Jpgraph {
+    function linechart($ydata, $title='Line Chart')
+    {
+        require_once("jpgraph/jpgraph.php");
+        require_once("jpgraph/jpgraph_line.php");    
+        
+        // Create the graph. These two calls are always required
+        $graph = new Graph(350,250,"auto",60);
+        $graph->SetScale("textlin");
+        
+        // Setup title
+        $graph->title->Set($title);
+        
+        // Create the linear plot
+        $lineplot=new LinePlot($ydata);
+        $lineplot->SetColor("blue");
+        
+        // Add the plot to the graph
+        $graph->Add($lineplot);
+        
+        return $graph; // does PHP5 return a reference automatically?
+    }
+}
+[/code]
+• in my controller construct
+[code]$this->load->library('jpgraph');[/code]
+• and instead of
+
+[code]$graph = linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required[/code]
+
+call the function as so:
+
+[code]$graph = $this->jpgraph->linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required[/code]
