@@ -29,8 +29,11 @@ class Blog extends Controller {
 
     function blog_read($id)
     {
-      $data['title'] = 'Title '. $id;
-      $this->load->view('blog_read',$data);  // Note: return is NOT required.
+        $data['title'] = 'Title '. $id;
+
+        $this->load->view('blog_read',$data);  //return is NOT required for views.
+
+        return $some_data;    //return CAN be used if needed.
     }
 }
 ?&gt;
