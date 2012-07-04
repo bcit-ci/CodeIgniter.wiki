@@ -6,7 +6,7 @@ This wiki is for CI 1.5.4. I assume it has to work with 1.5.3, but can't confirm
 
 I recently came across the problem where a search engine only indexed one language on my website, even with Roland Blochberger's language selector found here: [[ Language Selection]].
 
-Here is how I got around it:
+Here is how I got around it: (see a working model here: [[http://www.ci3.ca]]
 
 In the httpdocsroot of your CodeIgniter installation, make as many copies of the index.php file as you have languages. For example, I made copies for french and english as such:
 index_french.php and
