@@ -1,10 +1,10 @@
-after integrating a few different forums with CI via FAL and CI_Auth, and realizing that there was literally nothing released as far as forum native in CI...i decided to try and start one. Below is the source for the database, model and controller for what i have so far. attached below that is a link for everything including the views, javascript, and helpers. it's by no means finished, i've just been writing code for like a month straight and wanted to release it before i go on hiatus incase anyone wanted to extend to it or critique my coding style. 
-
-*UPDATE*
-a bug with a blank line after the config/forums.php which caused headers to be malformed has been fixed.
+after integrating a few different forums with CI via FAL and CI_Auth, and realizing that there was literally nothing released as far as forum native in CI...i decided to try and start one. it's by no means finished, i've just been writing other code for like a month straight and wanted to release it before i go on hiatus in case anyone wanted to extend to it or critique my coding style. 
 
 a live version can be found [url=http://chris.markup2go.com/dev/sites/cherry]here[/url]
-The public source is currently outdated, i will be re-releasing with all the updates(avatars, signatures, email notifications/subscriptions/watching users posts...etc)
+
+registration is open if you would like to test it out as some functionality requires you to be logged in. it requires e-mail verification, and the avatar, signature and profile information can be updated if you click a username from any of the links for a thread/post, and use the "update profile info" link.
+
+The public source is currently outdated, i will be re-releasing with all the updates(avatars, signatures, email notifications/subscriptions/watching users posts...etc) though i will e-mail what i have so far upon request.
 
 this would be my first set of released code, and its still in the early stages of development, this is more of a frame for it than anything else, though it is currently functional....so i'm definitely welcome to any corrections/comments/fixes.
 
