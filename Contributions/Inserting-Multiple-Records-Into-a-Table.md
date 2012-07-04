@@ -1,3 +1,5 @@
+[[Category:Library::Database]]
+
 Inserting multiple records into a database table at once is something that is not currently handled by CodeIgniter's database methods.
 
 In the event that many records need to be inserted into a table, a significant performance increase can be gained by executing a large query with multiple rows being inserted instead inserting rows in individual queries. 
