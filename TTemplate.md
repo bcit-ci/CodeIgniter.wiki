@@ -197,4 +197,4 @@ class TTemplate
 
 }
 [/code]
-Hope this is useful to you, any feedback would appreciated. Emil Dragu<emildragu@yahoo.ro>.
+Hope this is useful to you, any feedback would appreciated. Emil Dragu<emildragu@yahoo.com>.
