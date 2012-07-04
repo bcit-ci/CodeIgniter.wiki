@@ -61,6 +61,8 @@ $foo = $this->db->insert_id();
 
 
 
+
+
 [h2]Design[/h2]
 
 [i]Architecture of your application, what goes where, design patterns, that kind of thing[/i]
@@ -106,6 +108,23 @@ A Rails-Style ActionView library and helper called Ocular has a [url=http://code
 A thread for a View library (author tested with Matchbox) [url=http://codeigniter.com/forums/viewthread/67028/]http://codeigniter.com/forums/viewthread/67028/[/url]
 
 
+
+
+
+
+
+[h2]Errors[/h2]
+
+[i]Frequently Seen Error messages, that kind of thing[/i]
+
+[h3]Headers already sent ...[/h3]
+9 times out of 10, this error is caused by one of:
+
+ * whitespace after a closing ?&gt; tag,
+ * whitespace before a &lt;?php opening tag at the start of one of your files
+ * residual debugging echo (print_r, var_dump, etc) in your non-view files
+
+The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your libraries, models, controllers and helpers.  Check those files for any whitespace at the start of the file.  Check for echo/print_r/var_dump/etc functions - usually you'll see the output of those on-screen before the error message, in any case.
 
 
 
