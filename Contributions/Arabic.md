@@ -14,3 +14,5 @@
 <a href="aimadj.blogspot.com">http://aimadj.blogspot.com</a>
 
 ولتصحيح أو إضافة اي ملف جديد المرجو المشاركة في تتمت عملية التعريب
+
+[[Category:Contributions::Languages]]
