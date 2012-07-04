@@ -27,4 +27,5 @@ I feel we don't have enough sample code so here is one from me on how to get stu
         $this->load->view('layout/blank', $this->tpl);
     }
 [/code]
+And this is what it looks like unformatted. You can use css to change the look
 [[Image:Screenshot.gif]]
