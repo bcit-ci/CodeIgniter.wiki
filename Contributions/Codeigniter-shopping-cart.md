@@ -70,6 +70,7 @@ I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for t
 <h2>Download</h2>
 
 <a href="http://www.box.net/shared/8svdaaay28">Click here to take you to download v1.0</a>
+<a href="http://www.okadadesign.no/blog/?page_id=1061">Download Page for v1.1</a>
 
 <h2>Back-end</h2>
 <p>http://127.0.0.1/codeigniter_shopping/index.php/welcome/verify</p>
