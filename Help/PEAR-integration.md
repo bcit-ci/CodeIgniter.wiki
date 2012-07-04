@@ -27,7 +27,8 @@ To use some of PEARs Libraries in Codeigniter you need to create a new folder.
 You must copy the PEAR.php to this directory. 
 [code]system/application/pear/PEAR.php[/code]
 
-Then you copy some more PEAR-Directories and Classes, for example:
+Then you copy some more PEAR-Directories and Classes. Pay attention to dependencies!
+Example:
 [code]system/application/pear/HTTP/Request.php
 system/application/pear/Net/Socket.php
 system/application/pear/Net/URL.php[/code]
