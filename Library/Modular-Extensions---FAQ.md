@@ -30,7 +30,7 @@ class Blog extends Controller {
     function blog_read($id)
     {
       $data['title'] = 'Title '. $id;
-      $this->load->view('blog_read',$data);
+      $this->load->view('blog_read',$data);  // Note: return is NOT required.
     }
 }
 ?&gt;
