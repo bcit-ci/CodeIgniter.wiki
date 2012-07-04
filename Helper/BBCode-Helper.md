@@ -1,6 +1,6 @@
 [[Category:Helper::Community]] | [[Category:Helper::Text]]
 
-Use this helper to parse strings and turn BBCode style tags into basic HTML with settings available to offer protection from reprbate types who post enourmous images.
+Use this helper to parse strings and turn BBCode style tags into basic HTML with settings available to offer protection from reprobate types who post enormous images.
 
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -49,11 +49,11 @@ function parse_bbcode($str = '', $max_images = 0)
   "<strong>\\1</strong>",
   "<em>\\1</em>",
   "<u>\\1</u>", 
-  "<img src=\"\\1\"".$str_max.">", 
-  "<a href=\"\\1\" target=\"_blank\">\\1</a>", 
-  "<a href=\"\\1\" target=\"_blank\">\\2</a>",
-  "<a href=\"\\1\" target=\"_blank\">\\1</a>", 
-  "<a href=\"\\1\" target=\"_blank\">\\2</a>" 
+  "<img >", 
+  "<a >\\1</a>", 
+  "<a >\\2</a>",
+  "<a >\\1</a>", 
+  "<a >\\2</a>" 
  ); 
  
  return preg_replace($find,$replace,$str);
