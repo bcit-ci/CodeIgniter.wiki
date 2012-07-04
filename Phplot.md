@@ -370,3 +370,7 @@ graph_index.php
 &lt;?=$graph_img2?&gt;
 
 [/code]
+
+<b>Download the example files</b>
+
+<a href="http://codeigniter.com/wiki/bea57f039c164e8b8d57f548b3b3a8fd/">Download</a>
