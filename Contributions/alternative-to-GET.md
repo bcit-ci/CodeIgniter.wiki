@@ -27,3 +27,5 @@ To get the values from your request
 $request=getRequests();
 echo $request['request1'];
 echo $request['request2'];
+
+This function simply loops through the uri segements and picks up only elements with the nation request:value and returns the request array
