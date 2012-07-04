@@ -51,4 +51,4 @@ Test it and post your feedbacks on the [url=http://www.codeigniter.com/forums/vi
 
 [[Unstable Updates]]
 
-[[Category:Libraries::Authentication]]
+[[Category:Libraries::Authorization]]
