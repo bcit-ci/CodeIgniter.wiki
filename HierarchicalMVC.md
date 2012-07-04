@@ -25,8 +25,11 @@ Another solution would be to use a dedicated page/controller that just outputs t
 [h3]Installing and Using HierarchicalMVC[/h3]
 
 To install HierarchicalMVC, just add the HierarchicalMVC.php file provided below in [b]application/libraries[/b]
-To use the library, just call the controller with it's parametters as you would normally do in the browser url:
-[code]$this->hierarchicalmvc->get_page('welcome');[/code]
+To use the library, just load and call the controller with it's parametters as you would normally do in the browser url:
+[code]
+$this->load->library('HierarchicalMVC');
+$this->hierarchicalmvc->get_page('welcome');
+[/code]
 This line of code loads the contents of the default "welcome" controller that comes with CI at the position wher the line was called.
 
 [b]application/libraries/HierarchicalMVC.php[/b]
@@ -63,7 +66,7 @@ class HierarchicalMVC extends CI_Loader
     $CI =& get_instance();
 
     // get the uri to be used to access by http at localhost
-    $uri =    $CI->config->item('base_url').
+    $uri = $CI->config->item('base_url').
         $CI->config->item('index_page').
         "/$path";
 
