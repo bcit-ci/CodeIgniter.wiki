@@ -125,10 +125,10 @@ class Messages extends MY_Model
 ...
 [/code]
 
-Once you do this, you can now use the method insert_rows(). Documentation of the function is provided in the PHPDoc block.
+Once you do this, you can use the insert_rows() method . Documentation of the function is provided in the PHPDoc block.
 
 
 [h3]Last Notes[/h3]
-It is still suggested that if you have to insert a number of rows nearing upwards of 1,000, that you put thought into whether you want to page through the data being inserted (and insert 1,000 at a time). Otherwise, you may run the risk of exceeding MySQL's (or you DB of choice's) maximum packet size.
+It is still suggested that if you have to insert a number of rows greater than 1,000, that you put thought into whether you want to page through the data being inserted (and insert 1,000 at a time). Otherwise, you may run the risk of exceeding MySQL's (or you DB of choice's) maximum packet size.
 
 -- Stub --
