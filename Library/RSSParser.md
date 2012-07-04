@@ -2,8 +2,6 @@ I have created this page to document the RSSParser library I have put together. 
 
 The RSS parsing was adapted closely from here
 (http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-simple-way)
-(I can't get the url bbcode to work however I try!).
-
 
 Because the class is loading an externally hosted file performance van very wildly so I have added some simple caching into the class.
 
