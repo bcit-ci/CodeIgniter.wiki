@@ -15,11 +15,12 @@ $this->load->library('google_maps_markers'); // load the class
 $this->google_maps_markers->initialize();   // initialize the class
         
 $markers = array (  // provide some markers with appropriate information
-    "1"  => array ( "image" => "image5",
-                    "title" => "Home",
-                    "lat" =>  46.55413079,
-                    "lng" => -72.12170362,
-                    "contentString" => "<h1>Home</h1>Where Google Maps Markers Class was written" ) );        
+    "1"  => array ( 
+            "image" => "image5",
+            "title" => "Home",
+            "lat" =>  46.55413079,
+            "lng" => -72.12170362,
+            "contentString" => "<h1>Home</h1>Where Google Maps Markers Class was written" ) );        
 $data['google_maps_markers'] = $this->google_maps_markers->create_map($markers);
 $this->load->view('container_google_maps_markers', $data); // load the view
 [/code]
