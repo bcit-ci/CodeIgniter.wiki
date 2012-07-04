@@ -89,6 +89,16 @@ AllowOverride FileInfo
 
 There might be other Options listed, just make sure you have [b]FollowSymLinks[/b] as well.
 
+Should you get a 500 Internal Server Error, try the following syntax:
+[code]
+<Directory "/some/absolute/path/htdocs">
+Options Indexes Includes FollowSymLinks MultiViews
+AllowOverride AuthConfig FileInfo
+Order allow,deny
+Allow from all
+</Directory>
+[/code]
+
 [h3]5. Restart apache and test your application[/h3]
 
 [b]Works? Congratulations![/b]
