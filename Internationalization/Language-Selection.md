@@ -5,14 +5,14 @@ The entries of the browser's list usually are predefined by the language variant
 
 In general your web site will not support all languages of the world. So you configure the supported languages and the directories that contain the necessary CodeIgniter language files. The language detection tries to find a supported language that is in the browswer's list. If that fails, a configured default language is used.
 
-Additionally you can insert a view element for language selection at some position of your web page that allows to override the initial setting. To persist this overridden language selection a cookie is used. For this selection a flashdata supporting CodeIgniter Session library is necessary, e.g. [[Native session]], [[DB Session]] or [[OB Session]].
+Additionally you can insert a view element for language selection at some position of your web page that allows to override the initial setting. To persist this overridden language selection a cookie is used. For this selection a flashdata supporting CodeIgniter Session library is necessary, e.g. [[DB Session]], [[OB Session]], etc.
 
 The language selection results in a change of the standard Code Igniter language configuration ($config['language']), so no further modifications of your web application is necessary.
 
 [b]Requirements[/b]
-  * CodeIgniter 1.5.2
-  * [[Native session]] or [[DB Session]] or [[OB Session]]
-  * PHP of course - Alas, I can test it on PHP 5.1.6 only but it also should run smoothly on PHP 4.3+.
+  * CodeIgniter 1.5.2, 1.5.3
+  * [[DB Session]], [[OB Session]], etc.
+  * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.4[/url], 5.1.6, and [url=http://php5ci.blochberger.us/]5.2.1[/url].
 
 [b]See It Run[/b]
 You can find a demo site [url=http://lang_select.blochberger.us/]here[/url].
@@ -65,7 +65,7 @@ $this->output->set_header('Content-Type: text/html; charset=UTF-8');
 
 
 [b]Further Documentation[/b]
-Please find more documentation [url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select]at my site[/url].
+Please find more documentation [url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select]on my web site[/url].
 
 
 [[Category:Internationalization]]
