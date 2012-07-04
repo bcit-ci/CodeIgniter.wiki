@@ -11,7 +11,7 @@ $hook['post_controller'] = array(
                                 'filepath' => 'hooks'
                                 );
 
-<b>post_controller hook file:</b>
+<b>./hooks/template.php:</b>
 
 class Template extends Controller {
         function Template() {
