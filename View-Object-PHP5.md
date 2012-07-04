@@ -5,14 +5,15 @@ You can add a master template from which you can load View Objects as partials o
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
-* View Object PHP5
+* View Object
 * 
 * Renders a layout with partials (blocks) inside.
 * Renders partials only (header,content,footer. etc).
 * Allows a plugin or module to render a partial.
-*
 * 
-* Version 3.0.4 Wiredesignz (c) 2008-08-16
+* The source directory can be specified.
+* 
+* Version 3.0.5 Wiredesignz (c) 2008-08-16
 **/
 class View
 {
@@ -24,7 +25,7 @@ class View
     
     private static $ci;
     
-    public function __construct($file = NULL, $data = NULL)    //specify a layout file to use
+    public function __construct($file = NULL, $data = NULL) /* you can assign a template & data */
     {
         (isset(self::$ci)) OR self::$ci =& get_instance();
         
@@ -33,7 +34,7 @@ class View
         (is_array($data)) AND $this->vars = $data;
     }
        
-    public function load($view, $file = NULL, $data = NULL)   //create a partial
+    public function load($view, $file = NULL, $data = NULL) /* add a partial & data */
     {
         if (is_object($view)) 
         
@@ -43,35 +44,27 @@ class View
         
             $this->partials[$view] = (is_object($file)) ? $file : new View($file);
         
-        $this->partials[$view]->set($data);
+        (is_array($data)) AND $this->partials[$view]->set($data);
         
         return $this->partials[$view];
     }
     
     public function __set($variable, $value)
     {
-        if (is_array($value)) 
-            
-            $this->set($value); 
-            
-            else $this->set($variable, $value);
+        (is_array($value)) ? $this->set($value) : $this->set($variable, $value);
     }
-  
-    public function set($var, $value = NULL)  //store data for this view
+    
+    public function set($var, $value = NULL) /* store data for this view */
     {
-        if (is_array($var)) 
-            
-            $this->vars = array_merge($this->vars, $var); 
-            
-            else $this->vars[$var] = $value;
+        ($var) ? (is_array($var)) ? $this->vars = $var : $this->vars[$var] = $value : NULL;
     }
- 
+
     public function __get($variable)
     {
         return $this->fetch($variable);
     }
- 
-    public function fetch($key = NULL)          //returns data value(s)
+        
+    public function fetch($key = NULL) /* returns data value(s) */
     {
         return ($key) ? (isset($this->vars[$key])) ? $this->vars[$key] : NULL : $this->vars;
     }
@@ -81,7 +74,7 @@ class View
         return $this->render(TRUE);
     }
     
-    public function render($render = FALSE)     // create the page
+    public function render($render = FALSE) /* render the view */
     {
         if ($this->layout)
         {
