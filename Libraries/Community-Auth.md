@@ -19,7 +19,7 @@ Brian Gottier
 
 [h3]Tested Environment[/h3]
 
-1) [b]CodeIgniter 1.7.1[/b]
+1) [b]CodeIgniter 1.7.1, CodeIgniter 1.7.2[/b]
 2) PHP versions greater than 5.2.0
 
 This doesn't mean that Community Auth won't work for other versions of CI or PHP, but I haven't tested it yet.
