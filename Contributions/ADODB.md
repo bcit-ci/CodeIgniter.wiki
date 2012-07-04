@@ -10,7 +10,7 @@ I really like some of the features in it, [url=http://phplens.com/lens/adodb/doc
 
 1. Grab ADODB from [url=http://sourceforge.net/project/showfiles.php?group_id=42718]http://sourceforge.net/project/showfiles.php?group_id=42718[/url]
 2. Unzip to system/application/libraries/adodb/
-3. Apply [[ConfigSectionsPatch]] (as of CI 1.3.3, this is not included)
+3. Optionally apply [[ConfigSectionsPatch]] (as of CI 1.3.3, this is not included), otherwise you'll have to create a valid config/adodb.php or you'll get a CI error.
 4. Add the following to system/application/init/init_adodb.php:
 
 [code]
@@ -22,8 +22,7 @@ if (!function_exists('_init_adodb_library')) {
         $debug = false;
         
         // try to load config/adodb.php
-        // Note, this uses the patch posted at: http://www.codeigniter.com/wiki/ConfigSectionsPatch (as of CI 1.3.3)
-        if ($ci->config->load('adodb',true,true)) {
+        if ($ci->config->load('adodb',true)) {
             $cfg = $ci->config->item('adodb');
             if (isset($cfg['dsn'])) {
                 $dsn = $cfg['dsn'];
@@ -75,9 +74,9 @@ Note that you need the patch at http://www.codeigniter.com/forums/viewthread/611
 By default, it will create an "adodb" object ($this->adodb) that is connected to the database defined in application/config/database.php (currently hardcoded to use the 'default' group). Alternatively, you can create an application/config/adodb.php file:
 
 [code]&lt;?php
-$config['dsn'] = 'mysql://user:pass@localhost/dbname';
-$config['db_var'] = true;
-$config['debug'] = false;
+$config['adodb']['dsn'] = 'mysql://user:pass@localhost/dbname';
+$config['adodb']['db_var'] = true;
+$config['adodb']['debug'] = false;
 ?&gt;[/code]
 
 All values are optional.
