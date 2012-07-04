@@ -25,8 +25,8 @@ Your url can be in the notation
 www.yoursite.com/index.php/class/function/request1:value1/request2:value2
 
 To get the values from your request
-$request=getRequests();
+[code]$request = getRequests();
 echo $request['request1'];
-echo $request['request2'];
+echo $request['request2'];[/code]
 
 This function simply loops through the uri segements and picks up only elements with the nation request:value and returns the request array
