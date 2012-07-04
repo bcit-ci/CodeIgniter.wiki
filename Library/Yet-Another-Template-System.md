@@ -13,7 +13,7 @@ YATS is a template system designed as a library with helper functions for Code I
 - Permissive license
 - Easy to design for and easy for designers
 [h3]Download and Links[/h3]
-[b]Download [url=http://www.mariomariani.net/download/yats13r21.zip]YATS 1.3 r21[/url][/b]
+[b]Download [url=http://codeigniter.com/wiki/File:yats13r21.zip]YATS 1.3 r21[/url][/b]
 
 [b][url="http://codeigniter.com/forums/viewthread/47456/"]Support forum[/url][/b]
 
