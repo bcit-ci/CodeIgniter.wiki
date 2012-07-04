@@ -65,7 +65,6 @@ Here is the complete library. If you would rather download a copy you can do so 
 [url]http://jimdoescode.blogspot.com/2010/10/codeigniter-and-youtube-api-this-is.html[/url]
 
 [code]
-
 &lt;?php
 class youtube
 {
@@ -78,7 +77,7 @@ class youtube
 
     const URI_BASE = 'http://gdata.youtube.com/';
 
-    const DEBUG = false;
+    const DEBUG = true;
 
     private $_uris = array(
         'STANDARD_TOP_RATED_URI'            => 'feeds/api/standardfeeds/top_rated',
@@ -157,8 +156,8 @@ class youtube
         
         return $handle;
     }
-
-    private function _read($handle)
+    
+    private function _check_status($handle)
     {
         $gotStatus = false;
         $response = '';
@@ -183,33 +182,30 @@ class youtube
             if(!self::DEBUG)return false;
             else return $response;
         }
+        return true;
+    }
+    
+    private function _read($handle)
+    {
+        if($this->_check_status($handle) !== true)return false;
+        $response = '';
         //Get the chunk size
-        $chunk = '';
-        $line = fgets($handle);
-        $chunksize = rtrim($line);
+        $chunksize = rtrim(fgets($handle));
         if(ctype_xdigit($chunksize))$chunksize = hexdec($chunksize);
         else $chunksize = 0;
-
+        
         while($chunksize > 0 && !$this->_timedout($handle))
         {
-            $width = ftell($handle) + $chunksize;
-            while(!feof($handle) && $line !== false && strlen(trim($line)) > 0 && !$this->_timedout($handle))
-            {
-                $chunk .= $line;
-                $position = ftell($handle);
-                if($position >= $width) break;
-                $line = fread($handle, $width - $position);
-            }
-            $line = fgets($handle);
-            $response .= $chunk.$line;
-
-            $chunksize = rtrim($line);
-            if(ctype_xdigit($chunksize))$chunksize = hexdec($chunksize);
-            else $chunksize = 0;
+            $line = fgets($handle, $chunksize+3);
+            $response .= rtrim($line);
+            
+            $chunksize = rtrim(fgets($handle));
+            //If we have a valid number for chunksize and we
+            //didn't get an error while reading the last line
+            if(ctype_xdigit($chunksize) && $line !== false)$chunksize = hexdec($chunksize);
+            else break;
         }
-        preg_match('/\<\?xml.*\r\n/', $response, $matches);
-        
-        return $matches[0];
+        return $response;
     }
 
     private function _write($handle, $request)
@@ -389,8 +385,51 @@ class youtube
         }
         else return false;
     }
+    
+    /**
+     * Add a comment to a video or a reply to another comment.
+     * To reply to a comment you must specify the commentId
+     * otherwise it is just a regular comment.
+     *
+     * @param string $videoId the video the comment goes with.
+     * @param string $comment the comment
+     * @param string (optional) $commentId the id of the comment to reply to.
+     **/
+    public function addComment($videoId, $comment, $commentId = false)
+    {
+        if($this->_access !== false)
+        {
+            $uri = "/{$this->_uris['VIDEO_URI']}/{$videoId}/comments";
+            $header = "POST {$uri} HTTP/".self::HTTP_1.self::LINE_END;
+            
+            $url = self::URI_BASE.substr($uri, 1);
+            $encoding = "UTF-8";
+            $extra = "Content-Type: application/atom+xml; charset={$encoding}".self::LINE_END;
+            $extra .= "GData-Version: 2.0".self::LINE_END;
+            mb_internal_encoding($encoding);
+            
+            $xml = "&lt;?xml version='1.0' encoding='UTF-8'?&gt;<entry >";
+            if($commentId !== false)$xml .= "&lt;link rel='http://gdata.youtube.com/schemas/2007#in-reply-to' type='application/atom+xml' href='{$url}/{$commentId}'/&gt;";
+            $xml .= "<content>{$comment}</content></entry>";
+            
+            $extra .= "Content-Length: ".mb_strlen($xml.self::LINE_END).self::LINE_END.self::LINE_END;//If we hit deadlock change to length - 1
+            $fullrequest = $this->_build_header($url, $header, $extra, 'POST');
+            $fullrequest .= $xml.self::LINE_END;
+            
+            $handle = $this->_connect();
+            $this->_write($handle, $fullrequest);
+            $output = $this->_read($handle);
+            
+            fclose($handle);
+            $handle = null;
+            
+            return $output;
+        }
+        else return false;
+    }
 }
 // ./system/application/libraries
 ?&gt;
-
 [/code]
+
+EDIT: Updated the library to fix a bug with multi-chunked responses from youtube. Also added an API method to add a comment to a video.
