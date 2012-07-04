@@ -64,4 +64,4 @@ Now, two of the above is just aliases, so I've also added these two:
 $this->config->module_load()[/h3]
 
 [h2]Autoloading of configuration[/h2]
-Whenever a module is requested, CodeIgniter will look for a config file with the name of your module and the suffix _lang.php. First in the module folder's config-directoy, and, failing that, in the global application config folder.
+Whenever a module is requested, CodeIgniter will look for a config file with the name of your module and a language file with the suffix  _lang.php. First in the module folder's config-directoy, and, failing that, in the global application config folder.
