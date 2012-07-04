@@ -49,4 +49,4 @@ Here is an example controller to it's simplest expression:
         
        $this->load->vars($data); // load vars data
        $this->load->view('container_google_maps_markers'); // load the view
-</code>
+[/code]
