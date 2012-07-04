@@ -74,7 +74,7 @@ Library: [url=http://codeigniter.com/wiki/Using_CI_yuiyui-ext_and_MySQL_for_Ajax
 Demonstrates using a combination of tools to build a website. Addresses some questions about how to use YUI javascript frameworks with CI. Includes several custom libraries and helpers.
 
 Library: [url=http://codeigniter.com/wiki/jQuery/] jQuery [/url]
-For fancy Web 2.0 stuff using (www.jquery.com] jQuery [/url]. It’s lean, it’s easy, it’s fast and it’s fun. To speed up production uses a jquery class. It’s far from complete, probably has bugs, error handling broke but posted anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using http://www.visualjquery.com/index.xml is very much recommended, the jquery API is on it. 
+For fancy Web 2.0 stuff using [url=http://www.jquery.com/] jQuery [/url]. It’s lean, it’s easy, it’s fast and it’s fun. To speed up production uses a jquery class. It’s far from complete, probably has bugs, error handling broke but posted anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using http://www.visualjquery.com/index.xml is very much recommended, the jquery API is on it. 
 
 [color=purple][b][i] Forms [/i][/b][/color]
 
@@ -226,14 +226,14 @@ Designed for humans first and machines second, microformats are a set of simple,
 
 ------------------------------------------------------------
 
-[size=6][b] CORE [/b][/size][/color]
+[size=6][b] CORE [/b][/size]
 
 Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/url]
 Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 ------------------------------------------------------------
 
-[size=6][b] MINI-APPLICATIONS[/b][/size][/color]
+[size=6][b] MINI-APPLICATIONS[/b][/size]
 
 Mini-Application: [url=http://www.ciforge.com/projects/codecrafter] CodeCrafter [/url]
 CodeCrafter is a code generator for the Code Igniter framework. One might say, it is a CRUD utility. It will convert your database into ready-to-run CodeIgniter source code.
