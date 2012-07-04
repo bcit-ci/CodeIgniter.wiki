@@ -1,4 +1,4 @@
-<p>[[Image:dmz.png]]</p>
+<p>[[Image:dmz2.png]]</p>
 
 <p>&nbsp;</p>
 
