@@ -1,4 +1,4 @@
-[[Category:Lighttpd]]
+[[Category:Config::Webserver]]
 
 I use this rewrite rule:
 [code]
