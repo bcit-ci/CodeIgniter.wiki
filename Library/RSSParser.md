@@ -14,10 +14,11 @@ Cheers
 [h3]RSSParser class[/h3]
 
 [code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
- * This class is written based entirely on the work found here -> http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-simple-way/
+ * This class is written based entirely on the work found below
+ * www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-simple-way/
  * All credit should be given to the original author
 */
 
@@ -334,4 +335,5 @@ class RSSParser
     }
 
 }
+?&gt;
 [/code]
