@@ -8,7 +8,7 @@ Copy FCKeditor's PHP connector file &#40;fckeditor.php&#41; to your application'
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 [/code]
 
-Now create an initialization file that corresponds to your FCKeditor PHP connector class. Your intialization file must be named identically to your class. In your application/init folder create a file called 'init_fckeditor.php' and add the following code:
+Now create an initialization file that corresponds to your FCKeditor PHP connector class. Your intialization file must be named identically to your class. In your 'application/init' folder create a file called 'init_fckeditor.php' and add the following code:
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
