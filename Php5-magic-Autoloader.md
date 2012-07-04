@@ -38,6 +38,9 @@ Based on Modularity Plugin by Jonathon Hill (http://codeigniter.com/forums/viewt
 * Added more and more and more controls for downsize overhead
 * Better Docs
 
+[b]Dowonload:[/b]
+http://codeigniter.com/forums/viewthread/134605/
+
 [b]Installation:[/b]
 This is a plugin so no core hacking is required. Simply download, extract it into your [b]application/plugins[/b] folder. (auto)Load it just like any other plugin.
 
