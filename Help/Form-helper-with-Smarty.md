@@ -45,7 +45,7 @@ function smarty_function_form($params, &$smarty)
     if (!function_exists('form_open')) {
         //return error message in case we can't get CI instance
         if (!function_exists('get_instance')) return "Can't get CI instance";
-        $CI= &get;_instance();
+        $CI =& get_instance();
         $CI->load->helper('form');
     }
     
