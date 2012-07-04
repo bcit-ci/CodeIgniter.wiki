@@ -69,7 +69,7 @@ class Cache_fragment{
 [/code]
 
 After that, you can either add 'fragment' to the autoload, or do:
-[code]$this->load->library('fragment')[/code]
+[code]$this->load->library('cache_fragment')[/code]
 
 now for usage, this happens inside the view:
 [code]
