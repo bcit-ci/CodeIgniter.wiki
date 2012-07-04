@@ -30,10 +30,10 @@ MPTtree is licensed under LGPL
 <h4>Version 0.1.6</h4>
 Release Date: March 22, 2008
 
-Added <dfn>tree2array()</dfn></li>
-Added <dfn>get_descendants_wlevel()</dfn></li>
-Added <dfn>has_children()</dfn></li>
-Added <dfn>has_children()</dfn> to ORM object</li>
+Added tree2array()
+Added get_descendants_wlevel()
+Added has_children()
+Added has_children() to ORM object
 Added command swith to get_descendants() to make it call get_descendants_wlevel() instead, thus returning a level column
 get_ORM() can now also accept a path (string or array doesn't matter) to the node which to load.
 
