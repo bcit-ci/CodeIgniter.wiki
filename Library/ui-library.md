@@ -1,4 +1,4 @@
-[[Category:Libraries]]
+[[Category:Library::Javascript]] | [[Category:Library::External]]
 
 [h3]UI Library[/h3]
 
