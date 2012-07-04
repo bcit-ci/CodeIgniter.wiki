@@ -17,7 +17,8 @@ This class enables you to make call to internal and external site with general H
 13. Log and error flag.
 
 [h3]DOWNLOAD[/h3]
-[[File:ProxyLibrary_v1.0.4.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.5.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.4.zip]]
 [[File:ProxyLibrary_v1.0.3.zip]]
 [[File:ProxyLibrary_v1.0.2.zip]]
 [[File:ProxyLibrary_v1.0.1.zip]]
@@ -107,7 +108,9 @@ $map_data = $this->proxy->geocode(array('40.714224','-73.961452'));
 $map_data = $this->proxy->geocode(array(40.714224,-73.961452),'XML',TRUE);
 [/code]
 ============================================================================
-
+[i][from version 1.0.5][/i]
+Fixing URL Schema Builder bug for multiple call
+============================================================================
 [i]Hope you find this object useful, Cheers![/i]
 Taufan Aditya A.K.A [b]Toopay[/b]
 
