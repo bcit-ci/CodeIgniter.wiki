@@ -4,7 +4,7 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
-File Added 12/28/07: [[File:ignitedcode.zip]] PDF version of this page
+File Added 12/28/07: [[File:ignitedcode.zip]] [size=2](PDF version of this page)[/size]
 ------------------------------------------------------------
 
 [size=6][b] LIBRARIES [/b][/size]
