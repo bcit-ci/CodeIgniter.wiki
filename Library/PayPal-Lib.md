@@ -16,19 +16,19 @@ Cheers!
 Ran Aroussi
 <a href="http://aroussi.com/weblog">Web Consultant & Entrepreneur</a>
 
-[b]EDIT:[/b]
+[h3]EDIT:[/h3]
 Several people have had some problems getting the IPN functin to work with this library. Gunther, Derek, Oscar, Joeles, and a guy from Japan were able to get it working. Here are the fixes:
 
-[u]Controller:[/u] paypal.php Around Line 90:
+[b][u]Controller:[/b][/u] paypal.php Around Line 90:
 
 ** Change: 
 [code]$data['pp_info'] = $this->input->post();[/code]
 ** to: 
 [code]$data['pp_info'] = $_POST;[/code]
--------------------------------------------
 
-[u]Library:[/u] Paypal_Lib.php Around Line 153:
--------------------------------------------
+
+[b][u]Library:[/b][/u] Paypal_Lib.php Around Line 153:
+
 ** Change:
 [code]
 if ($this->CI->input->post())
