@@ -46,15 +46,12 @@ Open hooks.php and add a hook:
 );[/code]
 
 Then write a new hook called pear_hook.php:
+[code]system/application/hooks/pear_hook.php[/code]
 [code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Pear_hook
 {
-/**
-* includes the directory application\my_classes\ in your includes directory
-*
-*/
 function index()
 {
 // on Apache
@@ -78,9 +75,9 @@ class PearLoader{
    require_once($package.'/'.$class.'.php');
    $classname = $package."_".$class;
    if(is_null($options)){
-    return new $classname();
+ return new $classname();
    }else{
-    return new $classname($options);
+ return new $classname($options);
    }
   }
 }
