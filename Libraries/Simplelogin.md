@@ -1,4 +1,3 @@
-[[Category:Libraries::Authorization]]
 Download: [[File:simplelogin_0.1.zip]]
 
 Name: Simplelogin 0.1
@@ -280,3 +279,5 @@ class Simplelogin
 }
 ?&gt;
 [/code]
+
+[[Category:Libraries::Authentication]]
