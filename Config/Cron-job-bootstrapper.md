@@ -4,9 +4,37 @@
 
 This is a simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
 
-[[File:cron-1.1.zip]]
+[h2]Installation[/h2]
 
-[h2]Troubleshooting[/h2]
+1) Copy the code at the bottom of this code and save it in a file called [b]cron.php[/b] anywhere on your server (but not in the document root!).
+
+2) Set the CRON_CI_INDEX constant to the full absolute file/path of your CodeIgniter index.php file
+
+3) Make this file directly executable:
+[code]chmod a+x cron.php[/code]
+
+[h2]Usage[/h2]
+You can use this file to call any controller function:
+[code]./cron.php --run=/controller/method [--show-output] [--log-file=logfile] [--time-limit=N] [--server=http_server_name][/code]
+
+[h3]Command options[/h3]
+[code]--run=/controller/method[/code]
+(Required) The controller and method you want to run.
+
+[pre]--show-output[/pre]
+(Optional) Display CodeIgniter's output on the console (default: don't display)
+
+[pre]--log-file=logfile[/pre]
+(Optional) Log the date/time this was run, along with CodeIgniter's output
+
+[pre]--time-limit=N[/pre]
+(Optional) Stop running after N seconds (default=0, no time limit)
+
+[pre]--server=http_server_name[/pre]
+(Optional) Set the $_SERVER['SERVER_NAME'] system variable (useful if your application needs to know what the server name is)
+
+
+[h3]Troubleshooting[/h3]
 
 [b]"I get this error when I try to execute ./cron.php:"[/b]
 [code]Invalid interpreter: /usr/bin/php^M[/code]
@@ -19,7 +47,7 @@ tr -d '\15\32' < cron.old > cron.php
 rm cron.old
 [/code]
 
-[b]cron.php bombs around line 82:[/b]
+[b]cron.php bombs around line 111:[/b]
 [code]require(CRON_CI_INDEX);           // Main CI index.php file[/cron]
 This would only happen if you don't have the path to your application's main [b]index.php[/b] defined correctly at line 24:
 [code]define('CRON_CI_INDEX', '/var/www/vhosts/intranet/index.php');   // Your CodeIgniter main index.php file[/code]
@@ -27,6 +55,8 @@ This would only happen if you don't have the path to your application's main [b]
 [b]"I don't get any errors or output and the script doesn't seem to run. What would cause this?"[/b]
 Apparently some authentication libraries, such as Michael Wales' Erkana authentication library, cause this sort of behaviour (it's possible that any code that depends on sessions could cause this). Just use some conditional logic testing to see if the CRON constant is defined before auto-loading any authentication libraries.
 
+
+[h2]The script[/h2]
 
 [code]
 #!/usr/bin/php
@@ -37,18 +67,43 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 | CRON JOB BOOTSTRAPPER
 |--------------------------------------------------------------
 |
-| This section is used to get a cron job going, using standard
-| CodeIgniter controllers and functions.
+| By Jonathon Hill (http://jonathonhill.net)
+| CodeIgniter forum member "compwright" (http://codeigniter.com/forums/member/60942/)
 |
-| 1) Set the CRON_CI_INDEX constant to the location of your
-|    CodeIgniter index.php file
-| 2) Make this file executable (chmod a+x cron.php)
-| 3) You can then use this file to call any controller function:
-|    ./cron.php --run=/controller/method [--show-output] [--log-file=logfile] [--time-limit=N] 
+| Created 08/19/2008
+| Version 1.2 (last updated 12/25/2008)
 |
-| GOTCHA: Do not load any authentication or session libraries in
-| controllers you want to run via cron. If you do, they probably
-| won't run right.
+|
+| PURPOSE
+| -------------------------------------------------------------
+| This script is designed to enable CodeIgniter controllers and functions to be easily called from the command line on UNIX/Linux systems.
+|
+|
+| SETUP
+| -------------------------------------------------------------
+| 1) Place this file somewhere outside your web server's document root
+| 2) Set the CRON_CI_INDEX constant to the location of your CodeIgniter index.php file
+| 3) Make this file executable (chmod a+x cron.php)
+| 4) You can then use this file to call any controller function:
+|    ./cron.php --run=/controller/method [--show-output] [--log-file=logfile] [--time-limit=N] [--server=http_server_name]
+|
+|
+| OPTIONS
+| -------------------------------------------------------------
+|   --run=/controller/method   Required   The controller and method you want to run.
+|   --show-output              Optional   Display CodeIgniter's output on the console (default: don't display)
+|   --log-file=logfile         Optional   Log the date/time this was run, along with CodeIgniter's output
+|   --time-limit=N             Optional   Stop running after N seconds (default=0, no time limit)
+|   --server=http_server_name  Optional   Set the $_SERVER['SERVER_NAME'] system variable (useful if your application needs to know what the server name is)
+|
+|
+| NOTE: Do not load any authentication or session libraries in controllers you want to run via cron. If you do, they probably won't run right.
+|
+|
+| Contributions:
+| -------------------------------------------------------------
+|    "BDT" (http://codeigniter.com/forums/member/46597/) -- Fix for undefined constant CRON_FLUSH_BUFFERS error if the --show-output switch is not set (11/17/2008)
+|    "electromute" (http://codeigniter.com/forums/member/71433/) -- Idea for [--server] commandline option (12/25/2008)
 |
 */
 
@@ -59,7 +114,7 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 # Parse the command line
     $script = array_shift($argv);
     $cmdline = implode(' ', $argv);
-    $usage = "Usage: cron.php --run=/controller/method [--show-output][-S] [--log-file=logfile] [--time-limit=N]\n\n";
+    $usage = "Usage: cron.php --run=/controller/method [--show-output][-S] [--log-file=logfile] [--time-limit=N] [--server=http_server_name]\n\n";
     $required = array('--run' => FALSE);
     foreach($argv as $arg)
     {
@@ -85,6 +140,10 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 
             case '--time-limit':
                 define('CRON_TIME_LIMIT', $value);
+                break;
+                
+            case '--server':
+                $_SERVER['SERVER_NAME'] = $value;
                 break;
 
             default:
@@ -113,7 +172,7 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
     require(CRON_CI_INDEX);           // Main CI index.php file
     $output = ob_get_contents();
     
-    if(CRON_FLUSH_BUFFERS === TRUE) {
+    if(defined('CRON_FLUSH_BUFFERS')) {
         while(@ob_end_flush());        // display buffer contents
     } else {
         ob_end_clean();
