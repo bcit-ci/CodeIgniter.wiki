@@ -1,4 +1,4 @@
-Welcome to the Code Igniter Wiki!
+[h3]Welcome to the Code Igniter Wiki![/h3]
 
 This Wiki is maintained by our community of users.  It serves as a repository for tips, tricks, hacks, plugins, and enhancements.
 
