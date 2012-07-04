@@ -14,8 +14,8 @@ Forms tend to have some bespoke element (AJAX, sessions, custom callbacks etc). 
 
 [b]Where can I find this?[/b]
 
-A live application is at http://formigniter.org/formigniter
+A live application is at [url]http://formigniter.org/formigniter[/url]
 
-Further explanation and code (coming soon) can be found at http://formigniter.org.
+Further explanation and code (coming soon) can be found at [url]http://formigniter.org[/url].
 
-Forum post: http://codeigniter.com/forums/viewthread/111570/
+CodeIgniter Forum post: [url]http://codeigniter.com/forums/viewthread/111570/[/url]
