@@ -2,14 +2,14 @@
 [[Category:Libraries::Template Engines]]
 This is a small template class that I am currently using on a university project.
 
-[h3]SETUP[/h3]
+[h2]Setup[/h2]
 
-1. Create [b]Template.php[/b] into [b]system/libraries[/b]
+1. Create [b]Template.php[/b] in [b]system/libraries[/b]
 
-2. Open [b]config/autoload.php[/b] and add 'template' and 'parser' to the array:
+2. Open [b]config/autoload.php[/b] and add 'template' and 'parser' into the autoload lib array:
 [code]$autoload['libraries'] = array('template'.'parser');[/code]
 
-[h3]SOURCE[/h3]
+[h2]Source[/h2]
 
 [h4]Template.php[/h4]
 [code]
@@ -136,3 +136,20 @@ class Home extends Controller {
 [/code]
 
 [h2]Operation[/h2]
+
+Calling multiple views is easy:
+
+[code]
+$partials = array('content'=>'article','head'=>'header','footer'=>'footer');
+[/code]
+
+[[Key]] in the array above is the meta parse code (i.e. {content} ) that resides in your master template file.
+[[Value]] is the filename to call from your views directory.
+
+To render the template use:
+[code]
+$this->template->load('main', $partials, $data);
+[/code]
+[[Main]] in the above code is the Master Template file in which parse tags should be placed.
+[[Partials]] is view array.
+[[Data]] acts like called a view.
