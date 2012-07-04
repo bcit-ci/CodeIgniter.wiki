@@ -484,7 +484,7 @@ class exportvcard extends Controller {
 [/code]
 
 
-And finally the view with a simple href to the exportvcard/linkvcard function:
+And finally the vcard view, with a simple href to the exportvcard/linkvcard function:
 
 [code]
 <p>Export vCard :</p>
