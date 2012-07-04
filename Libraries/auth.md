@@ -4,7 +4,7 @@
 
 The user authorization system that handles login and registration of users based on the Sentry-system.(yes it is the modified Sentry. this one is working on CI 1.5.0.1 and higher)  It uses a configuration database table to store user information and stores minimal information in the session.
 Features
-[ul]
+[b]
 * Login/logout functionality.
 
 * Registration, with activation.
@@ -13,8 +13,8 @@ Features
 
 * Auto-login via cookie.
 
-[li]Support for multiple languages.[/li]
-[/ul]
+* Support for multiple languages.[/li]
+[/b]
 The Auth system is made up of the following components:
 
 * AuthLib core library class in the system\application\libraries - AuthLib core library handles the heavy lifting of performing the security functions.
