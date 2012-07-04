@@ -1,7 +1,31 @@
 After having rewritten the same function for different controllers and only changing minor things within the function itself, I finally got round to creating a helperfunction that does the trick. This helper should be able to generate just about any list you might want, whether is be a UL, OL, <select>/<option> or a Script.aculo.us inPlaceCollectionEditor list.
 
 This helper contains one function:
-[b][i]string generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
+[b][i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
+
+[b][i]array/object[/i] $resource[/b]
+Gets either an array or an object and uses it as the data for its list, it can contain arrays which it will either accept as an associative array (to create a single entry with multiple parameters) or just multiple values to create a sublist which will be nested.
+
+[b][i]array[/i] $options[/b]
+Accepts the following values, which are all set to empty (0, '' or array()) by default.
+[list]
+[item]int level
+Default op 0, houdt het niveau bij[/item]
+[item]string indent
+Default op niks, vervangt {INDENT} met $options['level'] keer het aantal indents[/item]
+[item]string link
+Default op niks, zet deze variabele tussen alle items[/item]
+[item]array ignore
+Default op leeg, negeert ieder item waar de key & value overeen komen met de key/value in de ignore array (als de value in de ignore lijst een array is wordt iedere waarde gecheckt)[/item]
+[item]string template_head
+Default op niks, gaat een sublijst voor[/item]
+[item]string template_foot
+Default op niks, sluit een sublijst af[/item]
+[item]array alternate
+Default op leeg, geeft rij om rij (om rij, om rij, etc...) een waarde mee alternerend aan de hand van het aantal waarden en vervang {ALTERNATE}[/item]
+[item]array functions
+Default op leeg, vraagt om een array van 2 plaatsige arrays: array(object, method), vervangt {METHOD} met de methode naam[/item]
+[/list]
 
 
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
