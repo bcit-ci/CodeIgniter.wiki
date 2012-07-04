@@ -8,7 +8,7 @@ Between:
 
 * the SQLite versions (v.2 in 2000 and v.3 in 2004) and
 * a dizzying array of SQLite language 'extensions', including for PHP, at: [url]http://sqlite.org/cvstrac/wiki?p=SqliteWrappers[/url]
-* PHP main database library 'extensions', ADOdb, PEAR DB and PDO and
+* PHP main [url=http://zendreview.wordpress.com]zend review[/url] database library 'extensions', ADOdb, PEAR DB and PDO and
 * procedural vs. object-oriented (e.g. PDO) functions syntax and 
 * dismal SQLite.org docs, albeit a tad better at [url]http://us3.php.net/manual/en/book.sqlite3.php[/url] 
 
