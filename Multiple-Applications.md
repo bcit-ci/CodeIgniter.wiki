@@ -31,7 +31,7 @@ Duplicate the contents of your [color=blue]/application/[/color] folder, and put
 /system/application/
             /frontend/
             /backend/
-[/color]
+[/code]
 
 You would need one index.php file per application, and you would simply update the [color=blue]$application_folder[/color] variable in each to point to the respective folder.
 
@@ -57,7 +57,7 @@ or like this:
 /frontend/
 /backend/
 /system/
-[/color]
+[/code]
 
 So long as you update your index.php files to map to the correct folders, everything will continue to work correctly.
 
