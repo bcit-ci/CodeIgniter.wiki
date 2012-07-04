@@ -20,3 +20,6 @@ function _html_entity_decode_callback($match)
 
 The error is however caused because in codeigniter.php the Base4/5.php file is only loaded after the Input-class. In the Base4/5.php file the get_instance() function is written and it is conditionally loaded so it won’t be present until after it is loaded. Therefore the function is not present, yet. Another fix would probably be moving the IN=& load_class(’Input’); after the loading of the base4/5.php file. I haven’t checked though. Neither would I really know the benefits of either solution. 
 [url]http://codeigniter.com/forums/viewthread/61857/[/url]
+
+[b]Segmented URLS not working[/b]
+Check [url=http://codeigniter.com/forums/viewthread/63099/]this[/url] thread.
