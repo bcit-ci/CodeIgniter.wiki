@@ -1,6 +1,3 @@
-[color=red][b]Current version: 1.6, 2010-08-25, by WanWizard[/b][/color]
-
-
 [b]Requirements:[/b]
 - CodeIgniter version 1.7.2
 - CodeIgniter version 2.0
