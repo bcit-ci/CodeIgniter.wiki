@@ -1,3 +1,5 @@
+[b]Title should be "Generic List Generator"[/b]
+
 After having rewritten the same function for different controllers and only changing minor things within the function itself, I finally got round to creating a helperfunction that does the trick. This helper should be able to generate just about any list you might want, whether is be a UL, OL, <select>/<option> or a Script.aculo.us inPlaceCollectionEditor list.
 
 The helper is tested but not yet fully. And I will add more examples...
