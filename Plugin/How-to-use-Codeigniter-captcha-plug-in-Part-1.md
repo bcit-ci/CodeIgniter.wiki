@@ -2,7 +2,7 @@
 [[Category:Contributions::Applications::captcha]]
 [h3]Full Article[/h3]
 <a href="http://www.okadadesign.no/blog/?p=276">http://www.okadadesign.no/blog/?p=276</a>
-
+[h3]Introduction[/h3]
 I have read a note in Codeigniter captcha_pi.php. You can find this file in system/plugins. 
 However this does not explain well. This post hopefully explains how to use this plugin. And I will show a bit different way in the next post.
 <br />
