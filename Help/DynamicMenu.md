@@ -14,8 +14,6 @@ Where ever in the view file you like to have your menu you would enter this:
 &lt;?=ul($menu,array('class' => 'menu','id' => 'menu'));?&gt;
 [/code]
 And here you create your menu
-$menu is your main menu. Each main menu may have one sub menu
-
 [code]
 class Menu
 {
