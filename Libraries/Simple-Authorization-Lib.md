@@ -42,7 +42,7 @@ var $control_string;
  * Constructor
  *
  * @access  public
- * @param   string  name of the area
+ * @param  string  name of the area
 */  
 function Authorization($area)
 { 
@@ -69,7 +69,7 @@ function Authorization($area)
  * @access    public
  * @param    string  ID of the user
  * @param    bool    true - use the 'remember me' functionality / 
- *                           false - do not use the 'remember me' functionality
+ *                         false - do not use the 'remember me' functionality
  */        
 function login($auth_id, $remember = false)
 {
@@ -78,23 +78,28 @@ function login($auth_id, $remember = false)
     if ($remember)
     {
         set_cookie($this->auth_cookie_name, $encoded_auth_cookie, 
-            $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));        
+            $this->remembered_cookie_lifetime, 
+            $this->obj->config->item('cookie_domain'));        
         set_cookie($this->remember_cookie_name, $this->obj->encrypt->encode($this->control_string), 
-            $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));
+            $this->remembered_cookie_lifetime, 
+            $this->obj->config->item('cookie_domain'));
         if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
         {
-            set_cookie($this->userdata_cookie_name, $encoded_userdata,  $this->remembered_cookie_lifetime, 
+            set_cookie($this->userdata_cookie_name, $encoded_userdata,  
+                $this->remembered_cookie_lifetime, 
                 $this->obj->config->item('cookie_domain'));
         }
     }
     else 
     {
         set_cookie($this->auth_cookie_name,$encoded_auth_cookie, 
-            $this->obj->config->item('sess_expiration'), $this->obj->config->item('cookie_domain'));
+            $this->obj->config->item('sess_expiration'), 
+            $this->obj->config->item('cookie_domain'));
         if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
         {
             set_cookie($this->userdata_cookie_name,$encoded_userdata,
-                $this->obj->config->item('sess_expiration'), $this->obj->config->item('cookie_domain'));
+                $this->obj->config->item('sess_expiration'), 
+                $this->obj->config->item('cookie_domain'));
         }                
         delete_cookie($this->remember_cookie_name, $this->obj->config->item('cookie_domain'));    
     }
