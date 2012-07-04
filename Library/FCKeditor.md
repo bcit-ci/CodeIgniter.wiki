@@ -20,7 +20,7 @@ if ( ! class_exists('FCKeditor'))
 {
      require_once(APPPATH.'libraries/fckeditor'.EXT);
 }
-&lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
+$this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
 $obj =& get_instance();
 $obj->fckeditor = new FCKeditor('FCKEDITOR1');
 $obj->ci_is_loaded[] = 'fckeditor';
