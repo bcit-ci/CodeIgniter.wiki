@@ -180,9 +180,8 @@ An older CI plugin for generating captcha is converted to a library.
 Library: [url=http://codeigniter.com/forums/viewthread/51260/] Associative Arrays via $_POST, $_GET, and $_COOKIE  [/url]
 Extends the CI Input and Validation libraries so it now supports associative arrays via post , get and cookie! Now you can read your arrays elements via CI Input methods!
 
-Library: [url=http://codeigniter.com/wiki/Messages/] Messages [/url]
-This is a library inpsired by (but not derived from) the [url=http://www.horde.org/] Horde Notification[/url] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels: success - a successful event has take place, message - a notification message, warning - a warning about something, error - an error has occurred. 
-
+Library: [url=http://codeigniter.com/wiki/Messages/] Message Notification Class [/url]
+This is a library inpsired by (but not derived from) the [url=http://www.horde.org/] Horde Notification[/url] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels: success - a successful event has take place, message - a notification message, warning - a warning about something, error - an error has occurred. [url=http://codeigniter.com/forums/viewthread/52128/]Forum[/url]
 
 ------------------------------------------------------------
 
