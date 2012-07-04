@@ -1,1 +1,7 @@
-[[Lighttpd:Setting rewrite rules]]
+url.rewrite-once = (
+ "/(.*)\.(.*)" => "$0",
+ "/(css|files|img|js|stats)/" => "$0",
+ "^/([^.]+)$" => "/index.php/$1"
+)
+
+This is a draft. But should work. I'll test it later.
