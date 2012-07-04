@@ -1,7 +1,7 @@
 [[Category:Template Parser]]
 CI_Parser extension that implements Smarty variable modifiers.
 
-[b]Usage[/b]
+[size=4][b]Usage[/b][/size]
 Coming soon...
 
-Download: [[File:VariableModifiers.zip]]
+Download: [[File:VariableModifiers-v0.2.zip]]
