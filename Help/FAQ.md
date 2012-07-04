@@ -17,7 +17,7 @@ First, basic information on views and the optional third 'return' parameter: [ur
 Coolfactor's View Library is one solution to nesting views in a tidy way. [url]http://codeigniter.com/forums/viewthread/49910/[/url]
 Gyorgy Fekete's View library similar to Coolfactor's
 [url]http://codeigniter.com/forums/viewthread/62366/[/url] with the differences spelled out in the thread.
-Update 2 of Goyrgy Fekete's View library [url]http://codeigniter.com/forums/viewthread/62521/[/url]
+Update 2 of Gyorgy Fekete's View library [url]http://codeigniter.com/forums/viewthread/62521/[/url]
 Another place to get advice if you don't want to add a new library is Rick Ellis' original thread on the subject (Embedding Views within Views). [url]http://codeigniter.com/forums/viewthread/44916/[/url]
 Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses CI's hooks system:
 [url=http://codeigniter.com/forums/viewthread/57902/]Yield using hooks - http://codeigniter.com/forums/viewthread/57902/[/url]
