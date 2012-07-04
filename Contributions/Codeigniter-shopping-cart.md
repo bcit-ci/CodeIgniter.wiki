@@ -16,21 +16,20 @@ You can find db in a sql folder. Import the sql zip file in PHPmyadmin.
 
 Modify system/application/config/config.php and database.php to suit you.
 
-[php]
+config.php
 $config['base_url'] = "http://127.0.0.1/kaimonokago/";
-[/php]
 
-[php]
+
+database.php
 $db['default']['hostname'] = "localhost";
 $db['default']['username'] = "root";
 $db['default']['password'] = "";
 $db['default']['database'] = "kaimonokago";
-[/php]
 
 
 Login at http://127.0.0.1/kaimonokago/index.php/auth/login
 or http://localhost/kaimonokago/index.php/auth/login
-login email: admin(at)gmail.com
+login email: admin@gmail.com
 password: admin
 
 Strongly recommended <a href="http://www.okadadesign.no/blog/?p=1701#addpw">to add password in Ajax filemanagement</a>. 
@@ -38,7 +37,7 @@ Strongly recommended <a href="http://www.okadadesign.no/blog/?p=1701#addpw">to a
 
 <a href="http://www.okadadesign.no/blog/?page_id=1712">READ DETAILS OF UPDATE LOG</a>
 <h3>Related articles</h3>
-...
+<p><a href="http://www.okadadesign.no/blog/?p=1572">Shopping cart v1.1 Part 17: Newsletter</a></p>
 ...
 ...
 <p><a href="http://www.okadadesign.no/blog/?p=1090">Shopping cart v1.1 Part 8: customers  module</a></p>
