@@ -1,7 +1,4 @@
 [[Category:Libraries::External]]
-<h3>Related articles</h3>
-<h4><a href="http://www.okadadesign.no/blog/?p=665">Codeigniter shopping cart v1.1 updates Part 1</a></h4>
-<h4><a href="http://www.okadadesign.no/blog/?p=677">Codeigniter shopping cart v1.1 updates Part 2</a></h4>
 
 <h2>Codeigniter shopping cart v1.0</h2>
 <h2>Background and Credits</h2>
