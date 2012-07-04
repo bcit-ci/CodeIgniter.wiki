@@ -1,3 +1,5 @@
+[color="red"][b]The site for this library has died, but the code and installation guide can be found on Adam's personal site [url=http://adamgriffiths.co.uk/user_guide/auth/installation.html]here[/url][/color]
+
 The Auth Library is a small but powerful authentication library for CodeIgniter.
 
 Features:-
@@ -11,10 +13,6 @@ Features:-
 -- Makes use of the form validation class
 
 The best thing about The Auth Library is that you don't need to write any code to use it. Period. You use the Auth Library by extending the controller Application instead of Controller.
-
-[url=http://programmersvoice.com/codeigniter/the-easiest-authentication-library-for-codeigniter]Click here to see the blog post describing the library and a tutorial on how to use it.[/url]
-
-THE LINK IS DEATH !!!!
 
 [[Category:Libraries::Community]]
 [[Category:Libraries::Authorization]]
