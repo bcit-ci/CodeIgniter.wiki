@@ -61,3 +61,63 @@ Hi, I'm the rendered view file.
 &lt;/body&gt;
 &lt;/html&gt;
 [/code]
+
+[h3]More Complicated Usage:[/h3]
+[b]Create a layout class:[/b]
+Notes: Layout and component classes have one requirement.  They must implement a Render method that accepts a data array as the first parameter and an engine array as the second parameter by reference.  The engine array is used to reference back to the phxview engine for the final rendering. Also the file name and class name should be the same.
+
+File name: application/layouts/default.php
+[code]
+&lt;?php
+
+class default
+{
+    function Render($data, &$engine)
+    {
+        $data['layoutData'] = 'Hi, I am data added from the layout class!';
+        
+        $engine->RenderLayoutView('default', $data);
+    }
+}
+
+?&gt;
+[/code]
+
+[b]Create a layout file:[/b]
+
+File name: application/views/layouts/default.php
+[code]
+&lt;html&gt;
+&lt;head&gt;&lt;/head&gt;
+&lt;body&gt;
+
+&lt;?=$view ?&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+[/code]
+
+[b]Create a view file:[/b]
+
+File name: application/views/testphxview.php
+[code]
+Hi, I'm the rendered view file.
+[/code]
+
+[b]Create a controller:[/b]
+
+File name: application/controller/test.php
+[code]
+&lt;?php
+
+class Test extends Controller
+{
+    function index()
+    {
+        $this->load->phxview->RenderView('testphxview');
+        $this->load->phxview->RenderLayout('deafult.php');
+    }
+}
+
+?&gt;
+[/code]
