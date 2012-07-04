@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[url=https://github.com/tomcode/ci-french-language-set/zipball/v2.1.1.zip]Version v2.1.1[/url] Version 2.1.1 same as Version 2.1.0
 [url=https://github.com/tomcode/ci-french-language-set/zipball/v2.1.0.zip]Version v2.1.0[/url] translated by tomcode
 [url=https://github.com/tomcode/ci-french-language-set/zipball/v2.0.3.zip]Version v2.0.3[/url] translated by tomcode
 [url=https://bitbucket.org/tomcode/ci-french-language-set/get/d52282a758d0.zip]Reactor v2.0.2[/url] translated by tomcode
