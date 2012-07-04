@@ -54,4 +54,5 @@ Move the file DB_Session.php in your "application/libraries" directory, and the 
 Using this class, the cookie only stores a unique session identifier. Everything else is matched from the database.
 
 [[Category:Session]]
+
 [[Category:Libraries::Session]]
