@@ -1,6 +1,6 @@
 This is a solution for people that are looking for a way to keep associated models, views and controllers in the same directory and thereby making their application more modular.
 
-[h3]Installaion[/h3]
+[h1]Installaion[/h1]
 
 It uses two extended core classes; [b]MY_Loader[/b] and [b]MY_Router[/b], both of which should be placed in your [b]application/libraries/[/b] folder.
 
@@ -145,7 +145,7 @@ class MY_Loader extends CI_Loader
         ob_start();
 
         if ((bool) @ini_get('short_open_tag') === false && config_item('rewrite_short_tags') == true) {
-            echo eval&#40;'?&gt;' . preg_replace("/;*\s*\?&gt;/", "; ?&gt;", str_replace('&lt;?=', '&lt;?php echo ', file_get_contents($path&#41;)) . '&lt;?php ');
+            echo eval&#40;'?&gt;' . preg_replace("/;*\s*\?&gt;/", "; ?&gt;", str_replace('&lt;?=', '&lt;?php echo ', file_get_contents&#40;$path&#41;&#41;) . '&lt;?php ');
         } else {
             include($path);
         }
