@@ -2,7 +2,7 @@
 [[Category:Library::Date]]
 [[Category:Library::Form]]
 
-FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [url=http://codeigniter.com/forums/viewthread/45356/]forum thread[/url] were it all started.
+FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [url=http://codeigniter.com/forums/viewthread/45356/]forum thread[/url] where it all started.
 
 [h3]Installation[/h3]
 
