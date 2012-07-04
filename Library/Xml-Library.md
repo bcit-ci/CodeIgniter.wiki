@@ -1,31 +1,21 @@
-[[Category:Helpers]]
-[[Category:Helpers::XML]]
+[[Category:Library]] | [[Category:Library::XML]] | [[Category:Library::Community]]
 
 The XML library is an XML parser. It currently has limited features, and is more of a helper library.
-
-[b]Updates:[/b]
-
+[h3]Updates[/h3]
 2006-11-06:
  * Allow better recursion, at the cost of increasing depth of all elements
  * Add attributes for all non-bottom depth tags
-
-[b]Features:[/b]
-
+[h3]Features:[/h3]
 - XML file loading
 - XML -> array parsing
 - Attribute parsing of all non-bottom tags
 - written for PHP5 ([b]not[/b] PHP4 compatible)
-
-[b]Example Usage:[/b]
-
+[h3]Usage[/h3]
 [code]$this->load->library('xml');
 if ($this->xml->load('data/forms/login')) { // Relative to APPPATH, ".xml" appended
   print_r($this->xml->parse());
-}
-[/code]
-
-[b]Library:[/b]
-
+}[/code]
+[h3]Library Code[/h3]
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /***
