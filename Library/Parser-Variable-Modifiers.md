@@ -1,4 +1,4 @@
-[[Category:Library::Community]] | [[Category:Library::Template Parser]]
+[[Category:Library::Community]] | [[Category:Library::Template Enginge]]
 [h3]Introduction[/h3]
 CI_Parser extension that implements Smarty variable modifiers.
 [h3]Download[/h3]
