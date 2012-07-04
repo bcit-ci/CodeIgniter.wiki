@@ -57,12 +57,12 @@ class MY_Model extends Model {
     /**
      * A method to facilitate easy bulk inserts into a given table.
      * @param string $table_name
-     * @param array $column_names A basic array containint the column names
+     * @param array $column_names A basic array containing the column names
      *  of the data we'll be inserting
      * @param array $rows A two dimensional array of rows to insert into the
      *  database.
-     * @param bool $escape Whether or not to use CodeIgniter's escape method
-     *  on data that will be inserted. Default = true.
+     * @param bool $escape Whether or not to escape data
+     *  that will be inserted. Default = true.
      * @author Kenny Katzgrau <katzgrau@gmail.com>
      */
     function insert_rows($table_name, $column_names, $rows, $escape = true)
@@ -75,10 +75,7 @@ class MY_Model extends Model {
         if( $escape ) array_walk_recursive( $rows, array( $this, 'escape_value' ) );
         
         /* Collapse each rows of values into a single string */
-        for($i = 0; $i < count($rows); $i++)
-        {
-            $rows[$i] = implode( ',', $rows[$i] );
-        }
+        for($i = 0; $i < count($rows); $i++) $rows[$i] = implode(',', $rows[$i]);
 
         /* Collapse all the rows into something that looks like
          *  (r1_val_1, r1_val_2, ..., r1_val_n),
