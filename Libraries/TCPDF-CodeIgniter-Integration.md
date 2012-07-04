@@ -3,7 +3,7 @@
 [[Category:Contributions::Libraries::PDF]]
 [[Category:Libraries::Community]]
 
-[h2]Setting up TCPDF to work with CodeIgniter[/h2]
+[h2]Making TCPDF work with CodeIgniter[/h2]
 
 1) Create a [b]3rdparty[/b] folder inside your application folder:
 [code]application/3rdparty[/code]
