@@ -126,3 +126,5 @@ Quota: 8.27 Mb / 10 Mb (82.67%)
 &lt;/html&gt;
 
 [/code]
+
+[[Category:Libraries::Email]]
