@@ -1,4 +1,4 @@
-[[Category:Libraries]][[Category:Session]]
+[[Category:Libraries::Session]]
 
 (Originally discussed at [url=http://www.codeigniter.com/forums/viewthread/412/]http://www.codeigniter.com/forums/viewthread/412/[/url])
 
