@@ -1,14 +1,12 @@
-[[Category:Core]]
-[[Category:Core::Community]]
-[[Category:Core::Pagination]]
+[[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Pagination]]
 
 [h3]An Alternate CI Pagination Library[/h3]
 This alternate pagination lib (Requires PHP5) uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
 
 [h3]The library init code[/h3]
 This is the library init code
-[b]application/init/init_altpage.php[/b]
 
+[b]application/init/init_altpage.php[/b]
 [code]&lt;?php if (!defined('BASEPATH')) exit('Direct access not permitted!');
 
 if (! class_exists('Altpage')){
@@ -22,16 +20,11 @@ $obj-&gt;ci_is_loaded[] = 'altpage';
 ?&gt;[/code]
 
 [h3]The Library[/h3]
-
 This is the lib itself. 
 
 [b]application/libraries/altpage.php[/b]
-
-[code]
-&lt;?php
-
+[code]&lt;?php
 /* CI License & stuff */
-
 class Altpage {
 
   public $page = 0;
@@ -108,13 +101,10 @@ class Altpage {
 ?&gt;[/code]
 
 [h3]Example Controller[/h3]
-
 Here's the simple controller 
 
 [b]application/controllers/testpagination.php[/b]
-
-[code]
-&lt;?php
+[code]&lt;?php
 
 class Testpagination extends Controller {
   
@@ -137,7 +127,6 @@ class Testpagination extends Controller {
 Here's the example view complete with example CSS, note how the current page is handled in the loop because you'll need to deal with this in your template or view. 
 
 [b]application/views/pgtest.php[/b]
-
 [code]&lt;html&gt;
  &lt;head&gt;
   &lt;title&gt;Alternate Pagination Class For CI&lt;/title&gt;
