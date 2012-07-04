@@ -1,3 +1,5 @@
+[[File:FlashNotice_v1.0.zip]]
+
 Time for me to contribute back to the community! So here's my first attempt...
 
 For those that use or would like to use those one-time informational messages that display after an action of some type (like success, error, warning, info), I've made a helper for them.
