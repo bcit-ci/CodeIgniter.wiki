@@ -127,6 +127,8 @@ $this->view->set($site->data);
 
 [/code]
 
+[size=5]Regions:[/size]
+
 Add a partial file and (optional) $data 
 [code]
 
@@ -147,6 +149,8 @@ Add data to any partial
 $header->set($data);
 
 [/code]
+
+[size=5]Rendering:[/size]
 
 Render your View
 [code]
