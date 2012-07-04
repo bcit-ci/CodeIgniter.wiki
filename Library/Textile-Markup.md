@@ -28,7 +28,7 @@ function index(){
   // Load the contents of a view into a variable. This view contains Textile-formatted text.
   $textile = $this->load->view('text/example', NULL, True);
   // Get Textile library to process the Textile-formatted text into HTML
-  $html = $this->textile->process( $textile );
+  $html = $this->textile->TextileThis( $textile );
   // Set layout title
   $layout['title'] = 'Textile example';
   // Set the body of the page to the formatted page
@@ -122,7 +122,7 @@ function UpdatePage($id){
     // Form submitted
     // IMPORTANT: must use stripslashes
     $data['textile'] = stripslashes($this->input->post('textile'));
-    $data['html'] = $this->textile->process($data['textile']);
+    $data['html'] = $this->textile->TextileThis($data['textile']);
     // Update database
     $where = " page_id='$id' ";
     $query_str = $this->db->update_string('pages', $data, $where);
