@@ -28,6 +28,81 @@ CREATE TABLE `users` (
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=3 ;
 [/code]
 
+[b]Usage[/b]
+As with all Code Igniter libraries, you must load it before you use it.
+[code]$this->load->library('users');[/code]
+
+To check if a user is logged in:
+[code]
+//Check if the user is logged in
+if(!$this->users->isLoggedIn())
+{
+     redirect('user/login');
+}
+[/code]
+
+To login a user:
+[code]
+if( !$this->users->login($this->input->post('username'),$this->input->post('password')) )
+{
+     $error = 'error logging in';
+}
+[/code]
+
+To register a user:
+[code]
+if(!$this->users->register($username,$password,$email))
+{
+    $error = $this->users->last_error;
+}
+else
+{
+    redirect('user/registered');
+}
+[/code]
+
+To log a user out:
+[code]
+$this->users->logout();
+[/code]
+
+To grab information about a user:
+[code]
+echo $this->users->getInfo($this->users->user,'fname');
+[/code]
+note: the second parameter is a reference to the database field containing the data. You may not request the password field.
+
+To update a user's information:
+[code]
+$data = 'Billy';
+$this->users->updateInfo($username,'fname',$data);
+[/code]
+
+To validate a user's password:
+[code]
+$userdata = unserialize($this->ci->encrypt->decode($this->ci->db_session->userdata('user')));
+            
+if( $this->_validatePass($userdata['username'],$userdata['password']) )
+{
+     $this->user = $userdata['username'];
+     return true;
+}
+[/code]
+note: This function was built to only be used by internal functions, however there are some cases where it would be useful.
+
+To recover a user's password:
+[code]
+$stored_password = $this->users->recoverPassword($email);
+//send an email
+[/code]
+note: This function needs work. Ideally a new password would be put in a temporary field in the database.
+
+To get the current logged in user:
+[code]
+echo $this->users->user;
+[/code]
+
+
 Sample controller:
 [code]
 &lt;?php
