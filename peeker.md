@@ -1,4 +1,4 @@
-[url=https://bitbucket.org/sophistry/peeker]https://bitbucket.org/sophistry/peeker[/url]
+[url=https://github.com/sophistry/peeker]https://github.com/sophistry/peeker[/url]
 
 Peeker email class implements POP and IMAP so you can get email.
 
