@@ -367,7 +367,7 @@ My simple view for the "managetables" function:
 &lt;head&gt;
 &lt;?=$xajax_js;?&gt;
 &lt;/head&gt;
-&lt;body&gt;&lt;?=$this->load->view('tabletestheader','',TRUE);?&gt;
+&lt;body&gt;
 &lt;?=$content;?&gt;
 &lt;/body&gt;
 &lt;/html&gt;
