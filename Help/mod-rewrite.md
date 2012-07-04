@@ -31,7 +31,7 @@ Create a new file named .htaccess and put it in your web directory
     #previously this would not have been possible.
     #'system' can be replaced if you have renamed your system folder.
     RewriteCond %{REQUEST_URI} ^system.*
-    RewriteRule ^(.*)$ /index.php/$1 [L]
+    RewriteRule ^(.*)$ /index.php?/$1 [L]
 
     #Checks to see if the user is attempting to access a valid file,
     #such as an image or css document, if this isn't true it sends the
@@ -41,7 +41,7 @@ Create a new file named .htaccess and put it in your web directory
     #This last condition enables access to the images and css folders, and the robots.txt file
     #Submitted by Michael Radlmaier (mradlmaier)
     RewriteCond $1 !^(index\.php|images|robots\.txt|css)
-    RewriteRule ^(.*)$ index.php/$1 [L]
+    RewriteRule ^(.*)$ index.php?/$1 [L]
 </IfModule>
 
 <IfModule !mod_rewrite.c>
