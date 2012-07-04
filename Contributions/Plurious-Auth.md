@@ -22,7 +22,7 @@ The forum thread mentioned above discusses the established need for a supported 
 [url=http://plurious.com/ci/welcome/auth_class.html]Class Reference[/url]
 
 [h2]Where To Get It[/h2]
-[url=http://plurious.com/ci/products]Purchase Plurious Auth[/url]
+[url=http://plurious.com/]This library is no longer available[/url]
 
 
 [h2]Full Disclosure[/h2]
