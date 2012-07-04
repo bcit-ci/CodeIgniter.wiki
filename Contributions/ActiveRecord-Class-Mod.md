@@ -1,6 +1,6 @@
 This page describes a heavily modified version of the great [[ActiveRecord_Class]] library. Please note that some of the methods and functionality of the original are deprecated. Also, the original library was trying to replicate Ruby on Rails' look'n'feel. This is no longer the case with this mod.
 
-[b]Last updated on 6 Jan 2008.[/b]
+[b]Last updated on 19 Jan 2008.[/b]
 
 [h3]Changelog[/h3]
 [h4]Version 0.5.2[/h4]
@@ -98,11 +98,17 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 
 [h3]Development version[/h3]
 
+[[File:Activerecord_v0.7_dev.zip | Download the development version now]]. It is under constant development, so visit this page from time to time to see if a new version gets available.
+
 [h4]Things you should keep in mind[/h4]
+
 * API has changed a lot (see the code).
+
 * Only tested using MySQL DB driver.
+
 * CodeIgniter's own ActiveRecord library is no longer required. Use  [b]where()[/b], [b]like()[/b], [b]having()[/b], [b]limit()[/b], [b]group_by()[/b], order_by() methods to set query clauses, group and sort.
-* You can [b]count[/b],[b]sum[/b],[b]average[/b],[b]concatenate[/b] any number of columns. You can count()only those records that satisfy an arbitrary condition.[code]
+
+* You can [b]count[/b],[b]sum[/b],[b]average[/b],[b]concatenate[/b] any number of columns. You can also count only those records that satisfy an arbitrary condition.[code]
 $this->book
     ->concatenate_authors('name');    // $record->author_names           
     ->concatenate_genres('name');     // $record->genre_names
@@ -110,18 +116,23 @@ $this->book
     ->sum_stock('quantity','stock');  // $record->stock_quantity_sum
     ->find_all();
 [/code]
+
 * You can no longer create() a record. Use the following pattern instead: [code]
 $this->book->set_values(array('name' => 'Book name', 'year' => 1990));
 $this->book->save();
 [/code]
+
 * You can specify whether to return results fount as plain objects or ActiveRecord instances. [code]
 $books = $this->book->find_all(PLAIN_OBJECT); // will return an array of stdclass objects instead of ActiveRecord objects.
 [/code]
+
 * You can either return a single record found using find() method or assign it to self.[code]
 $this->book->find_by_id(12,ASSIGN_SELF);
 echo $this->book->name;
 [/code]
+
 * You can specify columns to be selected using [b]select()[/b] method. [b]select(null)[/b] returns nothing.
+
 * You can create vary complex join statements, join distant relatives, perform count_*(), sum_*() and other operations on joined tables using new join syntax: [code]
 $this->load->model('member','user');
 $this->load->model('user_account','user');
@@ -142,4 +153,16 @@ $member = $this->member
 // $member->user_name
 [/code]
 
-[[File:Activerecord_v0.7_dev.zip | Download]]
+* Implement serialize() and unserialize() methods in your own model to serialize data when you save() or update() and unserialize() it when retrieved from the database using find_*() methods. [code] 
+function serialize ( &$data )
+{
+    if ( property_exists($data,'some_blob'))
+        $data->some_blob = serialize($data->some_blob);
+}
+
+function unserialize ( &$data )
+{
+    if ( property_exists($data,'some_blob'))
+        $data->some_blob = unserialize($data->some_blob);
+}
+[/code]
