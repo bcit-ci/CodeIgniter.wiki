@@ -432,5 +432,4 @@ $bbcode_to_parse = array(
     "\[q\] ?([^\[]*) ?\[/q\]"                                   =>        array("ereg",   "<blockquote>\\1</blockquote>",               "\"\\1\"",         5),
     "\[q ?=([^\[]*) ?] ?([^]]*) ?\[/q\]"                        =>        array("ereg",   "<blockquote cite=\"\\1\">\\2</blockquote>",  "\"\\2\" (\\1)",   5)
         );
-
 ?&gt;[/code]
