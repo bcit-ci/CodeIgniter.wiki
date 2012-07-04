@@ -44,3 +44,7 @@ Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/4511
 [i]Another small note: [/i]
 [code]$this->load->helper('file'); [/code]
 needed if you use [code]write_file&#40;&#41;[/code] above.
+
+
+[h3]Related[/h3]
+- [url=http://codeigniter.com/news/codeigniter_community_voice_generating_pdf_files_using_codeigniter/ ]Generating PDF files using CodeIgniter[/url] by Derek Allard from CodeIgniter Community Voice
