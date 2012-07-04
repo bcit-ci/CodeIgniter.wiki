@@ -8,7 +8,7 @@ When you are done grabbing, you should place both files in your [i]application/l
 And that is it!
 
 [h3]... Unless you are running PHP 4[/h3]
-In which case you will have to edit the file [i]Base4.php[/i] in your codeigniter-folder.
+In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custom Base4.php file]]. Download it and place it in the [i]codeigniter/[/i] folder.
 
 [h2]Usage[/h2]
 A module consists of at least one controller and might include a number of models and/or views. These must be placed in the [b]application/modules/MODULENAME/[/b] folder (with [b]MODULENAME[/b] being the name of your module, ie. blog, forum, etc).
