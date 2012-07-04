@@ -92,7 +92,7 @@ Save a file with a YAML string Dumped from a PHP array.
 * @param string  $file   File name
 * @param array   $array  PHP array
 * @param string  $path   Optional specific directory path to save the file
-[code]$this->write_yml($file, $array, $path = '');[/code]
+[code]$this->yaml->write_yml($file, $array, $path = '');[/code]
 [code]
 $path = APPPATH.'fixtures';
 $this->yaml->write_yml('temp.yml', $array, $path);
