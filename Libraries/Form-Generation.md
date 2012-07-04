@@ -178,3 +178,8 @@ function get_linked_select($id) {
 [/code]
 
 download: [[File:form_generation.zip]]
+
+Note from a user: don't forget to set an action for your form:
+[code]
+&lt;?php $this->form_generation->_form_attributes['action'] = 'controller/method'; ?&gt;
+[/code]
