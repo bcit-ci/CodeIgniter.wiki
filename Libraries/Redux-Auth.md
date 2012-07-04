@@ -9,6 +9,9 @@ Redux Authentication is a great CodeIgniter Auth library. It's light, easy to us
 * User groups
 * Ban System
 
+[h3]Still In Progress[/h3]
+* Change Password Method
+
 [h3]Link[/h3]
 [url=http://code.google.com/p/reduxauth/]Redux@GoogleCode[/url]
 
