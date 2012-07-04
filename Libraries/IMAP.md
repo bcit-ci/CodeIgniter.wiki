@@ -47,3 +47,4 @@ Also to make a Class with the most used functions in building a webmail service.
     }
 
 ?&gt;
+[/code]
