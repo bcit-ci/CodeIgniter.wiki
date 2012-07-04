@@ -61,7 +61,6 @@ class App_hook
         ini_set('include_path',ini_get('include_path').PATH_SEPARATOR.BASEPATH.'application/libraries/');
     }
 }
-?&gt;
 [/code]
 
 [b](E)[/b] Finally, create a library file that you can use to load Zend classes or other framework classes that you may install later.  There are a lot of different options here, but I typically like to load an array through the constructor or individual items through the load method shown below.  Use whatever method suits you best.
@@ -87,8 +86,6 @@ class Apps
         require_once (string) $class . EXT;
     }
 }
-
-?&gt;
 [/code]
 
 [h3]Part 2: Load Zend AMF and create a Remoting Class[/h3]
