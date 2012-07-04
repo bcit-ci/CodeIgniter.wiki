@@ -384,7 +384,7 @@ after you have created the request, use the response text as such:
 [code]
 if(typeof CJAX != 'undefined') {
     if(CJAX.is_xml(response)) {
-        CJAX.process_all(response);
+        CJAX.process_all(response); // your response text goes here
     }
 }
 [/code]
