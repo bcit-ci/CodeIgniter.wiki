@@ -9,7 +9,8 @@
 - Multiple Relationships to the Same Model
 - Better Self References
 - Add Fields from a Related Model into One Query
-- Update, View, and Query Extra Columns on Join Tables</p>
+- Update, View, and Query Extra Columns on Join Tables
+- A shareable extension mechanism</p>
 
 <p>DMZ has updated documentation based on the original DataMapper docs.</p>
 
