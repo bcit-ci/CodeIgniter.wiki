@@ -17,10 +17,10 @@
 <b>Step 5</b> : Create file named 'Mdb2loader.php' in application/libraries folder.
     Add below code in the same file
 
-    &lt;?php
+    [code]&lt;?php
         if (!defined('BASEPATH')) exit('No direct script access allowed');
-        class Mdb2loader{
-                function connectdb(){
+    class Mdb2loader{        
+      function connectdb(){
         require_once "".APPPATH."/pear/MDB2/MDB2.php";
         $dsn = 'mysql://username:password@localhost/database_name';
         $mdb2 =& MDB2::factory($dsn);
@@ -30,13 +30,13 @@
         return $mdb2;    
     }
 }
-?&gt; 
+?&gt;[/code]
     HERE adjust $dsn value as per your setting
 
 <b>Setp 6</b> : Create new controller name Welcome
 Add below codes in that file
 
-&lt;?php
+[code]&lt;?php
 class Welcome extends Controller {
 private $db2;
     function __construct()
@@ -51,6 +51,7 @@ private $db2;
         if (PEAR::isError($sql)) {
             die($sql->getMessage());
         }
+
         echo "<table>";
         while (($row = $sql->fetchRow())) {
                 echo "<tr>";
@@ -62,11 +63,10 @@ private $db2;
         echo "</table>";
         $sql->free();
     }
-}
-
+}[/code]
 Adjust the database table name in above query.
 
 <b>Done :: now check the working status of your controller</b>
 
-<b>Download</b>
+[h3]Download[/h3]
 [[File:MDB2.zip]]
