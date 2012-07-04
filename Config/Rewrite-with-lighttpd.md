@@ -1,3 +1,5 @@
+[[Category:Lighttpd]]
+
 url.rewrite-once = (
  "/(.*)\.(.*)" => "$0",
  "/(css|files|img|js|stats)/" => "$0",
