@@ -4,9 +4,9 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
-[b] ********** [/b]
+[b] **************** [/b]
 [b] LIBRARIES [/b]
-[b] ********** [/b]
+[b] **************** [/b]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
@@ -144,9 +144,9 @@ Library: [url=http://codeigniter.com/wiki/captcha/] captcha [/url]
 An older CI plugin for generating captcha is converted to a library.
 
 
-[b] ********** [/b]
+[b] ************ [/b]
 [b] PLUGINS [/b]
-[b] ********** [/b]
+[b] ************ [/b]
 
 Plugin: [url=http://www.codeigniter.com/wiki/PDF_generation_using_dompdf/] PDF generation using dompdf plugin [/url]
 I needed to be able to generate PDFs on the fly for Bambooinvoice's invoice export. There are a few choices out there, and I played with most of them. FPDF was nice, but I found the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they’d essentially need to learn a new language).  After much searching, I hit upon dompdf.  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML. Please note, that it is PHP 5 only. 
@@ -164,9 +164,9 @@ Library: [url=http://codeigniter.com/wiki/Excel_Reader_Class/] Excel Reader [/ur
 This library reads an Excel formatted spreadsheet document.  Currently it only works with newer versions of Excel but will be made to work with older versions in time.
 
 
-[b] ********** [/b]
+[b] ************ [/b]
 [b] HELPERS [/b]
-[b] ********** [/b]
+[b] ************ [/b]
 
 Helper: (FAF) [url=http://www.ciforge.com/projects/formautofill] Form Auto Fill [/url]
 Form Auto Fill is a helper will populate HTML form elements with values taken from hashed array or object
@@ -190,17 +190,17 @@ Helper: [url=http://www.codeigniter.com/wiki/microformats/] Microformats [/url]
 Designed for humans first and machines second, microformats are a set of simple, open data formats built upon existing and widely adopted standards. This helper is meant to ease the creation of various well known microformats. So if you ever need to generate microformats on your site, consider using the Microformats plugin. Currently it supports the widely used hCard implementation, and the less widely used (but I needed it) rel="license". 
 
 
-[b] ********** [/b]
+[b] ****** [/b]
 [b] CORE [/b]
-[b] ********** [/b]
+[b] ****** [/b]
 
 Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/url]
 Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 
-[b] ********** [/b]
+[b] ****************** [/b]
 [b] MINI-APPLICATIONS[/b]
-[b] ********** [/b]
+[b] ****************** [/b]
 
 Mini-Application: [url=http://www.ciforge.com/projects/codecrafter] CodeCrafter [/url]
 CodeCrafter is a code generator for the Code Igniter framework. One might say, it is a CRUD utility. It will convert your database into ready-to-run CodeIgniter source code.
