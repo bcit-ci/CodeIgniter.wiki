@@ -12,8 +12,9 @@ released under the GPL by Eugen Fernea.
 [h4]requirements[/h4]
 PHP 4 or 5
 Codeigniter 1.4.0 or higher  No changes to CI code
-Note: CI 1.5 will be supported, but handles library loading slightly differently.
 The graphics library GD version 2
+Please Note:
+There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
 
 Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but
 it is quite adequate for basic plots and provides the following features:
