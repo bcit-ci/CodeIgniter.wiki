@@ -80,8 +80,10 @@ $_SESSION['Data'] = 'Value';
 CREATE TABLE IF NOT EXISTS `Sessions` (
   `session_id` varchar(40) collate utf8_bin NOT NULL default '0',
   `ip_address` varchar(16) collate utf8_bin NOT NULL default '0',
-  `user_agent` varchar(50) collate utf8_bin NOT NULL,
-  `last_activity` int(10) unsigned NOT NULL default '0',
+  `user_agent` varchar(120) collate utf8_bin NOT NULL,
+  `last_activity` int(15) unsigned NOT NULL default '0',
+  `expire_sess` int(15) unsigned NOT NULL default '0',
+  `expire_id` int(15) unsigned NOT NULL default '0',
   `user_data` text collate utf8_bin NOT NULL,
   PRIMARY KEY  (`session_id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
@@ -93,13 +95,13 @@ CREATE TABLE IF NOT EXISTS `Sessions` (
 [code]
 $config['sess_cookie_name'] = 'ci_session';
 $config['sess_expiration'] = 3600; // 1 H
-$config['sess_expire_on_close'] = FALSE;
+$config['sess_expire_on_close'] = TRUE;
 $config['sess_encrypt_cookie'] = FALSE;
 $config['sess_use_database'] = TRUE;
 $config['sess_table_name'] = 'Sessions';
 $config['sess_match_ip'] = TRUE;
 $config['sess_match_useragent'] = TRUE;
-$config['sess_time_to_update'] = 300; // 5 min
+$config['sess_time_to_update'] = 600; // 10 min
 
 $config['cookie_prefix'] = '';
 $config['cookie_domain'] = '.URI.com';
