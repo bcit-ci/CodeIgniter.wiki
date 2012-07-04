@@ -28,7 +28,7 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [url=/wiki/Libraries]Libraries[/url]
 [url=/wiki/Modifications]Modifications[/url]
 [url=/wiki/Plugins]Plugins[/url]
-[url=/wiki/Miscallenous]Miscallenous[/url]
+[url=/wiki/Miscellaneous]Miscellaneous[/url]
 [/color][/style]
 
 [color=inherited;clear:both;display:block][/color]
