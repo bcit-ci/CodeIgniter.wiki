@@ -23,7 +23,7 @@ This is a plugin so no core hacking is required. Simply download [b][url=http://
 # Display a view -- old way
 $this->load->view('myview', $data);
 # new way
-echo View::show('myview', $data);
+View::show('myview', $data);
 
 # Load a view into a string variable -- old way
 $pagetext = $this->load->view('myview', $data, TRUE);
