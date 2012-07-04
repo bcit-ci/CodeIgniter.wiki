@@ -8,12 +8,8 @@
 If you are installing Kaimono Kago on your laptop/desktop, you need XAMPP,  WAMP or PHP/Apache installed on your computer. 
 
 Download the latest version. Unzip it in your server. Transfer the folder in the htdocs, if you are using XAMPP or www if you are using WAMP. 
-<h4 style="background-color:#EFF5FF;
-border:1px solid #000EAF;
-font-size:12px;
-padding:5px 10px;
-text-align:center;
-width:120px;"><a href="https://sourceforge.net/projects/kaimonokago/" target="_blank">Download Files</a></h4>
+<h4 style="background-color:#EFF5FF; border:1px solid #000EAF; padding:5px 10px;
+text-align:center; width:120px;" ><a href="https://sourceforge.net/projects/kaimonokago/" target="_blank">Download Files</a></h4>
 
 Create a database called "kaimonokago" through PHPmyadmin. 
 
