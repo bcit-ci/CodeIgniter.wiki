@@ -4,7 +4,9 @@
 
 If you have a standard "CRUD" aspect in your web application, you will probably realise that there is a very fine line between adding and editing. If this is the case, it makes sense to have a single View file that will handle the adding and editing of an item - empty fields when adding and fields populated from the database when editing. This allows you to have a single form which you only need to update once.
 
-[h3] Controller Functions [/h3]
+[h3]Controller[/h3]
+
+[b]/controllers/departments.php[/b]
 
 [code]
 function add(){
@@ -78,7 +80,9 @@ function save(){
 }[/code]
 
 
-[h3] Model Functions [/h3]
+[h3]Model[/h3]
+
+[b]/models/departments_model.php[/b]
 
 [code]
 function Get($id = NULL){
@@ -132,7 +136,9 @@ function Edit($id, $data){
   }
 }[/code]
 
+
 [h3]View[/h3]
+
 
 [code]&lt;?php
 if(!isset($department_id)){
