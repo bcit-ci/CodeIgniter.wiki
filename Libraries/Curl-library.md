@@ -12,12 +12,11 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 * Cookies
 
 [h3]Download[/h3]
-[url]http://github.com/philsturgeon/codeigniter-curl[/url]
+[url]http://philsturgeon.co.uk/codeigniter-curl[/url]
 
 [h3]Examples[/h3]
 
 [code]$this->load->library('curl');[/code]
-
 
 [h4]Simple calls[/h4]
 These do it all in one line of code to make life easy. They return the body of the page, or FALSE on fail.
