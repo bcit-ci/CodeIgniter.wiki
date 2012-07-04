@@ -265,9 +265,7 @@ class MY_Language extends CI_Language {
      * Fetch a single line of text from the language array
      * 
      * Note: CI returns nothing (by default) if line for given language is 
-     * not found. Adding this function the default line language is given.
-     * If there is no default line found either then an english line is
-     * given if there is any else the line wrapped in brackets {}.
+     * not found. Here the line is wrapped in brackets {} and returned.
      * There is also a new feature "param" introdused. This way you can add 
      * stuff in the line return as well.
      * 
