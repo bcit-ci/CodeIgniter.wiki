@@ -13,6 +13,11 @@ More information about the library you can find in the zip file.
 
 [strong]Downloads[/strong]
 
+0.6.2 : [[File:validate-0.6.2b.zip]]
+Added meaningful errors
+Removed email rule and clear_rules method
+Rules class variable gets cleared when the run method is called
+
 0.6.1 : [[File:validate-0.6.1.zip]]
 Added library variable rules and clear_rules method
 updated documentation
