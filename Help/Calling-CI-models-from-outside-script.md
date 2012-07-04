@@ -2,7 +2,13 @@ Warning: nobody on the forums (with more experience) wanted to comment on this s
 
 Sometimes you need to access ci models from other PHP scripts. The problem is that a ci model relies on the presence of a ci controller and inherits from the Model base class which relies on part of the code igniter system being active. The solution was to strip code igniter down to the essentials and include that prior to instantiating a model. Then you include the "de-activation" part in order to clean up. Note that the whole shebang(see example at bottom) could probably have been prettied up in a function instead of polluting the global namespace but I did not have time. It should not be hard to do.
 A potential use for this is making amfphp use your models for services. Especially with the new amfphp, this is really neat since you don't need a table describing each function so it's all automatic. 
- 
+
+[QUOTE]
+EDIT: (added by Hickeroar)  If you are using $this->load->database() (or loading any other library for that matter) in your model and it's not working, try putting that library into the autoload.php file in the system/application/config folder.  
+
+I encountered a problem where commands such as $this->db->query() were giving me: "[b]Fatal error: Call to a member function on a non-object[/b]" and through playing around I noticed that this ceased when the library was autoloaded.
+[/QUOTE]
+
 The system consists of 3 files.
 
 [b]config_constants.php:[/b]
