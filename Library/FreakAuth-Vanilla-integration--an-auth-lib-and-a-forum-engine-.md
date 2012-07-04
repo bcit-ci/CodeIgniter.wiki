@@ -315,7 +315,7 @@ Do as the Vanilla docs suggest:
 
 [b]2)[/b] Copy the template file&#40;s&#41; you want to change into this new directory. Then change the file&#40;s&#41; as much as you want. Only copy the template files you need to alter.
 
-[b]note[/b]: since [b]People.Class.FAL_Authenticator.php[/b] doesn't provide every  function, you'll have to hide some links or buttons (see below).
+[b]note[/b]: since [b]People.Class.FAL_Authenticator.php[/b] doesn't provide every  function, you'll have to hide some links or buttons (like in menu.php, see below).
 
 [b]3)[/b] Finally, change the css and image files in the styles/default folder as necessary to work with your new templates.
 
