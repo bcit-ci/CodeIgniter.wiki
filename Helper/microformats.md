@@ -1,6 +1,6 @@
 [[Category:Microformats]] | [[Category:Helper]]
 
-download the helper file [[File:microformats_helper.txt]]
+download <a href="http://derekallard.com/wp-content/uploads/2006/08/microformats_helper.txt">the helper file</a>
 
 [h1]Microformats[/h1]
 Designed for humans first and machines second, [url=http://microformats.org/]microformats[/url] are a set of simple, open data formats built upon existing and widely adopted standards.
