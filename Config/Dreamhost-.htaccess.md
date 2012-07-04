@@ -9,6 +9,8 @@ RewriteRule ^(.*)$ /index.php?/$1 [L]
 [/code]
 
 
+ NOTE: The previous solution also works for ICDSoft hosting.
+
 [strong]Solution 2[/strong]
 
 1. Open system/application/config/config.php
