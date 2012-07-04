@@ -40,7 +40,6 @@ FreakAuth_light includes:
 
 ---------------------------------------------
 => the applications uses nice [b]dynamic flash messages[/b]!!
----------------------------------------------
 
 Let’s say that FreakAuth_light is much better in terms of performance than Auth that just for a login runs 9 queries!
 And, more important, more secure!
@@ -49,9 +48,11 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 
 
 
+---------------------------------------------
+[b]FAQ[/b]
+(some links to forum posts on specific problems)
 
-[b]FAQ (some links to forum posts on specific problems)[/b]
-
+---------------------------------------------
 - For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
 - For understanding how to customise your views, open the files in system/application/views/FreakAuth_light/template look at their content and try to understand it. 
 - [url=http://codeigniter.com/forums/viewreply/234239/]Allowing users to access their profiles[/url]
