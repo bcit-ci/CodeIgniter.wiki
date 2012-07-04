@@ -32,7 +32,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 
 <h3>Key Points</h3>
 
-* Lightweight
+* Lightweight > 100kb
 * 100% Ajax
 * Zero Configuration
 * No page footprint
