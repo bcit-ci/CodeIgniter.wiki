@@ -202,9 +202,9 @@ class Assets {
 ?&gt;
 [/code]
 
-[h3]
+[h2]
 Onto the fun stuff
-[/h3]
+[/h2]
 
 [b]
 Now lets take a look at how we would actually go about using this asset manager. You can use the functions below in any controller, view, or model as long as you load the asset library.
@@ -215,8 +215,59 @@ Now lets take a look at how we would actually go about using this asset manager.
 $this->load->library("assets");
 
 /*
- * This will produce the url http://localhost/ci/assets/public/images/header.jpg
+ *  URL
+ *  http://localhost/ci/assets/public/images/header.jpg
  */
 
 $this->assets->url("header.jpg");
+
+/*
+ *  URL
+ *  http://localhost/ci/assets/admin/images/header.gif
+ */
+
+$this->assets->url("header.gif","admin");
+
+/*
+ *  URL
+ *  http://localhost/ci/assets/shared/images/header.css
+ */
+
+$this->assets->url("style.css","shared");
+
+/*
+ *  Image
+ *  <img src="http://localhost/ci/assets/public/images/header.jpg" />
+ */
+
+$this->assets->load("header.jpg");
+
+/*
+ *  Image
+ *  <img src="http://localhost/ci/assets/shared/images/header.png" />
+ */
+
+$this->assets->load("header.png","shared");
+
+/*
+ *  Image
+ *  <img src="http://localhost/ci/assets/public/images/header.gif" border="0" class="img_class" />
+ */
+
+$this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_class"));
+
+/*
+ *  Put this in between the &lt;head&gt;&lt;/head&gt; tag to load up some php enabled
+ *  javascript and css pages.  Will produce: 
+ *  
+
+&lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/public/style/' /&gt;
+&lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/shared/calendar/' /&gt;
+ */
+
+$this->assets->load("test.js");
+$this->assets->load("main.js","admin");
+$this->assets->load("style.css");
+$this->assets->load("calendar.css","shared");
+?&gt;
 [/code]
