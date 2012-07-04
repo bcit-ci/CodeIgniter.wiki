@@ -19,7 +19,11 @@ Load the library as normal:
 [code]$this->load->library('carabiner');[/code]
 
 
-Configure it like so:
+Configuration can happen in either a config file, or by passing an array of values to the config() method. Config options passed to the config() method will override options in the config file.
+
+See the included config file for more info.
+
+To configure Carabiner using the config() method, do this:
 [code]$carabiner_config = array(
     'script_dir' => 'assets/scripts/', 
     'style_dir'  => 'assets/styles/',
@@ -32,7 +36,7 @@ Configure it like so:
 $this->carabiner->config($carabiner_config);[/code]
 
 
-There are 8 relevant configuration options.  The first 4 are required for Carabiner to function, the last 4 are not.
+There are 8 relevant configuration options.  The first 3 are required for Carabiner to function, the last 5 are not.
 
 [b]script_dir[/b]
 STRING Path to the script directory.  Relative to the CI front controller (index.php)
@@ -42,10 +46,11 @@ STRING Path to the style directory.  Relative to the CI front controller (index.
     
 [b]cache_dir[/b]
 STRING Path to the cache directory.  Must be writable. Relative to the CI front controller (index.php)
+
+
     
 [b]base_uri[/b]
-STRING Base uri of the site, like 'http://www.example.com/'
-
+STRING Base uri of the site, like 'http://www.example.com/'. Defaults to base_url config setting from main CodeIgniter config.
 
 [b]dev[/b]
 BOOLEAN Flags whether your in a development environment or not.  See above for what this means. Defaults to FALSE.
@@ -100,13 +105,20 @@ $js_assets = array(
 
 $this->carabiner->js( $js_assets );[/code]
 
+Carabiner is smart enough to recognize URLs and treat them differently:
+[code]// this now works as expected
+$this->carabiner->js('http://ajax.googleapis.com/ajax/libs/jquery/1.3.2/jquery.js');[/code]
+
 
 To output your assets, including appropriate markup:
 [code]// display css
 $this->carabiner->display('css');
     
 //display js
-$this->carabiner->display('js');[/code]
+$this->carabiner->display('js');
+
+// display both
+$this->carabiner->display(); // OR $this->carabiner->display('both');[/code]
 
 
 Finally, since Carabiner won't delete old cached files, you'll need to clear them out manually. To do so programatically:
@@ -117,7 +129,9 @@ $this->carabiner->empty_cache('css');
 $this->carabiner->empty_cache('js');
         
 // clear both
-$this->carabiner->empty_cache();[/code]
+$this->carabiner->empty_cache();
+// clear both
+$this->carabiner->empty_cache(); // OR $this->carabiner->empty_cache('both');[/code]
 
 
 Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/105693/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.2.zip]].
