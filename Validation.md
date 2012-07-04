@@ -331,12 +331,10 @@ function valid_country($country_code = '') {
     );
     
     if(isset($cc[$country_code])) {
-        $str = $cc[$country_code];
+        return $cc[$country_code];
     } else {
         return;
     }
 
-    unset($ccodes);
-
-    return $str;
+    unset($cc);
 }[/code]
