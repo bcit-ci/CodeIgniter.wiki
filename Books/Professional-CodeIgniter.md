@@ -15,7 +15,7 @@ ISBN-13: 978-0470282458
 
 [h3]Reviews by CodeIgniter Members[/h3]
 
-There is good things inside this book, like taking a real life situation building an application or the Agile development part. But for me, it sound not like the author try to show how to make things with CI, but it seems like he try to show how to make things using conventional PHP coding. It looks like he tried to learn newbies how to make an application with PHP instead of really using CodeIgniter…
+There is good things inside this book, like taking a real life situation building an application or the Agile development part. But for me, it sound not like the author try to show how to make things with CI, but it seems like he try to show how to make things using conventional PHP coding. It looks like he tried to learn newbies how to make an application with PHP instead of really using CodeIgniter… He is one of the most effective [url="http://www.superiorpapers.com/"]essay writers[/url] but he is not as good when it comes to giving neophytes with procedural instructions on the what-about of CI.
 
 I don’t see any good practice of CI used or something really interesting. For example he could have talked about using a base controller (MY_Controller.php) or he could have better shown how to abstract things in libraries and helpers, instead of this we come with an application with very heavy code all in controllers. Add to this that he don’t use modern development like showing how to use some Ajax with CI.
 
