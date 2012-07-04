@@ -23,8 +23,12 @@ The language selection results in a change of the standard Code Igniter language
 [b]Download[/b]
 All files necessary for the Language Selection are here:
 
+- [[File:lang_select_2_20090114.zip]] Release 2, 2009-01-14,
+     fixed cookie_prefix bug.
+
 - [[File:lang_select_2_20090113.zip]] Release 1, 2009-01-13,
      original release.
+
 
 [b]Installation and Configuration[/b]
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
