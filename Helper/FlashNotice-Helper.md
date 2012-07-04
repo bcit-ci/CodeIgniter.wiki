@@ -21,7 +21,7 @@ FlashNotice::add("I'm bringin' sexy back", 'info');
 
 Use those throughout your app and the helper stores them all in a Session var 'FlashNotice'
 
-Then to diplay it in your view (preferably place this in a template header or something, so you only have to write it once)
+Then to display it in your view (preferably place this in a template header or something, so you only have to write it once)
 [code]
 // v1.0
 FlashNotice::display();
