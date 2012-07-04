@@ -108,6 +108,27 @@ $wysiwyg= $this->input->post('FCKEDITOR1');
 
 Update by shocki
 
+[h3]Update for CI 1.7[/h3]
+
+Few things you may wanna know when you're following the steps described as above:
+(1) Due to the change of CI's loader class, you have to load the fckeditor library this way:
+[code]
+$this->load->library('fckeditor',array('instanceName' => 'content'));
+[/code]
+
+(2) For the same reason, you have to modify "system/application/libraries/fckeditor.php"
+find the contructor of the class and make these changes:
+[code]
+function __construct( $array )
+{
+    $this->InstanceName    = $array['instanceName'] ;
+    .....
+    .....
+}
+[/code]
+
+updated by hSATAC@gmail.com
+
 [h3]Generating the FCKeditor HTML in the controller[/h3]
 
 An alternative approach is to call the function that generates the HTML for the rich-text editor from within your controller, and simply pass this through to your view file in the $data array:
