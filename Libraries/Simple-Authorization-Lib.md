@@ -203,7 +203,7 @@ function get_auth_id()
  */            
 function authorize()
 {
-    if (!$this->is_logged())
+    if (!$this->is_logged_in())
     {
         redirect($this->login_page);
     }
