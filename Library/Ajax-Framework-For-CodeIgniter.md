@@ -422,3 +422,66 @@ if(typeof CJAX != 'undefined') {
 
 <h3>Jquery</h3>
 The Ajax Framework is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
+
+[h3]Creating AJAX Framework (4.2+) Plugins[/h3]
+
+A whole plugin API section would be nice, but in the mean time here are some insights on how to create plugin. 
+
+Put bluntly, with the Ajax Framework you can literally execute Javascript from PHP, and with Cjax Plugins you can execute your own custom Javascript Code through $ajax object from PHP anywhere in your application. This makes it handy dandy, for you to consolidate solid functionality through your application, and easily execute without having to get your hands dirty with chunks of javascript everywhere.
+
+
+[h4]Why[/h4]
+Easily access your code
+Helps avoid redundancy
+Hide your JavaScript Code
+Ajax Oriented - if you are working on a web 2.0 application you might as well
+Resource Efficient and fast
+You can integrate any other library or JavaScript Framework to be  Executed From PHP
+
+
+[h4]Scope[/h4]
+Plugins can be executed on page load, or within every ajax request.
+
+[h4]Steps for creating a plugin[/h4]
+
+    1. Create a Javascript file under cjax/plugins/YourPlugin.js
+        
+        Or you may also create a directory inside plugins directory like so:  
+        cjax/plugins/YourPlugin/YourPlugin.js,  In case you want to add additional css,         images, or other media, etc.
+
+    2. Add a function YourPlugin in YourPlugin.js
+
+        
+         
+[code]         function YourPlugin() {}[/code]
+
+
+[b]Call your plugin[/b]
+
+     
+[code]    $ajax->YourPlugin()[/code]
+
+
+    3. Replace "YourPlugin" with the name of your plugin
+    4. Pass parameters
+        You may pass strings or arrays through function parameters through your php plugin call.
+
+
+         
+[code]        $ajax->YourPlugin('pass strings', array('pass'=>'arrays'))[/code]
+
+
+[b]        Acess parameters in your JavaScript Plugin[/b]
+[code]                    //cjax/plugins/YourPlugin.js
+                    function YourPlugin(str, arr) {
+                         
+                         //YOUR CUSTOM CODE HERE
+                         alert(str&#41;;
+                         //alerts all the items in your array.
+                         for(item in arr&#41; {
+                              alert(item+ ' '+arr[item]&#41;;
+                          }
+                     }[/code]
+          Arrays are converted to Json objects, that is how you would access them.
+
+Creating a plugin, couldn't be easier...
