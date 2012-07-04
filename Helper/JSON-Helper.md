@@ -3,7 +3,7 @@ The JSON helper is a simple interface to the Pear Services_JSON class created by
 Only two functions exist, json_encode and json_decode.  Both functions take one parameter, the data to be encoded/decoded.
 
 Once data is encoded, it is decoded in Javascript as so:
-[code]eval&#40;"var decoded_data = " + encoded_data&#41;;[/code]
+[code]eval&#40;var decoded_data = " + encoded_data&#41;;[/code]
 
 Save the two attached files to your system/helpers directory.  Load it like any other helper:
 [code]$this->load->helper('json');[/code]
