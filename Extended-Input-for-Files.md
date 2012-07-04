@@ -4,4 +4,8 @@ Extension parses the $_FILES array to reorder the array for better integration w
 
 Usage:
 
+[code]
 $file = $this->input->file&#40;"user_file"&#41;;
+[/code]
+
+[[File:SM_Input.zip]]
