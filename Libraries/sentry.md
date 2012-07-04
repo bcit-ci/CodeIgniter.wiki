@@ -1,3 +1,5 @@
+[[Category:Libraries::Authorization]]
+
 A simple security system [version 0.8.9].
 
 [h3] Introduction [/h3]
