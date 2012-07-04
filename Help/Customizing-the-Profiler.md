@@ -80,7 +80,7 @@ class MY_Profiler extends CI_Profiler
 
         $output .= '&lt;/body&gt;&lt;/html&gt;';
 
-        if(file_exists($CI->config->item('profiler_file'))) unlink&#40;$CI->config->item('profiler_file'&#41;);
+        if(file_exists($CI->config->item('profiler_file'))) unlink&#40;$CI->config->item('profiler_file'&#41;&#41;;
         file_put_contents($CI->config->item('profiler_file'), $output);
         return;
     }
