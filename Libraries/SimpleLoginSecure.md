@@ -4,7 +4,7 @@ Released: October 3, 2008
 CI Version: Tested with CodeIgniter 1.6.3
 Author: [url=http://dunae.ca]Alex Dunae[/url]
 
-SimpleLoginSecure for Code Igniter is a modified version of [url=http://codeigniter.com/wiki/Simplelogin/]Anthony Graddy&rsquo;s Simplelogin library[/url]. In Anthony&rsquo;s words:
+SimpleLoginSecure for Code Igniter is a modified version of [[Simplelogin | Anthony Graddy's Simplelogin library]]. In Anthony&rsquo;s words:
 
   [quote]Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help.[/quote]
 
@@ -59,3 +59,8 @@ $this->simpleloginsecure->delete($user_id);[/code]
 <h3>Credits</h3>
 
 The original Simplelogin library was written by Anthony Graddy.  SimpleLoginSecure was written by [url=http://dunae.ca]Alex Dunae[/url], 2008.
+
+
+[[Category:Contributions::Libraries::Authentication]]
+[[Category:Libraries::Authentication]]
+[[Category:Libraries::Authorization]]
