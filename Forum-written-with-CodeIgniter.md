@@ -3,6 +3,7 @@ after integrating a few different forums with CI via FAL and CI_Auth, and realiz
 *UPDATE*
 a bug with a blank line after the config/forums.php which caused headers to be malformed has been fixed.
 
+a live version can be found [url=http://chris.markup2go.com/dev/sites/cherry]here[/url]
 The public source is currently outdated, i will be re-releasing with all the updates(avatars, signatures, email notifications/subscriptions/watching users posts...etc)
 
 this would be my first set of released code, and its still in the early stages of development, this is more of a frame for it than anything else, though it is currently functional....so i'm definitely welcome to any corrections/comments/fixes.
