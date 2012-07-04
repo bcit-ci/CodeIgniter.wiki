@@ -45,5 +45,5 @@ And in your view file load the FCKeditor using the following:
 
 That's it! Hope this help.
 
-- ralph
-the seventh letter
+-Ralph
+The Seventh Letter
