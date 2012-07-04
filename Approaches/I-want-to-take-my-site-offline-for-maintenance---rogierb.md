@@ -1,3 +1,6 @@
+[[Category:Approaches::I want to take my site offline for maintenance]]
+
+
 [h2]Overview[/h2]
 
 This approach relies on the build-in hook system.
@@ -96,7 +99,7 @@ class site_offline_hook {
 You can set you site offline by setting $config['is_offline'] = TRUE;
 To put the site online again, change it back to: $config['is_offline'] = FALSE;
 
-[h2]Customize the maintenance message[/h6]
+[h2]Customize the maintenance message[/h2]
 Just edit the echo statement in the function show_site_offline(). This function is located in application/hooks/site_offline_hook.php
 
 [i][color=purple][b]Note to PHP4 users[/b] This is build for PHP5, if you want to use this, then rename the contructor to "site_offline_hook". That should be all, but this is untested![/color][/i]
