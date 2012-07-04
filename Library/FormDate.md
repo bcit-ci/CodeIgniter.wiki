@@ -1,14 +1,15 @@
-[[Category:Scripts::Date]]
-[[Category:Scripts::Form]]
+[[Category:Library]]
+[[Category:Library::Date]]
+[[Category:Library::Form]]
 
-FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function.
-
-The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] where it all started.
+FormDate is a class that creates select and option tags for date and time elements.
+It relies on the form helpers form_dropdown function.
+Also see this [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url].
 
 [h3]Installation[/h3]
 
-• Download & unzip [url=http://lab.rotsen.be/php/ci/formdate013.zip]formdate.php[/url].
-• [only for CI ≤ 1.4.1] Put the init_formdate.php in your apps init folder. Create an init folder if it doesn’t exist.
+• Code Igniter v1.5 or newer required!
+• Download & unzip [url=http://lab.rotsen.be/php/ci/formdate015.zip]formdate.php[/url].
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
 [h3]Example[/h3]
@@ -57,104 +58,30 @@ function valid_date()
 }
 [/code]
 
-[h3]Methods and properties[/h3]
+[h3]Release History[/h3]
 
-[h4]Configuration[/h4]
+Version 0.10 (14/06/2006)
 
-[code]
-string $config['prefix'] A prefix that will be added to all select name values
-string $config['blank'] Display blank option elements for day, month and year
-[/code]
+• Initial test release
 
-[h4]formDate()[/h4]
+Version 0.11 (17/06/2006)
 
-Constructor
-Initializes the form helper
+• Added config prefix
 
-[h4]setLocale($locale)[/h4]
+Version 0.12 (26/10/2006)
 
-Set locale for localized time and date strings.
+• Fixed hour, minute and second selection bugs (reported by Maciej Kus)
+• Converted to a library since scripts are deprecated since CI 1.4.
 
-[code]Parameters:
-    string $locale Locale name (default = 'en_US')
-    lookup your server supported values with `locale -a` shell command[/code]
+Version 0.13 (03/04/2007)
 
-[h4]selectYear()[/h4]
+• Added day argument value of 1 to mktime() function in selectMonth() method. This fixes wrong double month option elements.
+• Added config option to display blank value for day, month and year select elements.
 
-Returns the years in a select element. You can use the start and end properties or set an offset based around the current year.
+Version 0.15 (04/04/2007)
 
-[code]Properties:
-    bool $year['descend'] Descend the option list (default = false - ascend)
-    int $year['start'] First year in dropdown
-    int $year['end'] Last year in dropdown
-    int $year['offset'] Offset from current year (default = 3)
-    string $year['name'] Value for select name attribute (default = year)
-    string $year['selected'] Option to select (default = current year)
-    string $year['extra'] Additional attributes for the select element[/code]
-
-[h4]selectMonth()[/h4]
-
-Returns the months in a select element.
-
-[code]Properties:
-    bool $month['descend'] Descend the option list (default = false - ascend)
-    string $month['values'] - 'names' displays the full name (default)
-                            - 'numbers' displays month number
-                            - 'combined' displays number and full name
-    string $month['name'] Value for select name attribute (default = month)
-    string $month['selected'] Option to select (default = current month)
-    string $month['extra'] Additional attributes for the select element[/code]
-
-[h4]selectDay()[/h4]
-
-Returns the days in a select element.
-
-[code]Properties:
-    bool $day['descend'] Descend the option list (default = false - ascend)
-    string $day['name'] Value for select name attribute (default = day)
-    string $day['selected'] Option to select (default = current day)
-    string $day['extra'] Additional attributes for the select element[/code]
-
-[h4]selectHour()[/h4]
-
-Returns the hours in a select element.
-
-[code]Properties:
-    bool $hour['descend'] Descend the option list (default = false - ascend)
-    bool $hour['leading'] Pad single digits with leading zero (default = true)
-    int $hour['format'] 12 or 24 hour format (default = 12)
-    string $hour['name'] Value for select name attribute (default = hour)
-    string $hour['selected'] Option to select (default = current hour)
-    string $hour['extra'] Additional attributes for the select element[/code]
-
-[h4]selectMinute()[/h4]
-
-Returns the minutes in a select element.
-
-[code]Properties:
-    bool $minute['descend'] Descend the option list (default = false - ascend)
-    bool $minute['leading'] Pad single digits with leading zero (default = true)
-    string $minute['name'] Value for select name attribute (default = minute)
-    string $minute['selected'] Option to select (default = current minute)
-    string $minute['extra'] Additional attributes for the select element[/code]
-
-[h4]selectSecond()[/h4]
-
-Returns the seconds in a select element.
-
-[code]Properties:
-    bool $second['descend'] Descend the option list (default = false - ascend)
-    bool $second['leading'] Pad single digits with leading zero (default = true)
-    string $second['name'] Value for select name attribute (default = second)
-    string $second['selected'] Option to select (default = current second)
-    string $second['extra'] Additional attributes for the select element[/code]
-
-[h4]selectMeridian()[/h4]
-
-Returns AM/PM in a select element.
-
-[code]Properties:
-    bool $meridian['descend'] Descend the option list (default = false - ascend)
-    string $meridian['name'] Value for select name attribute (default = meridian)
-    string $meridian['selected'] Option to select (default = current meridian)
-    string $meridian['extra'] Additional attributes for the select element[/code]
+• Blank value is always first element in dropdown list.
+• Auto select blank element instead of current date when blank option setted.
+• Added blank value for hour, minute, second and meridian
+• phpDocumentor style comments
+• Deprecated init file.
