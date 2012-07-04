@@ -9,8 +9,7 @@ Much complaints about not being able to extend the CI database class. In the doc
  
 [size=4][b]The solution comes in 3 simple steps:[/b][/size]
  
-[size=5][b]1)[/b][/size] If you haven't already extended your loader class, you do so by creating the file MY_Loader.php into your libraries directory in the application path. It's content is at first:
- 
+[size=4][b]1)[/b][/size] Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path: 
 
 [code]
 &lt;?php
@@ -22,7 +21,7 @@ class MY_Loader extends CI_Loader {
 ?&gt;
 [/code]
  
-[size=5][b]2)[/b][/size] Then you add the following function to your MY_Loader class:
+[size=4][b]2)[/b][/size] Add the following function to your MY_Loader class:
  
 [code]
      /**
@@ -73,8 +72,7 @@ class MY_Loader extends CI_Loader {
 
 [/code]
  
-[size=5][b]3)[/b][/size] Now you are ready to create your Database driver extension class, that you name 
-MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use).
+[size=4][b]3)[/b][/size] Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use).
 Put this file also in your applications libraries directory:
  
 [code]
@@ -95,7 +93,7 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 ?&gt;
 [/code]
  
-There you are done! Congrats, now you can use your own db functions!
+[b]Congrats, now you can use your own db functions![/b]
 Eg. the get_first(), the sample function from above, that just fetches the first entry from your table: 
  
 [code]
