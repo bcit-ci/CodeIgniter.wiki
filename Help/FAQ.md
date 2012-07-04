@@ -1,15 +1,22 @@
-[b]Q. When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/b]
+[h2]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/h2]
 
-A. Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
+Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
 [url]http://codeigniter.com/forums/viewthread/53619/P15/#262381[/url]
 
-[b]Q. I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/b]
 
-A. New code is welcome, but not all code can be included.  To maximize the chances of your code making it into CI, test (PHP 4 and 5) and document the code. All decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
 
-[b]Q. How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/b]
+[h2]Q. I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/h2]
 
-A. There are several approaches to this design problem. 
+New code is welcome, but not all code can be included.  To maximize the chances of your code making it into CI, test (PHP 4 and 5) and document the code. All decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
+
+
+
+
+[h2]Q. How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/h2]
+
+Check out the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] to this problem.
+
+There are several other described ways to deal with this problem:
 
 Version 1.6 (Released January 31, 2008) has support for multiple views. See the User Guide for more details. That change to the core makes some of these approaches "old school" (as it were). This forum thread covers some good ground: [url=http://codeigniter.com/forums/viewthread/87346/]http://codeigniter.com/forums/viewthread/87346/[/url]
 
@@ -33,7 +40,9 @@ A Rails-Style ActionView library and helper called Ocular has a [url=http://code
 
 A thread for a View library (author tested with Matchbox) [url=http://codeigniter.com/forums/viewthread/67028/]http://codeigniter.com/forums/viewthread/67028/[/url]
 
-[b]Q. Can I cache only certain parts of a page? [/b]
+
+
+[h2]Q. Can I cache only certain parts of a page? [/h2]
 
 A. This is related to the question above about nested templates and partials. Basically, CI cache library (1.5.4) only supports full page caching - it's all or nothing. There are several contributions that can help.
 
@@ -50,13 +59,20 @@ HTML output cache: partial or full page caching
 Browser cache is always (by definition) session-specific:
 Browser cache: using headers to control cache, JS and CSS architecture to optimize browser cache-ability
 
-[b]Q. How do I call methods in one controller via another controller?[/b]
 
-A. Modular Extensions (ME) aka the HMVC library allows you to do this. [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]ME/HMVC[/url]<strike>You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url]</strike> for more discussion.
 
-[b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
 
-A. As of 1.6.0 it does
+[h2]Q. How do I call methods in one controller via another controller?[/h2]
+
+Modular Extensions (ME) aka the HMVC library allows you to do this. [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]ME/HMVC[/url]<strike>You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url]</strike> for more discussion.
+
+
+
+[h2]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/h2]
+
+As of 1.6.0 it does
 <strike>Because it doesn't work.  Use table aliases instead.</strike>
+
+
 
 [[Category:Help]]
