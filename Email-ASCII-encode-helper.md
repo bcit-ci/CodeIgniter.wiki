@@ -24,10 +24,10 @@ encodes email addresses in ASCII.
 * echo (encode_email('account@domain.com'));
 *
 * returns email address ASCII encoded with "mailto: link" and defined anchor text:
-* echo (encode_email('account@domain.com','John Doe','TRUE'));
+* echo (encode_email('account@domain.com','John Doe',TRUE));
 *
  * returns email address ASCII encoded with mailto: link, defined anchor text and css class for <a> tag:
- * echo (encode_email('account@domain.com','John Doe','TRUE','my-link-style'));
+ * echo (encode_email('account@domain.com','John Doe',TRUE,'my-link-style'));
 */
 if ( ! function_exists('encode_email'))
 {
