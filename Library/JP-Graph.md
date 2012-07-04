@@ -9,16 +9,18 @@ JpGraph Integration (using PHP5 with mod_rewrite)
 2) Create a directory “temp” in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
 
 3) If you use mod_rewrite, add the “temp” directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
-<code>
+[code]
 RewriteEngine on
 RewriteRule ^$ /index.php [L]
 RewriteCond $1 !^(index\.php|img|css|temp|js|video_files|robots\.txt|favicon\.ico)
 RewriteRule ^(.*)$ /index.php/$1 [L]
-</code>
+[/code]
 
 <b>Step 2: Create the CI Files</b>
 
 1) Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
+
+[code]
 &lt;?php
 function linechart($ydata, $title='Line Chart')
 {
@@ -42,8 +44,10 @@ function linechart($ydata, $title='Line Chart')
     return $graph; // does PHP5 return a reference automatically?
 }
 ?&gt;
+[/code]
 
 2) Create the Controller (system/application/controllers/chart.php):
+[code]
 &lt;?php
 
 class Chart extends Controller {
@@ -79,8 +83,10 @@ class Chart extends Controller {
     }
 }
 ?&gt;
+[/code]
 
 3) Create the View (system/application/views/chart_view.php):
+[code]
 &lt;html&gt;
 &lt;body&gt;
 &lt;head&gt;
@@ -90,7 +96,7 @@ class Chart extends Controller {
 <img src="&lt;?= base_url(). "$graph"?&gt;"/>
 &lt;/body&gt;
 &lt;/html&gt;
-
+[/code]
 That’s it!  On my configuration, I run the file as http://charting/chart (using an apache virtual host, mod_rewrite, and $config[’base_url’] = “http://charting”; and $config[’index_page’] = “”;
 
 There are clearly many improvements that can be made to the code (e.g. models, more dynamic plugin structure, etc.).
