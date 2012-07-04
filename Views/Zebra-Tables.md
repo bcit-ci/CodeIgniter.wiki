@@ -14,6 +14,8 @@ This effect can be achieved using various methods, both server and client-side u
 [/code]
 
 [b]View[/b]
+
+[code]
 &lt;?php
 $i = 0;
 foreach($result as $row){
