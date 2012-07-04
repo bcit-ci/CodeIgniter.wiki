@@ -48,6 +48,10 @@ Or load a module from a specific location:
 [code]// Make the "user_selected_theme" theme module available as 'theme'
 $this->load->module('user_selected_theme', 'theme', APPPATH.'themes');[/code]
 
+You can even load the application folder itself as a module, so you can load controllers in your application folder as module controllers:
+[code]// Load the application folder as $this->core module
+$this->load->module('application', 'core', FCPATH);[/code]
+
 [i]A module remembers to location it is loaded from. After initializing it, you can change the module path without affecting the access to the modules methods.[/i]
 
 This is all you have to do. From this moment on, all files from this module can be accessed in a way similar to the way you would normally load them. Note that you don't have to load a library or a module before using it. It will be autoloaded as soon as you reference it:
