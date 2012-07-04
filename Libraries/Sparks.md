@@ -4,7 +4,7 @@
 
 Sparks is a view library designed to solve two problems:
 
-1) Fine grained cacheablity. Caching in CI is an all or nothing affair. Sparks gives you the ability to divide your PHP blocks into those that are cacheable and those that are not. For example: Many sites display "You are logged in as XXX" in teh top corner. This username must be regenerated for each view (from the session data), however the rest of the page may be cacheable. 
+1) Fine grained cacheablity. Caching in CI is an all or nothing affair. Sparks gives you the ability to divide your PHP blocks into those that are cacheable and those that are not. For example: Many sites display "You are logged in as XXX" in the top corner. This username must be regenerated for each view (from the session data), however the rest of the page may be cacheable. 
 
 2) Including views within views (parts). Also automatically wrap view files in "wrapper templates".
 
