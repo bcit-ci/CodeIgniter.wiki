@@ -1,3 +1,5 @@
+1.7.0 -> 1.7.1 :: new entry in email and imglib language file
+
 1.6.1 -> 1.6.2 :: new entry in: db
 1.6.0 -> 1.6.1 :: no change
 1.5.4 -> 1.6.0 :: lots of changes
