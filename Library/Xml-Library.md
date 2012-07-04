@@ -22,7 +22,7 @@ if ($this->xml->load('data/forms/login')) { // Relative to APPPATH, ".xml" appen
 
 /***
  * XML library for CodeIgniter
- * 
+ *
  *    author: Woody Gilk
  * copyright: (c) 2006
  *   license: http://creativecommons.org/licenses/by-sa/2.5/
@@ -30,77 +30,85 @@ if ($this->xml->load('data/forms/login')) { // Relative to APPPATH, ".xml" appen
  */
 
 class Xml {
-    function Xml () {
+  function Xml () {
+  }
+
+  private $document;
+  private $filename;
+
+  public function load ($file) {
+    /***
+     * @public
+     * Load an file for parsing
+     */
+    $bad  = array('|//+|', '|\.\./|');
+    $good = array('/', '');
+    $file = APPPATH.preg_replace ($bad, $good, $file).'.xml';
+
+    if (! file_exists ($file)) {
+      return false;
     }
 
-    private $document;
-    private $filename;
+    $this->document = utf8_encode (file_get_contents &#40;$file&#41;);
+    $this->filename = $file;
 
-    public function load ($file) {
-        /***
-         * @public
-         * Load an file for parsing
-         */
-        $bad  = array('|//+|', '|\.\./|');
-        $good = array('/', ''); 
-        $file = APPPATH.preg_replace ($bad, $good, $file).'.xml';
-        
-        if (! file_exists ($file)) {
-            return false;
-        }
+    return true;
+  }  /* END load */
 
-        $this->document = utf8_encode (file_get_contents &#40;$file&#41;);
-        $this->filename = $file;
+  public function parse () {
+    /***
+     * @public
+     * Parse an XML document into an array
+     */
+    $xml = $this->document;
+    if ($xml == '') {
+      return false;
+    }
 
-        return true;
-    }    /* END load */
-
-    public function parse () {
-        /***
-         * @public
-         * Parse an XML document into an array
-         */
-        $xml = $this->document;
-        if ($xml == '') {
-            return false;
-        }
-
-        $doc = new DOMDocument ();
-        $doc->preserveWhiteSpace = false;
-        if ($doc->loadXML ($xml)) {
-            $array = $this->node_to_array ($doc);
-            if (count ($array) > 0) {
-                return $array;
-            }
-        }
-
-        return false;
-    } /* END parse */
-
-    private function node_to_array ($node) {
-        /***
-         * @private 
-         * Helper function to flatten an XML document into an array
-         */
-        $array = array();
-    
-        foreach ($node->childNodes as $child) {
-            if ($child->hasChildNodes ()) {
-                if ($node->firstChild->nodeName == $node->lastChild->nodeName && $node->childNodes->length > 1) {
-                    $array[$child->nodeName][] = $this->node_to_array ($child);
-                }
-                else {
-                    $array[$child->nodeName] = $this->node_to_array($child);
-                }
-            }    
-            else {
-                return $child->nodeValue;
-            }
-        }
-
+    $doc = new DOMDocument ();
+    $doc->preserveWhiteSpace = false;
+    if ($doc->loadXML ($xml)) {
+      $array = $this->flatten_node ($doc);
+      if (count ($array) > 0) {
         return $array;
-    } /* END node_to_array */
+      }
+    }
+
+    return false;
+  } /* END parse */
+
+  private function flatten_node ($node) {
+    /***
+     * @private
+     * Helper function to flatten an XML document into an array
+     */
+
+    $array = array();
+
+    foreach ($node->childNodes as $child) {
+      if ($child->hasChildNodes ()) {
+        if ($node->firstChild->nodeName == $node->lastChild->nodeName && $node->childNodes->length > 1) {
+          $array[$child->nodeName][] = $this->flatten_node ($child);
+        }
+        else {
+          $array[$child->nodeName][] = $this->flatten_node($child);
+
+          if ($child->hasAttributes ()) {
+            $index = count($array[$child->nodeName])-1;
+            $attrs =& $array[$child->nodeName][$index]['__attrs'];
+            foreach ($child->attributes as $attribute) {
+              $attrs[$attribute->name] = $attribute->value;
+            }
+          }
+        }
+      }
+      else {
+        return $child->nodeValue;
+      }
+    }
+
+    return $array;
+  } /* END node_to_array */
 }
 
-?&gt;
-[/code]
+?&gt;[/code]
