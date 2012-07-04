@@ -44,11 +44,11 @@ echo unicode2iso($yourString);
         //Define HTML elements to retrive after conversion
         $retrieve = array('<br>', '<br />', '<br/>', '<u>',    '</u>', '<i>', '</i>', '<b>', '</b>');
         
-        //ISO-8859-1 conversion
-        $str = utf8_decode($str);
+    //HTML special chars conversion
+    $str = htmlentities($str, ENT_QUOTES, 'UTF-8');
         
-        //HTML special chars conversion
-        $str = htmlentities($str, ENT_QUOTES);
+    //ISO-8859-1 conversion
+        $str = utf8_decode($str);
         
         //Now, we resore our HTML elements
         foreach($retrieve as $row) {
