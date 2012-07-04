@@ -17,7 +17,7 @@ if (! class_exists('Altpage')){
   include_once(APPPATH.'libraries/Altpage'.EXT);
 }
 
-$obj =&amp; get_instance();
+$obj =& get_instance();
 $obj-&gt;altpage = new Altpage();
 $obj-&gt;ci_is_loaded[] = 'altpage';
 
@@ -32,7 +32,7 @@ This is the lib itself.
 [code]
 &lt;?php
 
-/* CI License &amp; stuff */
+/* CI License & stuff */
 
 class Altpage {
 
@@ -53,7 +53,7 @@ class Altpage {
   }
 
   private function _setLinkURI(){
-    $obj =&amp; get_instance();
+    $obj =& get_instance();
     $segs = $obj-&gt;uri-&gt;segment_array(); 
     if ($this-&gt;page &lt; 1){
       if (isset($segs[$this-&gt;uri_segment])){
@@ -74,7 +74,6 @@ class Altpage {
     $num_pages = (int) ceil($this-&gt;total / $this-&gt;per_page);
     if ($this-&gt;total == 0 OR $this-&gt;per_page == 0 OR $num_pages &lt; 2) return '';
     $this-&gt;_setLinkURI();
-    #$this-&gt;page=5;
     $pg=array();
     /* Upto 2 pages either side + current page */
     $pg['pages']=array();
@@ -165,28 +164,28 @@ if (isset($pagination)):
 
 ?&gt;
 
-  &lt;div id=&quot;pagination&quot;&gt;
+  &lt;div id="pagination"&gt;
     &lt;?php 
       if ($pagination['first']!=''){
-        echo '   &lt;a href=&quot;',$pagination['first'],'&quot;&gt;&amp;laquo; First&lt;/a&gt; ';
+        echo '   &lt;a href="',$pagination['first'],'"&gt;&laquo; First&lt;/a&gt; ';
       }
       if ($pagination['prev']!=''){
-        echo '   &lt;a href=&quot;',$pagination['prev'],'&quot;&gt;&amp;lt;&lt;/a&gt; ';
+        echo '   &lt;a href=";',$pagination['prev'],'"&gt;&lt;&lt;/a&gt; ';
       }
       foreach ($pagination['pages'] as $page=&gt;$link){
 
         /* NOTE: Current page should NOT be a clickable link */
         if ($page==$link){
-          echo '   &lt;span class=&quot;currentpage&quot;&gt;',$page,'&lt;/span&gt; ';
+          echo '   &lt;span class="currentpage"&gt;',$page,'&lt;/span&gt; ';
         } else {
-          echo '   &lt;a href=&quot;',$link,'&quot;&gt;',$page,'&lt;/a&gt; ';
+          echo '   &lt;a href="',$link,'"&gt;',$page,'&lt;/a&gt; ';
         }
       }
       if ($pagination['next']!=''){
-        echo '   &lt;a href=&quot;',$pagination['next'],'&quot;&gt;&amp;gt;&lt;/a&gt; ';
+        echo '   &lt;a href="',$pagination['next'],'"&gt;&gt;&lt;/a&gt; ';
       }
       if ($pagination['last']!=''){
-        echo '   &lt;a href=&quot;',$pagination['last'],'&quot;&gt;Last &amp;raquo;&lt;/a&gt;';
+        echo '   &lt;a href="',$pagination['last'],'"&gt;Last &raquo;&lt;/a&gt;';
       }
     ?&gt;
   &lt;/div&gt;
