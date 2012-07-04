@@ -1,6 +1,7 @@
 =============================================
 Ajax_pagination.php (put in system/libraries/)
 ==============================================
+[code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -274,7 +275,7 @@ class Ajax_pagination {
 }
 // END Pagination Class
 ?&gt;
-
+[/code]
 =============
 USAGE EXAMPLE
 =============
@@ -285,6 +286,8 @@ $this->load->library('Ajax_pagination');
 ----------------------------------------
 In your VIEW, put  code lines below:
 -----------------------------------------
+
+[code]
 &lt;?
 $config['first_link'] = 'First'; //optional. (i want to replace first page link with 'first'
 $config['div'] = 'content'; //ID of your element to display the result
@@ -295,7 +298,8 @@ $config['postVar'] = 'page'; //the post variable to send (this class uses Post!)
 
 $this->ajax_pagination->initialize($config);
 print $this->ajax_pagination->create_links();
-?&gt;
+?&gt;;
+[/code]
 --------------------------------------------
 NOTES: URI_SEGMENT parameter can't be used.
 --------------------------------------------
