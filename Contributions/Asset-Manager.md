@@ -11,8 +11,8 @@ The files used are:
 [/b]
 
 [b]
-application>controllers>asset_controller.php
 application>config>assets.php
+application>controllers>asset_controller.php
 application>libraries>Assets.php
 [/b]
 
@@ -21,6 +21,28 @@ and a simple adjustment to our application>config>routes.php file:
 [/h4]
 
 [code]$route["asset/:any"] = "loader/load_files";[/code]
+
+[h3]
+application>config>assets.php
+[/h3]
+
+[code]
+&lt;?php
+$config["assets_folder"] = "assets";
+$config["default_level"] = "public";
+
+// set asset types and folders
+$config["asset_types"] = array(
+                                "flv"        =>    "flash",
+                                "swf"        =>    "flash",
+                                "jpg"        =>    "images",
+                                "png"        =>    "images",
+                                "gif"        =>    "images",
+                                "js"        =>    "js",
+                                "css"        =>    "css"
+                                );
+?&gt;
+[/code]
 
 [h3]
 asset_controller.php
