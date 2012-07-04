@@ -19,6 +19,9 @@ So Ben Edmunds and Phil Sturgeon have refactored the code and added new methods 
 [h3]Link[/h3]
 [url=http://github.com/benedmunds/CodeIgniter-Ion-Auth]Ion Auth is hosted at Github[/url]
 
+[h3]Please reference the following forum topic for support and technical questions[/h3]
+[url=http://codeigniter.com/forums/viewthread/145263/]http://codeigniter.com/forums/viewthread/145263/[/url]
+
 
 [[Category:Libraries]]
 [[Category:Libraries::Authentication]]
