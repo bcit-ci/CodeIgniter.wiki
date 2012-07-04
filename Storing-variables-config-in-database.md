@@ -16,7 +16,7 @@ $this->load->database();
 $this->load->library('dbvars');
 
 To set value: $this->dbvars->key = 'value';
-To get value:    $this->dbvars->key
+To get value: $this->dbvars->key
 To check if the variable isset: $this->dbvars->__isset($key);
 To unset variable use: $this->dbvars->__unset($key);
 As of PHP 5.1.0 You can use isset($this->dbvars->key), unset($this->dbvars->key);
