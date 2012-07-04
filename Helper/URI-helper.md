@@ -52,3 +52,22 @@ function set_uri_array($user_array){
 
 ?&gt;
 [/code]
+
+Xwero in the forums suggested that I combine the set_uri_array & the set_uri into one function. Personally, I like keeping them separate just because at a glance It's easier for me to identify what I'm trying to do when they're kept separate. That being said, if you'd prefer one function for both you could use this (untested) code that's based on his comments; 
+
+[code]
+function set_uri($data,$value=null){
+   $CI =& get_instance();
+   $array = array();
+   if(is_array($data))
+   {   foreach ($data as $key => $val ){
+         $array[$key]=$val;
+        }
+   } elseif(is_string($data) && $value !== null){
+     $array[$data]=$value;
+   }   else {
+     return false;
+   }
+   return $CI->uri->assoc_to_uri($array);
+}
+[/code]
