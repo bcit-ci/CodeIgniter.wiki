@@ -78,6 +78,13 @@ class Fckeditor
         $this->Config        = array() ;
     }
 
+// PHP 4 Contructor
+    function Fckeditor( $instanceName )
+    {
+        $this->__construct( $instanceName ) ;
+    }
+
+
 [/code]
 
 2) Change the filename from fckeditor.php to Fckeditor.php
