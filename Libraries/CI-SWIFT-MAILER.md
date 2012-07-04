@@ -52,4 +52,4 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 
 -------------------------------------------------------------------------------------------------------------------
 
-[[File:CI_SWIFT_MAILER.zip]]
+[[File:CI_SWIFT_MAILER_1.0.zip]]
