@@ -129,7 +129,6 @@ Returns AM/PM in a select element.
 
 [code]Properties:
     bool $meridian['descend'] Descend the option list (default = false - ascend)
-    bool $meridian['leading'] Pad single digits with leading zero
     string $meridian['name'] Value for select name attribute (default = meridian)
     string $meridian['selected'] Option to select (default = current meridian)
     string $meridian['extra'] Additional attributes for the select element[/code]
