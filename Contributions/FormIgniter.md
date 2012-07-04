@@ -17,6 +17,6 @@ Forms tend to have some bespoke element (AJAX, sessions, custom callbacks etc). 
 
 Live application - [url]http://formigniter.org/formigniter[/url]
 
-Further explanation and code - [url]http://formigniter.org[/url].
+Further explanation and code - [url]http://formigniter.org[/url]
 
 CodeIgniter forum post - [url]http://codeigniter.com/forums/viewthread/111570/[/url]
