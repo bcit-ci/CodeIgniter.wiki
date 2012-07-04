@@ -12,8 +12,9 @@ Rapyd has a widget oriented architecture (grids, forms, tables, etc..) and is fo
 
 
 
-
 [h4]datafilter[/h4]
+
+[[Image:datafilter.gif]]
 
 [code]
 $filter = new datafilter_library();
@@ -29,7 +30,11 @@ $filter->buttons('reset','search');
 $filter->build();
 [/code]
 
+
 [h4]datagrid[/h4]
+
+[[Image:datagrid.gif]]
+
 [code]
 $grid = new datagrid_library();
 $grid->label = 'Article List';
@@ -47,6 +52,8 @@ $grid->build();
 
 
 [h4]dataedit[/h4]
+
+[[Image:dataedit.gif]]
 
 [code]
 
