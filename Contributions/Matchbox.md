@@ -43,7 +43,7 @@ The [b]default_controller[/b] you set in the module routes.php file will be used
 You can of course also add custom routes like in the regular routes.php.
 
 [h2]Configation[/h2]
-You can configure your Matchbox installation by editing the[b]application/config/matchbox.php[/b] file. The file contains three configurable items; the 'strict' variable, 'paths' array and 'callers' array. All are explained below.
+You can configure your Matchbox installation by editing the [b]application/config/matchbox.php[/b] file. The file contains three configurable items; the 'strict' variable, 'paths' array and 'callers' array. All three are explained below.
 
 [h3]Module directories[/h3]
 By default, modules are located only in [b]APPPATH/modules/[/b], however this can be configured using the 'paths' config item in the matchbox configuration file. So if you want modules in both your application and system folders change the config item to the following.
@@ -64,6 +64,10 @@ By default strict mode is disabled. This means that Matchbox will do several add
 [code]$this->load->module_helper(APPPATH, 'some_helper')[/code]
 
 The simple reason why you'd want to have strict mode enabled is that it speeds up your application. So you might wanna have strict mode enabled during development, and then go through your code and enable it for production.
+
+[h2]Troubleshooting[/h2]
+[h3]I'm getting the error "Matchbox: Unable to load the requested class: pledgie"[/h3]
+The issue has been fixed in the latest release. Download the newest version of Matchbox.
 
 [h2]Donations[/h2]
 <a href='http://www.pledgie.com/campaigns/5871'><img alt='Click here to lend your support to: Incendiary (Wick and Matchbox) and make a donation at www.pledgie.com !' src='http://www.pledgie.com/campaigns/5871.png?skin_name=chrome' border='0' /></a>
