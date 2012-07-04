@@ -115,7 +115,7 @@ C) Ajax autocomplete input:
     scenarios but this helper function is only for the base use case.
     
     
-    Back to the example of the topic search form.  Say you want to suggest topics as the user is typing in the searchbox input.
+    Back to the example of the Digg search form.  Say you want to suggest stories as the user is typing in the searchbox input.
     You'll need to make this change to your search_form.php view:
     
 [code]    
