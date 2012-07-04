@@ -1,15 +1,11 @@
-[[Category: Helpers]]
+[[Category: Helper]] | [[Category:Helper::Community]] | [[Category:Helper::Charts]]
 
-[size=6]Introduction[/size]
-
+[h3]Introduction[/h3]
 The purpose of the gchart helper is to provide functions to help with the use of [url=http://code.google.com/apis/chart/]Google's chart api[/url].
-
 Currently, the only function in the helper is extendedencode(). To use the gChart api, one generates a series of HTTP GET parameters attached to a google url, which returns an image. The most complicated part of generating this url is encoding the data that represents the chart. This helper makes that easy.
 
-
-[size=6]Source[/size]
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h3]Source[/h3]
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter
@@ -78,19 +74,11 @@ function extendedencode($data, &$maxvalue='notspecified')
     }
     return $ret;
 }
-?&gt;
-[/code]
-
-
-
-[size=4]Usage[/size]
-
+?&gt;[/code]
+[h3]Usage[/h3]
 Here's an example of how to use this helper to generate a chart. To begin using it, add the following code to your controller:
-
 [code]$this->load->helper( 'gchart' );[/code]
-
 Next, add the following bit of code to your view where you would like to display the chart:
-
 [code]&lt;?php 
 
 $encoded_data = extendedencode(array(0, 1, 2, 3, 4, 5, 6) &maxvalue;); 
@@ -108,23 +96,14 @@ EOS;
 
 
 ?&gt;[/code]
-
-
 The above code generate this url as the img src:
 [url=http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA]http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA[/url]
 
 Which looks like this:
-
 [[Image:gchart.png]]
-
 The Google Chart API is pretty awesome. The above really doesn't do it justice. You should read the [url=http://code.google.com/apis/chart/]Google documentation[/url].
 
-
-
-
-
 Here's a more complicated example:
-
 [code]&lt;?php 
 
 $encoded = extendedencode(array(3.6, 1, 2, 1.5, 4.0, 5.6, 2.3), &$maxvalue);
@@ -150,11 +129,7 @@ EOS;
 print $chart;
 
 ?&gt;[/code]
-
-
 The above code generates this url as the img src:
-
 [url=http://chart.apis.google.com/chart?cht=bvg&chs=300x400&chd=e:mZKqVVQAqq7uYi&chts=b1946c,20&chxt=x,x,y,y&chxl=0:|Jan|Feb|Mar|Apr|May|June|July|1:||Months||2:|0|3|6|3:||||(in bazillions)|Traffic||&chf=c,ls,0,FFFFFF,.5,EEEEEE,.5]http://chart.apis.google.com/chart?cht=bvg&chs=300x400&chd=e:mZKqVVQAqq7uYi&chts=b1946c,20&chxt=x,x,y,y&chxl=0:|Jan|Feb|Mar|Apr|May|June|July|1:||Months||2:|0|3|6|3:||||(in bazillions)|Traffic||&chf=c,ls,0,FFFFFF,.5,EEEEEE,.5[/url]
 Which looks like this:
-
 [[Image:gchart2.png]]
