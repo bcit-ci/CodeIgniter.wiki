@@ -1,1 +1,1 @@
-http:codeigniter.comforumsviewthread132748
+http:codeigniter.comforumsviewthread/132748
