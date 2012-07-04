@@ -11,7 +11,7 @@ Features:
 - Easy for designers
 
 
-[h3]Layout Library[/h3] 
+<h3>Layout Library</h3> 
 Here we'll find the class that is going to put all the stuff together and display or dump it. Note that all things here run pretty by itself. We have two functions, [b]buildPage[/b] which you can call to build and send a page to the user, and for dumping a view inside a variable use [b]dumpPage[/b].
 
 [code]
