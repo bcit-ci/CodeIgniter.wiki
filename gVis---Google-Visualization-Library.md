@@ -58,8 +58,8 @@ Available Column types:
 -number
 
 [code]
-$this->gvis->set_header('date', 'Sent Date'); 
-$this->gvis->set_header('number', 'Surveys Sent'); 
+$this->gvis->set_heading('date', 'Sent Date'); 
+$this->gvis->set_heading('number', 'Surveys Sent'); 
 [/code]
 
 Add your data: 
