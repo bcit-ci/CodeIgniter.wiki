@@ -105,17 +105,22 @@ This, so far, is what our document on output would look like if you opened up th
 
 And this is the example as a whole:
 [CODE]
-// First things first, load it!
-$this->load->library('domlib');
-// Assigning to a var makes it easier for appending elements
-$doc = $this->domlib->domNew(false); 
-// Assigning to a var makes it easier for appending elements
-$root = $this->domlib->domRoot('root', $doc);
-// Assigning to a var makes it easier for appending elements
-$somelement = $this->domlib->domElement('somelement', $root, 'This is an element value');
-// No need to assign to a variable, as we won't be appending elements to an attribute
-$this->domlib->domAttribute('id', $somelement, 'uniqueId');
-$this->domlib->save('example.xml');
+&lt;?php
+class Example extends Controller
+{
+   function testDom()
+   {
+      // First things first, load it!
+      $this->load->library('domlib');
+      // Assigning to a var makes it easier for appending elements
+      $doc = $this->domlib->domNew(false); 
+      // Assigning to a var makes it easier for appending elements
+      $root = $this->domlib->domRoot('root', $doc);
+      // Assigning to a var makes it easier for appending elements
+      $somelement = $this->domlib->domElement('somelement', $root, 'This is an element value');
+      // No need to assign to a variable, as we won't be appending elements to an attribute
+      $this->domlib->domAttribute('id', $somelement, 'uniqueId');
+      $this->domlib->save('example.xml');
 [/CODE]
 
 [h3]Download and further information[/h3]
