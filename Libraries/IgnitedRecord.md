@@ -39,7 +39,7 @@ $this->load->model('ignitedrecord/ignitedrecord');
 $this->post = IgnitedRecord::factory('posts');
 $this->post->belongs_to('user')->fk('author');
 
-$posts = $this->post->like('CodeIGniter')
+$posts = $this->post->like('CodeIgniter')
                     ->order_by('date', 'desc')
                     ->join_related('user')
                     ->find_all();
