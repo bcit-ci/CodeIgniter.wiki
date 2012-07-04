@@ -35,7 +35,7 @@ Features
 [i][/i] Italic
 http://url/ Url
 <img src="" alt="" /> Image
-\n <b> New lines!
+\n <br> New lines!
 
 
 Improve :)
