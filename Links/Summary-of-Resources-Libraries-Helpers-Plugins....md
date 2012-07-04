@@ -94,7 +94,8 @@ Library: [url=http://codeigniter.com/wiki/Form_Generation/] Form Generation [/ur
 Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x.
 
 Library: [url=http://codeigniter.com/wiki/FormDate/] Formdate [/url]
-FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The forum thread were it all started.
+FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [url=http://codeigniter.com/forums/viewthread/45356/]forum [/url] thread were it all started.
+
 
 [color=purple][b][i] Paypal [/i][/b][/color]
 
@@ -232,6 +233,9 @@ A reference article to make it easy to utilize mootools in CI projects.
 
 Helper: [url=http://codeigniter.com/wiki/Useful_helper_function/] hexadecimal validation [/url]
 Useful for validating hexadecimal value 
+
+Collaboration: [url=http://codeigniter.com/wiki/Validation/] Validation[/url]
+A collaboration to extend the validation library. 
 
 [color=purple][b][i] Miscellaneous [/i][/b][/color]
 
