@@ -69,7 +69,7 @@ class MY_Language extends CI_Language
             //replace an invalid abbreviation with default language abbreviation
             if (strlen($lang_abbr) == 2)
             {
-                $uri_string = str_replace("/{$lang_abbr}/", '/', $RTR->uri->uri_string);
+                $uri_string = str_replace("/{$lang_abbr}", '', $RTR->uri->uri_string);
             }
             else 
                 //or just get the URI if no abbreviation is found
