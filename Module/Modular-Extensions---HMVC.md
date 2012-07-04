@@ -43,6 +43,7 @@ Controllers may also be loaded from module/controllers subdirectories.
   
 Resources may be cross loaded between modules. ie: $this->load->model('module/model');
  
+ 
 Use application/libraries/MX_Controller.php to contain controller base classes
 instead of using MY_Controller.
  
