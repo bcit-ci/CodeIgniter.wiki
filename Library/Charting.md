@@ -6,7 +6,7 @@ Panaci is an application library for CodeIgniter.
 If your application needs to output graphic charts at run-time, such as bar, line
 area, step or impulse charts, then Panaci makes this rather easy.
 
-It utilises the [url=http://www.panacode.com/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
+It utilises the [url=http://sourceforge.net/projects/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
 
 [h4]Requirements[/h4]
 PHP 4 or 5.
