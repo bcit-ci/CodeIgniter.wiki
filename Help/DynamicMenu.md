@@ -58,6 +58,15 @@ class Menu
     }
 }
 [/code]
+You could also add something like this:
+Replace 'user is admin' with your auth code
+[code]
+if(user is admin){
+    $this->menu['admin'] = 'anchor('admin', 'Admin')';
+}
+[code]
+
+
 Here is the style code
 [code]
 #HeaderNav {
