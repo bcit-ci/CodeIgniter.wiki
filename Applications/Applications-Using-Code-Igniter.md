@@ -2,6 +2,9 @@
 
 [h3]Projects using CodeIgniter (source code available)[/h3]
 
+[b][url=http://www.pyrocms.com/]PyroCMS[/url][/b]
+PyroCMS is the CMS built for everyone: your clients, your designer and you - the developer. Built by some of the same people who maintain CodeIgniter, PyroCMS is always using the latest and greatest CodeIgniter features - even ones you don't know about yet.
+
 [b][url=http://cibonfire.com]Bonfire[/url][/b]
 Kickstart your web apps with this powerful, flexible app framework built on top of CI 2. Provides auth, user management, admin area, email queue, system events, modules, HMVC, database backup, mirations, and more.
 
@@ -9,9 +12,6 @@ Kickstart your web apps with this powerful, flexible app framework built on top 
 An easy to use base for designers with a default auth system, database and more.
 
 [b][url=http://www.bambooinvoice.org/]BambooInvoice[/url][/b]
-
-[b][url=http://www.4webby.com/freakauth/]PyroCMS[/url][/b]
-Lightweight, themeable and dynamic, PyroCMS is perfect for CodeIgniter developers to kickstart your projects.
 
 [b][url=http://classroombookings.com/]Classroombookings[/url][/b]
 Room booking system for schools.
