@@ -27,7 +27,7 @@ On other pages:
 
 [strong]Spanish[/strong] (1.6.3)PDF & HTML - [url]http://www.conocimientovirtual.edu.co/descargas.html[/url]
 
-[strong]Turkish[/strong] (1.6.3) HTML - [url]http://www.codeigniter.gen.tr/user_guide[/url]
+[strong]Turkish[/strong] (1.7.2) HTML - [url]http://www.codeigniter.gen.tr/user_guide[/url]
 
 
 [h2]Core Language translations[/h2]
@@ -161,8 +161,7 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - SWEDISH [[File:swedish_1.7.x_utf8.zip]] (Fredrik Johansson)
 
-- TURKISH [[File:turkish_170_utf-8.zip]] (Fatih BAZMAN / fatigue (1.7.0)), (Note: UTF8 Encoded)
-
+- TURKISH [[File:turkish_171_utf-8.zip]] (Fatih BAZMAN / fatigue (1.7.1)), (Note: UTF8 Encoded)
 
 
 [h4][1.6.0 - 1.6.3][/h4]
