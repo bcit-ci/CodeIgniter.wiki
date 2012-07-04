@@ -12,15 +12,9 @@ The files used are:
 
 [b]
 application>config>assets.php
-application>controllers>asset_controller.php
+application>controllers>asset.php
 application>libraries>Assets.php
 [/b]
-
-[h4]
-and a simple adjustment to our application>config>routes.php file:
-[/h4]
-
-[code]$route["asset/:any"] = "loader/load_files";[/code]
 
 [h3]
 application>config>assets.php
