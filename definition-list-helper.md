@@ -5,7 +5,7 @@ The function dList() can be called with an array in the following format:
 [code]$list = array(
      array('dt' => $result['user']),
      array('dd' => array($result['role'],$result['email'])
-)[/code]
+))[/code]
 which would produce:
 [code]
 <dl>
