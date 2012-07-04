@@ -159,8 +159,9 @@ You may instantiate ajax by using the following method:
 [code]$ajax = ajax();[/code]
 
 
+
 [b]Important:[/b] 
-As you Cjax 4.1RC1 you may instantionate Cjax as Follows:
+As of Cjax version 4.1RC1 you may instantiate Cjax as Follows:
 [code]$ajax = ajax();[/code]
 
 If you are using a previous version, you will need to do it this way:
