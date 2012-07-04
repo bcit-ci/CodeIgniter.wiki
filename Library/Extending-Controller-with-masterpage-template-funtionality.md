@@ -451,7 +451,7 @@ class SomeController extends MY_Controller{
       
       function __construct(){
          parent::__construct();
-         $this->_template_to_use("");
+         $this->_template_to_use("my_template_file");
 
       }
 
