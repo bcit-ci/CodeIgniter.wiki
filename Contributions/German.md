@@ -17,6 +17,11 @@ Version 1.7.3 - no changes
 [url=http://tomcode.com/inside/codeigniter/zips/ci_german_translations_1.3.3_v1.zip]Version 1.3.3[/url] translated by tomcode
 [/quote]
 
+[b]CodeIgniter language repository[/b]
+[quote]
+[url=https://github.com/tomcode/ci-german-language-set]tomcode/ci-german-language-set[/url] 
+[/quote]
+
 [b]User Guide translations[/b]
 [quote]
 None available.
