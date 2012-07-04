@@ -63,6 +63,7 @@ Example of passing parameters in followed order.
 URL: 
 [code]
 ajax.php?test/test/arg1/someID
+// this also applies to mod_rewrite urls such as: ajax/test/test/arg1/someID
 [/code]
 The  above URL is passing two parameters arg2 and someID, test/test indicates the controller and the method.  To access these parameters use function arguments:
 
