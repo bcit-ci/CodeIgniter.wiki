@@ -139,17 +139,9 @@ function parse_bbcode($t, $bbcode_to_parse = NULL)
     
     foreach ($bbcode_to_parse as $key => $val)
     {        
-        for ($i = 1; $i <= $bbcode_to_parse[$key][3]; $i++) // loop for imbricated tags
+        for ($i = 1; $i <= $bbcode_to_parse[$key][2]; $i++) // loop for imbricated tags
         {
-            if ($bbcode_to_parse[$key][0] == "str")
-            {
-                $t = str_replace($key, $bbcode_to_parse[$key][1], $t);
-            }
-            elseif ($bbcode_to_parse[$key][0] == "ereg")
-            {
-                if (ereg($key, $t))
-                $t = ereg_replace($key, $bbcode_to_parse[$key][1], $t);
-            }
+            $t = preg_replace($key, $bbcode_to_parse[$key][0], $t);
         }
     }
 
@@ -179,17 +171,9 @@ function clear_bbcode($t, $bbcode_to_parse = NULL)
     
     foreach ($bbcode_to_parse as $key => $val)
     {        
-        for ($i = 1; $i <= $bbcode_to_parse[$key][3]; $i++) // loop for imbricated tags
+        for ($i = 1; $i <= $bbcode_to_parse[$key][2]; $i++) // loop for imbricated tags
         {
-            if ($bbcode_to_parse[$key][0] == "str")
-            {
-                $t = str_replace($key, $bbcode_to_parse[$key][2], $t);
-            }
-            elseif ($bbcode_to_parse[$key][0] == "ereg")
-            {
-                if (ereg($key, $t))
-                $t = ereg_replace($key, $bbcode_to_parse[$key][2], $t);
-            }
+            $t = preg_replace($key, $bbcode_to_parse[$key][1], $t);
         }
     }
 
