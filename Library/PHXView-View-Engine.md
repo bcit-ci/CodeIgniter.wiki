@@ -1,5 +1,4 @@
-[[Category:Libraries]]
-[[Category:Libraries::TEMPLATE_ENGINES]]
+[[Category:Library::Template Engine]]
 
 This is a View engine that wraps the built in CI engine and allows the use of components and layouts.  Components can be used to create pieces of the site that are common to many areas of your site/application.  Layouts allow you to define a single file as a shell for your site to work inside of.
 
