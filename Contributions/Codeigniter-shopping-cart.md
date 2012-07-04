@@ -1,18 +1,18 @@
 <h2>Background and Credits</h2>
 I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452/ref=sr_1_2?ie=UTF8&s=books&qid=1257891007&sr=8-2">"Professional Codeigniter" by Mr. Thomas Myer.</a>
 
-I started learning PHP in June 2009 and read a couple of good books about PHP and I had basic but not practical experience of PHP.
+I started learning PHP in six months ago and read a couple of good books about PHP and I had basic knowledge but not practical experience of PHP.
 
 Professional Codeigniter was delightful to read. I have learnt a lot from the book. I highly recommend the book if you are a beginner like me and want to learn CI in practical ways.
 
 Especially I enjoyed it in three ways.
 1. There are some bugs which could not make it for the final edition. But I am glad that it did not make it. Because fixing these taught me more than I expected. I used the <a href="http://p2p.wrox.com/book-professional-codeigniter-isbn-978-0-470-28245-8-414/"> book forum</a>, CI forum and Stackoverflow to solve the problems.
 
-2. Reading a book which teach you one applicatoin, in this case is shopping cart, is the best way for me to learn PHP and CI. 
+2. Reading a book which teachs you how to create one applicatoin, in this case is shopping cart, is the best way for me to learn PHP and CI. 
 
 3. Through reading the book, I wanted to change the application in my way. And this was again good learning for me.
 
-I strongly recommend to purchase the book and read through it to understand fully.      
+I recommend the book and read through it to understand fully.      
 
 I obtained <a href="http://p2p.wrox.com/book-professional-codeigniter-isbn-978-0-470-28245-8/74799-what-license-shopping-cart-sample-codes.html">a permission from the author</a> and I'd like to add my version of updated code here.
 
@@ -40,5 +40,3 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 <h2>Download</h2>
 
 I will add download to wiki upload files soon.
-
-<a href="http://www.okadadesign.no/blog/"> Shin </a>
