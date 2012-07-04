@@ -1,14 +1,14 @@
 [h3] Introduction [/h3]
 
-Filters allow you to execute arbitrary code before calling controller, after its execution or even 'around' it - letting you take the complete control over its execution [b] without modifying controller itself [/b]. This allows to change the behavior of the application accordingly to the deployers needs.
+Filters allow you to execute arbitrary code before calling controller, after its execution or even 'around' it - letting you take the complete control over its execution [b] without modifying the controller itself [/b]. This allows to change the behavior of the application accordingly to the deployers needs.
 
 Filters system is similar to the servlet filters in Java or filters in Rails. The filter is a class that is called right before calling the controller method and / or just after returning back from the controller.
 
 Common usages:
-<li> to redirect user before calling controller action if he is not logged in
-[li] to implement access rights verification (similar to detecting users not logged in)
-[li] to implement cache easily (check if cached version exists and return it before calling controller, store its results after returning from the controller)
-[li] benchmarking (store action execution data into the database or send email to admin if execution seems to be slow)
+* to redirect user before calling controller action if he is not logged in
+* to implement access rights verification (similar to detecting users not logged in)
+* to implement cache easily (check if cached version exists and return it before calling controller, store its results after returning from the controller)
+* benchmarking (store action execution data into the database or send email to admin if execution seems to be slow)
 
 Filter system is not limited to only one filter per request - you can configure as many filters
 as you like. The configuration of the filters is stored in system/application/config/filters.php.
@@ -24,13 +24,9 @@ First, CI will look for the 'auth.php' file containing filter definition in the 
 
 If slashes are used in the filter name, CI will search for the filter in the given directory. For example, if the filter name is 'security/auth', CI will search for the 'auth.php' in the 'system/application/filters/security' and in case of failure - in the 'system/filters/security' directory.
 
-Each filter can define one or both filtering methods - before() and after().
+Each filter can define one or both filtering methods - before() and after(). Method before() is executed just before calling controller action (and before scaffolding code). Method after() is executed right after finishing controller action (but before displaying any output)
 
-Method before() is executed just before calling controller action (and before scaffolding code).
-
-Method after() is executed right after finishing controller action (but before displaying any output)
-
-Remember that if you will use redirect() in the controller action or in the before() filter method, the after() method will NOT be called.
+Remember that if you will use redirect() in the controller action or in the before() filter method, the after() method will [b] NOT [/b] be called.
 
 [h3] Request execution flow [/h3]
 
@@ -46,35 +42,24 @@ $filter['auth'] = array('exclude', array('login/*', 'about/*'));
 $filter['cache'] = array('include', array('login/index', 'about/*', 'register/form,rules,privacy'));
 [/code]
 
-Those lines define two filters - 'auth' and 'cache'.
+Those lines define two filters - 'auth' and 'cache'. Filter 'auth' will be applied to each request excluding all requests to the 'login' and 'about' controller.
 
-First parameter of the array containing filter definition determines the
-way the following array is interpreted:
- * 'exclude' - filter will be applied to all requests excluding those matching given patterns
- * 'include' - filter will be applied only to the requests matching given patterns
+All requests passing the first filter will be processed by the 'cache' filter, but only if they are 'login/index', any of the 'about' controller methods or 'form', 'rules' or 'privacy' methods in the 'register' controller.
+
+First parameter of the array containing filter definition determines the way the following array is interpreted:
+* 'exclude' - filter will be applied to all requests excluding those matching given patterns
+* 'include' - filter will be applied only to the requests matching given patterns
 
 Next element is an array containing the list of controller and method patterns.
 
 You can use following patterns:
-
-[code]
- /                - requests to the front page
- *                - all requests - use VERY carefully!
-ctrl/*           - requests to the controller 'ctrl'
-ctrl/meth        - requests to the method 'meth' of the controller 'ctrl'
+/ - requests to the front page
+* - all requests - use VERY carefully!
+ctrl/* - requests to the controller 'ctrl'
+ctrl/meth - requests to the method 'meth' of the controller 'ctrl'
 ctrl/meth1,meth2 - requests to the methods 'meth1' and 'meth2' of the controller 'ctrl'
-[/code]
 
 The combination of 'exclude' and '*' means that the filter will be never applied.
-
-[h4] Interpretation of the example filters configuration [/h4]
-
-Filter 'auth' will be applied to each request excluding all requests to
-the 'login' and 'about' controller.
-
-All requests which will pass the first filter will be processed by the
-'cache' filter, but only if they are 'login/index', any of the 'about' controller
-methods or 'form', 'rules' or 'privacy' methods in the 'register' controller.
 
 [h3] Required changes in CodeIgniter.php [/h3]
 
