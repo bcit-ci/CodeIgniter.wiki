@@ -6,6 +6,9 @@ Version 1.0 (05.08.2009): Initial release
 [h2]Download[/h2]
 [[File:phpbb_library_1.0.zip]]
 
+[h2]Discussion and support[/h2]
+[url=http://codeigniter.com/forums/viewthread/125350/]phpBB3 library at codeigniter.com forums[/url]
+
 [h2]Code[/h2]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
