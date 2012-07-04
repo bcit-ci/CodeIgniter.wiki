@@ -13,6 +13,7 @@ Add the Google AJAX Library to the header of your page:
 [code]
 &lt;head&gt;
     [removed][removed]
+
 &lt;/head&gt;
 [/code]
 
