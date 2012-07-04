@@ -110,7 +110,6 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
       * easy to use filter function (instead of using a ton of where's)
       */
       function filter($filter=array()){
-        //print_r($filter);
         foreach($filter as $key=>$value){
             if(is_int($key)){
                 $this->where($value);
