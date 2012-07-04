@@ -329,6 +329,6 @@ What I personnaly did:
 
 Merging FAL and Vanilla accounts of existing installations is another story...
 
-[b]Disucssions[/b]
+[b]Discussions[/b]
 
 [url=http://codeigniter.com/forums/viewthread/63771/]63771[/url]
