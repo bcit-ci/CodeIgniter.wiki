@@ -2,14 +2,14 @@
 
 [h2]WYSIWYG  features[/h2]
 
-[url=http://xinha.python-hosting.com/]Xinha WYSIWYG editor[/url] is a very useful tool for edit and create html; <br>
+[url=http://xinha.python-hosting.com/]Xinha WYSIWYG editor[/url] is a very useful tool to edit and create html; <br>
 [[Image:xinha.jpg]]
 <br>
 the very useful tool is your Image Manager:it is possible to upload, view, edit and delete all images on the folder server. 
 <br>
 [[Image:xinha2.jpg]]
 <br> 
-Use it in Code Igniter is very easy, but it is necessary to edit some line of the code of the original tool.
+Useing it in Code Igniter is very easy, but it is necessary to edit some lines of the code of the original tool.
 
 [b]First[/b], download the code from [url=http://xinha.python-hosting.com/]Xinha web site[/url] and copy the xinha folder in the root of Code Igniter, as
 
@@ -101,7 +101,7 @@ function javascript_xihna( $textarea )
 }
 ?&gt;
 [/code]
-and save it in the plugins folder as xinha_pi.php. The file use the data in config file of CodeIgniter for link the javascript and css files at the xinha area.
+and save it in the plugins folder as xinha_pi.php. The file uses the data in config file of CodeIgniter to link the javascript and css files at the xinha area.
 
 And finaly, add a controller
 
@@ -151,11 +151,11 @@ echo form_textarea($data);
 &lt;/html&gt;
 [/code]
 
-In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] point to txt textarea, but if you need two xinha area, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
+In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] points to txt textarea, but if you need two xinha areas, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
 
-At this point, configure the Image Manager plug in of Xinha, located at /yourfolder/xinha/plugins/ImageManager/config.inc.php. Modify the lines 59 and 77 as you need for your site.
+At this point, configure the Image Manager plug in of Xinha, located at /yourfolder/xinha/plugins/ImageManager/config.inc.php. Modify the lines 59 and 77 as needed for your site.
 
-If the path of the image in the textarea is not set to absolute url (it is needed a path as http://www.xxx.com/folderimages/im.jpg), you need to add a simple function in the plugin file. Add this code
+If the path of the image in the textarea is not set to an absolute url (a full path like: http://www.xxx.com/folderimages/im.jpg), you need to add a simple function in the plugin file. Add this code
 [code]/**
  * Return the content of xinha with the absolute path of the image
  *
@@ -175,4 +175,4 @@ where the argument is the name of textarea turned in xinha area.
 
 For download the code and xinha, you go at [url=http://www.andreabersi.com/Saibal/AutoIndex/]http://www.andreabersi.com/Saibal/AutoIndex/[/url] 
 
-That's all!Please excuse my english language! Thank you.
+That's all! Please excuse my english language! Thank you.
