@@ -1,8 +1,6 @@
 [[Category:Libraries]]
 [[Category:Libraries::Template Engines]]
 
-Author: [url=http://maestric.com]Jérôme Jaglale[/url]
-
 [h2]Example[/h2]
 To load a view into a template, instead of
 [code]
@@ -119,3 +117,6 @@ Then you can define your page title directly in your controllers the standard wa
 $data['head_title'] = 'Photos';
 $this->template->load('mainTemplate', 'about', $data);
 [/code]
+
+
+Author: [url=http://maestric.com]Jérôme Jaglale[/url]
