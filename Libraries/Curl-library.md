@@ -26,4 +26,4 @@ Please read the posts devoted to Curl library and check for the latest updates o
 
 [h3]Files[/h3]
 
- * [[File:curl_1_1.zip]]
+ * [[File:curl_library_1_1_1.zip]]
