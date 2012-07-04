@@ -1,5 +1,9 @@
 CodeIgniter helper for generate share url and buttons (Twitter, Facebook, Buzz, VKontakte)
 
+Download with example from http://mrak7.com/download/CI/share-helper.zip
+
+p.s. sorry for wiki parser, [removed] some code ;-)
+
 [h3]Source[/h3]
 [code]
 &lt;?php
