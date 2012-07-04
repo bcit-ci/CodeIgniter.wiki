@@ -3,7 +3,7 @@
 [h2]Modular Extensions - FAQ[/h2]
 
 [b]Q: What does the abbreviation ME stand for?[/b]
-[b]A:[/b] In forum threats and the wiki ME is used as a abbreviation for Modular Extensions. 
+[b]A:[/b] In forum threads and the wiki ME is used as a abbreviation for Modular Extensions. 
 
 [b]Q: How can I load a module from within a view?[/b]
 [b]A:[/b] Put the following line in your view file
@@ -13,12 +13,13 @@
 [/code]
 
 Explenation:
-Module = The module you want to use (requuired).
+Module = The module you want to use (required).
 $data  = The data which will be available in the method. This can be either be a string or an array. (optional)
-Method = The controller-method you want to use. The default method is index. (optional)
+Method = The controller->method you want to use. The default method is index. (optional)
 
-Don't forget to return a valid value for your view in your controller. Example:
+You may return a value as the output of a module controller or you can output a view or simply use echo, because the output is buffered and returned and should be echoed there as needed. 
 
+Example:
 [code]
 &lt;?php
 class Blog extends Controller {
@@ -31,7 +32,7 @@ class Blog extends Controller {
     function blog_read($id)
     {
       $data['title'] = 'Title '. $id;
-      return $this->load->view('blog_read',$data, TRUE);
+      $this->load->view('blog_read',$data);
     }
 }
 ?&gt;
