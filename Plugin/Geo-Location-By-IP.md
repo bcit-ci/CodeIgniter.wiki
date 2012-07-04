@@ -1,0 +1,1 @@
+A simple plugin to get user's geo location details by Current/Given IP address
