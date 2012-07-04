@@ -1,4 +1,6 @@
-When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a bunch of ways to do this
+When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. 
+
+There are a number of ways to do this using cascaded templates or nested templates: 
 
 MAIN template
 
@@ -42,3 +44,4 @@ $this->parser->parse('main',$maindata);
 [/code]
 
 [[Category:Templates]]
+[[Category:Views]]
