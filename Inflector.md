@@ -1,6 +1,6 @@
-Replace the default CI Inflector helper with this more versatile inflector library. 
+[b]Replace the default CI Inflector helper with this more versatile inflector library.[/b] 
 
-
+[code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 
 /**
@@ -220,4 +220,4 @@ class Inflector
 }
 
 
-?&gt;
+?&gt;[/code]
