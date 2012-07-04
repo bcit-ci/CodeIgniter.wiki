@@ -31,12 +31,12 @@ Change line #26 and set the number of seconds for the user not being considered 
 
 <h3>Loading the class</h3>
 
-    You can load this class as the same way you do to load another CI's classe
+    You can load this class as the same way you do to load another CI's classes
     $this->load->library('OnlineUsers');
-    ... and it will be acessible trugh
+    ... and it will be accessible trough
     $this->onlineusers
     
-    Note: If the user is a 'new' one, we load the USER_AGENT library if it's not loaded yet and destroy it after (to prevent bugs if you try to load it again). So, if you want to use the USER_AGENT library for other things, you should load it BEFORE the loading of the UsersOnline class so we'll need only one instance of it and get best performance.
+    Note: If the user is a 'new' one, we load the USER_AGENT library if it's not loaded yet and destroy it after (to prevent bugs if you try to load it again). So, if you want to use the USER_AGENT library for other things, you should load it BEFORE the loading of the OnlineUsers class so we'll need only one instance of it and get best performance.
 
 <h3>Showing the total number of online users</h3>
 
@@ -75,7 +75,7 @@ Change line #26 and set the number of seconds for the user not being considered 
     $userdata['id'] = 3;
     $this->onlineusers->set_data($usrdata);  //Works. The user's username is now John and id=3
 
-    Note that you should prevent using it. Every user_id changes requires a new writing to the database file. I sugest you to use the second parametter only after an user authentication.
+    Note that you should prevent using it. Every user_id changes requires a new writing to the database file. I suggest you to use the second parameter only after an user authentication.
 
     <strong>This is not a session class. Do not record so much data.</strong>
 
