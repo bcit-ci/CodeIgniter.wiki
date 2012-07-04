@@ -115,7 +115,7 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
 [h4]Extending DB_Cache functionality[/h4]
 You can use the same trick to extend the functionality of the DB_Cache library. Copy the DB_Cache.php file from the system/libraries directory to your APPPATH/libraries directory. Then add this to your MY_Loader library:
 [code]    /**
-     * Database Loader extention, to load our version of the caching engine
+     * Database Loader extension, to load our version of the caching engine
      *
      * @access    public
      * @param    string    the DB credentials
