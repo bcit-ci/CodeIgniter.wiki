@@ -1,14 +1,16 @@
+[[Category:Library::External]] | [[Category:Library::WYSIWYG]]
+[h2]Introduction[/h2]
 TinyMCE is SUPER easy to put in a CI view. You just have to add the TinyMCE to your site, say in ‘scripts/tinymce’ folder. Then add a link to the file in the header of your web page, and set up the TinyMCE init (if you have special wants needs.) You may want to edit TinyMCE's config file as well to your liking. 
 
-You can download it here; http://sourceforge.net/projects/tinymce/
+[h2]Download[/h2]
+[url=http://sourceforge.net/projects/tinymce/]Download TinyMCE[/url]
+[url=http://tinymce.moxiecode.com/]TinyMCE homepage[/url]
+[url=http://wiki.moxiecode.com/]TinyMCE Wiki[/url]
 
-And get information about it here; http://tinymce.moxiecode.com/
-and here; http://wiki.moxiecode.com/i
-
+[h2]Instructions[/h3]
 Below I’ve put my configuration for TinyMCE. (take the + sign out of the script tags to get it to work… all this stuff goes in the HTML head.
 
-[code]
-<scri+pt src="&lt;?=base_url()?&gt;scripts/tiny_mce/tiny_mce.js" type="text/javascript"></scri+pt>
+[code]<scri+pt src="&lt;?=base_url()?&gt;scripts/tiny_mce/tiny_mce.js" type="text/javascript"></scri+pt>
 <scri+pt language="javascript" type="text/javascript">
         tinyMCE.init({
             theme : "advanced",
@@ -36,5 +38,3 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
 [/code]
 
 Your init may vary based on the features you want. I didn’t want my clients to screw anything up by pasting in word html, so I made things like table tags & span tags invalid and removed formatting from p tags, etc. I also use imagemanager & filemanager (which I included in the plugins list at the top.
-
-[[Category:WYSIWYG]]
