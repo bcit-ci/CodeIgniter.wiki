@@ -89,9 +89,17 @@ Also to make a Class with the most used functions in building a webmail service.
 
 [/code]
 
-[code]
 
-// mail_view
+/* mail_view */
+
+Will return something like:
+
+Total messages: 13
+
+Quota: 8.27 Mb / 10 Mb (82.67%)
+
+
+[code]
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
