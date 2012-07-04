@@ -1,13 +1,12 @@
-[[Category:Template Engines]]
-[[Category:Views]]
-[[Category:Libraries]]
+[[Category:Library::Template Engines]] | [[Category:Library::Community]]
 
+[h3]Introduction[/h3]
 This library provides you with a view object in which to build your page views from partials (blocks). The view object is available to controllers and models in your application to store data and add partials as needed.
 
 Unlike other libraries and the native CI view loader, this view object does not create HTML until you use the render() method.
 
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h3]Source[/h3]
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * View Object
  * 
@@ -93,10 +92,10 @@ class View
 }
 [/code]
 
-Example using the View Object in a Controller:
-[code]
+[h3]Usage[/h3]
 
-$this->load->library('view');         // or autoload
+[h4]Example usage in controller[/h4]
+[code]$this->load->library('view');         // or autoload
 
 $this->view->layout = 'admin/layout'; //or leave empty to render partials only
 
@@ -114,14 +113,10 @@ $this->view->load(array(             // load the page partials
 ));
 
 $this->view->render();               // create the view or
-$example = $this->view->render(TRUE) // assign to a variable
+$example = $this->view->render(TRUE) // assign to a variable[/code]
 
-[/code]
-
-Example of using partials inside the layout file:
-[code]
-
-&lt;? $header->render(); ?&gt;
+[h4]Example usage in layout using partials[/h4]
+[code]&lt;? $header->render(); ?&gt;
 
 &lt;body&gt;
    &lt;? $menu->render(); ?&gt;
@@ -130,5 +125,4 @@ Example of using partials inside the layout file:
    </div>
 &lt;/body&gt;
 
-&lt;? $footer->render(); ?&gt;
-[/code]
+&lt;? $footer->render(); ?&gt;[/code]
