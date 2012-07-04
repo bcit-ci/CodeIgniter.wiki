@@ -486,6 +486,10 @@ class RA_Session {
         return $value;
     }
     
+
+//BELOW CODE FOR FLASHDATA DIRECT FROM CI SOURCE
+//NOT MY PERSONAL WORK.
+
         // ------------------------------------------------------------------------
 
     /**
