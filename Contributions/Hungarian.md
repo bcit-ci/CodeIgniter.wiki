@@ -1,7 +1,7 @@
 [b]CodeIgniter language packs[/b]
 
 [quote]
-[[File:hungarian-1.7.0.zip|Version 1.7.0]] translated by Edmond
+[[File:hungarian_1.7.0.zip|Version 1.7.0]] translated by Edmond
 [[File:hungarian_170.zip|Version 1.7.0 updated]] translated by Thoer 
  - Added translations for each timezone and fixed a few mistakes from my 1.6.3 translation [Thoer]
 [/quote]
