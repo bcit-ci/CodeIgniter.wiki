@@ -353,4 +353,4 @@ if(typeof CJAX != 'undefined') {
 [/code]
 
 <h3>Jquery</h3>
-The Frame is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
+The Ajax Framework is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
