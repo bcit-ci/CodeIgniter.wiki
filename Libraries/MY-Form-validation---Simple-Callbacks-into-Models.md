@@ -40,7 +40,7 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 [size=6][color=#F93D00]Installation[/color][/size]
 
 
-1. [url=http://margenn-ci-resources.googlecode.com/svn/trunk/libraries/MY_Form_validation.php]Download the latest version[/url]
+1. [url=http://bit.ly/codeigniter-simple-callbacks-into-models]Download the latest version[/url]
 2. Copy it to your application libraries folder (example: application/libraries/MY_Form_validation.php)
 
 
