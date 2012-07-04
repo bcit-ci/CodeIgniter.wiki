@@ -4,6 +4,8 @@ Migrations is a simple utility inspired by its Ruby on Rails counterpart that ma
 
 The concept is really simple: abstract each change to your database schema to a "migration" class in a way that other team members can apply (and undo) each change easily.
 
+[b]Note that Migrations are now available in the core, and this wiki is no longer relevant![/b]
+
 [h3]Common usage[/h3]
 
  * Each individual in a team is suposedly working on their own installation of your system. 
