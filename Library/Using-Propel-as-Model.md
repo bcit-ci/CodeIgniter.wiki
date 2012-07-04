@@ -1,6 +1,4 @@
-[[Category:Libraries]]
-[[Category:Libraries::Database]]
-[[Category:Libraries::Model]]
+[[Category:Library::Database]] | [[Category:Library::External]]
 
 This document has not been updated sometime so I will try to complete it from the experience I had with Propel. I have been using Propel 1.3 with CI and it has been working great!!
 
