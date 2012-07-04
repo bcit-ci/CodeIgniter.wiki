@@ -11,7 +11,7 @@ To set this up, put xajax.php (originally called xajax.inc.php - removed the .in
 
 if ( ! class_exists('xajax'))
 {
-     require_once(BASEPATH.'libraries/xajax'.EXT);
+     require_once(APPPATH.'libraries/xajax'.EXT);
 }
 
 $obj =& get_instance();
@@ -22,7 +22,9 @@ $obj->ci_is_loaded[] = 'xajax';
 
 You also need to put xajax.js somewhere web-accessable, I used a top-level folder called "/js". You'll need to reference this file when called xajax::getjavascript()
 
-[b]Example of use[/b]
+[b]Note: if you want to put this in your core codeigniter libraries path (ie, system/libraries and system/init), you should change [em]APPPATH[/em] to [em]BASEPATH[/em] in the above code.[/b]
+
+[h3]Example of use[/h3]
 
 Here’s an example controller method showing it working:
 
