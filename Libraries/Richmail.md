@@ -5,7 +5,8 @@
 By Jan Willem Penterman <jw@shapers.nl> (Genoil on codeigniter.com)
 September 29, 2006
 
-[[File:richmail-0.1.zip]]
+Version 0.1 - [[File:richmail-0.1.zip]]
+Version 0.2 - [[File:MY_Email.zip]] (Updated for Code Igniter 1.5.3)
 
 [b]Features:[/b]
 
@@ -59,7 +60,7 @@ $this->richmail->send();
 
 [h3]Updated to work with CodeIgniter 1.5.3[/h3]
 This is the same Richmail class but updated to work with Code Igniter 1.5.3
-[url=http://in.solit.us/archives/show/36964]MY_Email.php[/url]
+[[File:MY_Email.zip]]
 
 Just drop it into the /application/libraries directory and use as you would use the email class.
 
