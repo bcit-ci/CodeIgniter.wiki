@@ -18,21 +18,21 @@ Let's say we want to assign the [b]_validate_authcode[/b] callback to the [b]aut
 
 
 [b]callback__validate_authcode[/b]
-'_validate_authcode' callback located in the requested [b]Controller[/b] (the default CI's callback behavior)
+'_validate_authcode' callback is located in the requested [b]Controller[/b] (the default CI's callback behavior)
 [code]
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode');
 [/code]
 
 
 [b]callback__validate_authcode_model[admin][/b]
-'_validate_authcode' callback located in the [b]'admin' Model[/b] 
+'_validate_authcode' callback is located in the [b]'admin' Model[/b] 
 [code]
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode_model[admin]'); 
 [/code]
 
 
 [b]callback__validate_authcode_model[public][/b]
-'_validate_authcode' callback located in the [b]'public' Model[/b] 
+'_validate_authcode' callback is located in the [b]'public' Model[/b] 
 [code]
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode_model[public]'); 
 [/code]
