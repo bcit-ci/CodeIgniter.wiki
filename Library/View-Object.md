@@ -13,7 +13,7 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * 
  * Renders a layout with partials (blocks) inside.
  * Renders partials only (header,content,footer. etc).
- * Allows a plugin to render a partial.
+ * Allows a plugin or module to render a partial.
  * 
  * The source directory can be specified.
  * Works with Matchbox modules.
