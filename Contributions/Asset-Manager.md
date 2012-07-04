@@ -11,7 +11,7 @@ The files used are:
 [/h3]
 
 [h4]
--- [b]application[/b]
+-- application
 ---- controllers
 ------ asset_controller.php
 ---- config
