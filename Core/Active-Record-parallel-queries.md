@@ -163,3 +163,8 @@ class CI_DB_active_record extends CI_DB_driver {
 [/code]
 
 [[File:DB_active_rec.zip]]
+
+<hr>
+[[Category:Controller]]
+[[Category:Controller::Database]]
+[[Category:Controller::Community]]
