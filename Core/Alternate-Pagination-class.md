@@ -167,10 +167,10 @@ if (isset($pagination)):
   &lt;div id="pagination"&gt;
     &lt;?php 
       if ($pagination['first']!=''){
-        echo '   &lt;a href="',$pagination['first'],'"&gt;&laquo; First&lt;/a&gt; ';
+        echo '   &lt;a href="'.$pagination['first'].'"&gt;&laquo; First&lt;/a&gt; ';
       }
       if ($pagination['prev']!=''){
-        echo '   &lt;a href=";',$pagination['prev'],'"&gt;&#60;&lt;/a&gt; ';
+        echo '   &lt;a href="'.$pagination['prev'].'"&gt;&#60;&lt;/a&gt; ';
       }
       foreach ($pagination['pages'] as $page=&gt;$link){
 
@@ -182,10 +182,10 @@ if (isset($pagination)):
         }
       }
       if ($pagination['next']!=''){
-        echo '   &lt;a href="',$pagination['next'],'"&gt;&#62;&lt;/a&gt; ';
+        echo '   &lt;a href="'.$pagination['next'].'"&gt;&#62;&lt;/a&gt; ';
       }
       if ($pagination['last']!=''){
-        echo '   &lt;a href="',$pagination['last'],'"&gt;Last &raquo;&lt;/a&gt;';
+        echo '   &lt;a href="'.$pagination['last'].'"&gt;Last &raquo;&lt;/a&gt;';
       }
     ?&gt;
   &lt;/div&gt;
