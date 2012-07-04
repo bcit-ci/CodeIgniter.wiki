@@ -4,7 +4,7 @@ If you use Smarty as your template engine in CodeIgniter you may find this usefu
 
 Usage:
 
--Regular form-
+=Regular form=
 
 [code]
 {form url='module/function'}
