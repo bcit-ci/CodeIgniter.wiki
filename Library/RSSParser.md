@@ -1,4 +1,3 @@
-[h3]RSSParser[/h3]
 I have created this page to document the RSSParser library I have put together. I wanted to add RSS items and couldn't find anything to achieve this and so have put this together for anyone else that would like it.
 
 The RSS parsing was adapted closely from [url=http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-sim
@@ -11,6 +10,8 @@ If anyone has any suggestions or comments I'd be happy to hear them
 Cheers
 
 /Matt
+
+[h3]RSSParser class[/h3]
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -131,17 +132,19 @@ class RSSParser
           /* Next we configure the parser to not automatically convert all tag names to uppercase. */
           xml_parser_set_option(&$parser, XML_OPTION_CASE_FOLDING, false);
 
-          /*  Okay, now we inform the parser as to which functions will be responsible for handling
- events trigerred by open and close xml tags. Note that further down, we will be implementing these functions */
+          /*  Okay, now we inform the parser as to which functions will be
+          responsible for handling events trigerred by open and close xml tags.
+          Note that further down, we will be implementing these functions */
 
           xml_set_element_handler(&$parser, 'handleOpenTag', 'handleCloseTag');
 
-          /* Finally, we register the callback function for handling events whenever character data
-          is encountered by the parser */
+          /* Finally, we register the callback function for handling events
+          whenever character data is encountered by the parser */
 
           xml_set_character_data_handler(&$parser, 'handleCharacterData');
 
-          /* lets try opening the rss feed file <85> this file can be a local one or can be in a remote location specified by a URI */
+          /* lets try opening the rss feed file <85> this file can be a local
+          one or can be in a remote location specified by a URI */
 
           if(!($fp = @fopen&#40;$this->feed_uri, 'r'&#41;)) {
               xml_parser_free(&$parser);
@@ -152,7 +155,12 @@ class RSSParser
           /* Let's start reading the file 4096 characters at a time */
           while($line = fread($fp, 4096)) {
 
-             /* We now invoke the in-built Expat parser, and pass it the parser object that we created, and the data that we've read so far. Note that once control is passed to the Expat parser, it will automatically invoke callback functions that we registered above whenever events are triggered. Shortly, we will implement these callback functions */
+             /* We now invoke the in-built Expat parser, and pass it the parser
+             object that we created, and the data that we've read so far. Note
+             that once control is passed to the Expat parser, it will 
+             automatically invoke callback functions that we registered above
+             whenever events are triggered. Shortly, we will implement these
+             callback functions */
              xml_parse(&$parser, $line, feof($fp));
 
           }
@@ -183,11 +191,15 @@ class RSSParser
      /* The open tag event handler  */
      function handleOpenTag($parser, $tag_name, $tag_attributes) {
           switch($tag_name) {
-          /* Most RSS feed formats make use of the &lt;rss&gt; tag to specify that we're looking at an RSS file. Some formats, like RSS 1.0, make use of <rdf :RDF> tag so we merge both the above case and this one, and treat them as the same thing. */
+          /* Most RSS feed formats make use of the &lt;rss&gt; tag to specify
+          that we're looking at an RSS file. Some formats, like RSS 1.0, make use
+          of <rdf :RDF> tag so we merge both the above case and this one, and
+          treat them as the same thing. */
 
           case 'rss':
           case 'rdf:RDF':
-             /* Push it onto the stack. Later we'll pop it off, when we encounter the close tag version */
+             /* Push it onto the stack. Later we'll pop it off, when we encounter
+             the close tag version */
              array_push($this->tag_stack, $tag_name);
 
              break;
@@ -198,7 +210,10 @@ class RSSParser
           case 'link':
           case 'pubDate':
 
-           /* before pushing these onto the stack just check if the rss or the rdf:RDF tags are in the stack. We dont need to check this actually <85>.. this is just to prevent wrongly formed feeds from messing up our code */
+           /* before pushing these onto the stack just check if the rss or the
+           rdf:RDF tags are in the stack. We dont need to check this actually
+           <85>.. this is just to prevent wrongly formed feeds from messing up
+           our code */
 
            if(in_array('rss', $this->tag_stack) || in_array('rdf:RDF', $this->tag_stack))
                array_push($this->tag_stack, $tag_name);
@@ -216,7 +231,13 @@ class RSSParser
        if(in_array('rss', $this->tag_stack) || in_array('rdf:RDF', $this->tag_stack)) {
            $stack_top_index = count($this->tag_stack) - 1;
 
-           /* if the last tag that was pushed onto the stack is either one of title, description or link, then let's store the character data. This character data is recorded in the class variable $character_data. Note carefully the .= assignment below. It could easily have been simply an = assignment. But, very often multiple events are triggered for the same data in between an open and a close tag. so we "join" all this data together and store it in the variable $character_data  */
+           /* if the last tag that was pushed onto the stack is either one of
+           title, description or link, then let's store the character data. This
+           character data is recorded in the class variable $character_data. Note
+           carefully the .= assignment below. It could easily have been simply an
+           = assignment. But, very often multiple events are triggered for the
+           same data in between an open and a close tag. so we "join" all this
+           data together and store it in the variable $character_data  */
 
            if(in_array($this->tag_stack[$stack_top_index], array('title', 'description', 'link', 'pubDate')))
                $this->character_data .= $cdata;
@@ -238,7 +259,14 @@ class RSSParser
             case 'link':
             case 'pubDate';
 
-                /* There are two possible locations where the &lt;title&gt;, <description> and &lt;link&gt; can be found: either nested inside item tags, or outside it. Depending upon this, they either correspond to individual feed items or channel data for the entire feed itself. This is what we check now. Also note below that the $character_data class variable holds data in between open and close tags corresponding to the element that has just triggered                                 this handler function.   */
+                /* There are two possible locations where the &lt;title&gt;,
+                <description> and &lt;link&gt; can be found: either nested inside
+                item tags, or outside it. Depending upon this, they either
+                correspond to individual feed items or channel data for the
+                entire feed itself. This is what we check now. Also note below
+                that the $character_data class variable holds data in between
+                open and close tags corresponding to the element that has just
+                triggered this handler function.   */
                 if(in_array('item', $this->tag_stack)) {
                     $this->current_feed["$tag_name"] = $this->character_data;
                 } else {
@@ -252,7 +280,15 @@ class RSSParser
 
             case 'item':
 
-                /* Okay, we know that the item tags encapsulates the title, description and the link tags. so it's pretty obvious that when you encounter &lt;/item&gt; all data for the current item has already been fetched and placed in the $current_feed class variable. So, we now take this data for the current feed and push it onto the $data array variable and then re-initialize the $current_feed variable in preparation for the next feed item. The $data class variable will, in the end, store all the feed items in an array format */
+                /* Okay, we know that the item tags encapsulates the title,
+                description and the link tags. so it's pretty obvious that when
+                you encounter &lt;/item&gt; all data for the current item has
+                already been fetched and placed in the $current_feed class
+                variable. So, we now take this data for the current feed and
+                push it onto the $data array variable and then re-initialize the
+                $current_feed variable in preparation for the next feed item.
+                The $data class variable will, in the end, store all the feed
+                items in an array format */
 
                 array_pop($this->tag_stack);
                 array_push($this->data, $this->current_feed);
