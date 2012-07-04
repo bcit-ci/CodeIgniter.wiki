@@ -5,9 +5,18 @@ An attempt to provide the best of all possible session worlds. By Oscar Bajner.
 This replacement class for Code Igniter session library borrows from ideas presented in [[Native_session]] and [[DB_session]].
 
 It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements. 
-Currently only for CI version 1.5.x or better.
+Author : Oscar Bajner.
+Based on : Existing CI Session Class.
+License : See CodeIgniter license.
+Requirements : CodeIgniter 1.5.0 or higher. 
 
 [h3]Updates[/h3]
+The session class has been updated: 01 May 2007. (Bugfix)
+Please download the latest version and update Session.php.
+Changes:
+1. Fixed a bug which was causing "index not found" warnings when using the database storage option is enabled.
+
+
 The session class has been updated: 15 April 2007.
 Please download the latest version and update your config file sess_ entries.
 Changes:
@@ -89,9 +98,9 @@ Be aware that some session data is always present in the session cookie.
 Please enable cookie encryption if you do not want this info to be visible.
 
 [h3]Discussion, Documentation and download[/h3]
+Please note: My host does not allow a direct download link. You will only be able to download the zip file "obsession.zip" from the home page given below.
 
  * For general usage, please see the CI session documentation [url=http://www.codeigniter.com/user_guide/libraries/sessions.html]user_guide[/url]
- * For specific usages, please see the OB Session documentation online [url=http://bleakview.orgfree.com/obsession/]OB Session[/url]
+ * To view documentation online, or to download, please go to  [url=http://bleakview.orgfree.com/obsession/]OB Session[/url]
  * To discuss, post questions or bug reports please see thread
 [url=http://codeigniter.com/forums/viewthread/49253/]Discussion thread[/url]
- * You can download the library, documentation and demo / test code here [url=http://bleakview.orgfree.com/dl/obsession.zip]obsession.zip[/url]
