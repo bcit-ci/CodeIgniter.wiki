@@ -121,9 +121,9 @@ $config["thumbnail_quality"] = '70';
 ?&gt;
 [/code]
 
-That way you can customize these settings for whatever projects you use this for. You can also easily extend this to create different sized thumbnails. So if you want to make a 3 group of sizes you can pretty easy.
+That way you can customize these settings for whatever projects you use this for. You can also easily extend this to create different sized thumbnails. So if you want to make a 3rd group of sizes you can pretty easy.
 
-The relative model functions are below. These can be customized for your database of course.
+The relevant model functions are below. These can be customized for your database of course.
 [code]
 function get_categories()
 {
