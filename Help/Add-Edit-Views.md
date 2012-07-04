@@ -71,7 +71,6 @@ function save(){
     }
 
     // Go back to index
-    $this->session->set_flashdata('saved', $flashmsg);
     redirect('departments', 'redirect');
 
   }
