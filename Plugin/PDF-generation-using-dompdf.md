@@ -18,6 +18,8 @@ function pdf_create($html, $filename, $stream=TRUE)
     if ($stream) {
         $dompdf->stream($filename.".pdf");
     } else {
+        $CI =& get_instance();
+        $CI->load->helper('file');
         write_file&#40;"./invoices_temp/invoice_$filename.pdf", $dompdf->output(&#41;);
     }
 }
