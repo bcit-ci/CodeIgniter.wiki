@@ -1,4 +1,4 @@
-[[Category:Helper]] | [[Category:Helper::Community]] | [[Category:Helper::Text]]
+[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Text]]
 
 Suppose you want to make a page that shows the first 500 words of your text, and your text contains tags that change the layout (e.g. <b>, <i>,...). If the word_limiter function cuts off your text before the closing tags, the rest of your page will be affected, e.g. by being printed bold.
 
