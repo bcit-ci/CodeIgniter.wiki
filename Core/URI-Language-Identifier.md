@@ -19,7 +19,7 @@ $config['language_abbr'] = "en";
 $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
 
 //ignore this language abbreviation
-$config['lang_ignore'] = "en";[/code]
+$config['lang_ignore'] = "xx";[/code]
 
 [b]application/libraries/MY_Language.php[/b]
 [code]
