@@ -4,7 +4,7 @@ Anyway, this is my solution for using SWIFT MAILER library with CI.
 
 The attached files use SWIFT MAILER 2.1.17, but soon I'll upgrade the package in order to use version 3.0.1.
 
-[b]The attached  package uses SWIFT MAILER for PHP5[/b], but have a look at the files structure and substitute the files in the pligin, and in the my_classes folder with the version (PHP4 or PHP5) you wanna use.
+[b]The attached  package uses SWIFT MAILER for PHP5[/b], but have a look at the files structure and substitute the files in the plugin, and in the my_classes folder with the version (PHP4 or PHP5) you wanna use.
 
 [b]RESOURCES:[/b]
 
@@ -39,7 +39,7 @@ The original Swift Mailer package has been released by Chris Corbyn http://www.s
 1) unzip CI_SWIFT_MAILER.zip in a local folder
 
 2) copy the files INSIDE the folder CI_SWIFT_MAILER in your CodeIgniter
- installation directory1)
+ installation directory
 
 3) check out the official SWIFT MAILER website http://www.swiftmailer.org/ 
    for updates, examples etc
