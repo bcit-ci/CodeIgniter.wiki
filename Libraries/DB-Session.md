@@ -43,7 +43,7 @@ PRIMARY KEY (session_id)
 
 [h3]4/ Installing the package[/h3]
 
-Just get the zip at http://dready.jexiste.fr/codeigniter/sessions/db_sessions.zip .
+Just get the zip [[File:db_sessions.zip]] .
 
 Move the file DB_Session.php in your "application/libraries" directory, and the file init_db_session.php inside you "application/init" directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
 
