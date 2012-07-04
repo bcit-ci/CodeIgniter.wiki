@@ -13,7 +13,7 @@ function get_uri($var,$pos=3){
         if (isset($array[$var])){
         return $array[$var];
         } else {
-        return false
+        return false;
         }
 }
 /* sets one name/variable pair to the URI string. Handy for passing simple messages without any other parameters in the URI. 
