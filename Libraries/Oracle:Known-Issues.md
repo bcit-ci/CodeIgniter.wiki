@@ -32,3 +32,5 @@ function _set_stmt_id($sql)
         $this->stmt_id = ociparse($this->conn_id, $this->_prep_query($sql));
     }
 </blockquote>
+
+[[Category:Library::Database::Oracle]] | [[Category:Libraries::Database::Oracle]] | [[Category:Contributions::Libraries::Database::Oracle]]
