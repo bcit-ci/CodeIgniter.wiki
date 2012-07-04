@@ -13,7 +13,7 @@ More information about the library you can find in the zip file.
 [strong]Downloads[/strong]
 
 0.5.1 : [[File:validate-0.5.1.zip]]
-Bug fixes and documentation change (thans to Zarate)
+Bug fixes and documentation change (thanks to Zarate)
 
 0.5 : [[File:validate-0.5.zip]]
 This is an alpha release but it gives other people a chance to give their input.
