@@ -1,10 +1,9 @@
-[[Category:Core::Integration]] | [[Category:Core::Database]]
 [h3]Learning about Doctrine[/h3]
 
 The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
 
-[url=http://www.phpdoctrine.org/documentation/manual/0_11]Doctrine 0.11 Manual[/url]
-[url=http://www.phpdoctrine.org/documentation/api/0_11]Doctrine 0.11 API Docs[/url]
+[url=http://www.phpdoctrine.org/documentation/manual/0_10]Doctrine 0.10 Manual[/url]
+[url=http://www.phpdoctrine.org/documentation/api/0_10]Doctrine 0.10 API Docs[/url]
 
 [h3]Download Doctrine[/h3]
 
@@ -12,7 +11,7 @@ First we must get the source of Doctrine from svn and place it in the system/dat
 
 [code]
 $ cd system/database
-$ svn co http://svn.phpdoctrine.org/branches/0.11/lib doctrine
+$ svn co http://svn.phpdoctrine.org/branches/0.10/lib doctrine
 $ cd ..
 
 // If you use svn in your project you can set Doctrine 
@@ -20,7 +19,7 @@ $ cd ..
 $ svn propedit svn:externals database
 
 // In your favorite editor add the following line
-// doctrine http://svn.phpdoctrine.org/branches/0.11/lib
+// doctrine http://svn.phpdoctrine.org/branches/0.10/lib
 [/code]
 
 [h3]Setup Doctrine[/h3]
@@ -55,9 +54,6 @@ spl_autoload_register(array('Doctrine', 'autoload'));
 // Load the Doctrine connection
 Doctrine_Manager::connection($db['default']['dsn'], $db['default']['database']);
 
-// Set the model loading to conservative/lazy loading
-Doctrine_Manager::getInstance()->setAttribute('model_loading', 'conservative');
-
 // Load the models for the autoloader
 Doctrine::loadModels(realpath(dirname(__FILE__) . '/..') . DIRECTORY_SEPARATOR . 'models');
 [/code]
@@ -90,7 +86,6 @@ Place this code in system/application/doctrine
 [code]
 #!/usr/bin/env php
 &lt;?php
-define('BASEPATH','.'); // mockup that this app was executed from ci ;)
 chdir(dirname(__FILE__));
 include('doctrine.php');
 [/code]
@@ -166,51 +161,15 @@ On Microsoft Windows, call the script via the PHP binary (because the script won
 [h3]Start Using Doctrine[/h3]
 
 It is simple to start using Doctrine now. First we must create a yaml schema file.
-(save it at schema with filename like : user.yml)
+
 [code]
 ---
 User:
   columns:
-    id:
-      primary: true
-      autoincrement: true
-      type: integer(4)
-    username: string(255)
-    password: string(255)
-  relations:
-    Groups:                    # Relation alias or class name
-      class: Group             # Class name. Optional if alias is the class name
-      local: user_id           # Local: User.id = UserGroup.user_id. Optional
-      foreign: group_id        # Foreign: Group.id = UserGroup.group_id. Optional
-      refClass: UserGroup      # xRefClass for relating Users to Groups
-      foreignAlias: Users      # Opposite relationship alias. Group hasMany Users
-
-Group:
-  tableName: groups
-  columns:
-    id:
-      primary: true
-      autoincrement: true
-      type: integer(4)
-    name: string(255)
-
-UserGroup:
-  columns:
-    user_id:
-      type: integer(4)
-      primary: true
-    group_id:
-      type: integer(4)
-      primary: true
-  relations:
-    User:
-      local: user_id        # Local key
-      foreign: id           # Foreign key
-      onDelete: CASCADE     # Database constraint
-    Group:
-      local: group_id
-      foreign: id
-      onDelete: CASCADE
+    username:
+      type: string(255)
+    password:
+      type: string(255)
 [/code]
 
 Now if you run the following command it will generate your models in system/application/models
@@ -220,7 +179,7 @@ $ ./doctrine generate-models-yaml
 generate-models-yaml - Generated models successfully from YAML schema
 [/code]
 
-Now check the file system/application/models/generated/BaseUser.php. You will see a compclass definition like below.
+Now check the file system/application/models/generated/BaseUser.php
 
 [code]
 &lt;?php
@@ -230,25 +189,14 @@ Now check the file system/application/models/generated/BaseUser.php. You will se
  */
 abstract class BaseUser extends Doctrine_Record
 {
-
   public function setTableDefinition()
   {
     $this->setTableName('user');
-    $this->hasColumn('id', 'integer', 4, array('primary' => true, 'autoincrement' => true));
-    $this->hasColumn('username', 'string', 255);
-    $this->hasColumn('password', 'string', 255);
+    $this->hasColumn('username', 'string', 255, array (
+));
+    $this->hasColumn('password', 'string', 255, array (
+));
   }
-
-  public function setUp()
-  {
-    $this->hasMany('Group as Groups', array('refClass' => 'UserGroup',
-                                            'local' => 'user_id',
-                                            'foreign' => 'group_id'));
-
-    $this->hasMany('UserGroup', array('local' => 'id',
-                                      'foreign' => 'user_id'));
-  }
-
 }
 
 // Add custom methods to system/application/models/User.php
