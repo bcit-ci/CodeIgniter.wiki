@@ -212,4 +212,169 @@
 
     }
 ?&gt;
+
+
+
+&lt;?
+    /*****************************************************************
+    | module.php
+    |
+    | Copyright (c) 2008, Biz Computing, Inc.
+    |
+    | Permission is hereby granted, free of charge, to any person obtaining a copy
+    | of this software and associated documentation files (the "Software"), to deal
+    | in the Software without restriction, including without limitation the rights
+    | to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    | copies of the Software, and to permit persons to whom the Software is
+    | furnished to do so, subject to the following conditions:
+    |
+    | The above copyright notice and this permission notice shall be included in
+    | all copies or substantial portions of the Software.
+    |
+    | THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    | IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    | FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    | AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    | LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    | OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+    | THE SOFTWARE.
+    |
+    | Module acts as a controller for a simulated nested MVC
+    |
+    | Module should be subclassed.  Actual load of module should be
+    | via customized Loader library call with $instantiate set to FALSE
+    | This will load Module as just a class def and will then allow
+    | subclassed models to load as normal library loads but will still
+    | be able to locate the base class.
+    |
+    | -- method index should be extended to provide display controller
+    | -- method submit should be extended to provide handling of form
+    |    submission
+    | -- method validate should be extended to provide any validations
+    | -- method save should be extended to provide actual save code
+    |
+    | refer to the comments on each method for more detailed use
+    |
+    *******************************************************************/
+
+    class module {
+
+        // reference to parent controller
+        var $ci;
+
+
+        /*****************************************************************
+        | module (constructor)
+        |
+        | setup standard module
+        |
+        | Subclasses should add additional initializations needed by
+        | more than one of modules methods.
+        |
+        | Version 1.0 - Written by Jim Hendricks, Biz Computing, Inc.
+        *******************************************************************/
+        function module() {
+           $this->ci =& get_instance();
+        }
+
+
+        /*****************************************************************
+        | index
+        |
+        | method should be called by parent controller to produce the
+        | modules view
+        |
+        | args:
+        |   $data - optional array of parameters needed by the module
+        |           direct access to base controller properties also
+        |           available via $this->ci->
+        |
+        | returns:
+        |        key/value array of any data needed by parent controller
+        |   standard keys:
+        |   -- 'view' - actual html text to add to parent view
+        |   -- 'message' - array of messages
+        |
+        | Version 1.0 - Written by Jim Hendricks, Biz Computing, Inc.
+        *******************************************************************/
+        function index( $data = array() ) {
+        }
+
+
+        /*****************************************************************
+        | submit
+        |
+        | method should be called by parent controller to handle form
+        | submission.  Parent controller will only call module submit
+        | if action variable does not match a parent controller action.
+        |
+        | args:
+        |   $action - Action command stripped from pressed submit button
+        |             through get_form_action() - this then assumes
+        |             that submit buttons follow the action[module_command]
+        |             naming convention.
+        |   $data   - optional array of parameters needed by the module
+        |             direct access to base controller properties also
+        |             available via $this->ci->
+        |
+        | returns:
+        |        key/value array of any data needed by parent controller
+        |   standard keys:
+        |   -- 'result'  - 'handled', 'handled_redisplay', 'not_handled'
+        |   -- 'message' - array of messages
+        |
+        | Version 1.0 - Written by Jim Hendricks, Biz Computing, Inc.
+        *******************************************************************/
+        function submit( $action, $data = array() ) {
+        }
+
+
+        /*****************************************************************
+        | validate
+        |
+        | method should be called by parent controller to validate data
+        | module submit validations should call this method.
+        |
+        | args:
+        |   $data   - optional array of parameters needed by the module
+        |             direct access to base controller properties also
+        |             available via $this->ci->
+        |
+        | returns:
+        |        key/value array of any data needed by parent controller
+        |   standard keys:
+        |   -- 'valid'   - TRUE/FALSE
+        |   -- 'message' - array of messages
+        |
+        | Version 1.0 - Written by Jim Hendricks, Biz Computing, Inc.
+        *******************************************************************/
+        function validate( $data = array() ) {
+        }
+
+
+        /*****************************************************************
+        | save
+        |
+        | method should be called by parent controller to save module data
+        | module submit saves should call this method.
+        |
+        | args:
+        |   $data   - optional array of parameters needed by the module
+        |             direct access to base controller properties also
+        |             available via $this->ci->
+        |
+        | returns:
+        |        key/value array of any data needed by parent controller
+        |   standard keys:
+        |   -- 'save'   - TRUE/FALSE
+        |   -- 'message' - array of messages
+        |
+        | Version 1.0 - Written by Jim Hendricks, Biz Computing, Inc.
+        *******************************************************************/
+        function save( $data = array() ) {
+        }
+
+    }
+?&gt;
+
 [/code]
