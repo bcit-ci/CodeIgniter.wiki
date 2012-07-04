@@ -27,7 +27,9 @@ $hCard_data = array (
     'email' => 'email@yoursite.com',
     'url' => 'http://yoursite.com',
     'aim_screenname' => 'aimname',
-    'yim_screenname' => 'yimname'
+    'yim_screenname' => 'yimname',
+    'avatar' => '/images/your_photo.png',
+    'title' => 'title', 
 );
 
 echo hCard($hCard_data);
