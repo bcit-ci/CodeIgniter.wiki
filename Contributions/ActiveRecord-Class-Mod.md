@@ -48,12 +48,12 @@ We create three models:
 [h4]Joining related[/h4]
 Let's imaging we need to list all books in the database by specifying their name and genre. There is nothing simpler:
 [code]$this->load->model('book');
-$books = $this->book->joining_related_genres->find_all();
+$books = $this->book->joining_genres->find_all();
 echo '<ul>';
 foreach($books as $book)
     echo '<li>'.$book->name.' ('.$book->genre_name.')</li>';
 echo '</ul>';[/code]
-If you have more than one table your table [b]belongs_to[/b], instead of joining_related_*() each table you can use joining_related() method.
+If you have more than one table your table [b]belongs_to[/b], instead of joining_*() each table you can use joining_related() method.
 
 [h4]Counting related[/h4]
 OK, you've got your list. You will probably need a list of all genres to navigate it (i.e. filter the list). It's simple:
