@@ -1,21 +1,29 @@
 Janrain Engage (RPX) is a OpenID based login system for websites ([url]http://www.janrain.com/products/engage[/url]).  I have created a CodeIgniter Library for Engage logins (including the mapping functions, which are only available to plus members).  It is based on the example code from RPX ([url]https://rpxnow.com/examples/RPX.php[/url]) and the OpenIDRpx Library ([url]http://codeigniter.com/wiki/OpenIDRpx/[/url]).
 
-This library requires PHP 5, JSON, and cURL to function.  It also requires that Query Strings are enabled as Engage passes the token to your token url via query strings.  For help with Query Strings see this forum thread: [url]http://codeigniter.com/forums/viewthread/142818/[/url]
+This library requires PHP 5, JSON, and cURL to function.  It also requires that Query Strings are enabled as Engage passes the token to your token url via query strings.
 
 This library is very easy to use.  Here is a basic Engage controller (which is used as the token URL).
 
 [code]
-function index(){
-    if($this->input->get('token')){
+class Engage_login extends Controller{
+    function __construct(){
+        parent::__construct();
+        $this->load->library('engage');
+    }
+    
+    function index(){
+        // Check for token
+        if(!$this->input->get('token')){
+            //NO TOKEN GIVEN!
+        }
+        
         // Send token to RPX Library
-        $this->rpxlogin->token($this->input->get('token'));
-        $response = $this->rpxlogin->authinfo();
+        $this->engage->token($this->input->get('token'));
+        // auth_info API Call
+        $response = $this->engage->authinfo();
         
-        // Save info into session
-        $this->session->set_flashdata('rpxlogin', $response['profile']);
-        
-        // Load up user system
-        redirect('/users/rpxlogin');
+        // Print out user info (just as an example)
+        print_r($response);
     }
 }
 [/code]
