@@ -60,7 +60,7 @@ Let us enhance the first example. We are going to display all books' authors now
 $books = $this->book->joining_genres->concatenating_authors('name')->find_all();
 echo '<ul>';
 foreach($books as $book)
-    echo '<li>'.$book->name.' by '.$book->authors. ('.$book->genre_name.')</li>';
+    echo '<li>'.$book->name.' by '.$book->authors.' ('.$book->genre_name.')</li>';
 echo '</ul>';[/code]
 
 [b]Warning![/b] You cannot use counting_*() and concatenating_*() together.
