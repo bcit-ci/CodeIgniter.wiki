@@ -22,7 +22,7 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - [color=red]Support for both version 1.7.2 and 2.0[/color], [b]requires PHP5+[/b]
 - Support for the default index() method and the _remap() method
 - Supports loading models without CI object assignment, to support ORM libraries
-- Supports module controller return values for true HMVC (as suggested by @noxie)
+- Supports module controller return values for true HMVC (as suggested by [url=http://codeigniter.com/forums/member/87583/]n0xie[/url])
 
 
 [b]Solution:[/b]
