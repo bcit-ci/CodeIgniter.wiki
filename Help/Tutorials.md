@@ -9,3 +9,4 @@
 * [url=http://godbit.com/article/introduction-to-code-igniter]Godbit Project - Introduction to Code Igniter: Part 1[/url]
 * [url=http://godbit.com/article/introduction-to-code-igniter-part-2]Godbit Project - Introduction to Code Igniter: Part 2[/url]
 * [url=http://godbit.com/article/introduction-to-code-igniter-part-3]Godbit Project - Introduction to Code Igniter: Part 3[/url]
+* [url=http://godbit.com/article/pagination-with-code-igniter]Godbit Project - Pagination with Code Igniter[/url]
