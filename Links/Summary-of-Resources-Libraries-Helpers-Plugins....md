@@ -185,8 +185,8 @@ Designed for humans first and machines second, microformats are a set of simple,
 
 [b] CORE [/b]
 
-Core: Filters system &#40;http://www.ciforge.com/projects/filters-system&#41;
-Filters allow you to execute code before, after or &#39;around&#39; a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
+Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/url]
+Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 
 [b] MINI-APPLICATIONS[/b]
