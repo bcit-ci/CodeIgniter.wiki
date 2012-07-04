@@ -1,6 +1,6 @@
 This post is about how to use Zend Framework on Codeigniter to show Youtube videos.
 <h4>
-<a href="http://www.box.net/shared/o5hxl7zbmf">Download</a></h4>
+<a href="http://www.box.net/shared/ur7emn3ggl">Download</a></h4>
 <h3>Implement Zend Framework in Codeigniter</h3>
 First you have to implement Zend Framework in Codeigniter. <a href="http://www.okadadesign.no/blog/?p=410">Please read this post</a>.
 
