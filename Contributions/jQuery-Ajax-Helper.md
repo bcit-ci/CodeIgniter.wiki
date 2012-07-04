@@ -1,4 +1,5 @@
 [[Category:Contributions::Helpers::Ajax]]
+
 jQuery is one of, if not the most popular JavaScript library available.  I was surprised to not find any helpers 
 for it for CodeIgniter. So, I decided to write my own and contribute back to the CI community.
 
