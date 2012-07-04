@@ -61,8 +61,8 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 - [url=http://codeigniter.com/forums/viewreply/231712/]Display a menu to only certain user groups[/url]
 - [url=http://codeigniter.com/forums/viewreply/231419/]Untested user profile controller[/url]
 - [url=http://codeigniter.com/forums/viewreply/230359/]Making your own login page[/url]
-- [url=http://codeigniter.com/forums/viewreply/230059/]Session expiry problem[/url]
 - [url=http://codeigniter.com/forums/viewreply/229932/]Possible captcha exploit and how to fix[/url]
+- [url=http://codeigniter.com/forums/viewreply/238149/]Session expires as soon as I load a new page[/url]
 
 
 
