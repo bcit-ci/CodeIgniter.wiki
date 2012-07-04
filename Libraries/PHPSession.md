@@ -61,7 +61,7 @@ var $_flash = array();
     /* Clears all variables in a namespace
      */
     function clear($var = null, $namespace = 'default') {
-        if(isset($var))
+        if(isset($var) && ($var !== null))
             unset($_SESSION[$namespace][$var]);
         else
             unset($_SESSION[$namespace]);
@@ -71,6 +71,7 @@ var $_flash = array();
      */
     function flashinit() {
         $this->_flash = $this->get(null, 'flash');
+        $this->clear(null, 'flash');
     }
     
     /* Saves a flash variable. These are only saved for one page load
