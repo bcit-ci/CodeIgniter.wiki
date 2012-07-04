@@ -38,3 +38,7 @@ function pdf()
 - I in no way can claim credit for writing this fine code.  dompdf was released under an lgpl license, and you'll obviously need to respect that in your apps if you choose to use it.
 
 Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/45118/]http://www.codeigniter.com/forums/viewthread/45118/[/url]
+
+
+
+Small Note $this->load->helper('file'); needed if you use write_file&#40;&#41;above.
