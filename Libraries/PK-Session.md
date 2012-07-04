@@ -40,7 +40,7 @@ class MY_Session extends CI_Session {
         setcookie(
                     $this->sess_cookie_name,
                     $cookie_data,
-                    $this->close ? 0 : $this->sess_expiration + time(),
+                    $this->close ? 0 : $this->sess_expiration + time(), // <- this is the only change
                     $this->cookie_path,
                     $this->cookie_domain,
                     0
@@ -49,7 +49,8 @@ class MY_Session extends CI_Session {
     
     
     /**
-     * Cookie will only last till browser is close
+     * New method to toggle between a session cookie that 
+     * expires on browser close and one that doesn't
      */
     function expire_cookie($bool) 
     {
