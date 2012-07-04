@@ -47,7 +47,7 @@ $titulo = $this->ihook->create('welcome', $titulo);[/code]
 Neste exemplo, a variável $titulo será enviada ao seu ihook, que poderá alterá-la e então devolver a variável alterada ao código original para continuar a execução.
 
 [h2]Download[/h2]
-[[File:ihook-0.1.zip]]
+[[File:ihook-0.2.zip]]
 
 [h2]External Link[/h2]
 Estamos usando o iHook em no [url http://php.gustavovilla.com.br]PHP Produtivo[/url]
