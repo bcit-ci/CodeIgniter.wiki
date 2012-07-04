@@ -128,6 +128,10 @@ $config['languages']        = array('nl' => 'dutch', 'en' => 'english');
 
 $config['country_languages']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
 
+// debug if line is not found as [line]
+
+$config['language_debug']        = TRUE;
+
 [/code]
 
 
@@ -154,63 +158,25 @@ class MY_Config extends CI_Config {
     // --------------------------------------------------------------------
     
     /**
-     * Site URL
-     * 
-     * Note: There is only one difference with (the original) site_url()
-     * There is a country code placed in front of the url if necessary.
-     * 
-     * @access    public
-     * @param    string    the URI string
-     * @return    string
-     */
-    function site_url($uri = '')
-    {
-        if (is_array($uri))
-        {
-            $uri = implode('/', $uri);
-        }
-        
-        $CI =& get_instance();
-        
-        $uri = $CI->lang->localize($uri);
-        
-        return parent::site_url($uri);
-    }
-
-    // --------------------------------------------------------------------
-    
-    /**
      * I18n URL
      * 
      * Note: There is only one difference with (the original) site_url()
      * Each segment is first checked if it exists in the language files 
-     * with an "url_" prefix, if not then the given segment is used.
+     * with an "url_" prefix, if not then the given segment is used. A
+     * second param is added to change the url language.
      * 
      * @access    public
      * @param    string    the URI string
+     * @param    string
      * @return    string
      */
-    function i18n_url($uri = '')
+    function i18n_url($uri = '', $language = '')
     {
-        $CI =& get_instance();
+        global $LANG;
         
-        if ( ! is_array($uri))
-        {
-            $uri = explode('/', $uri);
-        }
+        $uri = $LANG->i18n($uri, $language);
         
-        $segments = array();
-        
-        foreach ($uri as $segment)
-        {
-            $line = $CI->lang->line('url_' . $segment, '', FALSE);
-            
-            $segments[] = ($line == NULL) ? $segment : $line;
-        }
-        
-        $uri = implode('/', $segments);
-        
-        return $this->site_url($uri);
+        return parent::site_url($uri);
     }
 }
 
@@ -226,153 +192,14 @@ class MY_Config extends CI_Config {
 
 [code]
 
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
-
-class MY_Language extends CI_Language {
-
-    /**
-     * Constructor
-     *
-     * @access    public
-     */
-    function MY_Language()
-    {
-        parent::CI_Language();
-        
-        log_message('debug', "MY Language Class Initialized");
-        
-        global $URI;
-        global $CFG;
-        global $RTR;
-        
-        $segment = $URI->segment(1);
-        
-        if ( ! empty($segment))
-        {
-            $languages = $CFG->item('languages');
-            
-            if ($RTR->scaffolding_request === TRUE)
-            {
-                $RTR->uri->segments = $RTR->uri->rsegments;
-            }
-            else if (isset($languages[$segment]))
-            {
-                $language = $languages[$segment];
-                
-                if ($language == $CFG->item('language'))
-                {
-                    $uri = $URI->segment_array();
-                    
-                    array_shift($uri);
-                    
-                    $uri = implode('/', $uri);
-                    
-                    header("Location: /" . $uri, TRUE, 302);
-                    exit;
-                }
-                
-                $CFG->set_item('language', $language);
-            }
-        }
-    }
-    
-    // --------------------------------------------------------------------
-
-    /**
-     * Fetch a single line of text from the language array
-     * 
-     * Note: CI returns nothing (by default) if line for given language is 
-     * not found. Here the line is wrapped in brackets {} and returned.
-     * There is also a new feature "param" introduced. This way you can add 
-     * stuff in the line return as well.
-     * 
-     * @access    public
-     * @param    string    $line     the language line
-     * @param    string
-     * @param    string
-     * @param    bool
-     * @return    string
-     */
-    function line($line = '', $param = '', $debug = TRUE)
-    {
-        if ($line == '') return "";
-        
-        if (isset($this->language[$line]))
-        {
-            $line = $this->language[$line];
-            
-            if ($param != '')
-            {
-                if (is_array($param))
-                {
-                    $line = vsprintf($line, $param);
-                }
-                else
-                {
-                    $line = sprintf($line, $param);
-                }
-            }
-        }
-        else
-        {
-            log_message('error', 'Language: unknown line [' . $line . '] in ' . $_SERVER['REQUEST_URI']);
-            
-            if ($debug == TRUE) $line = "{" . $line . "}";
-        }
-        
-        return $line;
-    }
-    
-    // --------------------------------------------------------------------
-    
-    /**
-     * Localize URL
-     * 
-     * @access    public
-     * @param    string    the URI string
-     * @return    string
-     */
-    function localize($uri = '')
-    {
-        global $CFG;
-        
-        if ( ! is_array($uri))
-        {
-            $uri = explode('/', $uri);
-        }
-        
-        if ( ! empty($uri[0]))
-        {
-            $languages = $CFG->item('languages');
-            
-            if (isset($languages[$uri[0]]))
-            {
-                $language = $CFG->item('language');
-                
-                if ($languages[$uri[0]] == $language)
-                {
-                    array_shift($uri);
-                }
-                
-                return implode('/', $uri);
-            }
-        }
-        
-        return implode('/', $uri);
-    }
-}
-
-// END MY_Language class
-
-/* End of file MY_Language.php */
-/* Location: ./system/application/libraries/MY_Language.php */
+Soon...
 
 [/code]
 
 
 [b]application/helper/MY_language_helper.php[/b]
 
-This is optional, only if you want to use the "param" feature you have to insert this file.
+Added "param" and "language" to lang() and the new function i18n()
 
 [code]
 
@@ -383,7 +210,7 @@ This is optional, only if you want to use the "param" feature you have to insert
  *
  * Fetches a language variable and optionally outputs a form label
  * 
- * Note: Only difference with the original lang() is the added $param
+ * Note: Difference with original is the added $param and language
  * 
  * @access    public
  * @param    string    the language line
@@ -391,10 +218,10 @@ This is optional, only if you want to use the "param" feature you have to insert
  * @param    string
  * @return    string
  */    
-function lang($line, $id = '', $param = '')
+function lang($line, $id = '', $param = '', $language = '')
 {
     $CI =& get_instance();
-    $line = $CI->lang->line($line, $param);
+    $line = $CI->lang->line($line, $param, '', $language);
     
     if ($id != '')
     {
@@ -411,8 +238,7 @@ function lang($line, $id = '', $param = '')
  *
  * Fetches a language variable and optionally outputs a form label
  * 
- * Note: This is the exact same function as lang() this is only to
- * use the same names for the same thing i18n_url() and i18n()
+ * Note: Exact same as new lang(), just added for the name
  * 
  * @access    public
  * @param    string    the language line
@@ -420,9 +246,9 @@ function lang($line, $id = '', $param = '')
  * @param    string
  * @return    string
  */    
-function i18n($line, $id = '', $param = '')
+function i18n($line, $id = '', $param = '', $language = '')
 {
-    return lang($line, $id, $param);
+    return lang($line, $id, $param, $language);
 }
 
 /* End of file MY_language_helper.php */
@@ -430,28 +256,37 @@ function i18n($line, $id = '', $param = '')
 
 [/code]
 
+Examples:
+
 [code]
 
-// in the language files
+// in the language files dutch and english
 
+$lang['time_met_you'] = "Dit is de %s keer dat ik jouw heb ontmoet";
 $lang['time_met_you'] = "This is the %s time I met you";
 
 // in view file
+// lang() or i18n() are the same functions
+// param can also be an array to have more params
 
+echo lang('time_met_you', '', '3e');
 echo lang('time_met_you', '', '3rd');
 
-// prints: This is the 3rd time I met you
+// prints if dutch: Dit is de 3e keer dat ik jouw heb ontmoet
+// prints if english: This is the 3rd time I met you
 
-// or this way
+echo lang('time_met_you', '', '3e', 'en');
+echo lang('time_met_you', '', '3rd', 'nl');
 
-echo i18n('time_met_you', '', '3rd');
-
-// prints: This is the 3rd time I met you
+// prints if english: Dit is de 3e keer dat ik jouw heb ontmoet
+// prints if dutch: This is the 3rd time I met you
 
 [/code]
 
 
 [b]application/helpers/MY_url_helper.php[/b]
+
+Added "language" to current_url() and new function i18n_url()
 
 [code]
 
@@ -460,24 +295,53 @@ echo i18n('time_met_you', '', '3rd');
 /**
  * I18n URL
  * 
- * Note: There is only one difference with (the original) site_url()
- * Each segment is first checked if it exists in the language files 
- * with an "url_" prefix, if not then the given segment is used.
+ * Note: Almost the same as site_url() but each segment is first checked 
+ * if it exists in the language files with an "url_" prefix, if not then 
+ * the given segment is used. A second parameter is added to change the 
+ * language in the url.
+ * 
+ * @access    public
+ * @param    string
+ * @param    string
+ * @return    string
+ */
+function i18n_url($uri = '', $language = '')
+{
+    $CI =& get_instance();
+    return $CI->config->i18n_url($uri, $language);
+}
+
+// ------------------------------------------------------------------------
+
+/**
+ * Current URL
+ * 
+ * Note: Same as original but param added to change url to specified language
  * 
  * @access    public
  * @param    string
  * @return    string
  */
-function i18n_url($uri = '')
+function current_url($language = '')
 {
     $CI =& get_instance();
-    return $CI->config->i18n_url($uri);
+    
+    if ($language == '')
+    {
+        return $CI->config->site_url($CI->uri->uri_string());
+    }
+    else
+    {
+        return $CI->config->i18n_url($CI->uri->uri_string(), $language);
+    }
 }
 
 /* End of file MY_url_helper.php */
 /* Location: ./system/application/helpers/MY_url_helper.php */
 
 [/code]
+
+Examples:
 
 [code]
 
@@ -501,6 +365,12 @@ echo anchor(i18n_url('test'), 'Link');
 echo anchor(i18n('url_test'), 'Link');
 
 // prints: <a href="test123">Link</a>
+
+echo anchor(i18n_url('test/test/test'), 'Link');
+echo anchor(i18n_url(array('test','test','test')), 'Link');
+echo anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link');
+
+// prints: <a href="test123/test123/test123">Link</a>
 
 echo anchor(i18n_url('test/test/test'), 'Link');
 echo anchor(i18n_url(array('test','test','test')), 'Link');
