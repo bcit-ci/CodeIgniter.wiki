@@ -5,6 +5,7 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
 [b]Updates:[/b]
 
 2006-11-06:
+ * <required> is no longer needed, validation rules are used to find required fields
  * Changed several bits, parse by fieldsets
  * Changed the format of form templates
  
@@ -368,12 +369,10 @@ class Form {
     <username rules="trim|required|min_length[4]|max_length[32]|xss_clean">
       <type>text</type>
       <maxlength>32</maxlength>
-      <required>true</required>
     </username>
     <password rules="required|min_length[4]|max_length[32]|xss_clean">
       <type>password</type>
       <maxlength>32</maxlength>
-      <required>true</required>
     </password>
     <fieldset name="Submit">
       <submit>
