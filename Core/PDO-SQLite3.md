@@ -1,7 +1,7 @@
 INTRODUCTION/BACKGROUND
 PHP5 core now includes the SQLite (file) database and PDO (PHP Data Objects) database abstraction layer.
 
-SQLite is a (relatively) simple, small file-based database, written in C (if memory serves).  SQLite is bullet fast (yes, that means faster than mySQL).  A temporary SQLite database can even be used in memory (and forgotten, afterwards) - very PHP-like.  That said, SQLite has been used for fairly large applications; there are many blogs and wikis, based on SQLite.  So, don't dismiss SQLite - just because it's not mySQL or PostgreSQL.  Like any tool, there's a proper time and place for it e.g. for occasions when "squirrel hunting with an elephant gun" is not called for, such as a configuration repository, simple small volume uses etc.  Remember, mySQL or PostgreSQL are not ALWAYS called for (or fastest), either.
+SQLite is a (relatively) simple, small file-based database, written in C (if memory serves).  SQLite is bullet fast (yes, that means faster than mySQL - for small stuff).  A temporary SQLite database can even be used in memory (and forgotten, afterwards) - very PHP-like.  That said, SQLite has been used for fairly large applications; there are many blogs and wikis, based on SQLite.  So, don't dismiss SQLite - just because it's not mySQL or PostgreSQL.  Like any tool, there's a proper time and place for it e.g. for occasions when "squirrel hunting with an elephant gun" is not called for, such as a configuration repository, simple small volume uses etc.  Remember, mySQL or PostgreSQL are not ALWAYS called for (or fastest), either.
 
 It seems that SQLite3 (the PHP default) requires PDO access, rather than just by PHP calls, as was the case with SQLite2.
 
@@ -602,7 +602,7 @@ class CI_DB_pdo_result extends CI_DB_result {
 
 Ok; you're ready to 'rock & roll'.
 
-SQLite use is beyond the intent of this WIKI; but, the following might give you an idea to get started.  It loads directory file names (say, web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it using CI MVC classes and it calculates my sidebar links in 0.02 seconds (per CI benchmarking) ... not TOO pokey!  <G>
+SQLite use is beyond the intent of this WIKI posting; but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in 0.02 seconds (per CI benchmarking) ... not TOO pokey!  <G>
 
 =============
 &lt;?php
