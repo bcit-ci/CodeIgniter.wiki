@@ -47,7 +47,7 @@ Resources may be cross loaded between modules. ie: $this->load->model('module/mo
 Use application/libraries/MX_Controller.php to contain Controller class extensions instead of using MY_Controller.
  
  
-Use application/libraries/MX_Loader.php to contain Loader class extensions instead of using MY_Controller.
+Use application/libraries/MX_Loader.php to contain Loader class extensions instead of using MY_Loader.
  
  
 modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. 
