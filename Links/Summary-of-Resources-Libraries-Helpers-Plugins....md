@@ -162,6 +162,9 @@ This library extends the Email library, adds the ability to take images and add 
 Library: [url=http://codeigniter.com/wiki/CI_SWIFT_MAILER/] CI SWIFT MAILER [/url]
 A solution for using SWIFT MAILER library with CI.
 
+Library: [url=http://codeigniter.com/wiki/imap_pop_class/] imap_pop class [/url]
+For pulling mail from an imap or pop server. Use for tracking trouble tickets, bounced mail handling, email posting to blog, moblogging, etc...
+
 [color=purple][b][i] Pagination [/i][/b][/color]
 
 Library: [url=http://codeigniter.com/wiki/Alternate_Pagination_class/] Alternate Pagination Library [/url]
