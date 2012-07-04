@@ -2,7 +2,7 @@
 
 <p align="right">الملفات المعربة لغاية الأن يمكن التعديل عليها لغاية أن ننتهي من تعريب جميع الملفات: </p>
 
-<p style="color:red;font-size:14pt">اخر تحديث 19/03/2010</p>
+<b style="color:red;font-size:14pt" color="red">اخر تحديث 19/03/2010</b>
 
 
 [[File:arabic-1.0.2.zip]] ترجمة عماد اجعيط 
