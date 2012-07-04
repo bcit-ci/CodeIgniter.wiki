@@ -68,6 +68,8 @@ class Tbswrapper{
 ?&gt;
 [/code]
 
+Besides tbswrapper.php, tbs_class_php5.php (for PHP5) or tbs_class_php4.php (for PHP4) must be present in [b]application/libraries/[/b] folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
+
 [h3]EXAMPLES[/h3]
 
 Like any CI library, you can either autoload it:
@@ -81,10 +83,25 @@ Or, load it manually inside any controller method:
 [code]$this->load->library('tbswrapper');[/code]
 
 
-[h4]Example of usage from controller method:[/h4]
+[h4]Example of usage :[/h4]
+
+[b]controller[/b]
 
 [code]
 [/code]
+
+
+[b]view[/b]
+
+[code]
+[/code]
+
+[b]model[/b]
+
+[code]
+[/code]
+
+
 
 
 [h4]...[/h4]
