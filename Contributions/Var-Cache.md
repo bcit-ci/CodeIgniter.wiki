@@ -1,3 +1,4 @@
+[[Category:Contributions::Libraries::Miscallenous]]
 I have decided to build a versatile caching system for individual variables (as opposed to pages or database queries) in the hopes that it will be useful for somebody looking for something slightly more robust than what is built-in to CodeIgniter (as I was).
 
 Here is the Var_cache Library. It is a very simple idea.  If there is some variable that you only want to have the system calculate once a day, or once an hour, or once every 6 minutes, etc., you can do that with this class.  It stores certain variables in a table (which is named in a config file and will automatically create for you using CodeIgniter's dbforge library).  Each variable has it's own expiration date.  When the class is loaded, it pulls the unexpired data from the table and is ready for use.
