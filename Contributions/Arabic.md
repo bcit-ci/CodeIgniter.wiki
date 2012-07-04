@@ -15,4 +15,11 @@
 
 ولتصحيح أو إضافة اي ملف جديد المرجو المشاركة في تتمت عملية التعريب
 
+Updated Arabic Language Package
+Hi, I am Intekhab A Rizvi, i use google language tool to make this language package. pls let me know if you found any error at i dot rizvi at hotmail dot com
+
+[b]CodeIgniter Arabic language packs[/b]
+[quote]
+[[File:arabic_v1.zip|Version 1.7.2]] translated by Intekhab A rizvi
+[/quote]
 [[Category:Contributions::Languages]]
