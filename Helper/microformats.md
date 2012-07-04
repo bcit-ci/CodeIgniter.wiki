@@ -56,10 +56,28 @@ The output of the above will be:
 </div>
 [/code]
 
+[h2]license()[/h2]
+Rel-License is a simple, open, format for indicating content licenses which is embedable in (X)HTML, Atom, RSS, and arbitrary XML.  Currently, the following licenses can be automatically generated: 
+
+Code Igniter License Agreement (of course), every Creative Commons 2.5 license, GNU General Public License (version 2), GNU Lesser General Public License (version 2.1), Mozilla Public License (Version 1.1), Apache License (version 2.0), and W3C SOFTWARE NOTICE AND LICENSE.
+
+[h3]Usage[/h3]
+license ('license type', 'optional text');
+[code]
+echo license('lgpl');
+// will output
+<a rel="license" href="http://www.gnu.org/licenses/lgpl.html">GNU Lesser General Public License (version 2.1)</a>
+
+echo 'We release our code under a ' . license('ci', 'Code Igniter') . ' license.';
+// will output
+We release our code under a <a rel="license" href="http://www.codeigniter.com/user_guide/license.html">Code Igniter</a> license.
+[/code]
+
 Save the following as  system/helpers/microformats_helper.php
 
 [code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+&lt;?php
+//  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
  *
@@ -186,6 +204,102 @@ function hCard($given_name = '', $middle_name = '', $family_name = '', $organiza
     }
     $hCard .= "</div>\n";
     return $hCard;
+}
+
+// ------------------------------------------------------------------------
+
+/**
+ * license
+ *
+ * Generates an microformats license.  Accepts one of the following licenses
+ * and an optional text string.
+ * 
+ * using 'ci' gives Code Igniter License Agreement
+ *                    http://www.codeigniter.com/user_guide/license.html
+ * using 'cc_by' gives Creative Commons Attribution (version 2.5)
+ *                     http://creativecommons.org/licenses/by/2.5/
+ * using 'cc_by-nd' gives Creative Commons Attribution-NoDerivs (version 2.5)
+ *                    http://creativecommons.org/licenses/by-nd/2.5/
+ * using 'cc_by-nc-nd' gives Creative Commons Attribution-NonCommercial-NoDerivs (version 2.5)
+ *                    http://creativecommons.org/licenses/by-nc-nd/2.5/
+ * using 'cc_by-nc' gives Creative Commons Attribution-NonCommercial (version 2.5)
+ *                    http://creativecommons.org/licenses/by-nc/2.5/
+ * using 'cc_by-nc-sa' gives Creative Commons Attribution-NonCommercial-ShareAlike (version 2.5)
+ *                    http://creativecommons.org/licenses/by-nc-sa/2.5/
+ * using 'cc_by-sa' gives Creative Commons Attribution-ShareAlike (version 2.5)
+ *                    http://creativecommons.org/licenses/by-sa/2.5/
+ * using 'gpl' gives GNU General Public License (version 2)
+ *                    http://www.gnu.org/copyleft/gpl.html
+ * using 'lgpl' gives GNU Lesser General Public License (version 2.1)
+ *                    http://www.gnu.org/licenses/lgpl.html
+ * using 'mpl' gives Mozilla Public License (Version 1.1)
+ *                    http://www.mozilla.org/MPL/MPL-1.1.html
+ * using 'apache' gives Apache License (version 2.0)
+ *                    http://www.apache.org/licenses/LICENSE-2.0
+ * using 'w3c' gives W3C SOFTWARE NOTICE AND LICENSE
+ *                    http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231
+ *
+ * Using any string but one of these generates an error.
+ *
+ * @access    public
+ * @param    string
+ * @param    string
+ * @return    string
+ */    
+
+function license ($license_choice, $text = '')
+{
+    $license_types = array(
+        array( 'ci', 'Code Igniter License Agreement', 'http://www.codeigniter.com/user_guide/license.html' ),
+        array( 'cc_by', 'Creative Commons Attribution (version 2.5)', 'http://creativecommons.org/licenses/by/2.5/' ),
+        array( 'cc_by-nd', 'Creative Commons Attribution-NoDerivs (version 2.5)', 'http://creativecommons.org/licenses/by-nd/2.5/' ),
+        array( 'cc_by-nc-nd', 'Creative Commons Attribution-NonCommercial-NoDerivs (version 2.5)', 'http://creativecommons.org/licenses/by-nc-nd/2.5/' ),
+        array( 'cc_by-nc', 'Creative Commons Attribution-NonCommercial (version 2.5)', 'http://creativecommons.org/licenses/by-nc/2.5/' ),
+        array( 'cc_by-nc-sa', 'Creative Commons Attribution-NonCommercial-ShareAlike (version 2.5)', 'http://creativecommons.org/licenses/by-nc-sa/2.5/' ),
+        array( 'cc_by-sa', 'Creative Commons Attribution-ShareAlike (version 2.5)', 'http://creativecommons.org/licenses/by-sa/2.5/' ),
+        array( 'gpl', 'GNU General Public License (version 2)', 'http://www.gnu.org/licenses/lgpl.html' ),
+        array( 'lgpl', 'GNU Lesser General Public License (version 2.1)', 'http://www.gnu.org/licenses/lgpl.html' ),
+        array( 'mpl', 'Mozilla Public License (Version 1.1)', 'http://www.mozilla.org/MPL/MPL-1.1.html' ),
+        array( 'apache', 'Apache License (version 2.0)', 'http://www.apache.org/licenses/LICENSE-2.0' ),
+        array( 'w3c', 'W3C SOFTWARE NOTICE AND LICENSE', 'http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231' )
+    );
+
+    if ( array_search_recursive($license_choice, $license_types) ) {
+        $license_array = array_search_recursive($license_choice, $license_types);
+        if ($text == '') {
+            $text = $license_types[$license_array[0]][1];
+        }
+        $license_url = $license_types[$license_array[0]][2];
+        return '<a rel="license" href="' . $license_url . '">' . $text . '</a>';
+    } else {
+        show_error ('unknown license type');
+    }
+}
+
+
+
+/**
+ * Just a quick handy function to search down through multi-dimensional arrays
+ * it returns an array within which the $needle was found
+ * needed for license() function.
+ */
+function array_search_recursive($needle, $haystack, $key_lookin="") 
+{
+    $path = NULL;
+   if (!empty($key_lookin) && array_key_exists($key_lookin, $haystack) && $needle === $haystack[$key_lookin]) {
+       $path[] = $key_lookin;
+   } else {
+       foreach($haystack as $key => $val) {
+           if (is_scalar($val) && $val === $needle && empty($key_lookin)) {
+               $path[] = $key;
+               break;
+           } elseif (is_array($val) && $path = array_search_recursive($needle, $val, $key_lookin)) {
+               array_unshift($path, $key);
+               break;
+           }
+       }
+   }
+return $path;
 }
 
 ?&gt;
