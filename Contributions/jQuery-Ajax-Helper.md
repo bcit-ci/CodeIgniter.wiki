@@ -6,6 +6,9 @@ for it for CodeIgniter. So, I decided to write my own and contribute back to the
 
 Setup:
 
+
+You can download the files here: [[File:jquery-helper.zip]]
+
 Place jquery_helper.php in your application/helpers/ folder.
 
 You'll also need these asset files (or your own local copies):
@@ -150,9 +153,6 @@ C) Ajax autocomplete input:
     
     Note: You need to change the app key to your domain.  example.com will not work.  Also don't abuse the Digg api.  You can get your IP banned. 
         This is just for a learning example.  Also, some web hosts don't allow URL fetching with file_get_contents.
-
-
-You can download the files here: [[File:jquery-helper.zip]]
 
 I welcome your comments.
 
