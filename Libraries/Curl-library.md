@@ -47,6 +47,9 @@ $this->curl->create('http://example.com/');
 $this->curl->option(CURLOPT_BUFFERSIZE, 10);
 $this->curl->options(array(CURLOPT_BUFFERSIZE => 10));
 
+// More human looking options
+$this->curl->option('buffersize', 10);
+
 // Login to HTTP user authentication
 $this->curl->http_login('username', 'password');
 
