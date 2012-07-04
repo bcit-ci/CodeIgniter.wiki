@@ -118,3 +118,5 @@ MY_ prefixed resources are not loaded by ME when they are inside the module dire
 [color=red][b]NOTE:[/b][/color]
 Do you get notices or error-messages? You might want to have a look at the wiki page 
 [[Modular Extensions - Notices and errors]] as well.
+
+[[Category:Contributions::Libraries::Miscallenous]]
