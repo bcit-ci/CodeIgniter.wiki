@@ -1,5 +1,4 @@
 [[Category:helper]]
-[[Category:helper::string helper suggestions]]
 
 [code]
 /**
