@@ -101,7 +101,7 @@ class View
 [/code]
 
 [size=5]Usage:[/size]
-
+ 
 Load the View library from application/libraries.
 [code]
 
@@ -162,7 +162,8 @@ Inside your master template
 
 [/code]
 
-[size=5]Objects[/size]
+[size=5]Objects:[/size]
+ 
 The View Object can use other objects (including modules) to render a partial. Simply add a render() method to your object and load it like any partial.
 [code]
 
@@ -178,5 +179,19 @@ $login->render(); // = $this->object->render();
 //using __toString()
 
 &lt;?php echo $login; ?&gt;
+
+[/code]
+
+[size=5]Add Parts:[/size]
+ 
+Content parts can be added to as you go, simply create a partial, and use the returned object to add as many sub-partials as are needed.
+[code]
+
+$content = $this->view->load('content');
+
+foreach ($sub_contents as $part)
+{
+    $content->load($part->id, $part->partial, $part->data);
+}
 
 [/code]
