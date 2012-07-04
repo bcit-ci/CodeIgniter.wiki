@@ -78,3 +78,4 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 [[Unstable Updates]]
 
 [[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
