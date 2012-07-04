@@ -15,7 +15,7 @@ It allows the use of function calls from inside parsed templates.
 * 
 * Allows the use of functions in parsed templates ie: {@site_url("home/{page}"}
 *
-* Version 0.4 (c) Wiredesignz 2008-02-28
+* Version 0.5 (c) Wiredesignz 2008-02-28
 **/
 class Parser extends Module
 {
@@ -26,11 +26,11 @@ class Parser extends Module
     
     function parse($view, $data = array())
     {
-        if ($template = $this->load->module->view($view, $data, TRUE)) 
+        if ($template = $this->load->view($view, $data, TRUE)) 
         {            
             $template = $this->_parse($template, $data);
                         
-            while(preg_match('|\{\@(\w*)\("(.*)"\)\}|siU', $template, $match))
+            while(preg_match('/\{\@(\w*)\("(.*)"\)\}/siU', $template, $match))
             {
                 $template = str_replace($match[0], $match[1]($match[2]), $template);
             }
