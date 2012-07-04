@@ -14,7 +14,7 @@ SQLite has been used for fairly large applications (the Apple OS X, Sun Solaris,
 
 SQLite3 (the PHP default) requires PDO access, rather than PHP calls, as was the case with SQLite2.  SQLite3 is 25% smaller than SQLite2.
 
-Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from each database vendor - to implement the specifics of that vendor's database offering.
+Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from each database vendor - to implement the specific features of that vendor's database offering.
 
 The SQLite site documentation is sketchy.  "The Definitive Guide to SQLite" by Michael Owens is a 5-star Apress (hardcover) book ... MORE than worthwhile.
 
