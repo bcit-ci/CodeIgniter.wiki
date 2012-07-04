@@ -14,13 +14,13 @@ This helper class will allow language variables to be parsed in views thus remov
  * @license    http://codeigniter.com/user_guide/license.html
  * 
  * Allows the use of languages in parsed templates ie: 
- * {welcome} = $this->lang->line("welcome")
+ * {welcome} is replaced with the result of $this->lang->line("welcome")
  * 
  * Place this file in application/helpers as language_helper.php
  * and load as needed.
  * 
  * Usage:
- * $view = language::parse($view, $data, $language_files, $language);
+ * echo language::parse($view, $data, $language_files, $language);
  * 
  * Version 0.5 (c) Wiredesignz 2008-04-08
 **/
