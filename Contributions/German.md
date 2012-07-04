@@ -1,7 +1,7 @@
 [b]CodeIgniter language packs[/b]
 [quote]
-[url=https://github.com/tomcode/ci-german-language-set/zipball/v2.1.0]Version v2.1.0[/url] translated by tomcode
-[url=https://bitbucket.org/tomcode/ci-german-language-set/get/v2.0.3.zip]Version v2.0.3[/url] translated by tomcode
+[url=https://github.com/tomcode/ci-german-language-set/zipball/v2.1.0.zip]Version v2.1.0[/url] translated by tomcode
+[url=https://github.com/tomcode/ci-german-language-set/zipball/v2.0.3.zip]Version v2.0.3[/url] translated by tomcode
 [url=https://bitbucket.org/tomcode/ci-german-language-set/get/947588238bce.zip]Reactor v2.0.2[/url] translated by tomcode
 [url=https://bitbucket.org/tomcode/ci-german-language-set/get/c54af37995b8.zip]Reactor v2.0.0[/url] translated by tomcode
 Version 1.7.3 - no changes
@@ -19,7 +19,7 @@ Version 1.7.3 - no changes
 
 [b]CodeIgniter language repository[/b]
 [quote]
-[url=https://github.com/tomcode/ci-german-language-set]tomcode/ci-german-language-set[/url] 
+[url=https://github.com/tomcode/ci-german-language-set]github.com/tomcode/ci-german-language-set[/url] 
 [/quote]
 
 [b]User Guide translations[/b]
