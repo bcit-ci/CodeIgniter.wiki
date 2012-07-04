@@ -61,45 +61,4 @@ other_asset_url('banner.swf', '', 'flash');[/code]
 /**
 * Code Igniter Asset Helpers
 *
-* @package        CodeIgniter
-* @subpackage    Helpers
-* @category        Helpers
-* @author       Philip Sturgeon < phil.sturgeon@styledna.net >
-*/
-
-// ------------------------------------------------------------------------
-
-
-/**
-  * General Asset Helper
-  *
-  * Helps generate links to asset files of any sort. Asset type should be the
-  * name of the folder they are stored in.
-  *
-  * @access        public
-  * @param        string    the name of the file or asset
-  * @param        string    the asset type (name of folder)
-  * @param        string    optional, module name
-  * @return        string    full url to asset
-  */
-
-function other_asset_url($asset_name, $module_name = NULL, $asset_type = NULL)
-{
-    $obj =& get_instance();
-    $base_url = $obj->config->item('base_url');
-
-    $asset_location = $base_url.'assets/';
-
-    if(!empty($module_name)):
-        $asset_location .= 'modules/'.$module_name.'/';
-    endif;
-
-    $asset_location .= $asset_type.'/'.$asset_name;
-
-    return $asset_location;
-
-}
-
-
-// ------------------------------------------------------------------------
-%0
+* @p
