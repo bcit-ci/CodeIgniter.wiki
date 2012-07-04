@@ -11,7 +11,7 @@ Q. Why doesn't Code Igniter support table prefixes in JOIN statements?
 A. Because it doesn't work.  Use table aliases instead.
 [url]http://codeigniter.com/forums/viewthread/48161/[/url]
 
-Q. How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design?
+Q. How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments?
 
 A. There are several approaches to this design problem. Coolfactor's View Library is one.
 [url]http://codeigniter.com/forums/viewthread/49910/[/url]
