@@ -29,3 +29,6 @@ generates
   <author birthdate="1948-04-04">Dan Simmons</author>
 </book>
 [/code]
+
+
+Jérôme Jaglale
