@@ -299,3 +299,4 @@ id    | date
 2#joe | 10/31/2009
 3#sam | 09/15/2009
 [/code]
+Formatting will also work on merged cells.
