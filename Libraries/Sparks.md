@@ -106,6 +106,28 @@ Cache file generated at: &lt;?= $generate_time ?&gt;, this page generated at: <$
 
 This example demonstrates automatically wrapping files with a 'wrapper template'. The default template can be configured from config/sparks.php if you want.
 
+[b]What actually happens:[/b]
+
+In the first pass, when the cache file is written, the php view file is eval'ed and the <$? ?$> tags are rewritten as &lt;? ?&gt; tags. I.e. the cache file for the example is:
+
+[code]
+
+&lt;html&gt;
+&lt;body&gt;
+
+    <h1>Template header!</h1>
+    
+<h4>Content file. Todays headline: Welcome to Sparks!</h4>
+
+Username &lt;?= $username ?&gt; <br/>
+Cache file generated at: 11343243255, this page generated at: &lt;?= $view_time ?&gt; 
+
+&lt;/body&gt;
+&lt;/html&gt; 
+[/code]
+
+Viewing the cache file simply includes this file.
+
 Anyway, please let me know what you think in the [url=http://codeigniter.com/forums/viewthread/56456/]Forum post[/url]
 
 [[File:Sparks.zip]]
