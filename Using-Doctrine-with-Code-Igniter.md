@@ -2,8 +2,8 @@
 
 The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
 
-[url=http://www.phpdoctrine.org/documentation/manual/0_9]Doctrine 0.9 Manual[/url]
-[url=http://www.phpdoctrine.org/documentation/api/0_9]Doctrine 0.9 API Docs[/url]
+[url=http://www.phpdoctrine.org/documentation/manual/0_10]Doctrine 0.10 Manual[/url]
+[url=http://www.phpdoctrine.org/documentation/api/0_10]Doctrine 0.10 API Docs[/url]
 
 [h3]Download Doctrine[/h3]
 
@@ -11,7 +11,7 @@ First we must get the source of Doctrine from svn and place it in the system/dat
 
 [code]
 $ cd system/database
-$ svn co http://svn.phpdoctrine.org/branches/0.9/lib doctrine
+$ svn co http://svn.phpdoctrine.org/branches/0.10/lib doctrine
 $ cd ..
 
 // If you use svn in your project you can set Doctrine 
@@ -19,7 +19,7 @@ $ cd ..
 $ svn propedit svn:externals database
 
 // In your favorite editor add the following line
-// doctrine http://svn.phpdoctrine.org/branches/0.9/lib
+// doctrine http://svn.phpdoctrine.org/branches/0.10/lib
 [/code]
 
 [h3]Setup Doctrine[/h3]
@@ -154,6 +154,9 @@ Doctrine Command Line Interface
 ./doctrine rebuild-db
 $ 
 [/code]
+
+On Microsoft Windows, call the script via the PHP binary (because the script won't invoke it automatically:
+[code]> php.exe doctrine[/code]
 
 [h3]Start Using Doctrine[/h3]
 
