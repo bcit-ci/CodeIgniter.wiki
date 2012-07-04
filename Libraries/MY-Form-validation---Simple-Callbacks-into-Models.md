@@ -1,4 +1,15 @@
 <br />
+[size=6][color=#F93D00]→ IMPORTANT! DON'T USE THIS[/color][/size]
+<br />
+
+This code is from June 2009. It is as of now (December 2011) untested and unmantained.
+
+I recommend using a simpler solution that doesn't imply hacking any core file:
+
+[b]CI 2.1.0 form validation external callbacks via the newly available param (by skunkbad)[/b]
+[url=http://codeigniter.com/forums/viewthread/205469/]http://codeigniter.com/forums/viewthread/205469/[/url]
+
+<br />
 [size=6][color=#F93D00]Description[/color][/size]
 <br />
 
