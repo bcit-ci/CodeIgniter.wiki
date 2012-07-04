@@ -8,7 +8,7 @@ Community Auth is well commented, and usage can be seen in any of the controller
 
 Blessings,
 Brian Gottier
-[url=http://www.brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
+[url=http://brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
 
 [h3]Features[/h3]
 
