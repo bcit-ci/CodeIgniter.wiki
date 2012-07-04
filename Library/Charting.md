@@ -13,10 +13,9 @@ PHP 4 or 5.
 Codeigniter 1.4.0 or higher  No changes to CI code
 The graphics library GD version 2
 
-[b]Update [/b]2007-04-22:
+[b]Update [/b]2007-04-22: (Please download latest version)
 Fixed a bug in the class not trapping division by zero.
-Added an initialization routine, this will improve handling of multiple plots
-to one page.
+Added an initialization routine, this will improve handling of multiple plots to one page
 Thx to [url=http://codeigniter.com/forums/member/41058/]justhatched[/url] for the patch.
 
 [b]Update [/b]2006-11-04:
