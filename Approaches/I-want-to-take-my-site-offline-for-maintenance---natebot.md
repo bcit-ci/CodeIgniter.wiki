@@ -1,7 +1,9 @@
+[[Category:Approaches::I want to take my site offline for maintenance]]
+
+
 [h2]Overview:[/h2]
 
-This approach relies on a) comfort with the command line 
-and b) use of [i].htaccess[/i] and Apache's mod_rewrite
+This approach relies on a) comfort with the command line, and b) use of [i].htaccess[/i] and Apache's mod_rewrite
 
 
 [h2]Approach[/h2]
