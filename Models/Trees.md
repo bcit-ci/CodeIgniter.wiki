@@ -11,8 +11,8 @@ TODO: Need create class for CI for work with trees!
 Place the MPTtree.php file in your models directory.<br />
 Load the model with $this->load->model(’MPTtree’), and then set the tablename with $this->MPTtree->set_table(’tablename’)
 
-Check the comments in file or the accompanying html file on how to use the model
+Check the comments in file or the accompanying html manual on how to use the model
 
 <h3>Download</h3>
 <br />
-[[File:MPTtree0_1.zip]]
+[[File:MPTtree_0_1_1.zip]]
