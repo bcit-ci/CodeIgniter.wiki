@@ -13,6 +13,8 @@ Part of the magic is in setting/getting the ID value. The view first checks to s
 
 When your form is submitted to save the details, the validation runs, and when successful checks the ID field. If this ID field is X then it calls the model function to insert into the database. Otherwise, it updates the database going by the ID supplied.
 
+Please take a look at the example controller, model and view code below to get a better idea of how this works.
+
 [h3]Controller[/h3]
 
 [b]/controllers/departments.php[/b]
