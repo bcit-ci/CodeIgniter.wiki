@@ -51,9 +51,10 @@ $config['qrcode_save_path']     = '/path/to/your/home/images/qrs/';
 In the controller that you'll be using to generate the QRCode image, you'll need to create an array to pass the data to the helper function:
 
 [code]
+$data = 'this is a test';
 $filename = 'qrImage.jpg';
 $qrdata = array(
-    'd' => 'this is a test',
+    'd' => $data,
     'e' => 'M',
     's' => 12,
     'v' => 1,
