@@ -1,8 +1,7 @@
-[[Category:Extensions]] | [[Category:Module]]
-[h3]Model Library[/h3]
+[url=http://maestric.com/en/doc/php/codeigniter_models]Model library for CodeIgniter[/url]: set of methods to speed up your development.
 
-A set of methods to speed up your development.
+Jérôme Jaglale
 
-http://maestric.com/en/doc/php/codeigniter_models
+
 
 [[Category:Contributions::Libraries::Miscallenous]]
