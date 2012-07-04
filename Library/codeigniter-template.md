@@ -13,6 +13,11 @@ After downloading the codeigniter-template package from BitBucket, unpack it to 
 [h3] Example1: Basic Templating [/h3]
 
 
+0. Open up application/config/autoload.php and add 'template' to the libraries array htat are being autoloaded. For example:
+[code]
+$autoload['libraries'] = array('database', 'template');
+[/code]
+
 1. Create the directory applications/views/base/ and add a layout.php file
 including a basic html layout such as:
 [code]
