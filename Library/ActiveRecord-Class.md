@@ -290,7 +290,7 @@ $data = array(
     'last_name' => 'Kid'
 );
 $this->Person->create($data);
-[code]
+[/code]
 
 To update a record, call the [b]update()[/b] method (obviously it will only make any difference if you have changed some of the properties of the object before updating):
 
