@@ -64,52 +64,51 @@ Then we open our editor and start coding for a change:
 &lt;?php
 class Create_articles_schema {
 
-function up() {
+    function up() {
 
-echo "Creating table 'articles'...";
+        echo "Creating table 'articles'...";
 
-create_table (
-    'articles',
-    array (
-        'id_article' => array ( INTEGER, NOT_NULL ),
-        'title' => array ( STRING, LIMIT, 50),
-        'body' => TEXT,
-        'date_published' => DATE,
-        'author' => array ( STRING, LIMIT, 30, DEFAULT_VALUE, 'Anonymous' ),
-        'visible' => BOOLEAN
-    ),
-    'id_article'
-);
+        create_table (
+            'articles',
+            array (
+                'id_article' => array ( INTEGER, NOT_NULL ),
+                'title' => array ( STRING, LIMIT, 50),
+                'body' => TEXT,
+                'date_published' => DATE,
+                'author' => array ( STRING, LIMIT, 30, DEFAULT_VALUE, 'Anonymous' ),
+                'visible' => BOOLEAN
+            ),
+            'id_article'
+        );
 
-echo "DONE<br />";
-echo "Creating table 'comments'...";
+        echo "DONE<br />";
+        echo "Creating table 'comments'...";
 
-create_table (
-    'comments',
-    array (
-        'id_comment' => array ( INTEGER, NOT_NULL ),
-        'body' => TEXT,
-        'email' => STRING
-    ),
-    'id_comment'
-);
-
-echo "DONE<br />";
-
-}
-
-function down() {
-
-echo "Droping table 'articles'...";
-drop_table("articles");
-echo "DONE<br />";
-
-echo "Droping table 'comments'...";
-drop_table("comments");
-echo "DONE<br />";
-
-}
-
+        create_table (
+            'comments',
+            array (
+                'id_comment' => array ( INTEGER, NOT_NULL ),
+                'body' => TEXT,
+                'email' => STRING
+            ),
+            'id_comment'
+        );
+    
+        echo "DONE<br />";
+    
+    }
+    
+    function down() {
+    
+        echo "Droping table 'articles'...";
+        drop_table("articles");
+        echo "DONE<br />";
+    
+        echo "Droping table 'comments'...";
+        drop_table("comments");
+        echo "DONE<br />";
+    
+    }
 }
 
 ?&gt;
@@ -126,3 +125,57 @@ We can now open our browser and type in the URL http://yourdomain/index.php/migr
 Your schema is now at version 1. If type in the same url again, no migration will take place, as your schema is already updated to version 1. 
 
 To undo your migration type in http://yourdomain/index.php/migrate/version/0
+
+Back to the example.
+
+Imagine that later on the table name "articles" is no longer considered appropiate  and the team decides to rename it to "blogs". 
+
+A new migration is required for this change. 
+
+[b]002_rename_articles.php[/b]
+[code]
+&lt;?php
+class Rename_articles {
+
+    function up() {
+
+        echo "Renaming table...";
+        rename_table("articles", "blogs");
+        echo "DONE";
+
+    }
+
+    function down() {
+
+        echo "Renaming table...";
+        rename_table("blogs", "articles");
+        echo "DONE";
+
+    }
+
+}
+?&gt;
+[/code]
+
+It becomes obvious that by abstracting schema changes in this way, there is a huge gain in code clarity and portability
+
+[h3]Installing a schema to the last available version[/h3]
+
+The second available method in the Migrate Controller is install.
+
+Intall will look for al migrations files and sequentially install all available migrations, moving up to the last available one. 
+
+Install comes in handy when moving to a new server or when a new member is added to the development team.
+
+[h3]Future releases[/h3]
+
+This my first release intended to introduce migrations to those who never worked with RoR and are unfamiliar with the concept. 
+
+The idea is to get as much feedback as possible both here and in the forums to work in more advanced future releases I have already planned.
+
+Some of the features I have planned to add:
+
+* [b]Version history:[/b] store information on installed migrations and avoid conflicts when moving back to a previous migration
+* [b]Conflict solving:[/b] I plan on a way to merge migrations when a version conflict arises or totally ignore specified migrations. My idea is to make this work much like the SVN conflicts.
+* [b]Graphic interface:[/b] It would be nice to have a simple graphic interface to choose versions and the like.
+* [b]Command line:[/b] Although CI devs never encouraged the use of command line, this feature would move CI Migrations one step closer to it's RoR counterpart.
