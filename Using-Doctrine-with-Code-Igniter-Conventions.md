@@ -78,7 +78,7 @@ class MY_Loader extends CI_Loader {
 
 [h3]4. Using Doctrine[/h3]
 
-Now that Doctrine is installed you'll have to set up your database tables and models manually. You can read the documentation to use the command line to automatically create things via YML, but in effect you'll need something like the following in your model (you should be able to guess the MySQL table based on the hasColumn calls):
+Now that Doctrine is installed you'll have to set up your database tables and models manually. You can read the documentation and use the command line to automatically create things via YML. In effect you'll need something like the following in your models (you should be able to guess the MySQL table based on the hasColumn calls):
 
 [code]
 &lt;?php
