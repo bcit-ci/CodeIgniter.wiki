@@ -89,13 +89,9 @@ class MY_Validation extends CI_Validation
        {
           return true;
        }
-       if(is_numeric($str) && is_numeric($month) && is_numeric($day))
+       if(check_date($month,$day,$str))
        {
-           $max_days = date('t',mktime(0,0,0,$month,1,$str));
-           if($day <= $may_days)
-           {
-              return true;
-           }
+           return true;
        }
        return false;
     }
