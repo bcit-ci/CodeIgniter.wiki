@@ -27,6 +27,11 @@ What is the feature of DX Auth?
 
 DX Auth is tested in CI 1.7.0, but should be working for above version.
 
+
+Download form Github
+[url]https://github.com/eyoosuf/DX-Auth[/url]
+
+
 Documentation (very well documented)
 [url]http://dexcell.shinsengumiteam.com/dx_auth/[/url]
 
