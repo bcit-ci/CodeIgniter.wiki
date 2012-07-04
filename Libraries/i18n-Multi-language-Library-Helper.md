@@ -108,8 +108,6 @@ $config['country_codes']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'a
 
 [b]application/libraries/MY_Config.php[/b]
 
-Needed for "multi-language segments"
-
 [code]
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
@@ -147,19 +145,21 @@ class MY_Config extends CI_Config {
      */
     function site_url($uri = '', $lang = TRUE)
     {
-        if ( ! is_array($uri))
+        $CI =& get_instance();
+        
+        if (is_array($uri))
         {
-            $uri = explode('/', $uri);
+            $uri = implode('/', $uri);
         }
+        
+        $uri = $CI->lang->localize($uri);            
         
         if ($uri == '' || $lang == FALSE)
         {
-            $uri = implode('/', $uri);
-            
             return parent::site_url($uri);
         }
         
-        $CI =& get_instance();
+        $uri = explode('/', $segments);
         
         $segments = array();
         
