@@ -66,4 +66,6 @@ Also note that your supplied messages get sprintf'd, so you can include the subm
 
 --- Notes: ---------------------------------------------------------------------
 
+The set_errors() method honors your configured error prefix and suffix set with $this->validation->set_error_delimiters().
+
 I admit, it's a bit awkward using str_replace() on the error_message property, where Validation stores errors, but I'd never want to override the run() method, which generates errors based on rules and not fields.
