@@ -321,7 +321,7 @@ $ajax->button_id = $ajax->form('ajax.php?form/submit');
 
 As per the example above, indicates you would need to create a controller file application/response/form.php, and a class 'form', then a function submit.
 
-You may access the values of the form through $_REQUEST, or $_POST or CI input sanitation function, you may also access your form values in the controllers parameters if you use a,b,c,d,e,f etc in your form fields ids. 
+You may access the values of the form in your Ajax controller through $_REQUEST, or $_POST or CI input sanitation function, you may also access your form values in the controllers parameters if you use a,b,c,d,e,f etc in your form fields ids. 
 
 Before 5.0-RC1, this is how you would accomplish this:
 [code]
