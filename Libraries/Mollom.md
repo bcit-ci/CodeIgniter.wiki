@@ -1,7 +1,7 @@
 [[Category:Libraries]]
 [[Category:Libraries::Mollom]]
 
-Library to integrate CI with Mollom.
+Library to integrate CI with Mollom. Mollom is a spam detection/prevention library.
 
 Leverage's the PHP Mollom library from http://mollom.crsolutions.be
 
