@@ -207,6 +207,7 @@ function unsetids($array)
 If you need help or even better have improvements let me know, please.
 I watch this thread:
 [url=http://www.codeigniter.com/forums/viewthread/50756/]dbView Forum[/url]
+Please watch this thread also if you are using this code that is where I will post updates
 
 [[Category:Help::TipsAndTricks]]
 [[Category:Views]]
