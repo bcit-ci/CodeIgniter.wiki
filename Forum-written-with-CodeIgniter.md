@@ -106,7 +106,7 @@ SET character_set_client = @saved_cs_client;
 
 Model
 [code]&lt;?php
-if (!defined('BASEPATH')) exit ('No direct script access allowed');
+if (!defined("BASEPATH")) exit ("No direct script access allowed");
 /**
  * CodeIgniter Forum Model
  *
@@ -126,6 +126,8 @@ class Forum extends Model
     function Forum()
     {
         parent::Model();
+        ($this->config->load("forums", TRUE));
+        
     }
 
     /**
@@ -137,19 +139,19 @@ class Forum extends Model
      * @param string trigger returns only table columns
      * @return object array
      */
-    function getCategories($trigger = '')
+    function getCategories($trigger = "")
     {
         if ($trigger == "fields")
         {
-            $categories = $this->db->list_fields('fm_categories');
+            $categories = $this->db->list_fields("fm_categories");
         }
         else
         {
-            $query = $this->db->get('fm_categories');
+            $query = $this->db->get("fm_categories");
             $categories = $query->result();
             foreach ($categories as & $category)
             {
-                $query = $this->db->get_where('fm_threads', array ('categoryId'=>$category->id));
+                $query = $this->db->get_where("fm_threads", array ("categoryId"=>$category->id));
                 $category->numThreads = $query->num_rows();
                 $query = $this->db->query(" SELECT fm_posts.id FROM (`fm_categories`) JOIN `fm_threads` ON `fm_threads`.`categoryID` = `fm_categories`.`id` JOIN `fm_posts` ON `fm_posts`.`threadId` = `fm_threads`.`id` WHERE `categoryId` = $category->id");
                 $category->numPosts = $query->num_rows();
@@ -168,24 +170,21 @@ class Forum extends Model
      * @param string trigger returns only table columns
      * @return object array
      */
-    function getThreads($id = '', $trigger = '')
+    function getThreads($id = "", $trigger = "")
     {
 
         if ($trigger == "fields")
         {
-            $this->db->select('name, body ');
-            $results = $this->db->list_fields('fm_threads');
+            $this->db->select("name, body ");
+            $results = $this->db->list_fields("fm_threads");
             return $results;
         }
         else
         {
-            $this->db->select('fm_threads.id, fm_threads.name, fm_threads.body as title, fm_threads.numViews, fm_threads.numReplies, fm_threads.created, users.username');
-            $this->db->join('users', 'users.userId = fm_threads.userId', "left");
-            $this->db->join('fm_stats', 'fm_stats.userId = users.userId', "left");
-            $query = $this->db->get_where('fm_threads', array ('fm_threads.categoryId'=>$id));
-            $this->db->where('id', $this->uri->segment(3));
-            $this->db->set('numViews', 'numViews +1', FALSE);
-            $this->db->update('fm_threads');
+            $this->db->select("fm_threads.id, fm_threads.name, fm_threads.body as title, fm_threads.numViews, fm_threads.numReplies, fm_threads.created, {$this->config->item("user_table","forums")}.{$this->config->item("username","forums")}");
+            $this->db->join("{$this->config->item("user_table","forums")}", "{$this->config->item("user_table","forums")}.{$this->config->item("user_id","forums")} = fm_threads.userId", "left");
+            $this->db->join("fm_stats", "fm_stats.userId = {$this->config->item("user_table","forums")}.{$this->config->item("user_id","forums")}", "left");
+            $query = $this->db->get_where("fm_threads", array ("fm_threads.categoryId"=>$id));
             return $query->result();
         }
     }
@@ -199,15 +198,15 @@ class Forum extends Model
      * @param string id returns all posts for a given thread.
      * @return object array
      */
-    function getPosts($id = '')
+    function getPosts($id = "")
     {
-        $this->db->select('fm_posts.id, fm_posts.body, fm_posts.userId, fm_posts.created, users.join_date, fm_stats.numPosts, users.username');
-        $this->db->join('users', 'users.userId = fm_posts.userId', "left");
-        $this->db->join('fm_stats', 'fm_stats.userId = users.userId', "left");
-        $query = $this->db->get_where('fm_posts', array ('fm_posts.threadId'=>$id));
-        $this->db->where('id', $this->uri->segment(4));
-        $this->db->set('numViews', 'numViews +1', FALSE);
-        $this->db->update('fm_threads');
+        $this->db->select("fm_posts.id, fm_posts.body, fm_posts.userId, fm_posts.created, {$this->config->item("user_table","forums")}.join_date, fm_stats.numPosts, {$this->config->item("user_table","forums")}.{$this->config->item("username","forums")}");
+        $this->db->join("{$this->config->item("user_table","forums")}", "{$this->config->item("user_table","forums")}.userId = fm_posts.userId", "left");
+        $this->db->join("fm_stats", "fm_stats.userId = {$this->config->item("user_table","forums")}.userId", "left");
+        $query = $this->db->get_where("fm_posts", array ("fm_posts.threadId"=>$id));
+        $this->db->where("id", $this->uri->segment(4));
+        $this->db->set("numViews", "numViews +1", FALSE);
+        $this->db->update("fm_threads");
         return $query->result();
     }
 
@@ -221,9 +220,9 @@ class Forum extends Model
      * @param int latestPost returns only table columns
      * @return array
      */
-    function getLatestPost($id = '', $latestPost = '')
+    function getLatestPost($id = "", $latestPost = "")
     {
-        $query = $this->db->get_where('fm_posts', array ('id'=>$latestPost));
+        $query = $this->db->get_where("fm_posts", array ("id"=>$latestPost));
         return $query->row();
     }
 
@@ -236,9 +235,9 @@ class Forum extends Model
      * @param int id category.id
      * @return array
      */
-    function getCategory($id = '')
+    function getCategory($id = "")
     {
-        $query = $this->db->get_where('fm_categories', array ('id'=>$id));
+        $query = $this->db->get_where("fm_categories", array ("id"=>$id));
         return $query->row();
     }
 
@@ -251,9 +250,9 @@ class Forum extends Model
      * @param int id thread.id
      * @return array
      */
-    function getThread($id = '')
+    function getThread($id = "")
     {
-        $query = $this->db->get_where('fm_threads', array ('fm_threads.id'=>$id));
+        $query = $this->db->get_where("fm_threads", array ("fm_threads.id"=>$id));
         return $query->row();
     }
 
@@ -266,10 +265,10 @@ class Forum extends Model
      * @param int id post.id
      * @return array
      */
-    function getPost($id = '')
+    function getPost($id = "")
     {
-        $this->db->join('users', 'users.userId = fm_posts.userId');
-        $query = $this->db->get_where('fm_posts', array ('fm_posts.id'=>$id));
+        $this->db->join("{$this->config->item("user_table","forums")}", "{$this->config->item("user_table","forums")}.userId = fm_posts.userId");
+        $query = $this->db->get_where("fm_posts", array ("fm_posts.id"=>$id));
         return $query->row();
     }
 
@@ -283,7 +282,7 @@ class Forum extends Model
      **/
     function addCategory()
     {
-        if ($this->db->insert('fm_categories', $_POST))
+        if ($this->db->insert("fm_categories", $_POST))
         {
             return "TRUE";
         }
@@ -296,35 +295,37 @@ class Forum extends Model
     /**
      * addThread
      *
-     * Creates a new thread, updates users stats to add +1 to numThreads, and numPosts
+     * Creates a new thread, updates user stats to add +1 to numThreads, and numPosts
      *
      * @access public
      * @return boolean
      **/
     function addThread()
     {
-        $threadData = array ('userId'=>$this->session->userdata('id'),
-        'categoryId'=>$this->uri->segment(4)
+      
+        $data = array ("userId"=>$this->session->userdata("id"),
+        "categoryId"=>$this->uri->segment(4),
+        "name" => $this->input->post('name')
         );
-        if ($this->db->insert('fm_threads', array_merge($_POST, $threadData)))
+        if ($this->db->insert("fm_threads", $data))
         {
             $query = $this->db->query("select * from fm_threads where created = NOW()");
             $thread = $query->row();
-            $postData = array ('threadId'=>$thread->id,
-            'body'=>$thread->body,
-            'userId'=>$thread->userId
+            $data = array ("threadId"=>$thread->id,
+            "body"=>$this->input->post('body'),
+            "userId"=>$thread->userId
             );
-            if ($this->db->insert('fm_posts', $postData))
+            if ($this->db->insert("fm_posts", $data))
             {
-                $this->db->where('userId', $this->session->userdata('id'));
-                if ($this->db->count_all_results('fm_stats') < "1")
+                $this->db->where("userId", $this->session->userdata("id"));
+                if ($this->db->count_all_results("fm_stats") < "1")
                 {
-                    $this->db->insert('fm_stats', array ('userId'=>$this->session->userdata('id')));
+                    $this->db->insert("fm_stats", array ("userId"=>$this->session->userdata("id")));
                 }
-                $this->db->where('userId', $this->session->userdata('id'));
-                $this->db->set('numThreads', 'numThreads +1', FALSE);
-                $this->db->set('numPosts', 'numPosts +1', FALSE);
-                $this->db->update('fm_stats');
+                $this->db->where("userId", $this->session->userdata("id"));
+                $this->db->set("numThreads", "numThreads +1", FALSE);
+                $this->db->set("numPosts", "numPosts +1", FALSE);
+                $this->db->update("fm_stats");
                 return "TRUE";
             }
             else
@@ -347,32 +348,35 @@ class Forum extends Model
     {
         if ($this->uri->segment(5))
         {
-            $data = array ('userId'=>$this->session->userdata('id'),
-            'threadId'=>$this->uri->segment(5),
-            'body'=>$this->input->post('body')
+            $data = array ("userId"=>$this->session->userdata("id"),
+            "threadId"=>$this->uri->segment(5),
+            "body"=>$this->input->post("body")
             );
         }
         else
         {
-            $data = array ('userId'=>$this->session->userdata('id'),
-            'threadId'=>$this->uri->segment(4),
-            'body'=>$this->input->post('body')
+            $data = array ("userId"=>$this->session->userdata("id"),
+            "threadId"=>$this->uri->segment(4),
+            "body"=>$this->input->post("body")
             );
         }
 
-        if ($this->db->insert('fm_posts', $data))
+        if ($this->db->insert("fm_posts",$data))
         {
-            $this->db->where('id', $this->uri->segment(5));
-            $this->db->set('numReplies', 'numReplies +1', FALSE);
-            $this->db->update('fm_threads');
-            $this->db->where('userId', $this->session->userdata('id'));
-            if ($this->db->count_all_results('fm_stats') < "1")
+            $this->db->where("id", $this->uri->segment(5));
+            $this->db->set("numReplies", "numReplies +1", FALSE);
+            $this->db->update("fm_threads");
+            $this->db->where("userId", $this->session->userdata("id"));
+            if ($this->db->count_all_results("fm_stats") < "1")
             {
-                $this->db->insert('fm_stats', array ('userId'=>$this->session->userdata('id')));
+                $this->db->insert("fm_stats", array ("userId"=>$this->session->userdata("id")));
             }
-            $this->db->where('userId', $this->session->userdata('id'));
-            $this->db->set('numPosts', 'numPosts +1', FALSE);
-            $this->db->update('fm_stats');
+            $this->db->where("userId", $this->session->userdata("id"));
+            $this->db->set("numPosts", "numPosts +1", FALSE);
+            $this->db->update("fm_stats");
+             $this->db->where("id", $this->uri->segment(3));
+            $this->db->set("numViews", "numViews +1", FALSE);
+            $this->db->update("fm_threads");
             return "TRUE";
         }
         else
@@ -382,6 +386,7 @@ class Forum extends Model
     }
 
 }
+
 [/code] 
 Controller
 [code]&lt;?
@@ -584,6 +589,7 @@ class Forums extends Controller
             {
                 $this->session->set_flashdata('message', array ('success', $this->input->post('name').' created successfully'));
                 redirect('forums/view/'.$this->uri->segment(4).'/'.$this->uri->segment(5));
+                //redirect('forums');
             }
 
         }
