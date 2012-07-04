@@ -100,8 +100,8 @@ class MY_Language extends CI_Language
 } 
 [/code]
 
-[b]Note: URI Language Identifier does not load language files[/b]
-Use the $config['language'] value to determine the language files to load.
+[b]Note: Updated URI Language Identifier does not load language files[/b]
+Use the $config['language'] value to determine the language files to load for your application or module.
 
 [h3]Extending url helper to display links to content in another language[/h3] 
 If you want to display links to another languages for your content, you can extend url helper.
