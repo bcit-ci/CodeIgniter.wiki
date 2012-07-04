@@ -129,8 +129,6 @@ class Layout {
   
  }
  
-
- 
  function get(){
   
   return $this->data;
