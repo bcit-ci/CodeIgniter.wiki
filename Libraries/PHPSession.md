@@ -6,7 +6,7 @@ This is a session library that uses native PHP sessions. It stores data server-s
 
 This library also supports 'flash' variables, as described in [url=http://www.codeigniter.com/forums/viewthread/529/]this forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL.
 
-[b]FILES[/b]
+[h3]FILES[/h3]
 
 [b]application/init/init_phpsession.php[/b]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -108,7 +108,7 @@ var $_flash = array();
 ?&gt;
 [/code]
 
-[b]EXAMPLES[/b]
+[h3]EXAMPLES[/h3]
 
 Like any CI library, you can either autoload it:
 
@@ -121,7 +121,7 @@ Or, load it manually inside any controller method:
 [code]$this->load->library('phpsession');[/code]
 
 
-[b]Example of usage from controller method:[/b]
+[h4]Example of usage from controller method:[/h4]
 
 [code]
 function mymethod() {
@@ -150,7 +150,7 @@ function mymethod() {
 }[/code]
 
 
-[b]Example use of flash variables:[/b]
+[h4]Example use of flash variables:[/h4]
 
 When accessing a page that requires a login, redirect to a login page, and then upon successful login, return to the original page.
 
