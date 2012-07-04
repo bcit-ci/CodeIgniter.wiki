@@ -26,3 +26,18 @@ or:
 </Directory>
 
 Then restart the server?
+
+<b>Security phpmyadmin</b>
+
+when we want to handle our phpmyadmin from remote client we can always use the following configurations in phpmyadmin.conf file of you apache webserver.
+    <IfModule php5_module>
+        Allow from all
+    </IfModule>
+
+if you want to access it from only localhost, than
+
+    <IfModule php5_module>
+        Allow from 127.0.0.1
+    </IfModule>
+
+<b>note: always have a backup first. In case only you are responsible for miss configurations.</b>
