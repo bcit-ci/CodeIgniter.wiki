@@ -16,7 +16,7 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * Allows a plugin or module object to render a partial.
  * 
  * @copyright    Copyright (c) Wiredesignz 2010-10-31
- * @version     0.0.1
+ * @version     0.1
  * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
