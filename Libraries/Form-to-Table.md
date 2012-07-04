@@ -35,7 +35,8 @@ function addPage()
         $form[1]['Group'] =  form_dropdown('groups', user_groups(), 'User');
         $form['Body'] =  '&lt;textarea name="Body" rows="20" cols="80" /&gt;&lt;/textarea&gt;';
         $form[''] =  '&lt;input type="submit" name="submit_page" value="Submit" /&gt;';
-        $data .= form_table($form);
+$this->load->library('table');
+$data .= $this->table->form_table($form);
         $data .= '&lt;/form&gt;';
         $this->load->view('layout/blank', $data);
 }
