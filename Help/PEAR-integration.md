@@ -21,20 +21,35 @@ PEAR is a community-driven project governed by its developers. PEAR's governing 
 
 
 [h4]PEAR and Codeigniter[/h4]
-[b]Preparation[/b]
+[b]1. Preparation[/b]
 To use some of PEARs Libraries in Codeigniter you need to create a new folder.
-[code]system/application/libraries/pear[/code]
+[code]system/application/pear[/code]
 You must copy the PEAR.php to this directory. 
-[code]system/application/libraries/pear/PEAR.php[/code]
+[code]system/application/pear/PEAR.php[/code]
 
 Then you copy some more PEAR-Directories and Classes. Pay attention to dependencies!
 Example:
-[code]system/application/libraries/pear/HTTP/Request.php
-system/application/libraries/pear/Net/Socket.php
-system/application/libraries/pear/Net/URL.php[/code]
+[code]system/application/pear/HTTP/Request.php
+system/application/pear/Net/Socket.php
+system/application/pear/Net/URL.php[/code]
 
-For the integration into Codeigniter you create a library called PearLoader.
-[code]system/application/libraries/PearLoader.php[/code]
+[b]2. Enable Hooks[/b]
+You need to enable hooks inside the config.php:
+[code]$config['enable_hooks'] = TRUE;[/code]
+
+Open hooks.php and add a hook:
+[code]$hook['pre_controller'][] = array(
+'class' => 'Pear_hook',
+'function' => 'index',
+'filename' => 'pear_hook.php',
+'filepath' => 'hooks'
+);[/code]
+
+Then write a new hook called 
+
+
+create a library called PearLoader.
+[code]system/application/pearLoader.php[/code]
 
 PearLoader.php:
 [code]if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -70,3 +85,35 @@ The example performes a HTTP_REQUEST to yahoo:
  echo $http_request->getResponseBody();
 }
 [/code]
+
+
+
+
+
+
+
+
+
+
+*****************************************
+
+4. PearLoader
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+class PearLoader{
+
+  /**
+   * Lädt die angegebene PEAR Klasse
+   */
+  function load($package, $class,$options = null){
+   require_once($package.'/'.$class.'.php');
+   $classname = $package."_".$class;
+   if(is_null($options)){
+    return new $classname();
+   }else{
+    return new $classname($options);
+   }
+  }
+}
+
+5. Use It!
