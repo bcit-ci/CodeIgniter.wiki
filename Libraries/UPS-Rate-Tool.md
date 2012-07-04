@@ -10,7 +10,7 @@ Brian Gottier
 
 1) Request a single service rate, or leave empty to "shop" for rates.
 2) Uses cURL to make the request
-3) Uses php5's simpleXML
+3) Uses php5's simpleXML format
 
 [h3]Tested Environment[/h3]
 
