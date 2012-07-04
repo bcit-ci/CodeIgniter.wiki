@@ -186,7 +186,7 @@ class MY_Config extends CI_Config {
         
         foreach ($uri as $segment)
         {
-            $line = $CI->lang->line('url_' . $segment);
+            $line = $CI->lang->line('url_' . $segment, '', FALSE);
             
             $segments[] = ($line == NULL) ? $segment : $line;
         }
@@ -269,16 +269,17 @@ class MY_Language extends CI_Language {
      * 
      * Note: CI returns nothing (by default) if line for given language is 
      * not found. Here the line is wrapped in brackets {} and returned.
-     * There is also a new feature "param" introdused. This way you can add 
+     * There is also a new feature "param" introduced. This way you can add 
      * stuff in the line return as well.
      * 
      * @access    public
      * @param    string    $line     the language line
      * @param    string
      * @param    string
+     * @param    bool
      * @return    string
      */
-    function line($line = '', $param = '')
+    function line($line = '', $param = '', $debug = TRUE)
     {
         if ($line == '') return "";
         
@@ -302,7 +303,7 @@ class MY_Language extends CI_Language {
         {
             log_message('error', 'Language: unknown line [' . $line . '] in ' . $_SERVER['REQUEST_URI']);
             
-            $line = "{" . $line . "}";
+            if ($debug == TRUE) $line = "{" . $line . "}";
         }
         
         return $line;
