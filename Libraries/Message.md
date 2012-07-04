@@ -33,6 +33,7 @@ $this->message->set('Your account will expire in 5 days.', 'notice', TRUE);
 
 // a success message after a redirect in a specific group
 $this->message->set('Your subscription has been received.', 'success', TRUE, 'newsletter');
+[/code]
 
 [h3]Retreiving Messages and Outputting as HTML[/h3]
 In your View:
