@@ -178,10 +178,5 @@ class My_model extends Model {
 ?&gt;
 [/code]
 
-
-
-
-[h4]...[/h4]
-
-[code]
-[/code]
+[h4]Conclusion[/h4]
+Well, that's it for TinyButStrong. This template engine is really fast and really unobtrusive. Give it a try ...
