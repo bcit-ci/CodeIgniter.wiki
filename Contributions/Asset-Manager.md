@@ -11,13 +11,13 @@ The files used are:
 [/h3]
 
 [h4]
--> [b]application[/b]
---&gt; controllers
----&gt; asset_controller.php
---&gt; config
----&gt; assets.php
---&gt; libraries
----&gt; Assets.php
+-- [b]application[/b]
+---- controllers
+------ asset_controller.php
+---- config
+------ assets.php
+---- libraries
+------ Assets.php
 [/h4]
 
 [h4]
