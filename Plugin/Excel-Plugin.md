@@ -1,3 +1,5 @@
+[[Category:Plugin]]
+
 The following plugin will generate a tab-delimited file, and feed it to the client as an Excel file.
 
 [code]
