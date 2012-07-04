@@ -359,3 +359,7 @@ class  CI_Session {
       // $this->load->library('Native_session');      //  USE THE LINE BELOW INSTEAD
       $this->load->library('session');
 [/code]
+
+[h3]Downloads[/h3]
+
+This it is a file already modified for version 1.5.1 of Code Igniter http://dev.deepinphp.com/downloads/CI_1.5.1_with_Session.zip
