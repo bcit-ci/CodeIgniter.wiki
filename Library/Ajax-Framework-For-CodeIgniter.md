@@ -34,25 +34,6 @@ To this point you are done, successfully installing and using Cjax, if the test 
 
 <h3>Ajax Framework Key Points</h3>
 
-* Lightweight > 100kb
-* 100% Ajax
-* Zero Configuration
-* No page footprint
-* No inline codes
-* No Snippets or JavaScript needed
-* No front-end JavaScript.
-* 100% server side
-* Insanely Fast
-* Lives in harmony, not in competition with other frameworks
-* Uses a combination of data services objects, xml/json
-* Easy and Generic API
-* 5+ Years of Improvements and development growth
-* 50% PHP, 50% JavaScript
-* Docs+Samples+Demos+API Available
-* Clean Code and 100% OOP
-* Extendible (through plugins)
-
-
 <h3>Some Videos Featuring the demos Included</h3>
     [url]http://www.youtube.com/watch?v=aX-jDynEuf8[/url]
 
