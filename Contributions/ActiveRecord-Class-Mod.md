@@ -75,6 +75,9 @@ Which in plain English means you cannot add SQL clauses via some find*() method 
 [code]$this->book->filtering('year >',2006)->find_all();[/code]
 [code]$this->author->searching('name','John')->find_all();[/code]
 
+[h4]Simpler __constructs[/h4]
+You no longer need to specify your $this->_class_name and $this->_table, unless their singular to plural conversion is more complex than adding 's'.
+
 [h3]Download[/h3]
 
 [[File:ActiveRecord_Mod_v0.5.zip | Download Version 0.5 of this library]].
