@@ -50,3 +50,5 @@ Test it and post your feedbacks on the [url=http://www.codeigniter.com/forums/vi
 [b]COMMUNITY UPDATES (unstable)[/b]
 
 [[Unstable Updates]]
+
+[[Category:Libraries::Authentication]]
