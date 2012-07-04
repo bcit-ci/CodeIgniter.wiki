@@ -145,7 +145,7 @@ class RSSParser
       //Do we need to write the cache file?
       if ($this->write_cache_flag)
       {
-                if ( ! $fp = @fopen&#40;$filename, 'wb'&#41;)
+            if ( ! $fp = @fopen&#40;$filename, 'wb'&#41;)
             {
                 echo "ERROR";
                 log_message('error', "Unable to write cache file: ".$cache_path);
