@@ -1,4 +1,3 @@
-[[Category:Library::Community]] | [[Category:Library::Authorization]]
 [h3]Introduction[/h3]
 User Authentication is something that many CodeIgniter developers face every single day - there are tons of libraries out there to help in doing this as well. In my opinion though, most of them are to bloated for my use.
 
@@ -92,3 +91,7 @@ Once again, this library requires a table named users with an ID field - any oth
 [h3]Download[/h3]
 
 <strike>[url=http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip] download[/url]</strike> [url=http://codeigniter.com/wiki/File:erkanaauth.zip/]download from mirror[/url], extract and copy into your CodeIgniter /system/ directory.
+
+[[Category:Libraries::Community]]
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
