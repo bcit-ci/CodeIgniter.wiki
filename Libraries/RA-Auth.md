@@ -56,4 +56,4 @@ class RA_Auth
 ?&gt;
 [/code]
 
-[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
