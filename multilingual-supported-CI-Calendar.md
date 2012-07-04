@@ -1,3 +1,4 @@
+(For codeigniter v1.7.1)
 Additional parameter for translate calendar's day names and month names.
 
 [sample]
