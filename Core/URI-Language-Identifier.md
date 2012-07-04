@@ -33,7 +33,7 @@ $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english", "ja" => "
 $config['lang_ignore'] = "es";
 
 /* redirect on invalid language abbreviation */
-$config['lang_redirect_url'] = "es/error_404";
+$config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/error_404";
 [/code]
 
 [b]application/core/MY_Lang.php[/b]
