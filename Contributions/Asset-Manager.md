@@ -2,7 +2,7 @@ So I was checking out some of the assets extensions people have made and though 
 
 So I wanted to be able to use the CodeIgnitor system in my javascript and css files and I wanted a simple way to incorporate this as well as load images, js, css, swf, flv, etc...  So my system is as follows.
 
-
+[br]
 The files used are:
 
 application>controllers>asset_controller.php
