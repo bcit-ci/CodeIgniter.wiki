@@ -8,23 +8,23 @@ Blessings,
 Brian Gottier
 [url=http://www.brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
 
-[h2]Features[/h2]
+[h3]Features[/h3]
 
 1) Multi-level user management
 2) Multi-mode registrations
 3) Password recovery
 4) User creation
 
-[h2]Tested Environment[/h2]
+[h3]Tested Environment[/h3]
 
 1) On [b]CodeIgniter 1.7.1[/b]
 2) In versions of php greater than 5.2.0
 
-[h2]Download Site[/h2]
+[h3]Download Site[/h3]
 
 [url=http://auth.brianswebdesign.com]Community Auth[/url]
 
-[h2]Wiki Categories[/h2]
+[h3]Wiki Categories[/h3]
 
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
