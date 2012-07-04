@@ -6,7 +6,7 @@ I've created some IBM DB2 drivers for CodeIgniter, and figured I'd let others wh
 
 When those are up and running, feel free to use the DB2 drivers provided below. If you wish to improve, or make changes please feel free to, just upload the changes back to this page.
 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 DB2 Uncataloged/Remote Connections
 Filename: db2u.zip
