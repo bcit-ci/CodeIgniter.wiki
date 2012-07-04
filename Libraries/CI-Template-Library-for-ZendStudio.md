@@ -22,7 +22,7 @@ By now I only add templates for almost all Database Class Functions and some oth
 
 I'm expect for your suggestions.
 
-[url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]CI Template Library for ZStudio v1.0 (for CI 1.5.2)[/url]
+[url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]CI Template Library for ZStudio v1.0 (CI 1.5.2 and Ci 1.5.3)[/url]
 
 What's new on CI Template Library for ZStudio v1.2:
 Included templates for most used helpers:
