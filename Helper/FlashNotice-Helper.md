@@ -62,12 +62,11 @@ endforeach;
 $(document).ready(
     function()
     {
-        // Flash Notice close button code
-        $("#FlashNotice a.close").click( function(){
+        $("#FlashNotice a.close").click( function(e){
+            e.preventDefault();
             $("#FlashNotice").slideUp("slow", function() {
                $("#FlashNotice").remove();
              });
-            return false;
         });
     }
 );
