@@ -22,7 +22,6 @@ Pipe is the filter manager - it does all the rules matching and runs filters spe
 
 Filter is the base class for user defined filters. You should extend it to implement your own request interception logic.
 
-============================================================================================
 
 [h3] Naming conventions [/h3]
 
@@ -32,7 +31,6 @@ Filter is the base class for user defined filters. You should extend it to imple
 
 [b]Filter class file name[/b] - the same like filter name with .php suffix. File should be located in system/application/filters/. Examples: auth.php, xss_remove.php, force_login.php
 
-============================================================================================
 
 [h3] How it works [/h3]
 
@@ -46,7 +44,6 @@ Each filter can define one or both filtering methods - before() and after(). The
 
 Note that if you use redirect() in the controller action or in the before() filter method, the after() method will [b] NOT [/b] be called.
 
-============================================================================================
 
 [h3] Request execution flow [/h3]
 
@@ -56,7 +53,7 @@ The diagram below shows the way the request is executed in CI with the filters s
 
 [[Image:Request_processing_with_filters.png]]
 
-============================================================================================
+
 
 [h3] Example filters configuration [/h3]
 
@@ -180,8 +177,6 @@ $filter['auth'] = array('exclude', array('/', 'login/*'));
 [/code]
 
 
-============================================================================================
-
 [h3] Example filter [/h3]
 
 Example filter (system/application/filters/test.php):
@@ -203,7 +198,6 @@ class Test_filter extends Filter {
 ?&gt; 
 [/code]
 
-============================================================================================
 
 [h3] Files [/h3]
 
