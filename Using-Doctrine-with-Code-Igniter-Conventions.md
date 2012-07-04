@@ -35,3 +35,32 @@ Doctrine_Manager::getInstance()->setAttribute('model_loading', 'conservative');
 This is pieced together from the sandbox example and uses the default MAMP database settings. You'll probably need to change at least the MySQL settings but possibly the paths as well.
 
 [h3]2. Install the custom loader[/h3]
+
+In `system/application/libraries/` you'll need to edit `MY_Loader.php`. If the file doesn't exist create it with the following shell:
+
+[code]
+class MY_Loader extends CI_Loader {
+}
+[/code]
+
+Then add the `doctrine()` method to the `MY_Loader` class.
+
+[code]
+class MY_Loader extends CI_Loader {
+    function doctrine($table=FALSE) {
+        if (!defined('DOCTRINE_PATH')) {
+            require APPPATH.'config/doctrine.php';
+        }
+        
+        if ($table !== FALSE) {
+            $ci =&get;_instance();
+            Doctrine::loadModels(MODELS_PATH);
+            
+            $ci->{$table} = Doctrine::getTable($table);
+            return $ci->{$table};
+        }
+        
+        return new Doctrine_Migration;
+    }
+}
+[/code]
