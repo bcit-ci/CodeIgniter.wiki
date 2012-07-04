@@ -16,6 +16,8 @@
 * [url=http://www.4webby.com/freakauth/tutorials/ci-swift-mailer]4webby.com - Using SWIFT MAILER with Code Igniter[/url]
 * [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com - Using Zend Framework components in Code Igniter[/url]
 * [url=http://www.derekallard.com/blog/post/building-an-rss-feed-in-code-igniter/]Building an RSS Feed in Code Igniter[/url]
-* [url=http://pr0digy.com/codeigniter/unobtrusive-ajax-with-codeigniter-and-mootools/]Unobtrusive AJAX with CodeIgniter and Mootools[/url]
+
+* [url=http://pr0digy.com/codeigniter/unobtrusive-ajax-with-codeigniter-and-mootools/]pr0digy.com - Unobtrusive AJAX with CodeIgniter and Mootools[/url]
+* [url=http://pr0digy.com/codeigniter/live-search-with-codeigniter-and-mootools/]pr0digy.com - Live search with CodeIgniter and Mootools[/url]
 
 * [url=http://blog.paulshen.name/2007/06/17/codeigniter-mvc/] paulshen - Introduction to MVC Approach[/url]
