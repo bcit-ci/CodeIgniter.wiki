@@ -467,7 +467,6 @@ class Captcha extends Controller {
     {
         parent::Controller();
         $this->load->library('drupalcaptcha');
-        $this->common_model->redirecttoDashboard();
         $this->captcha    = new drupalcaptcha();
     }
     /**
