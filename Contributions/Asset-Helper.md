@@ -23,13 +23,13 @@ This folder structure should make sense to you. Basically you have your generic 
 
  
 [b]Useage[/b]
-[code]$this->load->helper('asset_helper');
+[code]$this->load->helper('asset');
 
 // Load a css file from the main asset css folder
 css_asset('filename.css');
 
 // Load a image from the modulename. Images has a 3rd optional param for attributes
-image_asset('filename.jpg', 'modulename', array('alt'=>'Image name!', 'width'=>50);
+image_asset('filename.jpg', 'modulename', array('alt'=>'Image name!', 'width'=>50));
 
 // Load a javascript from the main folder, BUT we only want the url and not the entire HTML tag.
 js_asset_url('filename.js', 'modulename');
