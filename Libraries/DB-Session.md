@@ -6,11 +6,11 @@ This class works with the new CodeIgniter v1.4 ! (and 1.5)
 
 The usage is the same as the bundled Code Igniter session class. So you use it like :
 
-[code]$this->session->set_userdata('info' => 'some thing interresting');[/code]
+[code]$this->db_session->set_userdata('info' => 'some thing interresting');[/code]
 
 and get back data like :
 
-[code]$foo = $this->session->userdata('info');[/code]
+[code]$foo = $this->db_session->userdata('info');[/code]
 
 This class supports so called "flashdata" variables, which are variables that persist only for the next request. More information at [[Native_session]].
 
