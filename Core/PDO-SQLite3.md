@@ -606,14 +606,12 @@ class CI_DB_pdo_result extends CI_DB_result
 ?&gt;[/code]
 
 [h3]For CI 1.6.1 [/h3]
-
-To be able to use SQLite3 with CI 1.6.1 (and PHP 5.2.0) the following has to be done after the files have been created.
-
-2 Functions from sqlite_driver.php have to be copied over to pdo_driver.php:
+(quindo)
+To be able to use SQLite3 with CI 1.6.1 (and PHP 5.2.0) two Functions from sqlite_driver.php have to be copied into pdo_driver.php:
 * _protect_identifiers()
 * _from_tables()
 
-For completeness, these the functions:
+For completeness, these are the functions:
 [code]
 
 /**
