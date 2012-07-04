@@ -1,4 +1,4 @@
-A simple security system [version 0.8.0].
+A simple security system [version 0.8.9].
 
 [h3] Introduction [/h3]
 
