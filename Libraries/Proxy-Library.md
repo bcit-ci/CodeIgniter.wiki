@@ -2,8 +2,6 @@ When i develop some project, i need to have a simple way to call another control
 
 For now, enjoy!
 
-[[File:ProxyLibrary_v1.zip]]
-
 [code]
 // Simple way to use this library
 // In any controller, put this line...
@@ -25,7 +23,36 @@ $this->load->library('proxy');
 $this->proxy->controller('your_target_controller_name/target_function/some_id');
 ...
 [/code]
+============================================================================
+[b]MORE FEATURES(All old feature still there):[/b]
 
+1. Get Full HTTP Header.
+2. Set Proxy Call.
+3. Set Delay HTTP Call.
+4. Set user agent.
+5. Internal cache (using gzip).
+6. Persistent call (processing redirect, either from header or meta)
+7. NO NEED FANCY CURL STUFF DEPEDENCIES! PURE PHP.
+8. Cookie support.
+9. Log and error flag.
+[code]
+$this->load->library('proxy');
+//Set proxy call
+$this->proxy->set_proxy('proxy_host',80,'username','password');
+$this->proxy->site('twitter.com',TRUE);
+//Get rendered HTTP header, for use it as variable, 
+// put FALSE on second passed param or simple let it blank
+$this->proxy->head('codeigniter.com',TRUE);
+//Set user agent and delay
+$this->proxy->set_delay(5);
+$this->proxy->set_useragent($this->session->userdata('user_agent'));
+$this->proxy->site('twitter.com',TRUE);
+[/code]
+============================================================================
+Version History
+[[File:ProxyLibrary_v1.0.1.zip]] [LATEST]
+[[File:ProxyLibrary_v1.zip]]
+============================================================================
 Hope you find this object useful.
 
 [[Category:Contributions::Libraries::Networking]]
