@@ -58,11 +58,11 @@ The last url above, will require you to enable mod_rewrite in your server and re
 
 <h2>Creating Controllers</h2>
 
-Creating controllers works the same way as your regular controllers,  except the class name of ajax controller start with the keyword "controller_". For example, if you want to create a controller named test,  then your class name would be "controller_test".
+Creating controllers works the same way as your regular controllers. You may also start your  class name with an underscore "_" if for any reason you happen to experience class name conflict.
 
 <h3>Example</h3>
 application/response/test.php
-[code]class controller_test extends CI_Controller {
+[code]class test extends CI_Controller {
 
     function test()
     {
@@ -73,7 +73,6 @@ application/response/test.php
 [/code]
 You may use your ajax controller the same way you would use any other CI controller including the creation of any dependencies.
 
-You may also start your  class name with an underscore "_" instead of "controller_", in this  case would be "_test", the keyword is used to avoid name conflicts. Simply "test" as class name will  work as well.
 
 <h2>Passing Parameters</h2>
 
