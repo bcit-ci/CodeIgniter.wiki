@@ -4,7 +4,7 @@ One of many, Community Auth is an authentication system for CodeIgniter. I decid
 
 Community Auth is well commented, and usage can be seen in any of the controllers in the download. A set of instructions in a readme.txt file will guide you through setting up Community Auth on a new installation of CodeIgniter.
 
-[b]Community Auth uses php $_SESSIONs.[/b] If this will disappoint you, you might not want to download the zip file. I chose to use $_SESSIONs because I am comfortable using them, and CI sessions behave a little differently. No offense to CI sessions intended, because Community Auth does take advantage of the flash sessions of CI's session library.
+[b]Community Auth uses PHP's $_SESSION array.[/b] If this will disappoint you, you might not want to download the zip file. I chose to use $_SESSION because I am comfortable with the usage, and CI sessions behave a little differently. No offense to CI sessions intended, and Community Auth does take advantage of the flash sessions of CI's session library.
 
 Blessings,
 Brian Gottier
@@ -19,8 +19,10 @@ Brian Gottier
 
 [h3]Tested Environment[/h3]
 
-1) On [b]CodeIgniter 1.7.1[/b]
-2) In versions of php greater than 5.2.0
+1) [b]CodeIgniter 1.7.1[/b]
+2) PHP versions greater than 5.2.0
+
+This doesn't mean that Community Auth won't work for other versions of CI or PHP, but I haven't tested it yet.
 
 [h3]Download Site[/h3]
 
