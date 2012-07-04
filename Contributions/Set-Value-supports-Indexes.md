@@ -1,6 +1,7 @@
 This is my first bit of contribution, so I might need a bit of guidance. This is a replacement for the default set_value() form helper that supports indexes in form elements. The index must be predefined, so my_field[] will not work, however my_field[2] will.
 
-<code>
+[code]
+&lt;?php
 function set_value($field = '', $default = '')
 {
     if (FALSE === ($OBJ =& _get_validation_object()))
@@ -29,4 +30,5 @@ function set_value($field = '', $default = '')
 
     return form_prep($OBJ->set_value($field, $default));
 }
+?&gt;
 </code>
