@@ -1,4 +1,6 @@
 [[Category:Databases]]
+ 
+ 
 
 Much complaints about not being able to extend the CI database class. In the docs it says this can't be done, but here is a simple solution that fits it all! Don't believe it, well read on..
  
