@@ -229,7 +229,7 @@ class Form {
       }
       elseif ($name == 'fieldset') {
         foreach ($val as $_group) {
-          $html .= $this->build_group ($_group, $depth+1);
+          $html .= "$tabs\t<li>\n". $this->build_group ($_group, $depth+2) ."$tabs\t</li>\n";
         }
       }
       else {
@@ -362,9 +362,11 @@ class Form {
       <maxlength>32</maxlength>
       <required>true</required>
     </password>
-    <submit>
-      <type>submit</type>
-      <value>Login</value>
-    </submit>
+    <fieldset name="Submit">
+      <submit>
+        <type>submit</type>
+        <value>Login</value>
+      </submit>
+    </fieldset>
   </fieldset>
 &lt;/form&gt;[/code]
