@@ -172,3 +172,11 @@ class Assets {
 
 ?&gt;
 [/code]
+
+[h3]
+Onto the fun stuff
+[/h3]
+
+[b]
+Now lets take a look at how we would actually go about using this asset handler
+[/b]
