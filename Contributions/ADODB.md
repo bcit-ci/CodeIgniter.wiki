@@ -10,7 +10,7 @@ I really like some of the features in it, [url=http://phplens.com/lens/adodb/doc
 
 1. Grab ADODB from [url=http://sourceforge.net/project/showfiles.php?group_id=42718]http://sourceforge.net/project/showfiles.php?group_id=42718[/url]
 2. Unzip to system/application/libraries/adodb/
-3. Apply ConfigSectionsPatch (as of CI 1.3.3, this is not included)
+3. Apply [[ConfigSectionsPatch]] (as of CI 1.3.3, this is not included)
 4. Add the following to system/application/init/init_adodb.php:
 
 [code]
