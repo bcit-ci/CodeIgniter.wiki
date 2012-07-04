@@ -26,6 +26,9 @@ The language selection results in a change of the standard Code Igniter language
 [b]Download[/b]
 All files necessary for the Language Selection are here:
 
+- [[File:lang_select_2_20090604.zip]] Release 3, 2009-06-04,
+     fixed suppress language URI segment bug.
+
 - [[File:lang_select_2_20090114.zip]] Release 2, 2009-01-14,
      fixed cookie_prefix bug.
 
