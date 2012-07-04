@@ -39,6 +39,33 @@ You can create these types of nodes with the library:
 -- Output DOMDocument tree as a file
 -- Load an XML document for processing
 
+[h3]Documentation[/h3]
+
+The functions are easy to use. First you must create a new DOMDocument:
+[CODE
+$doc = $this->domlib->domNew(false); //Assigning to a var makes it easier for appending elements
+[/CODE]
+The parameter sets the boolean value for the 'preserveWhitespace' function when Document output occurs.
+
+For root elements (to be valid XML you must have a root element!):
+[CODE]
+$root = $this->domlib->domRoot('root', $doc);
+[/CODE]
+
+The first parameter sets the name of the element, and the second parameter appends the root element to the DOMDocument.
+
+For regular elements you would do this:
+[CODE]
+$this->domlib->domElement('somelement', $root, 'This is an element value');
+[/CODE]
+
+The first parameter sets the name of your element, second parameter appends it to any parent elements you choose (at the moment, the only one we have is the root element) and so far the document on output would look like this:
+[CODE]
+&lt;?xml version="1.0" encoding="ISO-8859-1"?&gt;
+<root>
+  <somelement>This is an element value!</somelement>
+</root>
+[/CODE]
 You can download it here: [url=http://www.orchadea.com/dl/domlib.php.zip]domlib.php.zip[/url]
 [i]Note: you should save it by right-clicking and selecting 'Save link as'[/i]
 
