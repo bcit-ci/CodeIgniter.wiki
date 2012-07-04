@@ -40,7 +40,7 @@ Library: [url=http://www.codeigniter.com/wiki/DB_Session/] DB Session [/url]
 This library provides a session class that stores session variables in a database. Code Igniter bundles a session class, working with cookies. Unfortunately, this class stores session data directly inside the cookie, thus allowing the client to see and edit those data. Here is a replacement class that stores data in the database.
 
 Library: [url=http://codeigniter.com/wiki/OB_Session/] OB Session [/url]
-An attempt to provide the best of all possible session worlds. By Oscar Bajner. This replacement class for Code Igniter session library borrows from ideas presented in Native session and DB session. It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements.
+An attempt to provide the best of all possible session worlds. By Oscar Bajner. This replacement class for Code Igniter session library borrows from ideas presented in Native session and DB session. It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements. [url=http://codeigniter.com/forums/viewthread/49253/]Forum[/url]
 
 Library: [url=http://www.codeigniter.com/wiki/PHPSession/] PHPsession [/url]
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). This library also supports ‘flash’ variables, as described in this [url=http://codeigniter.com/forums/viewthread/45062/]forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL. 
@@ -175,6 +175,10 @@ How to use phpDump as library for use in CI. PHP Dump is an enhanced version of 
 
 Library: [url=http://codeigniter.com/wiki/captcha/] captcha [/url]
 An older CI plugin for generating captcha is converted to a library.
+
+Library: [url=http://codeigniter.com/forums/viewthread/51260/] Associative Arrays via $_POST, $_GET, and $_COOKIE  [/url]
+Extends the CI Input and Validation libraries so it now supports associative arrays via post , get and cookie! Now you can read your arrays elements via CI Input methods!
+
 
 ------------------------------------------------------------
 
