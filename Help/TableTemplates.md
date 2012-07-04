@@ -21,3 +21,5 @@ Code Igniter supports use of multidimensional arrays as parameters to a table te
 </table>
 
 [/code]
+
+[[Category:Templates]]
