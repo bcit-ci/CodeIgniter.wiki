@@ -72,7 +72,7 @@ class RSSParser
          $this->cache_life = $params['life'];
 
          $this->feed_uri = $params['url'];
- $this->tag_stack = array();
+         $this->tag_stack = array();
          $this->character_data = '';
          $this->current_feed["title"] = '';
          $this->current_feed["description"] = '';
@@ -91,7 +91,6 @@ class RSSParser
          //Are we caching?
          if ($this->cache_life != 0)
          {
-
              $filename = $this->cache_dir.'rss_Parse_'.md5($this->feed_uri);
 
              //is there a cache file ?
@@ -114,180 +113,146 @@ class RSSParser
                     $this->write_cache_flag = true;
               }
           }
+          
+          /*  instantiate the in-built parser */
+          $parser =& xml_parser_create();
 
-                /*  instantiate the in-built parser */
-                $parser =& xml_parser_create();
+          /*  Bind this class object to the parser. This tells the parser to call this very class object's methods, such as event handlers, instead of any global functions. This is because in this example we make the event handler methods a part of this very class.Alternatively, what we could have done was create a separate class for these event handlers, in which case, instead of passing $this to xml_set_object(), we would have passed that other class's object instance variable */
 
-        /*  Bind this class object to the parser. This tells the parser to call this very class
-                object's methods, such as event handlers, instead of any global functions. This is because
-                in this example we make the event handler methods a part of this very class.
-                Alternatively, what we could have done was create a separate class for these event
-                handlers, in which case, instead of passing $this to xml_set_object(), we would have
-                passed that other class's object instance variable */
+          xml_set_object(&$parser, $this);
 
-                xml_set_object(&$parser, $this);
+          /* Next we configure the parser to not automatically convert all tag names to uppercase. */
+          xml_parser_set_option(&$parser, XML_OPTION_CASE_FOLDING, false);
 
-       /* Next we configure the parser to not automatically convert all tag names to uppercase. */
-                xml_parser_set_option(&$parser, XML_OPTION_CASE_FOLDING, false);
+          /*  Okay, now we inform the parser as to which functions will be responsible for handling
+ events trigerred by open and close xml tags. Note that further down, we will be implementing these functions */
 
-       /*  Okay, now we inform the parser as to which functions will be responsible for handling
- events trigerred by open and close xml tags. Note that further down, we will be implementing
-           these functions */
+          xml_set_element_handler(&$parser, 'handleOpenTag', 'handleCloseTag');
 
-                xml_set_element_handler(&$parser, 'handleOpenTag', 'handleCloseTag');
+          /* Finally, we register the callback function for handling events whenever character data
+          is encountered by the parser */
 
-        /* Finally, we register the callback function for handling events whenever character data
-                is encountered by the parser */
+          xml_set_character_data_handler(&$parser, 'handleCharacterData');
 
-                xml_set_character_data_handler(&$parser, 'handleCharacterData');
+          /* lets try opening the rss feed file <85> this file can be a local one or can be in a remote location specified by a URI */
 
-        /* lets try opening the rss feed file <85> this file can be a local one or can be in a remote
-                location specified by a URI */
+          if(!($fp = @fopen&#40;$this->feed_uri, 'r'&#41;)) {
+              xml_parser_free(&$parser);
+              $this->feed_unavailable = true;
+              return false;
+          }
 
-                if(!($fp = @fopen&#40;$this->feed_uri, 'r'&#41;)) {
-                        xml_parser_free(&$parser);
-                        $this->feed_unavailable = true;
-                        return false;
-                }
+          /* Let's start reading the file 4096 characters at a time */
+          while($line = fread($fp, 4096)) {
 
-        /* Let's start reading the file 4096 characters at a time */
-                while($line = fread($fp, 4096)) {
+             /* We now invoke the in-built Expat parser, and pass it the parser object that we created, and the data that we've read so far. Note that once control is passed to the Expat parser, it will automatically invoke callback functions that we registered above whenever events are triggered. Shortly, we will implement these callback functions */
+             xml_parse(&$parser, $line, feof($fp));
 
-                        /* We now invoke the in-built Expat parser, and pass it the parser object that
-                        we created, and the data that we've read so far. Note that once control is passed to the
-                        Expat parser, it will automatically invoke callback functions that we registered above
-                        whenever events are triggered. Shortly, we will implement these callback functions */
+          }
 
-                        xml_parse(&$parser, $line, feof($fp));
+          /* All done. Time to free up all the resources. */
+          fclose($fp);
+          xml_parser_free(&$parser);
 
-                }
+          //Do we need to write the cache file?
+          if ($this->write_cache_flag)
+          {
+               if ( ! $fp = @fopen&#40;$filename, 'wb'&#41;)
+               {
+                   echo "ERROR";
+                   log_message('error', "Unable to write ache file: ".$cache_path);
+                   return;
+               }
+               flock($fp, LOCK_EX);
+               fwrite($fp, serialize($this->data));
+               flock($fp, LOCK_UN);
+               fclose($fp);
+          }
 
-                /* All done. Time to free up all the resources. */
-                fclose($fp);
-                xml_parser_free(&$parser);
-
-                //Do we need to write the cache file?
-                if ($this->write_cache_flag)
-                {
-                        if ( ! $fp = @fopen&#40;$filename, 'wb'&#41;)
-                        {
-                                echo "ERROR";
-                                log_message('error', "Unable to write ache file: ".$cache_path);
-                                return;
-                        }
-                        flock($fp, LOCK_EX);
-                        fwrite($fp, serialize($this->data));
-                        flock($fp, LOCK_UN);
-                        fclose($fp);
-                }
-
-                return true;
-        }
+          return true;
+     }
 
 
-        /* The open tag event handler  */
-    function handleOpenTag($parser, $tag_name, $tag_attributes) {
-                switch($tag_name) {
- /* Most RSS feed formats make use of the &lt;rss&gt; tag to specify that we're looking
-                        at an RSS file. Some formats, like RSS 1.0, make use of <rdf :RDF> tag so we merge both
-                        the above case and this one, and treat them as the same thing. */
+     /* The open tag event handler  */
+     function handleOpenTag($parser, $tag_name, $tag_attributes) {
+          switch($tag_name) {
+          /* Most RSS feed formats make use of the &lt;rss&gt; tag to specify that we're looking at an RSS file. Some formats, like RSS 1.0, make use of <rdf :RDF> tag so we merge both the above case and this one, and treat them as the same thing. */
 
-                        case 'rss':
-                        case 'rdf:RDF':
+          case 'rss':
+          case 'rdf:RDF':
+             /* Push it onto the stack. Later we'll pop it off, when we encounter the close tag version */
+             array_push($this->tag_stack, $tag_name);
 
-                                /* Push it onto the stack. Later we'll pop it off, when we encounter the close tag version */
-                                array_push($this->tag_stack, $tag_name);
+             break;
 
-                        break;
+          case 'item':
+          case 'title':
+          case 'description':
+          case 'link':
+          case 'pubDate':
 
-                        case 'item':
-                        case 'title':
-                        case 'description':
-                        case 'link':
-                        case 'pubDate':
+           /* before pushing these onto the stack just check if the rss or the rdf:RDF tags are in the stack. We dont need to check this actually <85>.. this is just to prevent wrongly formed feeds from messing up our code */
 
-                        /* before pushing these onto the stack just check if the rss or the rdf:RDF tags are in
-                        the stack. We dont need to check this actually <85>.. this is just to prevent wrongly formed
-                        feeds from messing up our code */
+           if(in_array('rss', $this->tag_stack) || in_array('rdf:RDF', $this->tag_stack))
+               array_push($this->tag_stack, $tag_name);
 
-                                if(in_array('rss', $this->tag_stack) || in_array('rdf:RDF', $this->tag_stack))
-                                        array_push($this->tag_stack, $tag_name);
+               break;
 
-                                break;
-
-                        default:
-                }
-        }
+          default:
+       }
+    }
 
 
     /* The character data handler function */
     function handleCharacterData($parser, $cdata) {
 
-                if(in_array('rss', $this->tag_stack) || in_array('rdf:RDF', $this->tag_stack)) {
-                        $stack_top_index = count($this->tag_stack) - 1;
+       if(in_array('rss', $this->tag_stack) || in_array('rdf:RDF', $this->tag_stack)) {
+           $stack_top_index = count($this->tag_stack) - 1;
 
-                        /* if the last tag that was pushed onto the stack is either one of title,
-                        description or link, then let's store the character data. This character data is
-                        recorded in the class variable $character_data. Note carefully the .= assignment
-                        below. It could easily have been simply an = assignment. But, very often multiple
-                        events are triggered for the same data in between an open and a close tag. so we
-                        "join" all this data together and store it in the variable $character_data  */
+           /* if the last tag that was pushed onto the stack is either one of title, description or link, then let's store the character data. This character data is recorded in the class variable $character_data. Note carefully the .= assignment below. It could easily have been simply an = assignment. But, very often multiple events are triggered for the same data in between an open and a close tag. so we "join" all this data together and store it in the variable $character_data  */
 
-                        if(in_array($this->tag_stack[$stack_top_index], array('title', 'description', 'link', 'pubDate')))
-                                $this->character_data .= $cdata;
-                }
+           if(in_array($this->tag_stack[$stack_top_index], array('title', 'description', 'link', 'pubDate')))
+               $this->character_data .= $cdata;
+       }
 
-    }
+     }
 
 
     /* The close tag handler function */
     function handleCloseTag($parser, $tag_name) {
-                switch($tag_name) {
+      switch($tag_name) {
             case 'rss':
-                        case 'rdf:RDF':
- array_pop($this->tag_stack);
-                                break;
+            case 'rdf:RDF':
+                 array_pop($this->tag_stack);
+                 break;
 
             case 'title':
-                        case 'description':
-                        case 'link':
-                        case 'pubDate';
+            case 'description':
+            case 'link':
+            case 'pubDate';
 
-                /* There are two possible locations where the &lt;title&gt;, <description> and
-                                &lt;link&gt; can be found: either nested inside item tags, or outside it. Depending upon this,
-                                they either correspond to individual feed items or channel data for the entire feed itself.
-                                This is what we check now. Also note below that the $character_data class variable holds
-                                data in between open and close tags corresponding to the element that has just triggered
-                                this handler function.   */
+                /* There are two possible locations where the &lt;title&gt;, <description> and &lt;link&gt; can be found: either nested inside item tags, or outside it. Depending upon this, they either correspond to individual feed items or channel data for the entire feed itself. This is what we check now. Also note below that the $character_data class variable holds data in between open and close tags corresponding to the element that has just triggered                                 this handler function.   */
+                if(in_array('item', $this->tag_stack)) {
+                    $this->current_feed["$tag_name"] = $this->character_data;
+                } else {
+                    $this->channel_data["$tag_name"] = $this->character_data;
+                }
 
-                                if(in_array('item', $this->tag_stack)) {
-                                        $this->current_feed["$tag_name"] = $this->character_data;
-                                } else {
-                                        $this->channel_data["$tag_name"] = $this->character_data;
-                                }
+                array_pop($this->tag_stack);
+                $this->character_data = '';
 
-                                array_pop($this->tag_stack);
-                                $this->character_data = '';
+                break;
 
-                                break;
+            case 'item':
 
+                /* Okay, we know that the item tags encapsulates the title, description and the link tags. so it's pretty obvious that when you encounter &lt;/item&gt; all data for the current item has already been fetched and placed in the $current_feed class variable. So, we now take this data for the current feed and push it onto the $data array variable and then re-initialize the $current_feed variable in preparation for the next feed item. The $data class variable will, in the end, store all the feed items in an array format */
 
-                        case 'item':
+                array_pop($this->tag_stack);
+                array_push($this->data, $this->current_feed);
+                $this->current_feed = array();
+                break;
 
-            /* Okay, we know that the item tags encapsulates the title, description
-                        and the link tags. so it's pretty obvious that when you encounter &lt;/item&gt; all
-                        data for the current item has already been fetched and placed in the $current_feed
-                        class variable. So, we now take this data for the current feed and push it onto the $data
-                        array variable and then re-initialize the $current_feed variable in preparation for the
-                        next feed item. The $data class variable will, in the end, store all the feed items in an
-                        array format */
-
-                        array_pop($this->tag_stack);
-                        array_push($this->data, $this->current_feed);
-                        $this->current_feed = array();
-                        break;
-
-                default:
+            default:
         }
 
     }
@@ -295,36 +260,35 @@ class RSSParser
 
 
     /* Return the feeds one at a time: when there are no more feeds return false
-         * @param No of items to return from the feed
-         * @return Associative array of items
-        */
+     * @param No of items to return from the feed
+     * @return Associative array of items
+    */
     function getFeed($num) {
-                $c = 0;
-                $return = array();
-                foreach($this->data AS $item)
-                {
- $return[] = $item;
-                        $c++;
-                        if($c == $num) break;
-                }
-                return $return;
+       $c = 0;
+       $return = array();
+       foreach($this->data AS $item)
+       {
+          $return[] = $item;
+          $c++;
+          if($c == $num) break;
+       }
+       return $return;
     }
 
     /* Return channel data for the feed */
     function & getChannelData() {
-                $flag = false;
-                if(!empty($this->channel_data)) {
-                        return $this->channel_data;
-                } else {
-                        return $flag;
-                }
+       $flag = false;
+       if(!empty($this->channel_data)) {
+          return $this->channel_data;
+       } else {
+          return $flag;
+       }
     }
 
-        /* Were we unable to retreive the feeds ?  */
+    /* Were we unable to retreive the feeds ?  */
     function errorInResponse() {
-                return $this->feed_unavailable;
+       return $this->feed_unavailable;
     }
-
 
 }
 [/code]
