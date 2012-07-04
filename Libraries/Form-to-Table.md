@@ -24,7 +24,7 @@ Just save this in a helper file:
 [code]
     function form_table($form)
     {
-        $return = '<table><tr><td>';
+        $return = '<table style="width: auto;"><tr><td>';
         $this->load->library('table');
         $this->table->set_template(table_form());
         foreach($form as $k=>$v){
