@@ -21,9 +21,9 @@ By using Asset Helper they can be easily stored on the site in a seperate folder
 
 This folder structure should make sense to you. Basically you have your generic files (logos, general stylesheets, banners, buttons, etc) and you have page specific ones, such as sub-page backgrounds and section headers. These go in a module in the asset folder named whatever you want (makes sense to give it the same name as your controller though eh?).
 
-
+ 
 [b]Useage[/b]
-[code]$this->load->helper('asset_helper');[/code]
+[code]$this->load->helper('asset_helper');
 
 // Load a css file from the main asset css folder
 css_asset('filename.css');
@@ -38,7 +38,7 @@ js_asset_url('filename.js', 'modulename');
 // The third param here tells us what the type is, typename being the folder its kept in.
 other_asset_url('banner.swf', '', 'flash');[/code]
 
-
+ 
 [b]Source Code[/b]
 
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
