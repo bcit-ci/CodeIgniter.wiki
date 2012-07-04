@@ -3,6 +3,7 @@
 [[Category:Libraries::Internationalization]]
 [[Category:Libraries::Language]]
 
+
 [b]Internationalization (i18n) for CodeIgniter 2.x[/b] is small modification to: [url]http://maestric.com/doc/php/codeigniter_i18n[/url] to work with CodeIgniter 2.1.
 [h2]Credits:[/h2]
 Original Author: [b]Jérôme Jaglale[/b].
