@@ -20,7 +20,7 @@ If you are using my Site Library (posted elsewhere) to keep track of paths and u
 
 Here's how it works.  The library maintains a queue (as opposed to a stack) of CSS files that you have requested.  If you are using bundles, then when you add a CSS file that is in a bundle, it adds the entire bundle to the queue.  If you try to add the same CSS file twice, it is ignored.
 
-Ignoring multiple requests is a great feature.  I use it to advantage all the time in my form library... every form field simply links a CSS file that contains the what it needs, I have a bundle of CSS files for general forms and a couple other CSS files for form field types that use a lot of CSS but are rarely used (like file uploads).  The CSS Library keeps it all sorted out for me.
+Ignoring multiple requests is a great feature.  I use it to advantage all the time in my form library... every form field simply links a CSS file that contains what it needs, I have a bundle of CSS files for general forms and a couple other CSS files for form field types that use a lot of CSS but are rarely used (like file uploads).  The CSS Library keeps it all sorted out for me.
 
 When you call $this->css->getlinks(), the Library does it's thing.  If bundling and gzipping are both turned off, then it just produces links to all the CSS files - use this for debugging your CSS.  If bundling OR gzipping is turned on, then it   writes files into the the css subdirectory of the cache directory (a little foreshadowing of a future Library).  If gzipping is turned on, then these are PHP files, otherwise they are CSS files.  Finally, it generates links to the files just created.
 
