@@ -45,10 +45,9 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 
 2) unzip Swift-X.0.X-phpX.zip in a local folder
 
-3) create a folder called [b]my_classe[/b] in your [b]system/application[/b] directory
+3) create a folder called [b]my_classes[/b] in your [b]system/application[/b] directory
 
-4) copy the files [b]INSIDE[/b] the folder [b]Swift-X.0.X-phpX/lib/[/b] in your CodeIgniter
- installation directory
+4) copy the files [b]INSIDE[/b] the folder [b]Swift-X.0.X-phpX/lib/[/b] in your [b]system/application/my_classes/ [/b]directory
 
 5) enable hooks in your [b]application/config/config.php[/b] file
 [code]
@@ -74,7 +73,7 @@ $hook['pre_controller'][] = array(
                                 );
 [/code]
 
-7) in your system/application/hooks/ create a new file called MyClasses.php with the following inside
+7) in your [b]system/application/hooks/[/b] create a new file called [b]MyClasses.php[/b] with the following inside
 
 [code]
 &lt;?php
