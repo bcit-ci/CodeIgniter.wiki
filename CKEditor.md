@@ -93,3 +93,44 @@ class Ckeditor extends Controller {
 
 [h3]More...[/h3]
 For more information or for feature request, please see [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
+
+[h3]CKEditor 3.2 [/h3]
+Today March 23th, I changed my FCK to CK with awesomes features in this new version. first of all, I just teach HOW TO Install and load this plugin into CI, no more!! the optional features, I do not need.
+
+Tested in:
+* CI 1.7.4
+* CKEditor 3.2, released on 25 February 2010
+* Apache/2.2.12 (Win32)
+* Windows Vista
+
+1. Download the package [url=http://ckeditor.com/download]here[/url]
+2. Unzip into system\plugins\ it looks like this: \htdocs\example\system\plugins\ckeditor
+3. cp .\system\plugins\ckeditor\ckeditor_php5.php .\system\application\libraries\ckeditor.php
+4. load the library:
+[code]
+&lt;?php
+class Content extends MY_Controller {
+
+    function Content() {
+        parent::MY_Controller();
+    }
+
+    function index() {
+        $this->load->library('ckeditor',base_url() . 'system/plugins/ckeditor/');
+        $this->ckeditor->basePath = base_url(). 'system/plugins/ckeditor/';
+        $this->ckeditor->ToolbarSet = 'Basic';
+    }
+
+[/code]
+5. Put the editor into the view file
+[code]
+&lt;?=form_open("content")?&gt;
+<table width="100%" cellpadding="0" cellspacing="0">
+    <tr>
+        <td>&lt;?=$this->ckeditor->editor("editor1","initial value");?&gt;</td>
+    </tr>
+</table>
+&lt;?=form_close()?&gt;
+[/code]
+
+Thats all.. Good luck. ;)
