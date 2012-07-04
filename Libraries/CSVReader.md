@@ -108,3 +108,5 @@ class CSVReader {
 
 ?&gt;
 [/code]
+
+[[Category:Contributions::Libraries::File System]]
