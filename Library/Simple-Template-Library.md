@@ -26,8 +26,6 @@ This is a small template class that I am currently using on a university project
  * @link
  */
 class Template {
-    
-    var $tpl = array();
 
     /**
      * Constructor
@@ -54,6 +52,7 @@ class Template {
     function load($template = '', $view = array(), $vars = array(), $return = FALSE)
     {
     $this->CI =& get_instance();
+    $tpl = array();
         
     // Check for partials to load
     if (count($view) > 0)
