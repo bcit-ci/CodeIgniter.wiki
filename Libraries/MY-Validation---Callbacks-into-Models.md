@@ -24,21 +24,29 @@ The callback function in users_model
     }
 
 [/code]
-
+ 
+This is a more advanced version of the previous callbacks into models extension.
+You must pass the calling object to the Validation class 
+ie: $this->validation->run($this);
+ 
 application/libraries/MY_Validation.php
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
- * MY_Validation Extension
+ * MY_Validation extension
  *
- * Allows callback functions into Models or Modules
+ * Allows callback functions into Module or Models
  *
- * Version 0.1 (c) Wiredesignz 2007-12-25
+ * Usage:
+ * Pass the caller to the validation class
+ * $this->validation->run($this);
+ * 
+ * Version 0.2 (c) Wiredesignz 2008-04-18
  */
+
 class MY_Validation extends CI_Validation 
 {
-    /* return the validation fields array */
     function get_fields()
     {
         return $this->_fields;
@@ -52,8 +60,8 @@ class MY_Validation extends CI_Validation
      * @access    public
      * @return    bool
      */        
-    function run()
-    {
+    function run(&$parent)
+    {        
         // Do we even have any data to process?  Hmm?
         if (count($_POST) == 0 OR count($this->_rules) == 0)
         {
@@ -61,7 +69,7 @@ class MY_Validation extends CI_Validation
         }
     
         // Load the language file containing error messages
-        $this->CI->lang->load('validation');
+        $parent->lang->load('validation');
                             
         // Cycle through the rules and test for errors
         foreach ($this->_rules as $field => $rules)
@@ -93,7 +101,7 @@ class MY_Validation extends CI_Validation
                 {
                     if ( ! isset($this->_error_messages['isset']))
                     {
-                        if (FALSE === ($line = $this->CI->lang->line('isset')))
+                        if (FALSE === ($line = $parent->lang->line('isset')))
                         {
                             $line = 'The field was not set';
                         }                            
@@ -149,25 +157,25 @@ class MY_Validation extends CI_Validation
     // Call the function that corresponds to the rule
     if ($callback === TRUE)
     {                    
-        /* Added callbacks into Models or Modules */
+        /* Allows callbacks into Models */
         
         if (list($class, $method) = split('->', $rule))
         {
-            if (!method_exists($this->CI->$class, $method))
+            if ( ! method_exists($parent->$class, $method))
+            {         
+                continue;
+            }
+        
+            $result = $parent->$class->$method($_POST[$field], $param);
+        }
+        else
+        {
+            if ( ! method_exists($parent, $rule))
             {         
                 continue;
             }
             
-            $result = $this->CI->$class->$method($_POST[$field], $param);
-        }
-        else
-        {
-            if (!method_exists($this->CI, $rule))
-            {         
-                continue;    
-            }
-            
-            $result = $this->CI->$rule($_POST[$field], $param);
+            $result = $parent->$rule($_POST[$field], $param);    
         }
         
         /* Original code continues */
@@ -206,7 +214,7 @@ class MY_Validation extends CI_Validation
                 {
                     if ( ! isset($this->_error_messages[$rule]))
                     {
-                        if (FALSE === ($line = $this->CI->lang->line($rule)))
+                        if (FALSE === ($line = $parent->lang->line($rule)))
                         {
                             $line = 'Unable to access an error message corresponding to your field name.';
                         }                        
@@ -265,7 +273,6 @@ class MY_Validation extends CI_Validation
         return FALSE;
     }
 }
-
 [/code]
 To integrate a "unique" validation into models based on the Activerecord_Class_Mod library, simply tie in the object features and put your standard callback functions into application/libraries/Activerecord.php:
 [code]    
