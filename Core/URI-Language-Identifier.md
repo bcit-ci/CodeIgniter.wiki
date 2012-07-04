@@ -29,8 +29,8 @@ $config['lang_ignore'] = "xx";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright     Copyright (c) Wiredesignz 2009-09-05
-* @version         0.18
+* @copyright     Copyright (c) Wiredesignz 2009-09-06
+* @version     0.19
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -59,9 +59,9 @@ class MY_Language extends CI_Language
         $index_page    = $RTR->config->item('index_page');
         $lang_uri_abbr = $RTR->config->item('lang_uri_abbr');
         
-        /* remove the lang_abbr from uri segments preserving keys */
-        $lang_abbr = array_shift_left($RTR->uri->segments);
-
+        /* get the lang_abbr from uri segments */
+        $lang_abbr = current($RTR->uri->segments);
+            
         /* check for invalid abbreviation */
         if( ! isset($lang_uri_abbr[$lang_abbr])) {            
             
@@ -94,6 +94,9 @@ class MY_Language extends CI_Language
                
                 /* check and set the user uri identifier */
                 $index_page .= empty($index_page) ? $lang_abbr : '/'.$lang_abbr;
+                
+                /* reset uri segments */
+                array_shift($RTR->uri->segments);
             }
         }
         
@@ -101,21 +104,12 @@ class MY_Language extends CI_Language
         $index_page .= empty($index_page) ? '' : '/';
         $RTR->config->set_item('index_page', $index_page);
         
-        /* load the user language file */
+        /* load the user language file and update uri segments */
         parent::load($user_lang, $user_lang);
+        array_unshift($RTR->uri->segments, $RTR->config->item('language_abbr'));
         
         log_message('debug', "MY_Language Class Initialized");
     }
-}
-
-/* shift array values left */
-function array_shift_left(&$arr1) {
-    $shift = array_shift($arr1);
-    foreach (array_keys($arr1) as $k) {
-        $arr2[$k+1] = $arr1[$k];
-    }
-    isset($arr2) AND $arr1 = $arr2;
-    return $shift;
 }
 
 /* Override CI current_url helper (from CI 1.7.0) */
