@@ -6,7 +6,7 @@ Suppose you have such subpage: http://www.example.com/user/messages
 and you want this subpage to be accessible only to authorized users.
 Additionally, you want the unauthorized users to be redirected to some login page if they are not logged in, and you want to store the authorized user name in a cookie, so that you can display it on all the subpages of your website depending on whether the user is logged in or not.
 
-The you can use Authorization lib as follows:
+Then you can use Authorization lib as follows:
 - specify new authorization area in the authorization.php config file
 - load the library in the methods which you want to be accessible only to authorized users:
   $this->load->library('authorization', 'client_area')
