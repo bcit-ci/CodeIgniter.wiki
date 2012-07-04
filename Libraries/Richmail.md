@@ -5,19 +5,18 @@ September 29, 2006
 
 [[File:richmail-0.1.zip]]
 
-Features:
--------------
+[b]Features:[/b]
 This library extends the Email library, adding the following functions:
 
 * parse message body for images and add them as inline attachments
 * caches base64 encoded attachements for better performance
 
-Installation:
+[b]Installation:[/b]
 --------------
 The directories inside this archive should look familiar enough to you to know
 where to put the files...
 
-Usage example:
+[b]Usage example:[/b]
 --------------
 [code]
 ;
@@ -42,8 +41,8 @@ $this->richmail->message($message);
 $this->richmail->send();
 [/code]
 
-Notes:
-------
+[b]Notes:[/b]
+
 * Currently, only HTML image references are supported, no CSS. This is  
   because inline CSS background images aren't supported very well in HTML
   email anyway.
