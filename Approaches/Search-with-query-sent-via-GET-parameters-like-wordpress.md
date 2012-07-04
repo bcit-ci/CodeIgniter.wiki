@@ -2,7 +2,7 @@
 [[Category:Search]]
 
 
-Advantages: you can bookmark your searches, and they show up in your history, etc. (I guess this is why wordpress uses it, or maybe its just convenient, whatever).
+Advantages: there are some advantages, depending on what you are trying to acomplish.
 
 The problem: Codeigniter removes the contents of $_GET for security reasons (I guess).
 
