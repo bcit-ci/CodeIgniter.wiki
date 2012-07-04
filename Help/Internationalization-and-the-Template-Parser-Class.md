@@ -1,3 +1,8 @@
+[[Category:Internationalization]]
+[[Category:Libraries:Language]]
+[[Category:Template Parser]]
+[[Category:Views]]
+
 Internationalization, or I18N as it is often abbreviated, is a rather lengthy word that refers to the task of catering products and/or services to suit the various lingual and cultural needs of its users – a process called localization. And one of several components of localization is the translation of text into various languages.
 
 CodeIgniter, like so many other things, makes this task simple through the use of its Language class. The purpose of this class is to provide an interface for loading language-specific strings, and the goal is to allow developers a means to store a list of these commonly used strings or phrases of text and then use them throughout the application where it is necessary to provide translations for them.
