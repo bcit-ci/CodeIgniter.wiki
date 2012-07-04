@@ -1,3 +1,5 @@
+[[Category: Helpers]]
+
 [size=4]Introduction[/size]
 
 The purpose of the gravatar helper is to help you quickly and easily implement gravatars on your own website by constructing the Uniform Resource Identifier (URI) that is necessary to display the user's gravatar.
@@ -5,8 +7,8 @@ The purpose of the gravatar helper is to help you quickly and easily implement g
 This simple guide will assist you in installing the gravatar helper as well as illustrate its use.
 
 
-[size=4]Source[/size]
 
+[size=4]Source[/size]
 [pre][code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -59,6 +61,7 @@ function gravatar( $email, $rating = 'X', $size = '80', $default = 'http://grava
 
 ?&gt;
 [/code][/pre]
+
 
 
 [size=4]Usage[/size]
