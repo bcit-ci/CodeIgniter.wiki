@@ -18,6 +18,9 @@
 [b]Forms and Input and POST data[/b]
 * [i]Is there a way to get [/i]all[i] the $this->input->post() items?[/i]
 
+[b]JavaScript and AJAX and JS libraries[/b]
+* [i]I'm confused[/i]
+
 [b]Site migrations, relocations and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
 * [i]How do I migrate my existing 'normal' PHP site to CodeIgniter?[/i]
@@ -174,6 +177,30 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
  * residual debugging echo (print_r, var_dump, etc) in your non-view files
 
 The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your libraries, models, controllers and helpers.  Check those files for any whitespace at the start of the file.  Check for echo/print_r/var_dump/etc functions - usually you'll see the output of those on-screen before the error message, in any case.
+
+
+
+
+
+
+
+[h2]JavaScript and AJAX and JS libraries[/h2]
+[i]I'm confused[/i]
+
+Yes, but you needn't be.  JS / AJAX works the same in CI as it does in [i]conventional[/i] PHP - you still need to write your JS, ship it out, have URL's that can respond sensibly to JS queries and the like.
+
+Do a search on the Intergoogle for some tutorials - there are bucketloads of the things out there.  [url="http://choosedaily.com/1052/9-ways-to-integrate-ajax-with-codeigniter/"]This page shows 9 ways to integrate AJAX with CodeIgniter[/url] for example (assuming the link is still alive).
+
+A neat trick suggested by [b][url="/forums/viewthread/135024/#666385"]eoinmcg[/url][/b] is to put this function into your [b]MY_Controller[/b]:
+[code]
+function _is_ajax() 
+    {
+        return (isset($_SERVER['HTTP_X_REQUESTED_WITH']) && ($_SERVER['HTTP_X_REQUESTED_WITH'] == 'XMLHttpRequest'));
+    }
+[/code]
+
+You can then call [b]$this->_is_ajax()[/b] in your controllers if you want different courses of action based on the type of query for that particular method.
+
 
 
 
