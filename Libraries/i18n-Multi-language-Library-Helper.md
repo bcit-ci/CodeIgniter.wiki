@@ -1,7 +1,7 @@
-[size=4][b]Not yet finished !!![/b][/size]
+This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files. For ex. application/languages/dutch/url_lang.php
 
 
-[b]This tutorial is about four language things:[/b]
+[size=4][b]This tutorial is about four language things:[/b][/size]
 
 
 [b]1) Using multi-language websites[/b]
@@ -65,9 +65,6 @@ echo lang('news_items', array('123','456'));
 
 [url=http://maestric.com/doc/php/codeigniter_i18n]Internationalization (i18n) library by Jérôme Jaglale[/url]
 [url=http://codeigniter.com/wiki/URI_Language_Identifier/]URI Language Identifier by Wiredesignz[/url]
-
-
-This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files. For ex. application/languages/dutch/url_lang.php
 
 
 [b]application/config/routes.php[/b]
