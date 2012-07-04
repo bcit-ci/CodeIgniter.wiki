@@ -122,9 +122,9 @@ C:\xampp\htdocs\site_folder\system\application\config
 
 2.) Change 
 [code]
-[color=blue] $config['index_page'] = "index.php"; [/color]
+$config['index_page'] = "index.php";
 [/code]
 to
 [code]
-[color=blue] $config['index_page'] = ""; [/color]
+$config['index_page'] = "";
 [/code]
