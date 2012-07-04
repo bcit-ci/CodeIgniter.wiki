@@ -1,11 +1,18 @@
 [[Category:Library::Community]] | [[Category:Library::OpenID]]
 
-** Move documentation is required to get this fully working, come members in the forum has mentioned that adding & and ? into the URI is a requirement, by default CI only allows: 
-[code]$config['permitted_uri_chars'] = 'a-z 0-9~%.:_\-';[/code]
+[b]Getting started:[/b]
 
-Also you need to download the OpenID package from: http://www.openidenabled.com/php-openid/
 
-Download: [[File:OpenID-Library.zip]]
+   [b]Download the following files:[/b]
+   All required CI files: [[File:OpenID-Library.zip]]
+   PHP OpenID (Auth) package from: [url=http://www.openidenabled.com/php-openid/]http://www.openidenabled.com/php-openid/[/url] [i](extrace & add Auth folder to your libraries folder)[/i]
+
+
+   [b]Complete 'How To' get this working:[/b]
+   [url=http://thinkmoult.com/2009/02/22/use-codeigniter-openid-library-to-integrate-openid/]http://thinkmoult.com/2009/02/22/use-codeigniter-openid-library-to-integrate-openid/[/url]
+
+
+[b]Source:[/b] ([i]from [[File:OpenID-Library.zip]][/i])
 
 libraries/Openid.php
 [code]
