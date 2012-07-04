@@ -9,7 +9,7 @@ Much complaints about not being able to extend the CI database class. In the doc
  
 [size=4][b]The solution comes in 3 simple steps:[/b][/size]
  
-1) If you haven't already extended your loader class, you do so by creating the file MY_Loader.php into your libraries directory in the application path. It's content is at first:
+[size=5][b]1)[/b][/size] If you haven't already extended your loader class, you do so by creating the file MY_Loader.php into your libraries directory in the application path. It's content is at first:
  
 
 [code]
@@ -22,7 +22,7 @@ class MY_Loader extends CI_Loader {
 ?&gt;
 [/code]
  
-2) Then you add the following function to your MY_Loader class:
+[size=5][b]2)[/b][/size] Then you add the following function to your MY_Loader class:
  
 [code]
      /**
@@ -73,7 +73,7 @@ class MY_Loader extends CI_Loader {
 
 [/code]
  
-3) Now you are ready to create your Database driver extension class, that you name 
+[size=5][b]3)[/b][/size] Now you are ready to create your Database driver extension class, that you name 
 MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use).
 Put this file also in your applications libraries directory:
  
