@@ -6,50 +6,34 @@ Don't hesitate to help out or join the [url=http://codeigniter.com/forums/viewth
 [h3]Introduction[/h3]
 This wiki has to be clearly organised. If it is not organised logically it cannot be of use. If it is not of use there will not be any vistors. The less visitors there are the less contributions there are to expect. The less contributions expected means that the wiki dies. ;(
 
-[h3]The structure[/h3]
-The structure is easy to figure out. The hard part is to make all the entries compliant. The structure I propose is this.
+[h3]Structuring the Wiki[/h3]
+When faced with categorizing a code contribution, the first thing that need considering is whether it's an application or a single resource (e.g. library, helper, etc.). Generally, a contribution is considered an application if it consists of mulitple files and/or contains one or more controllers.
 
-Categories:
-[quote]Core
-[quote]Everything that has to do with the core system of CodeIngiter goes here.
-Core::Tips
+When this has been decided, you will need to choose a subcategory. It is preferable to select an existing category, as this will make it easier to find related contributions. If none of the current categories are fitting, however, you are welcome to assign it a new category.
 
-Core::Intergration
+[strong]This is the general structure that the wiki should adhere to (including a few example subcategories and articles).[/strong]
 
-Core::Help
-[/quote]
-Library
-[quote]
-[em]Various Library infos[/em]
-[b]::Community[/b]
-[em]Community contributed libraries go here they must also be attached to an appropriate sub category like in the library example, below.[/em]
-[b]::(subject)[/b]
-Where (object) is the name of the subject
-[/quote]
-Helper
-[quote]
-[/quote]
-Class
-[quote]
-[/quote]
-Config
-[quote]
-[/quote]
-Model
-[quote]
-[/quote]
-View
-[quote]
-[/quote]
-Controller
-[quote]
-[/quote]
-Community
-[quote]
-[/quote]
-[/quote]
-
-The categories should be put at the end of the page.
+[color=#f93d00][size=5]Core[/size][/color]
+.... Tips
+.... Intergration
+.... Help
+[color=#f93d00][size=5]Applications[/size][/color]
+.... [color=#f93d00][size=4]Invoicing[/size][/color]
+........ [size=3]BambooInvoice[/size]
+[color=#f93d00][size=5]Libraries[/size][/color]
+.... [color=#f93d00][size=4]AJAX[/size][/color]
+.... [color=#f93d00][size=4]Authentication[/size][/color]
+........ [size=3]FreakAuth[/size]
+........ [size=3]RA Auth[/size]
+........ [size=3]Simplelogin[/size]
+.... [color=#f93d00][size=4]Caching[/size][/color]
+.... [color=#f93d00][size=4]Sessions[/size][/color]
+[color=#f93d00][size=5]Helpers[/size][/color]
+.... [color=#f93d00][size=4]Forms[/size][/color]
+[color=#f93d00][size=5]Configs[/size][/color]
+[color=#f93d00][size=5]Models[/size][/color]
+[color=#f93d00][size=5]Views[/size][/color]
+[color=#f93d00][size=5]Controllers[/size][/color]
 
 [h3]Example[/h3]
 [h5]Library[/h5]
