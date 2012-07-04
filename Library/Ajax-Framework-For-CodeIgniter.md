@@ -177,8 +177,8 @@ Now lets make some anchors fire an ajax request, and handle the hello request wi
 The above line will create an event listener ajax request attached to  click event to a DOM element with id 'anchor1'.
 
 In your view file.. lets add that anchor:
-
 <h3>Note</h3>You may add event listeners the same way to about any DOM element such as buttons, images, and of course anchors etc.
+
 
 views/test.php
 [code]
