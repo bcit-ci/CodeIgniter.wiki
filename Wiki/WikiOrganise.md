@@ -1,5 +1,6 @@
-[color=red][b]Need to type in the structure of the organisation, explain main categories, and special subcategories...[/b][/color]
-Watch out and help if you can ...
+[color=red][b]We need to agree on the organization of the wiki, category names, and special subcategories.[/b][/color]
+
+Don't hesitate to help out or join the [url=http://codeigniter.com/forums/viewthread/82044/]discussion[/url].
 
 [h3]Introduction[/h3]
 This wiki has to be clearly organised. If it is not organised logically it cannot be of use. If it is not of use there will not be any vistors. The less visitors there are the less contributions there are to expect. The less contributions expected means that the wiki dies. ;(
@@ -46,7 +47,10 @@ Community
 [quote]
 [/quote]
 [/quote]
-[h3]Examples[/h3]
+
+The categories should be put at the end of the page.
+
+[h3]Example[/h3]
 [h5]Library[/h5]
 Say we have a new Authorization library we categorize it like Library::Community::Authorization, which will automatically categories it under its parent categories.
 [h5]Core[/h5]
