@@ -135,6 +135,7 @@ CI_Pipe class is the real filter engine. It processes filter configuration, matc
 
 Code of the CI_Pipe class (system/library/Pipe.php):
 
+[code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 *
@@ -301,11 +302,13 @@ class CI_Pipe {
     }
 }
 ?&gt;
+[/code]
 
 [h3] Filter class [/h3]
 
 Code of the Filter class (system/library/Filter.php):
 
+[code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -318,11 +321,13 @@ class Filter {
     function after() { }
 }
 ?&gt;
+[/code]
 
 [h3] Example filter [/h3]
 
 Example filter from my app (system/application/filters/auth.php):
 
+[code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Authentication filter
@@ -347,11 +352,13 @@ class Auth_filter extends Filter {
     }    
 }
 ?&gt; 
+[/code]
 
 [h3] Excerpt from the changed CodeIgniter.php [/h3]
 
 Changes in the system/codeigniter/CodeIgniter.php:
 
+[code]
 // ...
 
 require(BASEPATH.'libraries/Controller'.EXT);
