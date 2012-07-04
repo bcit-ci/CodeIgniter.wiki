@@ -1,3 +1,5 @@
+[[Category:Library::AJAX]]
+
 A very basic but powerful implementation of Ajax Framework that complements Codeigniter.
 
 <h3>Download here:</h3>
