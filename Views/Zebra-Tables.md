@@ -32,3 +32,17 @@ $i++;
 }
 ?&gt;
 [/code]
+
+[b]Output[/b]
+
+[code]
+<tr class="tr0">
+  <td>Foo</td>
+  ...
+</tr>
+
+<tr class="tr1">
+  <td>Bar</td>
+  ...
+</tr>
+[/code]
