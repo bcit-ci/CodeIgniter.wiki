@@ -84,14 +84,16 @@ class Song extends Doctrine_Record {
 }
 [/code]
 
-With that set up you can use Song in your controller as so:
+With that set up you can use Song in your controller something like this:
 
 [code]
 class Welcome extends Controller {
     function index() {
         $this->load->doctrine('song');
         $this->song->findAll();
-        $this->song->find(1);
+        $song = $this->song->find(1);
+        $song->artist;
+        $this->song->find(1)->artist;
     }
     
 }
