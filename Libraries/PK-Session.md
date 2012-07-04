@@ -78,11 +78,11 @@ class MY_Session extends CI_Session {
 [code]
 if ($this->input->post('remember_me')) 
 {
-    $this->CI->session->expire_cookie(false);
+    $this->session->expire_cookie(false);
 }
 else 
 {
-    $this->CI->session->expire_cookie(true);
+    $this->session->expire_cookie(true);
 }
 [/code]
 
