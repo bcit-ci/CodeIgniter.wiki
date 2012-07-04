@@ -11,7 +11,7 @@ $menu = $this->menu->mkmenu();
 Where ever in the view file you like to have your menu you would enter this:
 [i]Make sure you also load the html helper for ul[/i]
 [code]
-&lt;?=ul($menu,array('class' => 'menu','id' => 'menu'));?&gt;
+&lt;?=ul($menu,array('class' => 'Navbar','id' => 'Navbar'));?&gt;
 [/code]
 And here you create your menu
 [code]
