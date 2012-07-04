@@ -28,4 +28,4 @@ if ($this->USER->insert($id, $name, $password) === FALSE) {
 
 See: http://codeigniter.com/forums/viewthread/49739/#243753
 
-[[Category:Databases]]
+[[Category:Database]]
