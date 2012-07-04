@@ -10,3 +10,7 @@
 [h3]Deceased[/h3]
 
 [url=http://codeigniter.com/forums/viewthread/51495/]ORM[/url]
+
+[h3]Categories[/h3]
+[[Category:Libraries::Database]]
+[[Category:Database]]
