@@ -1,66 +1,155 @@
+[[Category:Contributions::Modifications]]
+
 When you set a header via $this->output->set_header(), but also use caching via $this->output->cache(), those headers you sent will not be cached along with your content.
 
-This can be very problematic: if you're caching CSS, for example, you want the cache to return that CSS along with the Content-Type header "text/css" - otherwise most browsers will interpret your CSS as just plain text, and hence not use it for rendering.
+This can be very problematic: if you're caching CSS, for example, you want the cache to return that CSS along with the Content-Type header "text/css" - otherwise most browsers will interpret your CSS as just plain text, and hence not use it for rendering. With this simple extension to the Output class, headers will also be cached and returned.
 
-With a few simple alterations to the Output class, headers will also be cached and returned. This involved small changes to the _write_cache() and _display_cache() functions, shown below.
+[h3]Compatibility[/h3]
 
-[b]_write_cache function, around line 300 (surrounding code also shown)[/b]
+The following code is compatible with [b]CodeIgniter 1.7.0[/b], if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [url=http://codeigniter.com/forums/member/67455/] Aquillyne[/url] for the idea and the previous version.
 
-[code]// Implode all the headers into a newline-delimited string
-// String is prepended with a pseudo-header giving the expiration time
-$headers = "X-CI-Timestamp: " . (time() + ($this->cache_expiration * 60)) . "\n";
-$headers .= implode("\n", $this->headers);
+[h3]Instructions[/h3]
 
-flock($fp, LOCK_EX);
-fwrite($fp, $headers . "\n\n" . $output); // This line changed
-flock($fp, LOCK_UN);
-fclose($fp);
-@chmod($cache_path, DIR_WRITE_MODE);
-[/code]
+ Create a file in application/libraries named MY_Output.php ( as described in the user guide ) and copy/paste the following code:
 
-[b]_display_cache function, around line 360 (surrounding code also shown)[/b]
 
-[code]// Seperate headers and cache
-list($headers, $cache) = explode("\n\n", $cache, 2);
-        
-// Get each header as an array item
-$headers = explode("\n", $headers);
-foreach ($headers as $header)
-{
-    // Is this header the timestamp pseudo-header?
-    if (FALSE === strpos($header, "X-CI-Timestamp: "))
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+/**
+ * MY_Output
+ * 
+ * Modified _write_cache and _display_cache to allow for header caching
+ * works with CodeIgniter 1.7.0
+ *
+ * @package        CodeIgniter
+ * @subpackage    Libraries
+ * @category    Output
+ * @author        Arjen van Bochoven
+ * @link        http://codeigniter.com/wiki/Cache_headers
+ */
+
+class MY_Output extends CI_Output {
+
+
+    // --------------------------------------------------------------------
+
+    /**
+     * Write a Cache File
+     *
+     * @access    public
+     * @return    void
+     */    
+    function _write_cache($output)
     {
-        $this->set_header($header); // No, it's not: set the header
+        $CI =& get_instance();    
+        $path = $CI->config->item('cache_path');
+
+        $cache_path = ($path == '') ? BASEPATH.'cache/' : $path;
+    
+        if ( ! is_dir($cache_path) OR ! is_really_writable($cache_path))
+        {
+            return;
+        }
+    
+        $uri =    $CI->config->item('base_url').
+                $CI->config->item('index_page').
+                $CI->uri->uri_string();
+    
+        $cache_path .= md5($uri);
+
+        if ( ! $fp = @fopen&#40;$cache_path, FOPEN_WRITE_CREATE_DESTRUCTIVE&#41;)
+        {
+            log_message('error', "Unable to write cache file: ".$cache_path);
+            return;
+        }
+    
+        $expire = time() + ($this->cache_expiration * 60);
+            
+        if (flock($fp, LOCK_EX))
+        {
+            fwrite($fp, serialize(array('exp' => $expire, 'headers' => $this->headers, 'output' => $output)));
+            flock($fp, LOCK_UN);
+        }
+        else
+        {
+            log_message('error', "Unable to secure a file lock for file at: ".$cache_path);
+            return;
+        }
+        fclose($fp);
+        @chmod($cache_path, DIR_WRITE_MODE);
+
+        log_message('debug', "Cache file written: ".$cache_path);
     }
-    else
+
+    // --------------------------------------------------------------------
+
+    /**
+     * Update/serve a cached file
+     *
+     * @access    public
+     * @return    void
+     */    
+    function _display_cache(&$CFG, &$URI)
     {
+        $cache_path = ($CFG->item('cache_path') == '') ? BASEPATH.'cache/' : $CFG->item('cache_path');
+        
+        if ( ! is_dir($cache_path) OR ! is_really_writable($cache_path))
+        {
+            return FALSE;
+        }
+    
+        // Build the file path.  The file name is an MD5 hash of the full URI
+        $uri =    $CFG->item('base_url').
+                $CFG->item('index_page').
+                $URI->uri_string;
+            
+        $filepath = $cache_path.md5($uri);
+    
+        if ( ! @file_exists($filepath))
+        {
+            return FALSE;
+        }
+
+        if ( ! $fp = @fopen&#40;$filepath, FOPEN_READ&#41;)
+        {
+            return FALSE;
+        }
+        
+        flock($fp, LOCK_SH);
+        
+        $cache = '';
+        if (filesize($filepath) > 0)
+        {
+            $cache = fread($fp, filesize($filepath));
+        }
+    
+        flock($fp, LOCK_UN);
+        fclose($fp);
+        
+        // Restore the cache array
+        $cache = unserialize($cache);
+        
+        // Validate cache file
+        if ( ! isset($cache['exp'] ) OR ! isset($cache['headers']) OR ! isset($cache['output']))
+        {
+            return FALSE;
+        }
+        
         // Has the file expired? If so we'll delete it.
-        $timestamp = substr($header, strlen("X-CI-Timestamp: "));
-        if (time() >= trim($timestamp))
+        if (time() >= trim($cache['exp']))
         {         
             @unlink&#40;$filepath&#41;;
             log_message('debug', "Cache file has expired. File deleted");
             return FALSE;
         }
+        
+        // Restore headers
+        $this->headers = $cache['headers'];
+                
+        // Display the cache
+        $this->_display($cache['output']);
+        log_message('debug', "Cache file is current. Sending it to browser.");        
+        return TRUE;
+        
     }
-}
-
-// Display the cache
-$this->_display($cache); // This line changed
-[/code]
-
-These additions automatically write headers into the cache and incorporate the timestamping in the same mechanism.
-
-This code is given for demonstration; it could be cleaned up, by, for instance, adding a variable holding the timestamp pseudo-variable identifier, so that it needn't be repeated, and one for the delimiters too.
-
-We can now remove:
-
-[b]Lines 103 and 104[/b]
-
-[code]/*
-* Note:  If a file is cached, headers will not be sent.  We need to figure out
-* how to permit header data to be saved with the cache data...
-*/[/code]
-
-
-[[Category:Contributions::Modifications]]
+}[/code]
