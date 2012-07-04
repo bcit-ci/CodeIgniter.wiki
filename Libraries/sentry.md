@@ -1,4 +1,4 @@
-A simple security system [version 0.8.5].
+A simple security system [version 0.8.8].
 
 [h3] Introduction [/h3]
 
@@ -64,6 +64,8 @@ Almost all the configuration for the sentry system can be done via the applicati
 You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide [url=http://www.codeigniter.com/user_guide/libraries/email.html]Email[/url] chapter, Guide Setting Email Preferences section, for information on email configuration.  See the Code Igniter User Guide [url=http://www.codeigniter.com/user_guide/libraries/database/]Database[/url] chapter, [url=http://www.codeigniter.com/user_guide/libraries/database/configuration.html]Database Configuration[/url] section, for information on database configuration.  
 
 Lastly, in order to use the security_code feature, you will need to enable the GD/GD2 image manipulation library.  See the Code Igniter User Guide [url=http://www.codeigniter.com/user_guide/libraries/image_lib.html]Image Manipulation[/url] chapter.
+
+A system account has been provided with the database scripts.  It has a user name of 'system' and a password of 'changeme'.
 
 [h3] Usage [/h3]
 
@@ -183,6 +185,5 @@ Code can be found [url=http://www.thzero.com/programming/codeigniter/sentry.zip]
 [h3] Discussion [/h3]
 
 Discussion can be found [url=http://www.codeigniter.com/forums/viewthread/1258/]here[/url].
-
 
 [[Category:Libraries]]
