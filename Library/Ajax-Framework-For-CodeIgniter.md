@@ -431,6 +431,16 @@ The Ajax Framework is  already configured to automatically detect any Jquery req
 
 Put bluntly, with the Ajax Framework you can literally execute JavaScript from PHP, and with Cjax Plugins you can execute your own custom JavaScript Code through $ajax object from PHP anywhere in your application. This makes it handy dandy, for you to consolidate solid functionality through your application, and easily execute without having to get your hands dirty with chunks of JavaScript everywhere. You maybe be able to create widgets if you let your imagination fly.
 
+There is available documentation for plugins, you may download plugin samples  here:
+
+Download Advanced Plugin Example:
+http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.ExamplePlugin.API.zip
+
+Download Basil Plugin Example:
+http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.basic-plugin.zip
+
+
+
 
 [h4]Scope[/h4]
 Plugins can be executed on page load, or within every ajax request.
