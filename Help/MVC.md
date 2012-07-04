@@ -1,6 +1,4 @@
 [[Category:Help::TipsAndTricks]]
-[h1]MVC[/h1]
-
 [h2]Purpose[/h2]
 This tutorial will step through what MVC is, why it exists, and how CI supports it.  Once this is all done, I'll have built a very very simple app (an application to show some links) - but more importantly will have explained the MVC model.
 
@@ -17,7 +15,7 @@ Each of these elements are represented by the MVC model
 
 [h2]Some Rules[/h2]
 When it comes to MVC programming, there are some rules that need to be considered.  Here are a few to help get started:
-[b]Don’t[b] do these:
+[b]Don’t[/b] do these:
 Views:
 1.  Never access the database
 2.  Never use anything more complicated than loops and if statements
