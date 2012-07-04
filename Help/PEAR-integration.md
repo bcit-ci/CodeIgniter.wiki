@@ -1,9 +1,9 @@
-[b]This is a tutorial how to integrate PEAR into Codeigniter[/b]
+[h4]This is a tutorial how to integrate PEAR into Codeigniter[/h4]
 [email=code@manjie.net]Fabian Wesner[/email] 
 
 
 
-[b]What is PEAR?[/b]
+[h4]What is PEAR?[/h4]
 [quote]PEAR is short for "PHP Extension and Application Repository" and is pronounced just like the fruit. The purpose of PEAR is to provide: 
 
 * A structured library of open-source code for PHP users 
@@ -21,7 +21,8 @@ PEAR is a community-driven project governed by its developers. PEAR's governing 
 
 
 
-[b]PEAR and Codeigniter[/b]
+[h4]PEAR and Codeigniter[/h4]
+[b]Preparation[/b]
 To use some of PEARs Libraries in Codeigniter you need to create a new folder.
 [code]system/application/pear[/code]
 You must copy the PEAR.php to this directory. 
