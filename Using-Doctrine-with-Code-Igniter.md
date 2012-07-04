@@ -1,3 +1,4 @@
+[[Category:Core::Integration]] | [[Category:Core::Database]]
 [h3]Learning about Doctrine[/h3]
 
 The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
