@@ -1,8 +1,8 @@
 [h3]RSSParser[/h3]
 I have created this page to document the RSSParser library I have put together. I wanted to add RSS items and couldn't find anything to achieve this and so have put this together for anyone else that would like it.
 
-The RSS parsing was adapted closely from [url="http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-sim
-ple-way/"]this [/url] link
+The RSS parsing was adapted closely from [url=http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-sim
+ple-way/]this [/url] link
 
 Because the class is loading an externally hosted file performance van very wildly so I have added some simple caching into the class
 
@@ -66,7 +66,8 @@ class RSSParser
     // ================ //
     function RSSParser($params) {
          $this->CI = &get_instance();
-         $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? BASEPATH.'cache/' : $this->CI->config->item('cache_path');
+         $dir = $this->CI->config->item('cache_path');
+         $this->cache_dir = ($dir == '') ? BASEPATH.'cache/' : $dir;
 
          //$this->cache_dir = '/system/cache';
          $this->cache_life = $params['life'];
@@ -117,7 +118,13 @@ class RSSParser
           /*  instantiate the in-built parser */
           $parser =& xml_parser_create();
 
-          /*  Bind this class object to the parser. This tells the parser to call this very class object's methods, such as event handlers, instead of any global functions. This is because in this example we make the event handler methods a part of this very class.Alternatively, what we could have done was create a separate class for these event handlers, in which case, instead of passing $this to xml_set_object(), we would have passed that other class's object instance variable */
+          /*  Bind this class object to the parser. This tells the parser to call
+          this very class object's methods, such as event handlers, instead of
+          any global functions. This is because in this example we make the event
+          handler methods a part of this very class.Alternatively, what we could
+          have done was create a separate class for these event handlers, in
+          which case, instead of passing $this to xml_set_object(), we would have
+          passed that other class's object instance variable */
 
           xml_set_object(&$parser, $this);
 
