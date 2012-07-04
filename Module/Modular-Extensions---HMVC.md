@@ -97,7 +97,7 @@ If you add the _remap() method to your controllers you can prevent unwanted acce
  
 [h3]Download[/h3]
 Download new version 5.1: [[File:modular_extensions_5140.zip]] (PHP5 only)
-Download version 4.2: [[File:modular_extensions_4206.zip]]
+Download version 4.3: [[File:modular_extensions_4301.zip]]
  
  
 [h3]Version 5.1[/h3]
