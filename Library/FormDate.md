@@ -7,7 +7,7 @@ FormDate is a class that creates select and option tags for date and time elemen
 [h3]Installation[/h3]
 
 • Code Igniter version 1.5 or newer required.
-• [url=http://lab.rotsen.be/php/ci/formdate016.zip]Download & unzip formdate[/url].
+• [url=http://temp.senhaerens.be/formdate016.zip]Download & unzip formdate[/url].
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
 [h3]Example[/h3]
