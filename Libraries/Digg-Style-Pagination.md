@@ -16,39 +16,41 @@ Benefits
 
 Ok first of all, the updated /system/libraries/Pagination.php file.
 
-[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]
+
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * Code Igniter
- *
- * An open source application development framework for PHP 4.3.2 or newer
- *
- * @package        CodeIgniter
- * @author        Rick Ellis
- * @copyright    Copyright (c) 2006, pMachine, Inc.
- * @license        http://www.codeignitor.com/user_guide/license.html
- * @link        http://www.codeigniter.com
- * @since        Version 1.0
- * @filesource
- */
+* Code Igniter
+*
+* An open source application development framework for PHP 4.3.2 or newer
+*
+* @package        CodeIgniter
+* @author        Rick Ellis
+* @copyright    Copyright (c) 2006, pMachine, Inc.
+* @license        http://www.codeignitor.com/user_guide/license.html
+* @link        http://www.codeigniter.com
+* @since        Version 1.0
+* @filesource
+*/
 
 // ------------------------------------------------------------------------
 
 /**
- * Pagination Class
- *
- * @package        CodeIgniter
- * @subpackage    Libraries
- * @category    Pagination
- * @author        Rick Ellis
- * @link        http://www.codeigniter.com/user_guide/libraries/pagination.html
- */
+* Pagination Class
+*
+* @package        CodeIgniter
+* @subpackage    Libraries
+* @category    Pagination
+* @author        Rick Ellis
+* @link        http://www.codeigniter.com/user_guide/libraries/pagination.html
+*/
 class CI_Pagination {
 
-    var $base_url            = ''; // The page we are linking to
-    var $total_rows          = ''; // Total number of items (database results)
-    var $per_page             = 10; // Max number of items you want shown per page
-    var $num_links            =  2; // Number of "digit" links to show before/after the currently viewed page
-    var $cur_page             =  0; // The current page being viewed
+    var $base_url           = ''; // The page we are linking to
+    var $total_rows         = ''; // Total number of items (database results)
+    var $per_page           = 10; // Max number of items you want shown per page
+    var $num_links          =  2; // Number of "digit" links to show before/after the currently viewed page
+    var $cur_page           =  0; // The current page being viewed
     var $first_link           = '&lsaquo; First';
     var $next_link            = '&gt;';
     var $prev_link            = '&lt;';
@@ -57,16 +59,16 @@ class CI_Pagination {
     var $full_tag_open        = '';
     var $full_tag_close        = '';
     var $first_tag_open        = '';
-    var $first_tag_close    = '';
-    var $last_tag_open        = '';
+    var $first_tag_close    = '&nbsp;';
+    var $last_tag_open        = '&nbsp;';
     var $last_tag_close        = '';
-    var $cur_tag_open        = '<b>';
+    var $cur_tag_open        = '&nbsp;<b>';
     var $cur_tag_close        = '</b>';
-    var $next_tag_open        = '';
-    var $next_tag_close        = '';
-    var $prev_tag_open        = '';
+    var $next_tag_open        = '&nbsp;';
+    var $next_tag_close        = '&nbsp;';
+    var $prev_tag_open        = '&nbsp;';
     var $prev_tag_close        = '';
-    var $num_tag_open        = '';
+    var $num_tag_open        = '&nbsp;';
     var $num_tag_close        = '';
 
     /**
@@ -142,7 +144,7 @@ class CI_Pagination {
             // Prep the current page - no funny business!
             $this->cur_page = preg_replace("/[a-z\-]/", "", $this->cur_page);
         }
-        else 
+        else
         {
             $this->cur_page = 1;
         }
@@ -176,7 +178,7 @@ class CI_Pagination {
             $pagination .= $this->first_tag_open.'<a >base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
         }
         else
-            $pagination.= "<span class=\"disabled\">".$this->first_link."</span>"; 
+            $pagination.= "<span class=\"disabled\">".$this->first_link."</span>";
         
         // Render the "previous" link
         if ($this->cur_page > 1)
@@ -185,7 +187,7 @@ class CI_Pagination {
             $pagination .= $this->prev_tag_open.'<a >base_url.$prev.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
         }
         else
-            $pagination.= "<span class=\"disabled\"><</span>"; 
+            $pagination.= "<span class=\"disabled\">&lt;</span>";
         
         
         if ($num_pages < 7 + ($this->num_links * 2))    //not enough pages to bother breaking it up
@@ -285,7 +287,7 @@ class CI_Pagination {
             $pagination .= $this->next_tag_open.'<a >base_url.$next.'">'.$this->next_link.'</a>'.$this->next_tag_close;
         }
         else
-            $pagination.= "<span class=\"disabled\">></span>"; 
+            $pagination.= "<span class=\"disabled\">&gt;</span>";
         
         
         // Render the "Last" link
@@ -294,7 +296,7 @@ class CI_Pagination {
             $pagination .= $this->last_tag_open.'<a >base_url.$num_pages.'">'.$this->last_link.'</a>'.$this->last_tag_close;
          }
         else
-            $pagination.= "<span class=\"disabled\">".$this->last_link."</span>"; 
+            $pagination.= "<span class=\"disabled\">".$this->last_link."</span>";
 
         // Kill double slashes.  Note: Sometimes we can end up with a double slash
         // in the penultimate link so we'll kill all double slashes.
@@ -307,7 +309,11 @@ class CI_Pagination {
     }
 }
 // END Pagination Class
-?&gt;[/code]
+
+/* End of file Pagination.php */
+/* Location: ./system/libraries/Pagination.php */
+
+[/code]
 
 
 Secondly, a new pagination plugin to keep our controller files a bit cleaner
