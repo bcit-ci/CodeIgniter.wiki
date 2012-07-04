@@ -2,7 +2,7 @@ Well guys, after long... here we go!
 
 I released an advanced alpha version of [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testing.
 
-- [b]official website[/b] for downloads and documentation is: [url=http://www.4webby.com/freakauth/]4webby.com/freakauth[/url]
+- [url=http://www.4webby.com/freakauth/]official website[/url]
 
 - [url=http://www.4webby.com/freakauth/documentation]documentation[/url]
 
