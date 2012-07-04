@@ -54,6 +54,9 @@ spl_autoload_register(array('Doctrine', 'autoload'));
 // Load the Doctrine connection
 Doctrine_Manager::connection($db['default']['dsn'], $db['default']['database']);
 
+// Set the model loading to conservative/lazy loading
+Doctrine_Manager::getInstance()->setAttribute('model_loading', 'conservative');
+
 // Load the models for the autoloader
 Doctrine::loadModels(realpath(dirname(__FILE__) . '/..') . DIRECTORY_SEPARATOR . 'models');
 [/code]
