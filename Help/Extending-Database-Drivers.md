@@ -111,3 +111,28 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
         }
         return $this;
       }[/code]
+
+[h4]Extending DB_Cache functionality[/h4]
+You can use the same trick to extend the functionality of the DB_Cache library. Copy the DB_Cache.php file from the system/libraries directory to your APPPATH/libraries directory. Then add this to your MY_Loader library:
+[code]    /**
+     * Database Loader extention, to load our version of the caching engine
+     *
+     * @access    public
+     * @param    string    the DB credentials
+     * @param    bool    whether to return the DB object
+     * @param    bool    whether to enable active record (this allows us to override the config setting)
+     * @return    object
+     */
+    function database($params = '', $return = FALSE, $active_record = FALSE)
+    {
+        // load our version of the CI_DB_Cache class. The database library checks
+        // if this class is already loaded before instantiating it. Loading it now
+        // makes sure our version is used when a controller enables query caching
+        if ( ! class_exists('CI_DB_Cache'))
+        {
+            @include(APPPATH.'libraries/DB_Cache'.EXT);
+        }
+
+        // call the parent method to retain the CI functionality
+        parent::database($params, $return, $active_record);
+    }[/code]
