@@ -14,7 +14,7 @@
 
 [b]Site migrations, relocations and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
-* [i]How do I migrate my existing PHP site to CodeIgniter?[/i]
+* [i]How do I migrate my existing 'normal' PHP site to CodeIgniter?[/i]
 
 [b]CodeIgniter and Ellis Labs and Expression Engine[/b]
 * [i]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/i]
@@ -175,7 +175,7 @@ If your .htaccess mod_rewrite is no longer working -- check that you have [b]All
 
 
 
-[h3]How do I migrate my existing PHP site to CodeIgniter?[/h3]
+[h3]How do I migrate my existing 'normal' PHP site to CodeIgniter?[/h3]
 
 [b]Answer 1 - provided by [url="http://codeigniter.com/forums/member/87583/"]n0xie[/url][/b]
 How we migrated a rather big site:
@@ -192,7 +192,8 @@ Now you can slowly migrate parts of the website. Since the CI controllers take p
 
 One word of caution. This will seriously impact any pagerank google has given to your website, since google doesn’t like redirects. To counter this you can use your .htaccess to rewrite old urls to the ‘oldsite’ subfolder, although the list could become quite large. 
 
-
+[b]Answer 2[/b]
+Read through the [url="/wiki/site_migrate/"]Site Migration[/url] page for an alternative approach.
 
 
 
