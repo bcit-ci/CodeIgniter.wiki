@@ -271,6 +271,8 @@ Designed for humans first and machines second, microformats are a set of simple,
 Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/url]
 Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
+Extending Config: [url=http://codeigniter.com/wiki/Config_Extend_to_Database/] Config Extend to Database[/url] - While looking around for usage and performance examples of application configuration should come from a database or file system. I found an [url=http://weblogs.asp.net/jeff/archive/2006/07/28/Config-versus-Database.aspx]interesting example[/url] between the pros and cons of each. So whipped out the trusty IDE (PHP Eclipse) and whipped up this simple addition to the core of CI.
+
 ------------------------------------------------------------
 
 [size=6][b] MINI-APPLICATIONS[/b][/size]
