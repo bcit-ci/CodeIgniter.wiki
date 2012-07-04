@@ -1,0 +1,27 @@
+<p><img src="http://stensi.com/datamapper/images/datamapper.jpg" alt="DataMapper by stensi.com" /></p>
+
+<h2>DataMapper</h2>
+
+<p>DataMapper is an <a href="http://en.wikipedia.org/wiki/Object-relational_mapping">Object Relational Mapper</a> written in <a href="http://php.net/">PHP</a> for <a href="http://codeigniter.com/">CodeIgniter</a>.  It is designed to map your Database tables into easy to work with objects, fully aware of the relationships between each other.</p>
+
+<h2>Features</h2>
+
+<p>- Everything is an object!<br />
+- Easy to setup, easy to use.<br />
+- Custom Validation on object properties.<br />
+- Lazy Loading (related objects are only loaded upon access).<br />
+- Relations and their integrity are automatically managed for you.<br />
+- One to One, One to Many, and Many to Many relations fully supported.<br />
+</p>
+
+
+<h2>Downloading, Installing and Using DataMapper</h2>
+
+<p>DataMapper is fully documented with instructions on how to get your CodeIgniter installation setup with DataMapper and how you can actually use it.</p>
+<br />
+<p><a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
+<p><a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
+
+<br />
+
+<p>Created by <a href="http://codeigniter.com/forums/member/66997/">stensi</a> of <a href="http://stensi.com">stensi.com</a></p>
