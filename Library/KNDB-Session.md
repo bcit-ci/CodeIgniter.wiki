@@ -10,6 +10,7 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - Config options and flash data are supported (with exception of session encryption).
 - When using with a database, only the session_id is stored in a cookie. Any other data is stored in the database.
 - When using without a database, only the session_id is stored in a cookie. Any other data is stored in a file on the server (as PHP does natively).
+- KNDB Session is written for PHP5 but could be slightly altered to work with PHP4 (most notably the regenerate_id() method)
 
 
 [h2]Differences between KNDB Session and Native Session[/h2]
