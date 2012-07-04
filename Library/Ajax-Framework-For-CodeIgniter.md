@@ -229,7 +229,7 @@ $ajax->warning($hello);
 
 You cannot use more than one message API at the same time because the next message will remove the previous, and you will not be able to see them, except the last one.
 
-Cjax has a handy function that allows you to by pass this behavior, tha wait() function. You may call wait() each time of them is fired as follow:
+Cjax has a handy function that allows you to by pass this behavior, tha wait() function. You may call wait() each time one of them is fired as follow:
 [code]
 $ajax->success($hello);
 
