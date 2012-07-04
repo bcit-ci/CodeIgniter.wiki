@@ -108,7 +108,7 @@ ADD SendNewApplicantNotifications enum('1','0') NOT NULL default '0',
 
 ADD KEY `user_role` (`RoleID`),
 ADD KEY `user_style` (`StyleID`),
-ADD KEY `user_name` (`user_name`); 
+ADD KEY `user_name` (`username`); 
 [/code]
 
 Now you have to give your CI user the same Superadmin rights as the Vanilla Superadmin you created when you first installed Vanilla. Use the following SQL to achieve this and remember that we still need to change the "users" name here if our table uses a different name for "users".
