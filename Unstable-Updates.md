@@ -14,7 +14,7 @@ There is no harm in having this installed if you are running anything below PHP5
 
 This is basic thus far - I may do a similar XML file for the language file....
 
-Issues and bug reports should be noted here: <a href="http://www.codeigniter.com/forums/viewthread/3146">FAL discussion thread</a>.
+Issues and bug reports should be noted here: <a href="http://www.codeigniter.com/forums/viewthread/47679">FAL discussion thread</a>.
 
 Enjoy!
 
