@@ -1,18 +1,18 @@
-[[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Language]]
- 
+[[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Language]] | [[Category:Core::URL]]
+
 This language class extension allows you to automatically prefix all site urls with a language abbreviation that is pre-defined in your config file or from a link and automatically load the corresponding language translation file, the route will then be corrected by the route regex for everything to work as normal. 
  
 Somewhere in the site you can provide the user with links allowing them to change their desired language name. 
-[color=red]http://domain.tld/en/controller/method[/color]
-[color=red]http://domain.tld/es/controller/method[/color]
-[color=red]http://domain.tld/de/controller/method[/color]
+[color=red]http://domain.tld/[b]en[/b]/controller/method[/color]
+[color=red]http://domain.tld/[b]es[/b]/controller/method[/color]
+[color=red]http://domain.tld/[b]de[/b]/controller/method[/color]
  
-application/config/routes.php
+[b]application/config/routes.php[/b]
 [code]//route example: http://domain.tld/en/controller => http://domain.tld/controller
 $route['(\w{2})/(.*)'] = '$2';
 $route['(\w{2})'] = $route['default_controller'];[/code]
 
-application/config/config.php
+[b]application/config/config.php[/b]
 [code]$config['language'] = "english";
 
 //default language abbreviation
@@ -24,7 +24,7 @@ $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
 //ignore this language abbreviation
 $config['lang_ignore'] = "en";[/code]
 
-application/libraries/MY_Language.php
+[b]application/libraries/MY_Language.php[/b]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * URI Language Identifier
@@ -104,19 +104,15 @@ class MY_Language extends CI_Language
 [/code]
 
 [h3]Extending url helper to display links to content in another language[/h3] 
-[[Category:Helpers]]
-[[Category:Language]]
 If you want to display links to another languages for your content, you can extend url helper.
 Add to the config file a few lines like this:
-[code]
-//language descriptions
+[code]//language descriptions
 $config['lang_desc']=array("es"=>"Versión en español",
                            "en" => "English version",
-                           "gl" => "Versión en galego");
-[/code]
+                           "gl" => "Versión en galego");[/code]
 
 Place this file in your application
-MY_url_helper.php
+[b]MY_url_helper.php[/b]
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Alternative languages helper
@@ -182,23 +178,20 @@ and you are ready to use it in your view files:
 &lt;?php echo alt_site_url();?&gt;
 </div> 
 [/code]
-Now suppose that your default language is english and you are visiting, by example,  the spanish version of your web http://example.com/es/mycontroller/myfunction/.  This is what  you will obtain:
-[code]
-<div id="alternative_languages">
+Now suppose that your default language is english and you are visiting, by example, the spanish version of your web http://example.com/es/mycontroller/myfunction/.  This is what you will obtain:
+[code]<div id="alternative_languages">
 <a href="http://example.com/mycontroller/myfunction/">English version</a><br />
 <a href="http://example.com/gl/mycontroller/myfunction/">Versión en galego</a><br />
 </div>[/code]
 
 
-if u want to display images or text u can add to the config file
-
+if you want to display images or text you can add to the config file
 [code]//language use images
 $config['lang_useimg'] = true; //or false to use only text
 [/code]
 
 change MY_url_helper.php to
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Alternative languages helper
 *
