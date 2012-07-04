@@ -10,6 +10,7 @@ Login/logout functionality.
 Registration, with security code image and activation.
 Forgotten password reset.
 Auto-login via cookie.
+Support for multiple languages.
 
 The Sentry system is made up of the following components:
 
@@ -120,9 +121,12 @@ In the Sentry controller, there are two methods (password_check and username_che
 
 You can add new registration fields to your registration form with changes to the config, controller and the views\sentry\register.php view.
 
--> Add a new 'sentry_<your field>_field', 'sentry_<your field>_label' and 'sentry_<your field>_validation_register' properties to the sentry config file.
--> Add the the HTML form elements to the register.view.
--> In the sentry controller do the following:
+-> Add a new 'sentry_<your field>_field' and 'sentry_<your field>_validation_register' properties to the application\config\sentry.php config file.
+-> Add a new 'sentry_<your field>_label' property to the system\languages\sentry_lang.php language file.
+
+-> Add the the HTML form elements to the application\views\sentry\register.php view.
+
+-> In the application\controllers\sentry.php controller do the following:
 -> -> In the additionalFields method, add the following line:
 $fields[$this->config->item('sentry_<your field>_field')] = $this->config->item('sentry_<your field>_field_label');
 -> -> In the additionalRegistrationRules method, add the following line:
