@@ -1,6 +1,9 @@
 Code Igniter bundles a session class, working with cookies and limited database support in version 1.6. Unfortunately, this class stores session userdata directly inside the cookie, even when using the database. 
 This is where NGSession steps in. It stores any userdata also in the database, if a database is being used.
 
+2008/july update: fixed ip address / user agent always checking if using database to only check if set. See this file:
+[[File:Session.php.zip]]
+
 [h2]Overview[/h2]
 - Based on a combination of Codeignitors Session.php in version 1.6 and DBSession.
 - Fully compatible with Codeignitors Session.php in version 1.54 and 1.6 and DBSession.
@@ -12,6 +15,7 @@ This is where NGSession steps in. It stores any userdata also in the database, i
 
 [h2]Download[/h2]
 [[File:NGSession.zip]]
+
 
 [h2]Required database structure[/h2]
 Example Mysql:
