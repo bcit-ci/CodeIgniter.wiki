@@ -26,3 +26,5 @@ function openidverify()
     }
 }
 [/code]
+
+Download library here: [[File:openidrpx-0.9.zip]]
