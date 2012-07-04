@@ -29,8 +29,8 @@ $config['lang_ignore'] = "xx";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright   Copyright (c) Wiredesignz 2009-09-06
-* @version     0.19
+* @copyright     Copyright (c) Wiredesignz 2009-09-07
+* @version         0.20
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -112,6 +112,12 @@ class MY_Language extends CI_Language
     }
 }
 
+/* translate helper */
+function t($line) {
+    global $CI;
+    return ($t = $CI->lang->line($line)) ? $t : $line;
+}
+
 /* Override CI current_url helper (from CI 1.7.0) */
 function current_url() {
     global $URI;
@@ -123,7 +129,10 @@ function current_url() {
 }
 [/code]
 
-[b]Note: Updated URI Language Identifier does load language files[/b]
+[b]Note: Updated URI Language Identifier will try to load a default language file for the selected language.[/b]
+ 
+Added translation helper t() to the library.
+ 
 Use the $config['language'] value or $this->uri->segment(0) to determine the correct language abbreviation when loading your application or module.
 
 [h3]Extending url helper to display links to content in another language[/h3] 
