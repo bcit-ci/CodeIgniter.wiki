@@ -61,7 +61,7 @@ $this->richmail->send();
 This is the same class updated to work with Code Igniter 1.5.3
 [[File:MY_Email.php]]. 
 
-Just drop it into the /application/libraries directory and use as you would use the email class. The only really new thing is calling the inline function.
+Just drop it into the /application/libraries directory and use as you would use the email class.
 
 [code]
 $this->load->library('email');
