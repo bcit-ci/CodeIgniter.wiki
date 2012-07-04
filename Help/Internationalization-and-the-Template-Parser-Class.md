@@ -1,3 +1,8 @@
+[[Category:Internationalization]]
+[[Category:Libraries::Language]]
+[[Category:Templates]]
+[[Category:Views]]
+
 Internationalization, or I18N as it is often abbreviated, is a rather lengthy word that refers to the task of catering products and/or services to suit the various lingual and cultural needs of its users – a process called localization. And one of several components of localization is the translation of text into various languages.
 
 CodeIgniter, like so many other things, makes this task simple through the use of its Language class. The purpose of this class is to provide an interface for loading language-specific strings, and the goal is to allow developers a means to store a list of these commonly used strings or phrases of text and then use them throughout the application where it is necessary to provide translations for them.
@@ -216,8 +221,3 @@ class Example extends Controller {
 ?&gt;[/code]
 
 We've removed the lines where we've specified our variable pairs and effectively replaced it with a single declaration that specifies all of our language strings at once. This solution works the same way as the last one did. Try it out!
-
-[[Category:Internationalization]]
-[[Category:Libraries:Language]]
-[[Category:Templates]]
-[[Category:Views]]
