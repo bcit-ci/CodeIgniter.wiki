@@ -13,24 +13,33 @@ function to_excel($array, $filename='out') {
     header('Content-type: application/vnd.ms-excel');
     header('Content-Disposition: attachment; filename='.$filename.'.xls');
     
+    // Filter all keys, they'll be table headers
+    $h = array();
+    foreach($array as $row)
+        foreach($row as $key=>$val)
+            if(!in_array($key, $h))
+                $h[] = $key;
+    
     echo '<table><tr>';
-    foreach($array[0] as $key=>$val)
+    foreach($h as $key) {
+        $key = ucwords($key);
         echo '<th>'.$key.'</th>';
+    }
     echo '</tr>';
     
-    foreach($array as $key=>$val)
-        _writeRow($val);
+    foreach($array as $val)
+        _writeRow($val, $h);
     
     echo '</table>';
 }
 
-function _writeRow($row, $isHeader=false) {
+function _writeRow($row, $h, $isHeader=false) {
     echo '<tr>';
-    foreach($row as $r) {
+    foreach($h as $r) {
         if($isHeader)
-            echo '<th>'.$r.'</th>';
+            echo '<th>'.utf8_decode(@$row[$r]).'</th>';
         else
-            echo '<td>'.$r.'</td>';
+            echo '<td>'.utf8_decode(@$row[$r]).'</td>';
     }
     echo '</tr>';
 }[/code]
