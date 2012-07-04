@@ -20,7 +20,11 @@ http://domain.com/nl/nieuws
 [b]3) Using multi-language domains[/b]
 
 http://domain.nl/nieuws
+http://domain.nl/en/news
 http://domain.com/news
+http://domain.com/nl/nieuws
+
+(This sounds strange but imagine if you have many domains (like me) using the same website and it is not so simple to just say .com is english and .nl is dutch and at the same time you want it to be possible to have a multi-language domain (each domain) without changing the domain (because the sites have nothing to do with each other for example))
 
 [b]3) Using multi-language text[/b]
 
