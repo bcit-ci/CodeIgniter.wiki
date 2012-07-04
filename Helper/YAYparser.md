@@ -4,6 +4,8 @@
 YAYparser is a regular expression driven YAML parser that is aimed to be small and easy to use.
 
 [b]It is still very new, so it may have some errors or missing features.[/b]
+<br />
+Forum Thread: [url=http://codeigniter.com/forums/viewthread/81069]CodeIgniter Forum[/url]
 
 <h2>Features</h2>
 
