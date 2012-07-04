@@ -49,6 +49,6 @@ There are many, many other configurable options (width, height, stylehseet to us
 
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
-[url=http://www.eluneart.com]Web design company[/url] [url=http://www.avipstore.com/]home decor accessories[/url] [url=http://www.accath.com/]Accessories and Things[/url] [url=http://www.herbalproductslive.com/]Herbal Products[/url] [url=http://www.ebusinesssubmit.com/]Link Building Services[/url] [url=http://www.ebusinesssubmit.com/services/social-bookmarking-submission.html]Social Bookmarking Submission[/url] [url=http://www.ebusinesssubmit.com/services/blog-posting-service.html]Blog Posting Service[/url]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
+[url=http://www.puredissertation.com/]Custom Dissertation[/url] [url=http://www.professays.com/]Custom Essay[/url] 
+[url=http://www.hqessays.com/]Buy Essays[/url]
