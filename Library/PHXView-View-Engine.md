@@ -91,7 +91,9 @@ File name: application/views/layouts/default.php
 &lt;head&gt;&lt;/head&gt;
 &lt;body&gt;
 
-&lt;?=$view ?&gt;
+<p>&lt;?=$layoutData ?&gt;</p>
+
+<p>&lt;?=$view ?&gt;</p>
 
 &lt;/body&gt;
 &lt;/html&gt;
