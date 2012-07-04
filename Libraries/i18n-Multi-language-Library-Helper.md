@@ -6,8 +6,8 @@ This tutorial is about three language things:
 1) Using multi-language websites
 
 http://domain.com [default language]
-http://domain.com/nl
-http://domain.com/de
+http://domain.com/nl/...
+http://domain.com/de/...
 
 2) Using multi-language segments
 
@@ -24,8 +24,8 @@ http://domain.nl (dutch = nl)
 http://domain.com (english = en)
 
 [b]Multi-language:[/b]
-http://domain.nl/en (default dutch = nl, override english = en)
-http://domain.com/nl (default english = en, override dutch = nl)
+http://domain.nl/en/... (default dutch = nl, override english = en)
+http://domain.com/nl/... (default english = en, override dutch = nl)
 
 [b]Multi-segments:[/b]
 http://domain.nl/en/news (default dutch = nl, override english = en, english segments)
@@ -78,7 +78,8 @@ And I will generate the routes and language-files automaticaly. Later more on th
 // default language
 
 // instead "dutch" you can also use "nl_NL" ("english" > "en_UK") etc.
-// don't forget to change the folder names in languages if you choose this
+// don't forget to change the folder names in languages also
+// if you want to use this also as http://domain.com/nl_NL/...
 
 #$config['language']    = 'dutch';
 
@@ -185,6 +186,96 @@ class MY_Config extends CI_Config {
 /* Location: ./system/application/libraries/MY_Config.php */
 
 [/code]
+
+
+[b]application/libraries/MY_Language.php[/b]
+
+[code]
+
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+class MY_Language extends CI_Language {
+
+    /**
+     * Constructor
+     *
+     * @access    public
+     */
+    function MY_Language()
+    {
+        parent::CI_Language();
+        
+        log_message('debug', "MY Language Class Initialized");
+        
+        global $URI;
+        global $CFG;
+        global $RTR;
+        
+        $segment = $URI->segment(1);
+        
+        if ( ! empty($segment))
+        {
+            $languages = $CFG->item('languages');
+            
+            if ($RTR->scaffolding_request === TRUE)
+            {
+                $RTR->uri->segments = $RTR->uri->rsegments;
+            }
+            else if (isset($languages[$segment]))
+            {
+                $language = $languages[$segment];
+                
+                $CFG->set_item('language', $language);
+            }
+        }
+    }
+    
+    // --------------------------------------------------------------------
+    
+    /**
+     * Localize URL
+     * 
+     * @access    public
+     * @param    string    the URI string
+     * @return    string
+     */
+    function localize($uri = '')
+    {
+        global $CFG;
+        
+        if ( ! is_array($uri))
+        {
+            $uri = explode('/', $uri);
+        }
+        
+        if ( ! empty($uri[0]))
+        {
+            $languages = $CFG->item('languages');
+            
+            if (isset($languages[$uri[0]]))
+            {
+                $language = $CFG->item('language');
+                
+                if ($languages[$uri[0]] == $language)
+                {
+                    $uri = array_shift($uri);
+                }
+                
+                return implode('/', $uri);
+            }
+        }
+        
+        return implode('/', $uri);
+    }
+}
+
+// END MY_Language class
+
+/* End of file MY_Language.php */
+/* Location: ./system/application/libraries/MY_Language.php */
+
+[/code]
+
 
 
 
