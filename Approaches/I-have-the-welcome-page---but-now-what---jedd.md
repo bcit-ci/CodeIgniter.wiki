@@ -12,6 +12,7 @@ These are the things I tend to setup
  [b]o[/b]  my .htaccess file is pretty stable now, and it's the first thing I setup
  [b]o[/b]  MY_Controller, with a few functions I would probably use in every project
  [b]o[/b]  MY_Model .. ditto
+ [b]o[/b]  assets directory - for images, javascript and other 'static' stuff
  [b]o[/b]  phpdoc - for automating the documentation of my code
  [b]o[/b]  git - my version control system of choice
  [b]o[/b]  trac - for ticketing and wiki
@@ -41,7 +42,16 @@ $config['index_page'] = "";
 
 [h3]MY_Controller[/h3]
 
+
+
 [h3]MY_Model[/h3]
+
+
+
+[h3]assets directory - for images, javascript and other 'static' stuff [/h3]
+
+
+
 
 [h3]phpdoc - documentation generator[/h3]
 There's two popular PHP documentation utilities out there, and I happen to have discovered [url="http://www.phpdoc.org/"]phpdoc[/url] first.
