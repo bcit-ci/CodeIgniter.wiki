@@ -1,4 +1,4 @@
-<br />
+[[Category:Libraries::Validation]]
 <br />
 [size=6][color=#F93D00]Description[/color][/size]
 <br />
@@ -17,21 +17,21 @@ Let's say we want to assign the [b]_validate_authcode[/b] callback to the [b]aut
 
 
 [b]callback__validate_authcode[/b]
-'_validate_authcode' callback would be into the requested [b]Controller[/b] (the default CI's Form Validation behavior)
+'_validate_authcode' callback located in the requested [b]Controller[/b] (the default CI's callback behavior)
 [code]
 $this->form_validation->set_rules('authcode', '', 'callback__validate_authcode');
 [/code]
 
 
 [b]callback__validate_authcode_model[admin][/b]
-'_validate_authcode' callback would be into the [b]'admin' Model[/b] 
+'_validate_authcode' callback located in the [b]'admin' Model[/b] 
 [code]
 $this->form_validation->set_rules('authcode', '', 'callback__validate_authcode_model[admin]'); 
 [/code]
 
 
 [b]callback__validate_authcode_model[public][/b]
-'_validate_authcode' callback would be into the [b]'public' Model[/b] 
+'_validate_authcode' callback located in the [b]'public' Model[/b] 
 [code]
 $this->form_validation->set_rules('authcode', '', 'callback__validate_authcode_model[public]'); 
 [/code]
@@ -41,8 +41,7 @@ $this->form_validation->set_rules('authcode', '', 'callback__validate_authcode_m
 [size=6][color=#F93D00]Installation[/color][/size]
 
 
-
-1. Download the latest version.
+1. [url=http://margenn-ci-resources.googlecode.com/svn/trunk/libraries/MY_Form_validation.php]Download the latest version[/url]
 2. Copy it to your application libraries folder (example: application/libraries/MY_Form_validation.php)
 
 
@@ -54,7 +53,7 @@ $this->form_validation->set_rules('authcode', '', 'callback__validate_authcode_m
 [b]NOTE:[/b] This is not the whole library source code. Use the downloadable version instead!
 
 
-[b]Snippet of MY_Form_validation.php[/b]
+[b]Snippet from MY_Form_validation.php[/b]
 
 [code]
 // Call the function that corresponds to the rule
@@ -113,7 +112,7 @@ if ($callback === TRUE)
 [/code]
 
 
-[b]Original snippet of Form_validation.php (Lines 580 - 606)[/b]
+[b]Snippet from CI's native Form_validation.php (Lines 580 - 606)[/b]
 
 [code]
 // Call the function that corresponds to the rule
