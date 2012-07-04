@@ -2,6 +2,7 @@
 [[Category:Views]]
 [[Category::Libraries]]
 
+[code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * View Library
@@ -86,3 +87,4 @@ class View
         }
     }
 }
+[/code]
