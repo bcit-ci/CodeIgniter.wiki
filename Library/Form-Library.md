@@ -205,6 +205,11 @@ class Form {
 
   private function build_group ($group, $depth = 0) {
     static $first_run;
+    static $tabindex;
+    if (is_null ($tabindex)) {
+      $tabindex = 1;
+    }
+
 
     // Set the valid attributes and type values
     $valid_attr = array(
@@ -265,7 +270,7 @@ class Form {
           $label = strip_tags($label);
 
           // Create the id and name attributes
-          $idname = sprintf('name="%s" id="%s"', $name, $name);
+          $idname = sprintf('tabindex="%s" name="%s" id="%s"', $tabindex++, $name, $name);
 
           // Add "*" on required items
           $label = isset ($def['required']) && $def['required'] == true
