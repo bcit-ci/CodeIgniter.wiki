@@ -1,7 +1,9 @@
 These methods should work from CI 1.7.2 and higher (maybe also lower)
 
-This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files. For ex. application/languages/dutch/url_lang.php
+Version 0.9 (optimization tips are welcome, CI not in root is not tested)
 
+
+This library / helper uses the default way CI stores language-files.
 
 [size=4][b]This tutorial is about four language things:[/b][/size]
 
@@ -62,7 +64,7 @@ echo lang('news_item', '', '123');
 echo lang('news_items', '', array('123','456'));
 // prints: news item 123 and 456
 
-// OR use i18n() to replace lang(), they do the same, just added for name compatibility with i18n_url()
+// OR use i18n() to replace lang(), they are the same, just added for name compatibility
 
 [/code]
 
@@ -88,12 +90,12 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 
 [/code]
 
-The part "Urls" is only for the controllers (or modules). Automated generated at the bottom of this tutorial...
+The part "Urls" is only for the controllers (or modules).
 
 
 [b]application/config/language.php[/b]
 
-The language setting $config['language'] in config.php is not used, use this config file in stead.
+The language setting $config['language'] in config.php is not used, because it is also in this file and overrides the one in config.php
 
 [code]
 
@@ -103,6 +105,7 @@ The language setting $config['language'] in config.php is not used, use this con
 // don't forget to change the folder names in languages also
 // if you want to use this also as http://domain.com/nl_NL/...
 // don't forget to change the router (\w{2}) to (\w{2}_\w{2})
+// of course if you change, make your change in this config file also
 
 // default language
 
@@ -201,7 +204,280 @@ class MY_Config extends CI_Config {
 
 [code]
 
-Soon...
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+class MY_Language extends CI_Language {
+
+    /**
+     * Constructor
+     *
+     * @access    public
+     */
+    function MY_Language()
+    {
+        parent::CI_Language();
+        
+        log_message('debug', "MY Language Class Initialized");
+        
+        global $CFG;
+        global $RTR;
+        
+        $languages = $CFG->item('languages');
+        
+        $language_url = '';
+        $language_default = array_search($CFG->item('language'), $languages);
+        $language_current = $language_default;
+        
+        // check if language code exists
+        // if yes and scaffolding remove
+        // if yes and is default remove
+        // if yes change language
+        if (isset($RTR->uri->segments[1]))
+        {
+            $segment1 = $RTR->uri->segments[1];
+            
+            // first segment in languages
+            if (isset($languages[$segment1]))
+            {
+                $language_url = $segment1;
+                
+                if ($RTR->scaffolding_request === TRUE)
+                {
+                    $RTR->uri->segments = $RTR->uri->rsegments;
+                }
+                // if url language is default remove first segment
+                else if ($language_url == $language_default)
+                {
+                    $uri = $RTR->uri->segments;
+                    
+                    array_shift($uri);
+                    
+                    $uri = implode('/', $uri);
+                    
+                    header("Location: /" . $uri, TRUE, 302);
+                    exit;
+                }
+                
+                $CFG->set_item('language', $languages[$language_url]);
+                
+                $language_current = $language_url;
+            }
+        }
+        
+        $CFG->set_item('language_url', $language_url);
+        $CFG->set_item('language_default', $language_default);
+        $CFG->set_item('language_current', $language_current);
+    }
+    
+    // --------------------------------------------------------------------
+
+    /**
+     * Load a language file
+     * 
+     * Note: Same as original but if a language file needs to be loaded and
+     * returned and the files is already loaded nothing gets returned. This 
+     * is fixed with remove from loaded lsit first. This way you can load 
+     * (other) language files while one stays active.
+     * If you use HMVC and want this also in the modules the Controller.php
+     * from around line 162 needs to be edited. See HMVC differences:
+     * 
+     * language($langfile, $lang = '')
+     * language($langfile, $lang = '', $return = FALSE)
+     * 
+     * if (in_array($langfile.'_lang'...
+     * if ($return == FALSE && in_array($langfile.'_lang'...
+     * 
+     * parent::language($langfile, $lang);
+     * parent::language($langfile, $lang, $return);
+     * 
+     * CI::$APP->lang->language...
+     * if ($return == TRUE) return $lang; CI::$APP->lang->language...
+     * 
+     * @access    public
+     * @param    mixed    the name of the language file to be loaded. Can be an array
+     * @param    string    the language (english, etc.)
+     * @return    mixed
+     */
+    function load($langfile = '', $idiom = '', $return = FALSE)
+    {
+        if ($return == TRUE)
+        {
+            $langfile_name = str_replace(EXT, '', str_replace('_lang.', '', $langfile)).'_lang'.EXT;
+            
+            if ($key = array_search($langfile_name, $this->is_loaded, TRUE))
+            {
+                unset($this->is_loaded[$key]);
+            }
+        }
+        
+        return parent::load($langfile, $idiom, $return);
+    }
+    
+    
+    // --------------------------------------------------------------------
+
+    /**
+     * Fetch a single line of text from the language array
+     * 
+     * Note: CI returns nothing if line for given language is not found. 
+     * This function does exactly the same as the original one but two 
+     * params are added. First param to add sub-segments to the line.
+     * Second to override the debug_language set in config. With debug
+     * TRUE the line returns [line] instead of nothing when no match in 
+     * the language files is found. Debug is FALSE for i18n_url().
+     * 
+     * @access    public
+     * @param    string    $line     the language line
+     * @param    string
+     * @param    string
+     * @param    bool    override config debug setting
+     * @return    string
+     */
+    function line($line = '', $param = '', $debug = NULL)
+    {
+        if ($line == '') return FALSE;
+        
+        global $CFG;
+        
+        $language_debug = ($CFG->item('language_debug') == NULL) ? FALSE : $CFG->item('language_debug');
+        
+        if (isset($this->language[$line]))
+        {
+            $line = $this->language[$line];
+            
+            if ($param != '')
+            {
+                if (is_array($param))
+                {
+                    $line = vsprintf($line, $param);
+                }
+                else
+                {
+                    $line = sprintf($line, $param);
+                }
+            }
+        }
+        else if (($language_debug == TRUE && $debug !== FALSE) || $debug == TRUE)
+        {
+            log_message('error', 'Language: unknown line [' . $line . '] in ' . $_SERVER['REQUEST_URI']);
+            
+            $line = "[" . $line . "]";
+        }
+        else
+        {
+            return FALSE;
+        }
+        
+        return $line;
+    }
+    
+    // --------------------------------------------------------------------
+    
+    /**
+     * I18n, change, add or remove language code in front of the url
+     * depanding on the second param "language" and the current language
+     * Also change the uri segments to the right language if exists
+     * 
+     * @access    public
+     * @param    string    the URI string
+     * @return    string
+     */
+    function i18n($uri = '', $language = '')
+    {
+        if ($uri == '') return FALSE;
+        
+        if ( ! is_array($uri))
+        {
+            $uri = explode('/', trim($uri, '/'));
+        }
+        
+        global $CFG;
+        
+        $languages = $CFG->item('languages');
+        
+        $language_url = $CFG->item('language_url');
+        $language_default = $CFG->item('language_default');
+        $language_current = $CFG->item('language_current');
+        
+        if ($language != '')
+        {
+            // language not in languages (as key)
+            if ( ! isset($languages[$language]))
+            {
+                // language in languages (as value)
+                if ($key = array_search($language, $languages))
+                {
+                    $language = $key;
+                }
+                // language not in languages (at all)
+                else
+                {
+                    $language = '';
+                }
+            }
+        }
+        
+        if (isset($uri[0]))
+        {
+            // first segment in languages
+            if (isset($languages[$uri[0]]))
+            {
+                if ($language == '')
+                {
+                    $language = $uri[0];
+                }
+                
+                array_shift($uri);
+            }
+        }
+        
+        // only if language is set and is not same as current
+        if ($language != '' && $language != $language_current)
+        {
+            $language_new = $this->load('urls', $languages[$language], TRUE);
+            
+            foreach ($uri as $key => $segment)
+            {
+                // get line form current language
+                if ($line = array_search($segment, $this->language))
+                {
+                    $segment = substr($line, 4);
+                }
+                
+                // get value form new line language
+                if (isset($language_new['url_' . $segment]))
+                {
+                    $uri[$key] = $language_new['url_' . $segment];
+                }
+            }
+        }
+        else
+        {
+            foreach ($uri as $key => $segment)
+            {
+                $line = $this->line('url_' . $segment, '', FALSE);
+                
+                $uri[$key] = ($line == NULL) ? $segment : $line;
+            }
+        }
+        
+        if ($language != '' && $language != $language_default)
+        {
+            array_unshift($uri, $language);
+        }
+        else if ($language == '' && $language_current != $language_default)
+        {
+            array_unshift($uri, $language_current);
+        }
+        
+        return implode('/', $uri);
+    }
+}
+
+// END MY_Language class
+
+/* End of file MY_Language.php */
+/* Location: ./system/application/libraries/MY_Language.php */
 
 [/code]
 
@@ -388,74 +664,3 @@ echo anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link');
 // prints: <a href="test123/test123/test123">Link</a>
 
 [/code]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-........... 
-
-[b]application/languages/dutch/url_lang.php[/b]
-
-[code]
-
-$lang['url_forum'] = "prikbord";
-$lang['url_general'] = "algemeen";
-
-[/code]
-
-
-[b]application/languages/english/url_lang.php[/b]
-
-[code]
-
-$lang['url_forum'] = "forum";
-$lang['url_general'] = "general";
-
-[/code]
-
-When you begin coding the line "url_forum" without url_ is the same as text "forum". But later in your project when the line is used everywhere you can still change the text by simply change it in the language-file.
-
-
-i18n() is used for text (not urls) but you can if you would like to use it for urls also. If the line is not found it produces {line} to identify the text is missing. (In the future I would like to rebuild this to show always the default language if line is not found instead of the {line} text.
-
-1) i18n_url('forum')
-2) i18n_url('forum/general')
-3) i18n_url(array('forum','general'))
-
-In dutch produces same as:
-
-1) site_url('prikbord')
-2) site_url('prikbord/algemeen')
-3) site_url('prikbord/algemeen')
-
-In english produces same as:
-
-1) site_url('forum')
-2) site_url('forum/general')
-3) site_url('forum/general')
-
-If a "segment" does not exist, the name used to call the segment is used (when i18n_url() is used.
-
-
-
-....
-
-
-In my case I have a database with three tables: 
-
-Table "url_languages" > columns: lang_id, lang_ci, lang_cc
-Table "url_segments" > columns: urlseg_id, urlsec_first (bool), urlsec_line, urlsec_text
-Table "url_languages" > columns: urllang_id, urlseg_id, lang_id, urllang_text
-
-And I will generate the routes and language-files automaticaly. Later more on this...
