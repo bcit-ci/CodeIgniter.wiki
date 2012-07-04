@@ -1,6 +1,4 @@
-[[Category:Library]]
-[[Category:Library::Community]]
-[[Category:Library::CodeGenerators]]
+[[Category:Library]] | [[Category:Library::Community]] | [[Category:Library::CodeGenerators]]
 This will generate CRUD code and output to one single page. All you need to do is copy/paste the code blocks in each appropriate file and you're set!
 
 libraries/CRUD_Buster.php
