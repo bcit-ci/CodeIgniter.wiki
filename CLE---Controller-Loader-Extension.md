@@ -1,5 +1,3 @@
-<h2>CLE - Controller Loader Extension</h2> 
-
 Controller Loader Extension - allows to work with your controllers within other controllers just the same as you would work with libraries
 
 <h2>Controller Loader Extension requirements:</h2>
