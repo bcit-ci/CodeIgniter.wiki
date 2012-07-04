@@ -3,7 +3,7 @@
 Learn how to use CI code in other PHP applications.
 
 [h3]Warning[/h3]
-Please note that this mechanism may lead to unstable software. If you want a forum or a wiki for a production environment, have a look at [url=http://expressionengine.com/]Expression Engine[/url]. Take a look at the relative [url=http://www.codeigniter.com/forums/viewthread/49423/]forum thread[/url].
+Please note that this mechanism may lead to unstable software. If you want a forum or a wiki for a production environment, have a look at [url=http://expressionengine.com/]Expression Engine[/url]. Take a look at the related [url=http://www.codeigniter.com/forums/viewthread/49423/]forum thread[/url].
 [h3]Purpose[/h3]
 CI allows us to create custom libraries easily. This way we can use some smart classes in our CI applications.
 Now let's use CI in other PHP applications. We will call 'external app' the application in which you want to use some CI code. This is useful if you want to integrate a forum in your website, and use your authentication process. I'm sure you'll find other ideas.
