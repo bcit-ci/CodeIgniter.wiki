@@ -121,3 +121,9 @@ You can use it as is or modify it, but give me some credit if you are going to i
 Have fun and let me know how you used it.
 
 Paulo P. Marinas
+
+
+
+
+Thank you Paulo for this solution... It really helped me a lot.
+I created a plugin (as you suggested) in my system/application/plugins/ folder, but because I needed to show the links produced by your function more than once on a page, I decided to create another little function which takes as parameters the array returned by your function and a $links parameter.
