@@ -1,4 +1,10 @@
+URI helper makes it simpler to get & set associative arrays in the URI. 
+
 I got tired of writing multiple lines of code each time I used the URI library for getting and setting URI arrays. I don't like to pull data from segments by numbers because it limits my flexibility in the way that I call pages & pass variables. I'd much rather pass name/value pairs the URIs than as data in numbered segments. 
+
+I usually set this helper to autoload in the config so that it's always available. I often pass & retrieve success messages & similar simple messages with this. It only cuts down on a few lines of code, but makes me a lot more excited about using URIs to pass name/variable pairs rather than using segments. . Save this to your helper folder with whatever name you'd like to use. I personally use 'uri_message_helper'  Like any helper, when you call it to load use some like: $this->load->helper('uri_message'); 
+
+
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 // this helper simply gets & sets associative URI name/variable pairs
