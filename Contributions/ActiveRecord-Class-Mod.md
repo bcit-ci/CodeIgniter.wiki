@@ -167,3 +167,5 @@ function unserialize ( &$data )
         $data->some_blob = unserialize($data->some_blob);
 }
 [/code]
+
+[[Category:Contributions::Libraries::Database]]
