@@ -11,6 +11,7 @@ if (!defined('BASEPATH')) exit('No direct script access allowed');
 Now create an initialization file that corresponds to your FCKeditor PHP connector class.  In your 'application/init' folder create a file called 'init_fckeditor.php' and add the following code:
 
 [code]
+&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if ( ! class_exists('FCKeditor'))
@@ -21,7 +22,7 @@ if ( ! class_exists('FCKeditor'))
 $obj =& get_instance();
 $obj->fckeditor = new FCKeditor('FCKEDITOR1');
 $obj->ci_is_loaded[] = 'fckeditor';
-
+?&gt;
 [/code]
 
 The FCKeditor connector class should now be available in CI. Now simply load the library from your controller using:
