@@ -91,7 +91,6 @@ system/application/helpers/MY_url_helper.php
         // Loop through all routes to check for back-references, then see if the 
         // user-supplied URI matches one 
         foreach ($routes as $key => $val)
-
         {
             // bailing if route contains ungrouped regex, otherwise this fails badly
             if( preg_match( '/[^\(][.+?{\:]/', $key ) )
@@ -99,7 +98,6 @@ system/application/helpers/MY_url_helper.php
                 
             // Do we have a back-reference?
             if (strpos($val, '$') !== FALSE AND strpos($key, '(') !== FALSE)
-
             {
                 // Find all back-references in custom route and CI route 
                 preg_match_all( '/\(.+?\)/', $key, $keyRefs );
@@ -111,16 +109,18 @@ system/application/helpers/MY_url_helper.php
                 // [ $1 replaced with (:num), for example ].
                 $uriRegex = $val;
                 
-                foreach( $valRefs as $tempKey => $ref ){
+                foreach( $valRefs as $tempKey => $ref )
+                {
                     if( isset( $keyRefs[$tempKey] ) )
                         $uriRegex = str_replace( $ref, $keyRefs[$tempKey], $uriRegex );
                 }
                 
                 // replace :any and :num with .+ and [0-9]+, respectively
-                $uriRegex = str_replace(':any', '.+', str_replace(':num', '[0-9]+', $uriRegex));
+                $uriRegex = str_replace(':any','.+',str_replace(':num','[0-9]+',$uriRegex));
                 
                 // regex creation is finished.  Test it against uri
-                if (preg_match('#^'.$uriRegex.'$#', $uri)){
+                if (preg_match('#^'.$uriRegex.'$#', $uri))
+                {
                     // A match was found.  We can now build the custom URI
                     
                     // We need to create a custom route back-referenced regex, to plug user's
@@ -155,7 +155,6 @@ system/application/helpers/MY_url_helper.php
             }
             // If there is a literal match AND no back-references are setup, and we are done
             else if($val == $uri)
-
                 return normal_site_url( $key );
         }
         
@@ -164,16 +163,11 @@ system/application/helpers/MY_url_helper.php
     }
 
 
-
-
     function normal_site_url($uri = '')
     {
-
         $CI =& get_instance();
-
         return $CI->config->site_url($uri);
-
     }
 
-
+?&gt;
 [/code]
