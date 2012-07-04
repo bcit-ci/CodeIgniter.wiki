@@ -204,7 +204,10 @@ if (!class_exists('sentry'))
     require_once((file_exists(APPPATH.'libraries/sentry'.EXT) ? APPPATH : SYSTEMPATH).'libraries/sentry'.EXT);
 
 if (file_exists(APPPATH.'config/sentry'.EXT))
+{
+    $config =& $obj->config->config;
     include_once(APPPATH.'config/sentry'.EXT);
+}
 
 $obj =& get_instance();
 
