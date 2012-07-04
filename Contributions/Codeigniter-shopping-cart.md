@@ -35,7 +35,7 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 <p>There are random feature products on the right column. I added links to individual product pages.</p> 
 <h3>Changed admin/products to show more details including categor names</h3>
 <p>Products page shows more details</p>
-<h3>Search function do not pick up inactive products</h3>
+<h3>Search function does not pick up inactive products</h3>
 <h3>Added table-sort function (jQuery) to all the backend pages</h3><p>This enables to sort in both ways, including show rows (10, 20, 30, etc) as well.
 I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for this.
 <h3>Scroll to top</h3>
