@@ -42,7 +42,7 @@ general example :
 partial example : 
 [code]$config['var_layout_main_title'] = 'Hello';[/code]
 
-[b]The general variable gets overwritten by the partial variable with the same name and the partial variable gets overwritten by the controller variable for that partial.[b]
+[b]The general variable gets overwritten by the partial variable with the same name and the partial variable gets overwritten by the controller variable for that partial.[/b]
 [code]
 // config
 $config['var_layout_title'] = 'Hello';
