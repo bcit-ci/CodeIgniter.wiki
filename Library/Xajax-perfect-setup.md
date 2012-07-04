@@ -6,7 +6,7 @@ After trying to install Xajax newest version in CI and found a view articles her
 
 [h3]Installation[/h3]
 [b]1.[/b]Download the latest version on [url=http://www.xajaxproject.org/]Xajax[/url].
-[b]2.[/b]After unzipping the downloaded folder, move all files and sub folders from [b]xajax_core/[/b] to [b]/application/libraries[/b]
+[b]2.[/b]After unzipping the downloaded folder, move all files and sub folders under folder [b]xajax_core/[/b] to [b]/application/libraries[/b]
 [b]3.[/b]Rename the file [b]xajax.inc.php[/b] to [b]xajax.php[/b] to look more like a codeigniter file.
 [b]4.[/b]Create the folder [b]/application/init[/b] and place a newly created that you should call: init_ajax.php
 [code]//example of init_ajax file
