@@ -139,6 +139,8 @@ TweetRoost helps individuals and groups efficiently monitor, assign, categorize,
 
 [h3]Websites using Code Igniter[/h3]
 
+[b][url=http://kanji.ligona.org/]Mainichi Kanji[/url][/b] Is a Kanji dictionary based on CI 1.7.2.
+
 [b][url=http://www.bientek.com/]BienTek[/url][/b] is a computer repair business with a contractor job dispatch system written from the ground-up in CI 1.7.2.
 
 [b][url=http://resipiscent.com/]Resipiscent[/url][/b].  San Francisco experimental record label and the record label CMS that powers it, built on CodeIgniter 1.7.2.
