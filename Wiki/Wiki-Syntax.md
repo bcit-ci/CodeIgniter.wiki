@@ -58,4 +58,4 @@ To create a link to a particular category page, use the following syntax:
 
 [code][[:Category:Parent Category::Child Category]][/code]
 
-Notice colon at the beginning. The above code will not create a category, but rahter display a link to it.
+Notice the colon at the beginning. The above code will not create a category, but rather display a link to it.
