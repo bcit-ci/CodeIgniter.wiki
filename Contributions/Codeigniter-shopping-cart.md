@@ -1,6 +1,6 @@
 [[Category:Libraries::External]]
 <h3>Related articles</h3>
-<h5>Related articles</h5>
+
 <p><a href="http://www.okadadesign.no/blog/?p=956">Codeigniter shopping cart v1.1 Part 4: pages module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=872">Codeigniter shopping cart v1.1 Part 3: menus module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=677">Codeigniter shopping cart v1.1 Part 2: categories module</a></p>
