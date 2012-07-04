@@ -4,6 +4,16 @@ Menu library.
 Will show/hide sub-menus depending on in which, uri->segment the user is browsing.
 Just add it in to autoload.
 
+I call it from the view file like this:
+[code]
+$menu = $this->menu->mkmenu();
+[/code]
+Where ever in the view file you like to have your menu you would enter this:
+[i]Make sure you also load the html helper for ul[/i]
+[code]
+&lt;?=ul($menu,array('class' => 'menu','id' => 'menu'));?&gt;
+[/code]
+
 [code]
 class Menu
 {
