@@ -1,14 +1,21 @@
-[[Category:Libraries]][[Category:Session]]
-
 Native_session library was written for those who prefer to use native PHP session handling features over the original CI session implementation and require additional security.
 
 [h3] Benefits over CI_Session [/h3]
-* hardened against session fixation by cookie id TTL (time to live) - regenerates cookie id automatically every given amount of time (right now configured inside the class)
-* you can use all available PHP session storage drivers (database, memcache, etc.)
+ * hardened against session fixation by cookie id TTL (time to live) - regenerates cookie id automatically every given amount of time (right now configured inside the class)
+ * you can use all available PHP session storage drivers (database, memcache, etc.)
+ * "flash" session attributes (see: "Flash" attributes)
 
 [h3] Usage [/h3]
-* the same as the original CI session library - just load the library and access the session data via session->userdata() and session->set_userdata() methods
-* allows to regenerate cookie id manually by calling session->regenerate_id()
+ * the same as the original CI session library - just load the library and access the session data via session->userdata() and session->set_userdata() methods
+ * allows to regenerate cookie id manually by calling session->regenerate_id()
+
+[h3] Flash attributes [/h3]
+
+You can set the session attribute that will persist only for the next request. The usage is similar to the  session->set_userdata($key, $value), userdata($key):
+ * set_flashdata($key, $value) - sets the flash attribute
+ * flashdata($key) - gets the value of the given flash attribute
+
+The implementation of flash attributes is based on the Native_session session implementation, which means it uses the PHP native session handling features.
 
 [h3] Files [/h3]
 
