@@ -15,8 +15,8 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * Renders partials only (header, content, footer. etc).
  * Allows a plugin or module object to render a partial.
  * 
- * @copyright    Copyright (c) Wiredesignz 2010-10-31
- * @version     0.1
+ * @copyright    Copyright (c) Wiredesignz 2010-11-01
+ * @version     0.2
  * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -65,7 +65,7 @@ class View
     
     public function set($var, $value = NULL) /* store data for this view */
     {
-        ($var) ? (is_array($var)) ? self::$vars = $var : self::$vars[$var] = $value : NULL;
+        ($var) ? (is_array($var)) ? self::$vars = self::$vars + $var : self::$vars[$var] = $value : NULL;
     }
 
     public function __get($partial)
