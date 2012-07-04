@@ -19,7 +19,8 @@ This class enables you to make call to internal and external site with general H
 15. Log and error flag.
 
 [h3]DOWNLOAD[/h3]
-[[File:ProxyLibrary_v1.0.5.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.6.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.5.zip]]
 [[File:ProxyLibrary_v1.0.4.zip]]
 [[File:ProxyLibrary_v1.0.3.zip]]
 [[File:ProxyLibrary_v1.0.2.zip]]
@@ -126,7 +127,6 @@ HTTP (GET, POST, PUT, DELETE), REST and HTTP Authentfication.
 // $request_parameter is array of your GET, POST, PUT or DELETE parameter. eg : array('id' => 1);
 // $request_header_parameter is array of custom HTTP header, it can be API key, oauth stuff, or any of your needs. 
 //     PS : For Basic HTTP Authorization, use : array('auth' => 'username:password'), as params
-$this->proxy->http('POST', 'http://somesite.com/login.php', array('username' => 'username', 'password' => 'password'));
 
 $this->load->library('proxy');
 // An easy example performing basic 'POST' and get the result rendered. 
