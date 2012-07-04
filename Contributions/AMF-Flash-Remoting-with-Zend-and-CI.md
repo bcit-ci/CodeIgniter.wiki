@@ -130,7 +130,7 @@ class Remote extends Controller
 import flash.net.*;
 
 var nc:NetConnection = new NetConnection();
-nc.connect("http://127.0.0.1/www.testsite.com/remote");
+nc.connect("http://www.testsite.com/remote");
 
 var resp:Responder = new Responder(onResult,onError);
 
