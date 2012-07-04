@@ -2,7 +2,7 @@ This article describes a plugin that I wrote that enables GeSHi syntax highlight
 
 [h2]What this Is[/h2]
 
-This is a plugin (aka "hook") for CodeIgniter that will convert anything between <sourcecode>...</sourcecode> tags to GeSHi-higlighted content.  If you're not familiar with GeSHi, you can read more about it at the GeSHi Webiste ([url]http://qbnz.com/highlighter/[/url]).
+This is a plugin (aka "hook") for CodeIgniter that will convert anything between <sourcecode>...</sourcecode> tags to GeSHi-higlighted content.  If you're not familiar with GeSHi, you can read more about it at the GeSHi Website ([url]http://qbnz.com/highlighter/[/url]).
 
 [h2]How to Install[/h2]
 
@@ -34,4 +34,4 @@ If you want to specify a language to highlight the code, simply add an attribute
 
 [h2]More Information[/h2]
 
-I have a more detailed explanation of this plugin at my website: [url]http://caseyamcl.com/resources/geshiForCI[/url]
+I have a more detailed explanation of this plugin at the Google Code site: [url]http://code.google.com/p/geshiforci/[/url]
