@@ -32,7 +32,6 @@ CREATE TABLE IF NOT EXISTS `users_tv_shows` (
   PRIMARY KEY (`id`)
 ) ENGINE=MyISAM  DEFAULT CHARSET=latin1 AUTO_INCREMENT=6 ;
 
-
 INSERT INTO `users_tv_shows` (`id`, `name`) VALUES
 (1, 'Seinfeld'),
 (2, 'Curb Your Enthusiasm'),
@@ -44,11 +43,6 @@ CREATE TABLE IF NOT EXISTS `users_tv_shows_bridge` (
   `id` int(11) DEFAULT NULL,
   `uid` int(11) DEFAULT NULL
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
-
-INSERT INTO `users_tv_shows_bridge` (`id`, `uid`) VALUES
-(1, 1),
-(2, 1),
-(4, 1);
 [/code]
 
 Example usage:
