@@ -75,12 +75,9 @@ class Render
     
     function bypass_view($rushtml)
     {
-        ob_start();
-        echo html_entity_decode($rushtml);
         // PHP 4 requires that we use a global
         global $OUT;
-        $OUT->append_output(ob_get_contents());
-        @ob_end_clean();
+        $OUT->append_output(html_entity_decode($rushtml));
     }
 
     /**
