@@ -12,7 +12,9 @@ The purpose of a master CSS file is to allow you to break your CSS up into more 
 
 To use bundles, simply define them in the config/css.php file.  Calling the library to link any of the individual CSS files in the bundle will cause the entire bundle to be linked.  This allows you to break your CSS into small chunks without the overhead of linking lots of small CSS files (very similar to a master CSS file).  You can do some pretty confusing things if you include the same CSS file in more than one bundle.... I recommend NOT doing that (I've never found a good use for it anyway).
 
-This version adds GZIP but does much less aggressive compression than version 1.  I was very surprised at how much GZIP helped with download times.... fabulous!  There are two ways to implement GZIP for CSS.  The more sophisticated one uses changes to .htaccess, but it does not work on IIS servers under certain configurations (so I am told) and not everyone has access to .htaccess.  So I chose the less sophisticated but more reliable method of changing the CSS files into PHP files and adding some code at the head of the file. 
+Support was added for the 'media' attribute on linked CSS.  I haven't tested this extensively.  Give it a try... tell me what happens.
+
+This version adds GZIP but does much less aggressive compression than version 1 (the aggressive compression in version 1 created some problems).  I was very surprised at how much GZIP helped with download times.... fabulous!  There are two ways to implement GZIP for CSS.  The more sophisticated one uses changes to .htaccess, but it does not work on IIS servers under certain configurations (so I am told) and not everyone has access to .htaccess.  So I chose the less sophisticated but more reliable method of changing the CSS files into PHP files and adding some code at the head of the file. 
 
 I've tested this in Firefox 2, IE 7, Safari 3 and Opera 9.
 
