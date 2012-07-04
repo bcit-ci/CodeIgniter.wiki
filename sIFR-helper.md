@@ -59,5 +59,8 @@ HERE ARE THE DEFAULT VALUES :
 */
 [/code]
 
+Download HERE
+[url=http://codeigniter.com/wiki/File:sIFR_helper.zip/]sIFR Helper Download[/url]
+
 Enjoy ..
-Amr Tamimi - Brainythink :)
+Amr Numan Tamimi - brainythink :)
