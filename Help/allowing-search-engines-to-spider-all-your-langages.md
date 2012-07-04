@@ -10,7 +10,9 @@ index_french.php and
 index_english.php
 
 Then, in each of those files you created, add this at line 46
-[code]    $language_index    = "english"; //allowed values are those for which you have language files properly installed in CI[/code]
+[code]    $language_index    = "english"; 
+//allowed values are those for which you have language files properly installed in CI
+//change english for the language pertinent to this file[/code]
 
 Then, add
 [code]define('APP_LANGUAGE', $language_index);[/code]
