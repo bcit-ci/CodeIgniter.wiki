@@ -5,15 +5,12 @@ The point of this article is to develop some kind of IMAP functionality to CI, t
 Also to make a Class with the most used functions in building a webmail service.
 
 
-
-
-/* Controller: Mail */
-
 [code]
 
 &lt;?php
 
-    
+    /* Controller: Mail */
+
     class Mail extends Controller {
         
 
