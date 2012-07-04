@@ -9,6 +9,8 @@ if you explain how you managed to do so in a week or two.
 [b]REQUIREMENTS[/b]
 This integration of Vanilla needs to [[dip into CI]], CI 1.5.1 or 1.5.2, [[Freakuth light authentication API]] and [url=http://getvanilla.com]Vanilla[/url].
 
+[url=http://codeigniter.com/forums/viewthread/51174/]forum thread[/url]
+
 The following steps are based on [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress]this article[/url].
 
 [b]VANILLA INSTALL[/b]
