@@ -204,7 +204,7 @@ $this->db->cache_delete_all($mode);
 
 Well, say you want to cache this query:[code]$query = $this->db->get('table_name');[/code]
 
-You could now either cache it connected to a controller function (URI) (if the query was run from a controller, which it normaly shouldn't), like:[code]$this->db->controller_cache_on();
+You could now either cache it connected to a controller function (URI) (if the query was run from a controller, which you shouldn't have in first place), like:[code]$this->db->controller_cache_on();
 $query = $this->db->get('table_name');
 $this->db->cache_off();[/code]
  
@@ -214,14 +214,13 @@ $query = $this->db->get('table_name');[/code]
 Or connected to a table (this one uses Active Record), like:[code]$this->db->ar_table_cache_on();
 $query = $this->db->get('table_name');
 $this->db->cache_off();[/code]
-
+ 
 Or connected to a table (this time with a custom query), like:[code]$this->db->table_cache_single('my_table');
 $query = $this->db->query('SELECT name FROM my_table LIMIT 1');[/code]
-
+ 
 And last connected to a key (just like storing it in an associative array), like:[code]$this->db->key_cache_single('my_key');
 $query = $this->db->query('SELECT name FROM my_table LIMIT 1');[/code]
-
-
+ 
 [size=4][color=red][b]Note: [/b][/color][/size]
  
 1. Functions ending with [b]"cache_single(…)"[/b] have parameters and run [b]$this->db->cache_off()[/b] automatically once a query has been sent.
@@ -229,7 +228,7 @@ $query = $this->db->query('SELECT name FROM my_table LIMIT 1');[/code]
  
 2. Functions ending with [b]"cache_on(…)"[/b] have no parameters (they gather all necessary data themselves). They need to be turned of manually by running [b]$this->db->cache_off()[/b].
 [i](They work just the way like CI's [b]"$this->db->cache_on()"[/b] used to)[/i]
-  
+ 
 [b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=4][b]These are the functions I either added or modified in DB_driver.php:[/b][/size]
