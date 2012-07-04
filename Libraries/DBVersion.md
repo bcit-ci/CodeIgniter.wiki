@@ -16,7 +16,7 @@ DBVersion is a database versioning tool, used to keep track of database changes.
         <alterColumn name="table.column" renameto="table.newcolumn" type="varchar(10)" />
         <alterTable name="table" renameto="nytabell" />
         <execute>&lt;![CDATA[
-            SELECT * FROM any_sql_data
+            INSERT INTO table (col1,col2) VALUES ...
         ]]></execute>
     </version>
     
