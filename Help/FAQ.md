@@ -16,13 +16,13 @@ A. There are several approaches to this design problem.
 First, basic information on views and the optional third 'return' parameter: [url=http://www.codeigniter.com/wiki/Displaying_Multiple_Views/]http://www.codeigniter.com/wiki/Displaying_Multiple_Views/[/url]
 Coolfactor's View Library is one solution to nesting views in a tidy way. [url]http://codeigniter.com/forums/viewthread/49910/[/url]
 Gyorgy Fekete's View library similar to Coolfactor's
-[url]http://codeigniter.com/forums/viewthread/62366/[/url]
+[url]http://codeigniter.com/forums/viewthread/62366/[/url] with the differences spelled out in the thread.
 Another place to get advice if you don't want to add a new library is Rick Ellis' original thread on the subject (Embedding Views within Views). [url]http://codeigniter.com/forums/viewthread/44916/[/url]
 Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses CI's hooks system:
 [url=http://codeigniter.com/forums/viewthread/57902/]Yield using hooks - http://codeigniter.com/forums/viewthread/57902/[/url]
 Another similar approach using a basic class rather than a class as a hook: [url=http://codeigniter.com/wiki/layout_library/]http://codeigniter.com/wiki/layout_library/[/url]
 A thread where esra lists a few threads on this topic: [url=http://codeigniter.com/forums/viewthread/57965/]http://codeigniter.com/forums/viewthread/57965/[/url]
-Another view library that is similar to coolfactor's [url=http://codeigniter.com/forums/viewthread/62366]( http://codeigniter.com/forums/viewthread/62366 )[/url] with the differences spelled out in the thread.
+
 
 [b]Q. Can I cache only certain parts of a page? [/b]
 
