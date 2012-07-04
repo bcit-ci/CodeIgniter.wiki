@@ -171,3 +171,5 @@ if ($login_successful) {
 [/code]
 
 This makes it so when they go to a password-required page, eg, "foo/bar", they are redirected to the login page. Upon successful login, they are redirected back to "foo/bar", which makes for a nice user experience - eg, they can bookmark that page, and even if they need to login, they don't have to navigate there again.
+
+[[Category:Libraries]]
