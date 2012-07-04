@@ -3,14 +3,15 @@ But as soon as you have a [b]model that's shared[/b] by a handful of controllers
 
 Just take a model for generating the data for a tag cloud that's displayed on every page.
 You would end up with dozens of duplicates and handling those caches would suck as hell.
-
+ 
 [url=http://codeigniter.com/forums/viewthread/78146/]See this topic for discussion[/url]
-
-Well, the best approach would probably be to let the user choose their preferred DB caching mechanism from a list of options like:
+ 
+I got pretty sick of this and thus I kind of re-wrote CI's entire caching storage mechanisms.
+Using my code CI now supports [b]four[/b] different ways to cache database queries.
 
 # # # # #
 
-1. [b][size=4]Controller[/size][/b]-based for controllers-centric and fairly [b]simple projects[/b] with mostly independent controllers.
+[size=4]1. [b]Controller[/b][/size]-based for controllers-centric and fairly [b]simple projects[/b] with mostly independent controllers.
 [color=green][i](already available in CI 1.6.x)[/i][/color]
 No further code would be necessary.
 
@@ -19,7 +20,7 @@ Cache files would be stored like this:
 
 # # # # #
 
-2. [b][size=4]Model[/size][/b]-based for model-centric and [b]semi-complex projects[/b] with controllers sharing the same model.
+[size=4]2. [b]Model[/b][/size]-based for model-centric and [b]semi-complex projects[/b] with controllers sharing the same model.
 [color=red][i](not yet available in CI 1.6.x)[/i][/color]
 
 Cache files would be stored like this:
@@ -32,7 +33,7 @@ The code for this mechanism would be quite similar to the controller-based appro
 
 # # # # #
 
-3. [b][size=4]DBTable[/size][/b]-based for all of us who want the [b]best possible performance[/b] and [b]most advanced caching management[/b].
+[size=4][b]3. DBTable[/b][/size]-based for all of us who want the [b]best possible performance[/b] and [b]most advanced caching management[/b].
 [color=red][i](not yet available in CI 1.6.x)[/i][/color]
 
 Cache files would be stored like this:
