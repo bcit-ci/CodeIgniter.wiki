@@ -137,10 +137,10 @@ class Browser extends Controller {
 <h2>&lt;?='/'.$path_in_url?&gt;</h2>
 &lt;?php
     $prefix = $controller.'/'.$virtual_root.'/'.$path_in_url;
-    foreach( $dirs as $dir )
+    if (!empty($dirs)) foreach( $dirs as $dir )
         echo 'd <a href="/'.site_url($prefix.$dir['name']).'">'.$dir['name'].'</a>'.'<br>';
 
-    foreach( $files as $file )
+    if (!empty($files)) foreach( $files as $file )
         echo '<a href="/'.site_url($prefix.$file['name']).'">'.$file['name'].'</a>'.'<br>';
 ?&gt;
 [/code]
