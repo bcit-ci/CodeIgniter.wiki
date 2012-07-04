@@ -30,7 +30,7 @@ Things you can expect to learn in here:
 
 [b]The approaches:[/b]
 
- [b]o[/b]  [[I have the welcome page - but now what - jedd | Jedd's take]] - using a master view, and extending MY_Controller,
+ [b]o[/b]  [[I have the welcome page - but now what - jedd | Jedd's take]] - MY_Controller & MY_Model extensions, view sub-directories, version tracking with git, phpdoc ...
  [b]o[/b]  [[I have the welcome page - but now what - yournamehere | Your take?]] -description of your approach goes here ...
 
 
