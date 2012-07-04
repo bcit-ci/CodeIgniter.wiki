@@ -64,9 +64,6 @@ class MY_Language extends CI_Language
                 {
                     $uri_string = str_replace("/{$lang_abbr}", '', $uri_string);
                 }
-        
-                /* prefix forward-slash to content in uri_string */
-                $uri_string = ($uri_string == '') ? '' : '/'.$uri_string;
                 
                 /* redirect after inserting language id */
                 header("Location:".$base_url.$index_page.$uri_string);
