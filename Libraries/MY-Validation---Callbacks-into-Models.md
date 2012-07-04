@@ -67,7 +67,7 @@ class MY_Validation extends CI_Validation
         }
     
         // Load the language file containing error messages
-        $parent->lang->load('validation');
+        $parent->load->language('validation');
                             
         // Cycle through the rules and test for errors
         foreach ($this->_rules as $field => $rules)
