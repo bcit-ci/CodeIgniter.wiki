@@ -2,9 +2,9 @@ This is a solution for people that are looking for a way to keep associated mode
 
 [h3]Installaion[/h3]
 
-It uses two extended core classes; MY_Loader and MY_Router, both of which should be placed in your application/libraries/ folder.
+It uses two extended core classes; [b]MY_Loader[/b] and [b]MY_Router[/b], both of which should be placed in your [b]application/libraries/[/b] folder.
 
-You will also need to create the application/modules/ folder.
+You will also need to create the [b]application/modules/[/b] folder.
 
 [b]application/libraries/MY_Loader.php[/b]
 [code]&lt;?php
@@ -162,10 +162,30 @@ class MY_Router extends CI_Router
 ?&gt;[/code]
 
 [h3]How to use[/h3]
-A module consists of at least one controller and might include a number of models and/or views. These must be placed in the application/modules/MODULENAME/ folder (with MODULENAME being the name of your module, ie. blog, forum, etc).
+A module consists of at least one controller and might include a number of models and/or views. These must be placed in the [b]application/modules/MODULENAME/[/b] folder (with [b]MODULENAME[/b] being the name of your module, ie. blog, forum, etc).
 
-The files must be places in the following folders:
+The files must be placed in the following folders:
 
-/system/application/modules/MODULENAME/models/
+[b]/system/application/modules/MODULENAME/models/
 /system/application/modules/MODULENAME/views/
-/system/application/modules/MODULENAME/controllers/
+/system/application/modules/MODULENAME/controllers/[/b]
+
+Your controllers will then be accessible as [b]www.example.com/MODULENAME/CONTROLLER/METHOD[/b].
+
+Consider this URI:
+
+[b]www.example.com/blog/entries/view/[/b]
+
+In the above example, CI will open the [b]application/modules/blog/controllers/entries.php[/b] controller and call the [b]view[/b] method within it.
+
+However, an URI like this:
+
+[b]www.example.com/blog/[/b]
+
+Will only look for the controller with the same name as the module, ie. [b]application/modules/blog/controllers/blog.php[/b] controller and call the [b]index[/b] method.
+
+In order to let you call methods from your default controller (the one with the same name as your module, application/modules/blog/controllers/blog.php), CI will in fact handle this URI:
+
+[b]www.example.com/blog/entries/view/[/b]
+
+By first looking for a method called entries in [b]application/modules/blog/controllers/blog.php[/b] and then for a [b]application/modules/blog/controllers/entries.php[/b] and call its [b]view[/b] method.
