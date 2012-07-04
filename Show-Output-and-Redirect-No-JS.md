@@ -1,6 +1,6 @@
-In a project I am working on I wanted to be able to do a redirect that would allow output to be displayed to the user; but I didn't want to use Javascript.
+In a project I am working on I wanted to be able to do a redirect that would allow output to be displayed to the user before redirecting; but I didn't want to use Javascript.
 
-The CI redirect function in the URL helper did the majority of the work; all I had to do was make a slight modification (yes, I know you aren't supposed to alter the Core files, however, I didn't believe that this tiny modification required making a completely new file)
+The CI redirect function in the URL helper did the majority of the work; all I had to do was make a couple of slight modifications.
 
 As you can see in the original code
 [code]
@@ -15,9 +15,9 @@ if ( ! function_exists('redirect'))
         
         switch($method)
         {
-            case 'refresh'    : header("Refresh:0;url=".$uri);
+            case 'refresh': header("Refresh:0;url=".$uri);
                 break;
-            default            : header("Location: ".$uri, TRUE, $http_response_code);
+            default: header("Location: ".$uri, TRUE, $http_response_code);
                 break;
         }
         exit;
@@ -26,30 +26,27 @@ if ( ! function_exists('redirect'))
 
 [/code]
 
-The function simply exits.
+The function simply exits the entire script and doesn't allow for you to show any output, nor give it any kind of delay.
 
-For my solution I replaced the above with the following:
+For my solution I created MY_url_helper.php in applications/helpers with the following:
 [code]
-if ( ! function_exists('redirect'))
-{
-    function redirect($uri = '', $method = 'location', $http_response_code = 302, $time = 0, $exit = true)
-    {
-        if ( ! preg_match('#^https?://#i', $uri))
-        {
-            $uri = site_url($uri);
-        }
-        
-        switch($method)
-        {
-            case 'refresh':header("Refresh:$time;url=".$uri);
-            break;
-            default: header("Location: ".$uri, TRUE, $http_response_code);
-                break;
-        }
-        if( $exit == false )
-            return;
-        else
-            exit;
+if ( ! function_exists('redirect')) {
+    function redirect($uri = '', $method = 'location', $http_response_code = 302,$time=0,$exit=true) {
+    if ( ! preg_match('#^https?://#i', $uri)) {
+        $uri = site_url($uri);
+    }
+    
+    switch($method) {
+        case 'refresh':
+            header("Refresh:$time;url=".$uri);
+        break;
+        default: header("Location: ".$uri, TRUE, $http_response_code);
+        break;
+    }
+    if($exit === false) // i chose to use false here to make sure the programmer actually enters false in the function call.
+        return;
+    else
+        exit;
     }
 }
 [/code]
