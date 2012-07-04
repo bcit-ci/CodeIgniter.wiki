@@ -60,7 +60,7 @@ The zip file contains the Auth and the DBSession library files. Simple unzip the
 If you have a non-standard installation, I would recommend installing the DBSession and Auth libraries to the system\libraries folder so that is is available across applications.  The init script can handle the auth system being in either the application or system libraries folder. 
 
 Autoload the following core libraries by editing the $autoload[’core’] array in your application\autoload.php config:
-'database', 'dbsession', 'authlib'
+'database', 'db_session', 'authlib'
 
 Autoload the following helpers by editing the $autoload[’helper] array in your application\autoload.php config:
 'array', 'form', 'auth', 'url'
