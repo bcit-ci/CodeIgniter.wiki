@@ -1,5 +1,3 @@
-[[DB_Session]]
-
 Code Igniter bundles a session class, working with cookies. Unfortunately, this class stores session data directly inside the cookie, thus allowing the client to see and edit those data. Here is a replacement class that stores data in the database.
 
 [h3]1/ Using the class[/h3]
