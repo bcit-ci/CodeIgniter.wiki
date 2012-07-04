@@ -317,7 +317,7 @@ $hst_dec = '0.'.$hst_calc;
  font-weight:bold;
     padding: 5px;}
 &lt;/style&gt;
-<h6>Your Cart</h6><br />
+<h6>&lt;?=$heading?&gt;</h6><br />
 &lt;?php echo form_open('paypal_gateway/updatecart'); ?&gt;
 <table class="cart">
 <tr>
@@ -326,6 +326,7 @@ $hst_dec = '0.'.$hst_calc;
   <th>Item Price</th>
   <th>Tax</th>
   <th>Sub-Total</th>
+  <th>Sub-Total-Discount</th>
 </tr>
 &lt;?php $i = 1; ?&gt;
 &lt;?php foreach($this->cart->contents() as $items): ?&gt;
@@ -355,6 +356,7 @@ $hst_dec = '0.'.$hst_calc;
    <td>&lt;?php echo $this->cart->format_number($items['price']); ?&gt;</td>
    <td>&lt;?php echo $tax_total;?&gt;</td>
    <td>$&lt;?php echo $this->cart->format_number($items['subtotal']); ?&gt;</td>
+   <td>$&lt;?php echo $this->cart->format_number($items['subtotal_discount']); ?&gt;</td>
  </tr>
 &lt;?php $i++; ?&gt;
 
@@ -366,13 +368,24 @@ $hst_dec = '0.'.$hst_calc;
 &lt;?php echo form_close();?&gt;
 &lt;?=form_open('paypal_gateway/place_order');?&gt;
 <fieldset>
+&lt;?php if($this->cart->total_items() >= $this->config->item('discount_multiple_items')):?&gt;
+&lt;input type="hidden" name="amount" value="&lt;?php if ($this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total_discount()) == ''):?&gt;0.00&lt;?php else:?&gt;&lt;?php echo $this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total_discount()); ?&gt;&lt;?php endif;?&gt;"&gt;
+&lt;?php else:?&gt;
 &lt;input type="hidden" name="amount" value="&lt;?php if ($this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total()) == ''):?&gt;0.00&lt;?php else:?&gt;&lt;?php echo $this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total()); ?&gt;&lt;?php endif;?&gt;"&gt;
+&lt;?php endif;?&gt;
 &lt;input type="submit" class="submit" name="checkout" value="Place Order" /&gt;
 </fieldset>
 &lt;?=form_close();?&gt;</td>
   <td class="right"><strong>Total</strong></td>
   <td class="right">$&lt;?php echo $this->cart->format_number($this->cart->total()); ?&gt;</td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+  <td class="right"><strong>Discount Total (2 + Items)</strong></td>
+  <td class="right">$&lt;?php echo $this->cart->format_number($this->cart->total_discount()); ?&gt;</td>
+</tr>
+&lt;?php echo $this->cart->total_items();?&gt;
 </table>
 </div>
 [/code]
