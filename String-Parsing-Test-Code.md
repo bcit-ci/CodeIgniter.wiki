@@ -1,4 +1,4 @@
-This code tests the speed of various parsing techniques. It is here in the wiki because the forum does not accept PHP files. enjoy.
+This code tests the speed of various parsing techniques. It is here in the wiki because the forum does not accept PHP files. enjoy. link from this thread: [url=http://codeigniter.com/forums/viewthread/83428/P15/]http://codeigniter.com/forums/viewthread/83428/P15/[/url]
 
 [code]&lt;?php
 error_reporting(E_ALL);
