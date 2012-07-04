@@ -26,9 +26,9 @@ All files necessary for the Language Selection are here:
 
   2. Modify your 'application/config/autoload.php' file:
 [code]...
-$autoload['libraries'] = array('session',[b]'lang_detect'[/b]);
+$autoload['libraries'] = array('session','lang_detect');
 ...
-$autoload['config'] = array([b]'lang_detect'[/b]);[/code]
+$autoload['config'] = array('lang_detect');[/code]
 
   3. Modify your [b]'application/config/lang_detect.php'[/b] file:
 Assign the standard ISO language code and optionally the ISO country code (that the browser sends) to the name of the respective language directory in the array [b]$config['lang_avail'][/b].
@@ -36,23 +36,23 @@ And set one of the language-country codes as default value to [b]$config['lang_d
 
   4. Provide language flag images for each of the supported languages in your site's [b]'img/lang'[/b] directory. The images need to have the names [b]<language>.gif[/b] for the unselected and [b]<language>_sel.gif[/b] for the selected language, e.g. en-uk.gif and en-uk_sel.gif.
 
-  5. Modify all [b]'application/language/<language>/lang_lang.php[b] files of the supported languages so that the tool tips of the flag image buttons show up correctly.
+  5. Modify all [b]'application/language/<language>/lang_lang.php[/b] files of the supported languages so that the tool tips of the flag image buttons show up correctly.
 
   6. Insert the language selection view element into your view file:
 [code]...
-[b]&lt;?=$this->load->view('elements/language');?&gt;[/b]
+&lt;?=$this->load->view('elements/language');?&gt;
 ...[/code]
 
-  7. Ensure that your web page is rendered in UTF-8 character encoding:
+  7. Ensure that your web page is rendered in [b]UTF-8[/b] character encoding:
 [code]&lt;?php
 // get selected language
 $_lang = $this->config->item('lang_selected');
 // send raw HTTP headers to set the content type for MS IE
-$this->output->set_header('Content-Type: text/html; charset=[b]UTF-8[/b]');
+$this->output->set_header('Content-Type: text/html; charset=UTF-8');
 ?&gt;
 ...
 &lt;head&gt;
-  &lt;meta http-equiv='Content-Type' content='text/html; charset=[b]UTF-8[/b]'/&gt;
+  &lt;meta http-equiv='Content-Type' content='text/html; charset=UTF-8'/&gt;
   &lt;meta http-equiv='content-language' content='&lt;?=$_lang;?&gt;'/&gt;
 ...[/code]
 
