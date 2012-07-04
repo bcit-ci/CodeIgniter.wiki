@@ -1,4 +1,4 @@
-[[Category:Contributions::Libraries]] | [[Category:Library::SagePay]]
+[[Category:Contributions::Libraries]] | [[Category:Library::SagePay]] | Author: [url=http://toomanytabs.com]Ollie Rattue[/url]
 
 
 [b]Introduction[/b]
