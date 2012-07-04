@@ -2,7 +2,7 @@
 [[Category:Libraries::Template Engines]]
 
 Author: Jérôme Jaglale (http://maestric.com)
-
+[url=http://maestric.com]Jérôme Jaglale[/url]
 
 [h2]Example[/h2]
 To load a view into a template, instead of
