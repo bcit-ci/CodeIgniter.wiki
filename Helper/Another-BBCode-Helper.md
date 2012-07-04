@@ -127,7 +127,7 @@ function js_insert_bbcode($form_name = '', $form_field = '')
  * @param    string    the text to be parsed
  * @return    string
  */    
-function parse_bbcode($t, $bbcode_to_parse = NULL)
+function parse_bbcode($str, $clear = 0, $bbcode_to_parse = NULL)
 {
     if ( ! is_array($bbcode_to_parse))
     {
@@ -141,11 +141,11 @@ function parse_bbcode($t, $bbcode_to_parse = NULL)
     {        
         for ($i = 1; $i <= $bbcode_to_parse[$key][2]; $i++) // loop for imbricated tags
         {
-            $t = preg_replace($key, $bbcode_to_parse[$key][0], $t);
+            $t = preg_replace($key, $bbcode_to_parse[$key][$clear], $str);
         }
     }
 
-    return $t;
+    return $str;
 }
 
 // ------------------------------------------------------------------------
@@ -159,25 +159,9 @@ function parse_bbcode($t, $bbcode_to_parse = NULL)
  * @param    string    the text to be parsed
  * @return    string
  */    
-function clear_bbcode($t, $bbcode_to_parse = NULL)
+function clear_bbcode($str)
 {
-    if ( ! is_array($bbcode_to_parse))
-    {
-        if (FALSE === ($bbcode_to_parse = _get_bbcode_to_parse_array()))
-        {
-            return FALSE;
-        }        
-    }
-    
-    foreach ($bbcode_to_parse as $key => $val)
-    {        
-        for ($i = 1; $i <= $bbcode_to_parse[$key][2]; $i++) // loop for imbricated tags
-        {
-            $t = preg_replace($key, $bbcode_to_parse[$key][1], $t);
-        }
-    }
-
-    return $t;
+    return parse_bbcode($str, 1);
 }
 
 // ------------------------------------------------------------------------
