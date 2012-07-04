@@ -104,7 +104,7 @@ This, so far, is what our document on output would look like if you opened up th
 [/CODE]
 
 And this is the example as a whole:
-[CODE}
+[CODE]
 // First things first, load it!
 $this->load->library('domlib');
 // Assigning to a var makes it easier for appending elements
