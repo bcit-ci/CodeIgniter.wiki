@@ -55,3 +55,5 @@ I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for t
 <p>http://127.0.0.1/codeigniter_shopping/index.php/welcome/verify</p>
 <p>login name: admin<br />
 password: admin</p>
+
+<a >More articles</a>
