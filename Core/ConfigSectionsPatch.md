@@ -1,3 +1,5 @@
+[[Category:Patches]]
+
 This is a patch for the config::load() behaviour that applies to 1.3.0 to 1.3.3 of Code Igniter:
 
 Adds another parameter $use_sections to load() to load a config file into its own section. If false, it loads into the 'global' config values like normal. If true, it creates a new global value based on the name of the file, which is an array containing the contents of the config file. Default is to not use sections.
