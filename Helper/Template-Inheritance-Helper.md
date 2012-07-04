@@ -2,7 +2,7 @@
 [[Category:Helpers]]
 
 
-[h2]CONFIGURATION:[/h2]
+[h3]CONFIGURATION:[/h3]
 
 If you are using Code Igniter, you shouldn't have to do anything.
 
