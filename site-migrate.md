@@ -26,10 +26,6 @@ Base controller - the parent class
 class Site_migrate_base extends Controller {
 
     var $default_view_and_method = 'index';
-    // override in the child controller
-    // if you want to change PHP's CWD
-    // to deal with path issues
-    var $use_chdir = FALSE;
     
     function Site_migrate_base()
     {
