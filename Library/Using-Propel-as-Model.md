@@ -4,7 +4,7 @@
 
 This document has not been updated sometime so I will try to complete it from the experience I had with Propel. I have been using Propel 1.3 with CI and it has been working great!!
 
-First, install Propel to your system. I recommend using Propel 1.3 as it uses PDO instead of Creole for DB abstraction and the performance gain is as much as 100% over PDO against Creole.
+First, install Propel to your system. I recommend using Propel 1.3 as it uses PDO instead of Creole for DB abstraction and the performance gain is as much as 100% against Creole.
 
 URL to the Propel-Framework: [url]http://propel.phpdb.org/trac/[/url]
 
