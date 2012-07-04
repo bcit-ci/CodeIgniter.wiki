@@ -13,39 +13,35 @@ This effect can be achieved using various methods, both server and client-side u
 [b]CSS[/b]
 
 [code]
-.tr0 td{ background:#F4B624; color:#000; }
-.tr1 td{ background:#FFFFFF; color:#000; }
+.tr1 td{ background:#F4B624; color:#000; }
+.tr2 td{ background:#FFFFFF; color:#000; }
 [/code]
 
 [b]View[/b]
 
-[code]
-&lt;?php
-$i = 0;
-foreach($result as $row){
-?&gt;
+Make sure the string helper is loaded. It contains a function called [i]alternator()[/i], which is exactly what we need here. This function allows two or more items to be alternated between when cycling through a loop.
 
-<tr class="tr&lt;?php echo ($i & 1) ?&gt;">
+[code]
+&lt;?php foreach ($result as $row) { ?&gt;
+
+<tr class="tr&lt;?php echo alternator('1', '2') ?&gt;">
   <td>&lt;?php echo $row->name ?&gt;</td>
   ...
   <td>&lt;?php echo $row->descriptions ?&gt;</td>
 </tr>
 
-&lt;?php
-$i++;
-}
-?&gt;
+&lt;?php } ?&gt;
 [/code]
 
 [b]Output[/b]
 
 [code]
-<tr class="tr0">
+<tr class="tr1">
   <td>Foo</td>
   ...
 </tr>
 
-<tr class="tr1">
+<tr class="tr2">
   <td>Bar</td>
   ...
 </tr>
