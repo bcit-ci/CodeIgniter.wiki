@@ -19,9 +19,12 @@ With the Blog module you can even start your own blog hosting service since it c
 The Webber Blog module is the right tool for everyone starting from the usual blogger to freelance designers or web agencies. It's very simple to work with but also features many powerful things that you, at any time, can take advantage of and really create wonderful websites. Everything that we needed to build our site was added to the Blog module and we're quite satisfied with [url=http://www.drsoft.com]the results[/url]. 
 
 
-[h2]Homepage url[/h2]
+[h2]Further reading[/h2]
 
-http://www.drsoft.com/p/Blog-22.html
+[url=http://www.drsoft.com/p/Blog-22.html]Project url[/url]
+[url=http://www.drsoft.com/p/Blog-22.html#features]Features page[/url]
+[url=http://www.drsoft.com/forum/forumdisplay.php?f=9]Support page[/url]
+
 
 [[Category:Contributions::Applications::Blogs]]
 [[Category:Contributions::Libraries::Blogs]]
