@@ -3,6 +3,7 @@
 
 [h4]CREDITS:[/h4]
 [b]Author: [url=http://pinoytech.org/]Thorpe Obazee[/url]
+Updated for 2.0.x: Coccodrillo
 The original HTML Purifier package [url=http://htmlpurifier.org/]http://htmlpurifier.org/[/url][/b]
 
 htmlpurifier_helper.php
