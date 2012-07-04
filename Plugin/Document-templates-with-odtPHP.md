@@ -1,3 +1,5 @@
+[[Category:Plugins]]  
+
 If you want to generate documents from your data (database, xml or any other source), I've found that odtPHP does a very good job. So here is a simple tutorial on how to use this library.
 
 
