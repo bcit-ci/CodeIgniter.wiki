@@ -12,9 +12,17 @@ The files used are:
 
 [b]
 application>config>assets.php
-application>controllers>asset.php
+application>controllers>asset_controller.php
 application>libraries>Assets.php
 [/b]
+
+[h3]
+And then just add in a simple route in our application>config>routes.php file.
+[/h3]
+
+[code]
+$route["asset/:any"] = "asset_controller/index";
+[/code]
 
 [h3]
 application>config>assets.php
