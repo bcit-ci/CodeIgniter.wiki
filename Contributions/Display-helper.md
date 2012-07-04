@@ -48,7 +48,7 @@ function display($value,$default)
 }
 /* 
 | ----------------------------
-| check if value is not the same as the default value
+| check if value is (not) the same as the default value
 | ----------------------------
 */
 function is_default($value,$default)
