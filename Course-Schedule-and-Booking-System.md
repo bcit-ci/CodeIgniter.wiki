@@ -15,12 +15,11 @@
 
 
 You can play around with the demo. The demo will be reset every thirty minutes.
-<div class="clearboth">&nbsp;</div> 
-<h4 class="download floatleft">
+<h4>
 <a href="http://websiteclub.skagerak.org/booking/index.php/auth/login" target="_blank">Back-end Demo</a></h4> 
-<h4 class="download floatleft">
+<h4>
 <a href="http://websiteclub.skagerak.org/booking/index.php/fitness" target="_blank">Front-end Demo</a></h4> 
-<h4 class="download floatleft"><a href="http://www.okadadesign.no/blog/downloads/#booking">Download page</a></h4> 
+<h4><a href="http://www.okadadesign.no/blog/downloads/#booking">Download page</a></h4> 
 <div class="clearboth">&nbsp;</div> 
 <p><u>Login details</u><br /> 
 admin: admin(at)gmail.com and pw: admin007 <br /> <br /> 
