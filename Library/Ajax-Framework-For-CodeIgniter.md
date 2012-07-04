@@ -322,7 +322,7 @@ application/response/test.php
 
 [b]Watch Video Demonstration[/b]
 [quote]
-http://www.youtube.com/watch?v=KCJkcLEK-X4
+[url]http://www.youtube.com/watch?v=KCJkcLEK-X4[/url]
 [/quote]
 
 One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging. And will keep counting them with the $adder variable.
