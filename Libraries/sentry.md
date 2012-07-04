@@ -26,6 +26,8 @@ The Sentry system is made up of the following components:
 
 * View in the system\application\views\sentry
 
+* Sample Welcome controller and welcome_message view that shows simple usage.
+
 [h3] Requirements [/h3]
 
 Requires:
