@@ -1,4 +1,4 @@
-[[Category:Helpers::Microformats]] | [[Category:Helpers::Community]]
+[[Category:Helper::Microformats]] | [[Category:Helper::Community]]
 [h3]Microformats[/h3]
 Designed for humans first and machines second, [url=http://microformats.org/]microformats[/url] are a set of simple, open data formats built upon existing and widely adopted standards. 
 This helper is meant to ease the creation of various well known microformats.  Currently, the most popular [url=http://microformats.org/wiki/hcard]hCard format[/url] is supported.
