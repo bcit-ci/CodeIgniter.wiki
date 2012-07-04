@@ -45,7 +45,7 @@ FreakAuth_light includes:
 Let’s say that FreakAuth_light is much better in terms of performance than Auth that just for a login runs 9 queries!
 And, more important, more secure!
 
-Test it and post your feedbacks on the [url=http://www.codeigniter.com/forums/viewthread/3146/]official forum[/url]!
+Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewthread/47679/]official forum[/url]!
 
 [b]COMMUNITY UPDATES (unstable)[/b]
 
