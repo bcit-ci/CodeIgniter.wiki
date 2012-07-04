@@ -15,7 +15,7 @@ The core security principles were inspired by [url=http://cookies.lcs.mit.edu/pu
     - A username
     - A password
     - A user identifier (could be username!)
-[b]2) Unobtrusive to Controller[/bo
+[b]2) Unobtrusive to Controller[/b]
   * Only requires one call from the Controller to start
   * Only requires one method be implemented by the Controller
 [b]3) Must work in absence of cookies[/b]
