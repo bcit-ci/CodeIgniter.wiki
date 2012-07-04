@@ -112,3 +112,5 @@ EOS;
 
 The above code generate this url as the img src:
 http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA
+Which looks like this:
+[[Image:gchart.png]]
