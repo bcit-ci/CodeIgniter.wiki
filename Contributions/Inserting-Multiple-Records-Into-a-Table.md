@@ -15,8 +15,8 @@ This solution has successfully prepared a 10,000 row insertion (complete with es
 An example call would look like:
 
 [code]
-/* Prepare some fake data (1000 rows, 40,000 values total) */
-$rows = array_fill(0, 1000, array("That's", "All", "Folks!", 0));
+/* Prepare some fake data (10000 rows, 40,000 values total) */
+$rows = array_fill(0, 10000, array("That's", "All", "Folks!", 0));
 
 /* Execute the base class method that is now available, insert_rows() */
 $this->insert_rows('table_name', array('ColA', 'ColB', 'ColC', 'ColD'), $rows);
