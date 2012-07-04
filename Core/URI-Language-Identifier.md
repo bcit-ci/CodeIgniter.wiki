@@ -10,27 +10,44 @@ $route['(\w{2})/(.*)'] = '$2';
 $route['(\w{2})'] = $route['default_controller'];[/code]
 
 [b]application/config/config.php[/b]
-[code]$config['language'] = "english";
+[code]
+/*
+|--------------------------------------------------------------------------
+| Default Language
+|--------------------------------------------------------------------------
+|
+| This determines which set of language files should be used. Make sure
+| there is an available translation if you intend to use something other
+| than english.
+|
+*/
+$config['language'] = "spanish";
 
-//default language abbreviation
-$config['language_abbr'] = "en";
+/* default language abbreviation */
+$config['language_abbr'] = "es";
 
-//set available language abbreviations
-$config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
+/* set available language abbreviations */
+$config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english", "ja" => "japanese");
 
-//ignore this language abbreviation
-$config['lang_ignore'] = "xx";[/code]
+/* ignore this language abbreviation */
+$config['lang_ignore'] = "es";
+
+/* redirect on invalid language abbreviation */
+$config['lang_redirect_url'] = "es/error_404";
+[/code]
 
 [b]application/core/MY_Lang.php[/b]
+I have been updating the URI Language Identifier class so you might like to try this before I commit to the wiki:
 [code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+&lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
+
 /**
-* URI Language Identifier
+* Language Identifier
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright     Copyright (c) 2011, Wiredesignz
-* @version         0.24
+* @copyright     Copyright (c) 2011 Wiredesignz
+* @version     0.25
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -54,56 +71,56 @@ class MY_Lang extends CI_Lang
 {
     function __construct() {
         
-        global $RTR;
+        global $URI, $CFG;
         
-        $index_page    = $RTR->config->item('index_page');
-        $lang_uri_abbr = $RTR->config->item('lang_uri_abbr');
-        
-        /* get the lang_abbr from uri segments */
-        $lang_abbr = current($RTR->uri->segments);
+        $index_page    = $CFG->item('index_page');
+        $lang_ignore   = $CFG->item('lang_ignore');
+        $default_abbr  = $CFG->item('language_abbr');
+        $lang_uri_abbr = $CFG->item('lang_uri_abbr');
+ 
+        /* get the lang_abbreviation from uri and check validity */
+        if ($lang_abbr = $URI->segment(1) AND isset($lang_uri_abbr[$lang_abbr])) {
+
+           /* reset uri segments and uri string */
+           $URI->_reindex_segments(array_shift($URI->segments));
+           $URI->uri_string = str_replace(array("/$lang_abbr/", "/$lang_abbr"), '/', $URI->uri_string);
             
-        /* check for invalid abbreviation */
-        if( ! isset($lang_uri_abbr[$lang_abbr])) {            
+           /* set config language values to match the user language */
+           $CFG->set_item('language', $lang_uri_abbr[$lang_abbr]);
+           $CFG->set_item('language_abbr', $lang_abbr);
             
-            $deft_abbr = $RTR->config->item('language_abbr');
-            
-            /* check for abbreviation to be ignored */
-            if ($deft_abbr != $RTR->config->item('lang_ignore')) {
+           /* check for abbreviation to be ignored */
+           if ($lang_abbr != $lang_ignore) {
+           
+                /* check and set the user uri identifier */
+                $index_page .= empty($index_page) ? $lang_abbr : "/$lang_abbr";
                 
-                /* check and set the default uri identifier */
-                $index_page .= empty($index_page) ? $deft_abbr : "/$deft_abbr";
+                /* reset the index_page value */
+                $CFG->set_item('index_page', $index_page);
+           }            
+        
+        /* if uri segment has content */
+        } elseif ($lang_abbr) {
             
-                /* redirect after inserting language id */
-                header('Location: '.$RTR->config->item('base_url').$index_page.$RTR->uri->uri_string);
+            /* check for abbreviation to be ignored */   
+            if ($default_abbr != $lang_ignore) {
+                
+                /* check and set the uri identifier to the default value */    
+                $index_page .= empty($index_page) ? $default_abbr : "/$default_abbr";
+                
+                /* redirect */
+                header('Location: '.$CFG->item('base_url').$index_page.$URI->uri_string);
             }
             
-            /* get the language name */
-            $user_lang = $lang_uri_abbr[$deft_abbr];
-        
-        } else {
-        
-            /* get the language name */
-            $user_lang = $lang_uri_abbr[$lang_abbr];
-            
-            /* reset config language to match the user language */
-            $RTR->config->set_item('language', $user_lang);
-            $RTR->config->set_item('language_abbr', $lang_abbr);
-        
-            /* check for abbreviation to be ignored */
-            if ($lang_abbr != $RTR->config->item('lang_ignore')) {
-             
-                /* check and set the user uri identifier */
-                   $index_page .= empty($index_page) ? $lang_abbr : "/$lang_abbr";
+            /* if the uri abbreviation length matches */
+            if (strlen($lang_abbr) == 2) {
                 
-                /* reset uri segments and uri string */
-                $RTR->uri->_reindex_segments(array_shift($RTR->uri->segments));
-                $RTR->uri->uri_string = str_replace("/$lang_abbr/", '/', $RTR->uri->uri_string);
+                /* then the uri abbreviation must be invalid */
+                header('Location: '.$CFG->item('lang_redirect_url'));
             }
         }
         
-        /* reset the index_page value */
-        $RTR->config->set_item('index_page', $index_page);        
-        log_message('debug', "MY_Language Class Initialized");
+        log_message('debug', "MX_Language_Identifier Class Initialized");
     }
 }
 
@@ -113,6 +130,7 @@ function t($line) {
     return ($t = $CI->lang->line($line)) ? $t : $line;
 }
 [/code]
+
 [h3]Notes[/h3]
 [b]Updated URI Language Identifier will not load a default language file for the selected language.[/b]
  
