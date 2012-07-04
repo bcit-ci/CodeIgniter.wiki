@@ -4,7 +4,7 @@
 [/quote]
 
 [quote]
-[url=http://codeigniter.com/wiki/98ba6886f773b3ac4ea76deed576c1f9/]Version 1.6.x[/url] translated by Edmond.
+[url=http://codeigniter.com/wiki/File:romanian163.zip/]Version 1.6.x[/url] translated by Edmond.
 [/quote]
 
 
