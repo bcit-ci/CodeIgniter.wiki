@@ -321,7 +321,7 @@ Do as the Vanilla docs suggest:
 
 What I personnaly did:
 - override [b]menu.php[/b] (removed the <div id="Session"> and used '&lt;?php $obj =& get_instance();echo $obj->load->view('my_menu', null, true); ?&gt;' to catch the menu I use everywhere on my site)
-- override [b]head.php[/b] (hardcoded the css link because of a bug (the bug consists of the css sytle sheet path being saved in the vanilla database, in PREFIX_style. If you relocate your vanilla installation path, make sure you change this path too!)  change path to favicon.ico
+- override [b]head.php[/b] (hardcoded the css link because of a bug (the bug consists of the css sytle sheet path being saved in the vanilla database, in PREFIX_style. If you relocate your vanilla installation path, make sure you change this path too!)  change path to favicon.ico)
 - override [b]foot.php[/b] (added my footer with the same trick than for the menu)
 
 
