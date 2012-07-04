@@ -6,7 +6,7 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - KNDB Session is based on Native Session but has database functionality built in.
 - Should be compatible with Codeignitor version 1.54 and 1.6.
 - Designed as drop-in replacement for CI's bundled session library.
-- Allows you to access values from single-dimensional arrays stored in the session
+- Allows you to access values from single-dimensional arrays & objects stored in the session
 - Config options and flash data are supported (with exception of session encryption).
 - When using with a database, only the session_id is stored in a cookie. Any other data is stored in the database.
 - When using without a database, only the session_id is stored in a cookie. Any other data is stored in a file on the server (as PHP does natively).
@@ -17,7 +17,7 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - Allows use of a database for session storage
 - Keeps track of both sess_expiration and sess_time_to_update (in config) and thus distinguishes between session id needing regeneration and the session actually expiring (Native session considered sess_expiration as the time needed to regenerate a session id and never expires the session)
 - Added method all_userdata() to get all session data: this method is in CI's bundled session library but missing from Native Session
-- Allows you to access values from single-dimensional arrays stored in the session
+- Allows you to access values from single-dimensional arrays & objects stored in the session
 - Made some changes to regenerate_id() method to shorten code and a fix potential bug there
 
 [h2]Required Database Structure[/h2]
@@ -291,7 +291,9 @@ class CI_Session {
 
 
   /**
-   * Reads given session attribute value
+   * Reads given session attribute value: single variable, element of single dimensional array, or property of object
+   * I was kind of of two minds about whetehr the object bit should be implemented
+   * so you can take out that logic if you wish
    */    
   function userdata($item, $subitem=null)
   {
@@ -300,12 +302,12 @@ class CI_Session {
       if ($subitem == 'session_id'){ //added for backward-compatibility                                                                           
         return session_id();
       } else {
-    // array vs. object: handled differently
-    if (isset($_SESSION[$item])) {
-      if (is_array($_SESSION[$item])) return (!isset($_SESSION[$item][$subitem])) ? false : $_SESSION[$item][$subitem];
-      if (is_object($_SESSION[$item])) return (!isset($_SESSION[$item]->$subitem)) ? false : $_SESSION[$item]->$subitem;
-      return false;
-    }
+        // array vs. object: handled differently
+        if (isset($_SESSION[$item])) {
+          if (is_array($_SESSION[$item])) return (!isset($_SESSION[$item][$subitem])) ? false : $_SESSION[$item][$subitem];
+          if (is_object($_SESSION[$item])) return (!isset($_SESSION[$item]->$subitem)) ? false : $_SESSION[$item]->$subitem;
+          return false;
+        }
       }
     }
 
