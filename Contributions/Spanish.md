@@ -11,6 +11,7 @@
 
 [b]User Guide translations[/b]
 [quote]
+[url=http://www.areadepruebas.com.ar/]Version 2.1.0[/url] translated by seacat
 [url=http://www.areadepruebas.com.ar/]Version 2.0.3[/url] translated by seacat
 [url=http://www.areadepruebas.com.ar/]Version 2.0.2[/url] translated by seacat
 [url=http://www.conocimientovirtual.edu.co/descargas.html]Version 1.6.3[/url]
