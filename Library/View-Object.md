@@ -1,4 +1,4 @@
-[[Category:Library::Template Engines]] | [[Category:Library::Community]]
+[[Category:Library::Template Engine]] | [[Category:Library::Community]]
 
 [h3]Introduction[/h3]
 This library provides you with a view object in which to build your page views from partials (blocks). The view object is available to controllers and models in your application to store data and add partials as needed.
