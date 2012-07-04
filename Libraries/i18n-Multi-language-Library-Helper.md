@@ -109,6 +109,40 @@ $lang['url_general'] = "general";
 When you begin coding the line "url_forum" without url_ is the same as text "forum". But later in your project when the line is used everywhere you can still change the text by simply change it in the language-file.
 
 
+[b]application/helpers/MY_url_helper.php[/b]
+
+[code]
+
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+/**
+ * I18n URL
+ *
+ * Create a local URL based on your basepath. Segments can be passed via the
+ * first parameter either as a string or an array. The only difference with
+ * site_url() is that i18n_url() will try to get the segments from your
+ * language url_lang.php files. If one or more segments do not exists in these
+ * files, the segments which are not found the ones you entered are used. 
+ * 
+ * Note: If you don't want to rename all site_url() functions to i18n_url(),
+ * just rename the function i18n_url() below to site_url().
+ * 
+ * @access    public
+ * @param    string
+ * @return    string
+ */
+function i18n_url($uri = '')
+{
+    $CI =& get_instance();
+    return $CI->config->i18n_url($uri);
+}
+
+/* End of file MY_url_helper.php */
+/* Location: ./system/application/helpers/MY_url_helper.php */
+
+[/code]
+
+
 [b]application/helper/i18n_helper.php[/b]
 
 [code]
