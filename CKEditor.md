@@ -1,4 +1,4 @@
-Please find below the first release of my [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor Helper for CodeIgniter[/url].
+Please download first the last release of my [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor Helper for CodeIgniter[/url].
 
 This helper can, for the moment, manage all CKEditor’s available configuration options and custom styles definitions.
 
