@@ -27,7 +27,7 @@ function openidverify()
 }
 [/code]
 
-[[File:openidrpx-0.92.zip]]
+[[File:openidrpx-0.92a.zip]]
 
 Forum thread: [url]http://codeigniter.com/forums/viewthread/126012/[/url]
 
