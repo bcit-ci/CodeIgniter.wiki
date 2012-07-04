@@ -27,7 +27,7 @@ You can do a lot more with [strong]Wiki Syntax[/strong], please see the [[Wiki S
 
 [h3]Edit an Article[/h3]
 
-To edit an article click on the [strong]edit link[/strong]. This puts the article in "edit mode" which lets you edit the content right there on the web page. In Edit mode, simple text formatting such as [strong]bold[/strong], [em]italics[em], and [u]underline[/u] are handled by pMcode, an easy-to-remember method of styling text.  See the [[pMCode Reference]].  When you are done editing just click on [strong]update[/strong] and your edits are instantly published.
+To edit an article click on the [strong]edit link[/strong]. This puts the article in "edit mode" which lets you edit the content right there on the web page. In Edit mode, simple text formatting such as [strong]bold[/strong], [em]italics[/em], and [u]underline[/u] are handled by pMcode, an easy-to-remember method of styling text.  See the [[pMCode Reference]].  When you are done editing just click on [strong]update[/strong] and your edits are instantly published.
 
 
 [h3]Organizing Articles with Categories[/h3]
