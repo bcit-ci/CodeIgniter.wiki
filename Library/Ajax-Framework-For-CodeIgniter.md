@@ -34,8 +34,9 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * Zero Configuration
 * No page footprint
 * No Snippets or JavaScript needed
+* No front-end JavaScript.
 * 100% server side
-
+* Lives in harmony, not in competition with other frameworks
 
 
 <h3>Friendly URLS</h3>
