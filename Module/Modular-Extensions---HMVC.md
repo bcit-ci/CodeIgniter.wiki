@@ -51,7 +51,7 @@ Models and libraries can also be loaded from subdirectories in their respective 
 
 Using a Module as a view partial from within a view is as easy as writing:
 
-[code]&lt;?php echo modules::run('module/controller/method', $param, $...); ?&gt;[code]
+[code]&lt;?php echo modules::run('module/controller/method', $param, $...); ?&gt;[/code]
 
  
 [h3]Support development of Modular Extensions - HMVC[/h3]
