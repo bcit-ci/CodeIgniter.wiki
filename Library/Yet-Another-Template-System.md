@@ -195,7 +195,7 @@ It outputs a script tag to include javascript files. The only parameter is the f
 Prototype: 
 [code]script("archive.js");[/code]
 Example:
-[code]style("init.js");[/code]
+[code]script("init.js");[/code]
 
 Instead of writhing the following code...
 [code]&lt;script src="&lt;?=$settings['asset_script']?&gt;init.js" type="text/javascript"&gt;&lt;/script&gt;[/code]
