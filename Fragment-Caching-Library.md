@@ -6,15 +6,14 @@ Ok, here goes: this is a library to add page-fragment caching capabilities to co
 Usage: fragment caching is invoked via start/end markers in the view.
 
 [code]
-&lt;?php
-// some un-cached code
-// some more un-cached code
+// some un-cached markup & code
+// some more un-cached markup & code
 
 &lt;? if($this->cache_fragment->start(1)){ ?&gt;
   // stuff you wish to cache
 &lt;? } $this->cache_fragment->end();?&gt;
 
-// even more un-cached code
+// even more un-cached markup & code
 [/code]
 
 
