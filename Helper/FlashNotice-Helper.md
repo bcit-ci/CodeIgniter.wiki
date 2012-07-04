@@ -1,7 +1,7 @@
 [[Category:Helper]]
 [[Category:Helpers]]
 Oct 27, 2007 [[File:FlashNotice_v1.0.zip]] - Uses PHP Sessions
-Jan 27, 2008[[File:FlashNotice_v1.1.zip]] - Uses CI sessions and view file for display
+Jan 27, 2008 [[File:FlashNotice_v1.1.zip]] - Uses CI sessions and view file for display
 
 [[Image:FlashNoticePreview.png]]
 
@@ -44,4 +44,4 @@ Hope some people find it useful.
 As is, it's PHP5 only, since I used some things like private and static methods...sorry PHP4'ers!
 
 Oct 27, 2007 [[File:FlashNotice_v1.0.zip]] - Uses PHP Sessions
-Jan 27, 2008[[File:FlashNotice_v1.1.zip]] - Uses CI sessions and view file for
+Jan 27, 2008 [[File:FlashNotice_v1.1.zip]] - Uses CI sessions and view file for
