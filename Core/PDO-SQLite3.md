@@ -41,12 +41,12 @@ The above notwithstanding, the CodeIgniter authors don't use SQLite much and do 
 SQLite3 [strong]requires[/strong] the PHP5 PDO database interface drivers; [code]extension=php_pdo.dll[/code] and 
 [code]extension=php_pdo_sqlite.dll[/code] must be un-commmented in PHP.ini.  
 
-This (http://codeigniter.com/forums/viewthread/52588/P15/#259228) CI forum thread chronicles how I got to the PDO SQLite implementation, that follows.  CodeIgniter PDO SQLite capability boils down to adding the following two files to the CI file tree.  Note: You will have to create the /pdo/ directory.
+This (http://codeigniter.com/forums/viewthread/52588/P15/#259228) CI forum thread chronicles how I got to the PDO SQLite implementation, that follows.  CodeIgniter PDO SQLite capability boils down to adding the following two files to the CI file tree.  Note: You will have to create the /pdo/ directory, as follows.
 
-[code]/system/database/drivers/pdo/pdo_driver.php 
-/system/database/drivers/pdo/pdo_result.php[/code]
+[code]CodeIgniter/system/database/drivers/pdo/pdo_driver.php 
+CodeIgniter/system/database/drivers/pdo/pdo_result.php[/code]
 
-Contents of those files were derived by coping and pasting the following into new files in the above path. For your convenience, I uploaded these two files in a .zip file with the name: pdo_sqlite_driver.zip as referred in the quick setup at the beginning of this article.  The pdo_driver.php file includes the additional functions, suggested below.
+Contents of those files were derived by copying and pasting the following into new files in the above path. So that you do not have to do all that, I uploaded these two files in a .zip file with the name: pdo_sqlite_driver.zip, as referred in the quick setup at the beginning of this article.  The pdo_driver.php file includes the additional functions, suggested below.
 
 [h4]pdo_driver.php[/h4]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
