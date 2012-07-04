@@ -42,7 +42,7 @@ You can create these types of nodes with the library:
 [h3]Documentation[/h3]
 
 The functions are easy to use. First you must create a new DOMDocument:
-[CODE
+[CODE]
 $doc = $this->domlib->domNew(false); //Assigning to a var makes it easier for appending elements
 [/CODE]
 The parameter sets the boolean value for the 'preserveWhitespace' function when Document output occurs.
