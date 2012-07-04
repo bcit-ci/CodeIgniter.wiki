@@ -42,11 +42,11 @@ The [b]default_controller[/b] you set in the module routes.php file will be used
 
 You can of course also add custom routes like in the regular routes.php.
 
+[h2]Configation[/h2]
+
 [h3]Module directories[/h3]
 By default, modules are located only in [b]APPPATH/modules/[/b], however this can be configured using the 'paths' config item in the matchbox configuration file. So if you want modules in both your application and system folders change the config item to the following.
 [code]$config['paths'] = array(APPPATH.'modules', BASEPATH.'modules');[/code]
-
-[h2]Configation[/h2]
 
 [h3]Caller Detection[/h3]
 Matchbox is able to determine where a certain load call originates from using backtraces. What this means, is that even your request starts in a regular controller, and that controller loads a library in a module and that library attempts to load a model, Matchbox will now that the calling library is located in a certain module and attempt to find the model accordingly.
