@@ -8,6 +8,9 @@ This page is where we should be able to point those people, and hopefully reduce
 [color=grey][i](Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)[/color]
 
 
+[b]Basic trouble-shooting[/b]
+* [i]Something is going wrong[/i]
+
 [b]SELECT queries[/b]
 * [i]How do I see the raw SQL query that AR is generating?[/i]
 * [i]How do I do a COUNT('foo') using AR?[/i]
@@ -21,6 +24,18 @@ This page is where we should be able to point those people, and hopefully reduce
 
 [b]DELETE queries[/b]
 * [i]How can I tell if a DELETE was successful, or how many rows were deleted?[/i]
+
+
+
+[h2]Basic trouble-shooting[/h2]
+[h3]Something is going wrong[/h3]
+Before posting a message with this level of detail, review the guide on  [url="http://codeigniter.com/wiki/How_to_ask_a_good_question/"]how to ask a good question[/url].
+
+In general, the process is simple - you need to confirm what SQL is actually being passed to your database and then you need to replicate that SQL using the database's normal interface.
+
+There are two easy ways of identifying what is being passed, and these are detailed in the [url="/wiki/FAQ"]FAQ[/url].  A hint - you need to turn on profiling.
+
+
 
 
 
