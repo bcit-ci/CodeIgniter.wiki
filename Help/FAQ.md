@@ -1,3 +1,13 @@
+[h2]I keep repeating static HTML bits - CSS includes, headers, footers, or menus - is there some central location I can set that up just once?[/h2]
+
+This is covered in the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] part of this wiki.
+
+It is also covered a bit below (many references into the forums) in the 'Nested Templates / Views within views (etc) question.
+
+
+
+
+
 [h2]I've moved my code from my development server site to my production server and now it doesn't work[/h2]
 
 There are several sub-categories to this problem, depending what you mean by 'doesn't work'[/h3]
