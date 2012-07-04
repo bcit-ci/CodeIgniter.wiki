@@ -102,7 +102,7 @@ Note: If you need to reset some of these parameters you can do it in the Constru
 
 [h3]Building The Whole Thing[/h3]
 
-Here we can see how simple is to send a page to the user from any given controller. We have just two functions [b]buildPage[/b] which you can call to build and send a page to the user, and for dumping a view inside a variable use [b]dumpPage[/b]. Both functions work with a syntax that is very similar to the one used by CI views.
+Here we can see how simple is to send a page to the user from any given controller. We have just two functions [b]buildPage[/b] which you can call to build and send a page to the user, and for dumping a view to a variable use [b]dumpPage[/b]. Both functions work with a syntax that is very similar to the one used by CI views.
 
 Now to go for the kill we'd simply code something like this:
 [code]
