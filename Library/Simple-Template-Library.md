@@ -1,17 +1,14 @@
-[[Category:Libraries]]
-[[Category:Libraries::Template Engines]]
+[[Category:Library::Template Engines]] | [[Category:Library::Community]]
+
 This is a small template class that I am currently using on a university project.
 
-[h2]Setup[/h2]
-
+[h3]Setup[/h3]
 Open [b]config/autoload.php[/b] and add [[template]] as shown below.
-
 
 [code]$autoload['libraries'] = array('template');[/code]
 
-[h2]Source[/h2]
-
-[h4]application/libraries/Template.php[/h4]
+[h3]Source[/h3]
+[b]application/libraries/Template.php[/b]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -73,7 +70,7 @@ class Template {
 ?&gt;
 [/code]
 
-[h4]application/views/about.php[/h4]
+[b]application/views/about.php[/b]
 [code]
 <h1>Small Template Library</h1>
 
@@ -116,7 +113,7 @@ h1 {
 &lt;/html&gt;
 [/code]
 
-[h4]application/controller/home.php[/h4]
+[b]application/controller/home.php[/b]
 [code]
 &lt;?php
 
@@ -139,29 +136,14 @@ class Home extends Controller {
 ?&gt;
 [/code]
 
-[h2]Operation[/h2]
-
+[h3]Usage[/h3]
 Calling multiple views is easy:
 
-[code]
-$partials = array('content'=>'article','head'=>'header','footer'=>'footer');
-[/code]
+[code]$partials = array('content'=>'article','head'=>'header','footer'=>'footer');[/code]
+[em]Key[/em] in the array above is the PHP var (i.e. &lt;?=$content;?&gt; ) that should match the var in your master template.
+[em]Value[/em] is the filename to call from your views directory.
 
-
-[[Key]] in the array above is the PHP var (i.e. &lt;?=$content;?&gt; ) that should match the var in your master template.
-
-
-[[Value]] is the filename to call from your views directory.
-
-[code]
-$this->template->load('main', $partials, $data);
-[/code]
-
-
-[[Main]] in the above code is the Master Template file.
-
-
-[[Partials]] is view array.
-
-
-[[Data]] passes array data just like a view call.
+[code]$this->template->load('main', $partials, $data);[/code]
+[em]Main[/em] in the above code is the Master Template file.
+[em]Partials[/em] is view array.
+[em]Data[/em] passes array data just like a view call.
