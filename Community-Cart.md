@@ -15,7 +15,7 @@ Brian Gottier
 [url=http://brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
 
 [h3]Download[/h3]
-[[File:community_cart.zip]]
+[[File:community_cart_v1.01.zip]]
 
 [h3]Wiki Categories[/h3]
 [[Category:Applications::E-Commerce]]
