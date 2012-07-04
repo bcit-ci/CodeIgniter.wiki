@@ -1,6 +1,6 @@
 This page describes a heavily modified version of the great [[ActiveRecord_Class]] library. Please note that some of the methods and functionality of the original are deprecated. Also, the original library was trying to replicate Ruby on Rails' look'n'feel. This is no longer the case with this mod.
 
-[b]Last updated on 15 Nov 2007.[/b]
+[b]Last updated on 6 Jan 2008.[/b]
 
 [h3]Changelog[/h3]
 [h4]Version 0.5.2[/h4]
