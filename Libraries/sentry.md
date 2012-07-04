@@ -127,6 +127,8 @@ You can add new registration fields to your registration form with changes to th
 $fields[$this->config->item('sentry_<your field>_field')] = $this->config->item('sentry_<your field>_field_label');
 -> -> In the additionalRegistrationRules method, add the following line:
 $rules[$this->config->item('sentry_<your field>_user_field')] = $this->config->item('sentry_<your field>_user_field_validation_register');
+-> -> In the getRegistrationForm method, add the following line:
+$values[$this->config->item('sentry_<your field>_field')] = $this->obj->input->post($this->obj->config->item('sentry_<your field>_field'));
 
 Go to the \sentry\register URL and you should see your new field(s) in the registeration form.
 
