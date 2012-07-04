@@ -36,7 +36,7 @@ application/libraries/MY_Validation.php
 /**
  * MY_Validation extension
  *
- * Allows callback functions into Module or Models
+ * Allows callback functions into Models
  *
  * Usage:
  * Pass the caller to the validation class
