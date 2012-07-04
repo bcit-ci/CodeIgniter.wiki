@@ -30,6 +30,23 @@ The function simply exits the entire script and doesn't allow for you to show an
 
 For my solution I created MY_url_helper.php in applications/helpers with the following:
 [code]
+/**
+ * Header Redirect
+ * 
+ *
+ * Header redirect in two flavors
+ * For very fine grained control over headers, you could use the Output
+ * Library's set_header() function.
+ *
+ * @access    public
+ * @param    string    the URL
+ * @param    string    the method: location or redirect
+ * @param    int    the response code to be sent to the browser
+ * @param    int    time in seconds to delay the redirect
+ * @param    bool    true/false if the function should exit the CI kernel
+ * @return    string
+ */
+
 if ( ! function_exists('redirect')) {
     function redirect($uri = '', $method = 'location', $http_response_code = 302,$time=0,$exit=true) {
     if ( ! preg_match('#^https?://#i', $uri)) {
