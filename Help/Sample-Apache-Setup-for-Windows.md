@@ -24,9 +24,9 @@ The nice trick with my setup is that by using vhosts (virtual hosts) I have an e
 [code]http://blog.stardust
 http://forum.stardust
 http://gallery.stardust[/code]
-These are made by the usage of Apache's [url=http://httpd.apache.org/docs/2.2/vhosts/]vhosts[/url] and the windows [url=file://C:\WINDOWS\system32\drivers\etc\hosts]hosts[/hosts] file you can make nice URL's, but that's not the point - really, it makes it alot easier to separate projects and expand/incorporate them.
+These are made by the usage of Apache's [url=http://httpd.apache.org/docs/2.2/vhosts/]vhosts[/url] and the windows hosts (C:\WINDOWS\system32\drivers\etc\hosts) file you can make nice URL's, but that's not the point - really, it makes it alot easier to separate projects and expand/incorporate them.
 
-To make a new "host", you first add it to the [url=file://C:\WINDOWS\system32\drivers\etc\hosts]hosts[/hosts] file like this
+To make a new "host", you first add it to the hosts file like this
 [code]127.0.0.1   mynew.site[/code]
 then you add it to the Apache vhost configuration file &#40;httpd-vhosts.conf&#41;, like this.
 [code]
