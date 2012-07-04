@@ -494,7 +494,7 @@ echo site_url(i18n_url('test'));
 // prints: test123
 
 // REMEMBER that functions like anchor, anchor_popup, form_open etc.
-// use site_url() and therefore if you want to translate the url parts
+// use site_url() and therefore if you want to translate the url segments
 // you have to use these functions like this:
 
 echo anchor(i18n_url('test'), 'Link');
@@ -524,9 +524,9 @@ echo anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link');
 
 
 
-...........
+........... 
 
-[b]application/languages/dutch/urls_lang.php[/b]
+[b]application/languages/dutch/url_lang.php[/b]
 
 [code]
 
@@ -536,7 +536,7 @@ $lang['url_general'] = "algemeen";
 [/code]
 
 
-[b]application/languages/english/urls_lang.php[/b]
+[b]application/languages/english/url_lang.php[/b]
 
 [code]
 
@@ -566,7 +566,7 @@ In english produces same as:
 2) site_url('forum/general')
 3) site_url('forum/general')
 
-If a "segment" does not exist, the name used to call the segment is used.
+If a "segment" does not exist, the name used to call the segment is used (when i18n_url() is used.
 
 
 
