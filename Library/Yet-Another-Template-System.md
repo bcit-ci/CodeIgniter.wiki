@@ -11,7 +11,7 @@ Here's some features of YATS 1.1:
 - Easy to design for and easy for designers
 
 
-[b][[Download:yats11.zip]][/b]
+[b][[Download yats11.zip here]][/b]
 
 
 [h3]Installing[/h3]
