@@ -163,12 +163,12 @@ class United_parcel_service
 &lt;?php
 // parameters are in order
 // 1. Zip code shipping TO
-// 2. A service type, or leave empty for shop mode
+// 2. A UPS service #, or leave empty for shop mode
 // 3. The weight in US pounds
-// 4. The length of the package
-// 5. The width of the package
-// 6. The height of the package
-// 7. The insured value of the package
+// 4. The length of the package in inches
+// 5. The width of the package in  inches
+// 6. The height of the package in inches
+// 7. The insured value of the package in US dollars
 $this->load->library('United_parcel_service');
 $this->united_parcel_service->get_rate(60504,'',1,6,6,6,99);
 [/code]
