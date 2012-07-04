@@ -78,7 +78,7 @@ $this->template->load('mainTemplate', 'about');
 [h2] How it works [/h2]
 The source code is incredibly short and straightforward:
 ''libraries/Template.php''
-<code php>
+[code]
 class Template {
         function load($template = '', $view = '' , $vars = array(), $return = FALSE)
         {
@@ -87,12 +87,12 @@ class Template {
                 return $this->CI->load->view($template, $vars, $return);
         }
 }
-</code>
+[/code]
 
-===== Advanced use =====
+[h2] Advanced use [/h2]
 Life is not so simple. You'll probably need more slots in your template, for example for the page's title. To keep the code readable, I write one method for each template:
 ''libraries/Template.php''
-<code php>
+[code]
 class Template {
         function load($template = '', $view = '' , $vars = array(), $return = FALSE)
         {
@@ -113,10 +113,10 @@ class Template {
                 return $this->CI->load->view("mainTemplate", $vars, $return);
         }
 }
-</code>
+[/code]
 
 Then you can define your page title directly in your controllers the standard way:
-<code php>
+[code]
 $data['head_title'] = 'Photos';
 $this->template->load('mainTemplate', 'about', $data);
-</code>
+[/code]
