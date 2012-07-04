@@ -21,6 +21,8 @@ config: primarily to set table prefix, map a user table username/id field
 
 it uses the bbcode_helper, along with smarkup jquery bbcode wysiwyg.
 
+jquery-ui sorting and inline administration.
+
 the post reply link use jquery to slide down for fast reply.
 
 and...thats about it so far =\
