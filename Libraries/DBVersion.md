@@ -1,5 +1,4 @@
-[[Category:Databases]]
-[[Category:Versioning]]
+[[Category:Libraries]] | [[Category:Libraries::External]] | [[Category:Libraries::Database]]
 
 DBVersion is a database versioning tool, used to keep track of database changes. It can also be used to make sure your development and production database are synchronized!
 [h2]Installation instructions[/h2]
