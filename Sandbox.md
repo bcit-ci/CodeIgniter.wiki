@@ -1,7 +1,8 @@
 [[:Category:One::Two]]
 [[:Category:One::Two::Three]]
 
-[style=codeblock]STrng[/style]
+[style=left]blockityblock[/style]
+[style=left]blockityblock[/style]
 
 [[Page title]]
 
