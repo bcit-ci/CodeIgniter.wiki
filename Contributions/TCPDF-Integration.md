@@ -1,3 +1,6 @@
+[[Category:Contributions::Applications::TCPDF]]
+[[Category:Contributions::Libraries::PDF]]
+
 I struggled some some strange nuances on the other TCPDF-CI integration, so I thought that I would just post some notes on how I got it working in a very simple and easy manner.
 
 1. Download TCPDF - http://sourceforge.net/projects/tcpdf/files/
