@@ -6,18 +6,18 @@ This helper contains one function:
 [b][i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
 
 [b][i]array/object[/i] $resource[/b]
-Gets either an array or an object and uses it as the data for its list, it can contain arrays which it will either accept as an associative array (to create a single entry with multiple parameters) or just multiple values to create a sublist which will be nested.
+Takes either an array or an object and uses it as the data for its list, it can contain arrays which it will either accept as an associative array (to create a single entry with multiple parameters) or just multiple values to create a sublist which will be nested.
 
 [b][i]array[/i] $options[/b]
-Accepts the following values:
+Takes the following values:
 - [i]int[/i] level (defaults to 0)
 Keeps track of the level, the toplist gets 0 and a nested list gets 1, a list nested in the nested list gets 2, etc...
 - [i]string[/i] indent (defaults to '')
-Accepts a string that will be added $option['level'] times where you put {INDENT}
+Takes a string that will be added $option['level'] times where you put {INDENT}
 - [i]string[/i] link (defaults to '')
 Will be added between items, but not before the first or after the last.
 - [i]array[/i] ignore (defaults to array())
-Take an associated array where the values may be arrays. It checks each key/value in the $resource against this list if it is set and ignores any key/value(s) that match (which also ignores the children of this node).
+Takes an associated array where the values may be arrays. It checks each key/value in the $resource against this list if it is set and ignores any key/value(s) that match (which also ignores the children of this node).
 - [i]string[/i] template_head (defaults to '')
 Will be added before each list (for example <ul>), can be ignored for the top list.
 - [i]string[/i] template_foot (defaults to '')
