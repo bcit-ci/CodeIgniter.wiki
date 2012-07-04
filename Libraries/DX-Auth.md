@@ -27,18 +27,17 @@ What is the feature of DX Auth?
 
 DX Auth is tested in CI 1.7.0, but should be working for above version.
 
-
 Documentation (very well documented)
-http://dexcell.shinsengumiteam.com/dx_auth/
-
+[url]http://dexcell.shinsengumiteam.com/dx_auth/[/url]
 
 Original forum thread:
-http://codeigniter.com/forums/viewthread/98465/
-
+[url]http://codeigniter.com/forums/viewthread/98465/[/url]
 
 Simple example:
-http://dexcell.shinsengumiteam.com/dx_auth/examples/simple.html
+[url]http://dexcell.shinsengumiteam.com/dx_auth/examples/simple.html[/url]
 
+
+Categories:
 [[Category:Libraries::Community]]
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
