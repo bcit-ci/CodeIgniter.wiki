@@ -12,8 +12,9 @@
 [b]Images[/b]
 * [i]When I load an image in my code, it doesn't appear on the rendered page?[/i]
 
-[b]Site moves and platform differences[/b]
+[b]Site migrations, relocations and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
+* [i]How do I migrate my existing PHP site to CodeIgniter?
 
 [b]CodeIgniter and Ellis Labs and Expression Engine[/b]
 * [i]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/i]
@@ -155,8 +156,7 @@ This is a hugely common problem, and 99 times out of ten it's because you are co
 
 
 
-
-[h2]Site moves and platform differences[/h2]
+[h2]Site migrations, relocations and platform differences[/h2]
 
 [i]Relocating from GNU/Linux to Windows, changing databases engines, that kind of thing[/i]
 
@@ -172,6 +172,26 @@ There are several sub-categories to this problem, depending what you mean by 'do
 
 [h4]Subcategory - my index.php isn't being hidden anymore[/h4]
 If your .htaccess mod_rewrite is no longer working -- check that you have [b]AllowOverride All[/b] in your [b]host's[/b] config file for the public web directory of your website.
+
+
+
+[h3]How do I migrate my existing PHP site to CodeIgniter?[/h3]
+
+[b]Answer 1 - provided by [url="http://codeigniter.com/forums/member/87583/"]n0xie[/url][/b]
+How we migrated a rather big site:
+
+Put the whole site in a subfolder of your root web folder, and use .htaccess to rewrite all requests to the subfolder (we named it ‘oldsite’ but any name will do). Be wary of absolute file paths (do a find on the entire codebase to look for any file that uses the filesystem). Make sure everything works before you continue any further.
+
+Now setup your CI site in the root of the webfolder. Make sure the .htaccess still routes all traffic to the old site.
+
+Now overwrite the Router class with a MY_Router. Let CI check if there is a controller present which matches against the url (the way it normally does). If not, redirect to the oldsite folder. Remove the .htaccess rule that redirects all traffic to the old site.
+
+Now every request will go through the CI index.php. The Router Class will test if a controller exists for the requested url. (just like it would normally so you can user your routes in your config folder). If it won’ t find one, normally CI would return a 404. Instead it now redirects the request to the old site.
+
+Now you can slowly migrate parts of the website. Since the CI controllers take precedent over the old website, you can slowly replace parts of the old websites, and add new features as you would a normal CI site.
+
+One word of caution. This will seriously impact any pagerank google has given to your website, since google doesn’t like redirects. To counter this you can use your .htaccess to rewrite old urls to the ‘oldsite’ subfolder, although the list could become quite large. 
+
 
 
 
