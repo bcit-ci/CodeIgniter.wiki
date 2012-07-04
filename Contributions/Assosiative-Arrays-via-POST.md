@@ -102,9 +102,9 @@ class test extends controller{
 
 [b]after applying this contribution you have to note some changes:[/b]
 
-1- due to the fact that we can't use brackets [ ] into a class variable, we can't access $this->validation->mycheckbox[b][[/b]element1[b]][/b]_error anymore to print the field error, so use $this->validation->error('mycheckbox[element1]') instead.
+1- due to the fact that we can't use brackets [ ] into a class variable, we can't access $this->validation->mycheckbox[element1]_error anymore to print the field error, so use $this->validation->error('mycheckbox[element1]') instead.
 
-2- same to echo a value, instead of $this->validation->mycheckbox[b][[/b]element1[b]][/b], use $this->validation->value('mycheckbox[element1]')
+2- same to echo a value, instead of $this->validation->mycheckbox[element1], use $this->validation->value('mycheckbox[element1]')
 
 3- to redefine a variable inside the $_POST, use $this->validation->set_post('mycheckbox[element1]' , 'new value here')
 
