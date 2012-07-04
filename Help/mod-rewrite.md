@@ -38,6 +38,9 @@ Create a new file named .htaccess and put it in your web directory
     #request to index.php
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
+    #This last condition enables access to the images and css folders, and the robots.txt file
+    #Submitted by Michael Radlmaier (mradlmaier)
+    RewriteCond $1 !^(index\.php|images|robots\.txt|css)
     RewriteRule ^(.*)$ index.php/$1 [L]
 </IfModule>
 
