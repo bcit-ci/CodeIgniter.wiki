@@ -6,7 +6,7 @@ When you try and load more than one View (for whatever reason) in one function, 
 
 This method combines the output of all your views sequentially, so for example, you might have a view that setups up your headers, then your content, then your footers.
 
-Find your function (or functions) where you have more than one iew call ($this->load->view('', '', '');), and replace them with:
+Find your function (or functions) where you have more than one view call ($this->load->view('', '', '');), and replace them with:
 
 [code]
 $output  = $this->load->view('your_view', 'your_data', true);
