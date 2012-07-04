@@ -1,5 +1,5 @@
 [[Category:Libraries]]
-[[Category:Libraries::Template Engines]]
+[[Category:Libraries::TEMPLATE ENGINES]]
 This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
 
 [h3]FILES[/h3]
