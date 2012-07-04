@@ -38,9 +38,6 @@ Create a new file named .htaccess and put it in your web directory
     #request to index.php
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
-    #This last condition enables access to the images and css folders, and the robots.txt file
-    #Submitted by Michael Radlmaier (mradlmaier)
-    RewriteCond $1 !^(index\.php|images|robots\.txt|css)
     RewriteRule ^(.*)$ index.php?/$1 [L]
 </IfModule>
 
@@ -52,6 +49,14 @@ Create a new file named .htaccess and put it in your web directory
     ErrorDocument 404 /index.php
 </IfModule>
 [/code]
+
+The above configuration behaves as follows:
+
+1. Checks to see if someone has entered a URL starting with "system", all requests like this get routed to index.php, this is a security feature that removes the possibility of anyone directly accessing your system folder. You can use the same syntax to hide other folders inside your root if you want.
+
+2. If the URL doesn't start with "system", the web server will check to see if there is a corresponding physical resource matching the URL, such as an image, script file, or directory.
+
+3. If such a resource exists, that resource is returned by the webserver with no rewriting performed. If no such resource exists the url is rewritten to index.php (passed to codeigniter)
 
 Notes for Windows users:
 To create this file you must open Command Prompt and type:
