@@ -49,7 +49,6 @@ $output .= $this->load->view('your_last_view', 'your_last_data');
 
 $this->output->set_output($output);
 ... your output parsing, caching, etc code here ...
-echo $this->output->get_output();
 [/code]
 
 [b]Method 2 - Embedding views[/b]
