@@ -1,4 +1,4 @@
-[[Category:Libraries]]
+[[Category:Library::Cache]] | [[Category:Library::Community]]
 
 Here is an extension for the Output Library that aims to retrieve cached file contents and let you do fragment caching.
 
