@@ -159,8 +159,8 @@ class Nusoap {
     * @var      string
     * @access   public
     */
-    var $soap_defencoding = 'ISO-8859-1';
-    //var $soap_defencoding = 'UTF-8';
+    //var $soap_defencoding = 'ISO-8859-1';
+    var $soap_defencoding = 'UTF-8';
 
     /**
     * namespaces in an array of prefix => uri
@@ -8001,4 +8001,5 @@ if (!extension_loaded('soap')) {
     }
 }
 ?&gt;
+
 [/code]
