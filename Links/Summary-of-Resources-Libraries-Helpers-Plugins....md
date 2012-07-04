@@ -139,6 +139,10 @@ This is a template library that wraps around TinyButStrong.
 Library: [url=http://www.ciforge.com/projects/catalystmodel] Catalyst Model [/url]
 An extension to the CI Model class that provides some functionality similar to what can be found in Django and Rails (among others). 
 
+Library: [url=http://codeigniter.com/forums/viewthread/52211/] Simple view library[/url]
+A way to build a page with the least amount of code necessary but flexible enough to use it for every site.[url=http://codeigniter.com/forums/viewthread/52211/] Forum[/url]
+
+
 [color=purple][b][i] Database [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/adodb] ADODB [/url]
