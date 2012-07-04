@@ -19,7 +19,7 @@
 
 <h2>Installation</h2>
 
-Download the class ([[File:OnlineUsers.zip]]) and uncompress it to your APPLICATION/LIBRARIES directory
+Download the class ([[File:OnlineUsers0.2.zip]]) and uncompress it to your APPLICATION/LIBRARIES directory
 
 Change line #16 with your custom database file &#40;requires read/write permissions&#41;
 
@@ -100,8 +100,6 @@ Change line #26 and set the number of seconds for the user not being considered 
         function index(){}
     }
 
-    <b>Note:</b> Robots get an ID automatically.
-
 Advanced users listing
 
     $this->onlineusers->get_info();
@@ -110,6 +108,7 @@ Advanced users listing
     $user['xxx.xxx.xxx.xxx']
         ['time'] => the last hit timestamp
         ['uri'] => the last page visited (got with $_SERVER['REQUEST_URI'])
+        ['bot'] => The robot's name or false if the user is not recognized as a robot
         ['data'] => an array of the custom data you have added (set by set_data())
 
     Simple example on how to list the online members
