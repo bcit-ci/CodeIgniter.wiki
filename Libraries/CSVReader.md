@@ -1,42 +1,92 @@
 [code]
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CSVReader Class
- *
+ * 
+ * Allows to retrieve a CSV file content as a two dimensional array.
+ * The first text line shall contains the column names.
+ * 
+ * Let's consider the following CSV formatted data:
+ * 
+ *        col1;col2;col3 
+ *         11;12;13
+ *         21;22;23
+ * 
+ * It's returned as follow by the parsing operations:
+ * 
+ *         Array(
+ *             [0] => Array(
+ *                     [col1] => 11,
+ *                     [col2] => 12,
+ *                     [col3] => 13
+ *             )
+ *             [1] => Array(
+ *                     [col1] => 21,
+ *                     [col2] => 22,
+ *                     [col3] => 23
+ *             )
+ *        )
+ * 
  * @author        Pierre-Jean Turpeau
  * @link        http://www.codeigniter.com/wiki/CSVReader
  */
 class CSVReader {
     
-    var $fields;
+    var $fields;            /** columns names retrieved after parsing */ 
+    var $separator = ';';    /** separator used to explode each line */
     
-    function parseText($p_Text, $p_Separator = ';') {
+    /**
+     * Parse a text containing CSV formatted data.
+     *
+     * @access    public
+     * @param    string
+     * @return    array
+     */
+    function parseText($p_Text) {
         $lines = explode("\n", $p_Text);
-        return $this->parse($lines, $p_Separator);
+        return $this->parseLines($lines);
     }
-
-    function parse($p_CSVLines, $p_Separator = ';') {    
+    
+    /**
+     * Parse a file containing CSV formatted data.
+     * The first text line shall contains the column names.
+     *
+     * @access    public
+     * @param    string
+     * @return    array
+     */
+    function parseFile&#40;$p_Filepath&#41; {
+        $lines = file&#40;$p_Filepath&#41;;
+        return $this->parseLines($lines);
+    }
+    
+    /**
+     * Parse an array of text lines containing CSV formatted data.
+     * The first text line shall contains the column names.
+     *
+     * @access    public
+     * @param    array
+     * @return    array
+     */
+    function parseLines($p_CSVLines) {    
         $content = FALSE;
-        foreach ($p_CSVLines as $line_num => $line) {
+        foreach( $p_CSVLines as $line_num => $line ) {
             if( $line != '' ) { // skip empty lines
-                $elements = split(';', $line);
+                $elements = split($this->separator, $line);
                 
                 if( !is_array($content) ) { // the first line contains fields names
                     $this->_fields = $elements;
                     $content = array();
                 } else {
-                    $item = new stdClass();
-                    $item->data = array();
+                    $item = array();
                     foreach( $this->_fields as $id => $field ) {
-                        if( $id == 'line' ) {
-                            $item->line = $elements[$id];
-                        } else {
-                            $item->data[$field] = $elements[$id];
-                        }
+                        $item[$field] = $elements[$id];
                     }
                     $content[] = $item;
                 }
             }
         }
+        print_r($content);
         return $content;
     }
 }
