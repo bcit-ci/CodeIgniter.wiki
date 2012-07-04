@@ -109,7 +109,7 @@ C) Ajax autocomplete input:
     
     
     Back to the example of the topic search form.  Say you want to suggest topics as the user is typing in the searchbox input.
-    You'll need to make this change to your search.php view:
+    You'll need to make this change to your search_form.php view:
     
     
     <p>Search for Digg stories:</p>
