@@ -1,3 +1,8 @@
+[h3]Wiki Categories[/h3]
+[[Category:Contributions::Applications::captcha]]
+[[Category:Tutorials::captcha]]
+
+
 <a href="http://www.okadadesign.no/blog/?p=276">In the previous post</a> I wrote a basic method how to use captcha plug-in with Codeigniter.
 Today I am going to write a simple but practical newsletter subsciption page using captcha. 
 We will use CI's form_validation class.
