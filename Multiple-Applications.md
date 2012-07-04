@@ -62,6 +62,24 @@ or like this:
 
 So long as you update your index.php files to map to the correct folders, everything will continue to work correctly.
 
+[size=4][color=red]Accessing The Application[/color][/size]
+[code]
+/frontend/
+/backend/
+/system/
+frontend.php
+backend.php
+[/code]
+
+Both [color=blue]frontend.php[/color] & [color=blue]backend.php[/color] are duplicate of the [color=blue]index.php[/color], where you'll need to update the [color=blue]$application_folder[/color] in each file pointed to the corresponding folder
+
+and your url to access each application will be
+[code]
+http://domain.com/frontend.php
+http://domain.com/backend.php
+[/code]
+
+
 [size=4][color=red]Review & Some Final Thoughts[/color][/size]
 Now you know how to:
 - create multiple application folders
