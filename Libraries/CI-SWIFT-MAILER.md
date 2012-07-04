@@ -16,8 +16,8 @@ The attached files use SWIFT MAILER 2.1.17, but soon I'll upgrade the package in
 
 
 [b]Author: Daniel Vecchiato (danfreak)
-website: http://www.4webby.com
-The original Swift Mailer package has been released by Chris Corbyn http://www.swiftmailer.org/[/b]
+website: [url=http://www.4webby.com/freakauth/]http://www.4webby.com[/url]
+The original Swift Mailer package has been released by Chris Corbyn [url=http://www.swiftmailer.org/]http://www.swiftmailer.org/[/url][/b]
 
 #
 * @license GNU Lesser General Public License
@@ -47,7 +47,7 @@ The original Swift Mailer package has been released by Chris Corbyn http://www.s
 2) copy the files INSIDE the folder CI_SWIFT_MAILER in your CodeIgniter
  installation directory
 
-3) check out the official SWIFT MAILER website http://www.swiftmailer.org/ 
+3) check out the official [url=http://www.swiftmailer.org/]SWIFT MAILER website[/url] 
    for updates, examples etc
 
 -------------------------------------------------------------------------------------------------------------------
