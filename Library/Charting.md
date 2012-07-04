@@ -9,11 +9,12 @@ area, step or impulse charts, then Panaci makes this rather easy.
 It utilises the [url=http://www.panacode.com/panachart/]Panachart[/url] charting class
 released under the GPL by Eugen Fernea.
 
-[h4]requirements[/h4]
+[h4]Requirements[/h4]
 PHP 4 or 5
 Codeigniter 1.4.0 or higher  No changes to CI code
 The graphics library GD version 2
-Please Note:
+
+Update:
 There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
 
 Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but
