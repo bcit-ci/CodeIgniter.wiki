@@ -1,3 +1,4 @@
+[[Category:Library::Template Engine]]
 page12 Template System
 
 v 1.0
