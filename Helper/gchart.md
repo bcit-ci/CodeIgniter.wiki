@@ -1,4 +1,4 @@
-[[Category: Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Charts]]
+[[Category: Helper::Community]] | [[Category:Helper::Charts]]
 
 [h3]Introduction[/h3]
 The purpose of the gchart helper is to provide functions to help with the use of [url=http://code.google.com/apis/chart/]Google's chart api[/url].
