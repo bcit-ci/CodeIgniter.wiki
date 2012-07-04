@@ -5,7 +5,7 @@ Filters allow you to execute arbitrary code before calling controller, after its
 Filters system is similar to the servlet filters in Java or filters in Rails. The filter is a class that is called right before calling the controller method and / or just after returning back from the controller.
 
 Common usages:
-[li] to redirect user before calling controller action if he is not logged in
+<li> to redirect user before calling controller action if he is not logged in
 [li] to implement access rights verification (similar to detecting users not logged in)
 [li] to implement cache easily (check if cached version exists and return it before calling controller, store its results after returning from the controller)
 [li] benchmarking (store action execution data into the database or send email to admin if execution seems to be slow)
