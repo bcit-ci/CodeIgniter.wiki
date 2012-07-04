@@ -3,6 +3,10 @@
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the [[Xml_Library]]).
 
 [b]Updates:[/b]
+2006-12-08:
+ * New version, some API changes (options in dropdowns are reversed from previous order!)
+ * Entire library has been cleaned up and optimized a bit
+ * Now integrates with the Uploader library to allow the creation of upload forms
 
 2006-11-06:
  * <required> is no longer needed, validation rules are used to find required fields
