@@ -1,5 +1,7 @@
 [[Category:Module]] | [[Category:Module::Images]] | [[Category:Module::Photo Gallery]]
 
+New version PhotoBox2: [url=http://codeigniter.com/wiki/PhotoBox2/]http://codeigniter.com/wiki/PhotoBox2/[/url]
+
 A very basic photo gallery module. This is primarily for demonstration purposes to show how to build a simple gallery module with very little code. NOTE: it only works with JPGs out-of-the-box. 
 
 [h3]Installation:[/h3]
