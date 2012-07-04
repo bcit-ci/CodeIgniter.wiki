@@ -4,7 +4,7 @@ However, one thing stood-out as direly missing from PHP: Due to a difference in 
 
 From conversations with 'native' PHP programmers, I discovered they don't often spot the benefit of a global variable store; however, programmers who came to PHP from ASP3 *always* say they miss it.
 
-For those programmers, and me amung them, I have written this tiny object, it does not, i regret to say, keep things in memory, but at least it is written to be file-system friendly:
+For those programmers, and me among them, I have written this tiny object, it does not, i regret to say, keep things in memory, but at least it is written to be file-system friendly:
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
