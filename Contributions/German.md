@@ -1,0 +1,19 @@
+[[User:zdknudsen]]
+
+[b]CodeIgniter language packs[/b]
+[quote]
+[url=http://tomcode.com/inside/codeigniter/zips/1.6.3_german_tomcode.zip]Version 1.6.3[/url] translated by tomcode
+[url=http://tomcode.com/inside/codeigniter/zips/1.6.2_german_tomcode.zip]Version 1.6.2[/url] translated by tomcode
+[url=http://tomcode.com/inside/codeigniter/zips/1.6.1_german_tomcode.zip]Version 1.6.1[/url] translated by tomcode
+[url=/wiki/File:ci_GermanTranslations_1.5.4.zip/]Version 1.5.4[/url] translated by UnrealMinds (Note: umlauts as html entities)
+[url=http://www.berndmatzner.de/codeigniter/ci_lang_german_1.5.1.zip]Version 1.5.1[/url] translated by bmatzner (Note: including Sentry language file)
+[url=/wiki/File:codeigniter_language_german.zip/]Version 1.5.x[/url] translated by ArtemisX (Note: umlauts as html entities)
+
+[/quote]
+
+[b]User Guide translations[/b]
+[quote]
+None available.
+[/quote]
+
+[[Category:Contributions::Languages]]
