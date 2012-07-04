@@ -27,7 +27,51 @@ These are the things I tend to setup
 [h3]MY_Model[/h3]
 
 [h3]phpdoc - documentation generator[/h3]
+There's two popular PHP documentation utilities out there, and I happen to have discovered [url="http://www.phpdoc.org/"]phpdoc[/url] first.
+
+It is a script, that uses the PHP command line interpreter, that runs through your code and produces a set of web pages that describe all your functions and classes and stuff.
+
+All that's required on your end is to put in those comment blocks that you've probably seen used everywhere already - they look like this.  If you don't put these blocks in, you'll still get some useful pages out of phpdoc, but they won't be [i]as[/i] useful.
+
+[code]
+/**
+ * Forum
+ *
+ * Handles public message forums
+ *
+ * @link        Message (Model) - which handles all message-related tables
+ * @package     pdb
+ * @version     v0.9
+ * @author      jedd
+ * @link        http://my.web.site/trac/pdb
+ **/
+[/code]
+
+With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have [i]your[/i] code documentation make sense.
+
+Consequently my phpdoc shell script (for Debian GNU/Linux, but would work on any distro I guess, and probably OSX - but no idea how you'd go about doing this on MS-Windows) lives in my project root directory, and the output is to a peer directory.  In this case my project is in [b]/var/www/devel/pdb[/b] and my phpdoc dumps its output into [b]/var/www/devel/pdbdoc[/b].  I run this manually, but it's an ideal candidate for a cron job - the thing takes about 4 seconds on a 2Ghz box with 2GB.
+
+[code]
+#!/bin/bash
+phpdoc -d /var/www/devel/pdb/app \
+        -f /var/www/devel/pdb/system/libraries/Model.php \
+        -f /var/www/devel/pdb/system/libraries/Controller.php \
+        --defaultpackagename "pdb" \
+        --parseprivate \
+        -t /var/www/devel/pdbdoc/ \
+        -ti DOC-pdb
+
+#  stuff I might put back in later ...
+#       -f /var/www/devel/pdb/system/libraries/Controller.php \
+#  --output "HTML:frames:phpedit" \
+
+[/code]
+
+
+
 
 [h3]git - version control[/h3]
+There are lots of resources out on the Intergoogle about setting up and using git - and I highly recommend this one for starters: [url="http://www.spheredev.org/wiki/Git_for_the_lazy"]Git for the lazy person[/url].  git is insanely easy to set up - pretty much 'git init' - and it's very easy to get your head around the basic functions within a half hour.  It lets you revert to a given point in time copy - assuming you get into the habit of committing your changes regularly - and that alone is worth the price of admission.  Yes, you'll use a bit more space, but disk is cheap, and you are likely doing regular backups of your development environment anyway.  This just makes those backups even more useful (note - it doesn't replace the need for backups - oh no).
+
 
 [h3]Various little things ... [/h3]
