@@ -74,6 +74,13 @@ $this->spaw->addPage(new SpawEditorPage("link_content_french","link_content_fren
 
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
+
+Sudoku resources
+[url=http://solvesudoku.net/sudoku-techniques.html]sudoku techniques[/url]
+[url=http://solvesudoku.net/tipsandtricks.html]sudoku tips and tricks[/url]
+[url=http://suduko.sudukos.com]suduko[/url]
+
+
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
 [url=http://www.puredissertation.com/]Custom Dissertation[/url] | [url=http://www.professays.com/]Custom Essay[/url] | [url=http://www.pureresearchpapers.com/]Custom Research Paper[/url] | [url=http://www.puretermpapers.com/]Custom Term Paper[/url] | [url=http://www.hqessays.com/]Buy Essay[/url]
 [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
