@@ -8,7 +8,7 @@ I call it from the view file like this:
 [code]
 $menu = $this->menu->mkmenu();
 [/code]
-Where ever in the view file you like to have your menu you would enter this:
+I use a header.php and footer.php so I have to do this onley once in my heade.php in any case where ever in the view file you like to have your menu you would enter this:
 [i]Make sure you also load the html helper for ul[/i]
 [code]
 &lt;?=ul($menu,array('class' => 'Navbar','id' => 'Navbar'));?&gt;
