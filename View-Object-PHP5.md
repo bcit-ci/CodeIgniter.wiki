@@ -35,20 +35,17 @@ class View
        
     public function load($view, $file = NULL, $data = NULL)   //create a partial
     {
-        if (is_object($view))
-        {
-            $this->partials = $view;
-        }
-        else
-        {
-            if ( ! isset($this->partials[$view]))
-            
-                $this->partials[$view] = (is_object($file)) ? $file : new View($file);
-            
-            $this->partials[$view]->set($data);
-            
-            return $this->partials[$view];
-        }
+        if (is_object($view)) 
+        
+            return ($this->partials = $view);
+
+        if ( ! isset($this->partials[$view]))
+        
+            $this->partials[$view] = (is_object($file)) ? $file : new View($file);
+        
+        $this->partials[$view]->set($data);
+        
+        return $this->partials[$view];
     }
     
     public function __set($variable, $value)
