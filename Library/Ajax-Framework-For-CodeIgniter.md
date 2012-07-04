@@ -490,3 +490,12 @@ Plugins can be executed on page load, or within every ajax request.
           Arrays are converted to Json objects, that is how you would access them.
 
 Creating a plugin, couldn't be easier...
+
+<h3>Plugin API</h3>
+
+Plugins have fast access to some of the core functionality provided in the framework, plugins are able to quickly create ajax request, overlays, messages, dialogs  - with JavaScript. 
+
+With the newly released version 5.0, now you can also use PHP to create plugins, to give even more power to your plugins.
+
+
+
