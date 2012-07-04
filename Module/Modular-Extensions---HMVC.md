@@ -23,6 +23,12 @@ If you add the _remap() method to your controllers you can prevent unwanted acce
 
 [h3]Notes[/h3]
 
+To use HMVC functionality all controllers must extend MX_Controller.
+
+To use Modular Separation only do not include the MX / Controller.php file
+
+All MY_ extendsion libraries should include (require) their equivalent MX library file and extend their equivalent MX_ class
+
 Each module may contain a config/routes.php file where routing and a default controller can be defined for that module using $route[‘module_name’] = ‘controller_name’;
 
 Controllers may be loaded from application/controllers subdirectories.
@@ -31,11 +37,15 @@ Controllers may also be loaded from module/controllers subdirectories.
 
 Resources may be cross loaded between modules. ie: $this->load->model(‘module/model’);
 
-Use application/libraries/MX_Controller.php to contain Controller class extensions instead of using MY_Controller. Since version 5.3 you may use the standard MY_Controller extension.
-
-Use application/libraries/MX_Loader.php to contain Loader class extensions instead of using MY_Loader. Since version 5.3 you may use the standard MY_Loader extension.
-
 modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. ie: modules::run(‘module/controller/method’, $param, $...);
+
+Each module may contain a config/routes.php file where routing and a default controller can be defined for that module using $route[‘module_name’] = ‘controller_name’;
+
+Controllers may be loaded from application/controllers subdirectories.
+
+Controllers may also be loaded from module/controllers subdirectories.
+
+Resources may be cross loaded between modules. ie: $this->load->model(‘module/model’);
 
 To call a module controller from within a controller you can use $this->load->module() or modules::load() and PHP5 method chaining is available for any object loaded by ME. ie: $this->load->library(‘validation’)->run().
 
