@@ -2,7 +2,13 @@
 [[Category:Form]]
 [[Category:FLASH]]
 
-Here is how to implement SWFUpload with CI 1.5x
+[b]Here is how to implement SWFUpload with CI 1.5x.[/b]
+
+In your view file, include the SWFUpload javascript file:
+
+[code]
+&lt;/script&gt;
+[/code]
 
 In your controller, pass "Filedata" as the name value for the do_upload function:
 
