@@ -4,10 +4,10 @@ This is a small template class that I am currently using on a university project
 
 [h2]Setup[/h2]
 
-1. Create [b]Template.php[/b] in [b]system/libraries[/b].
+1. Create [b]Template.php[/b] in [b]application/libraries[/b] and copy the source below.
 
-2. Open [b]config/autoload.php[/b] and add [[template]] and [[parser]] as shown below.
-[code]$autoload['libraries'] = array('template','parser');[/code]
+2. Open [b]config/autoload.php[/b] and add [[template]] as shown below.
+[code]$autoload['libraries'] = array('template');[/code]
 
 [h2]Source[/h2]
 
@@ -66,8 +66,8 @@ class Template {
         $vars = array_merge($vars, $tpl);
     }
     
-    // Parse template
-    return $this->CI->parser->parse($template, $vars, $return);
+    // Load master template
+    return $this->CI->load->view($template, $vars, $return);
     }
 }
 ?&gt;
@@ -86,7 +86,7 @@ class Template {
 [code]
 &lt;html&gt;
 &lt;head&gt;
-&lt;title&gt;{title}&lt;/title&gt;
+&lt;title&gt;&lt;?=$title;?&gt;&lt;/title&gt;
 &lt;style type="text/css"&gt;
 body {
  background-color: #fff;
@@ -109,7 +109,7 @@ h1 {
 &lt;body&gt;
 
 <div id="header">Header</div>
-<div id="content">{content}</div>
+<div id="content">&lt;?=$content;?&gt;</div>
 <div id="footer">Footer</div>
 
 &lt;/body&gt;
@@ -150,9 +150,6 @@ $partials = array('content'=>'article','head'=>'header','footer'=>'footer');
 [[Key]] in the array above is the meta parse code (i.e. {content} ) that resides in your master template file.
 [[Value]] is the filename to call from your views directory.
 
-
-
-To render the template use:
 [code]
 $this->template->load('main', $partials, $data);
 [/code]
