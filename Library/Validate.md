@@ -12,6 +12,11 @@ More information about the library you can find in the zip file.
 
 [strong]Downloads[/strong]
 
+0.7 : [[File:validate-0.7.zip]]
+Put rules in helper file
+Added input handling
+bugfixes
+
 0.6.2 : [[File:validate-0.6.2b.zip]]
 Added meaningful errors
 Removed email rule and clear_rules method
