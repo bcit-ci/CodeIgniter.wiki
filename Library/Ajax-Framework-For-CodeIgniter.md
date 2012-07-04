@@ -335,3 +335,22 @@ The next example will fire an ajax request and get the html, and set it within t
     }
 }
 [/code]
+
+
+<h2>Configuring the framework with other ajax requests</h2>
+If you use your custom code to create ajax request or use some other framework or library, you may also be able to allow it to execute all these commands, here is how:
+
+Each time an ajax request is created, it returns a response text, the framework processes this text to find possibly commands to execute, all commands are phrased from an XML format.
+
+This is the generic code needed to allow any ajax request to process the commands:
+
+after you have created the request, use the response text as such:
+
+[code]
+if(typeof CJAX != 'undefined') {
+    CJAX.process_all(response);
+}
+[/code]
+
+<h3>Jquery</h3>
+The Frame is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
