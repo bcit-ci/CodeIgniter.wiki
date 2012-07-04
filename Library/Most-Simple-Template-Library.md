@@ -3,8 +3,6 @@
 
 Author: Jérôme Jaglale (http://maestric.com)
 
-[h1]Template library for CodeIgniter[/h1]
-
 
 [h2]Example[/h2]
 To load a view into a template, instead of
@@ -13,7 +11,7 @@ $this->load->view('about', $data);
 [/code]
 
 just use:
-[code>
+[code]
 $this->template->load->('mainTemplate', 'about', $data);
 [/code]
 
