@@ -12,7 +12,7 @@ ssh into your web host.
 
 (If you don't have SSH, get a new web host.  If this is beyond your competence, then it's feasible to modify your local copy of the relevant file, and upload it, and then repeat that to undo the change - but it's a bit more faffing around.)
 
-Rename the [b]index.php[/i] file in the application's root directory - to, say, [b]index.foo[/b].
+Rename the [b]index.php[/b] file in the application's root directory - to, say, [b]index.foo[/b].
 
 This alone will take you off the air.  For added points, you can pop in a temporary file - either index.php or index.html (both should work equally well), with contents like this (adjust to taste)
 
