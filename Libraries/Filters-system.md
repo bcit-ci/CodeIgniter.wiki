@@ -18,6 +18,16 @@ with CI) and system/application/filters folder (application specific filters).
 The filter system is implemented by 2 classes (system/library/CI_Pipe and Filter). CI_Pipe is
 the filter manager - it does all the rules matching and runs filters specified in the configuration file.
 
+
+[h3] Naming conventions [/h3]
+
+[b]Filter name[/b] used in config file should be written in lowercase. Examples: auth, xss_remove, force_login
+
+[b]Filter class name[/b] - the same like filter name, but first letter uppercase and with _filter suffix appended. Examples: Auth_filter, Xss_remove_filter, Force_login_filter
+
+[b]Filter class file name[/b] - the same like filter name with .php suffix. File should be located in system/application/filters/. Examples: auth.php, xss_remove.php, force_login.php
+
+
 [h3] How it works [/h3]
 
 CI will first read your system/config/filters.php and look for named filters under the 'system/application/filters' directory. If a filter is not found there, CI will look for it in the 'system/filters' directory. As you can see, this makes it possible to override default filters included with a CI distribution.
@@ -321,7 +331,7 @@ class CI_Pipe {
     //-------------------------------------
     function _run($filter_name) {
         $this->_load_filter( $filter_name );
-        $class_name = $filter_name; #.'_filter'; # ??
+        $class_name = $filter_name.'_filter';
         $filter = new $class_name();
         $this->call_stack[] = $filter;
         $filter->before();
