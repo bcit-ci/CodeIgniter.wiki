@@ -20,6 +20,10 @@ function index(){
 }
 [/code]
 
+Basically, the token is passed to the library, then the authinfo method is called.  That method returns the user's info (as per the RPX API).  After that it's up to you.  In my example the user's profile is saved in flashdata then the page redirects to the users page.
+
+The library also contains functions to add RPX login to your site.  The function embed() will print the HTML for an iframe, and the functions script() and popup() will print the HTML for the JS file and the RPX popup link.
+
 For comments, questions, or whatever please visit the forum thread.
 [url]http://codeigniter.com/forums/viewthread/142816/[/url]
 
