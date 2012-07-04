@@ -170,7 +170,7 @@ class TTemplate
     }
 
     /**
-     * This IGNITES the process. It get the content of the output buffer, considering
+     * This IGNITES the process. It gets the content of the output buffer, considering
      * any content as debug content, it cleans the buffer, print the debug output and start 
      * the process.
      */
