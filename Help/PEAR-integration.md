@@ -32,7 +32,8 @@ system/application/pear/Net/URL.php[/code]
 
 Now you create a library for the ci-like integration of PEAR
 [code]system/application/libraries/PearLoader.php[/code]
-The content is:
+
+PearLoader.php:
 [code]if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class PearLoader{
@@ -49,3 +50,19 @@ class PearLoader{
       return $this->pear_objects[$classname];
   }
  }[/code]
+
+Thats it!
+
+[B]How to use PearLoader[/B]
+You can use the PearLoader in a codeigniter style. Load the Library and call $this->pearloader->load('Packagename','Classname');
+
+The example performaes a HTTP_REQUEST to yahoo:
+[code]function example(){
+    $url = 'http://www.yahoo.com';
+    $this->load->library('PearLoader');
+    $http_request = $this->pearloader->load('HTTP','Request');
+    $http_request->setURL($url);
+    $http_request->sendRequest();
+    echo $http_request->getResponseBody();
+}
+[/code]
