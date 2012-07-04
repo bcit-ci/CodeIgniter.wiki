@@ -126,7 +126,7 @@ Notice the similarity between this view and the database?
 Let's use the controller to put some of it together:
 application/controllers/welcome.php[code]
 
-//function Welcome() (php5)
+//function Welcome() (php4, php5 below)
 function __construct()
 {
   parent::Controller();
