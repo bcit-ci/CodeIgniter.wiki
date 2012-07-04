@@ -97,4 +97,5 @@ class site_offline_hook {
 [h4]Step five - the final step[/h4]
 You can set you site offline by setting $config['is_offline'] = TRUE;
 
-[h5]Customize the message[/h5]
+[h2]Customize the maintenance message[/h6]
+Just edit the echo statement in the function show_site_offline(). This function is located in application/hookssite_offline_hook.php
