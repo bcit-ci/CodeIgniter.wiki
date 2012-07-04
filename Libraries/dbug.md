@@ -31,3 +31,5 @@ $this->load->library('dbug');
 ...
 $this->dbug->dump("test");
 [/code]
+
+[[Category:Contributions::Libraries::PHP]]
