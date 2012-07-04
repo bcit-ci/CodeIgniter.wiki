@@ -39,7 +39,7 @@ This code will get you the desired effect. The downside for the moment is that y
 [code]
 $this->load->library('fpdf',array('P','mm','A4'));
 [/code]
-This is how libraries like the CI file upload work that is why i called the modification fpdf CIed
+This is how libraries like the CI file upload work that is why i called the modified library fpdf CIed
 
 [b]download[/b]
 [[File:fpdf.zip]]
