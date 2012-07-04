@@ -117,3 +117,9 @@ instead of
 [code]
 $this->load->setdata($data)
 [/code]
+
+
+Bugfix: On system/application/libraries/Authlib.php
+Add a hashed password to autologin cookie.
+Replace this file: system/application/libraries/Authlib.php with this:
+download: [[File:authlib_cookie.zip]]
