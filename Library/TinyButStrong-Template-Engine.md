@@ -89,6 +89,7 @@ Or, load it manually inside any controller method:
 
 [code]
 &lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Mycontroller extends Controller {
 
@@ -120,6 +121,7 @@ class Mycontroller extends Controller {
 
 [code]
 &lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 function loadMyDefaultView($obj, $data){
     $obj->tbswrapper->tbsLoadTemplate(ROOTDIR.'templates/my_view.html');
@@ -138,9 +140,10 @@ echo  loadMyDefaultView($this, $data);
 
 [code]
 &lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
- * Functions that concern annuaire
+ * Functions that concern my model
  *
  */
 
@@ -152,7 +155,7 @@ class My_model extends Model {
     }
 
     /**
-     * Get information concerning the current user
+     * Get some information
      *
      * @return array
      */
