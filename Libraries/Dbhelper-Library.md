@@ -3,11 +3,11 @@ This class is intend to help you crafting an SQL statement with funky way.
 
 [h3]FEATURES[/h3]
 1. Support SELECT, INSERT, UPDATE, DELETE Statement
-2. Support WHERE OR.
-3. Support WHERE AND.
+2. Support chaining and nested WHERE.
+3. Some shorthand for SELECT, for now : CONCAT and DISTINCT.
 4. Using native SQL statement.
 5. Caching query.
-5. Chaining method.
+5. Chaining method (SELECT, FROM, WHERE, ORDER BY).
 6. Choose output : execute or just return the array of query.
 7. Log and error flag.
 
