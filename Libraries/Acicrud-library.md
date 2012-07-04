@@ -39,7 +39,7 @@ class Exemple extends Acicrud {
 $this->load->model('exemple');
  
 try {
-    $exemples = $this->exemple->read(1); //Primary key id
+    $o= $this->exemple->read(1); //Primary key id
 } catch(Exception $e) {
     echo "Wrong ID";
 }
@@ -71,9 +71,9 @@ $this->load->model('exemple');
 try {
  
     //Retrieve an array of objects, this array can be passed to a view for displaying data
-    foreach($this->exemple->getAll(10, array('date', 'DESC')) {
+    foreach($this->exemple->getAll(10, array('date' => 'DESC') as $row) {
  
-        var_dump($o); 
+        var_dump($row); 
  
         //Produces
         /*
