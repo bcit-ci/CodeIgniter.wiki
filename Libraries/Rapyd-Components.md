@@ -96,7 +96,7 @@ example of DataTable:
     $datatable->per_page = 6;
     $datatable->use_function("substr"); 
     
-    $datatable->cellTemplate = '
+    $datatable->cell_template = '
     <div style="padding:4px">
       <div style="color:#119911; font-weight:bold"><#title#></div>
       This is the body number <substr><#body#>|5|100</substr>
