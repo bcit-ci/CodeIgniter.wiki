@@ -1,14 +1,14 @@
-Name: SimpleLoginSecure 1.0
+Name: SimpleLogin-Secure 1.0
 Download: [[File:SimpleLoginSecure-1.0.zip]]
 Released: October 3, 2008
 CI Version: Tested with CodeIgniter 1.6.3
 Author: [url=http://dunae.ca]Alex Dunae[/url]
 
-SimpleLoginSecure for Code Igniter is a modified version of [[Simplelogin | Anthony Graddy's Simplelogin library]]. In Anthony&rsquo;s words:
+SimpleLogin-Secure for Code Igniter is a modified version of [[Simplelogin | Anthony Graddy's Simplelogin library]]. In Anthony&rsquo;s words:
 
   [quote]Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help.[/quote]
 
-There are three primary modifications to Anthony&rsquo;s original code.  Most importantly, SimpleLoginSecure uses the [url=http://www.openwall.com/phpass/]phpass framework[/url] for secure, portable password hashing instead of straight [em]md5[/em] without a salt.  Secondly, SimpleLoginSecure uses an e-mail address instead of a user name as the login key.  And finally, it adds [em]user_date[/em], [em]user_modified[/em] and [em]user_last_login[/em] date/time fields to the default install.
+There are three primary modifications to Anthony&rsquo;s original code.  Most importantly, SimpleLogin-Secure uses the [url=http://www.openwall.com/phpass/]phpass framework[/url] for secure, portable password hashing instead of straight [em]md5[/em] without a salt.  Secondly, SimpleLogin-Secure uses an e-mail address instead of a user name as the login key.  And finally, it adds [em]user_date[/em], [em]user_modified[/em] and [em]user_last_login[/em] date/time fields to the default install.
 
 For more information on why [em]md5[/em] hashing is not enough, see the excellent post about [url=http://www.matasano.com/log/958/enough-with-the-rainbow-tables-what-you-need-to-know-about-secure-password-schemes/]password schemes on the Matasano Security blog[/url].
 
@@ -32,7 +32,7 @@ Create your database table using the following SQL sample.  You can also edit th
 
 <h3>Use</h3>
 
-The methods exposed by SimpleLoginSecure are identical to those of Simplelogin.
+The methods exposed by SimpleLogin-Secure are identical to those of Simplelogin.
 
 [code]// load the library
 $this->load->library('SimpleLoginSecure');
@@ -58,7 +58,7 @@ $this->simpleloginsecure->delete($user_id);[/code]
 
 <h3>Credits</h3>
 
-The original Simplelogin library was written by Anthony Graddy.  SimpleLoginSecure was written by [url=http://dunae.ca]Alex Dunae[/url], 2008.
+The original Simplelogin library was written by Anthony Graddy.  SimpleLogin-Secure was written by [url=http://dunae.ca]Alex Dunae[/url], 2008.
 
 
 [[Category:Contributions::Libraries::Authentication]]
