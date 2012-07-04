@@ -28,3 +28,5 @@ Building Your <a href="http://css-tricks.com/php-for-beginners-building-your-fir
 <a href="http://www.palepurple.co.uk/training/php/beginners">PHP Training UK</a> - PHP For Beginners Course
 <a href="http://www.phpjunkyard.com/">Download free PhP scripts</a>
 <a href="http://www.plus2net.com/php_tutorial/b-guide.php">Simple scripts in php for beginners</a>
+
+<a href="http://www.essaydot.com">term papers</a>
