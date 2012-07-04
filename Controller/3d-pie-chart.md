@@ -1,5 +1,5 @@
 [[Category:Charting]]
-[[Category:Libraries]]
+[[Category:Libraries::Other]]
 
 [h3]3D Pie Chart Library[/h3]
 
