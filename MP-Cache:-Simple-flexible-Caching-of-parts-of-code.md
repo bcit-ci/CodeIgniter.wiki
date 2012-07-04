@@ -39,7 +39,7 @@ Retrieves the cache from the file set by the $filename variable, the actual file
 [i]$this->mp_cache->write($values, $filename)[/i]
 Writes the cache by serializing the $values array to a file set by the $filename variable. For the $filename variable the same rules apply as with get(). You don't have to create subdirectories in advance, any specified subdirectory will be created if it doesn't exist.
 Note: This isn't tested with PHP4. PHP5 allows for directly creating a subdirectory of a subdirectory, like creating 'example/sub/sub' in an empty directory - PHP4 doesn't allow this and would need to create each subdirectory recursively.
-[i]Optional third parameter $expires: time in seconds after which this cache expires and should be refreshed.[/i]
+[i]Optional third parameter $expires: time in seconds after which this cache expires and should be refreshed. Defaults to 0 and doesn't expire when set to 0.[/i]
 
 [i]$this->mp_cache->delete($filename)[/i]
 Deletes the cache file specified by $filename.
@@ -87,100 +87,3 @@ class MP_Cache
         }
     
         if ( ! $fp = @fopen&#40;$filepath, FOPEN_READ&#41;)
-        {
-            return FALSE;
-        }
-            
-        flock($fp, LOCK_SH);
-        
-        $cache = '';
-        if (filesize($filepath) > 0)
-        {
-            $cache = unserialize(fread($fp, filesize($filepath)));
-        }
-        else
-        {
-            $cache = NULL;
-        }
-        
-        flock($fp, LOCK_UN);
-        fclose($fp);
-        
-        if ($cache['mp_cache_expires_time'] > 0 && $cache['mp_cache_expires_time'] < time() && $use_expires)
-        {
-            $this->delete($filename);
-            return false;
-        }
-        
-        // Return the cache
-        log_message('debug', "MP_Cache retrieved: ".$filename);
-        return $cache;
-    }
-    
-    function write($values, $filename, $expires = 0)
-    {
-        $cache_path = $this->path;
-        
-        if ( ! is_dir($cache_path) OR ! is_really_writable($cache_path))
-        {
-            return;
-        }
-        
-        // check if filename contains dirs
-        $subdirs = explode('/', $filename);
-        if (count($subdirs) > 1)
-        {
-            array_pop($subdirs);
-            $test_path = $cache_path.implode('/', $subdirs);
-            
-            // check if specified subdir exists
-            if ( ! @file_exists($test_path))
-            {
-                // create non existing dirs, asumes PHP5
-                if ( ! @mkdir($test_path)) return false;
-            }
-        }
-        
-        $cache_path .= $filename.'.cache';
-
-        if ( ! $fp = @fopen&#40;$cache_path, FOPEN_WRITE_CREATE_DESTRUCTIVE&#41;)
-        {
-            log_message('error', "Unable to write MP_cache file: ".$cache_path);
-            return;
-        }
-        
-        // Add expires variable if its set
-        if ($expires > 0)
-            $values['mp_cache_expires_time'] = time() + $expires;
-        
-        if (flock($fp, LOCK_EX))
-        {
-            fwrite($fp, serialize($values));
-            flock($fp, LOCK_UN);
-        }
-        else
-        {
-            log_message('error', "MP_Cache was unable to secure a file lock for file at: ".$cache_path);
-            return;
-        }
-        fclose($fp);
-        @chmod($cache_path, DIR_WRITE_MODE);
-
-        log_message('debug', "MP_Cache file written: ".$cache_path);
-    }
-    
-    function delete($filename)
-    {
-        $file_path = $this->path.$filename.'.cache';
-        
-        if (file_exists($file_path)) unlink&#40;$file_path&#41;;
-    }
-    
-    function delete_all($dirname)
-    {
-        if (empty($this->path)) return false;
-
-        $this->ci->load->helper('file');
-        if (file_exists($this->path.$dirname)) delete_files($this->path.$dirname, TRUE);
-    }
-}[/code]
