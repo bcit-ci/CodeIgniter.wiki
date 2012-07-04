@@ -1,4 +1,4 @@
-[b]V1 - September 6, 2011[/b]
+[b]V1 - September 7, 2011[/b]
 
 One of many, Community Auth is an authentication system for CodeIgniter 2.x. I decided to create this authentication system because I felt that I needed to be able to understand the authentication system, and not use one of the existing authentication systems located in the wiki. Community Auth is not meant to be a one size fits all authentication system, but rather a base for you to build from. Since the needs of most authentication systems will vary greatly from site to site, I just tried to provide the core functionality that most sites will need, without getting too specific. If nothing else, Community Auth would be a good example for you to follow as you build your own authentication system.
 
