@@ -34,7 +34,7 @@ class Template {
      *
      * @access    public
      */
-    function Template()
+    function __construct()
     {
         log_message('debug', "Template Class Initialized");
     }
@@ -118,7 +118,7 @@ h1 {
 
 class Home extends Controller {
 
-    function Home()
+    function __construct()
     {
         parent::Controller();    
     }
