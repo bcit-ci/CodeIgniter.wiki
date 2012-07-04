@@ -4,9 +4,9 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
-[b] **************** [/b]
+[b] ************* [/b]
 [b] LIBRARIES [/b]
-[b] **************** [/b]
+[b] ************* [/b]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
@@ -198,9 +198,9 @@ Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/ur
 Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 
-[b] ****************** [/b]
+[b] ********************** [/b]
 [b] MINI-APPLICATIONS[/b]
-[b] ****************** [/b]
+[b] ********************** [/b]
 
 Mini-Application: [url=http://www.ciforge.com/projects/codecrafter] CodeCrafter [/url]
 CodeCrafter is a code generator for the Code Igniter framework. One might say, it is a CRUD utility. It will convert your database into ready-to-run CodeIgniter source code.
