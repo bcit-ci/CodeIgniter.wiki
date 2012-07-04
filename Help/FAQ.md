@@ -162,16 +162,25 @@ This is a hugely common problem, and 99 times out of ten it's because you are co
 
 [h3]After moving from development to production, my site stopped working[/h3]
 
-There are several sub-categories to this problem, depending what you mean by 'doesn't work'[/h4]
+There are several [b]sub-categories[/b] to this problem, depending what you mean by 'doesn't work'[/h4]
 
-[color=green]We [b]assume[/b] that you have done [b]ALL[/b]the following easy steps:[/color]
- [b]o[/b]  used [b]phpinfo.php[/b] to determine if [b]mod_rewrite[/b] is actually running
- [b]o[/b]  checked the contents of your [b].htaccess[/b] for a specific reference to your dev box
- [b]o[/b]  changed the [b]$config['uri_protocol'][/b] - trying ALL of the FIVE choices there
+[color=orange]Please note that you should have done [b]ALL[/b] of the following easy steps before posting to the forums:[/color]
+ [b]o[/b]  use [b]phpinfo.php[/b] and confirm [b]mod_rewrite[/b] is available
+ [b]o[/b]  confirm your [b].htaccess[/b] has a specific reference to your new hostname
+ [b]o[/b]  cycled through the [b]$config['uri_protocol'][/b] options - trying ALL of the FIVE choices there
 
 
-[h4]Subcategory - my index.php isn't being hidden anymore[/h4]
+[b][i][u]Subcategory[/u] - my index.php isn't being hidden anymore[/i][/b]
 If your .htaccess mod_rewrite is no longer working -- check that you have [b]AllowOverride All[/b] in your [b]host's[/b] config file for the public web directory of your website.
+
+
+[b][i][ul]Subcategory[/ul] - my library/model/etc isn't loading/running/etc[/i][/b]
+If this has bitten you as you've gone from MS-Windows to a GNU/Linux platform, please verify the case of your libraries and models.  Note this is not a bug with GNU/Linux - rather an unfortunate side effect of NTFS being case-insensitive and consequently hiding any failure to abide by the documented standards for class and file names.
+
+Consult the user guide for specifics, but briefly - Model classes should be a capitalised (first character only) with file names entirely lower case.  Library classes are capitalised (first character only) with file names capitalised similarly.  Core class extensions start with MY_ (unless you've changed the prefix in config.php) for both filename and class name.
+
+
+
 
 
 
