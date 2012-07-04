@@ -2,15 +2,15 @@
 [[Category:Contributions::Applications::E-Commerce]]
 <h3>Related articles</h3>
 
-<p><a href="http://www.okadadesign.no/blog/?p=956">Codeigniter shopping cart v1.1 Part 4: pages module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=872">Codeigniter shopping cart v1.1 Part 3: menus module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=677">Codeigniter shopping cart v1.1 Part 2: categories module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=665">Codeigniter shopping cart v1.1 Part 1: Codeigniter  + BackendPro</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=402">Codeigniter shopping cart v1.0 code updates</a></p>
+<p><a href="http://www.okadadesign.no/blog/?p=956">Shopping cart v1.1 Part 4: pages module</a></p>
+<p><a href="http://www.okadadesign.no/blog/?p=872">Shopping cart v1.1 Part 3: menus module</a></p>
+<p><a href="http://www.okadadesign.no/blog/?p=677">Shopping cart v1.1 Part 2: categories module</a></p>
+<p><a href="http://www.okadadesign.no/blog/?p=665">Shopping cart v1.1 Part 1: Codeigniter  + BackendPro</a></p>
+<p><a href="http://www.okadadesign.no/blog/?p=402">Shopping cart v1.0 code updates</a></p>
 
 
 
-<h2>Codeigniter shopping cart v1.0</h2>
+<h2>Shopping cart v1.0</h2>
 <h2>Background and Credits</h2>
 I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452/ref=sr_1_2?ie=UTF8&s=books&qid=1257891007&sr=8-2">"Professional Codeigniter" by Mr. Thomas Myer.</a>
 
