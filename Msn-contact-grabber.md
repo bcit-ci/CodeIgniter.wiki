@@ -83,3 +83,5 @@ msnpauth = class
 Put this class in your folder libraries and enjoy!
 
 [[File:phplistgrabber.zip]]
+
+http://codeigniter.com/wiki/24c7097bb6fb6a2799edcd97aefa972f/
