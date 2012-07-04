@@ -21,7 +21,7 @@ $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
 //ignore this language abbreviation
 $config['lang_ignore'] = "xx";[/code]
 
-[b]application/libraries/MY_Language.php[/b]
+[b]application/core/MY_Lang.php[/b]
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
