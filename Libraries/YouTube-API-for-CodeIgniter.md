@@ -68,16 +68,6 @@ I wrote a library to get an OAuth access token from a google service it can be f
 
 [url]http://codeigniter.com/wiki/OAuth_for_Google/[/url] 
 
-Here is the complete library. If you would rather download a copy you can do so at my blog: 
-
-[url]http://jimdoescode.blogspot.com/2010/10/codeigniter-and-youtube-api-this-is.html[/url]
-
-[code]
-For some reason I am no longer able to post the full text of the library. Perhaps
-there is a size limit or something please visit my blog for more details and to
-download the library.
-[/code]
-
 EDIT: Updated the library to fix a bug with multi-chunked responses from youtube. Also added an API method to add a comment to a video.
 
 EDIT: Fixed issue where newlines in youtube descriptions would cause the library to stop reading even if more data was available.
