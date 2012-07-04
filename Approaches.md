@@ -1,3 +1,5 @@
+[[Category::Community]]
+
 [b][color=green]Different approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color][/b]
 
 
