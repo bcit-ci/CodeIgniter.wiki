@@ -1,4 +1,3 @@
-[[Category:Library::Database]]
 [[Category:Contributions::Libraries::Database]]
 
 Inserting multiple records into a database table at once is something that is not currently handled by CodeIgniter's database methods.
