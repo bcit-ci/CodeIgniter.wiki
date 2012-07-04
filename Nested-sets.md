@@ -13,3 +13,11 @@ Enter then, an appropriate alternative method for handling tree data suited to s
 The nested sets approach involves giving each node of the tree two integer references, one on its left hand side and the other on its right hand side. The left hand side of the root node is always '1'. The rest of the tree is numbered by travelling down the left hand side and up the right hand side of every node until you get back to the right hand side of the root node, where the number used will be exactly twice the number of nodes in the tree. Please see the reference articles for further information on this.
 
 [h3]Nested_sets_model.php[/h3]
+
+[h3]Download the package[/h3]
+[[File:CI_nested_sets.zip]]
+
+[h3] References [/h3]
+[url=http://www.dbmsmag.com/9604d06.html]DBMS Online magazine: Joe Celko article[/url]
+[url=http://www.sitepoint.com/article/hierarchical-data-database/2]Sitepoint article: Hierarchical Data in a Database[/url]
+[url=http://www.edutech.ch/contribution/nstrees/index.php]Nested Set trees[/url]
