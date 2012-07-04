@@ -50,12 +50,10 @@ Resources may be cross loaded between modules. ie: $this->load->model('module/mo
  
  
 Use application/libraries/MX_Controller.php to contain Controller class extensions instead of using MY_Controller.
-
 Since version 5.3 you may use the standard MY_Controller extension.
  
  
 Use application/libraries/MX_Loader.php to contain Loader class extensions instead of using MY_Loader.
- 
 Since version 5.3 you may use the standard MY_Loader extension.
  
  
