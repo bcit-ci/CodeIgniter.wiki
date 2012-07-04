@@ -10,12 +10,14 @@ http://domain.com/nl/...
 
 (Default is redirected to root: if default is dutch and the url is http://domain.com/nl/... the page is redirected to http://domain.com/...)
 
+
 [b]2) Using multi-language segments[/b]
 
 http://domain.com/news
 http://domain.com/nl/nieuws
 
 (Default segment is the one of the default language. If a segment for and language is not set/given in the specific language file the default is given. If that one is not present the one given in the code is used.)
+
 
 [b]3) Using multi-language domains[/b]
 
@@ -26,7 +28,8 @@ http://domain.com/nl/nieuws
 
 (This sounds strange but imagine if you have many domains (like me) using the same website and it is not so simple to just say .com is english and .nl is dutch and at the same time you want it to be possible to have a multi-language domain (each domain) without changing the domain (because the sites have nothing to do with each other for example))
 
-[b]3) Using multi-language text[/b]
+
+[b]4) Using multi-language text[/b]
 
 [code]
 // dutch
