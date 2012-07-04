@@ -63,7 +63,7 @@ class Appvar
 
 [b]Usage[/b]
 * Put this code into Appvar.php in your libraries folder.
-* If needed, change the $appVarPath variable to a path of your choice, remember to make sure PHP has write-privilages to that path. The object will write and read this file, which is basically a serialized array.
+* If needed, change the $appVarPath variable to a path of your choice, remember to make sure PHP has write-privileges to that path. The object will write and read this file, which is basically a serialized array.
 * Load the object using 'autoload' /or/ within the controller:
 [code]
 $this->load->library('Appvar');
