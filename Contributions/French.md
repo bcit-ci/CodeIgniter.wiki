@@ -7,8 +7,8 @@
 [url=http://codeigniter.nouvelle-aire.net/]Version 1.5.x[/url] translated by mEga
 [url=http://metalking.net/ci_v1.5_lang_french.zip]Version 1.5.x[/url] translated by metalking.net (Note: all new - accents fixed)
 [url=http://tomcode.com/inside/codeigniter/zips/ci_v1.5_lang_french_corr.zip]Version 1.5.x[/url] translated by tomcode (Note: fixed one left accent in db_lang.php of metalking's version)
-[/quote]
 [url=http://codeigniter.nouvelle-aire.net/]Version 1.4.1[/url] translated by mEga
+[/quote]
 
 [b]User Guide translations[/b]
 [quote]
