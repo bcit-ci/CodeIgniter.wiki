@@ -3,6 +3,7 @@
 [h3]DOMLib[/h3]
 
 This library was built to ease the use of the PHP DOM object. I found it too tedious to always be writing this:
+
 [CODE]
 $this->doc                        = new DOMDocument ('1.0', 'iso-8859-1');
 $this->doc->preserveWhiteSpace    = false;
@@ -12,6 +13,7 @@ $this->doc->appendChild($root);
 [/CODE]
 
 An example of the above using this library would be:
+
 [CODE]
 // Must load the library properly, example:
 $this->load->library('domlib'); // In controller
@@ -42,6 +44,7 @@ You can create these types of nodes with the library:
 [h3]Documentation[/h3]
 
 The functions are easy to use. First you must create a new DOMDocument:
+
 [CODE]
 // Assigning to a var makes it easier for appending elements
 $doc = $this->domlib->domNew(false); 
@@ -49,6 +52,7 @@ $doc = $this->domlib->domNew(false);
 The parameter sets the boolean value for the 'preserveWhitespace' function when Document output occurs.
 
 For root elements (to be valid XML you must have a root element!):
+
 [CODE]
 // Assigning to a var makes it easier for appending elements
 $root = $this->domlib->domRoot('root', $doc);
@@ -57,6 +61,7 @@ $root = $this->domlib->domRoot('root', $doc);
 The first parameter sets the name of the element, and the second parameter appends the root element to the DOMDocument; the third parameter sets the [b]value[/b] of the element.
 
 For regular elements you would do this:
+
 [CODE]
 // Assigning to a var makes it easier for appending elements
 $somelement = $this->domlib->domElement('somelement', $root, 'This is an element value');
@@ -65,12 +70,14 @@ $somelement = $this->domlib->domElement('somelement', $root, 'This is an element
 The first parameter sets the name of your element, second parameter appends it to any parent elements you choose (at the moment, the only one we have is the root element)
 
 Now say you wanted an attribute on your element, you would do this:
+
 [CODE]
 // No need to assign to a variable, as we won't be appending elements to an attribute
 $this->domlib->domAttribute('id', $somelement, 'uniqueId');
 [/CODE]
 
 Now to output all of this as an XML file we would do this:
+
 [CODE]
 $this->domlib->save('example.xml');
 [/CODE]
@@ -79,10 +86,12 @@ The parameter is simply a string for the name (including extension) you wish to 
 
 This, so far, is what our document on output would look like if you opened up the XML file:
 [CODE]
+
 &lt;?xml version="1.0" encoding="ISO-8859-1"?&gt;
 <root>
   <somelement>This is an element value!</somelement>
 </root>
+
 [/CODE]
 
 [h3]Download and further information[/h3]
