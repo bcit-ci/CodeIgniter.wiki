@@ -1,11 +1,13 @@
 [size=4][b][color=red]Note: links to developer's site and file download are dead. Please update with new links[/color][/b][/size]
 
 FLV Player Class to play the video flash on your application, by http://www.dwi.web.id/.
-Download here: http://www.dwi.web.id/public/files/ci_flv_player.zip
+Download here: [strike]http://www.dwi.web.id/public/files/ci_flv_player.zip[/strike]
+
+[b]Mirror:[/b] [url=http://pixelsandcode.net/downloads]http://pixelsandcode.net/downloads[/url]
 
  *--------------------------------------------------------------------------------------------------------
 INSTALLATION:
-check out http://www.dwi.web.id/blog/post/library-codeigniter-untuk-memutar-video-flv                 *--------------------------------------------------------------------------------------------------------
+[strike]check out http://www.dwi.web.id/blog/post/library-codeigniter-untuk-memutar-video-flv[/strike]              *--------------------------------------------------------------------------------------------------------
   1) Unzip ci_flv_player.zip in a local folder
 
 
