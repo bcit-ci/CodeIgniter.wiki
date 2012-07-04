@@ -4,6 +4,8 @@ Download: [[File:AJAX-for-CodeIgniter.zip]]
 
 - siric
 
+Below is a quick how-to-use article. For code references, please read the user guide that comes with the zip file.
+
 [h3]AJAX for CodeIgniter v0.1[/h3]
 AJAX for CodeIgniter is a CodeIgniter library that provides you with AJAX functionality for your CodeIgniter web applications. It comes with simple to use AJAX helpers that you can directly put in use in your apps. AJAX for CodeIgniter includes both Prototype and Scriptaculous helpers.
 
