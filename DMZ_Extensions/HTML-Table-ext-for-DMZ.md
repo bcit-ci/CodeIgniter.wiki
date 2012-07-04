@@ -18,6 +18,13 @@ All it does is provide [b]render_table()[/b] method that builds html code based 
 
 Docs are included in distrib.[[File:dmz_htmltable.zip]]
 
+[b]Installation[/b]:
+
+To make HTML Table available, copy application folder's content from distrib into your application folder WARNING! If you have your own MY_html_helper, be careful not to rewrite it with same file from this distrib, just append your own with it's content. 
+
+MY_html_helper contains one single function wrap() that makes output of optional parts of page more convinient. It's used in table templates.
+
+
 [url=http://codeigniter.com/forums/viewthread/150077/]Forum thread.[/url]
 
 [[Category:DMZ Extensions]]
