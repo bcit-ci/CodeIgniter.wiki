@@ -18,7 +18,7 @@ Use of the Message system is as easy as calling the [b]add()[/b] method as follo
 
 [h4]Load/Autoload Libraries[/h4]
 [code]
-$this->load->library('sessions');
+$this->load->library('session');
 $this->load->library('messages');
 [/code]
 
