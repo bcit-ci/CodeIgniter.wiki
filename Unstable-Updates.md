@@ -10,7 +10,7 @@ This is a PHP5 ONLY addon - I used SimpleXML and the PHP5 DOM functions (which a
 
 There is no harm in having this installed if you are running anything below PHP5 - as the system tests for the PHP version, and will default to the original config file setup that came with your raw install. The configuration backend menu option will also redirect if there is not a positive match.
 
-This is a basic on thus far - I may do a similar XML file for the language file....
+This is a basic thus far - I may do a similar XML file for the language file....
 
 Issues and bug reports should be noted here: <a href="http://www.codeigniter.com/forums/viewthread/3146">FAL discussion thread</a>.
 
