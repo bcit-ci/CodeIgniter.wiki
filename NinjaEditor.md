@@ -1,4 +1,4 @@
-Ninja editor it's codeigniter helper for converting standart textareas in power forms.
+Ninja editor it's codeigniter helper.
 
 How use it:
 Just load helper and type in view:
