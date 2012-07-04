@@ -1,4 +1,4 @@
-[[Category:Contributions::Plugins::Miscellaneous]]
+[[Category:Contributions::Plugins::Miscellaneous]] | [[Category:Plugin:Geo Locator]]
 
 
 [b]A simple plug-in to get user's geo location details by current/given IP address[/b]
