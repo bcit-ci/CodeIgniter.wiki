@@ -1,16 +1,14 @@
-[[Category:Libraries::Extended]]
-
+[[Category:Library::Validation]] | [[Category:Library::Community]]
+[h3]Introduction[/h3]
 Instead of using callbacks to add rules you can add rules by extending the validation library.
 
 The error messages must be added to the validation language file.
 
 All additions are welcome
-
-[code]
-&lt;?php
+[h3]Source[/h3]
+[code]&lt;?php
 class MY_Validation extends CI_Validation
 {
-    
     var $_display_fieldname = array();
     
     function MY_Validation()
@@ -202,5 +200,4 @@ class MY_Validation extends CI_Validation
         return ( ! preg_match("/^([-a-z0-9_- ])+$/i", $str)) ? FALSE : TRUE;
     }
 
-}
-[/code]
+}[/code]
