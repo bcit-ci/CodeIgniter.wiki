@@ -1,31 +1,5 @@
 [[Category:Library::Export vCard Data]]
 
-A simple href to the controller function:
-
-[code]&lt;?php
-foreach($contact as $key => $val){
- anchor("controller/linkvcard/".$val['id'],'Export vCard');
-}
-?&gt;[/code] 
-
-The controller function will be used to load, construct from a getvcard function contact data and then download the file&#40;zipped or plain .vcf&#41;:
-
-    [code]function linkvcard($id = false)
-    {
-        $this->load->library('vcard');
-        $datavcard = $this->getvcard($id);
-        if (is_array($datavcard))
-        {    
-            $this->vcard->vcard($datavcard);
-        }
-        else
-        {
-            $this->vcard->vcard();
-            
-        }
-        $this->vcard->zipdownload();
-    }[/code]
-
 The PHP vCard Class Library (applications/libraries/Vcard.php):
 
 [code]
@@ -34,7 +8,7 @@ The PHP vCard Class Library (applications/libraries/Vcard.php):
 /*
  * ---------------------------------------------------------------------------------------------------------------------------
  *  vCard library for Code Igniter applications extended from class_vcard from Troy Wolf [troy@troywolf.com]
- *  Extended Class Library for Codeigniter from <carlos@carlos-alcala.com> 
+ *  <carlos.alcala@upandrunningsoftware.com> 
  * ---------------------------------------------------------------------------------------------------------------------------
  */
  
@@ -278,15 +252,6 @@ class Vcard
      * @return VCF file
      */  
     function download() {
-        /*$this->log .= "vcard download() called<br />";
-        if (!$this->card) { $this->build(); }
-        if (!$this->filename) { $this->filename = trim($this->data['display_name']); }
-        $this->filename = str_replace(" ", "_", $this->filename);
-        header("Content-type: text/directory");
-        header("Content-Disposition: attachment; filename=".$this->filename.".vcf");
-        header("Pragma: public");
-        echo $this->card;
-        */
         echo $this->getvcard();
         return true;
     }
@@ -303,16 +268,14 @@ class Vcard
         if (!$this->card) { $this->build(); }
         if (!$this->filename) { $this->filename = trim($this->data['display_name']); }
         $this->filename = str_replace(" ", "_", $this->filename);
-        //echo $this->card;    
         $datavcard = $this->getvcard();
 
         $name = $this->filename.".vcf";
-        //$datavcard = 'A Data String!';
 
         $this->ci->zip->add_data($name, $datavcard);
 
         // Write the zip file to a folder on your server.
-        $this->ci->zip->archive(base_url().'vcards/'.$this->filename.'.zip');
+        $this->ci->zip->archive('./vcards/'.$this->filename.'.zip');
 
         // Download the file to your desktop.
         $this->ci->zip->download($this->filename.'.zip');
@@ -346,9 +309,6 @@ class Vcard
         if (!$this->card) { $this->build(); }
         if (!$this->filename) { $this->filename = trim($this->data['display_name']); }
         $this->filename = str_replace(" ", "_", $this->filename);
-        //header("Content-type: text/directory");
-        //header("Content-Disposition: attachment; filename=".$this->filename.".vcf");
-        //header("Pragma: public");
         return $this->card;
         //return true;
     }
@@ -368,12 +328,9 @@ class Vcard
             {
                 $this->ci->zip->add_data($key, $val);
             }
-            
         }
-        
-        //$this->ci->zip->add_data($vcardsdata);
         // Write the zip file to a folder on your server.
-        $this->ci->zip->archive(base_url().'vcards/'.$filename.'.zip');
+        $this->ci->zip->archive('./vcards/'.$filename.'.zip');
         // Download the file to your desktop.
         $this->ci->zip->download($filename.'.zip');
         return true;
@@ -383,108 +340,160 @@ class Vcard
 ?&gt;
 [/code]
 
-Finally we need the getvcard function to populate the vcard constructor, here is an example from Troy Wolf:
-[code]function getvcard($id = false){
-$datavcardrevision = array();
-/*
-filename is the name of the .vcf file that will be sent to the user if you
-call the download() method. If you leave this blank, the class will 
-automatically build a filename using the contact's data.
-*/
-#$datavcardfilename = "";
+The controller example:
 
-/*
-If you leave this blank, the current timestamp will be used.
-*/
-#$datavcardrevision_date = "";
+[code]
+&lt;?php
 
-/*
-Possible values are PUBLIC, PRIVATE, and CONFIDENTIAL. If you leave class
-blank, it will default to PUBLIC.
-*/
-#$datavcardclass = "PUBLIC";
+class exportvcard extends Controller {
 
-/*
-Contact's name data.
-If you leave display_name blank, it will be built using the first and last name.
-*/
-#$datavcarddata['display_name'] = "";
-$datavcarddata['first_name'] = "Troy";
-$datavcarddata['last_name'] = "Wolf";
-#$datavcarddata['additional_name'] = ""; //Middle name
-#$datavcarddata['name_prefix'] = "";  //Mr. Mrs. Dr.
-#$datavcarddata['name_suffix'] = ""; //DDS, MD, III, other designations.
-$datavcarddata['nickname'] = "TJ";
+    function exportvcard()
+    {
+        parent::Controller();    
+    }
+    
+    function index()
+    {
+        $this->load->view('vcard');
+    }
 
-/*
-Contact's company, department, title, profession
-*/
-$datavcarddata['company'] = "TroyWolf.com";
-#$datavcarddata['department'] = "";
-$datavcarddata['title'] = "Web Developer";
-#$datavcarddata['role'] = "";
+    function linkvcard($id = false)
+    {
+        $this->load->library('vcard');
+        $datavcard = $this->getvcard();
+        //var_dump($datavcard);
+        if (is_array($datavcard))
+        {    
+            $this->vcard->vcard($datavcard);
+        }
+        else
+        {
+            $this->vcard->vcard();
+            
+        }
+        $this->vcard->zipdownload();
+    }     
 
-/*
-Contact's work address
-*/
-#$datavcarddata['work_po_box'] = "";
-#$datavcarddata['work_extended_address'] = "";
-$datavcarddata['work_address'] = "7027 N. Hickory";
-$datavcarddata['work_city'] = "Kansas City";
-$datavcarddata['work_state'] = "MO";
-$datavcarddata['work_postal_code'] = "64118";
-#$datavcarddata['work_country'] = "United States of America";
+    function getvcard()
+    {
+        $datavcarddata = array();
+        /*
+        filename is the name of the .vcf file that will be sent to the user if you
+        call the download() method. If you leave this blank, the class will
+        automatically build a filename using the contact's data.
+        */
+        #$datavcarddata['filename'] = "";
 
-/*
-Contact's home address
-*/
-#$datavcarddata['home_po_box'] = "";
-#$datavcarddata['home_extended_address'] = "";
-$datavcarddata['home_address'] = "7027 N. Hickory";
-$datavcarddata['home_city'] = "Kansas City";
-$datavcarddata['home_state'] = "MO";
-$datavcarddata['home_postal_code'] = "64118";
-#$datavcarddata['home_country'] = "United States of America";
+        /*
+        If you leave this blank, the current timestamp will be used.
+        */
+        #$datavcardrevision_date'] = "";
 
-/*
-Contact's telephone numbers.
-*/
-$datavcarddata['office_tel'] = "";
-#$datavcarddata['home_tel'] = "";
-$datavcarddata['cell_tel'] = "(816) 739-9653";
-$datavcarddata['fax_tel'] = "";
-#$datavcarddata['pager_tel'] = "";
+        /*
+        Possible values are PUBLIC, PRIVATE, and CONFIDENTIAL. If you leave class
+        blank, it will default to PUBLIC.
+        */
+        //$datavcarddata['class'] = "PUBLIC";
 
-/*
-Contact's email addresses
-*/
-$datavcarddata['email1'] = "troy@troywolf.com";
-#$datavcarddata['email2'] = "";
+        /*
+        Contact's name data.
+        If you leave display_name blank, it will be built using the first and last name.
+        */
+        #$datavcarddata['display_name'] = "";
+        $datavcarddata['first_name'] = "Carlos";
+        $datavcarddata['last_name'] = "Alcala";
+        $datavcarddata['additional_name'] = "J"; //Middle name
+        $datavcarddata['name_prefix'] = "Mr.";  //Mr. Mrs. Dr.
+        $datavcarddata['name_suffix'] = ""; //DDS, MD, III, other designations.
+        $datavcarddata['nickname'] = "CJ";
 
-/*
-Contact's website
-*/
-$datavcarddata['url'] = "http://www.troywolf.com";
+        /*
+        Contact's company, department, title, profession
+        */
+        $datavcarddata['company'] = "ONLINE BOLIVIA";
+        #$datavcarddata['department'] = "";
+        $datavcarddata['title'] = "Senior Web Developer";
+        $datavcarddata['role'] = "Developer";
 
-/*
-Some other contact data.
-*/
-#$datavcarddata['photo'] = "";  //Enter a URL.
-$datavcarddata['birthday'] = "1971-08-13";
-$datavcarddata['timezone'] = "-06:00";
+        /*
+        Contact's work address
+        */
+        #$datavcarddata['work_po_box'] = "";
+        #$datavcarddata['work_extended_address'] = "";
+        $datavcarddata['work_address'] = "1766 Rircado Ayala";
+        $datavcarddata['work_city'] = "Cochabamba City";
+        $datavcarddata['work_state'] = "CO";
+        $datavcarddata['work_postal_code'] = "1766";
+        #$datavcarddata['work_country'] = "United States of America";
 
-/*
-If you leave this blank, the class will default to using last_name or company.
-*/
-#$datavcarddata['sort_string'] = "";
+        /*
+        Contact's home address
+        */
+        #$datavcarddata['home_po_box'] = "";
+        #$datavcarddata['home_extended_address'] = "";
+        $datavcarddata['home_address'] = "1766 Rircado Ayala";
+        $datavcarddata['home_city'] = "Cochabamba City";
+        $datavcarddata['home_state'] = "CO";
+        $datavcarddata['home_postal_code'] = "1766";
+        #$datavcarddata['home_country'] = "United States of America";
 
-/*
-Notes about this contact.
-*/
-$datavcarddata['note'] = "Carlos and Troy are amazing devs!";
+        /*
+        Contact's telephone numbers.
+        */
+        $datavcarddata['office_tel'] = "";
+        #$datavcarddata['home_tel'] = "";
+        $datavcarddata['cell_tel'] = "(591) 4-4540412";
+        $datavcarddata['fax_tel'] = "";
+        #$datavcarddata['pager_tel'] = "";
 
-return $datavcardrevision;
-}[/code]
+        /*
+        Contact's email addresses
+        */
+        $datavcarddata['email1'] = "carlos@carlos-alcala.com";
+        #$datavcarddata['email2'] = "";
+
+        /*
+        Contact's website
+        */
+        $datavcarddata['url'] = "http://www.carlos-alcala.com";
+
+        /*
+        Some other contact data.
+        */
+        #$datavcarddata['photo'] = "";  //Enter a URL.
+        $datavcarddata['birthday'] = "1979-07-06";
+        $datavcarddata['timezone'] = "-04:00";
+
+        /*
+        If you leave this blank, the class will default to using last_name or company.
+        */
+        #$datavcarddata['sort_string'] = "";
+
+        /*
+        Notes about this contact.
+        */
+        $datavcarddata['note'] = "Carlos is an amazing dev!";
+
+        return $datavcarddata;
+    } 
+    
+}
+
+/* End of file exportvcard.php */
+/* Location: ./system/application/controllers/exportvcard.php */
+[/code]
+
+
+And finally the view with a simple href to the exportvcard/linkvcard function:
+
+[code]
+<p>Export vCard :</p>
+
+&lt;?php echo anchor("exportvcard/linkvcard",'Export Carlos vCard'); ?&gt; 
+
+<p><br />Page rendered in {elapsed_time} seconds</p>
+[/code] 
+
 
 I hope this would be usefull for everyone.
 
