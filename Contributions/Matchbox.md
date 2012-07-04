@@ -42,7 +42,7 @@ The [b]default_controller[/b] you set in the module routes.php file will be used
 
 You can of course also add custom routes like in the regular routes.php.
 
-[h2]Configation[/h2]
+[h2]Configuration[/h2]
 You can configure your Matchbox installation by editing the [b]application/config/matchbox.php[/b] file. The file contains three configurable items; the 'strict' variable, 'paths' array and 'callers' array. All three are explained below.
 
 [h3]Module directories[/h3]
