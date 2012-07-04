@@ -1,4 +1,4 @@
-(Originally discussed at http://www.codeigniter.com/forums/viewthread/612/)
+(Originally discussed at [url]http://www.codeigniter.com/forums/viewthread/612/])
 
 Here's an [url=http://adodb.sourceforge.net/]ADOdb[/url] library for use in CI.
 
