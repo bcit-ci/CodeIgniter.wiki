@@ -53,7 +53,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * Extendible (through plugins)
 
 
-<h3>Some Video Featuring the demos Included</h3>
+<h3>Some Videos Featuring the demos Included</h3>
     [url]http://www.youtube.com/watch?v=aX-jDynEuf8[/url]
 
     [url]http://www.youtube.com/watch?v=UF9YvRdYZuI[/url]
