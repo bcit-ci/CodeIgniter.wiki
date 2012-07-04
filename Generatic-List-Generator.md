@@ -53,6 +53,8 @@ Will generate (without the spaces/linebreaks):
   <li style="color: red;">and something else</li>
 </ul>[/code]
 
+
+[b]The contents of"generate_list_helper.php":[/b]
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 function generate_list($resource, $options, $template)
