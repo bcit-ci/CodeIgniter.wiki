@@ -50,7 +50,7 @@ For example:
     }
 [/code]
 
-2. When rendering the form, define your validation rules and then call special function from our Validation (sub)class to generate a corresponding [removed]
+2. When rendering the form, define your validation rules and then call special function from our Validation (sub)class to generate a corresponding js script:
 
 [code]
     function index()
@@ -131,14 +131,14 @@ class MY_Validation extends CI_Validation {
      * JavaScript
      *
      * This function provides default implementation of the built-in CI validation rules in javascript.
-     * The function generates a client-side js script, complete with ... html tags, 
+     * The function generates a client-side js script, complete with &lt;script&gt;...&lt;/script&gt; html tags, 
      * suitable for inclusion in the document header. Additionally, custom rules can be added by 
      * defining global js functions, or extending Validation js object.
      *
      * @access    public
-     * @param    string
-     * @param    string
-     * @return    void
+     * @param    string - custom error message (optional)
+     * @param    string - name of a js error callback function (optional) 
+     * @return    string - js
      */
      
     function javascript($alert_msg='', $alert_func='null')
