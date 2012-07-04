@@ -335,7 +335,7 @@ $obj->ci_is_loaded[] = 'session';
 ?&gt;
 [/code]
 
-[h3]Modifications for Vesion 1.5 [/h3]
+[h3]Modifications for Version 1.5 [/h3]
 CodeIgniter changes the way libraries are created and used in Version 1.5. To upgrade your Native_session library, do the following:
 * Remove the init/init_native_session.php file. This file is no longer used by CodeIgniter.
 * Rename the libraries/native_session.php file to libraries/Session.php
