@@ -28,10 +28,15 @@ What is the feature of DX Auth?
 DX Auth is tested in CI 1.7.0, but should be working for above version.
 
 
-Download form Github
+Contribute on Github
 [url]https://github.com/eyoosuf/DX-Auth[/url]
 
 
+Download 
+[url]https://github.com/eyoosuf/DX-Auth/zipball/master[/url]
+
+
+<del>
 Documentation (very well documented)
 [url]http://dexcell.shinsengumiteam.com/dx_auth/[/url]
 
@@ -40,7 +45,7 @@ Original forum thread:
 
 Simple example:
 [url]http://dexcell.shinsengumiteam.com/dx_auth/examples/simple.html[/url]
-
+</del>
 
 Categories:
 [[Category:Libraries::Community]]
