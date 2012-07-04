@@ -4,7 +4,7 @@
 Hello Everyone,
 I've been working with CI for 3 months now and as soon as I built my first project, I noticed that something was missing: A backend generator. So I started working on one for my own project then I noticed that it was generic enough and flexible enough to reworked as a bunch of libraries working together. Then while browsing the forums, I kept seeing requests from people who need a way to generate a backend for themselves, or their clients. After seeing how my client reacted to the system, I decided to release the system and share it with everyone, so, here goes:
 
-Current Release: 1.2
+Current Release: 1.2.1
 
 [b]IMPORTANT NOTE: [/b] Please make sure you have the latest version, the previous versions had bugs which could possible present security holes.
 
@@ -17,6 +17,7 @@ To install the basic version, just drag & drop the files/folders into their resp
 [url=http://citastic.com/JTabyBackend/JTabyBackendBasic_1_2_1.zip]Download JTabyBackend Basic[/url] (932 KB)
 [url=http://citastic.com/JTabyBackend/JTabyBackend_1_2_1.zip]Download link (With CI Bundled - contains a bug fix)[/url] (1.2 MB)
 [url=http://citastic.com/JTabyBackend/JTaby%20Setup%20Walkthrough.mov]Setup video[/url]
+[url=http://codeigniter.com/forums/viewthread/64053/]Forum[/url]
 
 The zip also contains CodeIgniter (latest release). The video should be sufficient to help you setup the system and play with it. It shouldn't take you longer than 1 hour to figure how everything works, it's quite simple: Just look at the bundled examples.
 
