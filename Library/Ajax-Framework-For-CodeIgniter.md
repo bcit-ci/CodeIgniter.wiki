@@ -116,3 +116,123 @@ application/response/test.php
 [/code]
 
 
+<h2>Advanced Usage</h2>
+
+
+Bellow are some more advanced ways to use this ajax framework. The level of expertize required is advanced intermediate, if you feel confident, do read through it.
+
+
+
+<h2>Using Ajax Framework JavaScript Library</h2>
+So far you have experienced the basic power of this framework through a php environment, but this framework also offers a taste of JavaScript.
+
+
+To initialize the JavaScript library included with Cjax, include file in the head of your HTML document:
+[code]cjax/core/js/cjax.min.js[/code]
+
+<h3>Event Request</h3>
+
+The purpose of this section is to illustrate how to use utilities included within the framework, and how they are executed, not necessarily how to use ajax.
+
+The js Lib, offers two event request types, which are executed when page first loads  and each time you make an ajax request.
+
+You may use this Framework to create ajax requests or you may use any other method, but we recommend either using this framework or using Jquery. See at the  bottom of this page how to integrate this framework with any other ajax request application or method. 
+
+<h3>Framework Usage of JavaScript</h3>
+
+This framework does not make use of JavaScript directly. It does however uses the js lib indirectly, by creating XML or Json commands that are later passes to the interpreter which executes the XML commands which fires functions included in the js library (cjax.min.js).
+
+This allows you to create all your ajax framework code in a php environment, rather than a JavaScript one.
+
+
+<h3>Create ajax request</h3>
+
+Within your main controller, include file ajaxfw.php
+
+in your main controller:
+[code]$this->load->file&#40;FCPATH.'ajaxfw.php'&#41;;[/code]
+
+Then you can make full use of the ajax framework in a local scope within your controller. 
+
+You may instantiate ajax by using the following method:
+
+[code]$ajax = ajax();[/code]
+
+<h3>Hello Application</h3>
+
+Now lets make some anchors fire an ajax request, and handle the hello request with the server.
+
+[code]$ajax->Exec&#40;'achor1',$ajax->call('ajax.php?test/test/Hello'&#41;);[/code]
+
+The above line will create an event listener ajax request attached to  click event to a DOM element with id 'anchor1'.
+
+In your view file.. lets add that anchor:
+
+views/test.php
+[code]
+&lt;body&gt;
+<a id='anchor1' href='#'>Anchor 1</a>
+&lt;/body&gt;
+[/code]
+
+When you click On the link, it will fire the ajax request directed to: ajax.php?test/test/Hello.
+
+<h3>Server Side</h3>
+
+Now that the ajax request has fired,  it will trigger method test() inside class controller_test in application/response/test.php.
+
+We'll show a message in the screen, see below a list of messaging types.
+
+[b]Messaging API:[/b]
+ * success
+ * error
+ * info
+ * warning
+
+At this point we are within within the  ajax server side scope, so we do not need to include any files, we just need to instantiate the ajax class.
+
+[code]class controller_test extends CI_Controller {
+
+    function test($hello)
+    {
+        $ajax = ajax();
+        $ajax->success($hello);
+    }
+}
+[/code]
+
+The word [b]Hello[/b] is passed through the ajax call parameter, and we make use of the ajax messaging api to display a success message in the middle screen. You may  use any of these messaging API functions:
+
+Try them.. one at a time.
+[code]
+$ajax->success($hello);
+
+$ajax->error($hello);
+
+$ajax->info($hello);
+
+$ajax->warning($hello);
+[/code]
+
+You cannot use more than one message API at the same time because the next message will remove the previous, and you will not be able to see them, except the last one.
+
+Cjax has a handy function that allows you to by pass this behavior, tha wait() function. You may call wait() each time of them is fired as follow:
+[code]
+$ajax->success($hello);
+
+$ajax->wait(3);
+
+$ajax->error($hello);
+
+$ajax->wait(3);
+
+$ajax->info($hello);
+
+$ajax->wait(3);
+
+$ajax->warning($hello);
+[/code]
+
+You will be able to see each one of the message for three seconds. There is no real world use for this, but it is a demonstration of the usage of timeouts. You may use timeouts for most API functions within the framework.
+
+
