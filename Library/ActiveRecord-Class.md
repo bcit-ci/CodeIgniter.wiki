@@ -22,12 +22,10 @@ Before we get onto actually using the class, let's talk a little about the appro
 
 When creating your database tables, there are certain conventions that the ActiveRecord class assumes you to be following. These are:
 
-[list]
 - Every model maps to a database table
 - The table name will be the lowercase pluralised model name
 - Every table's unique key will be named [b]id[/b]
 - Relationships between tables will be handled by a separate relationship table, named for the two tables it connects, in alphabetical order, separated by an underscore ("_")
-[/list]
 
 Some examples to clarify those three requirements:
 
