@@ -64,7 +64,7 @@ ini_set('include_path',ini_get('include_path').';'.BASEPATH.'application/pear/')
 
 [b]3. Use It![/b]
 create a library called PearLoader.
-[code]system/application/pearLoader.php[/code]
+[code]system/application/PearLoader.php[/code]
 
 PearLoader.php:
 [code]&lt;?php
@@ -93,7 +93,7 @@ $this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
 The example performes a HTTP_REQUEST to yahoo:
 [code]function example(){
  $url = 'http://www.yahoo.com';
- $this->load->library('PearLoader');
+ $this->load->library('pearloader');
  $http_request = $this->pearloader->load('HTTP','Request');
  $http_request->setURL($url);
  $http_request->sendRequest();
