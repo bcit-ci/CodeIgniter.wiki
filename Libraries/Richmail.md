@@ -40,7 +40,8 @@ $this->richmail->send();
 [/code]
 
 [b]Notes:[/b]
-* Currently, only HTML image references are supported, no CSS. This is  
+
+[*] Currently, only HTML image references are supported, no CSS. This is  
   because inline CSS background images aren't supported very well in HTML
   email anyway.
 
