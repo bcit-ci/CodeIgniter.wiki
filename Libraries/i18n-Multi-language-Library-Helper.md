@@ -1,4 +1,23 @@
-[size=4][b]Not finished yet !!![/b][/size]
+[size=4][b]Not yet finished !!![/b][/size]
+
+
+This tutorial is about three language things:
+
+1) Using multi-language websites
+
+http://domain.com [default language]
+http://domain.com/nl
+http://domain.com/de
+
+2) Using multi-language segments
+
+http://domain.com/news
+http://domain.com/nl/nieuws
+http://domain.com/de/
+
+3) Using multi-language domains
+
+...
 
 [b]Multi-domain:[/b]
 http://domain.nl (dutch = nl)
@@ -85,6 +104,71 @@ $config['languages']        = array('nl' => 'dutch', 'en' => 'english');
 $config['country_codes']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
 
 [/code]
+
+
+[b]application/libraries/MY_Config.php[/b]
+
+Needed for "multi-language segments"
+
+[code]
+
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+class MY_Config extends CI_Config {
+
+    /**
+     * Site URL
+     * 
+     * Note: First I renamed the function to i18n_url() but
+     * site_url() is used all over other functions as well.
+     * There is only one difference with the original site_url()
+     * Each segment is first checked if it exists in the language
+     * files with an "url_" prefix if not then the given segment
+     * is used. 
+     * 
+     * @access    public
+     * @param    string    the URI string
+     * @return    string
+     */
+    function site_url($uri = '')
+    {
+        if ( ! is_array($uri))
+        {
+            $uri = explode('/', $uri);
+        }
+        
+        if ($uri == '')
+        {
+            return parent::site_url($uri);
+        }
+        
+        $CI =& get_instance();
+        
+        $CI->load->lang('url');
+        
+        $segments = array();
+        
+        foreach ($uri as $segment)
+        {
+            $line = $CI->lang->line('url_' . $item);
+            
+            $segments[] = ($line == NULL) ? $segment : $line;
+        }
+        
+        $uri = implode('/', $segments);
+        
+        return parent::site_url($uri);
+    }
+}
+
+// END MY_Config Class
+
+/* End of file MY_Config.php */
+/* Location: ./system/application/libraries/MY_Config.php */
+
+[/code]
+
+
 
 
 [b]application/languages/dutch/urls_lang.php[/b]
