@@ -2,9 +2,9 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 [h2]Installation instructions[/h2]
 [b]1.[/b] Download DBVersion here: [[File:dbversionci-0.9.zip]], unzip contents to the application folder.
 
-[b]2.[/b] Dump your current database structure to a file, it will be version 0.
+[b]2.[/b] Dump your current database structure to a file, it will be version 0 of the DB.
 
-[b]3.[/b] Create a XML file that will be used to store the DB changes. Here's a template file with full syntax:
+[b]3.[/b] Create a XML file that will be used to store the changes you make. Here's a template file with full syntax:
 [code]
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <dbversion>
@@ -46,7 +46,7 @@ if(!$this->cidbversion->LatestDBVersion())
 [/code]
 As you see, the LatestDBVersion() method can be used to test if the DB is up-to-date.
 
-[b]8.[/b] For every new version you make on your database, update the XML file with a new version element, and corresponding actions.
+[b]8.[/b] For every new version you make on your database, update the XML file with a new version element, and corresponding actions. Also, update the dbversion table with a new version field.
 
 [b]9.[/b] All you need to do to synchronize another database with the DBVersion library installed is just to send the updated XML file to that server, and run Synchronize() there.
 [h3]Forum discussion[/h3]
