@@ -25,7 +25,7 @@ A thread where esra lists a few threads on this topic: [url=http://codeigniter.c
 
 A. This is related to the question above about nested templates and partials. Basically, CI cache library (1.5.4) only supports full page caching - it's all or nothing. There are several contributions that can help.
 
-[url=http://codeigniter.com/forums/viewthread/56456/]The Sparks library[/url] is one approach.
+[url=http://codeigniter.com/forums/viewthread/56456/]The Sparks library[/url] is one approach. (NOTE: [url=http://codeigniter.com/forums/viewthread/56456/P20/]the Sparks object caching library is currently an orphan[/url] (as of 20070925) as the developer has moved on to Zend Framework - anyone want to step up and carry it on?)
 
 
 [b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
