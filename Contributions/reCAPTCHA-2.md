@@ -8,3 +8,15 @@ This one is packed and it uses new version of validation class.
 This package includes ReadMe and with Quick Start guide.
 
 [size=6][b][[File:recaptcha.zip|DOWNLOAD]][/b][/size]
+
+
+[size=4][u][b]Information[/b][/u][/size]
+[b]Author:[/b] [url=http://codeigniter.com/forums/member/78099/]Blazeme[/url]
+[b]Version:[/b] 1.0
+[b]CI version:[/b] 1.7
+
+[size=4][u][b]Changelog[/b][/u][/size]
+[code]
+Version 1.0:
+      Script is released.
+[/code]
