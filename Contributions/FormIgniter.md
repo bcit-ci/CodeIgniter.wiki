@@ -1,6 +1,6 @@
 [[Category:Contributions::Applications]]
 
-[b]Code Generation for CodeIgniter Forms [/b]
+[b]A Code Generator for CodeIgniter Forms[/b]
 
 [b]The problem[/b]
 
@@ -18,6 +18,6 @@ Forms tend to have some bespoke element (AJAX, sessions, custom callbacks etc). 
 
 Live application - [url]http://formigniter.org/formigniter[/url]
 
-Further explanation and code - [url]http://formigniter.org[/url]
+Further explanation and source code - [url]http://formigniter.org[/url]
 
 CodeIgniter forum discussion - [url]http://codeigniter.com/forums/viewthread/111570/[/url]
