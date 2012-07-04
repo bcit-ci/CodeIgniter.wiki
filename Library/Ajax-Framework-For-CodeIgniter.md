@@ -33,6 +33,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 <h3>Key Points</h3>
 * Zero Configuration
 * No page footprint
+* No inline codes
 * No Snippets or JavaScript needed
 * No front-end JavaScript.
 * 100% server side
