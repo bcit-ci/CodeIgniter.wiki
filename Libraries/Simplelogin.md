@@ -1,5 +1,5 @@
 You can download Simplelogin 0.1 here:
-http://www.filepanda.com/get/6bv5rm3b/
+[url]http://www.filepanda.com/get/6bv5rm3b/[/url]
 
 Name: Simplelogin 0.1
 License: Simplelogin is released to the public domain.
@@ -8,7 +8,7 @@ CI Version: Tested with CodeIgniter 1.5.3 (should work with previous versions an
 Author: Anthony Graddy
 
 ************************
-INTRODUCTION
+[b]INTRODUCTION[/b]
 ************************
 Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help. Feel free to edit it in any way to suit your needs.
 
