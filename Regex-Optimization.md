@@ -23,3 +23,25 @@ function reduce_double_slashes($str)
 }
 [/code]
 ****************************************************************************************************
+
+
+
+Just copy and paste the template below to add your own addition.
+
+****************************************************************************************************
+[b][color=red]NOT ADDED[/color][/b] [b]system/REPLACE/REPLACE.php - line ??[/b]
+****************************************************************************************************
+[b][color=red]APPROVED BY:[/color][/b] 
+****************************************************************************************************
+
+[b][color=red]BEFORE:[/color][/b]
+[code]
+//put the original code here
+[/code]
+
+
+[b][color=green]AFTER:[/color][/b]
+[code]
+//put the replaced code here
+[/code]
+****************************************************************************************************
