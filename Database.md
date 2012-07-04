@@ -1,5 +1,3 @@
-<h1>Database</h1>
-
 <h2>Connection</h2>
 
 TODO: please contribute to complete this wiki.
