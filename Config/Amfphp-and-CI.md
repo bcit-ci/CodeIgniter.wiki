@@ -1,6 +1,8 @@
-[[Category:Config]] | [[Category:Config::Intergration]] | [[Category:Config::Community]]
+[[Category:Config]] | [[Category:Config::Integration]] | [[Category:Config::Community]]
 
 This is an easy way to integrate Amfphp with CI, without the need to modify core libraries by using hooks. This article is an expansion of my [url=http://codeigniter.com/forums/editreply/385743/]forum post here[/url] . 
+
+[b]Note:[/b] see this later [url=http://codeigniter.com/forums/viewreply/465708/]post[/url] for clarifications on some parts of Noinx's setup
 
 It seems that CI will output headers even if no views are defined, causing errors. The following prevents output from displaying when using Amfphp, but allows output for standard page display.
 
