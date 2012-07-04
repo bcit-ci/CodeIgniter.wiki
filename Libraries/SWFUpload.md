@@ -1,3 +1,5 @@
+[[Category:AJAX,Form ]]
+
 Here is how to implement SWFUpload with CI 1.5x
 
 In your controller, specify "Filedata" as the field name in the do_upload function:
