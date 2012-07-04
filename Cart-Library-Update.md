@@ -9,11 +9,12 @@ I notice that insert() delete`s the previous Identical item and insert a new one
  * An open source application development framework for PHP 4.3.2 or newer
  *
  * @package        CodeIgniter
- * @author        ExpressionEngine Dev Team
- * @copyright    Copyright (c) 2006 - 2010, EllisLab, Inc.
+ * @author         ExpressionEngine Dev Team
+ * @Updated by     Jhayghost (http://www.websmarttechno.com) jhayghost@yahoo.com
+ * @copyright      Copyright (c) 2006 - 2010, EllisLab, Inc.
  * @license        http://codeigniter.com/user_guide/license.html
- * @link        http://codeigniter.com
- * @since        Version 1.0
+ * @link           http://codeigniter.com
+ * @since          Version 1.0
  * @filesource
  */
 
