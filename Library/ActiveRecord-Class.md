@@ -1,6 +1,6 @@
 This page details an implementation of Active Record for CodeIgniter that more accurately mimics the way Ruby on Rails works with models. It allows you to abstract large amounts of the querying and creation code out of your models, and can help with streamlining your controller code as well.
 
-[[File:Activerecord.php.zip | Download Version 0.3 of the ActiveRecord class ]]
+[[File:Activerecord_0.31.php.zip | Download Version 0.3.1 of the ActiveRecord class ]]
 
 [b]NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5![/b]
 
@@ -269,7 +269,7 @@ class Person extends ActiveRecord {
 
 It's that simple! Now there is a [b]$me->fullname();[/b] method that can be used in controllers or views. Add useful extensions to your model and keep data-related manipulation out of your controllers where appropriate.
 
-[h3]Administrative functions - Create and Delete[/h3]
+[h3]Administrative functions - Create, Update, and Delete[/h3]
 
 So we can view our pages and people in various different ways; what about creating or deleting records?
 
@@ -291,6 +291,14 @@ $data = array(
 );
 $this->Person->create($data);
 [code]
+
+To update a record, call the [b]update()[/b] method (obviously it will only make any difference if you have changed some of the properties of the object before updating):
+
+[code]
+$me = $this->Person->find_by_first_name('John');
+$me->first_name = 'James';
+$me->update();
+[/code]
 
 To delete a record, call the [b]delete()[/b] method:
 
