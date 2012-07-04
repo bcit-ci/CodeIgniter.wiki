@@ -1,10 +1,13 @@
 after integrating a few different forums with CI via FAL and CI_Auth, and realizing that there was literally nothing released as far as forum native in CI...i decided to try and start one. it's by no means finished, i've just been writing other code for like a month straight and wanted to release it before i go on hiatus in case anyone wanted to extend to it or critique my coding style. 
 
-a live version can be found [url=http://aesync.com/forums]here[/url]
+a live version can be found 
+[url=http://aesync.com/forums]here[/url]
 
-source is available at [url=http://frown.org/~chris/forums.tgz]here[/url]
+source is available at 
+[url=http://frown.org/~chris/forums.tgz]here[/url]
 
-a bulk of the source code in html[url=http://aesync.com/code.html]here[/url]
+a bulk of the source code in html 
+[url=http://aesync.com/code.html]here[/url]
 (this has the entire app as it's running with a few extra modules i was working on)
 
  if i have failed to get to any of your questions or emails please try again, i havent had much time to devote to this project for a little while.
