@@ -1,14 +1,14 @@
 [[Category:Library::Community]]
 
-[h1] Overview [/h1]
+[h3] Overview [/h3]
 This tutorial is based on Phil Sturgeon's template and themeing library which can be found at: http://github.com/philsturgeon/codeigniter-template
 
 
-[h1] Installation [/h2] 
+[h3] Installation [/h3] 
 After downloading the codeigniter-template package from github, unpack it to the correct library/helper/config directory locations.
 
 
-[h1] Example1: Basic Templating [/h1]
+[h3] Example1: Basic Templating [/h3]
 
 [li]
 1. Create the directory applications/views/base/ and add a layout.php file
