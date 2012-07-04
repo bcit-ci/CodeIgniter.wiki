@@ -12,7 +12,10 @@ function __construct() {
     if(isset($this->tpl['profiler']){
             $this->load->library('profiler');
     }
+$this->load->view('layout/blank', $this->tpl);
 }
+
+
 
 #anywhere you like in your view file:
 if(isset($profiler)){
