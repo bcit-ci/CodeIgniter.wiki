@@ -1,11 +1,10 @@
-[[Category:Helpers]]
+[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Date]]
 
 This is a simple helper module I wrote to make working with Australian formatted dates a little easier.  Provides functions for conversion of Unix date/time stamps to/from Australian style (d/m/y) strings.
 
 Hope this is useful to others.  With a bit of work it could become a geric date formatting/parsing helper, but it suits my needs for the time being.
 
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*
 This File licensed under the terms of the BSD License:
 
@@ -172,7 +171,6 @@ function start_of_day($unix_time) {
 function end_of_day($unix_time) {
     $bits = getdate($unix_time);
     return mktime(23, 59, 59, $bits['mon'], $bits['mday'], $bits['year']);
-}
-[/code]
+}[/code]
 
 Note: If the BSD license isn't appropriate to your project, email the author at jim@tuxit.com.au.  I'm happy to discuss alternative licensing.
