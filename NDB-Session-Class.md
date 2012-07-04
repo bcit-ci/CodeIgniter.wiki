@@ -304,7 +304,14 @@ class CI_Session{
      function _sess_create(){
           session_regenerate_id();
           $sess_id = $this->CI->db->escape_str(session_id());
-          $this->CI->db->query("REPLACE INTO ".$this->sess_table_name." VALUES('$sess_id','$this->user_ip','$this->user_useragent','$this->user_time','')");
+          $data = array(
+              'session_id' => $sess_id,
+              'ip_address' => $this->user_ip,
+              'user_agent' => $this->user_useragent,
+              'last_activity' => $this->user_time,
+              'user_data' => ''
+          );
+          $this->CI->db->insert($this->sess_table_name, $data);
      }
 
      /**
