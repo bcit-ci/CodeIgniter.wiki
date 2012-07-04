@@ -30,6 +30,14 @@ To this point you are done, successfully installing and using Cjax, if the test 
 [b]ChangeLog:[/b]
 [quote][url]http://code.google.com/p/ajax-framework-for-codeigniter/source/browse/trunk/CHANGELOG.txt[/url][/quote]
 
+<h3>Key Points</h3>
+* Zero Configuration
+* No page footprint
+* No Snippets or JavaScript needed
+* 100% server side
+
+
+
 <h3>Friendly URLS</h3>
 
 Full support for friendly URLS.
