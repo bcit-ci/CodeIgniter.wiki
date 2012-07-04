@@ -28,4 +28,4 @@ $this->proxy->controller('your_target_controller_name/target_function/some_id');
 
 Hope you find this object useful.
 
-[[Category:Contributions::Libraries::Miscallenous]]
+[[Category:Contributions::Libraries::Networking]]
