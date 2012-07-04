@@ -49,7 +49,7 @@ Create a new class in application/libraries. Name it MY_Model.php . Insert the f
 
 class MY_Model extends Model {
 
-    function Extended_Model()
+    function MY_Model()
     {
         parent::Model();
     }
