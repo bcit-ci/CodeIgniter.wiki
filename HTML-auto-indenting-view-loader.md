@@ -1,7 +1,7 @@
 <b>Indents and removes blank lines in HTML+Javascript - CodeIgniter version</b>
 
-
 (based on a snippet by JonHoo @ http://snippets.dzone.com/)
+
 
 Takes the output from CodeIgniter (when using views) and reformats (prettyprints) it - ie. fixes bad indenting and missing/extra line breaks in the <b>source code</b> before it is sent to the browser.
 
@@ -13,6 +13,11 @@ The code is not 100% foolproof, but close enough, and surprisingly fast. Even so
 <b>DOWNLOAD HERE:</b>
 
 [[File:MY_Loader.php.zip]]
+
+
+<b>HOW TO USE:</b>
+
+Simply unzip and place MY_Loader.php in your ./system/app/libraries/ folder. That's it. All output using views will be reformatted automatically.
 
 
 <b>Known gotchas:</b>
