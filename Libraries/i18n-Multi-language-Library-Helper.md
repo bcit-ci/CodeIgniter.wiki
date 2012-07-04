@@ -128,17 +128,20 @@ class MY_Config extends CI_Config {
      * 
      * @access    public
      * @param    string    the URI string
+     * @param    bool    en-/disable lang
      * @return    string
      */
-    function site_url($uri = '')
+    function site_url($uri = '', $lang = TRUE)
     {
         if ( ! is_array($uri))
         {
             $uri = explode('/', $uri);
         }
         
-        if ($uri == '')
+        if ($uri == '' || $lang == FALSE)
         {
+            $uri = implode('/', $uri);
+            
             return parent::site_url($uri);
         }
         
