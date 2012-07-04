@@ -193,4 +193,4 @@ Code can be found [url=http://www.thzero.com/programming/codeigniter/sentry.zip]
 Discussion can be found [url=http://www.codeigniter.com/forums/viewthread/1258/]here[/url].
 
 [[Category:Libraries]]
-[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
