@@ -136,9 +136,14 @@ function _remap($method) {
     $this->$method();
   } else {
     // Reassign our method to the 3rd uri segment
-    $method = $this->uri->segment(3);
-    // Tell Ocular about it
-    $this->ocular->set_view_data('_viewName', $this->uri->segment(3) );
+    if ($this->uri->segment(3)) {
+      $method = $this->uri->segment(3);
+      // Tell Ocular about it
+      $this->ocular->set_view_data('_viewName', $this->uri->segment(3) );
+    } else {
+      // Tell Ocular about it
+      $this->ocular->set_view_data('_viewName', $this->uri->segment(2) );
+    }
     // Call the method and pass the username as an argument
     $this->$method($this->uri->segment(2));
   }
