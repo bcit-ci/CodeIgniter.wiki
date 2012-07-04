@@ -31,6 +31,11 @@ class RA_Session {
         //End my little changes to the encryption bit
         $this->sess_run();
     }
+
+   function sess_id()
+   {
+        return session_id();
+   } 
     
     function sess_run()
     {
