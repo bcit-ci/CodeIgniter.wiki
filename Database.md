@@ -10,11 +10,11 @@ TODO: please contribute to complete this wiki.
 
 The examples in the user guide enable database debugging. In this mode, database errors are handled by CodeIgniter and error are displayed. Generally this is not what you want in a production site. To disable debuggin change the following line in config/database.php file:
 
-<pre> $db['default']['db_debug'] = TRUE;</pre>
+[code] $db['default']['db_debug'] = TRUE;[/code]
 
 to
 
-<pre> $db['default']['db_debug'] = FALSE;</pre>
+[code] $db['default']['db_debug'] = FALSE;[/code]
 
 After setting this, you can use the return value of database operation methods. Example:
 
