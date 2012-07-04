@@ -1,3 +1,5 @@
+[[Categories:Help::ApacheConfig]]
+
 Create a new file named .htaccess and put it in your web directory
 
 <IfModule mod_rewrite.c>
