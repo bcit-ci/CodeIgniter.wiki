@@ -40,3 +40,5 @@ $maindata['foot'] = $this->parser->parse('foot',$data,true);
 
 $this->parser->parse('main',$maindata);
 [/code]
+
+[[Category:Templates]]
