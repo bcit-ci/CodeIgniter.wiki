@@ -1,4 +1,4 @@
-Tank Auth is an authorization library for PHP-framework CodeIgniter. It's based on <a href="http://dexcell.shinsengumiteam.com/dx_auth/">DX Auth</a>, althouth the code was seriously reworked.
+Tank Auth is an authentication library for PHP-framework CodeIgniter. It's based on <a href="http://dexcell.shinsengumiteam.com/dx_auth/">DX Auth</a>, althouth the code was seriously reworked.
 
 The key points of the library are:
 
@@ -53,6 +53,5 @@ Original forum thread:
 
 
 Categories:
-[[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
 [[Category:Contributions::Libraries::Authentication]]
