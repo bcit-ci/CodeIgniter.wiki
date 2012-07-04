@@ -2,7 +2,7 @@ How about not having to create any tables around forms anymore?
 
 How to use it:
 
-This will create a row with a single iten and the key will be the heading:
+This will create a row with a single item and the key will be the heading:
 [code]
 $form['Group'] = '&lt;input type="text" name="group" /&gt;';
 [/code]
