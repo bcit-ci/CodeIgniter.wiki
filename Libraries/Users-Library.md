@@ -1,4 +1,4 @@
-[[Category:Libraries:Authorization]]
+[[Category:Libraries::Authorization]]
 
 After pulling my hair out in frustration with the state of some of the User Authorization libraries available for Code Igniter, I decided to write my own.
 
