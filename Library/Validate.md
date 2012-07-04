@@ -1,7 +1,7 @@
 [[Category:Libraries]]
 [strong]Introduction[/strong]
 
-Because the CI Validation library is too restrictive by validating only $_POST values and it also want to do more than only validating, altering input and setting default input field values, i decided to create a validation library that is more intiutive. 
+Because the CI Validation library is too restrictive by validating only $_POST values and it also want to do more than only validating, altering input and setting default input field values, i decided to create a validation library that is more intuitive. 
 
 More information about the library you can find in the zip file.  
 
@@ -11,6 +11,10 @@ More information about the library you can find in the zip file.
 - separate error messages
 
 [strong]Downloads[/strong]
+
+0.6.1 : [[File:validate-0.6.1.zip]]
+Added library variable rules and clear_rules method
+updated documentation
 
 0.6 : [[File:validate-0.6.zip]]
 Bug fixes
