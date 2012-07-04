@@ -29,20 +29,20 @@ When creating your database tables, there are certain conventions that the Activ
 
 Some examples to clarify those three requirements:
 
-* I have a model named [b]Page[/b], so the table it maps to is named [b]pages[/b]
-* I have a model named [b]Person[/b], so the table it maps to is named [b]people[/b]
-* The [b]pages[/b] table contains fields:
-** id
-** title
-** content
-* The [b]people[/b] table contains fields:
-** id
-** first_name
-** last_name
-* Relationships between people and pages are held in a table named [b]pages_people[/b]
-* The [b]pages_people[/b] table contains fields:
-** page_id
-** person_id
+- I have a model named [b]Page[/b], so the table it maps to is named [b]pages[/b]
+- I have a model named [b]Person[/b], so the table it maps to is named [b]people[/b]
+- The [b]pages[/b] table contains fields:
+-- id
+-- title
+-- content
+- The [b]people[/b] table contains fields:
+-- id
+-- first_name
+-- last_name
+- Relationships between people and pages are held in a table named [b]pages_people[/b]
+- The [b]pages_people[/b] table contains fields:
+-- page_id
+-- person_id
 
 Hopefully that all makes sense and seems fairly straightforward.
 
