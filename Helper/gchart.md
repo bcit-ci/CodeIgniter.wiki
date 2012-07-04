@@ -93,7 +93,7 @@ Next, add the following bit of code to your view where you would like to display
 
 [code]&lt;?php 
 
-$encoded_data = extendedencode(array(1, 2, 3, 4, 5, 6)); 
+$encoded_data = extendedencode(array(0, 1, 2, 3, 4, 5, 6) &maxvalue;); 
 
 echo <<< EOS
      <img src="
@@ -108,3 +108,7 @@ EOS;
 
 
 ?&gt;[/code]
+
+
+The above code generate this url as the img src:
+http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA
