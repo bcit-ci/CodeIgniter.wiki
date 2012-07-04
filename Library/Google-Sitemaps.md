@@ -121,7 +121,7 @@ class My_controller extends Controller
     function My_controller()
     {
         parent::Controller();
-                $this->load->helper(array('text','url'));
+        $this->load->helper(array('text','url'));
         $this->load->plugin('google_sitemap'); //Load Plugin
     }
 
@@ -132,14 +132,14 @@ class My_controller extends Controller
         $sitemap->add_item($item); //Append the item to the sitemap object
         $sitemap->build("./sitemap.xml"); //Build it...
                 
-                //Let's compress it to gz
+         //Let's compress it to gz
         $data = implode("", file&#40;"./sitemap.xml"&#41;);
         $gzdata = gzencode($data, 9);
         $fp = fopen&#40;"./sitemap.xml.gz", "w"&#41;;
         fwrite($fp, $gzdata);
         fclose($fp);
 
-                //Let's Ping google
+        //Let's Ping google
         $this->_pingGoogleSitemaps(base_url()."/sitemap.xml.gz");
     }
 
@@ -175,7 +175,9 @@ class My_controller extends Controller
 As you can see, this is very simple to implement, you can fetch data from your database and create your urls on the fly, you can even create a cron job on your server to auto create the sitemap and ping google like:
 wget http://your-host.com/my_controller/ , then your controller will generate a new sitemap.xml.gz and submit it to www.google.com//webmasters/sitemaps/ping?sitemap=http://your-host.com/sitemap.xml.gz
 
+
 I use this on my website and it's perfectly running, I hope this would help you in anyway.
+
 
 Cheers,
 Henrique Barroso
