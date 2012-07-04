@@ -1,3 +1,6 @@
+[[Category:helper]]
+[[Category:helper::string helper suggestions]]
+
 [code]
 /**
  * Code Igniter String Helpers
