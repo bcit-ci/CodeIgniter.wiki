@@ -51,7 +51,7 @@ class Dbvars {
     
     function __construct()
     {
-        $this->ci = &get;_instance();
+        $this->ci = &amp;get_instance();
     
         $q = $this->ci->db->get(self::TABLE);
         foreach ($q->result() as $row)
@@ -59,7 +59,7 @@ class Dbvars {
                $this->data[$row->key] = unserialize($row->value);
            }
            $q->free_result();
-           p($this->data);
+
     }
 
     function __get($key){
