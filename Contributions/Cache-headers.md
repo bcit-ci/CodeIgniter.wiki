@@ -52,3 +52,11 @@ $this->_display($cache); // This line changed
 These additions automatically write headers into the cache and incorporate the timestamping in the same mechanism.
 
 This code is given for demonstration; it could be cleaned up, by, for instance, adding a variable holding the timestamp pseudo-variable identifier, so that it needn't be repeated, and one for the delimiters too.
+
+We can now remove:
+
+[b]Lines 103 and 104[/b]
+
+[code]* Note:  If a file is cached, headers will not be sent.  We need to figure out
+* how to permit header data to be saved with the cache data...
+[/code]
