@@ -177,9 +177,4 @@ Online download / Support site:
 
 [h3]P.S.[/h3]
 
-current version : 0.8 based on CI 1.4.1
-rapyd  support/forum site is online:
-[url]http://www.rapyd.com/forum[/url]
-
-Last version is: 0.9 (beta2) for  CI 1.5.0.1
-[url]http://www.rapyd.com/forum/viewtopic.php?id=68[/url]
+current version : 0.9 based on CI 1.5.0.1
