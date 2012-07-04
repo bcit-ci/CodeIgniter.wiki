@@ -107,7 +107,7 @@ class MY_Table extends CI_Table {
 
 If you need help or even better have improvements let me know, please.
 I watch this thread:
-[url=http://codeigniter.com/forums/viewthread/48152/]Forum[/url]
+[url=http://www.codeigniter.com/forums/viewthread/50690/]Forum[/url]
 
 [[Category:Libraries]]
 [[Category:Helper]]
