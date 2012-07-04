@@ -7,14 +7,17 @@ A MY_Session that includes a method to remove session cookie when browse closes.
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * MY_Session Class
- */
+* MY_Session Class
+*
+* Extends the core CI_Session giving it the ability to create 
+* session cookies that expire when the browser closes
+*/
 class MY_Session extends CI_Session {
     
     var $close;
 
     /**
-     * Overwrite _set_cookie
+     * Overwrites the core CI_Session _set_cookie function
      */
     function _set_cookie($cookie_data = NULL)
     {
@@ -40,9 +43,8 @@ class MY_Session extends CI_Session {
         setcookie(
                     $this->sess_cookie_name,
                     $cookie_data,
-                    // determine if session cookie expires
-                    // when the browser closes
-                    $this->close ? 0 : $this->sess_expiration + time(), 
+                    // determine if session cookie expires on browser close
+                    $this->close ? 0 : $this->sess_expiration + time(),
                     $this->cookie_path,
                     $this->cookie_domain,
                     0
@@ -51,17 +53,17 @@ class MY_Session extends CI_Session {
     
     
     /**
-     * New method to toggle between a session cookie that 
+     * New function to toggle between a session cookie that
      * expires on browser close and one that doesn't
      */
-    function expire_cookie($bool) 
+    function expire_cookie($bool)
     {
         $this->close = $bool;
         $this->sess_time_to_update = -1;
         $this->sess_update();
     }
     
-}
+} 
 [/code]
 
 [h3]How to use[/h3]
