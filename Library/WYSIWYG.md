@@ -5,7 +5,7 @@
 [url=http://xinha.python-hosting.com/]Xinha WYSIWYG editor[/url] is a very useful tool to edit and create html; <br>
 [[Image:xinha.jpg]]
 <br>
-the very useful tool is your Image Manager:it is possible to upload, view, edit and delete all images on the folder server. 
+this very useful tool is your Image Manager. It is possible to upload, view, edit and delete all images on the folder server. 
 <br>
 [[Image:xinha2.jpg]]
 <br> 
