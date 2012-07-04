@@ -20,7 +20,7 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [color=inherited;display:block;margin-left:1em][url=/wiki/How_to_ask_a_good_question/]How to ask a good question[/url]
 [url=/forums/]Forums[/url]
 [url=/wiki/IRC]IRC[/url]
-[/color][url=http://www.chikkadora.com][color=white;text-decoration:none;display:block;margin-left:1em;]Sikat ang Pinoy[/color][/url]
+[/color]
 [/style]
 
 [style=" style="display:block;float:left;width:33%]
