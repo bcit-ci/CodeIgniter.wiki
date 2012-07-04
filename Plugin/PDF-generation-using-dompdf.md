@@ -30,4 +30,4 @@ function pdf()
 - You might find that there is limited or no support for a specific CSS style you want (ie: floating) and you'll need to work around with old-school tables.  Ugh <shutter>..... Sorry for that...
 - I in no way can claim credit for writing this fine code.  dompdf was released under an lgpl license, and you'll obviously need to respect that in your apps if you choose to use it.
 
-Derek
+Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/585/]http://www.codeigniter.com/forums/viewthread/585/[/url]
