@@ -78,14 +78,13 @@ class Recaptcha {
   
   //set the default URLs for using Recaptcha
   function __construct() {
-        $this->object =& get_instance();
-        log_message('debug', 'Recaptcha class Initialized');
-        $this->_ci =& get_instance();
+    log_message('debug', 'Recaptcha class Initialized');
+    $this->_ci =& get_instance();
     $this->_ci->config->load('recaptcha');
     $this->_rConfig = $this->_ci->config->item('recaptcha');
     $this->is_valid = false;
     $this->error = '';
-    }
+  }
     
     /**
    * Encodes the given data into a query string format
