@@ -29,6 +29,7 @@ application>config>assets.php
 [code]
 &lt;?php
 $config["assets_folder"] = "assets";
+$config["assets_path"] = $_SERVER["DOCUMENT_ROOT"]."/".$config["assets_folder"];
 $config["default_level"] = "public";
 
 // set asset types and folders
@@ -45,7 +46,40 @@ $config["asset_types"] = array(
 [/code]
 
 [h3]
-asset_controller.php
+application>controllers>asset_controller.php
+[/h3]
+
+[code]
+&lt;?php
+
+class Asset_controller extends Controller {
+
+    function Asset_controller()
+    {
+        parent::Controller();
+    }
+    
+    function load_files(){
+        $this->load->config("assets");
+        $asset_folder = $this->config->item("assets_path");
+        $type = $this->uri->segment(2);
+        $level = $this->uri->segment(3);
+        $files_path = "$asset_folder/$level/$type/";
+        $ext = ".$type";
+        $file = $this->uri->segment(4);
+        if($type == 'js'){
+            Header("Content-type: text/javascript");
+        }elseif($type == 'css'){
+            Header ("Content-type: text/css");
+        }
+        require_once($files_path.$file.$ext);
+    }
+}
+?&gt;
+[/code]
+
+[h3]
+application>libraries>Assets.php
 [/h3]
 
 [code]
