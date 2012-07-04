@@ -7,11 +7,11 @@ for it for CodeIgniter. So, I decided to write my own and contribute back to the
 Setup:
 
 
-You can download the files here: [[File:jquery-helper.zip]]
+1) You can download the files here: [[File:jquery-helper.zip]]
 
-Place jquery_helper.php in your application/helpers/ folder.
+2) Place jquery_helper.php in your application/helpers/ folder.
 
-You'll also need these asset files (or your own local copies):
+3) You'll also need these asset files (or your own local copies):
         
         http://jqueryui.com/latest/themes/base/ui.all.css
         http://code.jquery.com/jquery-latest.js
@@ -25,8 +25,8 @@ Note: I developed this helper using jQuery 1.3.1
 
 (Optional) If you want to use autocomplete input with Ajax you need to:
 
-1) Place autocomplete.php in your application/hooks/ folder.
-2) Edit your application/config/hooks.php and add:
+4) Place autocomplete.php in your application/hooks/ folder.
+5) Edit your application/config/hooks.php and add:
 [code]
     $hook['pre_system'][] = array(
                                 'class'    => 'Autocomplete',
@@ -36,12 +36,12 @@ Note: I developed this helper using jQuery 1.3.1
                                 'params'   => array()
                                 );
 [/code]
-3) Download jQuery Autocomplete plugin: http://bassistance.de/jquery-plugins/jquery-plugin-autocomplete/
-4) Setup these asset files on your server:
+6) Download jQuery Autocomplete plugin: http://bassistance.de/jquery-plugins/jquery-plugin-autocomplete/
+7) Setup these asset files on your server:
         /path/to/your/jquery.autocomplete.css
         /path/to/your/local/jquery.autocomplete.min.js
 
-Note: You can still use autocomplete inputs by statically passing an array of data by just doing steps 3 & 4 if you 
+Note: You can still use autocomplete inputs by statically passing an array of data by just doing steps 6 & 7 if you 
 don't want to use the hook.
 
     
