@@ -1,4 +1,4 @@
-[[Category:Contributions::Libraries::Charting]]
+[[Category:Contributions::Libraries::Charting|]]
 
 OFC2 Factory - A small library to use [url=http://teethgrinder.co.uk/open-flash-chart-2/]Open Flash Chart 2[/url] in CodeIgniter.
 
