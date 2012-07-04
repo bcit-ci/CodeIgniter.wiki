@@ -20,7 +20,7 @@ if ( ! class_exists('FCKeditor'))
 {
      require_once(APPPATH.'libraries/fckeditor'.EXT);
 }
-
+&lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
 $obj =& get_instance();
 $obj->fckeditor = new FCKeditor('FCKEDITOR1');
 $obj->ci_is_loaded[] = 'fckeditor';
@@ -109,3 +109,12 @@ $wysiwyg= $this->input->post('FCKEDITOR1');
 [/code]
 
 Update by shocki
+
+TIP:
+when you get an 404 error by trying to load the fck-editor. change:
+[code]
+&lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
+//to
+$this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';
+?&gt;
+[/code]
