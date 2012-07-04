@@ -17,21 +17,8 @@ RESOURCES:
 Author: Daniel Vecchiato (danfreak)
 website: http://www.4webby.com
 
-The Swift Mailer package has been released by
-#
-/**
-#
-* Swift Mailer Core Component.
-#
-* Please read the LICENSE file
-#
-* @copyright Chris Corbyn <chris@w3style.co.uk>
-#
-* @author Chris Corbyn <chris@w3style.co.uk>
-#
-* @package Swift
-#
-* @version 2.1.17
+The original Swift Mailer package has been released by Chris Corbyn http://www.swiftmailer.org/
+
 #
 * @license GNU Lesser General Public License
 #
