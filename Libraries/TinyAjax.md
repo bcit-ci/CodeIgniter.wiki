@@ -181,4 +181,4 @@ function loading_show()
 
 
 
-More related [url="http://uk.bestessays.com/"]essay[/url] topics and tutorials on Ajax in [url="http://www.tizag.com/ajaxTutorial/"]AjaxTutorial[/url]
+More related [url="http://www.customwritings.com/essay-topics.html"]essay topics[/url] topics and tutorials on Ajax in [url="http://www.assignmentexpert.com/ajax.html"]Ajax Homework[/url] website.
