@@ -50,3 +50,15 @@ class Test extends Controller
 
 ?&gt;
 [/code]
+
+What you should receive as output when you visit /test is:
+[code]
+&lt;html&gt;
+&lt;head&gt;&lt;/head&gt;
+&lt;body&gt;
+
+Hi, I'm the rendered view file.
+
+&lt;/body&gt;
+&lt;/html&gt;
+[/code]
