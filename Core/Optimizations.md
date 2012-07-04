@@ -1,7 +1,9 @@
-This page will keep track of all Regex improvements. Once the code improvement has been added, it will be marked as Added. If you get a chance, go through as many approvements as possible and approve it or don't approve it.
+This page will keep track of all Regex improvements. Once the code improvement has been added, it will be marked as Added. If you get a chance, go through as many approvements as possible and approve it or don't approve it. Keep in mind CodeIgniter's goals (meaning don't write improvements that won't work everywhere). If a code improvement gets a lot of "Not Approved", it will probably be dropped from this page.
 
 ****************************************************************************************************
 [b][color=red]NOT ADDED[/color][/b] [b]system/helpers/string_helper.php - line 70[/b]
+****************************************************************************************************
+[b][color=green]SUGGESTED BY:[/color][/b] Seppo
 ****************************************************************************************************
 [b][color=green]APPROVED BY:[/color][/b] 
 ****************************************************************************************************
@@ -32,6 +34,8 @@ function reduce_double_slashes($str)
 
 ****************************************************************************************************
 [b][color=red]NOT ADDED[/color][/b] [b]system/REPLACE/REPLACE.php - line ??[/b]
+****************************************************************************************************
+[b][color=green]SUGGESTED BY:[/color][/b] 
 ****************************************************************************************************
 [b][color=green]APPROVED BY:[/color][/b] 
 ****************************************************************************************************
