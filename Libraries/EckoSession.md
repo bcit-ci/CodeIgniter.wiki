@@ -1,4 +1,4 @@
-[h2]Please don't use this class, i am working on it![/h2]
+[h2]!!!! Please don't use this class, i am working on it !!!![/h2]
 Code Igniter bundles a session class, working with cookies. Unfortunately, this class stores session data directly inside the cookie, thus allowing the client to see and edit those data. Here is a replacement class that stores data in the database. 
 (note: the original Code Igniter Session class can use a database, but only for validation purposes. The actual data is stored in the cookie itself) 
 
