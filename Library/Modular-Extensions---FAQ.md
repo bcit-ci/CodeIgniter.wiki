@@ -1,7 +1,5 @@
 [[Category:Library::HMVC]] 
 
-[h2]Modular Extensions - FAQ[/h2]
-
 [b]Q: What does the abbreviation ME stand for?[/b]
 [b]A:[/b] In forum threads and the wiki ME is used as a abbreviation for Modular Extensions. 
 
