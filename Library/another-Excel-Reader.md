@@ -1,3 +1,5 @@
+[[Category:Library::External]]
+
 While searching for an elegant solution of reading excel files with CodeIgniter I found this one here --&gt; [url]http://code.google.com/p/php-excel-reader/ [/url]
 
 There have been some severity depreciated php errors in the code.
