@@ -19,3 +19,4 @@ Brian Gottier
 
 [h3]Wiki Categories[/h3]
 [[Category:Applications::E-Commerce]]
+[[Category:Contributions::Applications::E-Commerce]]
