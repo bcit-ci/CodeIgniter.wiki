@@ -24,8 +24,8 @@ We create three models:
     function __construct ()
     {
         parent::ActiveRecord();
-        $this->_has_and_blongs_to_many = array('authors');
-        $this->_blongs_to = array('genres');
+        $this->_has_and_belongs_to_many = array('authors');
+        $this->_belongs_to = array('genres');
     }
 }[/code]
 [code]class Author extends ActiveRecord
@@ -33,7 +33,7 @@ We create three models:
     function __construct ()
     {
         parent::ActiveRecord();
-        $this->_has_and_blongs_to_many = array('books');
+        $this->_has_and_belongs_to_many = array('books');
     }
 }[/code]
 [code]class Genre extends ActiveRecord
