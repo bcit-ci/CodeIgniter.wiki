@@ -1,6 +1,9 @@
-[h2]Plugin Introduction[/h2]
+[h2]Advantages[/h2]
 
-[b]Advantages:[/b]
+[code]
+define('PROGRESS', 'less work for me :)');
+[/code]
+
 * [color=red]Get Everything Everywhere[/color]: No more get_instance() for use CI inside model, library, helper, or view
 * [color=red]Lazy-load support[/color]: No more $this->load->something(). Resources automatically loads (only first time, only if needed)
 * [color=red]100% Back\Forward CI Compatibility[/color]: All the logic work delegated to standard CI Core
