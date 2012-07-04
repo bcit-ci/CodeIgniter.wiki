@@ -1,23 +1,23 @@
 By default code ignitors $_GET is unset. What do you do if you want to have the ease of query strings and uri segments at the same time, without having to optionary enable query strings? Tyy this simple help function. 
 
 Create a simple helper and call it request. Use ths function
-function getRequests()
-{
-        //get a the default object
-        $CI =& get_instance();
-        //deaclre an array of request and add add basic page info
-         $reqestArray = array();
-         $requests =$CI->uri->segment_array();
-         foreach($requests as $request)
-         {
-                $pos = strrpos($request, ":");
-                if($pos >0)
-                {
-                list($key,$value)=explode(":", $request);
-                if(!empty($value) || $value='')  $reqestArray[$key]=$value;
-                }
-         }
-         return $reqestArray ;
+function getRequests() 
+{ 
+    //get the default object 
+    $CI =& get_instance(); 
+    //declare an array of request and add add basic page info 
+    $requestArray = array(); 
+    $requests = $CI->uri->segment_array();
+    foreach ($requests as $request)
+    { 
+        $pos = strrpos($request, ':');
+        if($pos >0)
+        {
+            list($key,$value)=explode(":", $request);
+            if(!empty($value) || $value=’’) $requestArray[$key]=$value;
+        }
+    }
+    return $requestArray ; 
 }
 
 Your url can be in the notation 
