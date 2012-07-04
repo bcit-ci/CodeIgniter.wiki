@@ -1,4 +1,5 @@
-You can find full entry here.<p> <a href="http://www.okadadesign.no/blog/?p=518">Ajax Todo List system with Codeigniter Part 1</a></p>
+You can find full entry here.
+<p> <a href="http://www.okadadesign.no/blog/?p=518">Ajax Todo List system with Codeigniter Part 1</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=566">Ajax Todo List system with Codeigniter Part 2</a></p>
 <p><a href="http://www.box.net/shared/6bxtknv65b">Download Files Part 1</a></p>
 <p><a href="http://www.box.net/shared/r2y5d3xf9i">Download Files Part 2</a></p>
