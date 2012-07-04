@@ -46,6 +46,8 @@ $config['sess_time_to_update']        = 300;
 - Place the code in a file named Session.php in your /system/application/libraries/ directory.
 - Use this lib as if you would CI's bundled session library.
 
+[h2]Changelog[/h2]
+March 31, 2008: Added ability for values to be retrieved from single-dimensional arrays in the session
 
 [h2]Code[/h2]
 [code]
@@ -503,7 +505,3 @@ class CI_Session {
 }
 ?&gt;
 [/code]
-
-
-[h2]Changelog[/h2]
-March 31, 2008: Added ability for values to be retrieved from single-dimensional arrays in the session
