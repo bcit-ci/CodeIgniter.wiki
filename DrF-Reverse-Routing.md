@@ -32,7 +32,7 @@ class Test extends MY_Controller{
     function redirect()
     {
         $this->load->helper( 'url' );
-        redirect( 'test/test/bar' )
+        redirect( 'test/test/bar' );
     }
 
 }
@@ -41,7 +41,7 @@ class Test extends MY_Controller{
 - create a route for the test function
 [code]
 ...
-$route['foo/(:any)'] = 'test/test/$1'
+$route['foo/(:any)'] = 'test/test/$1';
 ...
 [/code]
 - Go to [b]http://www.example.com/test/redirect[/b]. Replace example.com with your server name
