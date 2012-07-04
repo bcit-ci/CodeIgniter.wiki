@@ -1,1 +1,1 @@
-[h1]IMAP functionality in CodeIgniter[/h1]
+[b]IMAP functionality in CodeIgniter[/b]
