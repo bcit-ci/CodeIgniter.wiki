@@ -76,7 +76,7 @@ views
     |                              L form.php
     |
     L loader.php
-[code]
+[/code]
 
 As you can see here the view files are modular. So you'll never get lost while developing a project that needs a great deal of custom views. 
 
