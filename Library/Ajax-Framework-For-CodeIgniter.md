@@ -31,6 +31,9 @@ To this point you are done, successfully installing and using Cjax, if the test 
 [quote][url]http://code.google.com/p/ajax-framework-for-codeigniter/source/browse/trunk/CHANGELOG.txt[/url][/quote]
 
 <h3>Key Points</h3>
+
+* Lightweight
+* 100% Ajax
 * Zero Configuration
 * No page footprint
 * No inline codes
@@ -40,9 +43,8 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * Lives in harmony, not in competition with other frameworks
 * Uses a combination of data services objects, xml/json
 * 5+ Years of Improvements and development growth
-
-This framework is one of a kind Ajax Framework, integrated into CodeIgnater.
-
+* 50% PHP, 50% JavaScript
+* Extendible (through plugins)
 
 <h3>Friendly URLS</h3>
 
