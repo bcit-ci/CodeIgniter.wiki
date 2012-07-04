@@ -145,3 +145,8 @@ class CI_DB_active_record extends CI_DB_driver {
 
 [h3]Download[/h3]
 [[File:DB_active_rec.zip]]
+
+
+version 1.7.2 edited by Afro Radio Head
+Loved this added feature, so I had to update it
+[[File:DB_active_rec_v1.7.2.zip]]
