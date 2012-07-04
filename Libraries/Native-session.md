@@ -352,7 +352,6 @@ class  CI_Session() {
         log_message('debug', "Native_session Class Initialized");
         $this->_sess_run();
    }
-        $this->_sess_run();
 [/code]
 
 * In your application code, change your native session loading code as follows:
