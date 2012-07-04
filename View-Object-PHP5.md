@@ -100,7 +100,7 @@ class View
 } 
 [/code]
 
-[size=2]Usage:[/size]
+[size=4]Usage:[/size]
 
 Load the View library from application/libraries.
 [code]
@@ -159,5 +159,24 @@ Inside your master template
 [code]
 
 &lt;?php echo $header; ?&gt;
+
+[/code]
+
+[size=4]Objects[/size]
+The View Object can use other objects (including modules) to render a partial. Simply add a render() method to your object and load it like any partial.
+[code]
+
+$this->view->load('login', $this->object);
+
+[/code]
+
+When the View Object is called to render it will in turn call your Object->render() method.
+[code]
+
+$login->render(); // = $this->object->render();
+
+//using __toString()
+
+&lt;?php echo $login; ?&gt;
 
 [/code]
