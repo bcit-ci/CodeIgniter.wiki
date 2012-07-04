@@ -19,3 +19,9 @@ die();
 You see, some servers (such as the one i am hosted on) have this set to 'default' which often rejects path info - often when PHP is run as CGI module I have been told
 
 NB: This can be added to the same htaccess file as the mod_rewrite used to remove the index.php file
+
+----
+
+If you're still having problems after doing the above, filename case-sensitivity may be the issue.  My dev machine uses OSX any my CI program was working fine, but it wasn't working on the production box, which is on a Dreamhost shared server.  Changing all filenames to be lowercase seemed to fix the issue.
+
+[I'm a bit of noob to CI, so somebody chime in if there's something more]
