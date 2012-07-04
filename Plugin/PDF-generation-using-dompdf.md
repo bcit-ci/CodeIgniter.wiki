@@ -1,3 +1,4 @@
+[[Category:Plugin]]
 Well... its not so much of a plugin as a "how-to".  I've needed to be able to generate PDFs on the fly for the application I'm building.  I've played with [url=http://www.fpdf.org/]FPDF[/url] but found it the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they'd essentially need to learn a new language).  So then I tried [url=http://html2fpdf.sourceforge.net/]html2fpdf[/url] to create them on the fly from HTML pages.  I was very, very disappointed with its lack of support for simple HTML.  I then found [url=http://xhtml2pdf.mandragor.org/fr/index]xhtml2pdf[/url] and [url=http://user.it.uu.se/~jan/html2ps.html]html2ps[/url]... same thing.  Finally, I hit upon [url=http://www.digitaljunkies.ca/dompdf/]dompdf[/url].  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML.
 
 So here's how to implement it in your own project.
