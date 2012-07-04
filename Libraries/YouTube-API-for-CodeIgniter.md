@@ -1,6 +1,14 @@
 [[Category:Libraries::YouTube API]] 
 [[Category:Library::YouTube API]]
 
+
+
+NOTE: I have moved the code for this project to GitHub the url is:
+[url]https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library[/url]
+Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.
+
+
+
 I have finished up work on the YouTube API library. This will let you make YouTube api calls without having to include all of the Zend Gdata libraries. This library has a single dependency which is on an OAuth signing helper I wrote which can be found at
 
 [url]http://codeigniter.com/wiki/OAuth_Helper/[/url]
