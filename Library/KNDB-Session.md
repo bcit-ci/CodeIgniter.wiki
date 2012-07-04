@@ -264,10 +264,9 @@ class CI_Session {
    */
   function sess_destroy()
   {
-    unset($_SESSION);
+    session_unset();
     if ( isset( $_COOKIE[session_name()] ) )
       {
-    print_r($_COOKIE);
     unset($_COOKIE[session_name()]);
     setcookie(session_name(), '', time()-42000, '/'); //@@@
       }
