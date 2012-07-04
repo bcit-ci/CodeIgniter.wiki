@@ -1,12 +1,11 @@
 [h2]Plugin Introduction[/h2]
 
-A simple Php5 Front-End for CI Loader Class. Bye bye [b]$this[/b].
-
 [b]Advantages:[/b]
-* No more calling get_instance() when you need to access the framework inside a model, library, helper, or view
-* Support for multiple database connections
-* More concise syntax
-* Lazy-load support
+* [color=red]Get Everything Everywhere[/color]: No more get_instance() for use CI inside model, library, helper, or view
+* [color=red]Lazy-load support[/color]: No more $this->load->something(). Resources automatically loads (only first time, only if needed)
+* [color=red]100% Back\Forward CI Compatibility[/color]: All the logic work delegated to standard CI Core
+* [color=red]More concise syntax[/color]: Faster code typing style, better read style that make more sense. Bye bye $this->
+* [color=red]Non-obtrusive[/color]: If you wish, you can switch syntax mode, or even use them both. Code pre-plugin is safe
 
 [b]Requirements:[/b]
 * CodeIgniter 1.5+
@@ -172,7 +171,7 @@ $dbh1 = DBS('db1')->query($sql);// the "db1" database automatically loads if nee
 $dbh2 = DBS('db2')->query($sql);// the "db2" database automatically loads if needed
 [/code]
 
-[h3]Inside libraries, helpers, or views[/h3]
+[h3]Inside libraries, helpers, models, views etc...[/h3]
 
 [code]
 # old way
