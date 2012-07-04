@@ -828,21 +828,18 @@ Enjoy ...
 (Kenzie)
 [h4]pdo_driver.php:[/h4]
 [code]    /**
+    /**
      * Field data query
      *
      * Generates a platform-specific query so that the column data can be retrieved
      *
      * @access public
      * @param string the table name
-     * @return object
+     * @return string
      */
-    function field_data($table)
+    function _field_data($table)
     {
-        $sql = 'PRAGMA table_info(\'' . $this->escape_table($table) . '\')';
-        $query = $this->query($sql);
-
-        $result = $query->field_data();
-        return($result);
+        return 'PRAGMA table_info(\'' . $this->escape_table($table) . '\')';
     }
 [/code]
 [h4]pdo_result.php:[/h4]
