@@ -28,7 +28,7 @@ If you add the _remap() method to your controllers you can prevent unwanted acce
  
  
 [h3]Download[/h3]
-Download new version 5.2: [[File:modular_extensions_5209.zip]] (PHP5 only)
+Download new version 5.2: [[File:modular_extensions_5210.zip]] (PHP5 only)
 Download version 4.3: [[File:modular_extensions_4305.zip]] 
  
  
@@ -37,8 +37,10 @@ Download version 4.3: [[File:modular_extensions_4305.zip]]
  
  
 [h3]Notes[/h3]
+Controllers may be loaded from application/controllers subdirectories.
 
-Controllers may also be loaded from application/controllers subdirectories.
+ 
+Controllers may also be loaded from module/controllers subdirectories.
  
  
 Use application/libraries/MX_Controller.php to contain controller base classes
