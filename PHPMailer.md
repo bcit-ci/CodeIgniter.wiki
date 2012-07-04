@@ -2,6 +2,7 @@ Download the distribution. Rename folder, phpmailerv2.3 to phpmailer. Save in Ap
 
 phpmailer_pi.php
 
+[code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 function send_email($recipient, $sender, $subject, $message)
@@ -27,9 +28,10 @@ function send_email($recipient, $sender, $subject, $message)
     }
 }
 ?&gt;
-
+[/code]
 From the controller:
 
+[code]
 &lt;?php
     public function forgot_password()
     {
@@ -38,3 +40,4 @@ From the controller:
         }
 
 ?&gt;
+[/code]
