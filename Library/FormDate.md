@@ -38,7 +38,7 @@ Display in view
 &lt;/form&gt;
 [/code]
 
-[h3Date Validation[/h3]
+[h3]Date Validation[/h3]
 
 Date validations are easy to do with php's built in [url=http://be2.php.net/checkdate/]checkdate()[/url]. Put this function in a validation callback, feed it with the month, day and year from your POST array and it will return bool true if valid.
 
