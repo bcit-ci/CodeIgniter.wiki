@@ -103,5 +103,10 @@ function unsetids($array)
     return $array;
 }
 [/code]
+
+If you need help or even better have improvements let me know, please.
+I watch this thread:
+[url=http://www.codeigniter.com/forums/viewthread/50756/]dbView Forum[/url]
+
 [[Category:Help::TipsAndTricks]]
 [[Category:Views]]
