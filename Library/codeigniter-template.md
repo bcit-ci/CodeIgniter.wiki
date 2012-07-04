@@ -34,7 +34,6 @@ in there including your css and metadata stuff, for example:
 [code]
 &lt;title&gt;&lt;?php echo $template['title'];?&gt; | Example Site &lt;/title&gt;
 &lt;meta http-equiv="content-type" content="text/html; charset=utf-8" /&gt;
-&lt;?php echo $template['metadata'];?&gt;
 [/code]
 
 
