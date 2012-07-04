@@ -266,6 +266,7 @@ class CI_Native_session {
         }
     }
 }
+?&gt;
 [/code]
 
 Contents of system/application/init/init_native_session.php:
