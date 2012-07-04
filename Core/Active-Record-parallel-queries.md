@@ -22,7 +22,7 @@ $this->db->set_identifier('my_second_query');
 $second_query = $this->db->get();
 [/code]
 
-It's fully backward compatible, and you could use it also this way:
+It's fully backward compatible, and you could use it also this way (adding two lines around the code to protect from other AR calls):
 
 [code]
 $this->db->set_identifier("my unique string that I won't use twice unless it's really clean");
@@ -142,18 +142,18 @@ class CI_DB_active_record extends CI_DB_driver {
         if ( ! array_key_exists($identifier, $this->ar_select))
         {
             $this->ar_select        [$identifier] = array();
-            $this->ar_distinct        [$identifier] = FALSE;
-            $this->ar_from            [$identifier] = array();
-            $this->ar_join            [$identifier] = array();
-            $this->ar_where            [$identifier] = array();
-            $this->ar_like            [$identifier] = array();
-            $this->ar_groupby        [$identifier] = array();
+            $this->ar_distinct      [$identifier] = FALSE;
+            $this->ar_from          [$identifier] = array();
+            $this->ar_join          [$identifier] = array();
+            $this->ar_where         [$identifier] = array();
+            $this->ar_like          [$identifier] = array();
+            $this->ar_groupby       [$identifier] = array();
             $this->ar_having        [$identifier] = array();
-            $this->ar_limit            [$identifier] = FALSE;
+            $this->ar_limit         [$identifier] = FALSE;
             $this->ar_offset        [$identifier] = FALSE;
-            $this->ar_order            [$identifier] = FALSE;
-            $this->ar_orderby        [$identifier] = array();
-            $this->ar_set            [$identifier] = array();
+            $this->ar_order         [$identifier] = FALSE;
+            $this->ar_orderby       [$identifier] = array();
+            $this->ar_set           [$identifier] = array();
         }
         return $this;
     }
