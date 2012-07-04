@@ -81,7 +81,7 @@ Download version 4.2: [[File:modular_extensions_4206.zip]]
 [h3]Version 5.1[/h3]
 ME 5.1 has undergone some major changes in codebase, since version 4.2
 
-modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. ie: modules::run(‘module/controller/method’, $var_1, ...$var_n).
+modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. ie: modules::run(‘module/controller/method’, $...).
 
 To call a module controller from within a controller you can use $this->load->module() or modules::load() and PHP5 method chaining is available for any object loaded by ME. ie: $this->load->library(‘validation’)->run().
 
@@ -101,11 +101,9 @@ Models and libraries can also be loaded from subdirectories in their respective 
 
 
 [h3]View Partials[/h3]
-Your modules output will be buffered by the modules::run() function and the explicit return used in earlier versions is no longer required.
- 
 Using a Module as a view partial from within a view is as easy as writing:
-[code]&lt;?php echo modules::run('module', $data, 'method') ?&gt;[/code] 
-The $data and 'method' above are optional. The default method is index.
+[code]&lt;?php echo modules::run(‘module/controller/method’, $...). ?&gt;[/code] 
+The 'method' is optional, The default method is index, Your may pass any number of $vars as parameters.
  
 [h3]Tips and Tricks:[/h3]
 [b]Using language files[/b]
@@ -118,16 +116,6 @@ On your view-file:
 
 If you want to specify the language of the language-file you are going to use, you can alter the first line in something like:
 [code]$this->load->language('home','english');[/code]
-
-[b]Using debug[/b]
-The debug_helper has two debug methods you might like to look at.
- 
-debug($any_object); will display the $any_object and list its loaded libraries, using $this will display the current module.
- 
-debug_in($any_object) or debug_in($any_array) will do a full dump on the subject.
- 
-[color=red][b]NOTE:[/b][/color] 
-If you debug_in() the CodeIgniter Core ($CI), you will get a page full of recursive arrays. This is not an issue because most of the recursions are only references back into $CI core objects.
  
 [h3]Issues[/h3]
 Do not use the [b]MY_Controller[/b] extension in your application/libraries directory. This will cause CodeIgniter to bypass loading Modular Extensions and modules will not function. If you need to run methods in a base controller define them in another module controller and use the controller autoload functionality.
