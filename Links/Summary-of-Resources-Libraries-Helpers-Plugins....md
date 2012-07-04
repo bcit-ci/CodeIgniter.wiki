@@ -6,7 +6,8 @@ around the forums.
 
 LIBRARIES
 
-Library: Rapyd Library (http://www.rapyd.com/)
+Library: 
+[url=http://www.rapyd.com/]Rapyd Library[/url])
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". 
 
 It has data presentation components (grids, tables) and data editing components (forms, 
