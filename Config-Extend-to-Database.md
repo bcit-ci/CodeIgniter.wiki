@@ -47,3 +47,10 @@ class MY_Config extends CI_Config {
 }
 ?&gt;
 [/code]
+
+
+Call in the class constructor for your controller.
+[code]$this->config->db_config_fetch();[/code]
+
+One last thing - either update where the database name is called from the static var file in the class or just add this to your config file:
+[code]$config['dbt_site_config']        = 'site_config';[/code]
