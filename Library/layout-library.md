@@ -48,7 +48,7 @@ $this->load->library(‘layout’, ‘layout_main’);
 $this->layout->view('/shop/view_cart', $data);
 [/code]
 
-[h2]In Your View FIles:[/h2]
+[h2]Master Layout Files: (/application/views/layout_main.php)[/h2]
 
 Your View file must use $content_for_layout. For example:
 
