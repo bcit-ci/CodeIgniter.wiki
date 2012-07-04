@@ -60,4 +60,6 @@ In the Matchbox configuration file is a [b]strict[/b] config item than can be ei
 By default strict mode is disabled. This means that Matchbox will do several additional checks when performing searches for controllers and other resources. For instance, when the uri only contains a module name, Matchbox will attempt to find a controller with the same name as the module, but not with strict mode enabled. More importantly, with strict mode enabled, $this->load->something calls will only search for resources in the current module (and system directory) but not in the application directory. So if a module controller needs to load a helper from the application directory you must specifically do it like so:
 [code]$this->load->module_helper(APPPATH, 'some_helper')[/code]
 
+The simple reason why you'd want to have strict mode enabled is that it speeds up your application. So you might wanna have strict mode enabled during development, and then go through your code and enable it for production.
+
 [[Category:Contributions::Libraries::Miscallenous]]
