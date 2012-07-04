@@ -1,15 +1,15 @@
-Do you love the simplicity of the CI view loader but just can't stomach loading a whole file just to add a couple of span tags and a whole other file just to close them?
+[[Category:View]] | [[Category:View::Community]] | [[Category:View::Class]]
 
+Do you love the simplicity of the CI view loader but just can't stomach loading a whole file just to add a couple of span tags and a whole other file just to close them?
 I think you might find a happy medium with this library.
 
 Essentially, it’ll let you call a view with a wrapper command and some data like so: 
-[code]
-$data[’wrap’] = htmlentities(‘<span class="bigbox"><span class="littlebox></span></span>’); 
-$this->render->wrap(’content’,$data); 
-[/code]
+[code]$data[’wrap’] = htmlentities(‘<span class="bigbox"><span class="littlebox></span></span>’); 
+$this->render->wrap(’content’,$data); [/code]
+
 That’ll produce the equivalent of [code]<span class="bigbox"><span class="littlebox"><h1>Your content here...</h1></span></span>[/code]
 
-If your ‘wrap’ data doesn’t have a middle, it’ll prefix or post-fix the tags as you might expect.  I was aiming for the jQuery “wrap” function, if you’re familiar with it.
+If your 'wrap' data doesn’t have a middle, it'll prefix or post-fix the tags as you might expect.  I was aiming for the jQuery 'wrap' function, if you’re familiar with it.
 
 [code]$this->render->wrap('header',array('wrap'=>htmlentities('&lt;body onload="init()"&gt;')));
 $this->load->view('content');
@@ -19,10 +19,8 @@ I also threw in my XSLT send() function.
 
 Codeigniter will not let you pass unencoded entities, so your tags will have to be within htmlentities().
 
-[size=5]You will need to rewrite all of the html brackets in this code before you can use it.  This wiki automatically interpret's them into < and >.  Make sure that you put them back to &amp;lt; and &amp;gt; as I intended.[/size]
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
-
+[em]You will need to rewrite all of the html brackets in this code before you can use it. This wiki automatically interpret's them into < and >.  Make sure that you put them back to &amp;lt; and &amp;gt; as I intended.[/em]
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter Render Class
  *
@@ -103,5 +101,4 @@ class Render
         $this->output->set_output($html);
     }
 }
-?&gt;
-[/code]
+?&gt;[/code]
