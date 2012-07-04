@@ -36,6 +36,9 @@ Invoice management.
 [b][url=http://www.getfuelcms.com]FUEL CMS[/url][/b]
 An easy, flexible, empowering Content Management System for rapid development that transforms your CodeIgniter projects into client manageable brilliance.
 
+[b][url=http://codefight.org]CODEFIGHT CMS[/url][/b]
+Simple multiple website manager.
+
 [h3]Projects using Code Igniter[/h3]
 
 [b][url=http://www.pliantcms.com/]PliantCMS[/url][/b]
