@@ -1,8 +1,8 @@
-[[Category:Libraries::Session]]
 [[Category:Session]]
+[[Category:Libraries::Session]]
 [[Category:Contributions::Libraries::PHP]]
 
-[h2] NDB Session Class for CodeIgniter - Version 1.1 [/h2]
+[h1] NDB Session Class for CodeIgniter - Version 1.1 [/h1]
 
 Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. Saving user session data into database is more secure on any type of hosting (Shared ... ). This library overwrites normal native sassion functions too save user data directly into database and gives us some extra functions over CI Session.
 
@@ -11,6 +11,9 @@ Native Session makes good use of PHP’s native session handling abilities, but 
 
 [b]Follow on CodeIgniter Forum:[/b]
  <a href='http://codeigniter.com/forums/viewthread/191167/'>LINK</a>.
+
+[b]Download on BitBucket: [/b] 
+ <a href='https://bitbucket.org/Molchy/ndb-session-class-for-codeigniter/downloads'>LINK</a>.
 
 [h2]Overview[/h2]
 
