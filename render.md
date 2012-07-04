@@ -4,19 +4,22 @@ I think you might find a happy medium with this library.
 
 Essentially, it’ll let you call a view with a wrapper command and some data like so: 
 [code]
-$data[’wrap’] = ‘<span class="bigbox"><span class="littlebox></span></span>’; 
+$data[’wrap’] = htmlentities(‘<span class="bigbox"><span class="littlebox></span></span>’); 
 $this->render->wrap(’content’,$data); 
 [/code]
 That’ll produce the equivalent of [code]<span class="bigbox"><span class="littlebox"><h1>Your content here...</h1></span></span>[/code]
 
 If your ‘wrap’ data doesn’t have a middle, it’ll prefix or post-fix the tags as you might expect.  I was aiming for the jQuery “wrap” function, if you’re familiar with it.
 
-[code]$this->render->wrap('header',array('wrap'=>'&lt;body onload="init()"&gt;'));
+[code]$this->render->wrap('header',array('wrap'=>htmlentities('&lt;body onload="init()"&gt;')));
 $this->load->view('content');
-$this->render->wrap('footer',array('wrap'=>'&lt;/body&gt;'));[/code]
+$this->render->wrap('footer',array('wrap'=>htmlentities('&lt;/body&gt;')));[/code]
 
 I also threw in my XSLT send() function.
 
+[size=3]You will need to rewrite all of the html brackets in this code.  This wiki automatically interpret's them into < and >.  Make sure that you put them back to lt; and gt; as I intended.[/size]
+
+Codeigniter will not let you pass unencoded entities, so your tags will have to be within htmlentities().
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
