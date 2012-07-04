@@ -1,5 +1,10 @@
 [[Category:Contributions::Applications]]
 
+Name: FormIgniter v0.8.3
+Released: October 26 2009
+CI Version: Tested with CodeIgniter 1.7.2
+Author: Ollie Rattue
+
 [b]A Code Generator for CodeIgniter Forms[/b]
 
 [b]The problem[/b]
