@@ -1,4 +1,4 @@
-[style=left" style="display:block;width:70%" id="]
+[style=left" style="display:block;width:60%" id="]
 Libraries
 [[Library1]]
 [[Library2]]
