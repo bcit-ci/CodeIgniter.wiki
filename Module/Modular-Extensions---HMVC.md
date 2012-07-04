@@ -1,5 +1,6 @@
 [[Category:Extensions]] | [[Category:Extensions::HMVC]] | [[Category:Module]]
-[h3]Modular Extensions - HMVC[/h3]
+
+[color=red]For the most up to date documentation, look at the [url=http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc/wiki/Home]BitBucket Wiki[/url],[/color]
 
 Modular Extensions makes CodeIgniter modular. Modules are groups of independent CI components (typically, model, controller, view arranged in one application sub-directory) that can be dropped into CodeIgniter applications. 
 
