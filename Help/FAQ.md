@@ -12,6 +12,7 @@
 * [i]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/i]
 * [i]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/i]
 * [i]How do I pass parameters to a controller's index() function?[/i]
+* [i]How do I call one Controller's methods from a different Controller?[/i]
 
 [b]Errors[/b]
 * [i]Headers already sent[/i]
@@ -192,8 +193,14 @@ function  _remap ( $method )  {
 [/code]
 
 
+[h3]How do I call one Controller's methods from a different Controller?[/h3]
+[b]Short answer[/b]: You don't
 
+[b]Wrong answer[/b]: Use the [b]$CI = get_instance()[/b] trick.
 
+[b]Long answer[/b]: You shouldn't actually be trying to do this.  It implies that your design isn't quite right, but on the upside it's quite easy to re-engineer the relevant bits when you first discover this problem.
+
+It's likely that the method you want to call should simply be relocated - this might mean moving it into a [b]helper[/b], [b]library[/b], [b]model[/b] or your [b]MY_Controller[/b] - where it can be accessed by any number of controllers.  You're encouraged to consult the user guide regarding helpers v. libraries, and elsewhere on this page and wiki for information about MY_Controller.
 
 
 
