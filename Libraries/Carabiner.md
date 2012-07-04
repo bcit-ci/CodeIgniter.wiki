@@ -134,4 +134,4 @@ $this->carabiner->empty_cache();
 $this->carabiner->empty_cache(); // OR $this->carabiner->empty_cache('both');[/code]
 
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/112158/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.4.zip]].
+Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/112158/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.3.zip]].
