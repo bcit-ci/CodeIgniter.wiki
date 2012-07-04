@@ -30,9 +30,7 @@ Once Vanilla has been installed properly, we get to the good stuff.
 
 [b]Database Mapping[/b]
 
-in [b]/conf/database.php[/b], add the following lines before the closing php bracket 
-
-[code]?&gt;[/code] 
+in [b]/conf/database.php[/b], add the following lines before the closing php bracket ([b]?&gt;[/b])
 
 replace "YOUR USER TABLE NAME HERE" with the actual name of your User table. I used a prefix for my user table, but the default CL auth table is "users".
 
