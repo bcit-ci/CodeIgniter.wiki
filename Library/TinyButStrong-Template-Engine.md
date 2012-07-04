@@ -68,7 +68,7 @@ class Tbswrapper{
 ?&gt;
 [/code]
 
-Note: That was a php5 version of the wrapper. Here's the same thing in php4: 
+Note: That was a php5 version of the wrapper. Here's the same thing in php4, still as the file [b]application/libraries/tbswrapper.php[/b]: 
 
 [code]
 &lt;?php
