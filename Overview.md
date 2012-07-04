@@ -1,3 +1,4 @@
+[[Category:Wiki]]
 [color=inherited;display:block;float:left;width:60%]
 [style=left]
 Libraries
