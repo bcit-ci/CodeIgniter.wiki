@@ -161,4 +161,4 @@ $this->carabiner->empty_cache(); // OR $this->carabiner->empty_cache('both');
 $this->carabiner->empty_cache('both', 'yesterday');[/code]
 
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/117966/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.42.zip]].
+Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/117966/]Ignited Code thread[/url].
