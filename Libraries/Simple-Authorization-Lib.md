@@ -1,10 +1,10 @@
-[[Category:Libraries::Authorization]]
+[b]Warning - the following code is not compatible with CodeIgniter version 1.5.3 and above - it needs updating[/b]
+
+See: [url=http://codeigniter.com/forums/viewthread/49977/]Simple Authorization Library Discussion[/url] 
 
 [b]See also:[/b] [url=http://www.codeigniter.com/forums/viewthread/1596/]Simple Authorization Library Thread[/url] 
 
 
-
-[b]Warning - the following code is not compatible with version 1.5.3 and above of Code Igniter - it needs updating[/b] See: [url=http://codeigniter.com/forums/viewthread/49977/]Simple Authorization Library Discussion[/url] 
 
 Suppose you have such subpage: http://www.example.com/user/messages
 and you want this subpage to be accessible only to authorized users.
@@ -438,3 +438,6 @@ $obj->ci_is_loaded[] = 'authorization';
 
 ?&gt;
 [/code]
+
+[[Category:Libraries::Authentication]]
+[[Category:Libraries::Authorization]]
