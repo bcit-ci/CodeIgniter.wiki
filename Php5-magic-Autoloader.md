@@ -34,10 +34,16 @@
 * Added more and more and more controls for downsize overhead
 * Better Docs
 
-[b]Version 1.5 Changelog:[/b]
+[b]Version 1.5 Changelog: (downloads: 8)[/b]
 * Added Libs('uri')->something(); support for CI parent instance
-* Check Control for Core CI Libs Autoloaded (Uri, Input, Config etc...). Now more faster
+* Check Control for Core CI Libs Autoloaded (Uri, Input, Config etc...). Now faster
 * Created CI Wiki page
+
+[b]Version 1.6 Changelog:[/b]
+* Check Control for Modularity Class (Configs, Langs, Helpers). Now faster
+* Fix Libraries and Models Alias CI Support
+* Added (facoltative) Extended Syntax
+* Better Docs
 
 [b]Installation:[/b]
 This is a plugin so no core hacking is required. Simply [url="http://codeigniter.com/forums/viewthread/134786/"]download[/url], extract it into your [b]application/plugins[/b] folder. (auto)Load it just like any other plugin.
@@ -181,4 +187,28 @@ $CI->news_model->do_something();
 
 # new way
 Models('news')->do_something();// The same for all resources
+[/code]
+
+
+[h3][color=red]Facoltative[/color] extended syntax[/h3]
+
+[code]
+# Advantages: A bit bit bit bit (really!) faster. Code readability++
+# Disadvantages: much longer to write
+
+Views::load('news', $data);
+
+Libs::load('mylibrary')->do_something();
+
+Models::load('news')->do_something();
+
+Langs::load('filename');
+
+Plugins::load('captcha')->do_something();
+
+Helpers::load('date');
+
+Vars::load(array('page_type' => 'section'));
+
+DBS::load();
 [/code]
