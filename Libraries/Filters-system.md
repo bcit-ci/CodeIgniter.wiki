@@ -51,7 +51,7 @@ Note that if you use redirect() in the controller action or in the before() filt
 
 The diagram below shows the way the request is executed in CI with the filters system.
 
-[[Image:Request_processing_with_filters.png]]
+[[Image:Request_processing_with_filters_v2.png]]
 
 
 
