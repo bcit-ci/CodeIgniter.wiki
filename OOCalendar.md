@@ -1,3 +1,7 @@
+An object oriented approach to building a monthly calendar.
+
+This code assumes a database table with event dates specified in a datetime field. It also helps to have a CSS file that defines a few table classes. you can see my example below.
+
 The controller:
 [CODE]function cal($y,$m)
     {
@@ -227,3 +231,88 @@ and the view:
     &lt;?php endforeach; ?&gt;
     
 </table>[/CODE]
+
+The CSS for the table (needs a gif file):
+[CODE]body {
+    font: normal 12px/20px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    color: #616B76;
+}
+
+a {
+    color: #DF9496;
+}
+
+#calendar {
+    width: 141px;
+    padding: 0;
+    margin: 0;
+    border-left: 1px solid #A2ADBC;
+    font: normal 12px/20px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    color: #616B76;
+    text-align: center;
+    background-color: #fff;
+}
+
+.nav, .nav a {
+    font: bold 18px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    color: #fff;    
+    text-align: center;
+    text-decoration: none;
+}    
+
+
+caption {
+    margin: 0;
+    padding: 0;
+    width: 141px;
+    background: #A2ADBC;
+    color: #fff;     
+    font: bold 12px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+th {
+    font: bold 11px/20px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    color: #616B76;
+    background: #D9E2E1;
+    border-right: 1px solid #A2ADBC;
+    border-bottom: 1px solid #A2ADBC;
+    border-top: 1px solid #A2ADBC;
+}
+
+.today, td.today a, td.today a:link, td.today a:visited {
+    color: #F6F4DA;
+    font-weight: bold;
+    background: #DF9496;
+}
+
+.not_in_month, td.not_in_month a, td.not_in_month a:link, td.not_in_month a:visited {
+    color: #CCCCCC;
+    font-weight: normal;
+    background: #EEEEEE;
+}
+
+td.day {
+    border-right: 1px solid #A2ADBC;
+    border-bottom: 1px solid #A2ADBC;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    background: url(../img/bg_calendar.gif) no-repeat right bottom;
+}
+
+td.day a {
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+}
+
+td.day a:link, td.day a:visited {    
+    color: #B88546;
+    background: url(../img/bg_calendar.gif) no-repeat;
+}
+
+td.day a:hover, td.day a:active {
+    color: #6aa3ae;
+    background: url(../img/bg_calendar.gif) no-repeat right top;
+}[/CODE]
