@@ -1,4 +1,4 @@
-Code Igniter - Frequently Asked Questions
+# Code Igniter - Frequently Asked Questions
 
 Q1. When is the next version of Code Igniter coming out?
 Q2. What can I expect from the next version of Code Igniter?
