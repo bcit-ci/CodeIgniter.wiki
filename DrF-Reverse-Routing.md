@@ -77,7 +77,6 @@ system/application/helpers/MY_url_helper.php
  */
 
     function site_url($uri = '')
-
     {
         $Router =& load_class('Router');
         
@@ -90,7 +89,8 @@ system/application/helpers/MY_url_helper.php
         
         unset( $routes['default_controller'], $routes['scaffolding_trigger'] );
         
-        // Loop through all routes to check for back-references, then see if the user-supplied URI matches one 
+        // Loop through all routes to check for back-references, then see if the 
+        // user-supplied URI matches one 
         foreach ($routes as $key => $val)
 
         {
@@ -106,8 +106,10 @@ system/application/helpers/MY_url_helper.php
                 preg_match_all( '/\(.+?\)/', $key, $keyRefs );
                 preg_match_all( '/\$.+?/', $val, $valRefs );
                 
-                // Create URI Regex, to test passed-in uri against a custom route's CI ( standard ) route
-                // Replaces back-references in CI route with custom route's regex [ $1 replaced with (:num), for example ]
+                // Create URI Regex, to test passed-in uri against a custom route's CI
+                // (standard) route.
+                // Replaces back-references in CI route with custom route's regex 
+                // [ $1 replaced with (:num), for example ].
                 $uriRegex = $val;
                 
                 foreach( $valRefs as $tempKey => $ref ){
@@ -122,7 +124,8 @@ system/application/helpers/MY_url_helper.php
                 if (preg_match('#^'.$uriRegex.'$#', $uri)){
                     // A match was found.  We can now build the custom URI
                     
-                    // We need to create a custom route back-referenced regex, to plug user's uri params into the new routed uri.
+                    // We need to create a custom route back-referenced regex, to plug user's
+                    // uri params into the new routed uri.
                     // First, find all custom route strings between capture groups
                     $key = str_replace(':any', '.+', str_replace(':num', '[0-9]+', $key));
 
@@ -132,7 +135,7 @@ system/application/helpers/MY_url_helper.php
                     $replacement = '';
                     $rsEnd = count( $routeString ) - 1;
                     
-                    // merge route strings with original back-references, 1-for-1, like a zipper
+                    // merge route strings with original back-references, 1-for-1
                     for( $i = 0; $i < $rsEnd; $i++ ){
                         $replacement .= $routeString[$i] . $valRefs[0][$i];
                     }
@@ -149,7 +152,6 @@ system/application/helpers/MY_url_helper.php
                     
                     return normal_site_url( $customURI );
                 }
-
             }
             // If there is a literal match AND no back-references are setup, and we are done
             else if($val == $uri)
@@ -159,14 +161,12 @@ system/application/helpers/MY_url_helper.php
         
         return normal_site_url( $uri );
         
-
     }
 
 
 
 
     function normal_site_url($uri = '')
-
     {
 
         $CI =& get_instance();
