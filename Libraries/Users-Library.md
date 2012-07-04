@@ -118,7 +118,7 @@ class User extends Controller {
     
     function index()
     {
-        redirect('user/main');
+        $this->main();
     }
     
     function login()
