@@ -269,9 +269,32 @@ $ajax->warning($hello);
 You will be able to see each one of the message for three seconds. There is no real world use for this, but it is a demonstration of the usage of timeouts. You may use timeouts for most API functions within the framework.
 
 
+
+<h2>Recursive Ajax Requests</h2>
+
+Using the same [b]Hello[/b] Application, we'll create recursive ajax requests, each 5 seconds.
+
+
+[code]class controller_test extends CI_Controller {
+
+    function test($hello)
+    {
+        $ajax = ajax();
+
+        $ajax->wait(5);
+
+        $ajax->call("ajax.php?test/test/hello");
+    }
+}
+[/code]
+
+The above example will trigger ajax requests to the same method, recursively every 5 seconds. 
+
+
+
 <h2>Overlays</h2>
 
-One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging.
+One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging. And will keep counting them with the $adder variable.
 
 <h3>Basic use of OverlayCotent()</h3>
 [code]class controller_test extends CI_Controller {
