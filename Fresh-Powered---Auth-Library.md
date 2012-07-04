@@ -1,3 +1,5 @@
+[[Category:Contributions:Libraries:Authentication]]
+
 Fresh Powered are a series of CodeIgniter libraries that provide extra or refined functionality for CodeIgniter.
 
 The Auth Library adds extra functionality to CodeIgniter. It has the following features:-
