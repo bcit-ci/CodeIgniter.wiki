@@ -161,7 +161,7 @@ class Unzip{
             return false;
         }
         
-        $this->debugMsg(1, "Loading list from 'End of Central Dir' index list...");
+        $this->debugMsg(2, "Loading list from 'End of Central Dir' index list...");
         if(!$this->_loadFileListByEOF($fh, $stopOnFile)){
             $this->debugMsg(1, "Failed! Trying to load list looking for signatures...");
             if(!$this->_loadFileListBySignatures($fh, $stopOnFile)){
