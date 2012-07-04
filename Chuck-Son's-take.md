@@ -22,3 +22,5 @@ class Template extends Controller {
                 $this->load->view('footer_view');
         }
 }
+
+Also make sure to have the Hooks field set to TRUE in your master config file.
