@@ -20,7 +20,8 @@ Here's the current list of approaches:
 
  [b]o[/b]  [[I have the welcome page - but now what]]
  [b]o[/b]  [[Header and footer and menu on every page]]
- 
+ [b]o[/b]  [[I want to take my site offline for maintenance]]
+
 Suggestions:
  [b]o[/b]  [color=grey]Roll-your-own basic user authentication system - perhaps using thody's user-library as base[/color]
 
