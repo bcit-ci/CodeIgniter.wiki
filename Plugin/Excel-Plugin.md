@@ -15,7 +15,7 @@ to_excel($query); // outputs exceloutput.xls
 // you could also use a model here
 to_excel($this->model_name->functioncall());
 [/code]
-The plugin is 
+/system/plugins/to_excel_pi.php
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
