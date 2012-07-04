@@ -17,6 +17,7 @@ ISBN-13: 978-1847191748
 [h3]Reviews on other Sites[/h3]
 [url="http://www.amazon.de/Codeigniter-Rapid-PHP-Application-Development/dp/1847191746/ref=sr_1_2?ie=UTF8&s=books-intl-de&qid=1220517670&sr=8-2"]Amazon[/url]
 [url="http://www.phpclasses.org/reviews/id/1847191746.html"]PHPClasses[/url]
+[url=http://www.derekallard.com/blog/post/review-codeigniter-for-rapid-php-application-development/]Derek Allard's Blog[/url]
 
 [h3]Reviews by CodeIgniter Community Memmbers[/h3]
 (Post your review here...)
