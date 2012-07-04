@@ -3,14 +3,14 @@
 
 [b]Overview:[/b]
 
-I have three things that I want to see on pretty much every page:
+I have three things that I want to see everywhere:
  [b]o[/b]  header - page title, login status, and maybe some links
  [b]o[/b]  footer - links, page rendering stats, and some advertising back to the CI site!
  [b]o[/b]  menu - generated from an array (not DB) containing only category and sub-category levels 
 
-Because I want to see them pretty much on every page, and I consider the process to be inexpensive, I am happy to have them created on [i]every[/i] page load.
+Because I want to see them all on pretty much every page, and I consider the creation of these data to be inexpensive, I am happy to have them generated on [i]every[/i] page load.
 
-If you don't want this - you could modify this approach by putting some smarts into MY_Controller to identify whether to create the vars or not - but this might be messier than other [[Approaches | basic approaches]] to the problem.
+If you don't want this, say because you only want to show these snippets on some of your pages, you could modify this approach by putting some smarts into MY_Controller to identify whether to create the vars or not - but I think this might be messier than other [[Approaches | basic approaches]] to the problem.
  
  
 [b]Approach (brief):[/b]
@@ -100,3 +100,88 @@ This is roughly what my [color=green][b]primary view file &#40;default.php&#41;[
 
 
 Now let's look at what goes into one of those view snippets that I'm echo'ing there.  My top view contains three divs, generated separately, so not a good candidate example.  My menu is lengthy, but most people understand menus, and I happen to generate a slightly different menu if the logged in user is [b]admin-equiv[/b], so it's probably a quite instructive choice.
+
+
+
+In [color=green][b]MY_Controller[/b][/color] I have the following code:
+[code]
+$tmp_data['menu_data'] = $this->_generate_menu_data();
+$this->data['main_menu_view'] = $this->load->view ('common/create_table_main_menu', $tmp_data, TRUE);
+[/code]
+
+Things to note here - I'm using a private (to MY_Controller) function called [b]_generate_menu_data[/b] that just produces a big array of menu data.  No normal controllers will use that function.
+
+I generate the physical - the HTML version - of my menu by throwing that data out to my view [b]create_table_main_menu[/b], which lives in a directory of common view components.  (Most of my view files live in a sub-directory denoting the controller they belong to.)
+
+The [b]TRUE[/b] on that second line means that the view isn't rendered to the screen at this point - instead, CI returns the HTML back to me - and it's put into [b]$this->data['main_menu_view'][/b].
+
+You'll notice that in the [b]primary view[/b] file, shown earlier, there is a line that simply echo's [b]$main_menu_view[/b].
+
+
+[b]Actual page content:[/b]
+You might be asking - [i]But how do I generate my actual interesting and different-on-each page data?![/i] -- and it's a good question, and shows that you've been paying some attention.
+
+The hint is in the code above - in my [b]primary view[/b] file, where I do this:
+[code]
+<div id="div_main_content">
+     &lt;?php echo $main_content_view;  ?&gt;
+</div>
+[/code]
+
+So, in each of my normal Controllers, my logic is heading towards the generation of a [b]$this->data['main_content_view'][/b] variable, which is then passed out to the primary view, and it gets displayed just like the other prepared data.
+
+Here's a [i]very basic[/i] example from one of my index methods that I haven't worked out what I want to do in yet - it's a placeholder, in other words, but demonstrates the situation nicely:
+
+[code]
+$disptext  = "Location stuff happens in here somewhere.";
+$disptext .= "<br />";
+
+$this->data['main_content_view'] = $disptext;
+$this->load->view ('default', $this->data);
+[/code]
+
+Of course, in some of my more complex methods I'm actually building up my $disptext from a number of calls to different views (generating tables usually) but the principle remains the same, and isn't substantively different from the 'conventional' approach.
+
+
+[b]Additional material:[/b]
+
+For the sake of completeness I'll show you now my private MY_Controller functions to generate my menu data - though it's perhaps not hugely germane to this subject, it does show how you can generate subtly different information on each page load, depending on certain conditions.
+
+[code]
+private function  _generate_menu_data ()  {
+    $menu_data_array = array (
+                        "Lobby" => array (
+                            "Front page"              => "meta/lobby",
+                            "About this site"         => "meta/about",
+                            ),
+                        "Messaging" => array (
+                            "Public Forums"           => "forum",
+                            "Private Mail"            => "mail/inbox",
+                            ),
+ . . .
+
+    $admin_menu_data_array = array (
+                        "Admin Stuff" => array (
+                            "Log analysis"           => "admin/activity",
+                            "Recent changes"         => "admin/changes",
+                            "User management"        => "admin/users",
+                            ),
+                        );
+
+    /// If we're logged in, we get an extra menu item under People
+    if ($this->session->userdata('login_name'))
+        $menu_data_array["People"]["My details"] = "people/view/".
+                                            $this->session->userdata('login_name');
+
+    /// If we're admin, we get the special menu additions!
+    if ($this->session->userdata('admin'))  {
+        $admin_menu_array = array_merge_recursive ( $admin_menu_data_array , $menu_data_array );
+        return ($admin_menu_array);
+        }
+
+    /// Otherwise, the boring ol' menu gets delivered.
+    return ($menu_data_array);
+    } 
+[/code]
+
+[i](The admin menu is merged, as it may one day include items that share the same main category as items in the primary menu)[/i]
