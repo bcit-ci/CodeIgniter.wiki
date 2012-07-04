@@ -14,7 +14,7 @@ During rendering RB-Menu checks for each menu item whether it is allowed to be r
   * PHP of course - I have tested it on PHP 4.4.9, 5.2.1, and now 5.3.8 (XAMPP).
 
 [b]See It Run[/b]
-[url=http://rb_menu.blochberger.us/]Here you can find a demo site[/url].
+[url=http://rb_menu.blochberger.us/]Here you can find a demo site (not yet updated)[/url].
 
 [b]Download[/b]
 All files necessary for the RB Menu are here:
@@ -23,6 +23,8 @@ All files necessary for the RB Menu are here:
      adapted to CodeIgniter 2.1.0 and PHP 5.3.
 - [[File:rb_menu_20090121.zip]] Release 1, 2009-01-21,
      original release.
+
+- [[File:rb_menu_demo_20120417.zip]] Demo application for Release 2, 2012-04-17.
 
 
 [b]Installation and Configuration[/b]
