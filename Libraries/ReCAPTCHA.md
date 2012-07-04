@@ -262,7 +262,7 @@ $this->validation->set_rules($rules);
 // Function to check to see if captcha is correctly submitted
 
 function check_captcha($val) {
-  $this->recaptcha->recaptcha_check_answer($_SERVER["REMOTE_ADDR"],$this->input>post('recaptcha_challenge_field'),$val);
+  $this->recaptcha->recaptcha_check_answer($_SERVER["REMOTE_ADDR"],$this->input->post('recaptcha_challenge_field'),$val);
   if ($this->recaptcha->is_valid) {
     return true;
   } else {
