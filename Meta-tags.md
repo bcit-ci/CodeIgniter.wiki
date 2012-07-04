@@ -1,6 +1,8 @@
-Meta_tags is a flexible PHP4-compatible library for CodeIgniter, easening the process of creating meta tags for your pages. Often when you're juggling with lots of different views with different access levels(differing ROBOTS tags) and various keywords for SEO, it can be beneficial to let CodeIgniter handle the manual labor of meta tags. This is made easy by Meta_tags.
+<p>Meta_tags is a flexible PHP4-compatible library for CodeIgniter, easening the process of creating meta tags for your pages. Often when you're juggling with lots of different views with different access levels(differing ROBOTS tags) and various keywords for SEO, it can be beneficial to let CodeIgniter handle the manual labor of meta tags. This is made easy by Meta_tags.</p>
 
-Example of usage:
+<h2>How to use it</h2>
+
+<h3>Example of usage:</h3>
 [code]
 $config['doctype'] = 'xhtml';
 $this->load->library('meta_tags');
@@ -11,18 +13,22 @@ $this->meta_tags->set_keyword('php');
 echo $this->meta_tags->generate_meta_tags();
 [/code]
 
-Configuration follows this prototype:
+<h3>Configuration:</h3>
+<p>Configurations can be passed to the library constructor or the initialize() method if you are autoloading the library, and default values can optionally be stored in config.php</p>
+
+<p>Configuration arrays should follow this prototype:</p>
 [code]
 $config['meta_tags']['doctype'] = 'xhtml';
 $config['meta_tags']['tags'] = array('tagname'=>'tagcontent', 'another tag'=>'some other content');
 $config['meta_tags']['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
 $config['meta_tags']['keywords'] = array('great', 'php', 'framework');
 [/code]
-These configurations can be passed to the library constructor or the initialize() method if you are autoloading the library, and default values can optionally be stored in config.php
 
-Installation is easy. Copy the code below into a file called meta_tags.php and place it in application/libraries on your server. The code is fully documented, so you shouldn't have to worry too much about how it works.
+<h2>Installation</h2>
 
-The library:
+<p>Installation is easy. Copy the code below into a file called meta_tags.php and place it in application/libraries on your server. The code is fully documented, so you shouldn't have to worry too much about how it works.</p>
+
+<h2>The library</h2>
 [code]
 &lt;?php
 
