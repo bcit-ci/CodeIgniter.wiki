@@ -1,5 +1,5 @@
 [h4]Official video tutorials[/h4]
-* [url=http://www.codeigniter.com/videos/ci_intro.mov]Hello World! Introduction to Code Igniter[/url]
+* [url=http://www.codeigniter.com/videos/ci_intro.mov]Hello World! Introduction to Code Igniter[/url]  [LINK IS BROKEN ]
 * [url=http://www.codeigniter.com/videos/ci_blog.mov]Create a Blog in 20 Minutes[/url]
 
 [h4]Video tutorials on external sites[/h4]
