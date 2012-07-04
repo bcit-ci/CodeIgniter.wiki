@@ -348,7 +348,7 @@ Make sure autocomplete.php is in your application/hooks/ folder.
 if ( ! function_exists('ac_form_input')) {
     function ac_form_input($data = '', $value = '', $extra = '', $uriOrData = '', $acOptions = array() ) {
         $obj =& get_instance();
-        $obj->load->helper('form', 'url');
+        $obj->load->helper(array('form', 'url'));
         $formattedAcOptions = _format_jquery_options($acOptions);
         if (is_string($data)) {
             $name = $data;
@@ -409,7 +409,7 @@ Make sure autocomplete.php is in your application/hooks/ folder.
 if ( ! function_exists('ac_form_textarea')) {
     function ac_form_textarea($data = '', $value = '', $extra = '', $uriOrData = '', $acOptions = array() ) {
         $obj =& get_instance();
-        $obj->load->helper('form', 'url');
+        $obj->load->helper(array('form', 'url'));
         $formattedAcOptions = _format_jquery_options($acOptions);
         if (is_string($data)) {
             $name = $data;
