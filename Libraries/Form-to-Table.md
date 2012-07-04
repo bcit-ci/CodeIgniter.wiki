@@ -6,8 +6,9 @@
 How about not having to create any tables around forms anymore?
 
 How to use it:
-[code]
+
 This will create a row with a single iten and the key will be the heading:
+[code]
 $form['Title'] = 'Title input filed goes here';
 [/code]
 This will create a row with two itens and the second keys will be the headings:
