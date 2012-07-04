@@ -7,7 +7,7 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
 - Built in validation using CI Validation
 - 1 call data retrieval
 - XHTML 1.0 output code
-- written for PHP5
+- written for PHP5 ([b]not[/b] PHP4 compatible)
 
 [b]Example Usage:[/b]
 [code]$this->load->library('form');
