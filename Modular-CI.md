@@ -87,7 +87,7 @@ $route['(:any)/controller/(.*)'] = 'modulerouter/$1/$2';    // use different seg
 
 [b]Download:[/b]
 
-The latest version of the zip file can be found in the forum thread.
+[[File:modular_ci_v1.4.zip]]
 
 
 [b]Discuss:[/b]
