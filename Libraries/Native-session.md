@@ -17,6 +17,10 @@ You can set the session attribute that will persist only for the next request. T
 
 The implementation of flash attributes is based on the Native_session session implementation, which means it uses the PHP native session handling features.
 
+The original concept:
+ * [[PHPsession]]
+ * [url=http://www.codeigniter.com/forums/viewthread/529/]Discussion thread[/url]
+
 [h3] Files [/h3]
 
 Contents of system/application/libraries/native_session.php:
