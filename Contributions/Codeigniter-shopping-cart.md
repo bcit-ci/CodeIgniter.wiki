@@ -6,23 +6,20 @@
 <a href="http://sourceforge.net/donate/index.php?group_id=314447"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>
 
 <h3>Some Features</h3>
-<ul>
-<li>Email order notice to admin and cutomer</li>
-<li>Admin login, forgot password function</li>
-<li>Admin Event calendar</li>
-<li>Admin Page management</li>
-<li>jQuery Drop-down site menu</li>
-<li>Different types of slideshow</li>
-<li>Admin Product management</li>
-<li>Customerr News letter subscription</li>
-<li>Customer Login system</li>
-<li>Customer management</li>
-<li>Admin File management</li>
-<li>Admin Menu management</li>
-<li>Admin Order management</li>
-<li>Admin Ajax messages</li>
-<li>And more ...</li>
-</ul>
+Email order notice to admin and cutomer
+Admin login, forgot password function
+Admin Event calendar
+Admin Page management
+jQuery Drop-down site menu
+Different types of slideshow
+Admin Product management
+Customerr News letter subscription
+Customer Login system
+Customer management
+Admin File management
+Admin Menu management
+Admin Order management
+Admin Ajax messages
 
 <h3>How to install</h3>
 If you are installing Kaimono Kago on your laptop/desktop, you need XAMPP,  WAMP or PHP/Apache installed on your computer. 
