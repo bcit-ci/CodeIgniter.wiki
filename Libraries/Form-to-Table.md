@@ -128,7 +128,7 @@ Here is one more sample with hidden fields and radio buttons:
        $form[1][''] = form_radio('Showroom', 'No', $checkNo) . 'No';
        $this->load->library('table');
        $this->tpl['body'] .= $this->table->form_table($form);
-       $form['id'] = form_hidden('id', $id);
+       $this->tpl['body'] .= form_hidden('id', $id);
        $this->tpl['body'] .= '<div style="text-align: right;">&lt;input type="submit" name="submit_vehicle" value="Submit" /&gt;</div>';
        $this->tpl['body'] .= '&lt;/form&gt;';
        $this->load->view('layout/blank', $this->tpl);
