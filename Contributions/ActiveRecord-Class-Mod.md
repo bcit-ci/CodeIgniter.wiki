@@ -1,1 +1,1 @@
-[[File:ActiveRecord_Mod_library_v3.2.zip Download version 0.3.2 of the library]].
+[[File:ActiveRecord_Mod_library_v3.2.zip]Download version 0.3.2 of the library].
