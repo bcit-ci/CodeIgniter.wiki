@@ -2,6 +2,7 @@
 [[Category:Contributions::Applications::E-Commerce]]
 <h3>Related articles</h3>
 
+<p><a href="http://www.okadadesign.no/blog/?p=995">Shopping cart v1.1 Part 5: subscribers module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=956">Shopping cart v1.1 Part 4: pages module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=872">Shopping cart v1.1 Part 3: menus module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=677">Shopping cart v1.1 Part 2: categories module</a></p>
