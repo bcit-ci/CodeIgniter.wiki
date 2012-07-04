@@ -16,7 +16,7 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - Supports cross module calls, also to controller methods
 - Uses standard CodeIgniter routing, no Router library modifications
 - Introduces $this->load->module() via a Loader library extension
-- Support for both version 1.7.2 and 2.0
+- [color=red]Support for both version 1.7.2 and 2.0[/color]
 - Support for the default index() method and the _remap() method
 
 
@@ -95,4 +95,4 @@ $route['(:any)/controller/(.*)'] = 'modulerouter/$1/$2';    // use different seg
 See this [url=http://codeigniter.com/forums/viewthread/164350/]forum thread[/url].
 
 
-Developed by WanWizard
+[color=red][b]Developed by WanWizard[/b][/color]
