@@ -133,7 +133,7 @@ require_once (TINYAJAX_PATH . '/TinyAjaxBehavior.php');
 .....
 [/code]
 
-You also have to change the name of the default action in the controleur because the "index" method is not present and you will get an error
+You also have to change the name of the default action in the controler because the "index" method is not present and so you will get an error
 for that , edit the controler file and replace
 [code]function multiply() {[/code]
 by
