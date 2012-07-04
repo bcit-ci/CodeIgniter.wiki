@@ -54,7 +54,7 @@ Date validations are easy to do with php's built in [url=http://be2.php.net/chec
 [code]
 function valid_date()
 {
-    if (!checkdate($this->input->post['month'], $this->input->post['day'], $this->input->post['year']))
+    if (!checkdate($this->input->post('month'), $this->input->post('day'), $this->input->post('year')))
     {
         $this->validation->set_message('valid_date', 'The %s field is invalid.');
         return FALSE;
