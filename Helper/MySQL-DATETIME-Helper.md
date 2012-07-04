@@ -75,7 +75,7 @@ New functions to enhance still more the CI's date helper with MySQL DATETIME / D
 *
 * Returns the date (format according to given string) of a given timestamp
 *
-* @author    Cleiton Francisco V. Gomes <http://www.cleiton.net/>
+* @author    Cleiton Francisco V. Gomes <http://www.cleitonfco.com.br/>
 * @access    public
 * @param     string
 * @param     string
@@ -117,7 +117,7 @@ function date_to_timestamp($datetime = "")
 *
 * Returns the DATE or DATETIME equivalent of a given HUMAN DATE/DATETIME
 *
-* @author    Cleiton Francisco V. Gomes <http://www.cleiton.net/>
+* @author    Cleiton Francisco V. Gomes <http://www.cleitonfco.com.br/>
 * @access    public
 * @param     string
 * @param     boolean
