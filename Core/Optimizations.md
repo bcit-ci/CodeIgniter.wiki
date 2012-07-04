@@ -5,7 +5,7 @@ DO NOT EDIT SUBMITTED CODE. IF YOU THINK OF A BETTER IMPROVEMENT, MARK THE CURRE
 ****************************************************************************************************
 [b][color=red]NOT ADDED[/color][/b] [b]system/helpers/string_helper.php - line 70[/b]
 ****************************************************************************************************
-[b][color=green]SUGGESTED BY:[/color][/b] Seppo
+[b][color=green]SUGGESTED BY:[/color][/b] Geert De Deckere
 ****************************************************************************************************
 [b][color=green]APPROVED BY:[/color][/b] 
 ****************************************************************************************************
