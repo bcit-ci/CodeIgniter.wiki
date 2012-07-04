@@ -69,7 +69,7 @@ require dirname(__FILE__).'/Lang.php';
 * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 * THE SOFTWARE.
 */
-class MX_Language_Identifier extends MX_Lang
+class MY_Lang extends CI_Lang
 {
     function __construct() {
         
