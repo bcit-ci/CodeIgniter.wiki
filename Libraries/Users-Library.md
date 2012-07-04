@@ -2,13 +2,14 @@
 
 After pulling my hair out in frustration with the state of some of the User Authorization libraries available for Code Igniter, I decided to write my own.
 
-Download: [[File:Users_0.5.zip]]
+[h3]Installation[/h3] 
+[[File:Users_0.5.zip]]
 
 Place the Users.php file inside of your system/application/library/ folder.
 
 You also need the [[Db_session]] library installed.
 
-Use this SQL in your database.
+[h3]Database[/h3]
 [code]
 CREATE TABLE `users` (
   `id` int(11) NOT NULL auto_increment,
@@ -28,7 +29,7 @@ CREATE TABLE `users` (
 ) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=3 ;
 [/code]
 
-[b]Usage[/b]
+[h3]Usage[/h3]
 As with all Code Igniter libraries, you must load it before you use it.
 [code]$this->load->library('users');[/code]
 
@@ -106,7 +107,7 @@ echo $this->users->user;
 
 
 
-Sample controller:
+[h3]Sample Controller[/h3]
 [code]
 &lt;?php
 class User extends Controller {
