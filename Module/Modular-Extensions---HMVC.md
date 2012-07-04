@@ -39,8 +39,6 @@ Resources may be cross loaded between modules. ie: $this->load->model(‘module/
 
 modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. ie: modules::run(‘module/controller/method’, $param, $...);
 
-Each module may contain a config/routes.php file where routing and a default controller can be defined for that module using $route[‘module_name’] = ‘controller_name’;
-
 Controllers may be loaded from application/controllers subdirectories.
 
 Controllers may also be loaded from module/controllers subdirectories.
