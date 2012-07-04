@@ -4,8 +4,10 @@ If you want to add your own methods, go ahead
 [code]
 class MY_Language extends CI_Language
 {
+    // sqllang variables
     var $_get = array();
     var $_set = array();
+    var $_in = array();
     
     function MY_Language()
     {
@@ -32,7 +34,8 @@ class MY_Language extends CI_Language
         }
     }
     /**
-     * sql like syntax to get one or more language lines
+     *  sqllang
+     *  sql like syntax to manipulate items from the language library 
      *
      */
      /*
@@ -193,32 +196,70 @@ class MY_Language extends CI_Language
          return false;
      }
     /*
-     * release file and its lines
+      *  add line keys for deletion
+      *
+      */
+     function in($in)
+     {
+        if(is_string($in))
+        {
+            $this->_in = array_merge($this->_in,explode(',',$in));
+        }
+        elseif(is_array($in))
+        {
+            $this->_in = array_merge($this->_in,$in);
+        }
+     }
+    /*
+     * releases file lines or other added lines
      *
      * examples (php5):
      *
+     * delete file lines :
      * $this->lang->delete('lang_file');
      * $this->lang->delete('lang_file','language');
+     *
+     * delete lines :
+     * $this->lang->in('line1,line2')->delete();
+     * $this->lang->delete('line1');
      */
     function delete($file=null,$idiom = '')
     {
         $langfile = $file.'_lang'.EXT;
-        if(is_string($file) && in_array($langfile,$this->is_loaded))
+        if ($idiom == '')
         {
-            if ($idiom == '')
-        {
-           $CI =& get_instance();
-           $deft_lang = $CI->config->item('language');
-           $idiom = ($deft_lang == '') ? 'english' : $deft_lang;
+            $CI =& get_instance();
+            $deft_lang = $CI->config->item('language');
+            $idiom = ($deft_lang == '') ? 'english' : $deft_lang;
         }
-            include(APPPATH.'language/'.$idiom.'/'.$langfile);
-            $keys = array_keys($lang);
-            unset($lang);
-            foreach($keys as $key)
+        if(!is_file&#40;APPPATH.'language/'.$idiom.'/'.$langfile&#41;)
+        {
+            if(is_string($file))
             {
-                unset($this->language[$key]);
+                unset($this->language[$file]);
             }
-            return true;
+            if(count($this->_in)>0)
+            {
+                foreach($this->_in as $key)
+                {
+                   unset($this->language[$key]); 
+                }
+            }
+        }
+        else
+        {
+            if(is_string($file) && in_array($langfile,$this->is_loaded))
+            {
+                
+                include(APPPATH.'language/'.$idiom.'/'.$langfile);
+                $keys = array_keys($lang);
+                unset($lang);
+                foreach($keys as $key)
+                {
+                    unset($this->language[$key]);
+                }
+                return true;
+            }
         }
         return false;
     }
