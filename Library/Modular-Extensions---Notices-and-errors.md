@@ -4,6 +4,10 @@
 
 If you are new to the Modular Extensions HMVC library you might get some error-messages or notices that you don't understand. This page is may provide some clues.
 
+[b]Modules output stops working after upgrade from 4.0[/b]
+If your module seems to stop working after updating to latest 4.2.x version, check this and [color=red]remove the return[/color] first.
+[code]return $this->load->view('partial', $data)[/code]
+
 [b]Fatal error: Call to undefined method Modules::method() in (...)modules_helper.php on line 210[/b]
 Modules is a defined class in Modular Extensions, so you cannot define your own Modules class also.
 
