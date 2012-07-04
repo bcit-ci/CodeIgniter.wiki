@@ -66,7 +66,7 @@ Now you know how to:
 - rearrange the folders without breaking the framework
 - improving future upgrading by moving the applications out of the system folder
 
-There are some final points I'd like to include.
+There are some final points I'd like to include, which I hope will help to solidify the above explanation even more by seeing it from a different perspective.
 
 CodeIgniter suggests putting the files into the webroot of your website, because that covers the widest range of web servers in use today. However, many servers have the webroot as a subfolder of the account folder. This lets you store files outside the webroot, primarily for added security. Those files won't be accessible through a web browser, but they will be accessible to your PHP code.
 
