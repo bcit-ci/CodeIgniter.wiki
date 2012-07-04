@@ -13,6 +13,7 @@ The user authorization system that handles login and registration of users. It u
 * Reset forgotten password and generate new password (send on e-mail).
 * Auto-login via cookie or flash session - until browser window open.
 * Support for multiple languages. (Now only English and Russian).
+* Use Template Parser from CodeIgniter.
 * Admin panel for manage users, groups and roles.
 * Auto-create tables, if it not exist in database. 
 * Non replace you files.
