@@ -14,6 +14,15 @@ Rapyd is a set of components/classes that can help to develop CI applications "r
 [color=purple][b][i] User Management [/i][/b][/color]
 
 
+Library: [url=http://tomcode.com/inside/code-igniter/userauth/userauth_0.9.2t52/
+]UserAuth Mini-App
+[/url]
+Simple useage, User Management System. Access Control List (ACL) / Groups. Role based system, definable in config file 
+“Remember Me” with db backed cookies. User/Group Administration Management. UI, Tables and Forms are multi-lingual. Configurable, Inactive Login Expiration. Auto-install of required db tables. Supports table prefixes for db. 
+[url=http://codeigniter.com/forums/viewreply/232047/
+]Forum
+[/url]
+
 Library: [url=http://www.ciforge.com/projects/freakauth]FreakAuth[/url]
 FreakAuth is a library to secure your application. It performs: - user login/logout - user registration - reset password - change password - website reserved areas locking. Along with these basic functionnalities, Freakauth is a backend administration application to manage users (roles, profiles...). [url=http://codeigniter.com/forums/viewthread/51699/]Forum[/url]
 
