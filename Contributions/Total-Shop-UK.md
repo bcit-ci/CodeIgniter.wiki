@@ -3,6 +3,8 @@ Version: 1.0
 Homepage: [url]http://www.totalshopuk.com/[/url]
 Download From: [url]http://sourceforge.net/projects/totalshopuk/files/[/url]
 
+How to install: [url]http://www.youtube.com/watch?v=4PDbmBsow_s[/url]
+
 Total Shop UK eCommerce is finally ready for its first initial public trials.
 
 [b]What is it?[/b]
