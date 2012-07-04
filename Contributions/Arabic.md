@@ -6,6 +6,7 @@
 
 
 [[File:arabic1.7.2.zip]] 
+[[File:errors-arabic.zip]] ملفات الأخطاء
 <b>المساهمين في الترجمة :</b>
 -<a href="http://aimadj.com">عماد اجعيط</a>
 -<a href="http://www.blazeboy.com/">عماد السيد</a>
