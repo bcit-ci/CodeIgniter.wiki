@@ -311,7 +311,7 @@ function _is_ajax()
 
 You can then call [b]$this->_is_ajax()[/b] in your controllers if you want different courses of action based on the type of query for that particular method.
 
-There are a couple of CodeIgniter wrappers or libraries for simplifying (or at least standardising) the way you implement [removed]
+There are a couple of CodeIgniter wrappers or libraries for simplifying (or at least standardising) the way you implement Java_Script:
  [b]o[/b] [url="/wiki/Carabiner/"]Carabiner[/url], by [url="/forums/member/83507/"]tonydewan[/url]
  [b]o[/b] [url="/forums/viewthread/101236/"]External library[/url] by [url="/forums/member/72587/"]darkhouse[/url]
 
