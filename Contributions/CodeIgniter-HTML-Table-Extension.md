@@ -30,8 +30,7 @@ class MY_Table extends CI_Table
     /**
      * Generate the table, format special cells (Dates, etc).
      * Columns can also be merged by specifying the master and slave
-     * columns (master => slave)in the merge_column array. The
-     * merged_spacer goes in between all merged column values.
+     * columns (master => slave) in the set_columns_to_merge method. 
      *
      * NOTE: Merged columns always take the header of the
      * master (key) column.
@@ -40,7 +39,7 @@ class MY_Table extends CI_Table
      * @param    mixed
      * @return    string
      */
-     function generate($table_data = NULL, $merge_columns = array(), $merged_spacer = ' ')
+     function generate($table_data = NULL)
     {
         // The table data can optionally be passed to this function
         // either as a database result object or an array
@@ -54,9 +53,6 @@ class MY_Table extends CI_Table
             }
         }
         
-        // Set the merged column array and the spacer
-        $this->set_columns_to_merge($merge_columns, $merged_spacer);
-    
         // Is there anything to display?  No?  Smite them!
         if(count($this->heading) == 0 AND count($this->rows) == 0)return 'Undefined table data';
         
