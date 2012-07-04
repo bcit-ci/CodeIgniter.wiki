@@ -68,3 +68,66 @@ function timestamp_to_mysqldatetime($timestamp = "", $datetime = true)
     return ($datetime) ? date("Y-m-d H:i:s", $timestamp) : date("Y-m-d", $timestamp);
 }
 [/code]
+
+    
+New functions to enhance still more the CI's date helper with MySQL DATETIME / DATE functionality. The procedures continue being the same ones, just add in your date_helper.php, in your application’s helpers directory, the following code:
+
+[code]
+/**
+* Convert timestamp to Human Date
+*
+* Returns the date (format according to given string) of a given timestamp
+*
+* @author    Cleiton Francisco V. Gomes <http://www.cleiton.net/>
+* @access    public
+* @param     string
+* @param     string
+* @return    string
+*/
+function timestamp_to_date($timestamp = "", $format = "d/m/Y H:i:s")
+{
+  if(empty($timestamp) || !is_numeric($timestamp)) $timestamp = time();
+  return date($format, $timestamp);
+}
+
+/**
+* Convert Human Date to Timestamp
+*
+* Returns the timestamp equivalent of a given HUMAN DATE/DATETIME
+*
+* @author    Cleiton Francisco V. Gomes <http://www.cleiton.net/>
+* @access    public
+* @param     string
+* @return    integer
+*/
+function date_to_timestamp($datetime = "")
+{
+  if (!preg_match("/^(\d{1,2})[.\- \/](\d{1,2})[.\- \/](\d{2}(\d{2})?)( (\d{1,2}):(\d{1,2})(:(\d{1,2}))?)?$/", $datetime, $date))
+    return FALSE;
+    
+  $day = $date[1];
+  $month = $date[2];
+  $year = $date[3];
+  $hour = (empty($date[6])) ? 0 : $date[6];
+  $min = (empty($date[7])) ? 0 : $date[7];
+  $sec = (empty($date[9])) ? 0 : $date[9];
+
+  return mktime($hour, $min, $sec, $month, $day, $year);
+}
+
+/**
+* Convert HUMAN DATE to MySQL's DATE or DATETIME (YYYY-MM-DD hh:mm:ss)
+*
+* Returns the DATE or DATETIME equivalent of a given HUMAN DATE/DATETIME
+*
+* @author    Cleiton Francisco V. Gomes <http://www.cleiton.net/>
+* @access    public
+* @param     string
+* @param     boolean
+* @return    string
+*/
+function date_to_mysqldatetime($date = "", $datetime = TRUE)
+{
+  return timestamp_to_mysqldatetime(date_to_timestamp($date), $datetime);
+}
+[/code]
