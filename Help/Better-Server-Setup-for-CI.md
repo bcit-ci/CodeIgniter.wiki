@@ -1,14 +1,14 @@
-This article describes how to setup a better, more secure CodeIgnitor folder structure on the server.
+This article describes how to setup a better, more secure CodeIgniter folder structure on the server.
 
 [h2]Explanation of this[/h2]
 
-The default "officially documented" folder structure and setup for CodeIgnitor is pretty good for most situations, but I wanted to create a more secure, simple, and manageable folder structure where the bulk of code is not shared on the web (similar to Symfony or Zend).
+The default "officially documented" folder structure and setup for CodeIgniter is pretty good for most situations, but I wanted to create a more secure, simple, and manageable folder structure where the bulk of code is not shared on the web (similar to Symfony or Zend).
 
 Fortunately, this is easy to do with CI!
 
 [h2]Benefits of doing this[/h2]
 
-  - Separates your application folder from the CodeIgnitor core libraries folder
+  - Separates your application folder from the CodeIgniter core libraries folder
 
   - Places the bulk of your code outside of your public HTML folder, improving security.
 
@@ -16,7 +16,7 @@ Fortunately, this is easy to do with CI!
 
   - Keeps database and other passwords off your website.
 
-  - Makes upgrading to a newer version of CodeIgnitor dead simple.
+  - Makes upgrading to a newer version of CodeIgniter dead simple.
 
   - Keeps you from being overly tempted to hack the CI core libraries when you really should be using plugins and hooks instead :)
 
@@ -31,7 +31,7 @@ Assuming that your home folder is named "homefolder", the basic CI installation 
       system
         application
         cache
-        codeignitor
+        codeigniter
         fonts
         etc...
 [/code]
@@ -48,7 +48,7 @@ What we want is this:
       etc...
     ci
       cache
-      codeignitor
+      codeigniter
       fonts
       etc...
    public_html
