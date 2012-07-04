@@ -2,6 +2,8 @@
 [[Category:Internationalization:SEO]]
 [[Category:Language]]
 
+This wiki is for CI 1.5.4. I assume it has to work with 1.5.3, but can't confirm with any other version.
+
 I recently came across the problem where a search engine only indexed one language on my website, even with Roland Blochberger's language selector found here: [[ Language Selection]].
 
 Here is how I got around it:
