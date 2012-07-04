@@ -1,3 +1,4 @@
+[[Category:Library::Community]] | [[Category:Library::Forms]] | [[Category:Library::Validation]]
 [url]http://www.codeigniter.com/forums/viewthread/48535/[/url]
 
 I've had many difficulties to use the CI Validation class with multiple forms (i.e. a login form and a subscription form within the same page), but I've found a solution... Hope it will help.  :coolsmile: 
