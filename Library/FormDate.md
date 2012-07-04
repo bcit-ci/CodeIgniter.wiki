@@ -36,7 +36,7 @@ Display in view
 
 &lt;input type='button' /&gt;
 &lt;/form&gt;
-[code]
+[/code]
 
 [h3]Methods and properties[/h3]
 
