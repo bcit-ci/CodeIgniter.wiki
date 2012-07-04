@@ -63,8 +63,7 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 - [url=http://codeigniter.com/forums/viewreply/230359/]Making your own login page[/url]
 - [url=http://codeigniter.com/forums/viewreply/229932/]Possible captcha exploit and how to fix[/url]
 - [url=http://codeigniter.com/forums/viewreply/238149/]Session expires as soon as I load a new page[/url]
-
-
+- [url=http://codeigniter.com/forums/viewreply/235101/]Fatal error: Call to a member function on a non-object in C:\ci-test\system\application\libraries\Freakauth_light.php on line 1196[/url]
 
 [b]COMMUNITY UPDATES (unstable)[/b]
 
