@@ -87,6 +87,29 @@ When you begin coding the line "url_forum" without url_ is the same as text "for
 
 [code]
 
+function i18n ($item, $param = null)
+{
+    $CI =& get_instance();
+    
+    $line = $CI->lang->line($item);
+    
+    if ($line == null)
+    {
+        log_message('error', 'i18n: unknown item [' . $item . '] in ' . $_SERVER['REQUEST_URI']);
+        
+        $line = "{" . $item . "}";
+    }
+    
+    if ($param == null)
+    {
+        return $line;
+    }
+    else
+    {
+        if (is_array($param)) return vsprintf($line, $param); else return sprintf($line, $param);
+    }
+}
+
 function i18n_url ($item, $param = null)
 {
     $CI =& get_instance();
@@ -142,6 +165,22 @@ function i18n_url ($item, $param = null)
 }
 
 [/code]
+
+i18n() is a replacement for lang() and does almost the same. Parameter is added to do the folowing:
+
+[code]
+
+// in language file
+
+$lang['time_met_you'] = "This is the % time I met you";
+
+// in view file
+
+echo i18n('time_met_you', '3rd'); // produces: This is the 3rd time I met you
+
+[/code]
+
+i18n() is used for text (not urls) but you can if you would like to use it for urls also. If the line is not found it produces {line} to identify the text is missing. (In the future I would like to rebuild this to show always the default language if line is not found instead of the {line} text.
 
 1) i18n_url('forum')
 2) i18n_url('forum/general')
