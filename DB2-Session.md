@@ -52,7 +52,7 @@ There may be some final improvements but they will be logged on this wiki page. 
  * @author        ExpressionEngine Dev Team
  * @link        http://codeigniter.com/user_guide/libraries/sessions.html
  */
-class CI_Session {
+class DB2_Session {
 
     var $CI;
     var $now;
@@ -72,7 +72,7 @@ class CI_Session {
      * The constructor runs the session routines automatically
      * whenever the class is instantiated.
      */
-    function CI_Session()
+    function DB2_Session()
     {
         $this->CI =& get_instance();
 
