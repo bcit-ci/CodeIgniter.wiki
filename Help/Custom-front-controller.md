@@ -31,6 +31,8 @@ Next the controller that is called via the url is included en called and everyth
 [b]The example[/b]
 I'm going to add the line numbers to give you a clue where to look but it's possible in your CodeIginter.php file the line numbers could be different.
 
+First i'm going to make some changes that aren't necessary but improve the readability of the code.
+ 
 On lines 169 and 170 you find following code
 [code]
 $class  = $RTR->fetch_class();
@@ -51,6 +53,14 @@ This also makes it possible to load a default view for the controller method, ad
 if(file_exists(APPPATH.'views/'.$class_dir.$class.'/'.$method.EXT))
 {
     $CI->load->view($class_dir.$class.'/'.$method.EXT);
+}
+[/code]
+If you didn't add the $class_dir variable, the code after line 233 will be as follows
+[code]
+// Call default view file if it exists
+if(file_exists(APPPATH.'views/'.$RTR->fetch_directory().$class.'/'.$method.EXT))
+{
+    $CI->load->view($RTR->fetch_directory().$class.'/'.$method.EXT);
 }
 [/code]
 I've added the changed [url=http://codeigniter.com/wiki/d88426124937d7e6d32ce4cc7d8cd9f7/]file[/url] to the wiki for the lazy typers.
