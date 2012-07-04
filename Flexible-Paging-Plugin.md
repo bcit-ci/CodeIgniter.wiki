@@ -137,10 +137,10 @@ Here it is:
         $links = "";
         
         // The first page
-        $links .= anchor($link . '/' . $paging_data['first'], 'First');
+        $links .= anchor($link . '/' . $paging_data['first'], 'First', array('title' => 'Go to the first page', 'class' => 'first_page'));
         $links .= "\n";
         // The previous page
-        $links .= anchor($link . '/' . $paging_data['prev'], '<');
+        $links .= anchor($link . '/' . $paging_data['prev'], '<', array('title' => 'Go to the previous page', 'class' => 'prev_page'));
         $links .= "\n";
 
         // The other pages        
@@ -150,15 +150,15 @@ Here it is:
             else
                 $current = "";
             
-            $links .= anchor($link . '/' . $i, $i);
+            $links .= anchor($link . '/' . $i, $i, array('title' => 'Go to page ' . $i, 'class' => 'page ' . $current));
             $links .= "\n";
         }
 
         // The next page
-        $links .= anchor($link . '/' . $paging_data['next'], '>');
+        $links .= anchor($link . '/' . $paging_data['next'], '>', array('title' => 'Go to the next page', 'class' => 'next_page'));
         $links .= "\n";
         // The last page
-        $links .= anchor($link . '/' . $paging_data['last'], 'Last');
+        $links .= anchor($link . '/' . $paging_data['last'], 'Last', array('title' => 'Go to the last page', 'class' => 'last_page'));
         $links .= "\n";
         
         return $links;
