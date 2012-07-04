@@ -1,7 +1,7 @@
 [h3]Wiki Categories[/h3]
 [[Category:Contributions::Applications::E-Commerce]]
 <h2>Kaimono Kago v1.1a Beta</h2>
-<img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left; padding: 0 20px 20px 0; " />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.
+<img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left; padding: 0 20px 20px 0; " />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.<br /><br /><br />
 
 <a href="http://sourceforge.net/donate/index.php?group_id=314447"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
