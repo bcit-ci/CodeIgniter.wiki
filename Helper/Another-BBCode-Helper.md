@@ -141,7 +141,7 @@ function parse_bbcode($str, $clear = 0, $bbcode_to_parse = NULL)
     {        
         for ($i = 1; $i <= $bbcode_to_parse[$key][2]; $i++) // loop for imbricated tags
         {
-            $t = preg_replace($key, $bbcode_to_parse[$key][$clear], $str);
+            $str = preg_replace($key, $bbcode_to_parse[$key][$clear], $str);
         }
     }
 
@@ -293,12 +293,12 @@ $bbcode_to_parse = array(
     "#\[justify\](.+)\[/justify\]#isU"            =>        array("<div style=\"text-align: justify\">$1</div>",        "",                1),
     "#\[color=(.+)\](.+)\[/color\]#isU"        =>        array("<span style=\"color:$1\">$2</span>",                "",                1),
     "#\[size=([0-9]+)\](.+)\[/size\]#isU"        =>        array("<span style=\"font-size:$1px\">$2</span>",            "",                1),
-    "#\[img\](.+)\[/img\]#isU"                =>        array("<img src=\"$1\" alt=\"\" border=\"0\" />",            "",                1),
-    "#\[img=(.+)\]#isU"                        =>        array("<img src=\"$1\" alt=\"\" border=\"0\" />",            "",                1),
-    "#\[email\](.+)\[/email\]#isU"            =>        array("<a href=\"mailto:$1\">$1</a>",                    "$1",            1),
-    "#\[email=(.+)\](.+)\[/email\]#isU"        =>        array("<a href=\"mailto:$1\">$2</a>",                    "$1 ($2)",        1),
-    "#\[url\](.+)\[/url\]#isU"                =>        array("<a href=\"$1\" target=\"_blank\">$1</a>",            "$1",            1),
-    "#\[url=(.+)\](.+)\[/url\]#isU"            =>        array("<a href=\"$1\" target=\"_blank\">$2</a>",            "$1 ($2)",        1),
+    "#\[img\](.+)\[/img\]#isU"                =>        array("<img  />",            "",                1),
+    "#\[img=(.+)\]#isU"                        =>        array("<img  />",            "",                1),
+    "#\[email\](.+)\[/email\]#isU"            =>        array("<a >$1</a>",                    "$1",            1),
+    "#\[email=(.+)\](.+)\[/email\]#isU"        =>        array("<a >$2</a>",                    "$1 ($2)",        1),
+    "#\[url\](.+)\[/url\]#isU"                =>        array("<a >$1</a>",            "$1",            1),
+    "#\[url=(.+)\](.+)\[/url\]#isU"            =>        array("<a >$2</a>",            "$1 ($2)",        1),
     "#\[list\](.+)\[/list\]#isU"                =>        array("<ul>$1</ul>",                                "\n$1\n",            1),
     "#\[\*\](.+)\[/\*\]#isU"                    =>        array("<li>$1</li>",                                " - $1\n",        1),
     "#\[q\](.+)\[/q\]#isU"                    =>        array("<blockquote>$1</blockquote>",                    "\"$1\"",            5),
