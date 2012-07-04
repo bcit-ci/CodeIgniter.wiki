@@ -1,17 +1,20 @@
-[[Category:Plugins]] 
+[[Category:Library::External]]  | [[Category:Library::Sitemap]]
 
+[h2]Introduction[/h2]
 Hello CI coders,
 this is my first contribution to CI so please bare with me on this one.
 Ok, this is a plugin to help on your website SEO, it helps your create an autocompressed (.gz) sitemap for google or others search engines.
 This plugin is based in a class from [b]Svetoslav Marinov[/b]
 
-Requirements:
-- Google webmaster tools account
+[h2]Requirements[/h2]
+Google webmaster tools account
 
-First save the following code as "google_sitemap_pi.php" in your plugin folder
+[h2]Download[/h2]
+[[File:google_sitemap_pi.zip]]
 
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h2]Source[/h2]
+[h4]google_sitemap_pi.php[/h4]
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /** A class for generating simple google sitemaps
 *@author Svetoslav Marinov <svetoslav.marinov@gmail.com>
 *@copyright 2005
@@ -107,15 +110,12 @@ class google_sitemap_item
     $this->priority = $priority;
   }
 }
-?&gt; 
-[/code]
+?&gt;[/code]
 
-
-Ok, so now we will create a controller to make the sitemap.xml.gz and ping google to let him know that there's a new sitemap on our website for him to fetch and update googlebot.
-Of course you can autoload the plugin, but in our example let's justkeep it simple.
-
-[code]
-&lt;?php
+[h2]Usage[/h2]
+Ok, so now we will create a controller to make the sitemap.xml.gz and ping google to let him know that there's a new sitemap on our website for him to fetch and update googlebot. Of course you can autoload the plugin, but in our example let's justkeep it simple.
+ 
+[code]&lt;?php
 class My_controller extends Controller
 {
     function My_controller()
@@ -169,26 +169,10 @@ class My_controller extends Controller
        return( $status );
     }
 
-}
-[/code]
+}[/code]
 
 As you can see, this is very simple to implement, you can fetch data from your database and create your urls on the fly, you can even create a cron job on your server to auto create the sitemap and ping google like:
-wget http://your-host.com/my_controller/ , then your controller will generate a new sitemap.xml.gz and submit it to www.google.com//webmasters/sitemaps/ping?sitemap=http://your-host.com/sitemap.xml.gz
-
-
-
-
-I use this on my website and it's perfectly running, I hope this would help you in anyway.
-
-
-
-
-[b]PS: Make sure you have permissions to read/write on ./sitemap.xml and ./sitemap.xml.gz[/b]
-
-
+[code]wget http://your-host.com/my_controller/ , then your controller will generate a new sitemap.xml.gz and submit it to www.google.com//webmasters/sitemaps/ping?sitemap=http://your-host.com/sitemap.xml.gz[/code]I use this on my website and it's perfectly running, I hope this would help you in anyway.[em][b]PS:[/b] Make sure you have permissions to read/write on ./sitemap.xml and ./sitemap.xml.gz[/em]
 
 Cheers,
 Henrique Barroso
-
-Download it here if you are lazy:
-[[File:google_sitemap_pi.zip]]
