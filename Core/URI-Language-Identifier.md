@@ -29,7 +29,7 @@ $config['lang_ignore'] = "en";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* version 0.15 (c) Wiredesignz 2009-02-25
+* version 0.16 (c) Wiredesignz 2009-08-05
 */
 class MY_Language extends CI_Language
 {
@@ -43,12 +43,11 @@ class MY_Language extends CI_Language
         $lang_uri_abbr = $RTR->config->item('lang_uri_abbr');
         
         /* get the language from uri segment */
-        $lang_abbr = $RTR->uri->segment(1);
+        $lang_abbr = array_shift($RTR->uri->segments);
 
         /* check for invalid abbreviation */
         if( ! isset($lang_uri_abbr[$lang_abbr]))
         {            
-            $base_url  = $RTR->config->item('base_url');
             $deft_abbr = $RTR->config->item('language_abbr');
             
             /* check for abbreviation to be ignored */
@@ -56,17 +55,9 @@ class MY_Language extends CI_Language
             {
                 /* check and set the default uri identifier */
                 $index_page .= ($index_page == '') ? "{$deft_abbr}" : "/{$deft_abbr}";
-            
-                $uri_string = $RTR->uri->uri_string;
-            
-                /* remove an invalid abbreviation from uri */
-                if (strlen($lang_abbr) == 2)
-                {
-                    $uri_string = str_replace("/{$lang_abbr}", '', $uri_string);
-                }
                 
-                /* redirect after inserting language id */
-                header("Location:".$base_url.$index_page.$uri_string);
+        /* redirect after inserting language id */
+        header("Location:".$RTR->config->item('base_url').$index_page.$RTR->uri->uri_string);
             }
             
             /* get the language name */
