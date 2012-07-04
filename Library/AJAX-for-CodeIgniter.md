@@ -38,3 +38,6 @@ Or, auto-load the AJAX library from within [i]system/application/config/autoload
 
 Then all you need to do to use an AJAX helper is to call [i]$this->ajax[/i]. For example:
 [code]echo $this->ajax->link_to_remote("Login", array('url' => '/login', 'update' => 'divblock'));[/code]
+
+[[Category:Libraries]]
+[[Category:Libraries::Community]]
