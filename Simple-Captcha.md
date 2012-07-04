@@ -1,0 +1,3 @@
+Simple Captcha is the modified version of Captcha module in Drupal. The reason for using Drupal's code base for this captcha library is that its varied font support, distortion and noise settings. Along with the base code, AJAX based refresh for new set of words were included. 
+
+The combination of simplified implementation architecture of CodeIgniter & Drupal expertise in GD libraries will make this module an essential ingredients for the registration pages.
