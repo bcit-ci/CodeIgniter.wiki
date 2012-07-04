@@ -37,7 +37,6 @@ $config['lang_redirect_url'] = "es/error_404";
 [/code]
 
 [b]application/core/MY_Lang.php[/b]
-I have been updating the URI Language Identifier class so you might like to try this before I commit to the wiki:
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 
