@@ -9,10 +9,6 @@
 [quote]
 [b][size=4][url =http://www.flexablecontrol.com/downloads/gz_asset_helper_example.zip]gz_asset_helper_example.zip[/url][/size][/b]
 [/quote]
-[b]Or for an example and code [/b]
-[quote]
-[b][size=4][[File:gz_asset_helper_example.zip]][/size][/b]
-[/quote]
 [em]The only area you need to change is the settings area at the beginning of the  class.[/em]
 
 [code]
