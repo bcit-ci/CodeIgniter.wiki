@@ -1,9 +1,13 @@
 [[Category:Libraries::OAuth]] 
 [[Category:Library::OAuth]]
 
+
 This is another OAuth library I wrote. It should work with the twitter API and allow you to make authenticated calls as a particular user. It is very similar to a library I wrote that does OAuth for Google. The main differences are that this library defaults to using HMAC signing and there is no scope parameter. In theory this library can be used to authenticate with many services using the OAuth 1.0a spec. Twitter is probably the main site you would use it for though.
 
 If you did want to have this work with another site you would change the host and uri constants specified at the top of the file.  
+
+This library has one dependency and that is on the oauth_helper I wrote it can be found at [url]http://codeigniter.com/wiki/OAuth_Helper/[/url] or at my blog linked below.
+
 
 To load this library you would make a call like this
 [code]
