@@ -210,7 +210,6 @@ class Form {
       $tabindex = 1;
     }
 
-
     // Set the valid attributes and type values
     $valid_attr = array(
       'type', 'maxlength', 'value',
@@ -256,6 +255,11 @@ class Form {
           if (! isset($def['type']) || ! in_array ($def['type'], $valid_type)) {
             continue;
           }
+
+          // We always want a default value
+          $def['value'] = isset($def['value'])
+              ? $def['value']
+              : '';
 
           // Externally set data is present, merge with stored efinition
           if (isset ($this->set_data[$name]) && is_array ($this->set_data[$name])) {
