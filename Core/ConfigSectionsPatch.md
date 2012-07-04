@@ -1,4 +1,4 @@
-[[Category:Patches]]
+[[Category:Core::Deprecated]]
 
 [b]Note:[/b] This patch has been removed in favour of using [[ConfigLoadPatch]]
 
