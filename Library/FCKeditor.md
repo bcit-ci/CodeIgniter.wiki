@@ -211,4 +211,4 @@ Note: XSS filtering may result in an empty post being returned.
 
 I was having problems with a clean install while using a rewrite rule; whenever I tried to browse the uploads directory, the httpd process serving the request for the dir would crash.  There is a recursive call in filemanager/connectors/php/io.php CreateServerFolder() that appears to never exit.  On one occasion it did, so there is something odd going on in there.
 
-Workaround is to create your upload directory, and under that create your image and file directories rather than rely on FCKeditor creating them.
+Workaround is to create your upload directory, and under that create your image and file directories rather than rely on FCKeditor creating them.  Also check the FCKeditor docs on safe mode for php.
