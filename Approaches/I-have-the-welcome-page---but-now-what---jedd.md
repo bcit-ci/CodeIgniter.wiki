@@ -1,15 +1,12 @@
 [[Category:Approaches::I have the welcome page - but now what]]
 
 
-[h2]Overview:[/h2]
-
-Disclaimer - I'm using Quanta on KDE on Debian GNU/Linux, but that doesn't affect much of the following, as it's primarily CI code/structure changes, and software that's available across pretty much every platform.
-
 
 [h2]Approach (brief):[/h2]
 
-These are the things I tend to setup
+These are the things I tend to do / adopt / setup:
  [b]o[/b]  my .htaccess file is pretty stable now, and it's the first thing I setup
+ [b]o[/b]  nomenclature standard
  [b]o[/b]  MY_Controller, with a few functions I would probably use in every project
  [b]o[/b]  MY_Model .. ditto
  [b]o[/b]  assets directory - for images, javascript and other 'static' stuff
@@ -19,7 +16,11 @@ These are the things I tend to setup
  [b]o[/b]  various little approaches I follow from here ...
 
 
+
+
+
 [h2]Approach (in detail):[/h2]
+
 
 [h3]my .htaccess file - to remove the annoying index.php from the URL[/h3]
 
@@ -37,6 +38,15 @@ And don't forget to change the the [b]config/config.php[/b] file:
 [code]
 $config['index_page'] = "";
 [/code]
+
+
+
+
+[h3]Nomenclature standards[/h3]
+
+I [i]really dislike[/i] using a [b]_model[/b] suffix on my Model names, so instead I shop around for synonyms (where applicable) or just rely on the fact that my models (which typically front several database tables) don't really need to clash with my controllers (which present a user perspective of a particular resource).
+
+Model and Controller names, as well as table and column names in my DB, are consistently singular.
 
 
 
