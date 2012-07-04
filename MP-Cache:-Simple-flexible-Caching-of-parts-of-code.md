@@ -78,7 +78,7 @@ class MP_Cache
             return FALSE;
         }
         
-        // Build the file path.  The file name is an MD5 hash of the full URI
+        // Build the file path.
         $filepath = $cache_path.$filename.'.cache';
         
         if ( ! @file_exists($filepath))
