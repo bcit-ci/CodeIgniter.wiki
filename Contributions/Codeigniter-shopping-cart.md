@@ -10,7 +10,7 @@ Especially I enjoyed it in three ways.
 
 2. Reading a book which teachs you how to create one applicatoin, in this case is shopping cart, is the best way for me to learn PHP and CI. 
 
-3. Through reading the book, I wanted to change the application in my way. And this was again good learning for me.
+3. While I was reading the book, I wanted to change the application in my way. And this was again good learning for me.
 
 I recommend the book and read through it to understand fully.      
 
