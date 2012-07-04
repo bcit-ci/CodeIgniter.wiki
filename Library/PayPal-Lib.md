@@ -17,7 +17,7 @@ Ran Aroussi
 <a href="http://aroussi.com/weblog">Web Consultant & Entrepreneur</a>
 
 [h3]EDIT:[/h3]
-Several people have had some problems getting the IPN functin to work with this library. Gunther, Derek, Oscar, Joeles, and a guy from Japan were able to get it working. Here are the fixes:
+Several people have had some problems getting the IPN function to work with this library. Gunther, Derek, Oscar, Joeles, and a guy from Japan were able to get it working. Here are the fixes:
 
 [b][u]Controller:[/b][/u] paypal.php Around Line 90:
 
