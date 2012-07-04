@@ -12,7 +12,7 @@ You can add a master template from which you can load View Objects as partials o
 * Allows a plugin or module to render a partial.
 *
 * 
-* Version 3.0.3 Wiredesignz (c) 2008-08-16
+* Version 3.0.4 Wiredesignz (c) 2008-08-16
 **/
 class View
 {
