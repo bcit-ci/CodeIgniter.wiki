@@ -28,7 +28,7 @@ Matchbox is a great system but also maintains support for PHP 4 and uses additio
 
 [h3]Download[/h3]
 
-CodeIgniter 1.7.x - 2.0-dev: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v2.1.zip]v2.1[/url]
+CodeIgniter 1.7.x - 2.0-dev: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v2.3.zip]v2.3[/url]
 
 [h3]Discuss[/h3]
 
