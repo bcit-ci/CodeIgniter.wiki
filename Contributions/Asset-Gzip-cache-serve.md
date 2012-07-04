@@ -7,7 +7,7 @@
 4. You wish all of the above to be done with as little effort as possible 
 [/pre]
 [quote]
-[b][size=4][[File:gz_asset_helper.zip]][/size][/b]
+[b][size=4][url =http://www.flexablecontrol.com/downloads/gz_asset_helper_example.zip]gz_asset_helper_example.zip[/url][/size][/b]
 [/quote]
 [b]Or for an example and code [/b]
 [quote]
