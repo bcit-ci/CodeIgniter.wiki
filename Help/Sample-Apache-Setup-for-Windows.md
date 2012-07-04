@@ -12,12 +12,11 @@ Installation directories:
 
 Development directories:
 (Since I use more than PHP I have it sorted this way)
-  d:\www\php\*
-  [strike]d:\www\rails\[/strike]
+  d:\www\php\* <- this is where you'd store your CI apps
   d:\www\...
 
 [h3]Download and Install[/h3]
-First I downloaded [url=http://httpd.apache.org/download.cgi]Apache[/url], [url=http://mysql.com/downloads/mysql/5.0.html]MySQL[/url] (you want the lighter Essentials package) and [url=http://www.php.net/downloads.php]PHP[url].
+First I downloaded [url=http://httpd.apache.org/download.cgi]Apache[/url], [url=http://mysql.com/downloads/mysql/5.0.html]MySQL[/url] (you want the lighter Essentials package) and [url=http://www.php.net/downloads.php]PHP[/url].
 
 There's alot of options that you can make to lower the resources used by the install, but I won't venture into that - there's book about it, thick books...
 
@@ -28,13 +27,13 @@ http://gallery.stardust[/code]
 These are made by the usage of Apache's [url=http://httpd.apache.org/docs/2.2/vhosts/]vhosts[/url] and the windows [url=file://C:\WINDOWS\system32\drivers\etc\hosts]hosts[/hosts] file you can make nice URL's, but that's not the point - really, it makes it alot easier to separate projects and expand/incorporate them.
 
 To make a new "host", you first add it to the [url=file://C:\WINDOWS\system32\drivers\etc\hosts]hosts[/hosts] file like this
-[code]127.0.0.1   [strong]mynew.site[/strong][/code]
+[code]127.0.0.1   mynew.site[/code]
 then you add it to the Apache vhost configuration file &#40;httpd-vhosts.conf&#41;, like this.
 [code]
 <VirtualHost *:80>
-  ServerName [strong]mynew.site[/strong]
+  ServerName mynew.site
   DocumentRoot d:/www/php/[strong]mynew.site[/strong]
-  ErrorLog logs/[strong]mynew.site[/strong]-error_log
+  ErrorLog logs/mynew-error_log
 </VirtualHost>
 [/code]
 another then... reload apache and you're set to use [url=http://mynew.host[/url] Code Igniter projects.
@@ -48,7 +47,7 @@ I hope this is of use :-)
 [code]
 #----- Base Setup --------------------------------------------------------
 ServerRoot "d:/dev/apache"
-Listen 127.0.0.1:80
+Listen *:80
 
 ThreadsPerChild 50
 MaxRequestsPerChild  0
