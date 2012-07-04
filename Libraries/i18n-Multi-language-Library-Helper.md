@@ -77,6 +77,8 @@ And I will generate the routes and language-files automaticaly. Later more on th
 
 // default language
 
+// instead "dutch" you can also use "nl_NL" ("english" > "en_UK") etc.
+
 #$config['language']    = 'dutch';
 
 $domains = array(
@@ -101,7 +103,7 @@ $config['languages']        = array('nl' => 'dutch', 'en' => 'english');
 
 // available countries (key: country code, value: language code)
 
-$config['country_codes']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
+$config['country_languages']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
 
 [/code]
 
