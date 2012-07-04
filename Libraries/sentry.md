@@ -122,7 +122,7 @@ In the Sentry controller, there are two methods (password_check and username_che
 You can add new registration fields to your registration form with changes to the config, controller and the views\sentry\register.php view.
 
 -> Add a new 'sentry_<your field>_field' and 'sentry_<your field>_validation_register' properties to the application\config\sentry.php config file.
--> Add a new 'sentry_<your field>_label' property to the system\languages\sentry_lang.php language file.
+-> Add a new 'sentry_<your field>_label' property to the system\language\en\sentry_lang.php language file.
 
 -> Add the the HTML form elements to the application\views\sentry\register.php view.
 
