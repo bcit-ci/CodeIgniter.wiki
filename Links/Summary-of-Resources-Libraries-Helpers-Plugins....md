@@ -255,6 +255,9 @@ A collaboration to extend the validation library.
 Helper: [url=http://codeigniter.com/wiki/MySQL_DATETIME_Helper/] MySQL DATETIME [/url]
 A reference describing how to enhance CI’s date helper with MySQL DATETIME / DATE functionality.
 
+Helper: [url=http://codeigniter.com/wiki/BBCode_Helper/] BBCode Helper [/url]
+Use this helper to parse strings and turn BBCode style tags into basic HTML with settings available to offer protection from reprbate types who post ginourmous images.
+
 Helper: [url=http://www.codeigniter.com/wiki/microformats/] Microformats [/url]
 Designed for humans first and machines second, microformats are a set of simple, open data formats built upon existing and widely adopted standards. This helper is meant to ease the creation of various well known microformats. So if you ever need to generate microformats on your site, consider using the Microformats plugin. Currently it supports the widely used hCard implementation, and the less widely used (but I needed it) rel="license". 
 
