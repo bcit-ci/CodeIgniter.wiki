@@ -19,7 +19,7 @@ where to put the files...
 
 Usage example:
 --------------
-
+[code]
 // Load Richmail library instead of 'email':
 $this->load->library('richmail');
 
@@ -39,7 +39,7 @@ $this->richmail->inline($message);
 // This is like Email again:
 $this->richmail->message($message);
 $this->richmail->send();
-
+[/code]
 
 Notes:
 ------
