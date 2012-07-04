@@ -1,3 +1,5 @@
+[[Category:Wiki]]
+
 This Wiki is maintained by our community of users.  It serves as a repository for tips, tricks, hacks, plugins, and enhancements.
 
 [h3]Selected categories & articles[/h3]
