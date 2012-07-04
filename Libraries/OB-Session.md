@@ -4,8 +4,8 @@ An attempt to provide the best of all possible session worlds. By Oscar Bajner.
 
 This replacement class for Code Igniter session library borrows from ideas presented in [[Native_session]] and [[DB_session]].
 
-It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements. Currently only
-for CI version 1.5.x 
+It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements. 
+Currently only for CI version 1.5.x or better.
 
 [h3]Updates[/h3]
 The session class has been updated: 15 April 2007.
