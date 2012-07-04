@@ -1,9 +1,5 @@
 [[Category:Libraries]]
 
-This library was built to ease the use of the PHP DOM object. I found it too tedious to always be writing this:
-
-
-
 Here is an extension for the Output Library that aims to retrieve cached file contents and let you do fragment caching.
 
 You just have to create a file called MY_Output.php in the system/application/libraries folder and put this code in the file :
