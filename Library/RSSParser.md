@@ -1,7 +1,8 @@
+[[Category:Library::Community]] | [[Category:Library::RSS]]
+[h2]Introduction[/h2]
 I have created this page to document the RSSParser library I have put together. I wanted to add RSS items and couldn't find anything to achieve this and so have put this together for anyone else that would like it.
 
-The RSS parsing was adapted closely from here
-(http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-simple-way)
+The RSS parsing was adapted closely [url=http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-simple-way]from here[/url]
 
 Because the class is loading an externally hosted file performance van very wildly so I have added some simple caching into the class.
 
@@ -13,29 +14,25 @@ Cheers
 
 /Matt
 
-[h3]Instructions[/h3]
+[h2]Instructions[/h2]
 In order to make use of this library simply copy and paste this class into a php file called RSSParser.php and save it into your libraries file &#40;system/application/libraries/&#41;. You can then load this library as you would any other library within your application.
 
-[h3]Example Usage[/h3]
+[h2]Example[/h2]
 The below code demonstrates how you would use the RSSParser class
 
-[code]
-  //Load the shiny new rssparse
+[code]  //Load the shiny new rssparse
   $this->load->library('RSSParser', array('url' => 'http://link.to/rss.xml', 'life' => 2));
   //Get six items from the feed
   $data = $this->rssparser->getFeed(6);
 
   foreach ($data as $item) :
     // do stuff with $item['title'], $item['description'], etc.
-  endforeach;
-[/code]
+  endforeach;[/code]
 
 The constructor expects the url of the rss feed, and the lifetime of the cache file in minutes. The getFeed function expects the number of feed items you would like to retrieve.
 
-[h3]RSSParser class[/h3]
-
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h2]Source[/h2]
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
  * This class is written based entirely on the work found below
@@ -191,5 +188,4 @@ class RSSParser
 
 }
 
-?&gt;
-[/code]
+?&gt;[/code]
