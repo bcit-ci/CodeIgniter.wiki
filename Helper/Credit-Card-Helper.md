@@ -1,4 +1,4 @@
-[[Category:Helpers]]
+[[Category:Helpers]] | [[Category:Helpers::CreditCard]] | [[Category:Helpers::Community]] |
 
 Helper module which provides a few functions to make working with credit card easier.
 
