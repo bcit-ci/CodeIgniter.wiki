@@ -1,6 +1,4 @@
 [[Category:Contributions::Libraries::HTML]]
-[[Category:Libraries::HTML]]
-[[Category:Libraries::HTML Table Extension]]
 
 
 [h3]Introduction[/h3]
@@ -359,3 +357,6 @@ class MY_Table extends CI_Table {
 
 /* End of file MY_Table.php */
 /* Location: ./system/application/libraries/MY_Table.php */[/code]
+
+[[Category:Libraries::HTML]]
+[[Category:Libraries::HTML Table Extension]]
