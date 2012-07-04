@@ -24,7 +24,7 @@ I feel we don't have enough sample code so here is one from me on how to get stu
 
         }
 
-[[Image:Screenshot.gif]]
         $this->load->view('layout/blank', $this->tpl);
     }
 [/code]
+[[Image:Screenshot.gif]]
