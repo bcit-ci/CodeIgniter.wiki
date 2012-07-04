@@ -12,12 +12,10 @@ This library extends the Email library, adding the following functions:
 * caches base64 encoded attachements for better performance
 
 [b]Installation:[/b]
---------------
 The directories inside this archive should look familiar enough to you to know
 where to put the files...
 
 [b]Usage example:[/b]
---------------
 [code]
 ;
 // Load Richmail library instead of 'email':
@@ -42,7 +40,6 @@ $this->richmail->send();
 [/code]
 
 [b]Notes:[/b]
-
 * Currently, only HTML image references are supported, no CSS. This is  
   because inline CSS background images aren't supported very well in HTML
   email anyway.
