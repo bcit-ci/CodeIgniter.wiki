@@ -80,24 +80,23 @@ class Fckeditor
 
 [/code]
 
-2) Put this into your controller 
+2) Change the filename from fckeditor.php to Fckeditor.php
+
+3) Put this into your controller 
 [code]$this->load->library('fckeditor','FCKEDITOR1');[/code]
 
-3) Put this code inside a form element in your view
+4) Put this code inside a form element in your view
 [code]
 &lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
-      $this->fckeditor->ToolbarSet = 'Basic';
+      $this->fckeditor->ToolbarSet = 'Default';
       echo $this->fckeditor->Create() ;
 ?&gt;
 [/code]
 
-This is BaseBath that worked for my setup.
+This is BaseBath that worked for my setup. You can choose a "Basic" or "Default" for different toolbars.
+You can edit the apperance and many other things in fckconfig.js
 
-This  [code]$this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';[/code]
-
-didn't work for me.
-
-4)  This is how you can retreive the POST var after submitting
+5)  This is how you can retreive the POST var after submitting
 
 [code]
 $wysiwyg= $this->input->post('FCKEDITOR1');
