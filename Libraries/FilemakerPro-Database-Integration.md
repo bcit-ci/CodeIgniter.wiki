@@ -20,7 +20,7 @@ FX_Error.php, and FX_constants.php in CI's application/libraries/
 directory. Time: 5 minutes tops.
 
 3) Drop this class extension into the same directory with FX.php (CI's application/libraries/ directory).
-
+[code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*------------------------------------------------------------------*/
@@ -45,7 +45,7 @@ class CIFX extends FX {
 }
 
 ?&gt;
-
+[/code]
 This class extension for FX.php lets CI load FX.php with an array as an
 argument. External libraries like FX.php need no direct modifications to integrate with CI properly - just extend them with a wrapper function that accepts arrays and passes them on.
 
