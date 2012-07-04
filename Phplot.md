@@ -17,7 +17,7 @@ Here are the following things need to be done in order to integrate PHPlot with 
 <b>graph.php</b>
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
-  // Phplot creating the RAPPARAIBURARI
+  // Phplot 
   // Purpose, phplot Invokation complicated because of the wrapper to simplify bitten
   // @ Version 0.01-alpha
   // @ Link http://d.hatena.ne.jp/dix3/20081125/1227568495
