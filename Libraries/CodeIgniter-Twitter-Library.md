@@ -21,3 +21,5 @@ As long as you call the auth() method before anything else in the class, everyth
 
 You can download the library by visiting the project’s page on Github here:
 http://github.com/simonmaddox/codeigniter-twitter/tree/master
+
+[[Category:Libraries]]
