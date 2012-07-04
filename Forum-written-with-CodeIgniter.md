@@ -24,6 +24,11 @@ the post reply link use jquery to slide down for fast reply.
 
 and...thats about it so far =\
 
+
+to install make sure you map the fm_stats userId foreign key to your actual usertable, and any calls for the "users" table and "userId, username" need to match for your live user account table.
+
+
+
 and now...to the meat of the app.
 
 Database
