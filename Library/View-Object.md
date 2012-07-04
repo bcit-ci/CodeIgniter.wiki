@@ -114,6 +114,6 @@ $this->view->load(array(             // load the page partials
 ));
 
 $this->view->render();               // create the view or
-$example = $this->view->render(TRUE) // to assign to a variable
+$example = $this->view->render(TRUE) // assign to a variable
 
 [/code]
