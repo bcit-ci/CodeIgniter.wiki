@@ -2,7 +2,7 @@
 
 After having rewritten the same function for different controllers and only changing minor things within the function itself, I finally got round to creating a helperfunction that does the trick. This helper should be able to generate just about any list you might want, whether it be a UL, OL, <select>/<option>, table or a Script.aculo.us inPlaceCollectionEditor list.
 
-The helper is tested but not yet fully. I created a thread in the forums, and added [url=http://codeigniter.com/forums/viewreply/490938/]some examples in the 3rd post[/url].
+The helper is tested but not yet fully. I created a thread in the forums, and added [b][url=http://codeigniter.com/forums/viewreply/490938/]some more advanced examples in the 3rd post[/url][/b].
 
 This helper contains one function:
 [b][i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
