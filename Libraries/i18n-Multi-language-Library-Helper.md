@@ -106,35 +106,35 @@ The language setting $config['language'] in config.php is not used, use this con
 
 // default language
 
-#$config['language']    = 'dutch';
+#$config['language'] = 'dutch';
 
 $domains = array(
-    'domain.nl'     => 'dutch',
-    'domain.com'     => 'english'
+    'domain.nl' => 'dutch',
+    'domain.com' => 'english'
 );
 
 $host = implode('.', array_slice(explode('.', $_SERVER['HTTP_HOST']), -2));
 
 if (key_exists($host, $domains))
 {
-    $config['language']    = $domains[$host];
+    $config['language'] = $domains[$host];
 } 
 else
 {
-    $config['language']    = 'dutch';
+    $config['language'] = 'dutch';
 }
 
 // available languages (key: language code, value: language name) 
 
-$config['languages']        = array('nl' => 'dutch', 'en' => 'english');
+$config['languages'] = array('nl' => 'dutch', 'en' => 'english');
 
 // available countries (key: country code, value: language code)
 
-$config['country_languages']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
+$config['country_languages'] = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
 
 // debug if line is not found as [line]
 
-$config['language_debug']        = TRUE;
+$config['language_debug'] = TRUE;
 
 /* End of file language.php */
 /* Location: ./system/application/config/language.php */
