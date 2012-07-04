@@ -1,3 +1,6 @@
+[[Category:Libraries]]
+[[Category:Libraries::AJAX]]
+
 (Originally at [url=http://www.codeigniter.com/forums/viewthread/493/]http://www.codeigniter.com/forums/viewthread/493/[/url] and [url=http://www.codeigniter.com/forums/viewthread/248/]http://www.codeigniter.com/forums/viewthread/248/[/url])
 
 [url=http://xajax.sourceforge.net]Xajax[/url] is an AJAX library for PHP that allows you to create AJAX functionality without writing javascript. It's very functional and fairly simple to use.
@@ -39,9 +42,9 @@ Here’s an example controller method showing it working:
 
     $template['xajax_js'] = $this->xajax->getjavascript(null, '/js/xajax.js');
 
-    $template['content'] = '&lt;div id="SomeElementId"></div>&lt;input type="button" value="test" onclick="xajax_test_function(2);"&gt;';
+    $template['content'] = '&lt;div id="SomeElementId">&lt;/div>&lt;input type="button" value="test" onclick="xajax_test_function(2);"&gt;';
 
-    $this-&gt;load->view('template', $template);
+    $this-&gt;load-&gt;view('template', $template);
   }
 }[/code]
 
