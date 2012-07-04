@@ -13,10 +13,10 @@
 * [i]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/i]
 
 [b]Errors[/b]
-* [i]Frequently Seen Error messages, that kind of thing[/i]
+* [i]Headers already sent[/i]
 
 [b]Forms and Input and POST data[/b]
-* [i]Is there a way to cycle $this->input->post() items?[/i]
+* [i]Is there a way to get [/i]all[i] the $this->input->post() items?[/i]
 
 [b]Site migrations, relocations and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
@@ -177,7 +177,12 @@ The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your
 
 
 
-[b]Forms and Input and POST data[/b]
+
+
+
+
+
+[h2]Forms and Input and POST data[/h2]
 [i]Handling incoming form data, ->input->post .v. $_POST, that kind of thing[/i]
 
 [h3]Is there a way to cycle $this->input->post() items?[/h3]
