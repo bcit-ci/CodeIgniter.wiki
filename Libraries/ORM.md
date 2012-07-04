@@ -11,5 +11,4 @@
 
 [url=http://codeigniter.com/forums/viewthread/51495/]ORM[/url]
 
-[[Category:Libraries::Database]]
-[[Category:Database]]
+[[Category:Libraries::Database]][[Category:Database]]
