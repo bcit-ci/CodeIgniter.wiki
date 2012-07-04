@@ -2,7 +2,7 @@ MyForum is a free, simple forum application. This is a very basic forum, nothing
 
 Hopefully, it is an application in which you can see, and learn about some simple ci application building techniques from the code.
 
-You can register, and use your own credentials immediately in the online demo or use the built-in users:
+You can login to the application using the built in member-user, or admin-user, respectively:
 
 usr: johnsmith
 psw: password
@@ -10,10 +10,10 @@ psw: password
 usr: admin
 psw: admin
 
+Download the myforum files, as a zip file here:
+[[File:myforum.zip]]
 
-Sorry, a demo is no longer available.
-
-More information about the application and a download link for the myforum files can be found at <a href="http://zimtron.com/downloads/">http://zimtron.com/downloads/</a>
+Sorry, an online demo of the application is no longer available.
 
 [[Category:Contributions::Applications::Forums]]
 [[Category:Contributions::Applications::Forums::MyForum]]
