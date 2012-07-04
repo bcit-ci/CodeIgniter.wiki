@@ -22,6 +22,7 @@ Broadly speaking there are a handful of approaches to this challenge:
 [h2]The approaches[/h2]
 
  [b]o[/b]  [[Header and Footer and Menu on every page - jedd | Jedd's take]] - using a master view, and extending MY_Controller,
+ [b]o[/b]  [url=http://maestric.com/en/doc/php/codeigniter_template]Most Simple Template Library for CodeIgniter[/url] - put them in a template file
  [b]o[/b]  [[Header and Footer and Menu on every page - yournamehere | Your take?]] -description of your approach goes here ...
 
 
