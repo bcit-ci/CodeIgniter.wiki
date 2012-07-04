@@ -5,7 +5,7 @@ SQLite is a (relatively) simple, small file-based database, written in C (if mem
 
 It seems that SQLite3 (the PHP default) requires PDO access, rather than just by PHP calls, as was the case with SQLite2.
 
-Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database abstraction layer, offers a generic database abstraction layer, which depends upon a "driver" from each specific database vendor to implement the specifics of that vendor's database offering.
+Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database abstraction layer, offers generic database programatic acess, which depends upon a "driver" from each specific database vendor - to implement the specifics of that vendor's database offering.
 
 CodeIgniter IMPLEMENTATION
 This (http://codeigniter.com/forums/viewthread/52588/P15/#259228) CI forum thread chronicles how I got to the implementation, that follows.  CI PDO/SQLite capability boils down to adding the following two files to the CI file tree.
