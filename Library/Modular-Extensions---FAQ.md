@@ -28,7 +28,7 @@ class Blog extends Controller {
 
         $this->load->view('blog_read',$data);  //return is NOT required for views.
 
-        return $some_data;    //return CAN be used if needed.
+        echo $some_data;    //echo CAN be used if needed.
     }
 }
 [/code]
