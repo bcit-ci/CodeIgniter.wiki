@@ -13,7 +13,7 @@ Here are a few of the features that it provides you, simply by installing the li
     * Automatically combines multiple stylesheets and javascript files to speed up page display for the user.
     * Simple creation of static pages with 2 lines of code.
 
-[[File:ocular011.zip]]
+[[File:ocular_011.zip]]
 
 [b]Changelog:[/b]
 11-19-07:
