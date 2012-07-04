@@ -1,6 +1,8 @@
+[[Category:Library::Export vCard Data]]
+
 The following function on a new controller will be used to load, construct from a vcard contact data and then download the file&#40;zipped or plain .vcf&#41;:
 
-    <code>function linkvcard($id = false)
+    [code]function linkvcard($id = false)
     {
         $this->load->library('vcard');
         $datavcard = $this->getvcard($id);
@@ -14,11 +16,11 @@ The following function on a new controller will be used to load, construct from 
             
         }
         $this->vcard->zipdownload();
-    }</code>
+    }[/code]
 
 The PHP vCard Class Library (applications/libraries/Vcard.php):
 
-<code>
+[code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /*
 /*
@@ -371,10 +373,10 @@ class Vcard
     
 }
 ?&gt;
-</code>
+[/code]
 
 Finally we need the getvcard function to populate the vcard constructor, here is an example from Troy Wolf:
-<code>function getvcard(){
+[code]function getvcard(){
 /*
 filename is the name of the .vcf file that will be sent to the user if you
 call the download() method. If you leave this blank, the class will 
@@ -471,7 +473,7 @@ If you leave this blank, the class will default to using last_name or company.
 Notes about this contact.
 */
 #$datavcarddata['note'] = "Troy is an amazing guy!";
-}</code>
+}[/code]
 
 I hope this would be usefull for everyone.
 
