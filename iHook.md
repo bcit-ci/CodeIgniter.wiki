@@ -48,3 +48,6 @@ Neste exemplo, a variável $titulo será enviada ao seu ihook, que poderá alter
 
 [h2]Download[/h2]
 [[File:ihook-0.1.zip]]
+
+[h2]External Link[/h2]
+Estamos usando o iHook em no [url http://php.gustavovilla.com.br]PHP Produtivo[/url]
