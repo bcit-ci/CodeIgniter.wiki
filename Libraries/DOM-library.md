@@ -46,6 +46,8 @@ You can create these types of nodes with the library:
 The functions are easy to use. First you must create a new DOMDocument:
 
 [CODE]
+// First things first, load it!
+$this->load->library('domlib');
 // Assigning to a var makes it easier for appending elements
 $doc = $this->domlib->domNew(false); 
 [/CODE]
