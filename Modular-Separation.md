@@ -8,4 +8,6 @@ You should be able to take any CodeIgniter application and place it into a modul
 
 [url=http://codeigniter.com/?ACT=51&fid=58&aid=10003_6avIWaB8yxJCM37u2pnH&board_id=2]Download v1.11[/url]
 
+[url=http://codeigniter.com/forums/viewthread/121820]Forum thread[/url]
+
 wiredesignz
