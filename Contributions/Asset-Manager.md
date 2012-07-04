@@ -10,7 +10,7 @@ So I wanted to be able to use the CodeIgnitor system in my javascript and css fi
 The files used are:
 [/h3]
 
-[code]
+[h4]
 -> [b]application[/b]
 --&gt; controllers
 ---&gt; asset_controller.php
@@ -18,7 +18,7 @@ The files used are:
 ---&gt; assets.php
 --&gt; libraries
 ---&gt; Assets.php
-[/code]
+[/h4]
 
 [h4]
 and a simple adjustment to our application>config>routes.php file:
