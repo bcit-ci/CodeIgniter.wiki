@@ -81,7 +81,7 @@ function form_auto_fields($table = null, $db_record = null, $exceptions = array(
         // load 'information_schema' database
         $ci->info_db = $ci->load->database('info_sch', TRUE);
         
-        // retrieve field comments, and simplify array
+        // retrieve field comments, and simplify array (this is for future usage of field comments, not currently implemented)
         $info_query = $ci->info_db->select('column_name, column_comment')->where('table_name',$table)->get('columns');
         $comments = array();
         foreach($info_query->result_array() as $info_field)
