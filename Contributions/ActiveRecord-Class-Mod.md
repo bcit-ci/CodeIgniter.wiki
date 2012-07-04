@@ -45,4 +45,4 @@ $data['people'] = $this->person->find(ALL);[/code]
 
 [h3]Download[/h3]
 
-[[File:ActiveRecord_Mod_library_v3.2.1.zip | Download Version 0.3.2.1 of this library]].
+[[File:ActiveRecord_Mod_library_v3.2.2.zip | Download Version 0.3.2.2 of this library]].
