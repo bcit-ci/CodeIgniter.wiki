@@ -200,11 +200,14 @@ class MY_Pagination extends CI_Pagination
 
 Using the library is very easy. Here's some example code to help you understand how everything works.
 
-The controller function that has the list of items that is to be paged:
+First we have our controller (I've already autoloaded the pagination library (see User Guide or just peek into application/config/autoload.php and look for the libraries section and add in "pagination".
 
 [code]
 function index()
 {
+        // load the pagination library
+        $this->load->library('pagination');
+
         // get total results            
         $data['total_items'] = $this->Items_model->get_total_items();        
         
@@ -222,3 +225,58 @@ function index()
 }        
 
 [/code]
+
+The view file "items_list" spits out our items into a basic table and has pagination links at both the top and bottom of the table:
+
+[code]
+&lt;?php
+if ($items)
+{
+        if ($items->num_rows() > 0)
+        {
+                $this->load->view('pagination');
+                
+                echo '<table id="items" class="list">';
+                    echo '<thead>';
+                        echo '<tr>';
+                            echo '<th>Field A</th>';
+                            echo '<th>Field B</th>';
+                            echo '<th>Field C</th>';
+                            echo '<th>Field D</th>';
+                        echo '</tr>';
+                    echo '</thead>';
+                    echo '<tbody>';
+                        foreach ($items->result() as $items)
+                        {
+                                echo '<tr>';
+                                echo '<td>' . $item->field_a . '</td>';
+                                echo '<td>' . $item->field_b . '</td>';
+                                echo '<td>' . $item->field_c . '</td>';
+                                echo '<td>' . $item->field_d . '</td>';
+                                echo '</tr>';
+                        }
+                    echo '</tbody>';
+                echo '</table>';
+                
+                $this->load->view('pagination');
+        }
+}
+else
+{
+        echo '<p>No items found.</p>';
+}
+?&gt;
+[/code]
+
+The "items_list" view loads the "pagination" view twice, which contains:
+
+[code]
+echo '<div class="results_info">';
+echo '<p class="results_message">';
+echo $results_message;
+echo '.</p>';
+echo $pagination_links;
+echo '</div>';
+[/code]
+
+It seems like a nice compact solution to an annoying problem.
