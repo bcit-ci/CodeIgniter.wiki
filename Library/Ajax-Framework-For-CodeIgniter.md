@@ -64,7 +64,7 @@ URL:
 [code]
 ajax.php?test/test/arg1/someID
 [/code]
-The  above URL is passing two parameters arg2 and someID.  To access these parameters use function arguments:
+The  above URL is passing two parameters arg2 and someID, test/test indicates the controller and the method.  To access these parameters use function arguments:
 
 <h3>Example</h3>
 application/response/test.php
