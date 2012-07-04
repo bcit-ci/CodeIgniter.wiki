@@ -183,7 +183,7 @@ I use this on my website and it's perfectly running, I hope this would help you 
 
 
 
-PS: Make sure you have permissions to read/write on ./sitemap.xml and ./sitemap.xml.gz
+[b]PS: Make sure you have permissions to read/write on ./sitemap.xml and ./sitemap.xml.gz[/b]
 
 
 
