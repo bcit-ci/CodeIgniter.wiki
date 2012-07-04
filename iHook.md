@@ -45,3 +45,6 @@ Para isto, ao criar um iHook informando um parâmetro de entrada:
 [code]$titulo = "Titulo Antes do iHook";
 $titulo = $this->ihook->create('welcome', $titulo);[/code]
 Neste exemplo, a variável $titulo será enviada ao seu ihook, que poderá alterá-la e então devolver a variável alterada ao código original para continuar a execução.
+
+[h2]Download[/h2]
+[[File:ihook-0.1.zip]]
