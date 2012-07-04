@@ -328,7 +328,7 @@ users_grid
         <td>&lt;?php echo $user->EMail; ?&gt;</td>
         <td>&lt;?php echo $user->Username; ?&gt;</td>
         <td>
-    <!—any function like edit, delete, etc 
+    <!—any function like edit, delete, etc --&gt;
         </td>
     </tr>
     &lt;?php endforeach; ?&gt;
