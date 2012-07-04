@@ -44,9 +44,10 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * Insanely Fast
 * Lives in harmony, not in competition with other frameworks
 * Uses a combination of data services objects, xml/json
+* Easy and Generic API
 * 5+ Years of Improvements and development growth
 * 50% PHP, 50% JavaScript
-* Easy and Generic API
+* Docs+Samples+Demos+API Available
 * Extendible (through plugins)
 
 <h3>Friendly URLS</h3>
