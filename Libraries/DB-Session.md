@@ -49,7 +49,7 @@ Move the file DB_Session.php in your "application/libraries" directory, and the 
 
 [code]$autoload['core'] = array('database','db_session');[/code]
 
-For CI 1.5 name the library Session.php and change the class Session and the constructor function Session. Then of course autoload or load session.
+For CI 1.5 the init_db_session.php files is not needed.  Simply rename the DB_Session.php file to Session.php and change the class name constructor function to Session. Then of course autoload or load session.
 
 [h3]5/ Inside working[/h3]
 
