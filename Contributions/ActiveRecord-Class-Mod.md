@@ -152,7 +152,7 @@ $member = $this->member
 // $member->user_name
 [/code]
 
-* Implement [b]serialize()[/b] and [b]unserialize()[/b] methods in your own model to serialize data when you save() or update() and unserialize() it when retrieved from the database using find_*() methods. [code] 
+* Implement [b]serialize()[/b] and [b]unserialize()[/b] methods in your own model to serialize data when you save() or update() and unserialize it when retrieved from the database using find_*() methods. [code] 
 function serialize ( &$data )
 {
     if ( property_exists($data,'some_blob'))
