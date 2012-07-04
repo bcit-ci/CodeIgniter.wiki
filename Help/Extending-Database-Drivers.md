@@ -99,3 +99,54 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
 [code]
   $this->db->get_first('sometable');
 [/code]
+
+ 
+[size=4][b]Other Example Functions[/b][/size]
+
+[code]
+      /**
+      * easy to use filter function (instead of using a ton of where's)
+      */
+      function filter($filter=array()){
+        //print_r($filter);
+        foreach($filter as $key=>$value){
+            if(is_int($key)){
+                $this->where($value);
+            }
+            $this->where($key, $value);
+        }
+        return $this;
+      }
+
+
+    /**
+    * nests like, where statements
+    * order in select clause is WHERE - LIKE
+    * so WHERE a=0 OR ((WHERE b=0 AND c LIKE '%me%') OR m LIKE '%us') AND f LIKE '%nobody%
+    * is possible
+    */
+    function nest($kind, $start, $end, $kind2=false){
+        $kind = 'ar_'.$kind;
+        $this->{$kind}[$start-1] = preg_replace('/(^AND )|(^OR )|^/', "$1$2(", $this->{$kind}[$start-1]);
+        if($kind2){
+            $kind = 'ar_'.$kind2;
+        }
+        $this->{$kind}[$end-1] .= ')';
+        return $this;
+    }
+
+      /**
+      * a limit function that takes an array or an integer,
+      * so you always only need one argument
+      */
+      function ulimit($limit){
+       if($limit){
+            if(is_array($limit)){
+                $this->limit($limit[0], $limit[1]);
+            }else{
+                $this->limit($limit);
+            }
+        }
+        return $this;
+      }
+[/code]
