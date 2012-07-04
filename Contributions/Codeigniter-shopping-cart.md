@@ -56,4 +56,4 @@ I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for t
 <p>login name: admin<br />
 password: admin</p>
 
-<a >More articles</a>
+<a href="http://www.okadadesign.no/blog/?p=402">More articles</a>
