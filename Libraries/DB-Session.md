@@ -2,7 +2,7 @@ Code Igniter bundles a session class, working with cookies. Unfortunately, this 
 
 [h3]1/ Using the class[/h3]
 
-This class works with the new and not official CodeIgniter 1.4 !
+This class works with the new CodeIgniter v1.4 !
 
 The usage is the same as the bundled Code Igniter session class. So you use it like :
 
