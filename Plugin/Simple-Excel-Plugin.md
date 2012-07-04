@@ -47,3 +47,5 @@ function _writeRow($row, $h, $isHeader=false) {
 Example usage
 
 [code]to_excel($this->model->getUsersAsArray());[/code]
+
+[[Category:Contributions::Plugins::Files]]
