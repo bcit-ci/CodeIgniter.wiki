@@ -12,12 +12,14 @@ I got pretty sick of this and thus I of re-wrote pretty much CI's entire caching
 Using my code CI now supports [b]several[/b] different ways to cache database queries.
  
 [b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
-
+ 
 [size=4][color=red][b]Note: [/b][/color][/size]
  
-1. Functions ending with [b]"cache_single(…)"[/b] require parameters and run [b]$this->db->cache_off()[/b] automatically once a query has been sent.
-2. Functions ending with [b]"cache_on(…)"[/b] require no parameters (they gather all necessary data themselves). They need to be turned of manually by running [b]$this->db->cache_off()[/b].
-
+1. Functions ending with [b]"cache_single(…)"[/b] have parameters and run [b]$this->db->cache_off()[/b] automatically once a query has been sent.
+(This is due to some technical limitations and might get fixed in future.)
+2. Functions ending with [b]"cache_on(…)"[/b] have no parameters (they gather all necessary data themselves). They need to be turned of manually by running [b]$this->db->cache_off()[/b].
+(They work just the way like CI's [b]"$this->db->cache_on()"[/b] used to)
+ 
 [b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=6]1. [b]Controller[/b][/size]
