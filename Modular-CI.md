@@ -32,6 +32,10 @@ Once the path is set, you can initialize a module by using:
 [code]// Make the "my_module" module available
 $this->load->module('my_module');[/code]
 
+If you have long and complex module names, or if your module name is variable (for example because it is user defined), you can load the module with an alternative object name. This decouples the name of the module as it exists on disk from the objectname used in your code:
+[code]// Make the "my_module_with_a_long_name" module available as 'my_module'
+$this->load->module('my_module_with_a_long_name', 'my_module');[/code]
+
 [i]A module remembers to location it is loaded from. After initializing it, you can change the module path without affecting the access to the modules methods.[/i]
 
 This is all you have to do. From this moment on, all files from this module can be accessed in a way similar to the way you would normally load them. Note that you don't have to load a library or a module before using it. It will be autoloaded as soon as you reference it:
@@ -52,6 +56,19 @@ $this->my_module->helper('test');
 
 // and see if it works
 testhelper();[/code]
+
+
+[b]Library configuration:[/b]
+
+Modular CI supports the standard CodeIgniter way of configuring a module library. Just create a file with the same name as the library in the modules 'config' directory, as documented in the CodeIgniter user guide.
+
+You can also configure the library at runtime, by passing a config array to the library when you load it:
+[code]// define a custom configuration
+$config = array('var1' => 'value1', 'var2' => 'value2');
+
+// load the my_module library testlib with our custom config
+$this->my_module->library->testlib( $config );
+[/code]
 
 
 [b]Routing:[/b]
@@ -89,7 +106,7 @@ $route['(:any)/controller/(.*)'] = 'modulerouter/$1/$2';[/code]
 
 [b]Download:[/b]
 
-[[File:modular_ci_v1.4.zip]]
+[[File:modular_ci_v1.5.zip]]
 
 
 [b]Discuss:[/b]
