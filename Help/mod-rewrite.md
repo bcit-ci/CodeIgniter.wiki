@@ -68,6 +68,9 @@ Note: Most Windows editors will assume that you are attempting to save an .htacc
 
 Note: If your site is placed in subfolder specify the path in the "RewriteBase /subfolder/" line.
 
+Note: When using the above example on some systems it may be necessary to specify the uri_protocol configuration value to achieve reliable results. (Otherwise values with periods that are passed via URI will be converted to underscores in CodeIgniter 1.7.1 eg: some.value becomes some_value)
+[code]$config['uri_protocol'] = 'QUERY_STRING';[/code]
+
 [h3]2. Set $config['index_page']  to an empty string[/h3]
 Open your [code]system/application/config/config.php[/code] and find the line that assigns $config['index_page'] a value, usually:
 [code]$config['index_page'] = "index.php";[/code]
