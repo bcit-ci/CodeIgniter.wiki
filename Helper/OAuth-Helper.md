@@ -1,4 +1,12 @@
 [[Category:Helper::OAuth]]
+
+
+[strong]NOTE: I have moved the code for this project to GitHub the url is:
+[url]https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library[/url]
+Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.[/strong]
+
+
+
 I wrote this helper to assist with OAuth authentication for the youtube api but it should work for any OAuth authentication. All it does is correctly sign your OAuth parameters that should be put in an http header and sent to whatever you are authenticating against.
 
 One thing to note. It seems that google does not correctly build their HMAC-SHA1 hashes so if you are authenticating with them it is recommended that you use RSA-SHA1. Visit this link: 
