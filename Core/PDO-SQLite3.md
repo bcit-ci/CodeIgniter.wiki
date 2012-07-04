@@ -5,13 +5,13 @@
 Since there have been some (justifiable) complaints about the length of this page ... AND since the approach has been 'broken', as of CodeIgniter 1.7 (or so), I'll attempt to trim the page, especially removing the printed version of the old code (If one wants to see it, one can see the files to be downloaded.).
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
-<ul>
-<li> Download the CodeIgniter Wiki file: [code] pdo_sqlite_driver.zip [/code] </li>
-<li> Create a /pdo/ subdirectory, as in: [code] CodeIgniter/system/database/drivers/pdo/ [/code] </li>
-<li> Unzip pdo_sqlite_driver.zip into the new [code] /pdo/ [/code] directory. </li>
-<li> Un-comment the PHP5 PDO database interface drivers; [code]extension=php_pdo.dll[/code] and [code]extension=php_pdo_sqlite.dll[/code] in PHP.ini </li> 
-<li> re-start the web server e.g. Apache. </li>
-</ul>
+[ul]
+[li] Download the CodeIgniter Wiki file: [code] pdo_sqlite_driver.zip [/code] [/li]
+[li] Create a /pdo/ subdirectory, as in: [code] CodeIgniter/system/database/drivers/pdo/ [/code] [/li]
+[li] Unzip pdo_sqlite_driver.zip into the new [code] /pdo/ [/code] directory. [/li]
+[li] Un-comment the PHP5 PDO database interface drivers; [code]extension=php_pdo.dll[/code] and [code]extension=php_pdo_sqlite.dll[/code] in PHP.ini [/li]
+[li] re-start the web server e.g. Apache. [/li]
+[/ul]
 
 That's it for the setup.  The rest of this article explains the derivation of the above files and includes some getting started ideas.
 
