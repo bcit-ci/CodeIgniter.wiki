@@ -9,7 +9,7 @@ Place jquery_helper.php in your application/helpers/ folder.
 You'll also need these asset files (or your own local copies):
         
         
-        http://jqueryui.com/latest/themes/base/ui.all.css" rel="stylesheet
+        http://jqueryui.com/latest/themes/base/ui.all.css
         http://code.jquery.com/jquery-latest.js
         http://jqueryui.com/latest/ui/ui.core.js
         http://jqueryui.com/latest/ui/ui.draggable.js
