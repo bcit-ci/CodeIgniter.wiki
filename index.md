@@ -31,6 +31,11 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [url=/wiki/Miscellaneous]Miscellaneous[/url]
 [/color][/style]
 
+[style=" style="display:block;float:left;width:33%]
+[color=black;cursor:pointer;font-weight:bold]Quick Links[/color]
+[color=inherited;display:block;margin-left:1em]
+[url=/wiki/Summary_of_Resources_Libraries_Helpers_Plugins.../]Summary of Resources Libraries Helpers Plugins[/url]
+[/color][/style]
 [color=inherited;clear:both;display:block][/color]
 
 [h3]Policies and guidelines[/h3]
