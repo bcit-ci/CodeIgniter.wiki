@@ -48,7 +48,7 @@ We create three models:
 [h4]Joining related[/h4]
 Let's imaging we need to list all books in the database by specifying their name and genre. There is nothing simpler:
 [code]$this->load->model('book');
-$books = $this->book->joining_genres->find_all();
+$books = $this->book->joining_genres()->find_all();
 echo '<ul>';
 foreach($books as $book)
     echo '<li>'.$book->name.' ('.$book->genre_name.')</li>';
@@ -58,7 +58,7 @@ If you have more than one table your table [b]belongs_to[/b], instead of joining
 [h4]Counting related[/h4]
 OK, you've got your list. You will probably need a list of all genres to navigate it (i.e. filter the list). It's simple:
 [code]$this->load->model('genre');
-$genres = $this->genre->counting_books->find_all();
+$genres = $this->genre->counting_books()->find_all();
 echo '<ul>';
 foreach($genres as $genre)
     echo '<li>'.$genre->name.' ('.$genre->num_books.')</li>';
@@ -67,7 +67,7 @@ echo '</ul>';[/code]
 [h4]Concatenating related[/h4]
 Let us enhance the first example. We are going to display all books' authors now. Previously, we needed to call fetch_related_authors() for each foreach iteration, which is not wise performance wise.
 [code]$this->load->model('book');
-$books = $this->book->joining_genres->concatenating_authors('name')->find_all();
+$books = $this->book->joining_genres()->concatenating_authors('name')->find_all();
 echo '<ul>';
 foreach($books as $book)
     echo '<li>'.$book->name.' by '.$book->authors.' ('.$book->genre_name.')</li>';
