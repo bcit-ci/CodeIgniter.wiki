@@ -8,8 +8,8 @@ faster
 customizable whit css
 easy implementation in CI.
 
-<b>Implementation</b>
 
+<b>Implementation</b>
 
 In your <b>View:</b>Put this code for javascript.
 [code]
