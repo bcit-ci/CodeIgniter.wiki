@@ -15,7 +15,7 @@ New Download Location:
 Latest Preview: 5.0-Beta3 AJAXFW_4CI_5.0-Beta3.zip
 [/quote]
 
-[b]Mirrors Download here:[/b]
+[b]Mirrors Download:[/b]
 [quote]
 [b]Current Version 4.2[/b] AJAXFW4.2_4CI_1.6.zip 
 
