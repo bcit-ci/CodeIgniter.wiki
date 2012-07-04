@@ -34,7 +34,7 @@ class Layout
 }
 ?&gt; 
 
-<b>In Your Controller:<b>
+<b>In Your Controller:</b>
 
 <u>Place this in the Controllers Parent Constructor:</u>
 
