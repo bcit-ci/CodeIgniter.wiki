@@ -1,3 +1,5 @@
+[[Category:Libraries::Session]]
+
 Native_session library was written for those who prefer to use native PHP session handling features over the original CI session implementation and require additional security.
 
 [h3] Benefits over CI_Session [/h3]
@@ -293,5 +295,3 @@ $obj->ci_is_loaded[] = 'session';
 
 ?&gt;
 [/code]
-
-[[Category:Libraries]]
