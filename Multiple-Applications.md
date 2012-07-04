@@ -34,7 +34,7 @@ Duplicate the contents of your [color=blue]/application/[/color] folder, and put
 
 You would need one index.php file per application, and you would simply update the [color=blue]$application_folder[/color] variable in each to point to the respective folder.
 
-The disadvantage of this application is that your applications are still inside of the system folder, so upgrading must be done carefully. You can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
+The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. You can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
 
 A better way would be to move the applications out of the system folder.
 
@@ -79,3 +79,13 @@ Therefore, you can technically move your entire [color=blue]/system/[/color] and
 /webroot/
     index.php
 [/code]
+Another step that I take is keeping the CodeIgniter_x.x.x folder as part of my layout, so I always know which version I have installed. Instead of just [color=blue]/system/[/color], I instead use [color=blue]CodeIgniter_x.x.x/system/[/color], as shown here:
+[code]
+/CodeIgniter_x.x.x/
+    /system/
+/application/
+    /frontend/
+    /backend/
+[/color]
+
+This lets you download and drop in a new CodeIgniter_x.x.x without disturbing any of your files. Then, just update index.php to point to the new one, follow any other Upgrade steps you need to take, and you're done. Simply remove the old CodeIgniter version.
