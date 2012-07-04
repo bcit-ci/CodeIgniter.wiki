@@ -155,8 +155,7 @@ Note: Uses CI 1.6 activerecord syntax and PHP5 syntax
 [/code]
 
 <h2>Support</h2>
-Pls visit the 
-[url=http://codeigniter.com/forums/viewthread/70541/]codeignitor forum [/url]
+Pls visit the [url=http://codeigniter.com/forums/viewthread/70541/]codeignitor forum [/url]
 
 
 [[Category:Session]]
