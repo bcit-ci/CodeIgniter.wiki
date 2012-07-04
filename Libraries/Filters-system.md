@@ -68,6 +68,8 @@ To enable the filter system system/base/CodeIgniter.php had to be changed:
  - line 183 runs before() section of the filters
  - line 200 runs after() section of the filters
 
+For the source code of changes in the CodeIgniter.php see below - section [i] Excerpt from the changed CodeIgniter.php [/i]
+
 [h3] Filter configuration file [/h3]
 
 Example filter configuration file with some technical info (system/application/config/filter.php):
