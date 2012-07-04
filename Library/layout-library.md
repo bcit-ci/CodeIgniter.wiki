@@ -40,7 +40,7 @@ class Layout
 
 <u>Place this in the Controllers Constructor:</u>
 [code]
-$this->load->library(‘layout’, ‘layout_main’);
+$this->load->library('layout', 'layout_main');
 [/code]
 
 <u>Place this in the Controllers Methods:</u>
