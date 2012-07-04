@@ -26,7 +26,7 @@ All of the sample code assumes you ARE NOT using a .htaccess file, and also assu
 /*
 * This file replaces the need for gateway.php
 * setup netConnection to '/index.php/amf_gateway'
-* @Author Phil Palmieri ppalmieri@page12.com
+* @Author Phil Palmieri ppalmieri [at] page12.com
 */
 class Amf_gateway extends Controller
 {
@@ -55,7 +55,7 @@ class Amf_gateway extends Controller
 /*
 * This file is a service for AMFPHP - called from flash
 * This extends your existing model to give flash access to all its methods
-* @Author Phil Palmieri ppalmieri@page12.com
+* @Author Phil Palmieri ppalmieri [at] page12.com
 */
 //Load CI DB Instance since we are not coming through index.php
 require_once('amfci_db.php');
@@ -85,7 +85,7 @@ class your_model_service extends your_model
 /*
 * This file is the new amfphp library for CI
 * It it loaded from the amf_gateway controller, and binds all of it together
-* @Author Phil Palmieri ppalmieri@page12.com
+* @Author Phil Palmieri ppalmieri [at] page12.com
 */
 class Amfci
 {
