@@ -18,7 +18,7 @@ Modules::run() output is buffered, so any data returned or output directly from 
 Controllers can be loaded as class variables of other controllers using $this->load->module(’module/controller’); or simply $this->load->module(’module’); if the controller name matches the module name. 
  
  
-Any loaded module controller can then be used like a library, ie: $this->module_controller->do_something(), but it has access to its own models and libraries independently from the caller.
+Any loaded module controller can then be used like a library, ie: $this->module_controller->method(), but it has access to its own models and libraries independently from the caller.
  
  
 All module controllers are accessible from the URL via module/controller/method or simply module/method if the module and controller names match. 
@@ -39,9 +39,9 @@ Download version 4.3: [[File:modular_extensions_4305.zip]]
 [h3]Notes[/h3]
 Controllers may be loaded from application/controllers subdirectories.
 
- 
 Controllers may also be loaded from module/controllers subdirectories.
- 
+  
+Resources may be cross loaded between modules. ie: $this->load->model('module/model');
  
 Use application/libraries/MX_Controller.php to contain controller base classes
 instead of using MY_Controller.
