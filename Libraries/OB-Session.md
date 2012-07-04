@@ -1,4 +1,5 @@
 [[Category:Libraries::Session]]
+[[Category:Session]]
 An attempt to provide the best of all possible session worlds.
 
 This replacement class for Code Igniter session library borrows from ideas presented in [[Native_session]] and [[DB_session]].
