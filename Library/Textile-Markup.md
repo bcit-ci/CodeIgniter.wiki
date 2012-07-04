@@ -2,24 +2,17 @@
 
 [url=http://textism.com/tools/textile/]Textile[/url] is a lightweight markup language originally developed by Dean Allen and billed as a "humane Web text generator". Textile converts its marked-up text input to valid, well-formed XHTML and also inserts character entity references for apostrophes, opening and closing single and double quotation marks, ellipses and em dashes.
 
-Integrating [url=http://jimandlissa.com/project/textilephp]TextilePHP[/url] it in to Code Igniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
+Previously, the use of [url=http://jimandlissa.com/project/textilephp]TextilePHP[/url] was the recommended way to get Textile for use with CI. However, TextilePHP now seems to be defunct. You might think that downloading Textile from the [url=http://textile.thresholdstate.com/]Textile homepage[/url] would seem like a good option, but the Textile version 2.0 available for download from the Textile homepage is outdated and contains at least one bug relating to outputting lists.
+
+For the most up to date Textile, download the latest [url=http://textpattern.com/download]Textpattern[/url], extract the files and grab the classTextile.php file. Even though this file is also designated as version 2.0 it is in fact newer than the one that you get from the Textile homepage and works better.
+
+Integrating Textile it in to Code Igniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
 
 [h3]Textile as a CI Library[/h3]
 
-To use Textile in Code Igniter is very simple - just take the [b]Textile.php[/b] file from the TextilePHP release and drop it in to your [b]application/libraries[/b] folder. Then, make one modification to supress the "Undefined index" notices in the actual [b]Textile.php[/b] file as shown below.
+To use Textile in Code Igniter is very simple - just take the [b]classTextile.php[/b] file, rename it to [b]Textile.php[/b] and drop it in to your [b]application/libraries[/b] folder.
 
-At around line 186 is the function declaration.
-
-[code]function Textile($options = array()) {
-  $this->options = $options;
-  ...
-  ...[/code]
-
-Insert the following line immediately beneath the function declaration line, and before [b]$this->options[/b] is set:
-
-[code]error_reporting(E_ALL ^ E_NOTICE);[/code]
-
-A final modification you should make is adding the following line immediately after the opening &lt;?php tag:
+Add the following line immediately after the opening &lt;?php tag:
 
 [code]if (!defined('BASEPATH')) exit('No direct script access allowed');[/code]
 
