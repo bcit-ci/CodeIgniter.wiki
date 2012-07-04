@@ -3,17 +3,17 @@ I wrote this helper to assist with OAuth authentication for the youtube api but 
 
 One thing to note. It seems that google does not correctly build their HMAC-SHA1 hashes so if you are authenticating with them it is recommended that you use RSA-SHA1. Visit this link: 
 
-http://code.google.com/apis/gdata/docs/auth/authsub.html#Registered 
+[url]http://code.google.com/apis/gdata/docs/auth/authsub.html#Registered[/url]
 
 to learn how to create an RSA-SHA1 certificate that you can upload to google.
 
 Here is the OAuth section of the youtube api: 
 
-http://code.google.com/apis/youtube/2.0/developers_guide_protocol_oauth.html
+[url]http://code.google.com/apis/youtube/2.0/developers_guide_protocol_oauth.html[/url]
 
 And here is a helpful tool google provides to see what your OAuth header should look like: 
 
-http://googlecodesamples.com/oauth_playground/
+[url]http://googlecodesamples.com/oauth_playground/[/url]
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -201,3 +201,5 @@ Play around with this helper and let me know what you think.
 -UPDATE: Fixed issue where oauth_token_secret was not getting hashed with consumer_secret for HMAC signatures. Also changed some wording that could be confusing.
 
 -UPDATE: Added OAUTH_ALGORITHM object to avoid having to type out the algorithms each time, thus decreasing a chance for (very difficult to detect) errors.
+
+-UPDATE: Made links real links.
