@@ -34,7 +34,7 @@ Doctrine_Manager::getInstance()->setAttribute('model_loading', 'conservative');
 
 This is pieced together from the sandbox example and uses the default MAMP database settings. You'll probably need to change at least the MySQL settings but possibly the paths as well.
 
-[h3]2. Install the custom loader[/h3]
+[h3]3. Install the custom loader[/h3]
 
 In `system/application/libraries/` you'll need to edit `MY_Loader.php`. If the file doesn't exist create it with the following shell:
 
@@ -43,7 +43,7 @@ class MY_Loader extends CI_Loader {
 }
 [/code]
 
-Then add the `doctrine()` method to the `MY_Loader` class.
+Then, once you have a `MY_Loader.php` add the `doctrine()` method to the `MY_Loader` class. After you're done it should resemble the following:
 
 [code]
 class MY_Loader extends CI_Loader {
@@ -62,5 +62,42 @@ class MY_Loader extends CI_Loader {
         
         return new Doctrine_Migration;
     }
+}
+[/code]
+
+[h3]4. Using Doctrine[/h3]
+
+Now that Doctrine is installed you'll have to set up your database tables and models manually. You can read the documentation to use the command line to automatically create things via YML, but in effect you'll need something like the following in your model (you should be able to guess the MySQL table based on the hasColumn calls):
+
+[code]
+class Song extends Doctrine_Record {
+    public function setTableDefinition() {
+        $this->setTableName('library');
+        $this->hasColumn('id', 'integer', 4, array('type' => 'integer', 'length' => 4, 'primary' => true, 'autoincrement' => true));
+        $this->hasColumn('artist', 'string', 255, array('type' => 'string', 'length' => 255));
+        $this->hasColumn('song', 'string', 255, array('type' => 'string', 'length' => 255));
+    }
+    
+    public function setUp() {
+        
+    }
+}
+[/code]
+
+With that set up you can use Song in your controller as so:
+
+[code]
+class Welcome extends Controller {
+    
+    function Welcome() {
+        parent::Controller();    
+    }
+    
+    function index() {
+        $this->load->doctrine('song');
+        $this->song->findAll();
+        $this->song->find(1);
+    }
+    
 }
 [/code]
