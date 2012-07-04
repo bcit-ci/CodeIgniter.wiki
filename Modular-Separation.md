@@ -1,3 +1,6 @@
+[h3]Current version[/h3]
+[[File:Modular_Separation_2.1.zip | Modular Separation 2.1]]
+
 [b]Forum Thread:[/b] http://codeigniter.com/forums/viewthread/46669/
 [b]Last update[/b] 29-08-2007
 
