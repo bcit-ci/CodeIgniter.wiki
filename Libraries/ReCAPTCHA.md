@@ -3,10 +3,11 @@
 
 This is a CI implementation of the ReCAPTCHA server (http://www.recaptcha.net)
 
-There are two files needed:
+There are three files needed:
 
 1.  /application/config/recaptcha.php
 2.  /application/libraries/Recaptcha.php
+3.  /application/views/recaptcha.php
 
 config:
 [code]
@@ -15,7 +16,8 @@ $config['recaptcha'] = array(
   'private'=>'your_key_here',
   'RECAPTCHA_API_SERVER' =>'http://api.recaptcha.net',
   'RECAPTCHA_API_SECURE_SERVER'=>'https://api-secure.recaptcha.net',
-  'RECAPTCHA_VERIFY_SERVER' =>'api-verify.recaptcha.net'
+  'RECAPTCHA_VERIFY_SERVER' =>'api-verify.recaptcha.net',
+  'theme' => 'red'
 );
 [/code]
 
@@ -154,7 +156,7 @@ class Recaptcha {
        $errorpart = "&amp;error=" . $error;
     }
     
-    return $this->object->load->view('snippets/recaptcha',array('server'=>$server,'key'=>$this->_rConfig['public'],'errorpart'=>$errorpart),true);
+    return $this->object->load->view('snippets/recaptcha',array('server'=>$server,'key'=>$this->_rConfig['public'],'theme'=>$this_rConfig['theme'],'errorpart'=>$errorpart),true);
     
   }
 
@@ -218,80 +220,23 @@ class Recaptcha {
   }
 
 }
-
-
-
-function _recaptcha_aes_pad($val) {
-    $block_size = 16;
-    $numpad = $block_size - (strlen ($val) % $block_size);
-    return str_pad($val, strlen ($val) + $numpad, chr($numpad));
-}
-
-/* Mailhide related code */
-
-function _recaptcha_aes_encrypt($val,$ky) {
-    if (! function_exists ("mcrypt_encrypt")) {
-        die ("To use reCAPTCHA Mailhide, you need to have the mcrypt php module installed.");
-    }
-    $mode=MCRYPT_MODE_CBC;   
-    $enc=MCRYPT_RIJNDAEL_128;
-    $val=_recaptcha_aes_pad($val);
-    return mcrypt_encrypt($enc, $ky, $val, $mode, "\\\\\\\\");
-}
-
-
-function _recaptcha_mailhide_urlbase64 ($x) {
-    return strtr(base64_encode ($x), '+/', '-_');
-}
-
-/* gets the reCAPTCHA Mailhide url for a given email, public key and private key */
-function recaptcha_mailhide_url($pubkey, $privkey, $email) {
-    if ($pubkey == '' || $pubkey == null || $privkey == "" || $privkey == null) {
-        die ("To use reCAPTCHA Mailhide, you have to sign up for a public and private key, " .
-             "you can do so at <a href='http://mailhide.recaptcha.net/apikey'>http://mailhide.recaptcha.net/apikey</a>");
-    }
-    
-
-    $ky = pack('H*', $privkey);
-    $cryptmail = _recaptcha_aes_encrypt ($email, $ky);
-    
-    return "http://mailhide.recaptcha.net/d?k=" . $pubkey . "&c;=" . _recaptcha_mailhide_urlbase64 ($cryptmail);
-}
-
-/**
- * gets the parts of the email to expose to the user.
- * eg, given johndoe@example,com return ["john", "example.com"].
- * the email is then displayed as john...@example.com
- */
-function _recaptcha_mailhide_email_parts ($email) {
-    $arr = preg_split("/@/", $email );
-
-    if (strlen ($arr[0]) <= 4) {
-        $arr[0] = substr ($arr[0], 0, 1);
-    } else if (strlen ($arr[0]) <= 6) {
-        $arr[0] = substr ($arr[0], 0, 3);
-    } else {
-        $arr[0] = substr ($arr[0], 0, 4);
-    }
-    return $arr;
-}
-
-/**
- * Gets html to display an email address given a public an private key.
- * to get a key, go to:
- *
- * http://mailhide.recaptcha.net/apikey
- */
-function recaptcha_mailhide_html($pubkey, $privkey, $email) {
-    $emailparts = _recaptcha_mailhide_email_parts ($email);
-    $url = recaptcha_mailhide_url ($pubkey, $privkey, $email);
-    
-    return htmlentities($emailparts[0]) . "@" . htmlentities ($emailparts [1]);
-
-}  
 ?&gt;
 [/code]
 
+view:
+[code]
+
+  var RecaptchaOptions = { 
+    theme:"&lt;?= $theme ?&gt;"
+  };
+
+
+<noscript>
+        &lt;iframe src="&lt;?= $server ?&gt;/noscript?k=&lt;?= $key.$errorpart ?&gt;" height="300" width="500" frameborder="0"&gt;&lt;/iframe&gt;<br/>
+        &lt;textarea name="recaptcha_challenge_field" rows="3" cols="40"&gt;&lt;/textarea&gt;
+        &lt;input type="hidden" name="recaptcha_response_field" value="manual_challenge"/&gt;
+</noscript>
+[/view]
 Usage:
 
 In your controller, you do the following:
