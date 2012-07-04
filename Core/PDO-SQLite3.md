@@ -870,7 +870,7 @@ Enjoy ...
     }
 [/code]
 
-[h4]A 'gotcha' to look out for[/h4]
+[h4]A 'gotcha' to look out for - Windows Only[/h4]
 This code is great, but a thing to look out for for any 'newbs' to PHP/CodeIgniter/Sqlite3/PDO(like myself)...
 
 You may have a situation where you get an unexplainable error message of [pre]SQLSTATE[HY000] [14] unable to open database file[/pre]
