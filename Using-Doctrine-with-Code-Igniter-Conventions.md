@@ -20,7 +20,7 @@ Create a new file in `system/application/config/` named `doctrine.php`. This fil
 define('DOCTRINE_PATH', APPPATH . 'libraries' . DIRECTORY_SEPARATOR . 'doctrine' . DIRECTORY_SEPARATOR . 'lib');
 define('DATA_FIXTURES_PATH', APPPATH . DIRECTORY_SEPARATOR . 'data' . DIRECTORY_SEPARATOR . 'fixtures');
 define('MODELS_PATH', APPPATH . 'models');
-define('MIGRATIONS_PATH', APPPATH . 'MIGRATIONS');
+define('MIGRATIONS_PATH', APPPATH . 'migrations');
 define('SQL_PATH', APPPATH . DIRECTORY_SEPARATOR . 'data' . DIRECTORY_SEPARATOR . 'sql');
 define('YAML_SCHEMA_PATH', APPPATH . DIRECTORY_SEPARATOR . 'schema');
 
@@ -60,7 +60,7 @@ class MY_Loader extends CI_Loader {
             return $ci->{$table};
         }
         
-        return new Doctrine_Migration;
+        return new Doctrine_Migration(MIGRATIONS_PATH);
     }
 }
 [/code]
