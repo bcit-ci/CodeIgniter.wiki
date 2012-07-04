@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[[File:ci_czech_1.7.0.zip|Version 1.7.0]] translated by bretik (UTF8)
 [url=http://file.pulc.eu/ci_czech_1.6.3.zip]Version 1.6.3[/url] translated by Petr Pulc (UTF8)
 [[File:czech.zip|Version 1.6.2]] translated by bretik (Note: mixed UTF8 & CP1250)
 [/quote]
