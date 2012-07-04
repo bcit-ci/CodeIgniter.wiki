@@ -20,6 +20,10 @@ Insert the following line immediately beneath the function declaration line, and
 
 [code]error_reporting(E_ALL ^ E_NOTICE);[/code]
 
+A final modification you should make is adding the following line immediately after the opening &lt;?php tag:
+
+[code]if (!defined('BASEPATH')) exit('No direct script access allowed');[/code]
+
 Textile is now ready to load into your controllers and models or in [b]config/autoload.php[/b].
 
 [h3]Using Textile - basic example[/h3]
