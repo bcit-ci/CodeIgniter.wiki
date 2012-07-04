@@ -47,6 +47,31 @@ $this->spaw->show() is what does the magic.
 
 There are many, many other configurable options (width, height, stylehseet to use, toolbar config, etc) and can be set with SPAW's default static methods. Just remember to replace [CODE]$spaw->[/CODE] with [CODE]$this->spaw[/CODE]
 
+[h2]Multi-tabs function call[/h2]
+Spaw can manage multiple tabs. To get it to work in your CI application, you must add a line into your controller.
+
+Here is what need to be in your controller for 2 tabs:
+
+[code]
+// use $row->content_english for database polled content
+// add wysiwyg_path_images and wysiwyg_path_swf to your config file
+// to tell SPAW where to put your files.
+
+$config    = array('name' => 'link_content_english',
+    'content'    => $content_english,
+    'caption'    => 'English',
+    'wysiwyg_path_images'    => $this->config->item('wysiwyg_path_images'),
+    'wysiwyg_path_swf'    => $this->config->item('wysiwyg_path_swf'),
+    'default_width', '280px');
+$this->load->library('spaw', $config);
+$this->spaw->addPage(new SpawEditorPage("link_content_french","link_content_french",$content_french); 
+
+// I learned from experience that you need to set the first 2 parameters
+// to identical values for the editor to work multi tabs...
+
+[/CODE]
+
+
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
