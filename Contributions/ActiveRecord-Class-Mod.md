@@ -109,12 +109,14 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 * CodeIgniter's own ActiveRecord library is no longer required. Use  [b]where()[/b], [b]like()[/b], [b]having()[/b], [b]limit()[/b], [b]group_by()[/b], order_by() methods to set query clauses, group and sort.
 
 * You can [b]count[/b],[b]sum[/b],[b]average[/b],[b]concatenate[/b] any number of columns. You can also count only those records that satisfy an arbitrary condition.[code]
+
 $this->book
     ->concatenate_authors('name');    // $record->author_names           
     ->concatenate_genres('name');     // $record->genre_names
     ->count_orders('id','YEAR(NOW()) = YEAR(book_orders.date_placed)','this_year'); // $record->orders_count_this_year
     ->sum_stock('quantity','stock');  // $record->stock_quantity_sum
     ->find_all();
+
 [/code]
 
 * You can no longer create() a record. Use the following pattern instead: [code]
