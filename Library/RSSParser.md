@@ -1,7 +1,8 @@
 I have created this page to document the RSSParser library I have put together. I wanted to add RSS items and couldn't find anything to achieve this and so have put this together for anyone else that would like it.
 
-The RSS parsing was adapted closely from here (http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-sim
-ple-way) (I can't get the url bbcode to work however I try!).
+The RSS parsing was adapted closely from here
+(http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-simple-way)
+(I can't get the url bbcode to work however I try!).
 
 
 Because the class is loading an externally hosted file performance van very wildly so I have added some simple caching into the class.
@@ -75,7 +76,7 @@ class RSSParser
     // Constructor      //
     // ================ //
     function RSSParser($params) {
-          $this->CI = &get_instance();
+          $this->CI = &get;_instance();
           $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? BASEPATH.'cache/' : $this->CI->config->item('cache_path');
 
           //$this->cache_dir = '/system/cache';
