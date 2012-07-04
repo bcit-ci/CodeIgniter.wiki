@@ -120,4 +120,4 @@ $this->carabiner->empty_cache('js');
 $this->carabiner->empty_cache();[/code]
 
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/105693/]Ignited Code thread[/url].
+Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/105693/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.2.zip]].
