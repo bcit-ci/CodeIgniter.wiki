@@ -91,6 +91,13 @@ ctrl/meth1,meth2 - requests to the methods 'meth1' and 'meth2' of the controller
 
 The combination of 'exclude' and '*' means that the filter will be never applied.
 
+To apply specified filter twice or more times in one filter chain use the following syntax:
+
+[code]
+$filter['cache'][] = array('include', array('/'), array('cache_timeout' => 60));
+$filter['cache'][] = array('include', array('/news'), array('cache_timeout' => 1));
+[/code]
+
 
 [h3] Filters installation [/h3]
 
@@ -170,7 +177,7 @@ Example filter configuration file &#40;system/application/config/filter.php&#41;
 |
 */
 
-$filter['auth'] = array('exclude', array('/', 'login/*'));
+$filter['auth'] = array('exclude', array('/', 'login/*'), array());
 ?&gt;
 [/code]
 
