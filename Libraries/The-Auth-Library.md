@@ -14,6 +14,8 @@ The best thing about The Auth Library is that you don't need to write any code t
 
 [url=http://programmersvoice.com/codeigniter/the-easiest-authentication-library-for-codeigniter]Click here to see the blog post describing the library and a tutorial on how to use it.[/url]
 
+THE LINK IS DEATH !!!!
+
 [[Category:Libraries::Community]]
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
