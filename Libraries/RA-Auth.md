@@ -1,4 +1,7 @@
-An authenication library from systemsos (Version 1.0) working
+An authenication library from systemsos (Version 1.0) working.
+
+Originally introduced here: [url]http://codeigniter.com/forums/viewthread/71537/[/url]
+
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
