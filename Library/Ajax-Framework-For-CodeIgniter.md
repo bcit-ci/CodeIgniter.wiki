@@ -6,10 +6,26 @@
 
 A very basic but powerful implementation of Ajax Framework that complements Codeigniter.
 
-<h3>Download here:</h3>
+New Download Location:
+[b]Download here[/b]
 [quote]
-[url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/list[/url]
+[b]Current Version 4.2[/b] AJAXFW4.2_4CI_1.6.zip 
+https://sourceforge.net/projects/cjax/files/CodeIgnater/
+
+Latest Preview: 5.0-Beta3 AJAXFW_4CI_5.0-Beta3.zip
 [/quote]
+
+[b]Mirrors Download here:[/b]
+[quote]
+[b]Current Version 4.2[/b] AJAXFW4.2_4CI_1.6.zip 
+
+http://code.google.com/p/ajax-framework-for-codeigniter/downloads/list
+
+[b]Latest Preview: 5.0-Beta3[/b] AJAXFW_4CI_5.0-Beta3.zip
+[/quote]
+
+
+
 
 Cjax Framework separates your ajax controllers from your regular controllers. While your normal controllers reside in application/controllers, your ajax controllers will reside in application/response.
 
