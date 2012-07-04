@@ -62,38 +62,41 @@ Using this class, the cookie only stores a unique session identifier. Everything
 [code]
 &lt;?php
 /**
-* The EckoTools Session Library
-*
-* @package The EckoTools Session Library
-* @category Libraries
-* @author Hartmut König (h.koenig@eckotools.com)
-* @link http://www.okidoe.de
-* @version 1.0.0
-* @copyright Hartmut König 2009
-*
-*  A class to handle sessions by using a mySQL database for session related data storage providing better
-*  security then the default session handler used by PHP with added protection against Session Hijacking & Fixation 
-*  including the flashdata-Feature of CI. It don't use Browser or IP to identify the user. Instead I generate a 
-*     fingerprint of different seldom changing data (@link _generate_fingerprint) 
-*
-*  To prevent session hijacking, don't forget to use the {@link regenerate_id} method whenever you do a
-*  privilege change in your application
-*
-*  -- 
-*  -- MYSQL: Table structure for table `ci_sessions`
-*  -- 
-*  
-    CREATE TABLE `ci_sessions` (
-      `session_id` varchar(32) NOT NULL default '',
-      `fingerprint` varchar(32) NOT NULL default '',
-      `session_data` blob NOT NULL,
-      `session_expire` int(11) NOT NULL default '0',
-      PRIMARY KEY  (`session_id`)
-    ) ENGINE=MyISAM DEFAULT CHARSET=latin1; 
-*
-*
-*  This class is an adaptation between the original CI Sessions, Native Sessions and my own coding
-*
+ The EckoTools Session Library
+
+ @package The EckoTools Session Library
+ @category Libraries
+ @author Hartmut König (h.koenig@eckotools.com)
+ @link http://www.okidoe.de
+ @version 1.0.0
+ @copyright Hartmut König 2009
+
+ A class to handle sessions by using a mySQL database for session related
+ data storage providing better security then the default session handler 
+ used by PHP with added protection against Session Hijacking & Fixation 
+ including the flashdata-Feature of CI. It don't use Browser or IP to identify 
+ the user. Instead I generate a fingerprint of different seldom changing data 
+ (@link _generate_fingerprint) 
+
+ To prevent session hijacking, don't forget to use the {@link regenerate_id} 
+ method whenever you do a privilege change in your application
+
+  -- 
+  -- MYSQL: Table structure for table `ci_sessions`
+  -- 
+  
+CREATE TABLE `ci_sessions` (
+  `session_id` varchar(32) NOT NULL default '',
+  `fingerprint` varchar(32) NOT NULL default '',
+  `session_data` blob NOT NULL,
+  `session_expire` int(11) NOT NULL default '0',
+  PRIMARY KEY  (`session_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1; 
+
+
+  This class is an adaptation between the original CI Sessions, Native Sessions 
+  and my own coding
+
 */
 
 error_reporting(E_ALL);
@@ -108,40 +111,40 @@ class CI_Session
    *
    *  There is no need to call start_session() after instantiating this class
    *
-   *  @param  integer     $gc_maxlifetime     (optional) the number of seconds after which data will be seen as 'garbage' and
-   *                                          cleaned up on the next run of the gc (garbage collection) routine
+   *  $gc_maxlifetime    (optional) the number of seconds after which data will be seen as 'garbage' and
+   *                     cleaned up on the next run of the gc (garbage collection) routine
+   *                     
+   *                     Default is specified in php.ini file
+   *                     
+   *  $gc_probability    (optional) used in conjunction with gc_divisor, is used to manage probability that
+   *                     the gc routine is started. the probability is expressed by the formula
+   *                     
+   *                     probability = $gc_probability / $gc_divisor
+   *                     
+   *                     So if $gc_probability is 1 and $gc_divisor is 100 means that there is
+   *                     a 1% chance the the gc routine will be called on each request
+   *                     
+   *                     Default is specified in php.ini file
+   *                     
+   *  $gc_divisor        (optional) used in conjunction with gc_probability, is used to manage probability
+   *                     that the gc routine is started. the probability is expressed by the formula
+   *                     
+   *                     probability = $gc_probability / $gc_divisor
+   *                     
+   *                     So if $gc_probability is 1 and $gc_divisor is 100 means that there is
+   *                     a 1% chance the the gc routine will be called on each request
+   *                     
+   *                     Default is specified in php.ini file
+   *                     
+   *  $security_code     (optional) the value of this argument is appended to the fingerprint before
+   *                     creating the md5 hash out of it. this way we'll try to prevent fingerprint
+   *                     spoofing
+   *                     
+   *                     Default is 'LeouOeEkKpvSnD-YCHd5ogt3y'
+   *                     
+   *  $table_name        (optional) You can change the name of that table by setting this property
    *
-   *                                          Default is specified in php.ini file
-   *
-   *  @param  integer     $gc_probability     (optional) used in conjunction with gc_divisor, is used to manage probability that
-   *                                          the gc routine is started. the probability is expressed by the formula
-   *
-   *                                          probability = $gc_probability / $gc_divisor
-   *
-   *                                          So if $gc_probability is 1 and $gc_divisor is 100 means that there is
-   *                                          a 1% chance the the gc routine will be called on each request
-   *
-   *                                          Default is specified in php.ini file
-   *
-   *  @param  integer     $gc_divisor         (optional) used in conjunction with gc_probability, is used to manage probability
-   *                                          that the gc routine is started. the probability is expressed by the formula
-   *
-   *                                          probability = $gc_probability / $gc_divisor
-   *
-   *                                          So if $gc_probability is 1 and $gc_divisor is 100 means that there is
-   *                                          a 1% chance the the gc routine will be called on each request
-   *
-   *                                          Default is specified in php.ini file
-   *
-   *  @param  string      $security_code      (optional) the value of this argument is appended to the fingerprint before
-   *                                          creating the md5 hash out of it. this way we'll try to prevent fingerprint
-   *                                          spoofing
-   *
-   *                                          Default is 'LeouOeEkKpvSnD-YCHd5ogt3y'
-   *
-   *  @param  string      $table_name         (optional) You can change the name of that table by setting this property
-   *
-   *                                          Default is 'ci_sessions'
+   *                  Default is 'ci_sessions'
    *
    *  @return void
    */
