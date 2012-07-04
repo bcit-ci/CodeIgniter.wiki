@@ -43,7 +43,7 @@ class Test extends Controller
     function index()
     {
         $this->load->phxview->RenderView('testphxview');
-        $this->load->phxview->RenderLayout('deafult.php');
+        $this->load->phxview->RenderLayout('default.php');
     }
 }
 
@@ -117,9 +117,23 @@ class Test extends Controller
     function index()
     {
         $this->load->phxview->RenderView('testphxview');
-        $this->load->phxview->RenderLayout('deafult.php');
+        $this->load->phxview->RenderLayout('default.php');
     }
 }
 
 ?&gt;
+[/code]
+
+When visiting /test you should receive the following output.
+[code]
+&lt;html&gt;
+&lt;head&gt;&lt;/head&gt;
+&lt;body&gt;
+
+<p>Hi, I am data added from the layout class!</p>
+
+<p>Hi, I'm the rendered view file.</p>
+
+&lt;/body&gt;
+&lt;/html&gt; 
 [/code]
