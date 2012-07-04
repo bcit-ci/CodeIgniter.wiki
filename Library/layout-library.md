@@ -53,7 +53,6 @@ $this->layout->view('/shop/view_cart', $data);
 Your View file must use $content_for_layout. For example:
 
 [code]
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd" >
 &lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;&lt;?=$title_for_layout?&gt;&lt;/title&gt;
