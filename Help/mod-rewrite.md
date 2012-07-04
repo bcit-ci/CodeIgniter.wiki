@@ -189,3 +189,31 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
                 RewriteRule ^(.*)$ index.php/$1 [L]
         </Directory>
 </VirtualHost>[/code]
+
+[h2]Apache 2.2 Shared Host .htaccess to protect application and system folders[/h2]
+
+First, you will need to remove all .htaccess files from the system and application directories ( back them up just in case your hosting solution doesn't accept this method )
+
+Second, place an .htaccess file with the following code in it.
+
+[code]
+<IfModule mod_rewrite.c>
+ 
+ # Enable URI Rewriting
+ RewriteEngine On
+ RewriteBase /
+
+ # Protect special folders from access
+ RewriteCond %{REQUEST_URI} ^/(application|system)/(.*)$
+ RewriteRule ^(.*)$ index.php/$1 [L]
+
+ # If object does not exist, process through index.php
+ RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L] 
+
+</IfModule>
+[/code]
+
+If all is well, requests to the server should treat the application and system directories as if they don't exist and process all requests through index.php.
+Use this method only if you can not edit your virtual host settings directly.
