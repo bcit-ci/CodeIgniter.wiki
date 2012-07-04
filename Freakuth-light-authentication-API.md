@@ -72,6 +72,9 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 - [url=http://codeigniter.com/forums/viewreply/236158/]Redirect when to the URL that the user was originally trying to reach when the login page came up.[/url]
 - [url=http://codeigniter.com/forums/viewreply/236357/]Creating profiles that can be viewed by users using FreakAuth[/url]
 
+[b]RELATED PACKAGES[/b]
+
+[[ FreakAuth-Vanilla integration -an auth lib and a forum engine-]]
 
 [b]COMMUNITY UPDATES (unstable)[/b]
 
