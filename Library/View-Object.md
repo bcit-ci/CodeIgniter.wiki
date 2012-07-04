@@ -137,10 +137,10 @@ $example = $this->view->render(TRUE) // assign to a variable[/code]
 [code]&lt;? $header->render(); ?&gt;
 
 &lt;body&gt;
-   &lt;? $menu->render(); ?&gt;
+   &lt;?php $menu->render(); ?&gt;
    <div id="mainContent">
-      &lt;? echo $content; ?&gt;
+      &lt;?php echo $content; ?&gt;
    </div>
 &lt;/body&gt;
 
-&lt;? $footer->render(); ?&gt;[/code]
+&lt;?php $footer->render(); ?&gt;[/code]
