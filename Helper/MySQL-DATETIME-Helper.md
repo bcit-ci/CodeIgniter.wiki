@@ -1,3 +1,5 @@
+[[Category:Helpers]]
+
 To enhance CI's date helper with MySQL DATETIME / DATE functionality just create date_helper.php in your application’s helpers directory, paste the original date_helper.php in (to keep its functionality) and then add the following code:
 
 [code]
