@@ -106,7 +106,7 @@ class MP_Cache
         flock($fp, LOCK_UN);
         fclose($fp);
         
-        if ($cache['mp_cache_expires_time'] > 0 && $cache['mp_cache_expires_time'] < time() && $use_expires)
+        if (isset($cache['mp_cache_expires_time']) && $cache['mp_cache_expires_time'] < time() && $use_expires)
         {
             $this->delete($filename);
             return false;
