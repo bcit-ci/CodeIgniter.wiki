@@ -147,15 +147,21 @@ Calling multiple views is easy:
 $partials = array('content'=>'article','head'=>'header','footer'=>'footer');
 [/code]
 
+
 [[Key]] in the array above is the PHP var (i.e. &lt;?=$content;?&gt; ) that should match the var in your master template.
+
+
 [[Value]] is the filename to call from your views directory.
 
 [code]
 $this->template->load('main', $partials, $data);
 [/code]
 
+
 [[Main]] in the above code is the Master Template file.
 
+
 [[Partials]] is view array.
+
 
 [[Data]] passes array data just like a view call.
