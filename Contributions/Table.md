@@ -1,6 +1,6 @@
 [[Category:Contributions::Libraries::Table]]
 
-This is a modified version of Table libray based CI 1.7.1. The main purpose is to support tfoot tag.
+This is a modified version of Table libray based CI 1.7.1. The main purpose is to support tfoot tag. The usage is same as set_heading() method in this class.
 
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
