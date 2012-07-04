@@ -6,7 +6,7 @@ Before I proceed I must give thanks to Grahack, one of the contributors to [[Fre
 
 [b]Requirements[/b]
 
-1) [url=http://www.codeigniter.com]Codeigniter[/url] - You will need the Codeigniter Framework of course. I have this working with version 1.6.2 and have not tested 1.6.3 yet.
+1) [url=http://www.codeigniter.com]Codeigniter[/url] - You will need the Codeigniter Framework of course. This has been confirmed to work with version 1.6.3.
 2) You will then need to [url=http://codeigniter.com/wiki/dip_into_CI/]dip into CI[/url] - You will need to make use of this technique that has been dubbed "dipping into CI". It will provide you with a means to make use of CI in external applications without too much fuss (Use at your own risk).
 3) [url=http://www.jasonashdown.co.uk/downloads/CL_Auth_BETA-v0.2.zip]CL Auth[/url] - You will need the latest copy of CL Auth.
 4) [url=http://www.getvanilla.com]Vanilla[/url] - You will need the latest copy of Vanilla
