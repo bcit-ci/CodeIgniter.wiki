@@ -107,7 +107,7 @@ function js_insert_bbcode($form_name = '', $form_field = '')
             {
                 pos = input.value.length;
             }
-            var insText = prompt("Veuillez taper le texte");
+            var insText = prompt("Please tape your text");
             input.value = input.value.substr(0, pos) + bbopen + insText + bbclose + input.value.substr(pos);
         }
     }
