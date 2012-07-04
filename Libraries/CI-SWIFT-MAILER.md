@@ -164,4 +164,4 @@ require_once "Swift/Connection/SMTP.php";
 
 [[Category:Libraries::Email]]
 
-[[Category:Contributions::Libraries::E-mail]]
+[[Category:Contributions::Libraries::Mail]]
