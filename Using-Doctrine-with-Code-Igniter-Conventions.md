@@ -161,3 +161,5 @@ class CreateSongs extends Doctrine_Migration_Base {
     }
 }
 [/code]
+
+Note that the documentation incorrectly specifies which class to extend, the above is correct do not follow the documentation as of 16 Jan 2009 (http://trac.phpdoctrine.org/ticket/1805#comment:3)
