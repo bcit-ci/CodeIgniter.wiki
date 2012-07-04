@@ -8,9 +8,5 @@
 * [color=red]Non-obtrusive[/color]: If you wish, you can switch syntax modes, or even use them both. No refactor needed for "pre-plugin" code 
 * [color=red]No core hacking is required[/color]: Simply download and load it just like any other plugin.
 
-[b]Requirements:[/b]
-* CodeIgniter 1.5+
-* PHP5+
-
 [h3]Download\Userguide:[/h3]
 Go to [url="http://codeigniter.com/forums/viewthread/134786/"]Forum[/url].
