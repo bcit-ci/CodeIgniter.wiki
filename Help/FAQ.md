@@ -14,6 +14,7 @@
 * [i]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/i]
 * [i]How do I pass parameters to a controller's index() function?[/i]
 * [i]How do I call one Controller's methods from a different Controller?[/i]
+* [i]How do I call one Model's methods from a different Model?[/i]
 
 [b]Errors[/b]
 * [i]Headers already sent[/i]
@@ -211,6 +212,22 @@ function  _remap ( $method )  {
 [b]Long answer[/b]: You shouldn't actually be trying to do this.  It implies that your design isn't quite right, but on the upside it's quite easy to re-engineer the relevant bits when you first discover this problem.
 
 It's likely that the method you want to call should simply be relocated - this might mean moving it into a [b]helper[/b], [b]library[/b], [b]model[/b] or your [b]MY_Controller[/b] - where it can be accessed by any number of controllers.  You're encouraged to consult the user guide regarding helpers v. libraries, and elsewhere on this page and wiki for information about [url="/wiki/MY_Controller"]MY_Controller[/url].
+
+
+
+
+[h3]How do I call one Model's methods from a different Model?[/h3]
+[b]Short answer[/b]: You don't
+
+[b]Long answer[/b]: You shouldn't actually be trying to do this.  It implies that your design isn't quite right.  (Your design may be right - I'm just saying that this implies that it's not (also, if you have to ask this question, this also suggests you probably shouldn't be doing this.))  Consider moving things around such that [b]MY_Model[/b] or a library or helper contains the functionality you're trying to utilise in this way.
+
+If you absolutely positively have to do this (and remember - you shouldn't) you can do the old [b]$CI = get_instance()[/b] trick.  Phil explains it in [url="/forums/viewthread/152108/"]this thread[/url] but loosely it is simply this:
+
+[code]
+$ci =& get_instance();
+$ci->load->model('Mymodel');
+$ci->mymodel->mymethod(); 
+[/code]
 
 
 
