@@ -264,13 +264,13 @@ class CI_Pagination {
 }
 // END Pagination Class
 ?&gt;
-
 </code>
+
 -------------
 USAGE EXAMPLE:
 -------------
 Put below codes in your controller
-
+<code>
 $config['div'] = 'content'; //Element's ID where page will be shown
 $config['base_url'] = 'index.php/mypage'; //The page contains your data (e.g. your data from database). Dont use backslash in the end of URI. 
 $config['total_rows'] = $total; //Total data (can be total rows of your displayed database table)
@@ -279,3 +279,4 @@ $config['postVar'] = 'page'; //Post variable to send (this pagination query stri
 
 $this->pagination->initialize($config);
 print $this->pagination->create_links();
+</code>
