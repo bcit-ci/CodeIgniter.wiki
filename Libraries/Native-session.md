@@ -334,3 +334,29 @@ $obj->ci_is_loaded[] = 'session';
 
 ?&gt;
 [/code]
+
+[h3]Modifications for Vesion 1.5 [/h3]
+CodeIgniter changes the way libraries are created and used in Version 1.5. To upgrade your Native_session library, do the following:
+* Remove the init/init_native_session.php file. This file is no longer used by CodeIgniter.
+* Rename the libraries/native_session.php file to libraries/Session.php
+* Rename the Class in libraries/Session.php and Class Constructor to Session as follow:
+[ocde]
+// class  Native_session() {         // THIS IS THE OLD WAY. USE THE LINE BELOW INSTEAD
+class  Session() {
+    var $session_id_ttl = 360; // session id time to live (TTL) in seconds
+    var $flash_key = 'flash'; // prefix for "flash" variables (eg. flash:new:message)
+
+//    function Native_session()      // THIS IS THE OLD WAY. USE THE LINE BELOW INSTEAD
+    function Session()
+    {
+        log_message('debug', "Native_session Class Initialized");
+        $this->_sess_run();
+   }
+        $this->_sess_run();
+[/code]
+
+* In your application code, change your native session loading code as follows:
+[code]
+      // $this->load->library('Native_session');      // THIS IS THE OLD WAY. USE THE LINE BELOW INSTEAD
+      $this->load->library('session');
+[/code]
