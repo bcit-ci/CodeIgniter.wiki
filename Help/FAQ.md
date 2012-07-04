@@ -24,7 +24,7 @@ $this->db->last_query();
 
 [i]Architecture of your application, what goes where, design patterns, that kind of thing[/i]
 
-[h3]I keep repeating static HTML bits - login-dialogs, stylesheets, headers, footers, or menus - is there some central location I can set that up just once?[/h3]
+[h3]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/h3]
 
 This is covered in the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] part of this wiki.
 
@@ -118,6 +118,16 @@ There are standard PHP function that's good for this kind of thing, and you're e
 [b]get_class()[/b] will return the current class's name.
 
 [b]get_class_methods()[/b] will return the full list of methods for a given class.
+
+
+Alternatively, consult the [url="http://codeigniter.com/user_guide/libraries/uri.html"]URI Class[/url] in the user manual, paying particular attention to the [b]rsegment()[/b] function - as you may be happy with pulling segment(1) for your class, and segment(2) for your method.
+
+
+Alternatively, you can query the CI Routing class directly, using these functions:
+[code]
+$this->Router->class;
+$this->Router->method;
+[/code]
 
 
 
