@@ -95,7 +95,7 @@ Returns the hours in a select element.
 
 [code]Properties:
     bool $hour['descend'] Descend the option list (default = false - ascend)
-    bool $hour['leading'] Pad single digits with leading zero
+    bool $hour['leading'] Pad single digits with leading zero (default = true)
     int $hour['format'] 12 or 24 hour format (default = 12)
     string $hour['name'] Value for select name attribute (default = hour)
     string $hour['selected'] Option to select (default = current hour)
@@ -107,7 +107,7 @@ Returns the minutes in a select element.
 
 [code]Properties:
     bool $minute['descend'] Descend the option list (default = false - ascend)
-    bool $minute['leading'] Pad single digits with leading zero
+    bool $minute['leading'] Pad single digits with leading zero (default = true)
     string $minute['name'] Value for select name attribute (default = minute)
     string $minute['selected'] Option to select (default = current minute)
     string $minute['extra'] Additional attributes for the select element[/code]
@@ -118,7 +118,7 @@ Returns the seconds in a select element.
 
 [code]Properties:
     bool $second['descend'] Descend the option list (default = false - ascend)
-    bool $second['leading'] Pad single digits with leading zero
+    bool $second['leading'] Pad single digits with leading zero (default = true)
     string $second['name'] Value for select name attribute (default = second)
     string $second['selected'] Option to select (default = current second)
     string $second['extra'] Additional attributes for the select element[/code]
