@@ -195,3 +195,18 @@ foreach ($sub_contents as $part)
 }
 
 [/code]
+
+[size=5]Independent:[/size]
+ 
+View Objects can also be created independently, they can have their own partials and then they can be added to the master view.
+[code]
+
+$content = new View();
+
+$content->load('part1','partial_file',$article_1);
+$content->load('part2','partial_file',$article_2);
+$content->load('part3','partial_file',$article_3);
+
+$this->view->load('content', $content);
+
+[/code]
