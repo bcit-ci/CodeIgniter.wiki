@@ -15,6 +15,3 @@ This class is intend to help you crafting an SQL statement with funky way.
 [[File:DbhelperLibrary_v1.0.2-rev.zip]] [LATEST]
 [[File:DbhelperLibrary_v1.0.2.zip]]
 [[File:DbhelperLibrary_v1.0.1.zip]]
-
-[h3]VERSION HISTORY AND DESCRIPTION[/h3]
-[i][fro
