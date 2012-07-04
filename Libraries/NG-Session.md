@@ -1,6 +1,6 @@
 Code Igniter bundles a session class, working with cookies and limited database support in version 1.6. Unfortunately, this class stores session userdata directly inside the cookie, even using the database.
 
-[h2]NGSession Overview[/h2]
+[h2]Overview[/h2]
 - Based on a combination of Codeignitors Session.php in version 1.6 and DBSession.
 - Fully compatible with Codeignitors Session.php in version 1.54 and 1.6 and DBSession.
 - Designed as drop-in replacement for CI Session and/or DBSession.
