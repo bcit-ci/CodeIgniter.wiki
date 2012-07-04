@@ -23,3 +23,6 @@ By now I only add templates for almost all Database Class Functions and some oth
 I'm expect for your suggestions.
 
 [url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]Download CI Template Library for ZStudio[/url]
+
+Ideas:
+- include the most common helper functions (probably su for site_url(), bu for base_url(), anc for anchor(), ...)
