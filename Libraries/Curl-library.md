@@ -12,7 +12,7 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 * Cookies
 
 [h3]Download[/h3]
-[url]http://philsturgeon.co.uk/codeigniter-curl[/url]
+[url]http://philsturgeon.co.uk/code/codeigniter-curl[/url]
 
 [h3]Examples[/h3]
 
