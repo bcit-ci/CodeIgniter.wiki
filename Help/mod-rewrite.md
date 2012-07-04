@@ -39,11 +39,11 @@ Create a new file named .htaccess and put it in your web directory
 </IfModule>
 [/code]
 
-Notes for Windows User:
-To create this file you must go to command prompt and type:
+Notes for Windows users:
+To create this file you must open Command Prompt and type:
 copy con .htaccess [Enter]
 [Press CTRL + Z]
-The blank file .htaccess will be created. Now you can edit it using Notepad or something and copy the script above.
+A blank .htaccess file will be created. Now you can edit it using Notepad or your favorite text editor and copy the script above.
 
 Note: Most Windows editors will assume that you are attempting to save an .htaccess file as a file with an extension and no filename. The Crimson Editor can be used to create and save .htaccess files and other files that have no filename. 
 
