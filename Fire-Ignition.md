@@ -23,6 +23,10 @@ Fire Ignition allows you to see log messages and special messages on the fly, us
 
 /system/application/controllers/welcome.php - How to use
 
+[h3]Install[/h3]
+
+This download does not include CI or FirePHP library. You need to download CI and put this files in the application folder. Then download the firephp library from http://www.firephp.org/ and put it in application/libraries/Firephp.php
+
 [h3]Usage[/h3]
 
 It is necesary to have Firebug + FirePHP installed on your browser.
