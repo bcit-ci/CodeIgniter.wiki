@@ -6,7 +6,7 @@ The aim of this library is to allow a simple (simplistic!) way of storing Valida
 
 Once installed the library you will only need to append [b]_model[your_model_name][/b] to your callback name, where [b]your_model_name[/b] indicates the model which stores the callback function.
 
-
+If no model is specified, it is assumed that the callback resides in the requested Controller, as CodeIgniter Form validation library behaves by default.
 
 [size=6][color=#F93D00]Example[/color][/size]
 
