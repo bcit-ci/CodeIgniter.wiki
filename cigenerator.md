@@ -276,7 +276,7 @@ function controller()
     fwrite($fp,"class $controllername extends Controller {\n\n");
     fwrite($fp,"    function $controllername(){\n");
     fwrite($fp,"        parent::Controller();\n");
-    fwrite($fp,"        \$this->load->model('mod$table');;\n");
+    fwrite($fp,"        \$this->load->model('mod$table');\n");
     fwrite($fp,"    }\n\n");
     
     fwrite($fp,"    function index(){\n");
