@@ -433,10 +433,12 @@ Put bluntly, with the Ajax Framework you can literally execute JavaScript from P
 
 There is available documentation for plugins, you may download plugin samples  here:
 
-Download Advanced Plugin Example:
+[b]Download Advanced Plugin Example[/b]
+
 [url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.ExamplePlugin.API.zip[/url]
 
-Download Basil Plugin Example:
+[b]Download Basil Plugin Example[/b]
+
 [url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.basic-plugin.zip[/url]
 
 
