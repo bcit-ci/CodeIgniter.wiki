@@ -2,7 +2,7 @@
 [[Category:Form]]
 [[Category:FLASH]]
 
-[b]Here is how to implement SWFUpload with CI 1.5x.[/b]
+[b]SWFUpload with CI 1.5x.[/b]
 
 In your view file, include the SWFUpload javascript file:
 
