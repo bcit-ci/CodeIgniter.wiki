@@ -15,5 +15,10 @@ eval["var decoded_data = " + &lt;?php echo $encoded_data; ?&gt;];
 Save the two attached files to your system/helpers directory.  Load it like any other helper:
 [code]$this->load->helper('json');[/code]
 
+
+** The .php file downloads do not work as expected, however, I have left them up for Rick's examination.  In the mean time, use the .txt downloads but rename them to .php after you have downloaded them.
+[[File:json_helper.txt]]
+[[File:JSON.txt]]
+
 [[File:json_helper.php]]
 [[File:JSON.php]]
