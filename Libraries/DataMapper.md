@@ -27,4 +27,4 @@
 
 <p>&nbsp;</p>
 
-[[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]]
+[[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]] | [[Category:Models]]
