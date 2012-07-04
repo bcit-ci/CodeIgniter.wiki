@@ -18,18 +18,21 @@ You should be able to take any CodeIgniter application and place it into a modul
 
 [h3]But that sounds like...[/h3]
 
-Do not confuse Modular Separation with Modular Extensions (HMVC). ME is an older system that maintains support for PHP 4 and allows controllers to be called between each other. Modular Separation drops PHP 4 support and adds many awesome new features not available in ME.
+[url=/wiki/Modular_Extensions_-_HMVC/]Modular Extensions (HMVC)[/url] or [url=/wiki/Matchbox/]Matchbox[/url]. The two systems offer similar features but are not as up to date as Modular Separation.
 
-Modular Separation works the same way as Zach’s Matchbox, But is much faster in execution and does the job without using additional module_xxxx() calls. The main reason for the speed improvement is lots of clever PHP 5-only syntax is used, while Matchbox supports PHP 4 too.
+Modular Extensions is an older system that maintains support for PHP 4 and allows controllers to be called between each other. This is a feature that breaks MVC methodology and confuses HMVC development. Modular Separation drops PHP 4 support and adds many awesome new features not available in ME.
+
+Matchbox is a great system but also maintains support for PHP 4 and uses additional $this->load->module_xxxx() calls which break standard CodeIgniter practices. Modular Separation uses $this->load->xxxx('module/item') instead.
 
 [h3]Download[/h3]
 
 CodeIgniter 1.7.x: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v1.12.zip]v1.12[/url]
 
-CodeIgniter 2.x-dev: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v2.0.1.zip]2.0.1[/url]
+CodeIgniter 2.0-dev: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v2.0.1.zip]2.0.1[/url]
 
 [h3]Discuss[/h3]
 
 [url=http://codeigniter.com/forums/viewthread/121820]Forum thread[/url]
 
-wiredesignz
+Developed by: wiredesignz
+Modified by: Phil Sturgeon
