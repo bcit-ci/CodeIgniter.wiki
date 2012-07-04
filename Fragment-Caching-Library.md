@@ -83,7 +83,7 @@ class Cache_fragment{
 [/code]
 
 Of course, you can either add 'cache_fragment' to the autoload, or do:
-[code]$this->load->library('cache_fragment')[/code]
+[code]$this->load->library('cache_fragment');[/code]
 
 
 [b]Note[/b]: The number fed to the ->start(x) function is the expiration time of the cache in minutes.
