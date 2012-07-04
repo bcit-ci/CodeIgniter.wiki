@@ -58,7 +58,7 @@ class Template {
         // Load views into tpl array
         foreach($view as $key => $file)
         {
-            $tpl[$key] = $this->CI->load->view($file, NULL, TRUE);
+            $tpl[$key] = $this->CI->load->view($file, $vars, TRUE);
         }
         // Merge to var output array
         $output = array_merge($vars, $tpl);
