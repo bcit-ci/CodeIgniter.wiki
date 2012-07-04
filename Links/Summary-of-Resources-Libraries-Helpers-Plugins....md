@@ -151,6 +151,9 @@ A CodeIgniter interface to the ADODB library
 Library: [url=http://codeigniter.com/forums/viewthread/51495/] ORM - Object Relational Mapper  [/url]
 In short, it maps your database tables and fields with their relationships to programming objects. [url=http://codeigniter.com/forums/viewthread/51495/]Forum[/url]
 
+Library: [url=http://codeigniter.com/wiki/FilemakerPro_Database_Integration/] Filemaker [/url]
+A CodeIgniter interface to the Filemaker FX.php library
+
 
 [color=purple][b][i] Email [/i][/b][/color]
 
