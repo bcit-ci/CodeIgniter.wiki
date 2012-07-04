@@ -9,7 +9,7 @@ Support for multiple applications is simply a matter of:
     or some other crafty way of mimicking this.
 [/code]
 
-Let's start by reviewing CodeIgniter's default file layout (as of v1.5.3). When you download the distribution and extract the archive, you end up with this layout:
+Let's start by reviewing CodeIgniter's default file layout (currently v1.5.3). When you download the distribution and extract the archive, you end up with this layout:
 [code]
 CodeIgniter_x.x.x/
     license.txt -- the usage licence agreement
@@ -31,4 +31,44 @@ Duplicate the contents of your [color=blue]/application/[/color] folder, and put
 /system/application/
             /frontend/
             /backend/
-[color]
+[/color]
+
+You would need one index.php file per application, and you would simply update the [color=blue]$application_folder[/color] variable in each to point to the respective folder.
+
+The disadvantage of this application is that your applications are still inside of the system folder, so upgrading must be done carefully. You can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
+
+A better way would be to move the applications out of the system folder.
+
+[size=4][color=red]Method #2 - Separate Application Folders[/color][/size]
+
+This method involves changing the default layout of the files by moving the [color=blue]/application/[/color] folder [b]out[/b] of the [color=blue]/system/[/color] folder.
+
+We still need to duplicate the application folder.
+
+We can lay it out like this, which is my personal preference:
+[code]
+/application/
+    /frontend/
+    /backend/
+/system/
+[/code]
+or like this:
+[code]
+/frontend/
+/backend/
+/system/
+[/color]
+
+So long as you update your index.php files to map to the correct folders, everything will continue to work correctly.
+
+[size=3][color=red]Review & Some Final Thoughts[/color][/size]
+Now you know how to:
+- create multiple application folders
+- rearrange the folders without breaking the framework
+- improving future upgrading by moving the applications out of the system folder
+
+There are some final points I'd like to include.
+
+CodeIgniter suggests putting the files into the webroot of your website, because that colors the widest range of web servers in use today. However, many servers have the webroot as a subfolder of the account folder. This lets you store files outside the webroot, primarily for added security. Those files won't be accessible through a web browser, but they will be accessible to your PHP code.
+
+Therefore, you can technically move your entire [color=blue]/system/[/color] and [color=blue]/application/[/color] folders out of the webroot, while leaving the [color=blue]index.php[/color] file in the webroot (obviously). You just need to adjust the settings in the index file to map correctly and you're all set.
