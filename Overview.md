@@ -10,3 +10,5 @@ Libraries
 [/color]
 
 [style=clear" style="display:block" id="][/style]
+
+[color=red]Yay[color=gree]nay[/color][/color]
