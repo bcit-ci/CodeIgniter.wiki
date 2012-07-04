@@ -1,5 +1,3 @@
-[h2]About[/h2]
-
 Shortify is a simple CodeIgniter plugin that lets you turn a very long URL into a very small URL.
 
 For example, you could turn this:
