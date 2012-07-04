@@ -99,7 +99,7 @@ class MY_Router extends CI_Router
 
             // Is the default_controller a module?
             if (is_dir(APPPATH . 'modules/' . $this->default_controller)) {
-                $this->set_directory('../modules/' . $this->default_controller . '/controllers/');
+                $this->set_directory('../modules/' . $this->default_controller . '/controllers');
             }
 
             $this->set_class($this->default_controller);
