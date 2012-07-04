@@ -38,7 +38,7 @@ class Layout
 
 [h2]In Your Controller:[/h2]
 
-<u>Place this in the Controllers Parent Constructor:</u>
+<u>Place this in the Controllers Constructor:</u>
 [code]
 $this->load->library(‘layout’, ‘layout_main’);
 [/code]
