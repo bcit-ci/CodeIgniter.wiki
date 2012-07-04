@@ -242,7 +242,7 @@ class MY_Config extends CI_Config {
 /* Location: ./system/application/libraries/MY_Config.php */
 [/code]
 
-I added MY_Config.php $uri = substr($uri, 2); because somehow language id showed up 2 time (for example /en/en/task1) but You should delete this line if You don't have double language name in URI...
+I added MY_Config.php $uri = substr($uri, 2); because somehow language id showed up 2 times (for example /en/en/task1) but You should delete this line if You don't have double language name in URI...
 
 
 I hope it helps!
