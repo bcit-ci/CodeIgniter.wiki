@@ -9,7 +9,7 @@
 
 [b]User Guide translations[/b]
 [quote]
-None available.
+[url=http://code-igniter.ru/]Russian community translation[/url]
 [/quote]
 
 [[Category:Contributions::Languages]]
