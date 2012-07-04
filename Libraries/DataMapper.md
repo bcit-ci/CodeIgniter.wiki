@@ -21,6 +21,7 @@
 <p>&nbsp;</p>
 <p>- <a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
 <p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
+<p>- <a href="http://codeigniter.com/wiki/File:DataMapper_1.6.0.zip/">DataMapper_1.6.0.zip</a></p>
 
 <h2>Discussion</h2>
 
