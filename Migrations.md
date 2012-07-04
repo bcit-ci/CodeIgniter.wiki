@@ -116,6 +116,10 @@ class Create_articles_schema {
 
 Both functions: [b]create_table[/b] and [b]drop_table[/b] are defined in the dbutil helper. If you do not want to use this helper, you can always call get_instance() to retrieve the CI instance and call each query in the traditional way.
 
+To make use of the functions in the dbutil helper, add the following line inside the Migrate constructor in migrate.php:
+
+                     $this->load->helper(’dbutil’);
+
 As you can notice, the "up" method creates tables articles and comments, while the "down" method drops them both. 
 
 You might have also noticed the "echo" calls in both methods. This is cool because we might need to know what the migration utility is doing in case something goes wrong.
