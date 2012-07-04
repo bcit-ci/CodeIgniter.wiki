@@ -1,3 +1,5 @@
+[[Category:Libraries::CRUD]]
+
 Acicrud (Automatic CodeIgniter Create Replace Update Delete)is a CRUD library that provides a ready-to-use and fully functional Model for all of your application tables.
 
 The 2009-12-30 release have been fully tested and is currently used in production environment by more than 15 web applications over the Web. 
