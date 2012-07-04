@@ -1,3 +1,22 @@
+The controller:
+[CODE]function cal($y,$m)
+    {
+        $this->load->helper('url');
+        $this->load->model('Month_model');
+        $this->Month_model->set_event_table('Events');
+        $this->Month_model->set_event_field('datetime_start');
+
+        $p_arr = array('year','month','month_name_long','month_prev','month_next','year_in_month_prev','year_in_month_next');
+        $data['month_array'] = $this->Month_model->db_month_box($m,$y);
+        foreach ($p_arr as $p)
+        {
+            $data[$p] = $this->Month_model->$p;
+        }
+        $this->load->view('month_table',$data);            
+    }
+[/CODE]
+
+The model:
 [CODE]&lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed'); 
 
 class Month_model extends Model {
