@@ -1,4 +1,4 @@
-OpenID sure seems promising, right? But it's a mountain of work to implement, until now. Finally a company called RPX has made a simple solution for OpenID implementations. They can be found here: [url]https://rpxnow.com/[/url]
+OpenID sure seems promising, right? But it's a mountain of work to implement, until now. Finally a company called JanRain has released RPX, a simple solution for OpenID implementations. It can be found here: [url]https://rpxnow.com/[/url]
 
 This great service is free for up to 6 providers. I've made a CI library for it. When using the library, OpenID authentication becomes as easy as this (in a start controller):
 
