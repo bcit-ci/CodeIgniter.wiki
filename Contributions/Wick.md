@@ -1,5 +1,3 @@
-[[Category:Libraries::Community]]
-
 Wick is a library for CodeIgniter. It provides a method for loading and rendering one controller from within another controller. Some call it HMVC, some yell witchcraft and hunt you down with a pitchfork. Either way, it's free and released under the LGPL.
 
 [url=http://code.google.com/p/incendiary/downloads/detail?name=wick-0.80.zip]Download Wick 0.80[/url]
@@ -26,3 +24,5 @@ The first (and only) parameter is the segments that lead to the controller and m
 $this->load->uri('news/local/123');
 
 This will call the requested controller and show any output it migth give, before continuing execution of your current controller.
+
+[[Category:Community::Libraries::Miscallenous]]
