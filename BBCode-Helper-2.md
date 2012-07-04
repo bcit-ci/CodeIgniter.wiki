@@ -1,3 +1,4 @@
+[code]
 &lt;?php
 if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -26,6 +27,7 @@ if ( ! function_exists('bbcode'))
         return preg_replace($find, $replace, $str);  
     }
 }
+[/code]
 
 Features
 
