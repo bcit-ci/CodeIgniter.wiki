@@ -6,6 +6,7 @@
 * [color=red]100% Back\Forward CI Compatibility[/color]: All the logic work delegated to standard CI Core
 * [color=red]More concise syntax[/color]: Faster code typing style, better read style that make more sense. Bye bye $this->
 * [color=red]Non-obtrusive[/color]: If you wish, you can switch syntax modes, or even use them both. No refactor needed for "pre-plugin" code 
+* [color=red]No core hacking is required[/color]: Simply download and load it just like any other plugin.
 
 [b]Requirements:[/b]
 * CodeIgniter 1.5+
