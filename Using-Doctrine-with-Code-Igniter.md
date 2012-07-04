@@ -22,6 +22,8 @@ $ svn propedit svn:externals database
 // doctrine http://svn.phpdoctrine.org/branches/0.10/lib
 [/code]
 
+Check [url=http://www.doctrine-project.org/download]Doctrine download page[/url] for the latest version
+
 [h3]Setup Doctrine[/h3]
 
 Now we must setup the configuration for Doctrine and load it in system/application/config/database.php
