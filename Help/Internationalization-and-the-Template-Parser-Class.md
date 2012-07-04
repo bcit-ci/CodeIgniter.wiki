@@ -215,4 +215,4 @@ class Example extends Controller {
 
 ?&gt;[/code]
 
-We've removed the lines where we've specified our variable pairs and effectively replaced it with a single declaration that specifies all of our language strings at once. This solution the same way as the last one did. Try it out!
+We've removed the lines where we've specified our variable pairs and effectively replaced it with a single declaration that specifies all of our language strings at once. This solution works the same way as the last one did. Try it out!
