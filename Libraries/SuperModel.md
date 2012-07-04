@@ -1,18 +1,16 @@
-[[Category:Models::3rd Party]]
-[[Category:Libraries::SuperModel]]
+[[Category:Libraries::SuperModel]] | [[Category:Libraries::Community]] | [[Category:Libraries::External]]
 
-The SuperModel Library is an extension to [[models]] to automate most of the mundane form-generation and validation tasks. Think of it as [[scaffolding]] on steroids. 
-
+[h3]Introduction[/h3]
+The SuperModel Library is an extension to [[models]] to automate most of the mundane form-generation and validation tasks. Think of it as [[scaffolding]] on steroids.
 The model definition contains a list of fields and configuration attributes (such as label, type, and rules). There is a form generation function that creates an XHTML form using divs, which allows for various layout options using css ([[Supermodel::Html Output]]). SuperModel also takes care of loading, validation, saving (updating or inserting), and joins. 
 
-[b]Please note this library is a work-in-progress. [/b] I am currently making many changes, including API changes that will break applications. As I write this (May 30/2006) I am working on implementing one<>many and many<>many joins. 
+[em][b]Please note this library is a work-in-progress.[/b]
+I am currently making many changes, including API changes that will break applications. As I write this (May 30/2006) I am working on implementing one<>many and many<>many joins.[/em]
 
-It's impossible to write something like this, but stay as flexible like CodeIgniter is. Unfortunately, this library forces you into doing some things a certain way. I've tried to be as flexible as possible, but at the same time, there has to be a line drawn between being flexible, and being completely bloated. That's why this is an external 3rd party library - you're free to implement models the way you want, or use some other similar 3rd party library that does something similar. 
+It's impossible to write something like this, but stay as flexible like CodeIgniter is. Unfortunately, this library forces you into doing some things a certain way. I've tried to be as flexible as possible, but at the same time, there has to be a line drawn between being flexible, and being completely bloated. That's why this is an external 3rd party library - you're free to implement models the way you want, or use some other similar 3rd party library that does something similar.
 
 I use [[ADODB]] as a database backend instead of CI's database library, because it is a bit more mature and full featured. If you want to use CI's database library, you'll have to rewrite some of this, however there is no reason that the two cannot co-exist.
-
 [h3]Basic layout[/h3]
-
 [code]&lt;?php
 
 class user_model extends SuperModel {
@@ -51,8 +49,7 @@ class user_model extends SuperModel {
     'fulllist' = array('username');
   );
 }
-?&gt;
-[/code]
+?&gt;[/code]
 
 For more information on fields, see [[SuperModel::Fields]]. For types and their corresponding HTML controls, see [[SuperModel::Controls]].
 
