@@ -99,7 +99,7 @@ Have a read of [url="/forums/viewthread/110597"]this thread[/url], especially if
 
 [url="/forums/viewthread/103309"]This thread[/url] relates to CI 1.7.0 and Oracle versions 9 & 10 - not being able to connect to the database from within CI.
 
-
+There are some other [url="/wiki/Oracle:Known_Issues/"]Known Issues with Oracle[/url] documented on this wiki.
 
 
 
