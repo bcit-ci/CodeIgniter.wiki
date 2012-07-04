@@ -1,7 +1,19 @@
+[[Category:Libraries::CSV]]
+
+[h3]CSV Formatted Data Reader[/h3]
+
+This is a utility class built to support my own strategy for multilingual and translation management as explained in the [url=http://www.codeigniter.com/Wiki/LangBuilder]LangBuilder[/url] entry.
+
+But I'm sure you'll find other kind of usage...
+
+[h3]The Code[/h3]
+
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CSVReader Class
+ * 
+ * $Id: csvreader.php 136 2007-05-30 15:36:00Z Pierre-Jean $
  * 
  * Allows to retrieve a CSV file content as a two dimensional array.
  * The first text line shall contains the column names.
@@ -49,7 +61,6 @@ class CSVReader {
     
     /**
      * Parse a file containing CSV formatted data.
-     * The first text line shall contains the column names.
      *
      * @access    public
      * @param    string
@@ -62,7 +73,6 @@ class CSVReader {
     
     /**
      * Parse an array of text lines containing CSV formatted data.
-     * The first text line shall contains the column names.
      *
      * @access    public
      * @param    array
