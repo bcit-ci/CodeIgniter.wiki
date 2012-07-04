@@ -40,4 +40,5 @@ You can create these types of nodes with the library:
 -- Load an XML document for processing
 
 You can download it here: [url=http://www.orchadea.com/dl/domlib.php.zip]domlib.php.zip[/url]
+[i]Note: you should save it by right-clicking and 'Save link as'[/i]
 The forum topic is here: [url=http://codeigniter.com/forums/viewthread/50082/]DOMLib thread[/url]
