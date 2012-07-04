@@ -6,19 +6,23 @@ Panaci is an application library for CodeIgniter.
 If your application needs to output graphic charts at run-time, such as bar, line
 area, step or impulse charts, then Panaci makes this rather easy.
 
-It utilises the [url=http://www.panacode.com/panachart/]Panachart[/url] charting class
-released under the GPL by Eugen Fernea.
+It utilises the [url=http://www.panacode.com/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
 
 [h4]Requirements[/h4]
-PHP 4 or 5
+PHP 4 or 5.
 Codeigniter 1.4.0 or higher  No changes to CI code
 The graphics library GD version 2
 
-[b]Update:[/b]
+[b]Update [/b]2007-04-22:
+Fixed a bug in the class not trapping division by zero.
+Added an initialization routine, this will improve handling of multiple plots
+to one page.
+Thx to [url=http://codeigniter.com/forums/member/41058/]justhatched[/url] for the patch.
+
+[b]Update [/b]2006-11-04:
 There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
 
-Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but
-it is quite adequate for basic plots and provides the following features:
+Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but it is quite adequate for basic plots and provides the following features:
 
 [h4]Features[/h4]
 Compact (23k) and efficient code.
