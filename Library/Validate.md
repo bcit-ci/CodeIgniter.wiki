@@ -1,13 +1,15 @@
-[strong]introduction[/strong]
+[strong]Introduction[/strong]
+
 Because the CI Validation library is too restrictive by validating only $_POST values and it also want to do more than only validating, altering input and setting default input field values, i decided to create a validation library that is more intiutive. 
 
 More information about the library you can find in the zip file.  
 
-This is an alpha release but it gives other people a chance to give their input.
-
-on my todo list
+[strong]To do[/strong]
 
 - more rules
 - separate error messages
 
+[strong]Downloads[/strong]
+
 0.5 : [[File:validate-0.5.zip]]
+This is an alpha release but it gives other people a chance to give their input.
