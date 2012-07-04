@@ -58,6 +58,8 @@ You can contribute to your own language. This way everybody can download the lat
 
  * Italian - it - [url]http://mygengo.com/string/p/codeigniter-2-1/export/language/it/[/url]
 
+ * Persian - fa - [url]http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/[/url]
+
  * Other languages (30+) - [url]http://mygengo.com/string/p/codeigniter-2-1[/url]
 
 
