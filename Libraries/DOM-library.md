@@ -41,6 +41,10 @@ You can create these types of nodes with the library:
 -- Output DOMDocument tree as a file
 -- Load an XML document for processing
 
+[h3]Installation[/h3]
+
+This is easy - put it in your /application/libraries/ folder.
+
 [h3]Documentation[/h3]
 
 The functions are easy to use. First you must create a new DOMDocument:
