@@ -75,8 +75,7 @@ class View
         
         if ($this->layout)
         {
-            self::$ci->load->vars($this->partials);
-            return self::$ci->load->view($this->layout, NULL, $render);
+            return self::$ci->load->view($this->layout, $this->partials, $render);
         }
         else 
         {
