@@ -1,25 +1,16 @@
 [[Category:database]]
 
-Dbvars Library
+Dbvars Library (php5 only)
 Simplifies storing variables in database, for example configuration variables.
- 
-You must create table, where variables will be stored first.
 
+You must create table first.
+[code]
 CREATE TABLE IF NOT EXISTS `config` (
   `key` varchar(255) NOT NULL,
   `value` text NOT NULL,
   PRIMARY KEY  (`key`)
 )
-
-Use:
-$this->load->database();
-$this->load->library('dbvars');
-
-To set value: $this->dbvars->key = 'value';
-To get value: $this->dbvars->key
-To check if the variable isset: $this->dbvars->__isset($key);
-To unset variable use: $this->dbvars->__unset($key);
-As of PHP 5.1.0 You can use isset($this->dbvars->key), unset($this->dbvars->key);
+[/code]
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -27,7 +18,7 @@ As of PHP 5.1.0 You can use isset($this->dbvars->key), unset($this->dbvars->key)
 * Dbvars Library
 * Simplifies storing variables in database, for example configuration variables.
 * 
-* You must create table, where variables will be stored first.
+* You must create table first.
 **/
 /*
 
