@@ -37,12 +37,12 @@ class MY_Output extends CI_Output {
         
                 /* gets cached content and removes timestamp */
                 
-                $handle = fopen&#40;$cached_file, "r"&#41;;
+                $handle = fopen&#40;$cached_file, "r"&#41;
                 $contents = fread($handle, filesize($cached_file));
                 fclose($handle);
                 $timestamp_pos = strpos($contents, "---&gt;");
                 $contents = substr($contents, ($timestamp_pos + 4));
-                echo $contents;
+                return $contents;
         
             }
         
@@ -62,5 +62,5 @@ http://www.yoursite.com/sample_controller/sample_method/
 Then you can use the new get_cached_file function to get the cached contents of this page. And you can do it this way:
 
 [CODE]
-$this->output->get_cached_file&#40;'sample_controller/sample_method'&#41;;
+$this->output->get_cached_file&#40;'sample_controller/sample_method'&#41;
 [/CODE]
