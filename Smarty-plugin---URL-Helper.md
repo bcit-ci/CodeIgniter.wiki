@@ -116,7 +116,7 @@ Create a human-friendly URL string. You can use [b]mode[/b] parameter to determi
 //Return
 <a href="http://example.com">http://example.com</a>
 [/code]
-Converts URLs and e-mail addresses into links. You can use [b]mode[/b] parameter to determine if only emails or urls are converted, or both, it can be [i]email[/i] and [i]url[/i]. You can also pass the [b]new[/b] parameter which determines if the link is shown in a new windows or not. (If it's one then the link will be shown in a new windows)
+Converts URLs and e-mail addresses into links. You can use [b]mode[/b] parameter to determine if only emails or urls are converted, or both, it can be [i]email[/i] and [i]url[/i]. You can also pass the [b]new[/b] parameter which determines if the link is opened in a new window or not. (If it's one then the link will be shown in a new window)
 
 
 [h3]anchor()[/h3]
