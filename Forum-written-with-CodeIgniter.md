@@ -9,7 +9,7 @@ a config: primarily to set table prefix, map a user table username/id field
 
 an acl: privilege levels are not currently implemented.
 
-validation: tired coding, i'll try to get it on there soon.
+validation: tired of coding, i'll try to get it on there soon.
 
 unique view count per thread post update, so it doesnt update every single time you view it.
 
