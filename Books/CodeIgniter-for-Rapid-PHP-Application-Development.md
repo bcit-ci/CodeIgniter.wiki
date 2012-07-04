@@ -12,7 +12,7 @@ Language: English
 ISBN-10: 1847191746
 ISBN-13: 978-1847191748
 
-[url]http://www.packtpub.com/codeigniter-php-application-development-mvc/book[/url]
+
 
 [h3]Reviews on other Sites[/h3]
 [url="http://www.amazon.de/Codeigniter-Rapid-PHP-Application-Development/dp/1847191746/ref=sr_1_2?ie=UTF8&s=books-intl-de&qid=1220517670&sr=8-2"]Amazon[/url]
