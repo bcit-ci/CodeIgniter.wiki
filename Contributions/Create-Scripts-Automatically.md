@@ -1,3 +1,4 @@
+[[Category:Contributions::Applications::Database]]
 Hereby an application which creates scripts.
 Scripts to update and put new records in a database.
 
@@ -17,3 +18,4 @@ Much fun with it.
 
 Ubel Jan van Wijhe
 www.vanwijhecons.nl
+[[Category:Contributions::Applications::Database]]
