@@ -4,7 +4,7 @@
 This is a View engine that wraps the built in CI engine and allows the use of components and layouts.  Components can be used to create pieces of the site that are common to many areas of your site/application.  Layouts allow you to define a single file as a shell for your site to work inside of.
 
 [h2]Installation:[/h2]
-1. Download [url=[[File:PHXView.zip]]]PHXView[/url] zip and unpack.
+1. Download [[File:PHXView.zip]] zip and unpack.
 2. Copy PHXView.php to your application/libraries folder.
 3. Create the following folders: application/components, application/layouts, application/views/components, application/views/layouts
 4. Add PHXView to your autoloads.
