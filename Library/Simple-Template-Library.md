@@ -147,14 +147,14 @@ Calling multiple views is easy:
 $partials = array('content'=>'article','head'=>'header','footer'=>'footer');
 [/code]
 
-[[Key]] in the array above is the meta parse code (i.e. {content} ) that resides in your master template file.
+[[Key]] in the array above is the PHP var (i.e. &lt;?=$content;?&gt; ) that should match the var in your master template.
 [[Value]] is the filename to call from your views directory.
 
 [code]
 $this->template->load('main', $partials, $data);
 [/code]
 
-[[Main]] in the above code is the Master Template file in which parse tags should be placed.
+[[Main]] in the above code is the Master Template file.
 
 [[Partials]] is view array.
 
