@@ -49,11 +49,11 @@ If you wish to use it with the Filter system, see the [[Filters_system]] wiki.
 
 [h3] Configuration [/h3]
 
-Autload the following core libraries by editing the $autoload['helper'] array in your application\autoload.php config:
-[code]'array', 'form', 'sentry', 'url'[/code]
-
-Autload the following helpers by editing the $autoload['core'] array in your application\autoload.php config:
+Autoload the following core libraries by editing the $autoload['core'] array in your application\autoload.php config:
 [code]'database', 'nativesession', 'sentry'[/code]
+
+Autoload the following helpers by editing the $autoload['helper] array in your application\autoload.php config:
+[code]'array', 'form', 'sentry', 'url'[/code]
 
 Almost all the configuration for the sentry system can be done via the application\sentry.php.  Almost anything from table and field names to views to security can be configured without any code changes to the sentry system.
 
