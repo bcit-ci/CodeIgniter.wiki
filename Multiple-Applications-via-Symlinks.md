@@ -1,7 +1,5 @@
 Without trying to replace the other great wiki article here: <a href="http://codeigniter.com/wiki/Multiple_Applications/">Multiple Applications</a>, I thought this might be another unique way of addressing the problem. The article comes from a post I made in the forums here: <a href="http://codeigniter.com/forums/viewthread/56436/">multiple sites, 1 codebase, using symlinks (with smarty)</a>
 
-First, I'd like to say thanks for making a great framework, its flexible and fun to use! I've only been at it a few days but am very impressed. I even managed to get Smarty templates integrated with very little trouble. (not required I know but was my preference)
-
 Now onto the meat ...
 
 [b]MY REQUIREMENTS[/b]
