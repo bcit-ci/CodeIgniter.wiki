@@ -1,3 +1,26 @@
+Setting Up:
+[code]
+        $this->users_validation->set_rules(array(
+            'username'    => 'trim|required|callback_users_validation->is_unique[username]',
+            'password'    => 'trim|required|matches[confirm]',
+        ));
+
+[/code]
+
+The callback function
+[code]
+    /**
+     * Validation callback
+     **/
+    function is_unique($value, $field)
+    {
+        $this->validation->set_message('users_validation->is_unique', "The %s {$value} is not available. Try a different username");
+        return (bool)(!$this->users->findBy("{$field} = '{$value}'"));
+    }
+
+[/code]
+
+application/libraries/MY_Validation.php
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
