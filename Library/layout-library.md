@@ -58,7 +58,7 @@ Your view file must use $content_for_layout. For example:[code]&lt;html&gt;
   <div id="header" ><img src="/images/header.jpg" width="700" height="200"></div>
   <div id="wrapper" class="clearfix" >
     <div id="twocols" class="clearfix">
-      &lt; echo $content_for_layout?&gt;
+      &lt;?php echo $content_for_layout?&gt;
     </div>
   </div>
   <div id="footer" > Footer </div>
