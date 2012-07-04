@@ -1,0 +1,18 @@
+[b]CodeIgniter language packs[/b]
+[quote]
+[url=metalking.net/CI_1.6.3_french_metalking.zip]Version 1.6.3[/url] translated by metalking (Note: html accents)
+[url=http://tomcode.com/inside/codeigniter/zips/1.6.3_french_tomcode.zip]Version 1.6.3[/url] translated by tomcode
+[url=http://tomcode.com/inside/codeigniter/zips/1.6.2_french_tomcode.zip]Version 1.6.2[/url] translated by tomcode
+[url=http://tomcode.com/inside/codeigniter/zips/1.6.1_french_tomcode.zip]Version 1.6.1[/url] translated by tomcode
+[url=http://codeigniter.nouvelle-aire.net/]Version 1.5.x[/url] translated by mEga
+[url=http://metalking.net/ci_v1.5_lang_french.zip]Version 1.5.x[/url] translated by metalking.net (Note: all new - accents fixed)
+[url=http://tomcode.com/inside/codeigniter/zips/ci_v1.5_lang_french_corr.zip]Version v1.5.x[/url] translated by tomcode (Note: fixed one left accent in db_lang.php of metalking's version)
+[/quote]
+[url=http://codeigniter.nouvelle-aire.net/]Version 1.4.1[/url] translated by mEga
+
+[b]User Guide translations[/b]
+[quote]
+None available.
+[/quote]
+
+[[Category:Contributions::Languages]]
