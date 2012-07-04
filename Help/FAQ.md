@@ -351,8 +351,8 @@ Now you can slowly migrate parts of the website. Since the CI controllers take p
 
 One word of caution. This will seriously impact any pagerank google has given to your website, since google doesn’t like redirects. To counter this you can use your .htaccess to rewrite old urls to the ‘oldsite’ subfolder, although the list could become quite large. 
 
-[b]Answer 2[/b]
-The [url="/wiki/site_migrate/"]Site Migrate[/url] wiki page provides a controller that lets you "drop in" an entire existing web site. Just place it in the your "views" directory and CI will serve it up. No messing around with .htaccess and redirects.
+[b]Answer 2[/b] provided by [url="http://codeigniter.com/forums/member/39899/"]sophistry[/url][/b]
+The [url="/wiki/site_migrate/"]Site Migrate[/url] wiki page provides a controller that lets you "drop in" an entire existing web site. Just place it in your "views" directory and CI can serve it up just like before (this can even be accomplished with no URI changes). No messing around with .htaccess and redirects. Uses CI's _remap() function.
 
 
 
