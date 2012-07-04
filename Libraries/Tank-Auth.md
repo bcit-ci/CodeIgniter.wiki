@@ -47,3 +47,4 @@ Original forum thread:
 Categories:
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
+[[Category:Contributions::Libraries::Authentication]]
