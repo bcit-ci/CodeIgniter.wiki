@@ -94,8 +94,12 @@ The $data and 'method' above are optional. The default method is index.
 [color=red]application/modules/home/language/home_lang.php[/color]
 Put this in your controller-file:
 [code]$this->load->language('home');[/code]
+
 On your view-file:
 [code]&lt;?php echo $this->lang->line('name');?&gt;[/code]
+
+If you want to specify the language of the language-file you are going to use, you can alter the first line in something like too:
+[code]$this->load->language('home','english');[/code]
 
 [b]Using debug[/b]
 The debug_helper has two debug methods you might like to look at.
