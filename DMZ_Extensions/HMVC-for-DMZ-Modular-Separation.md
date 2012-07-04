@@ -9,7 +9,7 @@ Tested on:
 
 
 
-[b]HMVC for DMZ Modular Separation 0.1[/b]
+[b]HMVC for DMZ Modular Separation 0.2[/b]
 
 By now I only change the way DMZ load the classes with native php 5 autoloader
 1. Replace this:
@@ -105,21 +105,23 @@ By now I only change the way DMZ load the classes with native php 5 autoloader
                 break;
             }else{
                 $array = debug_backtrace();
-                $modules = $array[1]['file'];
-                $modules = substr($modules, (strpos($modules, 'modules')+8));
-                
-                $separador = '';
-                if(strpos($modules, '\\') ){// Windows
-                    $separador = strpos($modules, '\\');
-                }elseif(strpos($modules, '/') ){// Linux
-                    $separador = strpos($modules, '/');
-                }
-                $module = strtolower(substr($modules, 0, $separador));
-                $file_module = $path . 'modules/' . $module . '/models/' . $class . EXT;
-                if (file_exists($file_module))
-                {
-                    require_once($file_module);
-                    break;
+                if(isset($array[1]['file']) ){
+                    $modules = $array[1]['file'];
+                    $modules = substr($modules, (strpos($modules, 'modules')+8));
+                    
+                    $separador = '';
+                    if(strpos($modules, '\\') ){// Windows
+                        $separador = strpos($modules, '\\');
+                    }elseif(strpos($modules, '/') ){// Linux
+                        $separador = strpos($modules, '/');
+                    }
+                    $module = strtolower(substr($modules, 0, $separador));
+                    $file_module = $path . 'modules/' . $module . '/models/' . $class . EXT;
+                    if (file_exists($file_module))
+                    {
+                        require_once($file_module);
+                        break;
+                    }
                 }
             }
         }
@@ -134,11 +136,13 @@ By now I only change the way DMZ load the classes with native php 5 autoloader
                 {
                     break;
                 }
-                $found = DataMapper::recursive_require_once($class, $path . 'modules/' . $module . '/models');
-                if($found)
-                {
-                    break;
-                }                
+                if(isset($module) ){
+                    $found = DataMapper::recursive_require_once($class, $path . 'modules/' . $module . '/models');
+                    if($found)
+                    {
+                        break;
+                    }
+                }
             }
         }
     }
