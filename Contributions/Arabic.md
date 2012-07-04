@@ -11,6 +11,6 @@
 
 
 [[File:arabic1.0.zip]] ترجمة عماد اجعيط 
-http://aimadj.blogspot.com
+<a href="http//aimadj.blogspot.com">http://aimadj.blogspot.com</a>
 
 ولتصحيح أو إضافة اي ملف جديد المرجو المشاركة في تتمت عملية التعريب
