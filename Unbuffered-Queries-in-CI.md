@@ -14,7 +14,7 @@ function query($sql, $binds = FALSE, $return_object = TRUE)
 to this:
 [code]
 function query($sql, $binds = FALSE, $return_object = TRUE, $buffered = TRUE)
-[code]
+[/code]
 
 Then about line 295 in that same file, change this line:
 [code]
