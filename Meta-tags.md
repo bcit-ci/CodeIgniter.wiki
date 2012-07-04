@@ -1,5 +1,16 @@
 Meta_tags is a flexible PHP4-compatible library for CodeIgniter, easening the process of creating meta tags for your pages. Often when you're juggling with lots of different views with different access levels(differing ROBOTS tags) and various keywords for SEO, it can be beneficial to let CodeIgniter handle the manual labor of meta tags. This is made easy by Meta_tags.
 
+Example of usage:
+[code]
+$config['doctype'] = 'xhtml';
+$this->load->library('meta_tags');
+$this->meta_tags->initialize($config);
+$this->meta_tags->set_tag('author', 'Per Sikker Hansen');
+$this->meta_tags->set_robots_rule('NOINDEX');
+$this->meta_tags->set_keyword('php');
+echo $this->meta_tags->generate_meta_tags();
+[/code]
+
 Installation is easy. Copy the code below into a file called meta_tags.php and place it in application/libraries on your server. The code is fully documented, so you shouldn't have to worry too much about how it works.
 
 The library:
@@ -237,16 +248,3 @@ class Meta_tags {
 /* End of file meta_tags.php */
 /* Location: ./system/application/libraries/meta_tags.php */
 [/code]
-
-Example of usage:
-[code]
-$config['doctype'] = 'xhtml';
-$this->load->library('meta_tags');
-$this->meta_tags->initialize($config);
-$this->meta_tags->set_tag('author', 'Per Sikker Hansen');
-$this->meta_tags->set_robots_rule('NOINDEX');
-$this->meta_tags->set_keyword('php');
-echo $this->meta_tags->generate_meta_tags();
-[/code]
-
-Enjoy!
