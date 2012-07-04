@@ -140,13 +140,9 @@ class CI_Native_session {
     {
         session_start();
         
-        //log_message('error', $_SERVER['REQUEST_URI'].' - session run - SID = '.session_id());
-        
         // check if session id needs regeneration
         if ( $this->_session_id_expired() )
         {
-            //log_message('error', $_SERVER['REQUEST_URI'].' - session expired - SID = '.session_id());
-            
             // regenerate session id (session data stays the
             // same, but old session storage is destroyed)
             $this->regenerate_id();
