@@ -35,16 +35,11 @@ example of DataSet:
   
   $this->rapyd->load('dataset');
    
-   //simply prepare a query in AR (without execute and without "limit")
-   $this->load->library('database');
-   $this->db->select('article_id, title, body as body');
-   $this->db->from('articles');
+   //salmple query: select * from articles where status = 'public';
+   //but it can work also with associative arrays.
 
-   //when DataSet (or an extended class) is instantiated without parameters
-   //it use current active record object (to perform count(*), and a limit select)
-   $dataset = new DataSet();
-   $dataset->base_url = site_url('cnt/fnc');
-   $dataset->uri_segment = 3; 
+   $dataset = new DataSet("articles");
+   $dataset->db->where("status","public");
    $dataset->per_page = 5;
    $dataset->build();
   
@@ -53,6 +48,7 @@ example of DataSet:
 
    //this is the navigator.. (you can optimize layout like in CI pagination class
    //but thught $datagrid->parameter 
+
    $data["navigator"] = $dataset->navigator;
     
    $this->load->view('myview', $data);
@@ -70,7 +66,7 @@ example of DataGrid:
   //when it's null  the DataGrid use current AR  DB preset
 
   $datagrid = new DataGrid('Datagrid Name', $mixed);
-  $datagrid->uri_segment = 3;
+
   $datagrid->per_page = 5;
   $datagrid->use_function("substr");
   $datagrid->column_detail("Id","<#article_id#>", site_url('cnt/fnc/det/<#article_id#>'));
@@ -103,7 +99,7 @@ example of DataTable:
     </div>'; 
 
     //or you can use a partial view
-    //$datatable->cellTemplate = $this->load->view('repetable', null, true);
+    //$datatable->cell_template = $this->load->view('repetable', null, true);
 
     $datatable->build();
     
