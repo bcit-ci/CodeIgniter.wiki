@@ -7,7 +7,7 @@ Call it using the standard library loader
 $this->load->library('nusoap');
 
 Nusoap.php
-[code]
+[pre]
 &lt;?php
 
 /*
@@ -8002,4 +8002,4 @@ if (!extension_loaded('soap')) {
 }
 ?&gt;
 
-[/code]
+[/pre]
