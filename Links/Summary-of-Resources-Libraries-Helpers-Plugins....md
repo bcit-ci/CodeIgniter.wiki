@@ -5,7 +5,7 @@ This is a compilation of community contributed resources. Most of the text is st
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
 [size=4][b] ************* [/b][/size]
-[size=4][b] LIBRARIES [/b][/size]
+[size=6][b] LIBRARIES [/b][/size]
 [size=4][b] ************* [/b][/size]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
