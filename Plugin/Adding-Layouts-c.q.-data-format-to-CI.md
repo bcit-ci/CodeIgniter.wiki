@@ -53,4 +53,4 @@ class MY_Controller extends Controller {
 This means you should arrange your views folder like: /views/layout/...
 As the $this reference in your views is the CI_Loader and not the Controller you won't have access to the modified view function. This has an advantage and a disadvantage: You have to specify the layout everytime you load a view / partial in your views causing overhead and things to maintain. This holds the advantage that you have extra control over which function should be loaded.
 
-Discussion: http://codeigniter.com/forums/viewthread/87380/
+Discussion: [url=http://codeigniter.com/forums/viewthread/87380/]http://codeigniter.com/forums/viewthread/87380/[/url]
