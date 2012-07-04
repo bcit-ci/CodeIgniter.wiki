@@ -48,7 +48,7 @@ class Menu
         $segment = $CI->uri->segment(1);
         foreach($this->menu as $k => $v){
             $menutmp[$k] = $v;
-            if (strripos($v, $segment) !== FALSE){
+            if (strripos($v, $segment) !== FALSE && isset($this->sub[$segment])){
                 $this->menu[$this->menu[$k]] = $this->sub[$segment];
                 unset($menutmp[$k]);
                 $menutmp[$this->menu[$k]] = $this->sub[$segment];
