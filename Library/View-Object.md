@@ -9,7 +9,7 @@ Unlike other libraries and the native CI view loader, this view object does not 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * View Library
+ * View Object
  * 
  * Renders a layout with partials (blocks) inside.
  * Renders partials only (header,content,footer. etc).
