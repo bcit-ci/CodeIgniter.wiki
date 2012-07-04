@@ -54,6 +54,38 @@ class MY_Validation extends CI_Validation
         if(!is_numeric($eq)){ return false; } // developer error
         return count($str) == $eq;
     }
+
+    function set_fields($data = '', $field = '', $separator = '_') {    
+        if ($data == '') {
+            if (count($this->_fields) == 0 && count($this->_rules) == 0) {
+                return FALSE;
+            }
+        } else {
+            if ( ! is_array($data)) {
+                $data = array($data => $field);
+            }
+            
+            if (count($data) > 0) {
+                $this->_fields = $data;
+            }
+        }
+        
+        foreach($this->_rules as $key => $val) {                  
+            $text = ucwords(str_replace($separator, ' ', $key));             
+            $auto_fields[$key] = $text;     
+        }
+        
+        $this->_fields = array_merge($auto_fields, $this->_fields);
+        
+        foreach($this->_fields as $key => $val) {        
+            $this->$key = ( ! isset($_POST[$key]) OR is_array($_POST[$key])) ? '' : $this->prep_for_form($_POST[$key]);
+            
+            $error = $key.'_error';
+            if ( ! isset($this->$error)) {
+                $this->$error = '';
+            }
+        }        
+    }
     
 }
 [/code]
