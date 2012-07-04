@@ -3,7 +3,7 @@
 
 [h3]An Alternate CI Pagination Library[/h3]
 
-This alternate pagination lib uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
+This alternate pagination lib (Requires PHP5) uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
 
 [h3]The library init code[/h3]
 
@@ -100,7 +100,8 @@ class Altpage {
         }
         ++$i;
       }
-    }    $pg['next'] = ($t)? $this-&gt;_getLink($this-&gt;page + 1): '';
+    }    
+    $pg['next'] = ($t)? $this-&gt;_getLink($this-&gt;page + 1): '';
     $pg['last'] = ($t)? $this-&gt;_getLink($num_pages): '';
     return $pg;
   }
@@ -170,7 +171,7 @@ if (isset($pagination)):
         echo '   &lt;a href="',$pagination['first'],'"&gt;&laquo; First&lt;/a&gt; ';
       }
       if ($pagination['prev']!=''){
-        echo '   &lt;a href=";',$pagination['prev'],'"&gt;&lt;&lt;/a&gt; ';
+        echo '   &lt;a href=";',$pagination['prev'],'"&gt;&amp;lt;&lt;/a&gt; ';
       }
       foreach ($pagination['pages'] as $page=&gt;$link){
 
@@ -182,7 +183,7 @@ if (isset($pagination)):
         }
       }
       if ($pagination['next']!=''){
-        echo '   &lt;a href="',$pagination['next'],'"&gt;&gt;&lt;/a&gt; ';
+        echo '   &lt;a href="',$pagination['next'],'"&gt;&amp;gt;&lt;/a&gt; ';
       }
       if ($pagination['last']!=''){
         echo '   &lt;a href="',$pagination['last'],'"&gt;Last &raquo;&lt;/a&gt;';
