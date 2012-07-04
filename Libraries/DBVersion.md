@@ -2,7 +2,9 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 [h2]Installation instructions[/h2]
 [b]1.[/b] Download DBVersion here: [[File:dbversionci-0.9.zip]], unzip contents to the application folder.
 
-[b]2.[/b] Create a XML file that will be used to store the DB changes. Here's a template file with full syntax:
+[b]2.[/b] Dump your current database structure to a file, it will be version 0.
+
+[b]3.[/b] Create a XML file that will be used to store the DB changes. Here's a template file with full syntax:
 [code]
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <dbversion>
@@ -25,14 +27,15 @@ DBVersion is a database versioning tool, used to keep track of database changes.
     </version>
 </dbversion>
 [/code]
-[b]3.[/b] Check out the configuration file for the CIDBVersion library, point it to the XML file and make sure you have a DB user that can ALTER, CREATE and DROP.
+[b]4.[/b] Save the XML file together with the sql dump.
+[b]5.[/b] Check out the configuration file for the CIDBVersion library, point it to the XML file and make sure you have a DB user that can ALTER, CREATE and DROP.
 
-[b]4.[/b] Execute a Dry run of the library, testing what the sql output looks like. Here's an example (from a controller) how to run it:
+[b]6.[/b] Execute a Dry run of the library, testing what the sql output looks like. Here's an example (from a controller) how to run it:
 [code]
 $this->load->library('CIDBVersion');
 $this->cidbversion->DryRun();
 [/code]
-[b]5.[/b] If the xml validates and the output looks good, get ready to update! It's very simple as well, here's a code snippet:
+[b]7.[/b] If the xml validates and the output looks good, get ready to update! It's very simple as well, here's a code snippet:
 [code]
 $this->load->library('CIDBVersion');
 
@@ -43,8 +46,8 @@ if(!$this->cidbversion->LatestDBVersion())
 [/code]
 As you see, the LatestDBVersion() method can be used to test if the DB is up-to-date.
 
-[b]6.[/b] For every new version you make on your database, update the XML file with a new version element, and corresponding actions.
+[b]8.[/b] For every new version you make on your database, update the XML file with a new version element, and corresponding actions.
 
-[b]7.[/b] All you need to do to synchronize another database with the DBVersion library installed is just to send the updated XML file to that server, and run Synchronize() there.
-
+[b]9.[/b] All you need to do to synchronize another database with the DBVersion library installed is just to send the updated XML file to that server, and run Synchronize() there.
+[h3]Forum discussion[/h3]
 The forum thread for DBVersion is here:[url=http://codeigniter.com/forums/viewthread/69303/]http://codeigniter.com/forums/viewthread/69303/[/url], please post your comments, ideas or other things. Thank you!
