@@ -40,7 +40,7 @@ else
 [b]Frequently encountered problems:[/b]
 - form_dropdown() cannot be used with set_select() and therefore values will always be re-populated with default data.
 - If the select item is not defined in the form validation rules repopulation does not occur. The fix is to add a 'dummy' rule (if it is not required).
-[code]$this->form_validation->set_rule('my_select[]','Selections','');[/code]
+[code]$this->form_validation->set_rule('interests[]','Interests','');[/code]
 - The behaviour for set_select() and repopulation is set to repopulate the values with initial default values if the validation is incorrect. An example would be if we set the default for "food" to be selected. If the user selects "chess" and submits the form and the form is not valid then the value of "food" is used to repopulate the form when the user has selected "chess".
 
 In short it is difficult to create a solution without having to write a custom helper or callback function to validate multiple selects. This is especially true if the list of values are dynamically created or is very long - since each option must be declared and repopulated manually. 
