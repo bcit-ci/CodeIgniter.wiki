@@ -281,7 +281,7 @@ USAGE EXAMPLE
 =============
 Controller: my_data_page.php
 [code]
-&lt;? class My_data_page extends controller{
+&lt;? class My_data_page extends Controller{
  function My_data_page(){
    parent::Controller();
    $this->load->library('table');
