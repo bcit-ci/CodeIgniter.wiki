@@ -17,6 +17,8 @@ If you don't want this, say because you only want to show these snippets on some
 
 I [url="http://codeigniter.com/user_guide/general/core_classes.html"]extend the core Controller[/url] and make [b]MY_Controller.php[/b].
 
+If you don't know what that means, then you should definitely read the [url="/wiki/MY_Controller"]MY_Controller[/url] wiki page first - it explains the concept in lurid detail.
+
 Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the [b]load->view('view', $data, [color=red]TRUE[/color])[/b] feature - described in detail at the [url="http://codeigniter.com/user_guide/general/views.html"]very bottom of the Views[/url] page in the CI User Guide.
 
 These view outputs are stored into variables within the [b]$this->data[/b] array.  The primary view file then just displays these data using simple echo statements.
