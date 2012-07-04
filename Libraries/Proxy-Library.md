@@ -49,8 +49,11 @@ $this->proxy->set_useragent($this->session->userdata('user_agent'));
 $this->proxy->site('twitter.com',TRUE);
 [/code]
 ============================================================================
+cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
+============================================================================
 Version History
-[[File:ProxyLibrary_v1.0.1.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.2.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.1.zip]]
 [[File:ProxyLibrary_v1.zip]]
 ============================================================================
 Hope you find this object useful.
