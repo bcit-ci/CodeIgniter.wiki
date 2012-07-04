@@ -1,17 +1,15 @@
-This page intended to be used as how to integrating PHPlot with CodeIgniter
-
 <b>Introduction</b> 
 
 PHPlot is a graph library for dynamic scientific, business, and stock-market charts. PHPlot allows PHP developers to create pie charts, bar graphs, line graphs, point graphs, etc. For more detail information, please visit the official site :
 
-http://phplot.sourceforge.net/
+<a href="http://phplot.sourceforge.net/">Official site</a>
 
 Original Code Author : hatena Japan,
 
 
 Here are the following things need to be done in order to integrating PHPlot with CI:
 
-1) Download PHPlot source packages,extract
+1) Download PHPlot source packages from official site,extract the downloaded file
 2) Create new folder for example named graph, place under libraries folder of CI Installation.
 3) put the extracted files on the new directory(graph). The files are phplot.php, phplot_data.php, rgb.inc.php
 4) Create the new file named graph.php , with the following contents :
