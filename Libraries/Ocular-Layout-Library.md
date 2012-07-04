@@ -131,7 +131,7 @@ In the forums, I've often seen people trying to accomplish some magical routing 
 
 [code]
 function _remap($method) {
-  if (function_exists($method) ) {
+  if (method_exists($this, $method) ) {
     // No nickname/id/username provided
     $this->$method();
   } else {
