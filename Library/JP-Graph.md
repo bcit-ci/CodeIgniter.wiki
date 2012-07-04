@@ -9,12 +9,14 @@ JpGraph Integration (using PHP5 with mod_rewrite)
 2) Create a directory “temp” in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
 
 3) If you use mod_rewrite, add the “temp” directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
+<code>
 RewriteEngine on
 RewriteRule ^$ /index.php [L]
 RewriteCond $1 !^(index\.php|img|css|temp|js|video_files|robots\.txt|favicon\.ico)
 RewriteRule ^(.*)$ /index.php/$1 [L]
+</code>
 
-Step 2: Create the CI Files
+<b>Step 2: Create the CI Files</b>
 
 1) Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
 &lt;?php
