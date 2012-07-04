@@ -43,3 +43,4 @@ This specify the group name from the file database.php
 The library and functions works as usual. Also, you can disable de database, if you want.
 
 The file my_session.php is attached.
+[[File:MY_Session.zip]]
