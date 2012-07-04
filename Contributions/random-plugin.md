@@ -1,6 +1,6 @@
 [[Category:Contributions::Plugins]]
 
-The Random Plugin for CodeIgniter is a simple that allow to generate random string of a specific lenght.
+The Random Plugin for CodeIgniter is a simple plugin that allow to generate random string of a specific lenght.
 
 It's composed by two functions, the first help you to generate random strings, and the second to generate random int.
 
