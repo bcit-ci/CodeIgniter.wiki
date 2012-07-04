@@ -183,7 +183,8 @@ class MY_Table extends CI_Table
      **/
     private function _format_cell($cell_key, $cell)
     {
-        if(array_key_exists($cell_key, $this->format_columns))
+        if(array_key_exists($cell_key, $this->format_columns) &&
+       is_callable($this->format_columns[$cell_key]))
         {
             $cell = $this->format_columns[$cell_key]($cell);    
         }
