@@ -2,7 +2,7 @@
 
 When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a bunch of ways to do this
 
-[b]Method 1 - Concatenating views[/b]
+[h3]Method 1 - Concatenating views[/h3]
 
 This method combines the output of all your views sequentially, so for example, you might have a view that setups up your headers, then your content, then your footers.
 
@@ -51,7 +51,7 @@ $this->output->set_output($output);
 ... your output parsing, caching, etc code here ...
 [/code]
 
-[b]Method 2 - Embedding views[/b]
+[h3]Method 2 - Embedding views[/h3]
 
 This method embeds a view within another view.
 
