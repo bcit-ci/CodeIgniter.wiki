@@ -1,7 +1,9 @@
 [[Category:Integration]]
 
+Learn how to use CI code in other PHP applications.
+
 [b]WARNING[/b]
-Please note that this mechanism leads to unstable software.
+Please note that this mechanism may lead to unstable software.
 If you want a forum or a wiki for a production environment, have a look at [url=http://expressionengine.com/]Expression Engine[/url].
 
 [url=http://www.codeigniter.com/forums/viewthread/49423/]forum thread[/url]
