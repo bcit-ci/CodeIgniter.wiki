@@ -38,7 +38,15 @@ If you wish to use the Persistant Session option - you should consider having yo
 ****Things To Do
 *The persistant session cookie (to which holds the time to stay active) needs to save the cookie as the session_name + '_persist' - rather than just 'persistant_session'.
 *Session cookies don't seem to reset the expiry time upon each page load, so a function should be written to randomly check the session expiry, kill the session (so we can send a new cookie with the right expiry), and recreate the session with the same deatails. Setting the Persistant Session value does just this, but only when the value of the time to stay active changes.
+*Drink Less Coffee, and write up some proper documentation/commenting through-out the library.
+*Optimise the code a bit.
 ****
+
+***Notes about Config
+*Values listed here in the library are the default values
+*but these values can be put in the applications config.php file instead of
+*direct changes to the library
+***
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
