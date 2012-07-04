@@ -1,3 +1,5 @@
+[[Category:Analytics]]
+
 I have created a library based on the Analytics helper posted by manilodisan. I made this into a library and added support for ecommerce tracking.
 
 [[File:Analytics_Lib.zip]]
