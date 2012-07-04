@@ -348,6 +348,8 @@ Replace it all with the following:
 &lt;?php /*END Login/Logout Loop */ ?&gt;
 
 &lt;?php  echo '</div>'; ?&gt; 
+
+&lt;?php
 [/code]
 
 If you've installed CL Auth and Codeigniter properly, then you should now be able to log into CL Auth using [b]Your Website URL/auth/login[/b] and have your session/cookie carry over to Vanilla.
