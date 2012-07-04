@@ -37,8 +37,6 @@ FlashNotice::display($viewFile)
 I have created a default look and feel for the display. To use it, just include the folder with the Css and images, and include the stylesheet in your html.
 v1.1 Additionally copy the included view file into your views folder
 
-There is also an example of javascript code (jQuery) to utilize the close buttons on the default box design, which will make the FlashNotice disappear from the page. You could also turn it into a modal box with a few tweaks if you wanted.
-
 [code]
 // v1.1 - FlashNotice View design code
 // To display the messages in your custom design use the following code
@@ -57,6 +55,22 @@ foreach(FlashNotice::getTypes() as $type):
         endforeach;
     endif;
 endforeach;
+[/code]
+
+[code]
+// jQuery example of making the close buttons work
+$(document).ready(
+    function()
+    {
+        // Flash Notice close button code
+        $("#FlashNotice a.close").click( function(){
+            $("#FlashNotice").slideUp("slow", function() {
+               $("#FlashNotice").remove();
+             });
+            return false;
+        });
+    }
+);
 [/code]
 
 Hope some people find it useful.
