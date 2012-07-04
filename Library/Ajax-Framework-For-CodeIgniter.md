@@ -179,6 +179,8 @@ The above line will create an event listener ajax request attached to  click eve
 
 In your view file.. lets add that anchor:
 
+<h3>Note</h3>: You may add event listeners the same way to about any DOM element such as buttons, images, and of course anchors etc.
+
 views/test.php
 [code]
 &lt;body&gt;
