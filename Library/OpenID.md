@@ -210,3 +210,154 @@ class Openid{
         }
 }
 [/code]
+
+Test.php (Controller)
+[code]
+&lt;?php
+
+class Test extends Controller {
+
+    function Test()
+    {
+        parent::Controller();
+        
+                // uses php session
+        session_start();
+        $this->load->library('openid');
+        $this->load->helper('url');
+        //$this->output->enable_profiler(TRUE);
+    }
+    
+    function index()
+    {
+    }
+    
+    function check()
+    {
+    $request_to = site_url('test/check');
+    $response = $this->openid->getResponse($request_to);
+
+        // Check the response status.
+    if ($response->status == Auth_OpenID_CANCEL)
+    {
+        // This means the authentication was cancelled.
+        $msg = 'Verification cancelled.';
+    }
+    else if ($response->status == Auth_OpenID_FAILURE)
+    {
+        // Authentication failed; display the error message.
+        $msg = "OpenID authentication failed: " . $response->message;
+    }
+    else if ($response->status == Auth_OpenID_SUCCESS)
+    {
+        // This means the authentication succeeded; extract the
+        // identity URL and Simple Registration data (if it was
+        // returned).
+        $openid = $response->getDisplayIdentifier();
+        $esc_identity = htmlspecialchars($openid, ENT_QUOTES);
+
+        $success = sprintf('You have successfully verified ' .
+                           '<a href="%s">%s</a> as your identity.',
+                           $esc_identity, $esc_identity);
+
+        if ($response->endpoint->canonicalID) {
+            $success .= '  (XRI CanonicalID: '.$response->endpoint->canonicalID.') ';
+        }
+
+        $sreg_resp = Auth_OpenID_SRegResponse::fromSuccessResponse($response);
+
+        $sreg = $sreg_resp->contents();
+
+        if (@$sreg['email']) {
+            $success .= "  You also returned '".$sreg['email']."' as your email.";
+        }
+
+        if (@$sreg['nickname']) {
+            $success .= "  Your nickname is '".$sreg['nickname']."'.";
+        }
+
+        if (@$sreg['fullname']) {
+            $success .= "  Your fullname is '".$sreg['fullname']."'.";
+        }
+    
+    
+    
+        $pape_resp = Auth_OpenID_PAPE_Response::fromSuccessResponse($response);
+
+        if ($pape_resp) {
+            if ($pape_resp->auth_policies)
+            {
+                $success .= "<p>The following PAPE policies affected the authentication:</p><ul>";
+
+                foreach ($pape_resp->auth_policies as $uri)
+                {
+                    $success .= "<li><tt>$uri</tt></li>";
+                }
+
+                $success .= "</ul>";
+            }
+            else
+            {
+                $success .= "<p>No PAPE policies affected the authentication.</p>";
+            }
+
+            if ($pape_resp->auth_age)
+            {
+                $success .= "<p>The authentication age returned by the " .
+                "server is: <tt>".$pape_resp->auth_age."</tt></p>";
+            }
+
+            if ($pape_resp->nist_auth_level)
+            {
+                $success .= "<p>The NIST auth level returned by the " .
+                "server is: <tt>".$pape_resp->nist_auth_level."</tt></p>";
+            }
+
+        }
+        else
+        {
+            $success .= "<p>No PAPE response was sent by the provider.</p>";
+        }
+    }
+    
+      if (isset($msg))
+      { 
+        print "<div class=\"alert\">$msg</div>";
+    }
+    if (isset($error))
+    {
+        print "<div class=\"error\">$error</div>";
+    }
+    if (isset($success))
+    {
+        print "<div class=\"success\">$success</div>";
+    }
+        }
+    
+    function policy()
+    {
+      echo 'Lorem ipsum...';
+    }
+    
+    function login()
+    {
+    $user_id = '<changeme>.pip.verisignlabs.com';
+    
+    $request_to = site_url('test/check');
+    $trust_root = base_url();
+    
+    $args = null;
+    
+    $pape_policy_uris = array(
+              PAPE_AUTH_MULTI_FACTOR_PHYSICAL,
+              PAPE_AUTH_MULTI_FACTOR,
+              PAPE_AUTH_PHISHING_RESISTANT
+        );
+                                     
+    $this->openid->set_sreg(array('nickname'), array('fullname', 'email'), site_url('test/policy'));
+    $this->openid->set_pape($pape_policy_uris);
+    $this->openid->authenticate($user_id, $request_to, $trust_root, $args);
+  }
+}
+?&gt;
+[/code]
