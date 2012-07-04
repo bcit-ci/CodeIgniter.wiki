@@ -695,7 +695,7 @@ For completeness, these are the functions:
 [/code]
 
 [h3]For CI 1.6.2 [/h3]
-(quindo)
+(jtiai)
 To be able to use SQLite3 with CI 1.6.2 (and PHP 5.2.0) two additional Functions from sqlite_driver.php have to be copied into pdo_driver.php:
 
 [code]
