@@ -1,5 +1,4 @@
-[[Category:Contributions::Libraries::Authentication]]
-
+[pre]
 ######################################################################
 #---------------------------------------------------------------------
 #-    vBuser
@@ -13,7 +12,7 @@
 #-    Modified:    2/21/2009
 #---------------------------------------------------------------------
 ######################################################################
-
+[/pre]
 
 [b]
 [size=3]DISCLAIMER:[/size]
@@ -94,3 +93,6 @@ $this->vbuser->getAvatar($this->vbuser->info['userid']);
 
 
 [size=3][b][url=http://codeigniter.com/wiki/f2797a5ebc21a57d5d674a510e0de939/]Download this package![/url][/b][/size]
+
+
+[[Category:Contributions::Libraries::Authentication]]
