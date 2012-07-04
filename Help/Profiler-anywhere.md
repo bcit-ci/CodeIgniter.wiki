@@ -18,6 +18,7 @@ $this->load->view('layout/blank', $this->tpl);
 
 
 #anywhere you like in your view file:
+// view/layout/blank.php
 if(isset($profiler)){
     $p = $this->profiler->run();
     print($p);
