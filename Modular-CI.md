@@ -47,7 +47,7 @@ Once the Module library is loaded, you can initialize a module by using:
 [code]// Make the "my_module" module available to us
 $this->module->load('my_module');[/code]
 
-This is all you have to do. From this moment on, all files from this module can be accessed in a way similar to the way you would normally load them:
+This is all you have to do. From this moment on, all files from this module can be accessed in a way similar to the way you would normally load them. Note that you don't have to load a library or a module before using it. It will be autoloaded as soon as you reference it:
 [code]// call a method in a library of our module
 $this->my_module->library->testlib->func('varA', 'varB');
 
