@@ -2,6 +2,9 @@
 
 [h3]Projects using CodeIgniter (source code available)[/h3]
 
+[b][url=http://cibonfire.com]Bonfire[/url][/b]
+Kickstart your web apps with this powerful, flexible app framework built on top of CI 2. Provides auth, user management, admin area, email queue, system events, modules, HMVC, database backup, mirations, and more.
+
 [b][url=http://blazeeboy.github.com/Codeigniter-Egypt/]Egypt CMS[/url][/b]
 An easy to use base for designers with a default auth system, database and more.
 
