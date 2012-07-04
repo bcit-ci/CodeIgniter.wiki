@@ -38,7 +38,7 @@ $config['enable_hooks'] = TRUE;
 [b](C)[/b] Define a generic hook pre-controller for using Zend and other frameworks
 
 [code]
-(system->application->hooks)
+(system->application->config->hooks)
 
 $hook['pre_controller'][] = array(
   'class' => 'App_hook',
