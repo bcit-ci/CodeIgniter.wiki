@@ -1,7 +1,7 @@
 ==================================
 DESCRIPTION:
 ==================================
-This helper is an addition to the date_helper. It takes a supplied timestamp, a timezone value, and a daylight savings value as inputs and returns a the time in GMT. The timezone value should be formatted as UM8, etc. as described in the date helper documentation. 
+This helper is an extension to the date_helper. It takes a supplied timestamp, a timezone value, and a daylight savings value as inputs and returns a the time in GMT. The timezone value should be formatted as UM8, etc. as described in the date helper documentation. 
 
 The reason for this addition to the date helper was that I was having some frustrations when trying to create a scheduling function. I needed to allow users to input a time which would be converted into GMT before being input into the db. This way, when another user in a different timezone viewed the scheduled event (stored in GMT), it could be easily converted into their local time using the existing gmt_to_local() function.
 
@@ -13,7 +13,7 @@ This addition to the Date helper is simply the exact opposite of gmt_to_local().
 IMPLEMENTATION:
 ==================================
 
-1. Copy the code below and paste it into the /system/helpers/date_helper.php file.
+1. Copy the code below and paste it into  /application/helpers/MY_date_helper.php file.
 
 [code]
 // ------------------------------------------------------------------------
@@ -42,7 +42,7 @@ function convert_to_gmt($time = '', $timezone = 'UTC', $dst = FALSE)
 
     if ($dst == TRUE)
     {
-        $time += 3600;
+       $time -= 3600;
     }
     
     return $time;
