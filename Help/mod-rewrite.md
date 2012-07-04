@@ -64,8 +64,8 @@ This means that the apache must be configured to load the mod_rewrite module (or
 
 [code]LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so[/code]
 
-If you're running Apache2 just type
-[code]a2enmod[/code] and when prompted [code]rewrite[/code] to enable mod_rewrite.
+If you're running Apache2 type
+[code]a2enmod[/code] in the console and when prompted [code]rewrite[/code] to enable mod_rewrite.
 
 On a Windows machine this line might look this way:
 
