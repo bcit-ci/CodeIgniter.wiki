@@ -3,15 +3,21 @@
 [h3]INTRODUCTION/BACKGROUND[/h3]
 PHP5 core now includes the SQLite (file-based) database and PDO (PHP Data Objects) database interface layer.
 
+
 SQLite is an open-source, embedded, relational database.  SQLite is written in C and is less than 1/4 Meg in size (the whole SQLite RDBMS 'engine' fits nicely in memory).  SQLite is bullet fast (yes, faster than mySQL or PostgreSQL - until queries grow complex enough to benefit from a query optimizer).  A temporary SQLite database can even be used in memory and left for garbage collection with the calling script - very PHP-like.  
+
 
 Embedded means that SQLite is intertwined in the host application process (PHP in our case) that calls it; embedded also means that there's no networking (configuration) required.  SQLite was designed for embedded use (by D Richard Hipp at General Dynamics for Navy guided missile destroyers); therefore, no user names, passwords or groups are involved, either.
 
+
 SQLite has been used for fairly large applications (the Apple OS X, Sun Solaris, Mozilla, Linux Palm OS, KDE Amarok audio player, YUM package manager, smart phones, D-Link etc.); there are many forums, blogs and wikis, based on SQLite.  So, don't dismiss SQLite - just because it's not mySQL or PostgreSQL.  Like any tool, there's a proper time and place for it e.g. for occasions when "squirrel hunting with an elephant gun" is not called for, such as a configuration repository, simple small volume uses etc.  Remember, mySQL or PostgreSQL are not ALWAYS called for (or fastest), either.
+
 
 SQLite3 (the PHP default) requires PDO access, rather than PHP calls, as was the case with SQLite2.  SQLite3 is 25% smaller than SQLite2.
 
+
 Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from each database vendor - to implement the specific features of that vendor's database offering.
+
 
 The SQLite site documentation is sketchy.  "The Definitive Guide to SQLite" by Michael Owens is a 5-star Apress (hardcover) book ... MORE than worthwhile.
 
@@ -605,122 +611,100 @@ SQLite use is beyond the intent of this WIKI posting; but, the following might g
 
 [code]
 &lt;?php
-
-/* articleLoader.php loads a directory file listing into an SQLite table.
+/**
+ * articleLoader.php loads a directory file listing into an SQLite table.
  * Place this script in the directory, containing files to be "loaded";
  * then, run it.
  *
  * This needs to be run from the browser - not from the Editor.
-*/
+ */
 
 // Extend/inherit fileLister class from DirectoryIterator class.
 class fileLister extends DirectoryIterator
 {
+    function __construct($path)
+    {
+        parent::__construct($path);
+    }
 
- function __construct($path)
- {
- parent::__construct($path);
- }
+    function current()
+    {
+        return parent::getFileName();
+    }
 
- function current()
- {
- return parent::getFileName();
- }
+    function valid()
+    {
+        if(parent::valid())
+        {
+        // If parent is NOT a file &#40;i.e. a directory&#41;, RETURN True
+        if (!parent::isFile&#40;&#41;)
+        {
+        parent::next();
+        return $this->valid();
+        }
+        return TRUE;
+        }
+        return FALSE;
+    }
 
- function valid()
- {
-  if(parent::valid())
-   {
-   // If parent is NOT a file &#40;i.e. a directory&#41;, RETURN True
-   if (!parent::isFile&#40;&#41;)
- {
-  parent::next();
-  return $this->valid();
- }
-   return TRUE;
-   }
-  return FALSE;
- }
+    function rewind()
+    {
+        parent::rewind();
+    }
+}
 
- function rewind()
- {
-   parent::rewind();
- }
-}  // end class parenthesis
+//============================================================
 
-// create articles database and Insert directory files list
 
-// establish SQLite DSN connection
-// For disk, rather than memory, access, requires appending absolute path to
-// the database-driver prefix.
+/**
+ * Create articles database and Insert directory files list.
+ * 
+ * Establish SQLite DSN connection. Disk (rather than memory) access 
+ * requires appending absolute path to the database-driver prefix.
+ */
+
 $dbConn = new PDO('sqlite:C:/xampp/htdocs/_/_articles/articles.SQLite');
 
-
 // create the table
-$dbConn->exec
- &#40;"
-  CREATE TABLE articlesTbl
-   (
-   articlesID INTEGER PRIMARY KEY,
-   articleFileName TEXT UNIQUE
-   &#41;
- ");
+$dbConn->exec&#40;"CREATE TABLE articlesTbl (articlesID INTEGER PRIMARY KEY, articleFileName TEXT UNIQUE&#41;");
 
 // create an Insert Prepared Statement
-$preparedStatement = $dbConn->prepare
- ("
-  INSERT INTO articlesTbl
-   (
-   articleFileName
-   )
-  VALUES
-   (
-   :articleFileName
-   )
- ");
+$preparedStatement = $dbConn->prepare("INSERT INTO articlesTbl (articleFileName) VALUES (:articleFileName)");
 
 // bind variable to Prepared Statement parameter
 $preparedStatement->bindParam(':articleFileName', $articleFileName_val);
 
 // Insert the directory file list ... into the SQLite database table
 try
- {
-  $articlesPath = $_SERVER[DOCUMENT_ROOT] . './_/_articles/';
-  // Instantiate a fileLister object ... for $articlesPath
-  $fileList = new fileLister($articlesPath);
+{
+    $articlesPath = $_SERVER['DOCUMENT_ROOT'] . './_/_articles/';
 
-   // Loop through the directory files
-   foreach( $fileList as $directoryFile )
- {
-   $articleFileName_val = $directoryFile;
-   $preparedStatement->execute();
-   // echo $directoryFile.'<br />';
-  }
- }  // end try parenthesis
+    // Instantiate a fileLister object ... for $articlesPath
+    $fileList = new fileLister($articlesPath);
 
-catch(Exception $e)
- {
-  echo 'No files Found! <br />';
- } // end catch parenthesis
-
-
+    // Loop through the directory files
+    foreach ($fileList as $directoryFile)
+    {
+        $articleFileName_val = $directoryFile;
+        $preparedStatement->execute();
+        // echo $directoryFile.'<br />';
+    }
+}
+catch (Exception $e)
+{
+    echo 'No files Found! <br />';
+}
 
 // SELECT, then display results
 print "<pre>";
 
- // query the connection table in associative array format
- foreach ($dbConn->query
-  ('
-   SELECT *
-   FROM articles
-  ',
-   PDO::FETCH_ASSOC) as $row
-  )
-
- print_r($row);
+// query the connection table in associative array format
+foreach ($dbConn->query('SELECT * FROM articles', PDO::FETCH_ASSOC) as $row)
+{
+    print_r($row);
+}
 
 print "</pre>";
-
 
 ?&gt;
 [/code]
