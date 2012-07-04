@@ -42,7 +42,7 @@ HTML output cache: partial or full page caching
 Browser cache is always (by definition) session-specific:
 Browser cache: using headers to control cache, JS and CSS architecture to optimize browser cache-ability
 
-[b]Q. How do I call methods in one controller via another controller?
+[b]Q. How do I call methods in one controller via another controller?[/b]
 
 A. You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url] for more discussion.
 
