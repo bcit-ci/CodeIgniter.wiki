@@ -2,11 +2,11 @@
 Today I am going to write a simple but practical newsletter subsciption page using captcha. 
 We will use CI's form_validation class.
 
-<h1>ci_captcha</h1>
+<h3>ci_captcha</h3>
 Please read the previous post to customize it.
 You need to create a folder called captcha as the same level as system.
 
-<h1>Database</h1>
+<h3>Database</h3>
 We need two tables, captcha and subscribers.
 <code>
 
@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS `subscribers` (
 
 </code>
 
-<h1>Config</h1>
+<h3>Config</h3>
 config/autoload.php
 <code>
 $autoload['libraries'] = array('database', 'session');
@@ -37,7 +37,7 @@ $autoload['helper'] = array('url');
 </code>
 You can autoload library(form_validation) here as well.
 
-<h1>Model</h1>
+<h3>Model</h3>
 The code is from a Codeigniter book Professional CodeIgniter by Thomas Myer.
 
 models/msubscribers.php
@@ -114,7 +114,7 @@ function getSubscriber($id){
 
 </code>
 
-<h1>Controller</h1>
+<h3>Controller</h3>
 controllers/welcome.php
 <code>
 &lt;?php
@@ -223,7 +223,7 @@ class Welcome extends Controller {
 </code>
 
 
-<h1>View</h1>
+<h3>View</h3>
 
 views/subscribe.php
 
