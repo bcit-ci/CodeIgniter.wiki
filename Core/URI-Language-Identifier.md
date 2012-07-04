@@ -108,6 +108,7 @@ class MY_Lang extends CI_Lang
             
                 /* redirect */
                 header('Location: '.$config['base_url'].$index_page.$URI->uri_string);
+                exit;
             }
             
         } else {
@@ -156,7 +157,7 @@ class MY_Lang extends CI_Lang
                 
                 /* redirect */
                 header('Location: '.$config['base_url'].$index_page.$URI->uri_string);
-            
+                exit;
             }
 
             /* set the language_abbreviation cookie */                
