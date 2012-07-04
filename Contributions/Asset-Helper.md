@@ -4,7 +4,7 @@ By using Asset Helper they can be easily stored on the site in a seperate folder
 
 [b]Folder Structure[/b]
 
-[quote]assets/
+[quote]/
 -- css/
 -- image/
 -- js/
