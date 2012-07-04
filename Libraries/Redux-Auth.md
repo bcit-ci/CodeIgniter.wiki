@@ -1,5 +1,3 @@
-[[Category:Library]] | [[Category:Library::Authorization]]
-
 [h3]Redux Authentication Library[/h3]
 Redux Authentication is a great CodeIgniter Auth library. It's light, easy to use and fully featured. It's a great choice for your new or existing project due to the power it gives to the developer.
 
@@ -14,4 +12,7 @@ Redux Authentication is a great CodeIgniter Auth library. It's light, easy to us
 [h3]Link[/h3]
 [url=http://code.google.com/p/reduxauth/]Redux@GoogleCode[/url]
 
+
+[[Category:Libraries]]
+[[Category:Libraries::Authentication]]
 [[Category:Contributions::Libraries::Authentication]]
