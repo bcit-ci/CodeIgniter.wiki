@@ -37,4 +37,4 @@ Things you can expect to learn in here:
 
 
 
-[b][i][color=grey]We probably [/i]don't[i] want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.[/color][/i][/b]
+[b][color=grey][i]We probably [/i]don't[i] want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.[/color][/i][/b]
