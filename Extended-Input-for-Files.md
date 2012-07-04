@@ -9,6 +9,8 @@ Returned array includes remapped 'key' for ease of use as well as all appropriat
 Note:
 The class prefix "SM_" and file name should be replaced with the appropriate configuration value ("subclass_prefix") in your config.php file.
 
+The input library from which this extends is loaded automatically by Code Igniter so you don't need to load the library yourself.
+
 To install this extension, simply copy the file into your "application/libraries/" folder and edit the filename and class extension to match the appropriate configuration value, as mentioned above.
 
 Usage:
