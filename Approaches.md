@@ -20,8 +20,7 @@ Here's the current list of approaches:
 
  [b]o[/b]  [[I have the welcome page - but now what]]
  [b]o[/b]  [[Header and footer and menu on every page]]
- [b]o[/b]   [[The Super .htaccess Guide]]   [i]Is it really that flippin' confusing Yorick?  Put a link here to a problem, not a solution, and then put YOUR solution, not The Final Super This-is-the-one-way Answer, on the sub-page - you know, like the existing examples ...![/i]
-
+ 
 Suggestions:
  [b]o[/b]  [color=grey]Roll-your-own basic user authentication system - perhaps using thody's user-library as base[/color]
 
