@@ -132,7 +132,7 @@ class  MY_Controller  extends  Controller  {
                 if ($hh == 12)
                     $hh_string = "midday";
                 else
-                        $hh_string = $hh ."am";
+                    $hh_string = $hh ."am";
 
         $output = substr ($date_in, 0, 10) ." ~ ". $hh_string;
 
@@ -172,7 +172,7 @@ Final notes on this method
 
 This is a fairly trivial example of what you can do with MY_Controller - most people would put a function like pretty_date() into a helper, as it requires no database access, and is only needed for views that have to generate a pretty date from an ISO8601 one.
 
-More often you would use a MY_Controller for activities like:
+More often you would use a MY_Controller for 'on-every-page-load' activities like:
  [b]o[/b] calling models to retrieve database information,
  [b]o[/b] setting / retrieving Session data,
  [b]o[/b] applying an authentication layer - often tied in with Session data,
