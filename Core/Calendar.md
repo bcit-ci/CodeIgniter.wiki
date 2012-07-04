@@ -45,3 +45,19 @@ total 92
 -rw-r--r-- 1 kaveh ashk  3696 2007-07-25 22:00 Calendar.php
 -rw-r--r-- 1 kaveh ashk 50240 2007-07-24 16:24 Multi_calendar.php
 [/quote]
+
+Its usage:
+
+Default gregorian calendar ( The calendar that is common in most countries)
+[code]
+         $this->load->library('Calendar');
+         echo $this->calendar->generate();
+[/code]
+
+Default persian calendar
+[code]
+         $config=array("base_calendar"=>"persian");
+         
+         $this->load->library('Calendar',$config);
+         echo $this->calendar->generate();
+[/code]
