@@ -1,3 +1,8 @@
+Download the following file:
+[[File:My_payment.php.zip]]
+
+Then unzip/add to application/libraries
+
 Just add the following config to your application/config/config.php file
 [code]
  $config['at_login']    = "xxxxxxxxxx"; //your login
@@ -35,3 +40,6 @@ public function validate()
         print_r($result);
 }
 [/code]
+
+File located here:
+[[File:My_payment.php.zip]]
