@@ -109,4 +109,4 @@ Not a clean fix, but ijw :)
 
 [[Category:Library]]
 [[Category:Library::Community]]
-[[Category:Library::Authorization]]
+[[Category:Library::Authentication]]
