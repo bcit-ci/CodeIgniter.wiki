@@ -1,3 +1,8 @@
+[EDIT]
+Now its a Registered Component in Joomla
+http://extensions.joomla.org/extensions/miscellaneous/development/16143
+V0.4 released ...
+[/EDIT]
 This is our first contribution to community infect it’s for two communities CI (Codeigniter) and Joomla. It’s a merging of best of both. Currently its in beta release so there can be some problems, so don't forget to post a email about that.
 XCIDEVELOPER USER GUIDE
 
