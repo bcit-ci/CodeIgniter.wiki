@@ -4,7 +4,7 @@ This helper can, for the moment, manage all CKEditor’s available configuration
 
 The first step is to download the CKEditor editor package, note that the helper have only be tested over CKEditor 3.0.2.
 
-Place the entire ckeditor folder into the CodeIgniter’s system/plugins folder.
+Place the entire ckeditor folder into the CodeIgniter’s /js/ folder (this path can be customized). 
 
 Download and place the ckeditor_helper.php file into the CodeIgniter’s system/application/helpers folder.
 
