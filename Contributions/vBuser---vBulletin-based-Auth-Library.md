@@ -1,18 +1,11 @@
-[pre]
-######################################################################
-#---------------------------------------------------------------------
-#-    vBuser
-#-    
-#-    This package allows for an easy session handler and auth library
-#-  by piggybacking on vBulletin's user tables.
-#-
-#-    Author:        ?
-#-    Co-Author:    Pat Andrew  ( [url]http://patandrew.com[/url] )
-#-
-#-    Modified:    2/21/2009
-#---------------------------------------------------------------------
-######################################################################
-[/pre]
+[b]
+This package allows for an easy session handler and auth library by piggybacking on vBulletin's user tables.
+[/b]
+
+
+Author:        ?
+Co-Author:    Pat Andrew  ( [url]http://patandrew.com[/url] )
+-----------------------------------------------------------------
 
 [b]
 [size=3]DISCLAIMER:[/size]
