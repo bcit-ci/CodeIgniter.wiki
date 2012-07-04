@@ -1,0 +1,60 @@
+SPAW is a very powerful and easy to use visual editor that I like to use in my applications.
+
+I wanted to keep it flowing with the rest of my CI app by using the loader class to load it (instead of including it at strange places in my views), so I turned it into a custom library which can be loaded.
+
+Download the spaw2.zip file and unzip its contents into your libraries directory within your CI app.
+
+Download >> here
+
+Move the spaw.php file within the spaw2 directory into the libraries directory.
+
+[i]Note: as of CodeIgniter_1.5.3 the loader class cannot recurse directory structures in the libraries directory, spaw.php needs to be directly inside it.[/i]
+
+Then, inside your controller do something like this:
+[CODE]
+class Test extends Controller
+{
+    function Test()
+    {
+    parent::Controller();
+    $config    = array('name'         => 'SpawTest',
+                    'content'    => 'This should be in textarea.');
+    $this->load->library('spaw', $config);
+    }
+    function index()
+    {
+    $this->load->view('test_view');
+    }
+}
+[/CODE]
+
+Notice 'spaw' is the name of the spaw.php library file the instance of the editor is loaded from there; and $config is the parameter array for the editor.
+
+The $config array, the 'name' key holds the value for the name of the SPAW instance, and the 'content' key holds the value for the textarea (the text that shows up by default before the user does any input).
+
+Now, to actually load the editor into the browser window, I chose to call it in my view like so:
+[CODE]
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Test for SPAW LIBRARY&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;?=$this->spaw->show();?&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+[/CODE]
+
+$this->spaw->show() is what does the magic.
+
+There are many, many other configurable options (width, height, stylehseet to use, toolbar config, etc) and can be set with SPAW's default static methods. Just remember to replace
+[CODE]
+$spaw->
+[/CODE]
+with
+[CODE]
+$this->spaw
+[/CODE]
+
+This integration is not exhaustive and I am releasing this under the same license the software came with.
+
+Form thread >> here
