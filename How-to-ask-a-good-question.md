@@ -97,7 +97,7 @@ More is more - you can never provide too much information
 Describe your environment - your OS, software and versions
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]The Forusm are populated by Mac OSX, Microsoft Windows, and GNU/Linux users - so don't assume that everyone runs the same operating system you do.  Tell us what database you're using - postgres, oracle or MySQL, say.  And what version of PHP and CodeIgniter you're using.
+[color=GREY;inherited;display:block;margin-left:1em]The Forums are populated by Mac OSX, Microsoft Windows, and GNU/Linux users - so don't assume that everyone runs the same operating system you do.  Tell us what database you're using - postgres, oracle or MySQL, say.  And what version of PHP and CodeIgniter you're using.
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
