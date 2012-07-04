@@ -36,6 +36,26 @@ Other parameters:
 
 If a rule for max_length is specified, then the html maxlength= tag automatically gets this value. This is a bit of a hack, but simplifies fields definition.
 
+Example:
+[code]
+  'username' => array( 
+     'label' => 'User name',
+     'type' => 'text',
+     'size' => 25,
+     'rules' => 'required|max_length[25]',
+  ),
+[/code]
+
+Outputs:
+
+[code]
+<div id="user_model_username_container" class="form_field_container">
+    <div class="form_field_label"><label for="user_model_username">User name</label></div>
+    <div class="form_field_control">&lt;input name="name" value="" maxlength="25" size="15" id="user_model_username" type="text"&gt;</div>
+    <div class="form_field_footer"></div>
+</div>
+[/code]
+
 [h3]password[/h3]
 
 Exactly the same as [b]text[/b], but outputs as an HTML password input (characters are hidden). 
