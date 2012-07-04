@@ -354,6 +354,22 @@ application/response/test.php
 }
 [/code]
 
+In CJAX 5.0+ You can update elements this way:
+
+application/response/test.php
+[code]class controller_test extends CI_Controller {
+
+    function test()
+    {
+        $ajax  = ajax();
+
+        $ajax->Div_id = "html here";
+    }
+
+}
+[/code]
+
+You may also update any other inputs or elements using the method above.
 
 <h2>Overlays Lightbox</h2>
 
