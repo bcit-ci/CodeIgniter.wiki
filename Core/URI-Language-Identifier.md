@@ -29,8 +29,8 @@ $config['language_abbr'] = "es";
 /* set available language abbreviations */
 $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english", "ja" => "japanese");
 
-/* ignore this language abbreviation */
-$config['lang_ignore'] = "es";
+/* ignore the default language */
+$config['lang_ignore'] = TRUE;
 
 /* redirect on invalid language abbreviation */
 $config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/error_404";
@@ -40,13 +40,16 @@ $config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/err
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 
+/* load the MX core lang class */
+require dirname(__FILE__).'/Lang.php';
+
 /**
 * Language Identifier
 * 
 * Adds a language identifier prefix to all site_url links
 * 
 * @copyright     Copyright (c) 2011 Wiredesignz
-* @version     0.25
+* @version         0.25
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -66,17 +69,19 @@ $config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/err
 * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 * THE SOFTWARE.
 */
-class MY_Lang extends CI_Lang
+class MX_Language_Identifier extends MX_Lang
 {
     function __construct() {
         
         global $URI, $CFG;
         
         $index_page    = $CFG->item('index_page');
-        $lang_ignore   = $CFG->item('lang_ignore');
         $default_abbr  = $CFG->item('language_abbr');
         $lang_uri_abbr = $CFG->item('lang_uri_abbr');
- 
+        
+        /* ignore the default abbreviation */
+        $lang_ignore = $CFG->item('lang_ignore') AND $lang_ignore = $default_abbr;
+        
         /* get the lang_abbreviation from uri and check validity */
         if ($lang_abbr = $URI->segment(1) AND isset($lang_uri_abbr[$lang_abbr])) {
 
@@ -88,11 +93,11 @@ class MY_Lang extends CI_Lang
            $CFG->set_item('language', $lang_uri_abbr[$lang_abbr]);
            $CFG->set_item('language_abbr', $lang_abbr);
             
-           /* check for abbreviation to be ignored */
+           /* check for default abbreviation to be ignored */
            if ($lang_abbr != $lang_ignore) {
            
-                /* check and set the user uri identifier */
-                $index_page .= empty($index_page) ? $lang_abbr : "/$lang_abbr";
+                   /* check and set the user uri identifier */
+                   $index_page .= empty($index_page) ? $lang_abbr : "/$lang_abbr";
                 
                 /* reset the index_page value */
                 $CFG->set_item('index_page', $index_page);
@@ -101,13 +106,13 @@ class MY_Lang extends CI_Lang
         /* if uri segment has content */
         } elseif ($lang_abbr) {
             
-            /* check for abbreviation to be ignored */   
+            /* check if default abbreviation is not ignored */   
             if ($default_abbr != $lang_ignore) {
                 
-                /* check and set the uri identifier to the default value */    
+                   /* check and set the uri identifier to the default value */    
                 $index_page .= empty($index_page) ? $default_abbr : "/$default_abbr";
                 
-                /* redirect */
+                /* clean up and redirect using the default value */
                 header('Location: '.$CFG->item('base_url').$index_page.$URI->uri_string);
             }
             
