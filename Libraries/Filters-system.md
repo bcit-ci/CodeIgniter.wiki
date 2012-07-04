@@ -1,6 +1,6 @@
 [h3] Introduction [/h3]
 
-Filters allow you to execute arbitrary code before calling controller, after its execution or even 'around' it - letting you take the complete control over its execution [b] without modifying the controller itself [/b]. This allows to change the behavior of the application accordingly to the deployers needs.
+Filters allow you to execute code before calling a controller after its execution or even 'around' it - letting you take the complete control over its execution [b] without modifying the controller itself [/b]. This allows to change the behavior of the application accordingly to the deployers needs.
 
 Filters system is similar to the servlet filters in Java or filters in Rails. The filter is a class that is called right before calling the controller method and / or just after returning back from the controller.
 
