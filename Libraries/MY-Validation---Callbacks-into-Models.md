@@ -25,7 +25,7 @@ application/libraries/MY_Validation.php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
- * My_Validation Class
+ * MY_Validation Extension
  *
  * Allows callback functions into Models or Modules
  *
