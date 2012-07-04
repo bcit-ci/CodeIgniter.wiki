@@ -1,7 +1,7 @@
 [[Category:Validation]]
 [[Category:Libraries]]
-[[Category:Libraries->Validation]]
-[[Category:Libraries->Core Extensions]]
+[[Category:Libraries::Validation]]
+[[Category:Libraries::Core Extensions]]
  
 Setting Up:
 [code]
