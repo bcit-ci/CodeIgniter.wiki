@@ -37,7 +37,7 @@ Requires:
 
 Create the necessary tables in your database importing the following file:
 
->[url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
+* [url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
 
 Create the db_session table in your DB:
 [code]
@@ -51,7 +51,7 @@ PRIMARY KEY (session_id)
 );
 [/code]
 
-[b]Files[/b]
+[b]Files:[/b]
 
 The zip file contains the Auth and the DBSession library files. Simple unzip them to your Code Igniter location.  The zip file contains the correct directory structure for a standard Code Igniter installations.
 
