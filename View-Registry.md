@@ -17,7 +17,7 @@ I have created a ViewRegistry Controller that extends the native CI Controller t
 I have implemented this using the CI native templating class. You set template tags for your sub-views in the master view, and then supply the tag the sub-view should replace when registering the sub-view. The designer can then move his or her sub-views around by simply moving the template tags. 
 
 So if your master template looks like this:
-<code>
+[code]
 <!—Filename: master_view.php 
 &lt;html&gt;
 &lt;head&gt;
@@ -51,34 +51,34 @@ So if your master template looks like this:
 &lt;/body&gt;
 &lt;/html&gt;
 
-</code>
+[/code]
 And your content view looked like this:
 
 
-<code>
+[code]
 <!—Filename: content_view.php 
 <div>
 <h2>Welcome to my test page</h2>
 <p>This is my test content.</p>
 </div>
-</code>
+[/code]
 
 Using the system is as easy as placing the ViewRegistry Controller in your application/controller folder. Create your new controller and extend the ViewRegistry Controller. Then set your master view template like this:
-<code>
+[code]
     $this->setMasterView(‘master_view’, $data);
-</code>
+[/code]
 Once the master view is defined, you will create your sub-views just as you would any other view in CI. However, you wont display your view. Instead you will register the view with the view system like this:
-<code>
+[code]
     $this->regView(‘content’, ‘content_view’, $view_data);
-</code>
+[/code]
 
 When you have all your sub-view created and registered, you can show them all contained in the master view like this:
-<code>
+[code]
     $this->showView();
-</code>
+[/code]
 
 Your controller would look something like this:
-<code>
+[code]
 class MyTestPage extends ViewRegistry {
 
     Function MyTestPage()
@@ -95,7 +95,7 @@ Function index()
 
 }
 
-</code>
+[/code]
 I usually setup all views that will be used on every page (like menus, etc…) in the class constructor. All other class methods then only need to create and register the page dependent portions of the final view.
 
 The ViewRegistry has a few other methods you can call. Look the code over and keep in mind we’re only sorting through a multi-multi dimensional array and you can easily follow the code.
@@ -108,7 +108,7 @@ Enjoy!
 
 Code Follows
 
-
+[code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * @file: ViewRegistry.php
@@ -399,3 +399,4 @@ class ViewRegistry extends Controller {
 
 }
 ?&gt;
+[/code]
