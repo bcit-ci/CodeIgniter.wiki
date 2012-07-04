@@ -136,6 +136,7 @@ If your .htaccess mod_rewrite is no longer working -- check that you have [b]All
 Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
 [url]http://codeigniter.com/forums/viewthread/53619/P15/#262381[/url]
 
+You can glean some insight from reading the [url="http://codeigniter.com/user_guide/changelog.html"]Changelog[/url], which shows the historical frequency of releases and the types and scale of changes.
 
 
 [h3]I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/h3]
