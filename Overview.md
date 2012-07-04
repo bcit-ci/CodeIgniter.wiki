@@ -6,7 +6,7 @@
 [style=" style="display:block;float:left;width:33%]
 [url=/wiki/Category:Help][color=black;cursor:pointer;font-weight:bold]Help »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/FAQ]FAQ[/url]
-[url=/wiki/Tutorials]Tutorials[/url]
+[url=/wiki/Category:Help::Tutorials]Tutorials[/url]
 [url=/user_guide/]User Guide[/url]
 [/color]
 [url=/wiki/Category:Community][color=black;cursor:pointer;font-weight:bold]Community »[/color][/url]
