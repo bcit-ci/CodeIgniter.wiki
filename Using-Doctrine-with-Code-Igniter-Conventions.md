@@ -98,3 +98,13 @@ class Welcome extends Controller {
     
 }
 [/code]
+
+[h3]5. Using Migrations[/h3]
+
+First up you'll need to create a database table to store the current migrated version, so run this query on your CI database:
+
+[code]
+CREATE TABLE `migration_version` (
+  `version` int(11) default NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+[/code]
