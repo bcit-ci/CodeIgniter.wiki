@@ -55,9 +55,11 @@ class Form {
 
   /*** Internal variables ***/
   private $ci;
+  private $rules;
   private $data;
   private $set_data;
   private $elements;
+  private $action;
 
   public function load ($name) {
     /***
@@ -75,21 +77,50 @@ class Form {
       return false;
     }
     else {
-      $data = $data['form'];
+      $data = $data['form'][0];
 
       $this->data     = $data;
-      $this->elements = array_keys($data['elements']);
+      $this->action   = $data['__attrs']['action'];
+      $this->elements = $this->get_fields($data);
     }
 
     return true;
   } /*** END load ***/
 
-  public function action ($location) {
-    if (! is_array($this->data)) {
-      return false;
+  private function get_fields ($array) {
+    /***
+     * @private
+     * Extract the rules and field names from the data
+     */
+    $return = array();
+
+    foreach ($array as $key => $val) {
+      if ($key == 'fieldset' && is_array ($val)) {
+        $return = array_merge ($return, $this->get_fields ($val));
+      }
+      else {
+        if (! is_numeric ($key) && $key != '__attrs' && $key != 'fieldset') {
+          $return[] = $key;
+
+          foreach ($val as $_key => $_val) {
+            if (isset ($_val['__attrs']) && isset ($_val['__attrs']['rules'])) {
+              $this->rules[$key] = $_val['__attrs']['rules'];
+            }
+          }
+        }
+      }
     }
 
-    $this->data['action'] = $location;
+    return array_unique ($return);
+  } /*** END get_fields ***/
+
+  public function set_action ($location) {
+    /***
+     * @public
+     * Set the form action
+     */
+
+    $this->action = $location;
     return true;
   } /** END action ***/
 
@@ -138,15 +169,12 @@ class Form {
     if ($name != false && ! $this->load ($name)) {
       return false;
     }
-    elseif (! is_array ($this->data)) {
-      return false;
-    }
-    elseif (! is_array ($this->data['rules'])) {
+    elseif (! is_array ($this->rules)) {
       return false;
     }
 
     $this->ci->load->library ('validation');
-    $this->ci->validation->set_rules ($this->data['rules']);
+    $this->ci->validation->set_rules ($this->rules);
 
     if ($this->ci->validation->run())  {
       return true;
@@ -160,12 +188,131 @@ class Form {
 
       $this->set_error = '';
       foreach ($this->ci->validation->_error_array as $error) {
-        $this->set_error .= "<p class=\"error\">$error</p>";
+        $alt = (isset ($alt) && $alt == '')
+          ? ' alt'
+          : '';
+
+        $this->set_error .= "\t<p class=\"error$alt\">$error</p>\n";
       }
     }
 
     return false;
   } /*** END validate ***/
+
+  private function build_group ($group, $depth = 0) {
+    static $first_run;
+
+    // Set the valid attributes and type values
+    $valid_attr = array(
+      'type', 'maxlength', 'value',
+      'selected', 'rows', 'cols',
+      'onclick', 'onmouseover', 'onmouseout', 'onchange'
+      );
+    $valid_type = array(
+      'text', 'textarea', 'password',
+      'dropdown', 'radio', 'checkbox',
+      'submit', 'button'
+      );
+    $tabs = repeater("\t", $depth);
+
+    $html  = sprintf ("$tabs".'<fieldset><legend>%s</legend>'."\n", $group['__attrs']['name']);
+    if ($first_run !== false) {
+      $html .= "$tabs". preg_replace("|\n\t+|", "\n$tabs\t", $this->set_error) ."\n";
+      $first_run = false;
+    }
+
+    $html .= "$tabs\t".'<ol class="form">'."\n";
+
+    foreach ($group as $name => $val) {
+      if ($name == '__attrs') {
+        continue;
+      }
+      elseif ($name == 'fieldset') {
+        foreach ($val as $_group) {
+          $html .= $this->build_group ($_group, $depth+1);
+        }
+      }
+      else {
+        foreach ($val as $index => $def) {
+          foreach ($def as $key => $val) {
+            if ($key == '__attrs') {
+              unset ($def[$key]);
+              continue;
+            }
+
+            $def[$key] = $val[0];
+          }
+
+          // Skips defs that have no type attribute
+          if (! isset($def['type']) || ! in_array ($def['type'], $valid_type)) {
+            continue;
+          }
+
+          // Externally set data is present, merge with stored efinition
+          if (isset ($this->set_data[$name]) && is_array ($this->set_data[$name])) {
+            $def = array_merge($def, $this->set_data[$name]);
+          }
+
+          // Choose a label
+          $label = isset($def['label'])
+            ? ucwords($def['label'])
+            : ucwords($name);
+
+          $label = strip_tags($label);
+
+          // Create the id and name attributes
+          $idname = sprintf('name="%s" id="%s"', $name, $name);
+
+          // Add "*" on required items
+          $label = isset ($def['required']) && $def['required'] == true
+            ? "$label <em>*</em>"
+            : $label;
+
+          $row  = "";
+          $row .= "$tabs\t<li>\n";
+          $row .= $def['type'] != 'submit'
+            ? "$tabs\t\t<label>$label</label>\n"
+            : "";
+
+          // Handle non-input elements
+          switch ($def['type']) {
+          case 'textarea':
+            $input  = "$tabs\t\t&lt;textarea $idname %s&gt;". $def['value'] ."&lt;/textarea&gt;\n";
+            unset ($def['type'], $def['value']);
+            break;
+          case 'dropdown':
+            $options = "";
+            foreach ($def['options'] as $_key => $_val) {
+              $options = "$tabs\t\t\t<option value=\"$_val\">$_key</option>\n";
+            }
+
+            $input = "$tabs\t\t<select $idname %s >\n$options</select>\n";
+            unset ($def['type'], $def['options']);
+            break;
+          default:
+            $input = "$tabs\t\t&lt;input $idname %s /&gt;\n";
+          }
+
+          // Parse attributes
+          $attributes = '';
+          foreach ($def as $attr => $val) {
+            if (in_array ($attr, $valid_attr)) {
+              $attributes .= " $attr=\"$val\" ";
+            }
+          }
+          $row .= sprintf($input, $attributes);
+
+          $row .= "$tabs\t</li>\n";
+          $html .= "$row";
+        }
+      }
+
+    }
+    $html .= "$tabs\t".'</ol>'."\n";
+    $html .= "$tabs".'</fieldset>'."\n";
+
+    return $html;
+  }
 
   public function build ($name = false) {
     /***
@@ -178,94 +325,19 @@ class Form {
     elseif (! is_array ($this->data)) {
       return false;
     }
-
-    // Set the valid attributes and type values
-    $valid_attr = array(
-      'type', 'maxlength', 'value',
-      'selected', 'rows', 'cols'
-      );
-    $valid_type = array(
-      'text', 'textarea', 'password',
-      'dropdown', 'radio', 'checkbox',
-      'submit'
-      );
+    $this->ci->load->helper('string');
 
     $out =& $this->output;
     $out  = '';
     $out .= sprintf("".'&lt;form action="%s" id="%s" method="post"&gt;'."\n",
-      site_url($this->data['action']),
-      strtolower(preg_replace('|\W|', '_', $this->data['name']))
+      site_url($this->action),
+      strtolower(preg_replace('|\W|', '_', $this->data['__attrs']['name']))
       );
-    $out .= sprintf("\t".'<fieldset><legend>%s</legend>'."\n", $this->data['name']);
-    $out .= $this->set_error;
 
-    $out .= "\t".'<ul class="form">'."\n";
-    foreach ($this->data['elements'] as $name => $def) {
-      if (isset ($this->set_data[$name]) && is_array ($this->set_data[$name])) {
-        // Externally set data is present, merge with stored efinition
-        $def = array_merge($def, $this->set_data[$name]);
-      }
-
-      // Choose a label
-      $label = isset($def['label'])
-        ? ucwords($def['label'])
-        : ucwords($name);
-
-      $label = strip_tags($label);
-
-      if (! isset($def['type']) || ! in_array ($def['type'], $valid_type)) {
-        continue; // Skip this row
-      }
-
-
-      // Create the id and name attributes
-      $idname = sprintf('name="%s" id="%s"', $name, $name);
-
-      // Add "*" on required items
-      $label = isset ($def['required']) && $def['required'] == true
-        ? "$label <em>*</em>"
-        : $label;
-
-      $row  = "";
-      $row .= "\t<li>\n";
-      $row .= $def['type'] != 'submit'
-        ? "\t\t<label>$label</label>\n"
-        : "";
-
-      // Handle non-input elements
-      switch ($def['type']) {
-      case 'textarea':
-        $input  = "\t\t&lt;textarea $idname %s&gt;". $def['value'] ."&lt;/textarea&gt;\n";
-        unset ($def['type'], $def['value']);
-        break;
-      case 'dropdown':
-        $options = "";
-        foreach ($def['options'] as $_key => $_val) {
-          $options = "\t\t\t<option value=\"$_val\">$_key</option>\n";
-        }
-
-        $input = "\t\t<select $idname %s >\n$options</select>\n";
-        unset ($def['type'], $def['options']);
-        break;
-      default:
-        $input = "\t\t&lt;input $idname %s /&gt;\n";
-      }
-
-      // Parse attributes
-      $attributes = '';
-      foreach ($def as $attr => $val) {
-        if (in_array ($attr, $valid_attr)) {
-          $attributes .= " $attr=\"$val\" ";
-        }
-      }
-      $row .= sprintf($input, $attributes);
-
-      $row .= "\t</li>\n";
-      $out .= "$row";
+    foreach ($this->data['fieldset'] as $group) {
+      $out .= $this->build_group($group);
     }
-    $out .= "\t".'</ul>'."\n";
 
-    $out .= "\t".'</fieldset>'."\n";
     $out .= "&lt;/form&gt;\n";
 
     $this->output = $out;
