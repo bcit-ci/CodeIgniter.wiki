@@ -10,7 +10,7 @@ Native Session makes good use of PHP’s native session handling abilities, but 
  <a href='https://bitbucket.org/Molchy/ndb-session-class-for-codeigniter/'>LINK</a>.
 
 [b]Follow on CodeIgniter Forum:[/b]
- <a href='http://codeigniter.com/forums/viewthread/191167/'>LINK</a>.
+ <a href='http://codeigniter.com/forums/viewthread/191227/'>LINK</a>.
 
 [b]Download on BitBucket: [/b] 
  <a href='https://bitbucket.org/Molchy/ndb-session-class-for-codeigniter/downloads'>LINK</a>.
