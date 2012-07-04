@@ -1,9 +1,7 @@
-[[Category:Libraries]]
-[[Category:Libraries::Template Engines]]
+[[Category:Library::Template Engines]] | [[Category:Library::External]]
+
 This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
-
-[h3]FILES[/h3]
-
+[h3]Source[/h3]
 [b]application/init/init_tbswrapper.php[/b]
 [code]
 &lt;?php
@@ -18,8 +16,7 @@ $obj =& get_instance();
 $obj->tbswrapper = new Tbswrapper();
 $obj->ci_is_loaded[] = 'tbswrapper';
 
-?&gt;
-[/code]
+?&gt;[/code]
 
 [b]application/libraries/tbswrapper.php[/b]
 [code]
@@ -64,14 +61,11 @@ class Tbswrapper{
 
 }
 
-
-?&gt;
-[/code]
+?&gt;[/code]
 
 Note: That was a php5 version of the wrapper. Here's the same thing in php4, still as the file [b]application/libraries/tbswrapper.php[/b]: 
 
-[code]
-&lt;?php
+[code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 require_once("tbs_class_php4.php");
@@ -112,29 +106,22 @@ class Tbswrapper{
 
 }
 
-?&gt;
-[/code]
+?&gt;[/code]
 
 
 Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in [b]application/libraries/[/b] folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
 
-[h3]EXAMPLES[/h3]
+[h3]Usage[/h3]
 
 Like any CI library, you can either autoload it:
-
 [b]configs/autoload.php[/b]
-
 [code]$autoload['libraries'] = array('tbswrapper');[/code]
 
 Or, load it manually inside any controller method:
-
 [code]$this->load->library('tbswrapper');[/code]
 
 
-[h4]Example of usage :[/h4]
-
-[b]controller[/b]
-
+[h4]Usage in controller[/h4]
 [code]
 &lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -165,10 +152,8 @@ class Mycontroller extends Controller {
 [/code]
 
 
-[b]view[/b]
-
-[code]
-&lt;?php
+[h4]Usage in view[/h4]
+[code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 function loadMyDefaultView($obj, $data){
@@ -181,13 +166,10 @@ function loadMyDefaultView($obj, $data){
 
 echo  loadMyDefaultView($this, $data);
 
-?&gt;
-[/code]
+?&gt;[/code]
 
-[b]model[/b]
-
-[code]
-&lt;?php
+[h4]Usage in model[/h4]
+[code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -223,8 +205,7 @@ class My_model extends Model {
 
 }
 
-?&gt;
-[/code]
+?&gt;[/code]
 
 [h4]Conclusion[/h4]
 Well, that's it for TinyButStrong. This template engine is really fast and unobtrusive. Give it a try ...
