@@ -1,25 +1,28 @@
+[[Category:Library::Community]] | [[Category:Library::TagCloud]]
+[h2]Introduction[/h2]
 Taggly is a customizable CodeIgniter library that makes creating tag-clouds a snap. You can choose to use its basic functionality, or customize your tag-cloud by setting configurations options. 
 
-[b]Download Taggly[/b]
-[[File:taggly.zip]]
-
-[b]What is a Tag-Cloud?[/b]
+[h3]What is a Tag-Cloud?[/h3]
 A tag-cloud is a collection of text links with varying size (and sometimes color) based on their popularity. Sites such as Flickr, Delicious and Tag-A-Cloud use this concept. 
 
-[b]What does it look like?[/b]
+[h3]Online example[/h3]
 [url=http://qompile.com/demos/taggly]See Taggly in action[/url]
+[quote]-- seems that the server is unreachable. [George Petsagourakis][/quote]
 
-[b]What is the syntax?[/b]
+[h2]Download Taggly[/h2]
+[[File:taggly.zip]]
+
+[h2]Usage[/h2]
+You can find more information in the User Guide included in the Taggly download package.
+[h4]Code[/h4]
 The syntax in its very basic form is this:
-[code]
-$myArray = array (
+[code]$myArray = array (
     array(10, 'PHP', 'http://php.com'),
     array(32, 'MySQL', 'http://mysql.com'),
     array(5, 'CSS', 'http://css.com')
 );
 
-echo $this->taggly->cloud($myArray);
-[/code]
+echo $this->taggly->cloud($myArray);[/code]
 
 You can get more complex by passing configuration parameters:
 [code]$configArray = array (
@@ -33,7 +36,7 @@ You can get more complex by passing configuration parameters:
 
 echo $this->taggly->cloud($myArray, $configArray);[/code]
 
-[b]Taggly Output[/b]
+[h4]Output[/h4]
 Taggly creates and returns links with defined sizes based on the data given in your array.
 
 An example output:
@@ -45,5 +48,3 @@ An example output:
 <a style="font-size: 23px" class="taggly" href="http://example.com" title="Depth">Depth</a>
 <a style="font-size: 29px" class="taggly" href="http://example.com" title="Grafix">Grafix</a>
 <a style="font-size: 18px" class="taggly" href="http://example.com" title="Adobe">Adobe</a>[/code]
-
-You can find more information in the User Guide included in the Taggly download package.
