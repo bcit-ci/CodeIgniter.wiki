@@ -253,14 +253,9 @@ class CI_Session {
    */
   function regenerate_id()
   {
-    // copy old session data
-    $old_session_data = $_SESSION;
-
     // regenerate session id and store it
+    // $delete_old_session parameter works in PHP5 only! 
     session_regenerate_id(TRUE);
-
-    // restore the old session data into the new session
-    $_SESSION = $old_session_data;
 
     // update the session generation time
     $this->set_userdata('sess_last_regenerated', time());
