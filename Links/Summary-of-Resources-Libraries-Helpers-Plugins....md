@@ -78,6 +78,9 @@ For fancy Web 2.0 stuff using [url=http://www.jquery.com/] jQuery [/url]. It’s
 
 [color=purple][b][i] Forms [/i][/b][/color]
 
+Library: [url=http://wgilk.com/code/ci/forge/] FORGE: Form Generation Library [/url]
+Library: [http://codeigniter.com/forums/viewthread/49484/] Forum[/url]
+
 Library: [url=http://codeigniter.com/wiki/Form_Library/] Form Library [/url]
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the Xml Library).
 
@@ -139,6 +142,10 @@ An extension to the CI Model class that provides some functionality similar to w
 Library: [url=http://www.ciforge.com/projects/adodb] ADODB [/url]
 A CodeIgniter interface to the ADODB library
 
+Library: [url=http://codeigniter.com/forums/viewthread/51495/] ORM - Object Relational Mapper  [/url]
+In short, it maps your database tables and fields with their relationships to programming objects. [url=http://codeigniter.com/forums/viewthread/51495/]Forum[/url]
+
+
 [color=purple][b][i] Email [/i][/b][/color]
 
 Library: [url=http://www.codeigniter.com/wiki/Richmail/] Richmail [/url]
@@ -158,7 +165,7 @@ Library to produce digg-style pagination.
 [color=purple][b][i] Miscellaneous [/i][/b][/color]
 
 Library: [url=http://codeigniter.com/wiki/Language_Selection/] Language Selection [/url]
-This package allows you to select the national language of your web site. The initial language is determined from the browser’s language list as available to PHP as the $_SERVER[’HTTP_ACCEPT_LANGUAGE’] value. This list should reflect the language preferences of the user. The entries of the browser’s list usually are predefined by the language variant of the browser, but the user can modify this list if he or she likes to read web content in various languages. 
+This package allows you to select the national language of your web site. The initial language is determined from the browser’s language list as available to PHP as the $_SERVER[’HTTP_ACCEPT_LANGUAGE’] value. This list should reflect the language preferences of the user. The entries of the browser’s list usually are predefined by the language variant of the browser, but the user can modify this list if he or she likes to read web content in various languages. [url=http://codeigniter.com/forums/viewthread/49840/] Forum[/url]
 
 Library: [url=http://codeigniter.com/wiki/Unzip/] Unzip [/url]
 This class allows programmer to easily unzip files on the fly. The origial class made by “Alexandre Tedeschi” was modified to a code codeigniter library. 
