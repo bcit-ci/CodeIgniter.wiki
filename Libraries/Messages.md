@@ -26,7 +26,7 @@ $this->load->library('messages');
 [h3]Adding a Message[/h3]
 [code]
 // an error
-$this->messages->add('You did not  tell us your name!', 'message');
+$this->messages->add('You did not  tell us your name!', 'error');
 
 // display an informational message
 $this->messages->add('You last logged in 6 May 1976.', 'message');
