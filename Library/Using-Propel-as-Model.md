@@ -28,7 +28,7 @@ This means that propel class files are found in "/home/me/propel_classes" and Pr
 Of course you can also set include_path at runtime or in .htaccess.
 
 [b]2. Create Propel library in CI[/b]
-In your system/application/library directory of CI, create a file called Propel.php with the following content.
+In your system/application/library directory of CI, create a file called Propel.php with the following content:
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -38,7 +38,7 @@ Propel::init("conf/yourdb-conf.php");
 ?&gt;
 [/code]
 
-yourdb-conf.php should be altered to whichever database name you have decided to use.
+"yourdb-conf.php" should be altered to whichever database name you have decided to use.
 
 [b]3. (optional) Include Propel in autoload.php[/b]
 If you don't want to include the Propel library for every Controller you will be creating you can include that in system/application/config/autoload.php
