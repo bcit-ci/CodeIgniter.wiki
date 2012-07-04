@@ -22,6 +22,10 @@
 <p>- <a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
 <p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
 
+<h2>Discussion</h2>
+
+<p>You can discuss DataMapper in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/90181/">DataMapper thread</a>.</p>
+
 <p>&nbsp;</p>
 
 <p>Created by <a href="http://codeigniter.com/forums/member/66997/">stensi</a> of <a href="http://stensi.com">stensi.com</a></p>
