@@ -22,14 +22,14 @@ $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
 $config['lang_ignore'] = "en";[/code]
 
 [b]application/libraries/MY_Language.php[/b]
-[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * URI Language Identifier
 * 
 * Adds a language identifier prefix to all site_url links
-* Loads the default language file
 * 
-* version 0.12 (c) Wiredesignz 2008-04-21
+* version 0.14 (c) Wiredesignz 2008-07-30
 */
 class MY_Language extends CI_Language
 {
@@ -46,7 +46,7 @@ class MY_Language extends CI_Language
         $lang_abbr = $RTR->uri->segment(1);
 
         //check for invalid abbreviation
-        if(!isset($lang_uri_abbr[$lang_abbr]))
+        if( ! isset($lang_uri_abbr[$lang_abbr]))
         {            
             $base_url  = $RTR->config->item('base_url');
             $deft_abbr = $RTR->config->item('language_abbr');
@@ -55,7 +55,7 @@ class MY_Language extends CI_Language
             if ($deft_abbr != $RTR->config->item('lang_ignore'))
             {
                 //check and set the default uri identifier
-                $index_page .= ($index_page) ? "/{$deft_abbr}" : "{$deft_abbr}";
+                $index_page .= ($index_page == '') ? "{$deft_abbr}" : "/{$deft_abbr}";
             
                 $uri_string = $RTR->uri->uri_string;
             
@@ -65,7 +65,10 @@ class MY_Language extends CI_Language
                     $uri_string = str_replace("/{$lang_abbr}", '', $uri_string);
                 }
         
-                //redirect
+                //prefix forward-slash to content in uri_string
+                $uri_string = ($uri_string == '') ? '' : '/'.$uri_string;
+                
+                //redirect after inserting language id
                 header("Location:".$base_url.$index_page.$uri_string);
             }
             
@@ -85,20 +88,20 @@ class MY_Language extends CI_Language
             if ($lang_abbr != $RTR->config->item('lang_ignore'))
             {
                 //check and set the user uri identifier
-                $index_page .= ($index_page) ? "/{$lang_abbr}" : "{$lang_abbr}";
+                $index_page .= ($index_page == '') ? "{$lang_abbr}" : "/{$lang_abbr}";
             }
         }
         
         //reset the the config index_page value
-        $index_page .= ($index_page) ? '/' : '';
+        $index_page .= ($index_page == '') ? '' : '/';
         
         $RTR->config->set_item('index_page', $index_page);
-        
-        //load the user language file
-        parent::load($user_lang, $user_lang);
     }
 } 
 [/code]
+
+[b]Note: URI Language Identifier does not load language files[/b]
+Use the $config['language'] value to determine the language files to load.
 
 [h3]Extending url helper to display links to content in another language[/h3] 
 If you want to display links to another languages for your content, you can extend url helper.
@@ -150,7 +153,7 @@ function alt_site_url($uri = '')
 
          if ($actual_lang!=$lang)
          {
-            $alt_url.='<a href="'.$CI->config->slash_item('base_url');
+            $alt_url.='<a >config->slash_item('base_url');
             if ($lang==$ignore_lang)
             {
                 $new_uri=ereg_replace('^'.$actual_lang,'',$uri);
@@ -230,7 +233,7 @@ function alt_site_url($uri = '')
     {
          if ($actual_lang!=$lang)
          {
-            $alt_url.='<li><a href="'.$CI->config->slash_item('base_url');
+            $alt_url.='<li><a >config->slash_item('base_url');
             if ($lang==$ignore_lang)
             {
                 $new_uri=ereg_replace('^'.$actual_lang,'',$uri);
@@ -246,7 +249,7 @@ function alt_site_url($uri = '')
                 //in images u need to have for example en.gif and so on for every   
                 //language u use
                 //the language description will be used as alternative
-                $alt_url.= '<img src="'.base_url().'images/'.$lang.'.gif" alt="'.$lang_desc.'" /></a></li>';
+                $alt_url.= '<img src="'.base_url().'images/'.$lang.'.gif" alt="'.$lang_desc.'"></a></li>';
             }
             else
             {
