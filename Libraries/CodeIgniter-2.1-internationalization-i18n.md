@@ -7,7 +7,7 @@ This is small modification to:
 
 to work with CodeIgniter 2.1.
 
-You need to create application/helpers/MY_url_helper.php instead of MY_Config.php and application/core/MY_Lang.php instead of application/libraries/MY_Language.php
+You need to create application/core/MY_Config.php instead of application/libraries/MY_Config.php and application/core/MY_Lang.php instead of application/libraries/MY_Language.php
 
 1. Create application/core/MY_Lang.php
 
@@ -208,9 +208,16 @@ class MY_Lang extends CI_Lang {
 
 
 
-2. Create application/helpers/MY_url_helper.php :
+2. Create application/core/MY_Config.php :
 [code]
-&lt;?php
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+// CodeIgniter i18n library by Jérôme Jaglale
+// http://maestric.com/en/doc/php/codeigniter_i18n
+// version 6 - April 20, 2009
+
+class MY_Config extends CI_Config {
+
     function site_url($uri = '')
     {    
         if (is_array($uri))
@@ -221,10 +228,22 @@ class MY_Lang extends CI_Lang {
         if (function_exists('get_instance'))        
         {
             $CI =& get_instance();
-            $uri = $CI->lang->localized($uri);            
+            $uri = $CI->lang->localized($uri);
+            $uri = substr($uri, 2);            
         }
+
+        return parent::site_url($uri);
     }
+        
+}
+// END MY_Config Class
+
+/* End of file MY_Config.php */
+/* Location: ./system/application/libraries/MY_Config.php */
 [/code]
+
+I added MY_Config.php $uri = substr($uri, 2); because somehow language id showed up 2 time (for example /en/en/task1) but You should delete this line if You don't have double language name in URI...
+
 
 I hope it helps!
 Other instructions are on [url]http://maestric.com/doc/php/codeigniter_i18n[/url]
