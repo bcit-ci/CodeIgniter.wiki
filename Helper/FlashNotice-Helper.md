@@ -1,6 +1,7 @@
 [[Category:Helper]]
 [[Category:Helpers]]
 [[File:FlashNotice_v1.0.zip]]
+[[File:FlashNotice_v1.1.zip]]
 
 [[Image:FlashNoticePreview.png]]
 
@@ -37,3 +38,4 @@ Hope some people find it useful.
 As is, it's PHP5 only, since I used some things like private and static methods...sorry PHP4'ers!
 
 [[File:FlashNotice_v1.0.zip]]
+[[File:FlashNotice_v1.1.zip]]
