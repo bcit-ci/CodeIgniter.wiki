@@ -31,6 +31,7 @@ class MY_Controller extends Controller {
       
     $lMethod = (empty($lMethod) ? 'index' : $lMethod);
     
+    # Let's be sure that we only call a public method
     if (method_exists($this, $lMethod) && !method_exists(__CLASS__, $lMethod)) {
       call_user_func_array(array($this, $lMethod), $lParams);
     } 
