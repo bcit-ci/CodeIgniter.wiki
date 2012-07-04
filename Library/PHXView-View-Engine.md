@@ -10,7 +10,6 @@ This is a View engine that wraps the built in CI engine and allows the use of co
 4. Add PHXView to your autoloads.
 
 [h2]Usage:[/h2]
-
 [h3]Simple Usage:[/h3]
 [b]Create a layout file:[/b]
 
