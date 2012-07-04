@@ -4,7 +4,7 @@ Much complaints about not being able to extend the CI database class. In the doc
  
 [h4]The solution comes in 3 simple steps:[/h4]
  
-[b]1)[/b] Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path:
+[b]1)[/b] Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
 [code]&lt;?php
 
 class MY_Loader extends CI_Loader {
@@ -60,6 +60,9 @@ class MY_Loader extends CI_Loader {
             // Assign the DB object to any existing models
             $this->_ci_assign_to_models();
     }[/code]
+
+[b]Please note[/b] if you are using CI 2.x.x then you need to comment out the last statement:- [code]//$this->_ci_assign_to_models();[/code]
+
 [b]3)[/b] Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!). Put this file also in your applications libraries directory:
 [code]&lt;?php
 
@@ -135,4 +138,4 @@ You can use the same trick to extend the functionality of the DB_Cache library. 
 
         // call the parent method to retain the CI functionality
         parent::database($params, $return, $active_record);
-    }[/code]
+    }[/code]abase_Drivers
