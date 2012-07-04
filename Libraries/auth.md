@@ -79,7 +79,7 @@ The check() method determines if a user is logged on and if not redirects them t
 
 [h3]Other useful methods are:[/h3]
 
-* [b]isValid()[/b] library or helper methods are places you can check for whether a user has been authenticated.
+* [b]isValidUser()[/b] library or helper methods are places you can check for whether a user has been authenticated.
 
 * [b]isAdmin()[/b] allows you to use a user authorization system to determine if user is an admin.
 
@@ -92,10 +92,10 @@ The check() method determines if a user is logged on and if not redirects them t
 * [b]getSecurityRoleId()[/b] returns the id of the security role of the logged in user.
 
 These methods can be called from the auth object, i.e.
-[code]$this->authlib->isValid()[/code]
+[code]$this->authlib->isValidUser()[/code]
 
 , for use in controllers or as a helper method, i.e.
-isValid()
+isValidUser()
 
 in views.
 
