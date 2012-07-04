@@ -50,4 +50,4 @@ Neste exemplo, a variável $titulo será enviada ao seu ihook, que poderá alter
 [[File:ihook-0.2.zip]]
 
 [h2]External Link[/h2]
-Estamos usando o iHook em no [url http://php.gustavovilla.com.br]PHP Produtivo[/url]
+Estamos usando o iHook em no [url http://php.valeouro.com.br]PHP Produtivo[/url]
