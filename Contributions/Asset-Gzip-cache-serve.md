@@ -1,8 +1,8 @@
 [h2]gzip/cache/serve js, ,css, jpg, png etc..[/h2]
 [b]This helper can be used if[/b]
-[ul]
-[li]You wish to reduce your assets size[/li]
-[/ul]
+[list]
+You wish to reduce your assets size
+[/list]
 [quote]
 [b][size=4][[File:gz_asset_helper.zip]][/size][/b]
 [/quote]
