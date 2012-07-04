@@ -1,6 +1,6 @@
 DBVersion is a database versioning tool, used to synchronize and keep track of database changes. It can also be used to make sure your development and products database are synchronized!
 [h2]Installation instructions[/h2]
-[b]1.[/b] Download DBVersion here, unzip contents to the application folder.
+[b]1.[/b] Download DBVersion here: [[File:dbversionci-0.9.zip]], unzip contents to the application folder.
 
 [b]2.[/b] Create an XML file that will be used to store the DB changes. Here's a template file with full syntax:
 [code]
