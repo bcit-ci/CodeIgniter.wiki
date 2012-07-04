@@ -1,6 +1,6 @@
 [[Category:database]]
 
-Dbvars Library (php5 only)
+This library is for php5 only.
 Simplifies storing variables in database, for example configuration variables.
 
 You must create table first.
