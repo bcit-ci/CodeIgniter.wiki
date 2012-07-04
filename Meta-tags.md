@@ -16,12 +16,20 @@ echo $this->meta_tags->generate_meta_tags();
 <h4>Configuration:</h4>
 <p>Configurations can be passed to the library constructor or the initialize() method if you are autoloading the library, and default values can optionally be stored in config.php</p>
 
-<p>Configuration arrays should follow this prototype:</p>
+<p>Configurations stored in config.php should follow this prototype:</p>
 [code]
 $config['meta_tags']['doctype'] = 'xhtml';
 $config['meta_tags']['tags'] = array('tagname'=>'tagcontent', 'another tag'=>'some other content');
 $config['meta_tags']['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
 $config['meta_tags']['keywords'] = array('great', 'php', 'framework');
+[/code]
+
+<p>While configurations passed to the initialize() method or the constructor follow a slightly different pattern:</p>
+[code]
+$config['doctype'] = 'xhtml';
+$config['tags'] = array('tagname'=>'tagcontent', 'another tag'=>'some other content');
+$config['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
+$config['keywords'] = array('great', 'php', 'framework');
 [/code]
 
 <h3>Installation</h3>
