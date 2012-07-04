@@ -19,7 +19,7 @@ To install the basic version, just drag & drop the files/folders into their resp
 [url=http://codeigniter.com/forums/viewthread/64053/]Forum[/url]
 
 The zip also contains CodeIgniter (latest release). The video should be sufficient to help you setup the system and play with it. It shouldn't take you longer than 1 hour to figure how everything works, it's quite simple: Just look at the bundled examples.
-[h3]Main System Features[h3]
+[h3]Main System Features[/h3]
 - Transparent multi-level login
 - Validation
 - Unified messaging system
