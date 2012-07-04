@@ -255,54 +255,29 @@ function _get_bbcode_array()
 
 // ------------------------------------------------------------------------
 
-
-
 /**
-
  * Get bbCode Array for parsing
-
  *
-
  * Fetches the config/bbcode.php file
-
  *
-
  * @access    private
-
  * @return    mixed
-
  */    
-
 function _get_bbcode_to_parse_array()
-
 {
-
     if ( ! file_exists(APPPATH.'config/bbcode'.EXT))
-
     {
-
         return FALSE;
-
     }
-
-
 
     include(APPPATH.'config/bbcode'.EXT);
-
     
-
     if ( ! isset($bbcode_to_parse) OR ! is_array($bbcode_to_parse))
-
     {
-
         return FALSE;
-
     }
-
     
-
     return $bbcode_to_parse;
-
 }
 
 ?&gt;[/code]
