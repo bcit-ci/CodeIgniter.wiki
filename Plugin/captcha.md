@@ -212,7 +212,7 @@ function create_captcha($data = '', $img_path = '', $img_url = '', $font_path = 
 
             if (($name + $expiration) < $now)
             {
-                @unlink&#40;$img_path.$filename&#41;
+                @unlink&#40;$img_path.$filename&#41;;
             }
         }
     }
