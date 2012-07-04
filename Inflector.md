@@ -1,5 +1,12 @@
 [b]Replace the default CI Inflector helper with this more versatile inflector library.[/b] 
 
+I was looking for an inflector class to greatly improve the results of a search for a CI built media e-commerce site similar to iStockPhoto. The results need to show the maximum number of images that are relevant based on the filtering criteria established by the user and/or defaults. The Zend/Cake and other frameworks had very similar inflectors which i’m sure borrowed from each other but did not fully encompass the vocabulary. I feel this class does now have a good amount of array elements to parse and make the changes.
+
+Essentially this class has been able to produce more search results that are relevant based on the medias tags and keywords.  The CI inflector was just too simplistic and did not generate many inflections other than the plural “s”. So, it solved a problem and the search performance at this point did not suffer. I will look into ways (as suggested) to improve the performance but for anyone looking for an up-to-date inflector in any framework may want to use this class.
+
+The example will only provide the inflector (plural or singular) as more controller work would be necessary to determine the use of such a class as in my case for searching. 
+
+
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 
