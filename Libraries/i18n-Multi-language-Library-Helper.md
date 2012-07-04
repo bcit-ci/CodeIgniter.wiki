@@ -33,6 +33,7 @@ http://domain.com/nl/nieuws
 [b]4) Using multi-language text[/b]
 
 [code]
+
 // dutch
 $lang['news'] = "nieuws";
 $lang['news_item'] = "nieuws item %s";
@@ -58,6 +59,7 @@ echo lang('news_item', '123');
 // prints: news item 123
 echo lang('news_items', array('123','456'));
 // prints: news item 123 and 456
+
 [/code]
 
 
@@ -82,19 +84,19 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 
 [/code]
 
-The part "Urls" is only for the controllers (or modules). Automated at the bottom of this tutorial.
+The part "Urls" is only for the controllers (or modules). Automated generated at the bottom of this tutorial...
 
 
 [b]application/config/config.php[/b]
 
 [code]
 
-// default language
-
 // instead "dutch" you can also use "nl_NL" ("english" > "en_UK") etc.
 // don't forget to change the folder names in languages also
 // if you want to use this also as http://domain.com/nl_NL/...
 // don't forget to change the router (\w{2}) to (\w{2}_\w{2})
+
+// default language
 
 #$config['language']    = 'dutch';
 
