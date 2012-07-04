@@ -282,7 +282,7 @@ graphtest.php
         ); 
      // Additional parameters, phplot key in the name of the method, set the value argument 
       $params = array('SetTitle' => 'surveys of the 1',// title 
-        'SetLegend' => array('They ZERU', 'Ami', 'can-', 'pivotal', 'light', 'it is',' confession '),// legend 
+        'SetLegend' => array('apple', 'banana', 'orange', 'grape', 'lemon', 'peach','pear'),// legend 
         'SetDataType' => 'text-data-single', 
         'SetPlotType' => 'pie',// chart the type of area bars linepoints lines pie points squared stackedbars thinbarline 
         ); 
@@ -320,7 +320,7 @@ graphtest.php
       );    
      // Additional parameters, phplot key in the name of the method, set the value argument 
       $params = array('SetTitle'=>'Usage Report',// title 
-        //'SetLegend' => array( 'Sugi Naka', 'cause in the Deluxe', 'ink'),// legend 
+        //'SetLegend' => array( 'Moon', 'Mars', 'Jupiter'),// legend 
         'SetPlotType' => 'bars',// chart the type of area bars linepoints lines pie points squared stackedbars thinbarline 
         ); 
      // Data and a set of parameters 
