@@ -10,7 +10,9 @@
 [b][size=4][[File:gz_asset_helper.zip]][/size][/b]
 [/quote]
 [b]Or for an example and code [/b]
+[quote]
 [b][size=4][[File:gz_asset_helper_example.zip]][/size][/b]
+[/quote]
 [em]The only area you need to change is the settings area at the beginning of the  class.[/em]
 
 [code]
