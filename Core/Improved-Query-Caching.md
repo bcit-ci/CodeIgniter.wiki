@@ -179,4 +179,4 @@ $this->db->key_cache_single($key_name);
 //Delete all caches associated with a particular key:
 $this->db->key_cache_delete($key_name);
 
-?
+?&gt;[/code]
