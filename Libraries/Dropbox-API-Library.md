@@ -1,4 +1,4 @@
-[[Category:Contributions:Libraries::Dropbox API]] 
+[[Category:Contributions::Libraries::Dropbox API]] 
 [[Category:Libraries::Dropbox API]] 
 [[Category:Library::Dropbox API]]
 
