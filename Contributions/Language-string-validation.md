@@ -1,5 +1,3 @@
-[[Category:Controllers::Language string validation]]
-
 When you are developing multi-lingual applications, often it is very hard to track the status of all your language files. After lots of modifications to your code and your views, are all your language files still in sync?
 
 I have developed a small controller that you can drop into the application controllers directory. 
