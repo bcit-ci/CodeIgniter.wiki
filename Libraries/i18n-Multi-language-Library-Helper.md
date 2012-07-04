@@ -12,9 +12,12 @@ http://domain.com/nl (default english = en, override dutch = nl)
 http://domain.nl/en/news (default dutch = nl, override english = en, english segments)
 http://domain.com/nl/nieuws (default english = en, override dutch = nl, dutch segments)
 
+
 In this tutorial I use libraries, helpers, routes, configs, hooks, etc.
 
+
 HMVC proof to use modules...
+
 
 [b]Used ideas:[/b]
 
@@ -29,13 +32,30 @@ This library / helper uses the usual way CI stores language-files. Inside the [b
 
 [code]
 
-$route['(\w{2})/(.+)'] = '$2';
-$route['(\w{2})'] = $route['default_controller'];
+$route['^(\w{2})/(.*)$'] = '$2';
+$route['^(\w{2})$'] = $route['default_controller'];
 
 // Urls start
 
 $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 
 // Urls end
+
+[/code]
+
+The part "Urls" is only for the controllers. In my case I have a database with three tables "languages", "url_segments" and "url_languages". 
+
+Table "url_languages" > columns: lang_id, lang_ci, lang_cc
+Table "url_segments" > columns: urlseg_id, urlsec_first (bool), urlsec_line, lang
+Table "url_languages" > columns: urllang_id, urlseg_id, lang_id, urllang_line, urllang_lang
+
+And I will generate the routes and language-files automaticaly. Later more on this...
+
+
+[b]application/config/config.php[/b]
+
+[code]
+
+
 
 [/code]
