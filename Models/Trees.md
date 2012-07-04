@@ -16,6 +16,8 @@ Check the comments in file or the accompanying html manual on how to use the mod
 <br />
 [[File:MPTtree_0_1_4.zip]]
 
+<b>Thread:</b> http://codeigniter.com/forums/viewthread/72706/
+
 <h3>Author</h3>
 Martin Wernstahl <m4rw3r at gmail dot com>
 
