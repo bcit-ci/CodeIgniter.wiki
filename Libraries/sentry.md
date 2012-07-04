@@ -31,6 +31,8 @@ I would recommend installing the NativeSession and Sentry libraries to the syste
 
 The zip file contains the Sentry and the NativeSession library files.  If you wish to use it with the Filter system, see the [[Filters_system]] wiki.  It also includes a sample filter.
 
+[h3] Code [/h3]
+
 [[File:sentry.zip]]
 
 [[Category:Libraries]]
