@@ -1,10 +1,20 @@
 [[Category:Libraries::Session]]
 [[Category:Session]]
-An attempt to provide the best of all possible session worlds.
+An attempt to provide the best of all possible session worlds. By Oscar Bajner.
 
 This replacement class for Code Igniter session library borrows from ideas presented in [[Native_session]] and [[DB_session]].
 
-It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements.
+It attempts to retain all the benefits of the original CI implementation, adding the best features from other libs and adds several enhancements. Currently only
+for CI version 1.5.x 
+
+[h3]Updates[/h3]
+The session class has been updated: 15 April 2007.
+Please download the latest version and update your config file sess_ entries.
+Changes:
+1. Added ability to send a server header before cookie is sent
+2. Added ability to set a HttpOnly cookie, for PHP version 5.2.x Only!
+3. Added ability to pass string or array data to set_flashdata()
+4. Added ability to configure garbage collect probability.
 
 [h3] Benefits over CI_Session  and DB_Session[/h3]
  * Session User Data can be stored either client-side in the cookie OR server-side in a database table.
@@ -39,6 +49,16 @@ It attempts to retain all the benefits of the original CI implementation, adding
 |  The default is FALSE, the session_id is regenerated and existing session data is saved.
 |  'sess_update_interval'    = Period in SECONDS between session updates.
 |
+| 'sess_gc_probability'  = Percentage probability of garbage collection, default = 10, 100 = always, 0 = never.
+| 'sess_send_hdr' = Full server header to send, default = '', no header is sent. (only one header allowed)
+|  A typical usage would be to send a P3P compact policy as a header for MSIE 6/7.
+|  P3P example1 : 'sess_send_hdr' = 'P3P: CP="CAO PSA OUR"';
+|  P3P example2 : 'sess_send_hdr' = 'P3P: CP="NOI ADM DEV PSAi COM NAV OUR OTRo STP IND DEM"';
+|  Other example1 : 'sess_send_hdr' = 'Cache-Control: private';
+| 'sess_http_only' = FALSE; // NB!! Only set this to TRUE if your server runs PHP 5.2 or higher!
+|  An HttpOnly cookie protects against XSS, the cookie cannot be accessed via javascript, supported by IE6_SP1, IE7.
+|  Setting TRUE on PHP < 5.2 will make your cookies crumble!
+|
 */
 $config['sess_cookie_name']         = 'ci_session';
 $config['sess_expiration']        = 7200;
@@ -51,6 +71,9 @@ $config['sess_storage']             = 'cookie';
 $config['sess_timeout']             = 0; 
 $config['sess_destroy_on_timeout']  = FALSE; 
 $config['sess_update_interval']     = 300; 
+$config['sess_gc_probability']      = 10;
+$config['sess_http_only']           = FALSE;
+$config['sess_send_hdr']            = '';
 
 [/code]
 [h3]Modifications of original CI implementation [/h3]
