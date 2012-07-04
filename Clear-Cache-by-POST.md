@@ -1,8 +1,10 @@
-If you want use form->open() without setting the action, but still want to cache the page, this modification will be sure to clear the page's cache once any form values are submitted.  Useful for global login forms, especially in conjunction with [url=http://codeigniter.com/wiki/Slightly_better_caching/]Slightly Better Caching[/url]
+If you want use form->open() without setting the action while still caching the page, this modification will be sure to clear the page's cache once any form values are submitted.  Useful for global login forms, especially in conjunction with [url=http://codeigniter.com/wiki/Slightly_better_caching/]Slightly Better Caching[/url]
+
 
 Get_cache_URI can be refactored a step more, but I like to log the un-MD5ed URI as well, so I left it a little less optimized.
 
-[size=3]Output Modification Without Slightly Better Caching[/size]
+
+[size=4]Output Modification Without Slightly Better Caching[/size]
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -138,7 +140,7 @@ class MY_Output extends CI_Output {
 /* Location: ./system/application/libraries/MY_Output.php */
 [/code]
 
-[size=3]Output Modification for Slightly Better Caching[/size]
+[size=4]Output Modification for Slightly Better Caching[/size]
 
 Add this above "return array($cache_path,$uri);" in get_cache_URI()
 [code]
