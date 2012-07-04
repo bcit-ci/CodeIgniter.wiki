@@ -49,6 +49,34 @@ class Test extends Controller {
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed'); 
 
+/**
+* Please visit http://www.kromack.com/feedburner-library-for-php-and-codeigniter for full details and support about this library.
+* 
+* Please specify your FeedBurner username, for example http://feeds2.feedburner.com/my_blog, your username is "my_blog".
+* 
+* This class include a file based caching system since an extra HTTP request is required to retrieve FeedBurner account information.
+* 
+* Using cache is more than 5 time faster.
+* 
+* In order to activate the caching system, please set $cache to TRUE and specify the $path (and optionally the $filename to use)
+* where the caching file should be written.
+* 
+* Please ensure to add the final trailing slash to $path (e.g. ./folder/sub-folder/final-folder/).
+* 
+* You can also specify the time to live (in minutes) of the stored xml cached file, for example, set to 60 to keep alive the stored response
+* for one hour.
+*
+* @author Samuel Sanchez <ikromack@gmail.com>
+* @link http://www.kromack.com/feedburner-library-for-php-and-codeigniter
+* @license http://www.gnu.org/copyleft/lesser.html
+* @copyright Copyright (c) 2009, Samuel Sanchez
+* @version 1.0 
+* @param string $username
+* @param bool $cache
+* @param string $path
+* @param string $filename
+* @param int $ttl
+*/
 class Feedburner {
 
     public $username    = '';    
@@ -61,34 +89,6 @@ class Feedburner {
     protected $response = '';
     protected $xml        = '';
     
-    /**
-     * Please visit http://www.kromack.com/feedburner-library-for-php-and-codeigniter for full details and support about this library.
-     * 
-     * Please specify your FeedBurner username, for example http://feeds2.feedburner.com/my_blog, your username is "my_blog".
-     * 
-     * This class include a file based caching system since an extra HTTP request is required to retrieve FeedBurner account information.
-     * 
-     * Using cache is more than 5 time faster.
-     * 
-     * In order to activate the caching system, please set $cache to TRUE and specify the $path (and optionally the $filename to use)
-     * where the caching file should be written.
-     * 
-     * Please ensure to add the final trailing slash to $path (e.g. ./folder/sub-folder/final-folder/).
-     * 
-     * You can also specify the time to live (in minutes) of the stored xml cached file, for example, set to 60 to keep alive the stored response
-     * for one hour.
-     *
-     * @author Samuel Sanchez <ikromack@gmail.com>
-     * @link http://www.kromack.com/feedburner-library-for-php-and-codeigniter
-     * @license http://www.gnu.org/copyleft/lesser.html
-     * @copyright Copyright (c) 2009, Samuel Sanchez
-     * @version 1.0 
-     * @param string $username
-     * @param bool $cache
-     * @param string $path
-     * @param string $filename
-     * @param int $ttl
-     */
     function Feedburner($props = array()) {
         
         if (count($props) > 0)
