@@ -7,7 +7,7 @@ Also to make a Class with the most used functions in building a webmail service.
 
 
 
-/* Class: Mail */
+/* Controller: Mail */
 
 [code]
 
@@ -42,7 +42,7 @@ Also to make a Class with the most used functions in building a webmail service.
             $data_array['totalmsg']    = $this->imap->cimap_num_msg($inbox);
             $data_array['quota']    = $this->imap->cimap_get_quota($inbox);
             
-            $this->load->view('intranett/mail_view', $data_array);    
+            $this->load->view('mail_view', $data_array);    
         }
     }
 
