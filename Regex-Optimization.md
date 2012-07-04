@@ -1,8 +1,8 @@
 This page will keep track of all Regex improvements. Once the code improvement has been added, just mark it as Added.
 
-**************************************************
+****************************************************************************************************
 [b]system/helpers/string_helper.php - line 70[/b] [b][color=red]NOT ADDED[/color][/b]
-**************************************************
+****************************************************************************************************
 
 [b][color=red]BEFORE:[/color][/b] 10000 iterations take about [b]0.0873 seconds[/b]
 [code]
@@ -20,3 +20,4 @@ function reduce_double_slashes($str)
  return preg_replace('#(?<!:)//+#', '/', $str); // twice as fast, woot!
 }
 [/code]
+****************************************************************************************************
