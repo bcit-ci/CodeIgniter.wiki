@@ -23,7 +23,7 @@ Rapyd provide:
 [b]Multilanguage Support[/b]
 
     * language & helper class to enable browser-to-language, ip-to-language, or uri-to-language detection
-    * rapyd coms with 5 language (including CI languages):
+    * rapyd comes with 5 languages (including CI languages):
 [[Image:flags.gif]]
 
 
