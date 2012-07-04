@@ -114,8 +114,7 @@ class Remote extends Controller
     
     function getData()
     {
-        $data = array(1,2,3,4,5);
-        return $data;
+        return array(1,2,3,4,5);
     }
 }
 [/code]
@@ -124,7 +123,7 @@ Optionally, you can load a model as the server class.  This works well if you wa
 
 Here you simply load the model, then pass the name of the model to the AMF server.  
 
-Just note that in this example the NetConnection path is "http://www.yoursite.com/home/remote" but the actual call would be nc.call("AmfModel.someMethod",resp); 
+Just note that in this example the NetConnection path is "http://www.yoursite.com/home/remote" but the actual call would be nc.call("AmfModel.getInfo",resp); 
 
 [code]
 class Home extends Controller {
@@ -151,6 +150,23 @@ class Home extends Controller {
         $server->setProduction(true);
         $server->setClass("AmfModel");
         echo $server->handle();
+    }
+}
+[/code]
+
+Optional AMF Server Model
+
+[code]
+class AmfModel extends Model
+{
+    function AmfModel()
+    {
+        parent::Model();
+    }
+    
+    function getInfo()
+    {
+        return array("this","is","info");
     }
 }
 [/code]
