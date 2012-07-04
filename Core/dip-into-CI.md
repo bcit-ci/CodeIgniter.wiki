@@ -72,11 +72,11 @@ Well I'm not good enough to be sure of what happens here. If you know, please co
 [h3]EXAMPLES[/h3]
 [h4]FreakAuth integration[/h4]
 Some applications that work with a database of members and authentication can now be integrated to your CI installation. It's even more easy if their authentication process is modular, like in Vanilla or DokuWiki (I'll upload the auth classes later).
-I personnaly disabled the login process of the external app (in the config file or removing it from the template...) and use only [[Freakuth light authentication API ]] login.
+I personnaly disabled the login process of the external app (in the config file or removing it from the template...) and use only [[FreakAuth|FreakAuth light authentication API ]] login.
 
 [h4][u]THE[/u] little trick[/h4]
 Most of the external apps you will integrate uses the auth system very early,
 so you will often have CI functions available everywhere in the external code
-(useful in templates to integrate our header or footer views with [code]&lt;?php $obj =& get_instance();echo $obj->load->view('footer',null,true); ?&gt;)[/code]
+(useful in templates to integrate our header or footer views with [code]&lt;?php $obj =& get_instance();echo $obj->load->view('footer',null,true); ?&gt;[/code]
 
 NOTE: Short tags are not processed by CI here.
