@@ -119,11 +119,60 @@ class Mycontroller extends Controller {
 [b]view[/b]
 
 [code]
+&lt;?php
+
+function loadMyDefaultView($obj, $data){
+    $obj->tbswrapper->tbsLoadTemplate(ROOTDIR.'templates/my_view.html');
+    $obj->tbswrapper->tbsMergeField('vars', $data['vars']);
+    $obj->tbswrapper->tbsMergeBlock('userDataBlock', $data['vars']['userData']);
+
+    return $obj->tbswrapper->tbsRender();
+}
+
+echo  loadMyDefaultView($this, $data);
+
+?&gt;
 [/code]
 
 [b]model[/b]
 
 [code]
+&lt;?php
+
+/**
+ * Functions that concern annuaire
+ *
+ */
+
+class My_model extends Model {
+
+    function __construct()
+    {
+        parent::Model();
+    }
+
+    /**
+     * Get information concerning the current user
+     *
+     * @return array
+     */
+    public function getUserData()
+    {
+
+        // of course you can launch a query here ...
+
+        $ud[0]['user_realname'] = 'John DOE';
+        $ud[0]['user_photo'] = 'picture1.png';
+        $ud[1]['user_realname'] = 'John DOE Junior';
+        $ud[1]['user_photo'] = 'picture2.png';
+
+        return $ud;
+
+    }
+
+}
+
+?&gt;
 [/code]
 
 
