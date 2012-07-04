@@ -68,7 +68,52 @@ class Tbswrapper{
 ?&gt;
 [/code]
 
-Note: This is php5 code. [url=tbswrapper_for_php4]Here[/url] is the php4 verion of the wrapper.
+Note: That was a php5 version of the wrapper. Here's the same thing in php4: 
+
+[code]
+&lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+require_once("tbs_class_php4.php");
+
+class Tbswrapper{
+
+    /**
+     * TinyButStrong instance
+     *
+     * @var object
+     */
+    var $TBS = null;
+
+    /**
+     * default constructor
+     *
+     */
+    function Tbswrapper() {
+        if($this->TBS == null) $this->TBS = new clsTinyButStrong();
+    }
+
+    function tbsLoadTemplate($File, $HtmlCharSet=''){
+        return $this->TBS->LoadTemplate($File, $HtmlCharSet);
+    }
+
+    function tbsMergeBlock($BlockName, $Source){
+        return $this->TBS->MergeBlock($BlockName, $Source);
+    }
+
+    function tbsMergeField($BaseName, $X){
+        return $this->TBS->MergeField($BaseName, $X);
+    }
+
+    function tbsRender(){
+        $this->TBS->Show(TBS_NOTHING);
+        return $this->TBS->Source;
+    }
+
+}
+
+?&gt;
+[/code]
 
 
 Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in [b]application/libraries/[/b] folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
