@@ -1,4 +1,4 @@
-[b]Current version:[/b] [[File:Matchbox-0.97.zip | 0.97]]
+[b]Current version:[/b] [[File:Matchbox-0.98.zip | 0.98]]
 [b]Forum Thread:[/b] [url]http://codeigniter.com/forums/viewthread/65749/[/url]
 [b]Last update:[/b] 2009-09-02
 
