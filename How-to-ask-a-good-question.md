@@ -17,9 +17,6 @@ Think of each heading as a check-list item - if it doesn't make sense, read the 
 After you have your answer
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]Yes, we may be getting ahead of ourselves here, but this is very important stuff that you'll otherwise miss if we put it at the end!
-[/color]
-
 [color=BLACK;font-size:150%;font-weight:bold]
 Update your Subject field to include the string [SOLVED]
 [/color]
@@ -37,11 +34,10 @@ Describe the solution to your problem
 
 
 
+
 [color=RED;font-size:200%;font-weight:bold]
 Before you post
 [/color]
-
-[color=GREY;inherited;display:block;margin-left:1em]Things to do before you hit that Post Message button.[/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
 Check if the question is already answered in the FAQ
@@ -71,8 +67,6 @@ Consider if this is a genuinely CodeIgniter-ish subject
 How to ask a Really Good Question
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]The things you absolutely positively must do in your post (lest the universe collapses on top of you!)[/color]
-
 [color=BLACK;font-size:150%;font-weight:bold]
 Be clear about your end-game, your intent, your Big Picture view
 [/color]
@@ -96,7 +90,7 @@ Keep Fact & Observations separate from Opinions & Beliefs
 Describe what you've done so far
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]Again, keeping it factual, describe exactly what you've done so far, and what the results of each step was.  If you don't, you'll get several messages asking you to do things you've likely already done, and that's no fun, is it?[/color]
+[color=GREY;inherited;display:block;margin-left:1em]Again, keeping it factual, describe exactly what you've done so far in trying to fix the problem, and what the results of each step was.  If you don't, you will get several messages asking what you've done so far to fix the problem, and/or asking you to do things you've likely already done, and that's no fun, is it?[/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
 Post code - whether it's working or not
@@ -112,13 +106,6 @@ Use the message formatting codes
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
-Check your message before walking away
-[/color]
-
-[color=GREY;inherited;display:block;margin-left:1em]Use the [b]Preview[/b] feature, or at the very least scan over your message after you post it so you know it looks like you intended.  Common mistakes are forgetting to close a [ quote] tag and turning the whole message into a misquoted quote - or discovering the joy of the rampant javascript filter.
-[/color]
-
-[color=BLACK;font-size:150%;font-weight:bold]
 More is more - you can never provide too much information
 [/color]
 
@@ -126,10 +113,24 @@ More is more - you can never provide too much information
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
+Describe your environment - your OS, software and versions
+[/color]
+
+[color=GREY;inherited;display:block;margin-left:1em]The Forusm are populated by Mac OSX, Microsoft Windows, and GNU/Linux users - so don't assume that everyone runs the same operating system you do.  Tell us what database you're using - postgres, oracle or MySQL, say.  And what version of PHP and CodeIgniter you're using.
+[/color]
+
+[color=BLACK;font-size:150%;font-weight:bold]
 Describe yourself - your knowledge, experience, background
 [/color]
 
 [color=GREY;inherited;display:block;margin-left:1em]Obviously you don't want to go overboard here - you like long walks on the beach, pina coladas and so on - but it can often be helpful to know what skill level we're addressing.  For example, you might mention how comfortable you are with the various technologies - PHP, MVC frameworks, MySQL, etc.
+[/color]
+
+[color=BLACK;font-size:150%;font-weight:bold]
+Check your message before walking away
+[/color]
+
+[color=GREY;inherited;display:block;margin-left:1em]Use the [b]Preview[/b] feature, or at the very least scan over your message after you post it so you know it looks like you intended.  Common mistakes are forgetting to close a [ quote] tag and turning the whole message into a misquoted quote - or discovering the joy of the rampant javascript filter.
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
