@@ -21,7 +21,7 @@ PHP5 or above.
 
 [h3]Features[/h3]
 
-Please check all the [url=http://www.steema.com/products/teechart/php/specifications.html/]Features[/url]
+Please check all the [url=http://www.steema.com/products/teechart/php/specifications.html]Features[/url]
 
 
 [h3]Installation[/h3]
