@@ -72,7 +72,7 @@ The following commands provide easy ways to insert scripts and stylesheets into 
 
 Note: Both of the above functions generate code that helps to optimize your page load times. It does this by creating a link to the [i]assets[/i] controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
 
-[h3]Passing Data to Your Views[h3]
+[h3]Passing Data to Your Views[/h3]
 
 Passing data into your views is easy. The data is stored in the [i]$this->ocular[/i] object and is automatically passed into the views during render.
 
