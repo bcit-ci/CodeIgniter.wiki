@@ -1,4 +1,4 @@
-[h2]Why[/h2]
+[h3]Why[/h3]
 
 On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using code ingnter it is sometimes easier to rip. Than to learn. 
 
@@ -176,12 +176,12 @@ class Viewlib{
     }   
     function alert&#40;$message&#41;
     {
-        echo "alert &#40;'{$message}'&#41;;&lt;/script&gt;";
+        echo "alert &#40;'{$message}'&#41;&lt;/script&gt;";
     }
     
     function alert_refresh($message, $refresh)
     {
-        echo "alert &#40;'{$message}'&#41;;&lt;/script&gt;";
+        echo "alert &#40;'{$message}'&#41;&lt;/script&gt;";
         echo '&lt;meta http-equiv="refresh" content="0;url='.site_url($refresh).'" /&gt;';
     }
 }
