@@ -1,4 +1,4 @@
-If you have developed an [[Category:DMZ_Extensions | extension]] for [[DMZ]], please add it to the extensions category.  As long as you have a CodeIgniter login, you can easily have it show up below by following these steps.
+If you have developed an [[Category:DMZ_Extensions|extension]] for [[DMZ]], please add it to the extensions category.  As long as you have a CodeIgniter login, you can easily have it show up below by following these steps.
 
     1. Click the <b>Create A New Page</b> button on the upper-left.
     2. Create a title for your page.  It <i>does not</i> need to start with DMZ:, and in fact that should be left for extensions that are included with DMZ.
