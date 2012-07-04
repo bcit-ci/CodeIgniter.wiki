@@ -14,21 +14,19 @@ Here is the easiest solution I could come up with.
 #Controller:
 function __construct() {
     parent::Controller();
-    $this->tpl['profiler'] = TRUE;
-    if(isset($this->tpl['profiler']){
-            $this->load->library('profiler');
-    }
-$this->load->view('layout/blank', $this->tpl);
+    $this->load->library('profiler');
+
+$this->load->view('blank');
 }
 
 
 
 #anywhere you like in your view file:
-// view/layout/blank.php
-if(isset($profiler)){
+// view/blank.php
+if(isset($this->profiler)){
     $p = $this->profiler->run();
     print($p);
 }
 [/code]
-
+Contact me: http://codeigniter.com/forums/member/41074/
 Forum: http://codeigniter.com/forums/viewthread/50997/
