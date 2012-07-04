@@ -28,11 +28,13 @@ class Language
 {
     function parse($view, $data = array(), $lang_files = array(), $lang = 'english')
     {
-        $this->load->language($lang_files, $lang); // added by xwero
+        $this->load->language($lang_files, $lang);
 
-        if ($template = $this->load->view($view, $data, TRUE))     //build the view normally
+        //build the view normally
+        if ($template = $this->load->view($view, $data, TRUE))
         {            
-            while(preg_match('/\{(\w*)\}/siU', $template, $match)) //parse the language variables
+            //parse the language variables
+            while(preg_match('/\{(\w*)\}/siU', $template, $match)) 
             {
                 //if no translation is found use the variable as a literal
                 if (($line = $this->lang->line("$match[1]")) === FALSE) $line = $match[1];
