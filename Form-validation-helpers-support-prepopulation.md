@@ -2,6 +2,25 @@ When working with the Form validator I always missed a feature to pre-populate a
 
 I modified the set_radio, set_checkbox and set_select helpers a bit so they accept different input in the $default parameter besides only true or false.
 
+You can:
+
+* pass an array as the third argument to all helpers, it then performs an in_array() search for the second argument (value)
+* pass a string or integer as the third parameter to all helpers, it then performs a litteral comparison between value and default
+* all of this is only done when there is still no POST information known (pre population only). When POST is present, that takes preference
+* the default behavior of TRUE/FALSE is preserved, but you have to pass it as a true boolean. So be sure to cast the argument correctly (see example below)
+
+Casting example:
+
+[code]
+//default behavior of true/false can still be used, when done correctly.
+
+//wrong, is an integer and could generate unwanted outcome
+set_select('field', $value, 1);
+
+//good, is an boolean and will be selected by default 
+set_select('field', $value, TRUE);
+[/code]
+
 Some examples of how to use these modifications:
 
 Controller:
