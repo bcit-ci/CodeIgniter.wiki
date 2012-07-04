@@ -11,7 +11,7 @@ When those are up and running, feel free to use the DB2 drivers provided below. 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>DB2 Uncataloged or Remote Connections</b>
-Download [[File:db2u.zip]]
+<b>Download</b>: [[File:db2u.zip]]
 
 Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file. All 5 elements are required to successfully connect, and use, especially the database name element.
 
@@ -24,7 +24,7 @@ $db['default']['dbdriver'] = "db2u";
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>DB2 Cataloged Connections</b>
-Filename: db2c.zip
+<b>Download</b>: db2c.zip
 
 Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file. All 5 elements are required to successfully connect, and use, especially the database name element.
 
@@ -36,4 +36,4 @@ $db['default']['dbdriver'] = "db2c";
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Download [[File:db2u.zip]] (DB2 Uncataloged or Remote Driver)
+<b>Download [[File:db2u.zip]] (DB2 Uncataloged or Remote Driver)</b>
