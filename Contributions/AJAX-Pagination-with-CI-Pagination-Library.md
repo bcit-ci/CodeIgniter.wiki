@@ -184,7 +184,7 @@ class Ajax_pagination {
         if  ($this->cur_page > $this->num_links)
         {
             $link = $this->my_link_to_remote($this->base_url, $this->first_link, $this->div, NULL);
-            //$output .= $this->first_tag_open.'<a href="'.$this->base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
+            //$output .= $this->first_tag_open.'<a >base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
             $output .= $this->first_tag_open.$link.$this->first_tag_close;
         }
 
@@ -199,7 +199,7 @@ class Ajax_pagination {
                 $pars = array($this->postVar=>$i);
             }
             $link = $this->my_link_to_remote($this->base_url, $this->prev_link, $this->div, $pars);
-            //$output .= $this->prev_tag_open.'<a href="'.$this->base_url.$i.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
+            //$output .= $this->prev_tag_open.'<a >base_url.$i.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
             $output .= $this->prev_tag_open.$link.$this->prev_tag_close;
         }
 
@@ -223,7 +223,7 @@ class Ajax_pagination {
                         $pars = NULL;
                     }
                     $link = $this->my_link_to_remote($this->base_url, $loop, $this->div, $pars);
-                    //$output .= $this->num_tag_open.'<a href="'.$this->base_url.$n.'">'.$loop.'</a>'.$this->num_tag_close;
+                    //$output .= $this->num_tag_open.'<a >base_url.$n.'">'.$loop.'</a>'.$this->num_tag_close;
                     $output .= $this->num_tag_open.$link.$this->num_tag_close;
                 }
             }
@@ -234,7 +234,7 @@ class Ajax_pagination {
         {
             $pars = array($this->postVar=>($this->cur_page * $this->per_page));
             $link = $this->my_link_to_remote($this->base_url, $this->next_link, $this->div, $pars);
-            //$output .= $this->next_tag_open.'<a href="'.$this->base_url.($this->cur_page * $this->per_page).'">'.$this->next_link.'</a>'.$this->next_tag_close;
+            //$output .= $this->next_tag_open.'<a >base_url.($this->cur_page * $this->per_page).'">'.$this->next_link.'</a>'.$this->next_tag_close;
             $output .= $this->next_tag_open.$link.$this->next_tag_close;
         }
 
@@ -244,7 +244,7 @@ class Ajax_pagination {
             $i = (($num_pages * $this->per_page) - $this->per_page);
             $pars = array($this->postVar=>$i);
             $link = $this->my_link_to_remote($this->base_url, $this->last_link, $this->div, $pars);
-            //$output .= $this->last_tag_open.'<a href="'.$this->base_url.$i.'">'.$this->last_link.'</a>'.$this->last_tag_close;
+            //$output .= $this->last_tag_open.'<a >base_url.$i.'">'.$this->last_link.'</a>'.$this->last_tag_close;
             $output .= $this->last_tag_open.$link.$this->last_tag_close;
         }
 
@@ -344,3 +344,5 @@ print $this->table->generate($makeColumns);
 ?&gt;
 </div> 
 [/code]
+
+[[Category:Contributions::Libraries::Pagination]]
