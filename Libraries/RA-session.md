@@ -2,7 +2,7 @@
 
 [[Category:Libraries::Session]]
 A session library from systemsos;
-Version 2.1 - Updated 21/02/2008 Working
+Version 2.2 - Updated 21/02/2008 Working
 
 Welcome to RA_Session, using native PHP sessions and two great features.
 
@@ -70,7 +70,11 @@ $this->ra_session->sess_id()        //Returns the Native Session ID
 
 If you wish to use the Persistant Session option - you should consider having your  $sess_length (at the top of this file, or set in your config.php file) to 0. Zero defaults to close this session on browser exit.  Anything higher and you'll get some unexpected results.
 
-****Things Last Changed
+****ChangeLog V2.2
+* Added flash session abilities from orginal session library
+****
+
+****Changelog V2.1
 * Session expiry is renewed each time a new page is loaded (Reduces the need for a regnerate session function to be run)
 * Cookie for persistant session now reflects your base session name with _persist
 * Code was cleaned up (there were a few 1=1 statements)
@@ -155,6 +159,12 @@ class RA_Session {
         
         //When our library is loaded, begin to create a new session or continue running old session.
         $this->sess_run();
+        
+        // Delete 'old' flashdata (from last request)
+           $this->_flashdata_sweep();
+        
+        // Mark all new flashdata as old (data will be deleted before next request)
+           $this->_flashdata_mark();
     }
     
     function sess_run()
@@ -284,7 +294,7 @@ class RA_Session {
     function remember_me ($remember_me = NULL)
     {
         /**************************************************
-        //Usage
+        // Remember Me Usage
         // remember_me ('my_username');    //sets remember_me value as 'my_username'
         // remember_me ($username);        //sets remember_me value to $username
         // remember_me ();            //returns remember_me value
@@ -319,7 +329,7 @@ class RA_Session {
     function persistant_session ($time_to_stay_active = NULL)
     {
         /**************************************************
-        //Usage (must be entered in as seconds)
+        // Persistant Session Usage (must be entered in as seconds)
         // persistant_session ('3600');        //sets this session length to 1 hour (60 * 60) 
         // persistant_session ($session_length);    //sets this session legnth to $session_length
         // persistant_session ();                //returns this session length time
@@ -375,6 +385,20 @@ class RA_Session {
     
     function regenerate_session ($session_id = '')
     {
+        /**************************************************
+        // Regenerate Session Usage (optional new session name)
+        // persistant_session ('0001');        //regenerates the session with an ID of 0001
+        // persistant_session ($new_session_id);    //regenerates the session with an ID of $new_session_id
+        // persistant_session('NEW');            //regenerates the session with a new generated id
+        // persistant_session ();                //regenerates the session with the same session id
+        //
+        // Default Action - regenerate the session with the same session id
+        //
+        // NULL or '' - regenerate the session with the same session id
+        // $string - regnereate the session with a session id = $string
+        // 'NEW' - regenerate the session with a newly generated id
+        **************************************************/
+        
         //Regenerate the Session, normally to set new expiry time for cookie
         //
         //You may specify "NEW" in the function to generate a new Session ID.
@@ -460,6 +484,117 @@ class RA_Session {
             return $value;
         }
         return $value;
+    }
+    
+        // ------------------------------------------------------------------------
+
+    /**
+     * Add or change flashdata, only available
+     * until the next request
+     *
+     * @access    public
+     * @param    mixed
+     * @param    string
+     * @return    void
+     */
+    function set_flashdata($newdata = array(), $newval = '')
+    {
+        if (is_string($newdata))
+        {
+            $newdata = array($newdata => $newval);
+        }
+        
+        if (count($newdata) > 0)
+        {
+            foreach ($newdata as $key => $val)
+            {
+                $flashdata_key = $this->flashdata_key.':new:'.$key;
+                $this->set_userdata($flashdata_key, $val);
+            }
+        }
+    } 
+    
+    // ------------------------------------------------------------------------
+
+    /**
+     * Keeps existing flashdata available to next request.
+     *
+     * @access    public
+     * @param    string
+     * @return    void
+     */
+    function keep_flashdata($key)
+    {
+        // 'old' flashdata gets removed.  Here we mark all 
+        // flashdata as 'new' to preserve it from _flashdata_sweep()
+        // Note the function will return FALSE if the $key 
+        // provided cannot be found
+        $old_flashdata_key = $this->flashdata_key.':old:'.$key;
+        $value = $this->userdata($old_flashdata_key);
+
+        $new_flashdata_key = $this->flashdata_key.':new:'.$key;
+        $this->set_userdata($new_flashdata_key, $value);
+    }
+    
+    // ------------------------------------------------------------------------
+
+    /**
+     * Fetch a specific flashdata item from the session array
+     *
+     * @access    public
+     * @param    string
+     * @return    string
+     */    
+    function flashdata($key)
+    {
+        $flashdata_key = $this->flashdata_key.':old:'.$key;
+        return $this->userdata($flashdata_key);
+    }
+
+    // ------------------------------------------------------------------------
+
+    /**
+     * Identifies flashdata as 'old' for removal
+     * when _flashdata_sweep() runs.
+     *
+     * @access    private
+     * @return    void
+     */
+    function _flashdata_mark()
+    {
+        $userdata = $this->all_userdata();
+        foreach ($userdata as $name => $value)
+        {
+            $parts = explode(':new:', $name);
+            if (is_array($parts) && count($parts) === 2)
+            {
+                $new_name = $this->flashdata_key.':old:'.$parts[1];
+                $this->set_userdata($new_name, $value);
+                $this->unset_userdata($name);
+            }
+        }
+    }
+
+    // ------------------------------------------------------------------------
+
+    /**
+     * Removes all flashdata marked as 'old'
+     *
+     * @access    private
+     * @return    void
+     */
+
+    function _flashdata_sweep()
+    {
+        $userdata = $this->all_userdata();
+        foreach ($userdata as $key => $value)
+        {
+            if (strpos($key, ':old:'))
+            {
+                $this->unset_userdata($key);
+            }
+        }
+
     }
 }
 [/code]
