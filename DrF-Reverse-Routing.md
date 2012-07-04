@@ -47,7 +47,11 @@ $route['foo/(:any)'] = 'test/testFunc/$1';
 - You should be redirected to [b]http://www.example.com/index.php/foo/bar[/b]
 
 [h2]Download[/h2]
-[[File:DrF_Reverse_Routing.zip]]
+[[File:DrF_Reverse_Routing.20090331.zip]]
+
+[h2]Changelog[/h2]
+[b]2009.03.31[/b]  by AJ Heller <aj@drfloob.com>
+  Fixed a bug that did not handle unordered backreferences correctly (when $2 comes before $1, for example.  Bug reported by Johan André [url=http://codeigniter.com/forums/viewthread/80283/#552682]View original report[/url]
 
 [h2]Code[/h2]
 system/application/helpers/MY_url_helper.php
@@ -57,7 +61,7 @@ system/application/helpers/MY_url_helper.php
 /**
  * DrF Reverse Routing
  *
- * @author    DrFloob
+ * @author        AJ Heller <aj@drfloob.com>
  * @link        http://drfloob.com/
  */
 
@@ -78,6 +82,7 @@ system/application/helpers/MY_url_helper.php
  */
 
     function site_url($uri = '')
+
     {
         $Router =& load_class('Router');
         
@@ -90,9 +95,9 @@ system/application/helpers/MY_url_helper.php
         
         unset( $routes['default_controller'], $routes['scaffolding_trigger'] );
         
-        // Loop through all routes to check for back-references, then see if the 
-        // user-supplied URI matches one 
+        // Loop through all routes to check for back-references, then see if the user-supplied URI matches one 
         foreach ($routes as $key => $val)
+
         {
             // bailing if route contains ungrouped regex, otherwise this fails badly
             if( preg_match( '/[^\(][.+?{\:]/', $key ) )
@@ -100,33 +105,43 @@ system/application/helpers/MY_url_helper.php
                 
             // Do we have a back-reference?
             if (strpos($val, '$') !== FALSE AND strpos($key, '(') !== FALSE)
+
             {
                 // Find all back-references in custom route and CI route 
                 preg_match_all( '/\(.+?\)/', $key, $keyRefs );
                 preg_match_all( '/\$.+?/', $val, $valRefs );
                 
-                // Create URI Regex, to test passed-in uri against a custom route's CI
-                // (standard) route.
-                // Replaces back-references in CI route with custom route's regex 
-                // [ $1 replaced with (:num), for example ].
+                $keyRefs = $keyRefs[0];
+                
+                // Create URI Regex, to test passed-in uri against a custom route's CI ( standard ) route
                 $uriRegex = $val;
                 
-                foreach( $valRefs as $tempKey => $ref )
-                {
-                    if( isset( $keyRefs[$tempKey] ) )
-                        $uriRegex = str_replace( $ref, $keyRefs[$tempKey], $uriRegex );
+                // Extract positional parameters (backreferences), and order them such that
+                // the keys of $goodValRefs dirrectly mirror the correct value in $keyRefs
+                $goodValRefs = array();
+                foreach ($valRefs[0] as $ref) {
+                    $tempKey = substr($ref, 1);
+                    if (is_numeric($tempKey)) {
+                        --$tempKey;
+                        $goodValRefs[$tempKey] = $ref;
+                    }
+                }
+                
+                // Replaces back-references in CI route with custom route's regex [ $1 replaced with (:num), for example ]
+                foreach ($goodValRefs as $tempKey => $ref) {
+                    if (isset($keyRefs[$tempKey])) {
+                        $uriRegex = str_replace($ref, $keyRefs[$tempKey], $uriRegex);
+                    }
                 }
                 
                 // replace :any and :num with .+ and [0-9]+, respectively
-                $uriRegex = str_replace(':any','.+',str_replace(':num','[0-9]+',$uriRegex));
+                $uriRegex = str_replace(':any', '.+', str_replace(':num', '[0-9]+', $uriRegex));
                 
                 // regex creation is finished.  Test it against uri
-                if (preg_match('#^'.$uriRegex.'$#', $uri))
-                {
+                if (preg_match('#^'.$uriRegex.'$#', $uri)){
                     // A match was found.  We can now build the custom URI
                     
-                    // We need to create a custom route back-referenced regex, to plug user's
-                    // uri params into the new routed uri.
+                    // We need to create a custom route back-referenced regex, to plug user's uri params into the new routed uri.
                     // First, find all custom route strings between capture groups
                     $key = str_replace(':any', '.+', str_replace(':num', '[0-9]+', $key));
 
@@ -136,40 +151,48 @@ system/application/helpers/MY_url_helper.php
                     $replacement = '';
                     $rsEnd = count( $routeString ) - 1;
                     
-                    // merge route strings with original back-references, 1-for-1
+                    // merge route strings with original back-references, 1-for-1, like a zipper
                     for( $i = 0; $i < $rsEnd; $i++ ){
                         $replacement .= $routeString[$i] . $valRefs[0][$i];
                     }
                     $replacement .= $routeString[$rsEnd];
                     
                     /*
-                        At this point,our variables are defined as:
-                            $uriRegex:       regex to match against user-supplied URI
-                            $replacement:    custom route regex, replacing capture-groups 
-                                                with back-references
+                             At this point,our variables are defined as:
+                                $uriRegex:        regex to match against user-supplied URI
+                                $replacement:    custom route regex, replacing capture-groups with back-references
                                 
-                        All that's left to do is create the custom URI, and return the site_url
+                            All that's left to do is create the custom URI, and return the site_url
                     */
                     $customURI = preg_replace( '#^'.$uriRegex.'$#', $replacement, $uri );
                     
                     return normal_site_url( $customURI );
                 }
+
             }
             // If there is a literal match AND no back-references are setup, and we are done
             else if($val == $uri)
+
                 return normal_site_url( $key );
         }
         
         return normal_site_url( $uri );
         
+
     }
+
+
 
 
     function normal_site_url($uri = '')
+
     {
+
         $CI =& get_instance();
+
         return $CI->config->site_url($uri);
+
     }
 
-?&gt;
+
 [/code]
