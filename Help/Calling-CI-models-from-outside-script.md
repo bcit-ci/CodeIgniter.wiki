@@ -253,7 +253,7 @@ print_r($foo->getFooDataset(47, 'bobo'));
 print "</pre>";
 
 // close the model remote
-require_once('ci_model_remote_open.php');
+require_once('ci_model_remote_close.php');
 
 ?&gt;
 [/code]
