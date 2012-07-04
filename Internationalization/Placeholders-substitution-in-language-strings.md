@@ -2,7 +2,6 @@
 
 From time to time is useful to have an ability to modify language string from language file dynamically. I'm using the following functions:
 
-[size=1]
 [code]
 &lt;?
 $lang['user_logged_out'] = "User %s has been logged out";
@@ -38,13 +37,10 @@ function str_replace_first($search_for, $replace_with, $in)
 }
 ?&gt;
 [/code]
-[/size]
 
 Example:
 [code]
-[size=1]
 &lt;?=lang($lang['user_logged_out'], $username);?&gt;
-[/size]
 [/code]
 
 Messages than sound more naturally. I believe this helps someone and it would by nice if something like this could be part of language class in standard CI distro.
