@@ -4,7 +4,7 @@ If you use Smarty as your template engine in CodeIgniter you may find this usefu
 
 Usage:
 
-Regular form
+-Regular form-
 
 [code]
 {form url='module/function'}
@@ -34,9 +34,8 @@ Create a file "function.form.php" in Smarty-x.y.z/libs/plugins where x.y.z are t
  
 [code]
 &lt;?php
-// src: http://codeigniter.com/wiki/Use_URL_helper_from_Smarty/
-/* In your template file use {base_url} to output the root url of your site (e.g. http://fest.servehttp.com/)
-{site_url url="controller/function"} produces something like this http://fest.servehttp.com/index.php/controller/function
+Author: Svetoslav Marinov; svetoslavm [] gmail.com
+Inspired by: http://codeigniter.com/wiki/Use_URL_helper_from_Smarty/
 */
 
 function smarty_function_form($params, &$smarty)
