@@ -68,7 +68,7 @@ Using this class, the cookie only stores a unique session identifier. Everything
  @category Libraries
  @author Hartmut König (h.koenig@eckotools.com)
  @link http://www.okidoe.de
- @version 1.0.0
+ @version 1.0.1
  @copyright Hartmut König 2009
 
  A class to handle sessions by using a mySQL database for session related
