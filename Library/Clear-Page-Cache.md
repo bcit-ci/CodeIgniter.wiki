@@ -20,15 +20,13 @@ $this->output->clear_page_cache(null, $filepath);
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
- * A better output Class
+ * Cache file naming routine factored out to allow for manual deletion.
  *
  * Responsible for sending final output to browser
  *
  * @package        CodeIgniter
  * @subpackage    Libraries
- * @hacked-by    Anton Muraviev
- * @copyright    Copyright (c) 2008, Anton Muraviev
- * @license        http://creativecommons.org/licenses/by-sa/3.0/
+ * @hacked-by    Bradford Mar
  */
 class MY_Output extends CI_Output {
     
