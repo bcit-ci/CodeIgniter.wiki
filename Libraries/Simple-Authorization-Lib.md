@@ -21,7 +21,7 @@ Now you can:
 - retrieve user's data from authorization cookies like this: 
   $this->authorization->get_userdata_item('first_name')
 
-[b]Library class file - authorization.php:[/b]
+[b]Library class file - Authorization.php:[/b]
 [code]
 &lt;?php
 
@@ -43,8 +43,7 @@ class Authorization
      *
      * @access  public
      * @param   string  name of the area
-     * *
-     /    
+     */  
     function Authorization($area)
     { 
         $this->obj =& get_instance();
