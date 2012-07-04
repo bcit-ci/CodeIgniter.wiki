@@ -14,6 +14,25 @@ The nested sets approach involves giving each node of the tree two integer refer
 
 [h3]Nested_sets_model.php[/h3]
 
+This is the heart of the machine; the model class that actually does the reading, writing and manipulation of the tree. It is [strong]not[/strong] intended to be used directly by your controllers, rather to be extended by another model class that you write in order to give it the "character" required. In this sense, it really ought to be an abstract class, which is how I wrote it in the first place before remembering that PHP4.x doesn't support abstract classes. Consequently, I've rewritten it a little to make it compatible with PHP4.x installations. PHP5 users can use it as it is, a concrete class, or mod it back to being an abstract class as they see fit. 
+
+This base class is extended in the usual fashion:
+[code]
+class Categories_model extends Nested_sets_model 
+{
+        function Categories_model() {
+               parent::Model();
+        }
+}
+[/code]
+
+The extending class should provide the properties for the table name to use, as well as identifying the column names of the left value, the right value and the primary key (where appropriate).
+
+[h3]Categories_demo files[/h3]
+
+Also included in the package are files to provide a demo, using the notion of categories and subcategories for our data tree. Included is a controller, a model and a view, which can be dropped into the relevant locations to enable the demo. This also illustrates how the Nested_sets_model base class is extended for use within the application.
+
+
 [h3]Download the package[/h3]
 [[File:CI_nested_sets.zip]]
 
