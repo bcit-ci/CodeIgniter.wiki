@@ -10,7 +10,7 @@ I released [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testin
 
 - [url=http://www.4webby.com/freakauth/documentation.html]documentation[/url]
 
-- [url=http://www.codeigniter.com/forums/viewthread/47679/]official forum[/url]!
+- [url=http://codeigniter.com/forums/viewthread/56647/]official forum[/url]!
 
 I also included a kinda [b]installation-checkin[/b] in the release, so that you can make sure everything is set ok for FreakAuth_light to work, and work safely!
 
