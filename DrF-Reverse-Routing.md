@@ -44,5 +44,5 @@ class Test extends MY_Controller{
 $route['foo/(:any)'] = 'test/test/$1';
 ...
 [/code]
-- Go to [b]http://www.example.com/test/redirect[/b]. Replace example.com with your server name
-- You should be redirected to [b]http://www.example.com/foo/bar[/b]
+- Go to [b]http://www.example.com/index.php/test/redirect[/b]. Replace example.com with your server name
+- You should be redirected to [b]http://www.example.com/index.php/foo/bar[/b]
