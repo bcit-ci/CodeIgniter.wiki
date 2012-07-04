@@ -4,13 +4,15 @@
 
 [[Image:FlashNoticePreview.png]]
 
-Time for me to contribute back to the community! So here's my first attempt...
-
 For those that use or would like to use those one-time informational messages that display after an action of some type (like success, error, warning, info), I've made a helper for them.
 
 Autoload the helper and now anywhere in your app you can add messages with this syntax:
 [code]
-FlashNotice::add('Your message goes here', 'error');
+FlashNotice::add('Your error message goes here', 'error');
+FlashNotice::add('Your successful message goes here');
+FlashNotice::add('You aren't allowed to do that', 'warning');
+FlashNotice::add('Oops', 'error');
+FlashNotice::add("I'm bringin' sexy back", 'info');
 // the second parameter is an optional message type which can be
 // any of the predefined values (info, success, warning, error)
 // defaults to 'success'
