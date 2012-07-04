@@ -3,6 +3,14 @@
 [url=/wiki/File:greek_1.7.2.zip/]Version 1.7.2[/url] translated by Iraklis Mathiopoulos
 [/quote]
 
+[b]Notes[/b]
+Όλα τα αρχεία έχουν UTF-8 encoding.
+Μερικά λήμματα έχουν μείνει αμετάφραστα για λόγους κοινής λογικής: Η μετάφραση πρέπει να μας βοηθάει και όχι να προσπαθούμε να καταλάβουμε τη εννοεί ο ποιητής. Παραδείγματα είναι τα λήμματα IP,HTML,URL. Λήμματα στα οποία υπάρχει ελληνική μετάφραση η οποία δεν είναι δημοφιλής υπάρχει και ο αγγλικός όρος σε παρένθεσης. Πχ. Επιφόρτωση(upload) Διακομιστής(server) Μεταφόρτωση(Download).
+
+Επίσης τα ακόλουθα αρχεία δεν έχουν μεταφραστεί: db_lang.php, email_lang.php, number_lang.php, imglib_lang.php, profiler_lang.php, unit_test_lang.php.
+Ο λόγος είναι απλός. Περιέχουν κατά κανόνα error messages προς τον διαχειριστή/coder/desinger του συστήματος. πχ 'The cache path you submitted is not valid or writable.'
+Πρώτον ΔΕΝ αφορούν τον τελικό χρήστη του application, και δεύτερον αν μεταφραστούν κάνουν τη δύσκολη τη ζωή του προγραμματιστή χωρίς λόγο. (εύρεσή στο google σχετικά με τα errors). 
+
 [b]User Guide translations[/b]
 [quote]
 None available.
