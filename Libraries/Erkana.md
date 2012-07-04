@@ -95,3 +95,6 @@ Once again, this library requires a table named users with an ID field - any oth
 [[Category:Libraries::Community]]
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
+[[Category:Contributions::Libraries::Authentication]]
