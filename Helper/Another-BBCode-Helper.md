@@ -393,4 +393,44 @@ $bbcode = array(
     "url"        =>        "[removed]insert_bbcode('[url=]', '[/url]');return(false)",
     "email"        =>        "[removed]insert_bbcode('[email=]', '[/email]');return(false)"
         );
+
+$bbcode_to_parse = array(
+
+//    tag                                                            type            replacement                                clean            loop    
+
+    "[base_url]"                                            =>        array("str",    base_url(),                                base_url(),        1),
+    "[/]"                                                =>        array("str",    "<hr width=\"100%\" size=\"1\" />",            "",                1),
+    "[hr]"                                                =>        array("str",    "<hr width=\"100%\" size=\"1\" />",            "",                1),
+    "[b]"                                                =>        array("str",    "<strong>",                                "",                1),
+    "[/b]"                                                =>        array("str",    "</strong>",                                "",                1),
+    "[i]"                                                =>        array("str",    "<em>",                                    "",                1),
+    "[/i]"                                                =>        array("str",    "</em>",                                    "",                1),
+    "[u]"                                                =>        array("str",    "<u>",                                    "",                1),
+    "[/u]"                                                =>        array("str",    "</u>",                                    "",                1),
+    "[center]"                                            =>        array("str",    "<div style=\"text-align: center\">",            "",                1),
+    "[/center]"                                            =>        array("str",    "</div>",                                    "",                1),
+    "[right]"                                                =>        array("str",    "<div style=\"text-align: right\">",            "",                1),
+    "[/right]"                                            =>        array("str",    "</div>",                                    "",                1),
+    "[justify]"                                            =>        array("str",    "<div style=\"text-align: justify\">",            "",                1),
+    "[/justify]"                                            =>        array("str",    "</div>",                                    "",                1),
+    "\[color= ?(([[:alpha:]]+)|(#[[:digit:][:alpha:]]{6})) ?\]"        =>        array("ereg",    "<span style=\"color: \\1\">",                "",                1),
+    "[/color]"                                            =>        array("str",    "</span>",                                "",                1),
+    "\[size= ?([[:digit:]]+) ?\]"                                =>        array("ereg",    "<span style=\"font-size: \\1px\">",            "",                1),
+    "[/size]"                                                =>        array("str",    "</span>",                                "",                1),
+    "\[email\] ?([^\[]*) ?\[/email\]"                            =>        array("ereg",    "<a href=\"mailto:\\1\">\\1</a>",                "(\\1)",            1),
+    "\[email ?=([^\[]*) ?] ?([^]]*) ?\[/email\]"                    =>        array("ereg",    "<a href=\"mailto:\\1\">\\2</a>",                "\\2 (\\1)",        1),
+    "\[img\] ?([^\[]*) ?\[/img\]"                                =>        array("ereg",    "<img src=\"\\1\" alt=\"\" border=\"0\" />",        "",                1),
+    "\[img ?= ?([^\[]*) ?\]"                                    =>        array("ereg",    "<img src=\"\\1\" alt=\"\" border=\"0\" />",        "",                1),
+    "[list]"                                                =>        array("str",    "<ul>",                                    "\n",            1),
+    "[/list]"                                                =>        array("str",    "</ul>",                                    "\n",            1),
+    "[*]"                                                =>        array("str",    "<li>",                                    " - ",            1),
+    "[/*]"                                                =>        array("str",    "</li>",                                    "\n",            1),
+    "\[url\] ?([^\[]*) ?\[/url\]"                                =>        array("ereg",    "<a href=\"\\1\">\\1</a>",                    "(\\1)",            1),
+    "\[url ?=([^\[]*) ?] ?([^]]*) ?\[/url\]"                    =>        array("ereg",    "<a href=\"\\1\" target=\"_blank\">\\2</a>",        "\\2 (\\1)",        1),
+    "\[URL\] ?([^\[]*) ?\[/URL\]"                                =>        array("ereg",    "<a href=\"\\1\">\\1</a>",                    "(\\1)",            1),
+    "\[URL ?=([^\[]*) ?] ?([^]]*) ?\[/URL\]"                    =>        array("ereg",    "<a href=\"\\1\" target=\"_blank\">\\2</a>",        "\\2 (\\1)",        1),
+    "\[q\] ?([^\[]*) ?\[/q\]"                                =>        array("ereg",    "<blockquote>\\1</blockquote>",                "\"\\1\"",        5),
+    "\[q ?=([^\[]*) ?] ?([^]]*) ?\[/q\]"                        =>        array("ereg",    "<blockquote cite=\"\\1\">\\2</blockquote>",        "\"\\2\" (\\1)",    5)
+        );
+
 ?&gt;[/code]
