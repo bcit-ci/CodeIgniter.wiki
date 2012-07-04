@@ -108,3 +108,37 @@ class CI_DB_active_record extends CI_DB_driver {
 // ...
 
 [/code]
+
+
+It's fully backward compatible, and you could use it also this way:
+[code]
+$this->db->set_identifier("my unique string that I won't use twice unless it's really clean");
+$query = $this->db->getwhere('a_table', array('id' => $id));
+$result = $query->first_row();
+$this->db->set_identifier('default');
+[/code]
+
+Some apps (like Rapyd in dataset.php around line 253) tweak some variables without using the public functions. You'll have to hack them if you want to use the new [b]DB_active_rec.php[/b]. The lines
+[code]
+// ...
+$this->db->ar_limit = FALSE;
+// ...
+$this->db->ar_select = array('COUNT(*) AS totalrows');  
+// ...
+$this->db->ar_orderby = array();
+// ...
+$this->db->ar_order = FALSE;
+// ...
+[/code]
+become
+[code]
+// ...
+$this->db->ar_limit['default'] = FALSE;
+// ...
+$this->db->ar_select['default'] = array('COUNT(*) AS totalrows');  
+// ...
+$this->db->ar_orderby['default'] = array();
+// ...
+$this->db->ar_order['default'] = FALSE;
+// ...
+[/code]
