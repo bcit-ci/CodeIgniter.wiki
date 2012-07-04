@@ -4,7 +4,7 @@ I wanted to keep it flowing with the rest of my CI app by using the loader class
 
 Download the spaw2.zip file and unzip its contents into your libraries directory within your CI app.
 
-Download >> here
+Download >> [[file:spaw2.zip]]
 
 Move the spaw.php file within the spaw2 directory into the libraries directory.
 
