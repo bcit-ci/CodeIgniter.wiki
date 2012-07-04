@@ -1,6 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
-[url=hhttps://bitbucket.org/tomcode/ci-french-language-set/get/d52282a758d0.zip]Reactor v2.0.2[/url] translated by tomcode
+[url=https://bitbucket.org/tomcode/ci-french-language-set/get/d52282a758d0.zip]Reactor v2.0.2[/url] translated by tomcode
 [url=https://bitbucket.org/tomcode/ci-french-language-set/get/94c75c23d534.zip]Reactor v2.0.0[/url] translated by tomcode
 Version 1.7.3 same as Version 1.7.1
 Version 1.7.2 same as Version 1.7.1
