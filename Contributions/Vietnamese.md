@@ -5,7 +5,7 @@
 
 [b]User Guide translations[/b]
 [quote]
-None available.
+None available
 [/quote]
 
 [[Category:Contributions::Languages]]
