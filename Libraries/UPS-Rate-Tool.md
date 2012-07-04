@@ -147,7 +147,7 @@ class United_parcel_service
                 $k = $shipping_types[(string) $shipping_choice->Service->Code];
                 $shipping_choices[$k] = (string) $shipping_choice->TotalCharges->MonetaryValue;
             }
-            print_r( $shipping_choices );
+            return $shipping_choices;
         }
         else
         {
