@@ -15,7 +15,7 @@ Some hacky benchmarking's shown no difference, but the library got cleaner and t
 All [b]eval&#40;&#41;[/b] statements were removed from the code. They were only slowing things and making the source hard to read.
 
 [h4]New functionality[/h4]
-A new method was added: [b]join_related()[/b] which JOINs all tables this one [i]belongs_to[/i] and [i]has_one[/i]. 
+A new method was added: [b]join_related()[/b] which JOINs all tables this one [i]belongs_to[/i]. 
 
 For instance, let us imaging we have a people and groups tables. Each person belongs to a group. People table has three columns '[i]id[/i]','[i]group_id[/i]' and '[i]name[/i]', while groups table has '[i]id[/i]' and '[i]name[/i]'. You need to make a list of all people in the system and their group names.
 
@@ -45,4 +45,4 @@ $data['people'] = $this->person->find(ALL);[/code]
 
 [h3]Download[/h3]
 
-[[File:ActiveRecord_Mod_library_v3.2.zip | Download Version 0.3.2.1 of this library]].
+[[File:ActiveRecord_Mod_library_v3.2.1.zip | Download Version 0.3.2.1 of this library]].
