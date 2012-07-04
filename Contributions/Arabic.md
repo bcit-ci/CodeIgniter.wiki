@@ -5,20 +5,19 @@
 <b>اخر تحديث 19/03/2010</b>
 
 
-[[File:arabic-1.0.2.zip]] ترجمة عماد اجعيط 
-<a href="aimadj.com">http://aimadj.com</a>
+[[File:arabic1.7.2.zip]] 
+<b>المساهمين في الترجمة :</b>
+-<a href="http://aimadj.com">عماد اجعيط</a>
+-<a href="http://www.blazeboy.com/">عماد السيد</a>
+
 التعريب يدوي وبدون اي مساعدة
 ولتصحيح أو إضافة اي ملف جديد المرجو المشاركة في تتمت عملية التعريب
+عبر المشاركة في المحادثة : http://codeigniter.com/forums/viewthread/108567/
 -------------------------------------------------------------------------------
 
 
+
 <br>
-<b>اخر تحديث في 31/12/2009 عن طريق الأخ : <a href="http://intekhabrizvi.wordpress.com/">Intekhab A Rizvi </a></b>
-<br>
-تمت الترجمة بغستعمال اداة قوقل للترجمة اي مساعدة في التصحيح نكون شاكرين لجميع المساهمين
-
-
-[url=http://codeigniter-arabic-language-pack.googlecode.com/files/arabic_v1.zip]نسخة 1.0.1 عن طريق غوغل للترجمة[/url]
-
+شكرا للأخ <a href="http://intekhabrizvi.wordpress.com/">Intekhab A Rizvi </a> على المساعدة
 
 [[Category:Contributions::Languages]]
