@@ -1,4 +1,8 @@
-[b]A simple plugin to get user's geo location details by current/given IP address[/b]
+[b]A simple plug-in to get user's geo location details by current/given IP address[/b]
+Following plug-in is based on [url=http://ipinfodb.com/ip_location_api.php] IP Address Geolocation XML API[/url]
+
+Copy the code and create a file as [em]geo_location_pi.php[/em], Place this plug-in into your system/plugins  folder.
+
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
