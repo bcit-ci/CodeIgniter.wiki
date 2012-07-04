@@ -104,4 +104,4 @@ http://i41.tinypic.com/8zqukw.jpg
 
 The latest version of Shortify, which currently is version 1.0, can be downloaded at the following location: 
 
-[url]http://www.yorickpeterse.com/downloads/CI_Plugins/Shortify/Shortify_v1.0.zip[/url]
+[url]http://www.yorickpeterse.com/downloads/codeigniter/Shortify/Shortify_v1.0.zip[/url]
