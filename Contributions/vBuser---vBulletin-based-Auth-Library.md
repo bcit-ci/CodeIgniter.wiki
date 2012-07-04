@@ -93,4 +93,4 @@ $this->vbuser->getAvatar($this->vbuser->info['userid']);
 
 
 
-[size=3][b][url=http://codeigniter.com/wiki/0913096c2c92919a7216c40ff502df06/]Download this package![/url][/b][/size]
+[size=3][b][url=http://codeigniter.com/wiki/f2797a5ebc21a57d5d674a510e0de939/]Download this package![/url][/b][/size]
