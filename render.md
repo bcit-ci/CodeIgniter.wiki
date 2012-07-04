@@ -49,23 +49,23 @@ class Render
         {
             if (substr($vars['wrap'],0,5) == '&lt;/')
             {
-                $this->view($view, $vars, $return);
+                $this->load->view($view, $vars, $return);
                 $this->bypass_view($vars['wrap']);
             } elseif (strstr($vars['wrap'],'&gt;&lt;/') == FALSE)
             {
                 $this->bypass_view($vars['wrap']);
-                $this->view($view, $vars, $return);
+                $this->load->view($view, $vars, $return);
             } else
             {
                 $bookends = explode('&gt;&lt;/',$vars['wrap'],2);
                 $this->bypass_view($bookends[0].'&gt;');
-                $this->view($view, $vars, $return);
+                $this->load->view($view, $vars, $return);
                 $this->bypass_view('&lt;/'.$bookends[1]);
             }
         } else
         {
             log_message('debug', "No wrapping for ".$view);
-            $this->view($view, $vars, $return);
+            $this->load->view($view, $vars, $return);
         }
     }
 
