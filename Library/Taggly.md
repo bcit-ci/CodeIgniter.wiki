@@ -16,7 +16,7 @@ A tag-cloud is a collection of text links with varying size (and sometimes color
 [[File:Taggly-1.1.zip]]
 
 [h2]Usage[/h2]
-You can find more information in the User Guide included in the Taggly download package. Version 1.1 has the ability to hightlight tags within your cloud. 
+You can find more information in the User Guide included in the Taggly download package. Version 1.1 has the ability to highlight tags within your cloud by adding a Class and an Array to your config. 
 [h4]Code[/h4]
 The syntax in its very basic form is this:
 [code]$myArray = array (
