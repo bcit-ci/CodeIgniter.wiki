@@ -13,35 +13,36 @@ Download and place the ckeditor_helper.php file into the CodeIgniter’s system/
 [h3]The controller[/h3]
 [code]
 &lt;?php
- 
-class CKEditor extends Controller {
- 
+
+class Ckeditor extends Controller {
+    
     public $data     =     array();
- 
+    
     public function __construct() {
- 
+        
         parent::Controller();
- 
+
         $this->load->helper('url'); //You should autoload this one ;)
         $this->load->helper('ckeditor');
- 
+        
         //Ckeditor's configuration
         $this->data['ckeditor'] = array(
- 
+        
             //ID of the textarea that will be replaced
-            'id' => 'contenu',
- 
+            'id'     =>     'content',
+            'path'    =>    'js/ckeditor',
+        
             //Optionnal values
             'config' => array(
                 'toolbar'     =>     "Full",     //Using the Full toolbar
                 'width'     =>     "550px",    //Setting a custom width
                 'height'     =>     '100px',    //Setting a custom height
- 
+                    
             ),
- 
+        
             //Replacing styles from the "Styles tool"
             'styles' => array(
- 
+            
                 //Creating a new style named "style 1"
                 'style 1' => array (
                     'name'         =>     'Blue Title',
@@ -51,7 +52,7 @@ class CKEditor extends Controller {
                         'font-weight'         =>     'bold'
                     )
                 ),
- 
+                
                 //Creating a new style named "style 2"
                 'style 2' => array (
                     'name'         =>     'Red Title',
@@ -64,16 +65,30 @@ class CKEditor extends Controller {
                 )                
             )
         );
- 
+        
+        
+    }
+    
+    public function index() {
+        
         $this->load->view('ckeditor', $this->data);
+        
     }
 }
 [/code]
 
 [h3]The view[/h3]
 [code]
-&lt;textarea name="content" id="content" &gt;&lt;p>Example data</p>&lt;/textarea&gt;
-&lt;?php echo display_ckeditor($ckeditor); ?&gt;
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+&lt;html &gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;textarea name="content" id="content" &gt;&lt;p>Example data</p>&lt;/textarea&gt;
+    &lt;?php echo display_ckeditor($ckeditor); ?&gt;
+&lt;/body&gt;
+&lt;/html&gt;
 [/code]
 
 [h3]More...[/h3]
