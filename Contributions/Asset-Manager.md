@@ -263,9 +263,14 @@ $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_clas
  *  &lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/shared/calendar/' /&gt;
  */
 
-$this->assets->load("test.js");
-$this->assets->load("main.js","admin");
 $this->assets->load("style.css");
 $this->assets->load("calendar.css","shared");
+// Javascript will work too but won't render in this wiki
 ?&gt;
 [/code]
+
+[b]
+Well, there you have it.  I hope that this helps someone out there as it has saved me tons of time.  Oh, and I didn't forget, here is a download for you:
+[b]
+
+[File:test.zip]
