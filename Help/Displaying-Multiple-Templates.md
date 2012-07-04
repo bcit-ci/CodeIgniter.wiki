@@ -1,11 +1,9 @@
-When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. 
+[[Category:Help]] | [[Category:Help::TipsAndTricks]]
 
-There are a number of ways to do this using cascaded templates or nested templates: 
+When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a number of ways to do this using cascaded templates or nested templates: 
 
-MAIN template
-
-[code]
-&lt;html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"&gt;
+[b]Main template[/b]
+[code]&lt;html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"&gt;
 &lt;head&gt;
    &lt;title&gt;{title}&lt;/title&gt;
    &lt;link href="/css/css.css" rel="STYLESHEET" type="TEXT/CSS" /&gt;
@@ -28,20 +26,14 @@ MAIN template
 </div>
 
 &lt;/body&gt;
-&lt;/html&gt;
-[/code]
+&lt;/html&gt;[/code]
 
-MAIN controller
-[code]
-$maindata['navside'] = $this->parser->parse('navside',$data,true);
+[b]Main controller[/b]
+[code]$maindata['navside'] = $this->parser->parse('navside',$data,true);
 $maindata['intro'] = $this->parser->parse('intro',$data,true);
 $maindata['bread'] = $this->parser->parse('bread',$data,true);
 $maindata['navtop'] = $this->parser->parse('navtop',$data,true);
 $maindata['middle'] = $this->parser->parse('cust/view',$data,true);
 $maindata['foot'] = $this->parser->parse('foot',$data,true);
 
-$this->parser->parse('main',$maindata);
-[/code]
-
-[[Category:Templates]]
-[[Category:Views]]
+$this->parser->parse('main',$maindata);[/code]
