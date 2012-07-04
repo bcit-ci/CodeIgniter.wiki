@@ -1,3 +1,6 @@
+<h2>Note: This library is no longer maintained</h2>
+<p>It has been replaced by <a href="http://codeigniter.com/wiki/DataMapper_ORM/">Datamapper ORM</a><p>.
+
 <p><img src="http://codeigniter.com/wiki/c868c7e665efb7ec7b403dd8f7ccfcd8/" alt="DataMapper by stensi.com" /></p>
 
 <h2>About</h2>
