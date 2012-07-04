@@ -48,9 +48,7 @@ class Layout
 $this->load->library('layout', 'layout_main');
 [/code]
 
-<u>~or~</u>
-
-<u>Autoloading the library in your (/application/config/autoload.php) file:</u>
+<u>...or by autoloading the library in your (/application/config/autoload.php) file:</u>
 [code]
 $autoload['libraries'] = array('layout');
 [/code]
