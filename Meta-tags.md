@@ -1,8 +1,8 @@
 <p>Meta_tags is a flexible PHP4-compatible library for CodeIgniter, easening the process of creating meta tags for your pages. Often when you're juggling with lots of different views with different access levels(differing ROBOTS tags) and various keywords for SEO, it can be beneficial to let CodeIgniter handle the manual labor of meta tags. This is made easy by Meta_tags.</p>
 
-<h2>How to use it</h2>
+<h3>How to use it</h3>
 
-<h3>Example of usage:</h3>
+<h4>Example of usage:</h4>
 [code]
 $config['doctype'] = 'xhtml';
 $this->load->library('meta_tags');
@@ -13,7 +13,7 @@ $this->meta_tags->set_keyword('php');
 echo $this->meta_tags->generate_meta_tags();
 [/code]
 
-<h3>Configuration:</h3>
+<h4>Configuration:</h4>
 <p>Configurations can be passed to the library constructor or the initialize() method if you are autoloading the library, and default values can optionally be stored in config.php</p>
 
 <p>Configuration arrays should follow this prototype:</p>
@@ -24,11 +24,10 @@ $config['meta_tags']['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
 $config['meta_tags']['keywords'] = array('great', 'php', 'framework');
 [/code]
 
-<h2>Installation</h2>
-
+<h3>Installation</h3>
 <p>Installation is easy. Copy the code below into a file called meta_tags.php and place it in application/libraries on your server. The code is fully documented, so you shouldn't have to worry too much about how it works.</p>
 
-<h2>The library</h2>
+<h3>The library</h3>
 [code]
 &lt;?php
 
