@@ -163,7 +163,7 @@ function get_textarea($id) {
         unset($att['value']);
     }
     unset($att['type']);
-    return form_textarea($att);
+    return form_textarea($att,$value);
 }
 [/code]
 
