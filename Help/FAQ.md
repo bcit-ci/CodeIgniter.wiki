@@ -16,7 +16,7 @@ A. There are several approaches to this design problem.
 Coolfactor's View Library is one. [url]http://codeigniter.com/forums/viewthread/49910/[/url]
 Another place to get advice if you don't want to add a new library is Rick Ellis' original thread on the subject (Embedding Views within Views). [url]http://codeigniter.com/forums/viewthread/44916/[/url]
 Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses CI's hooks system:
-[url=http://codeigniter.com/forums/viewthread/57902/]Yield using hooks[/url]
+[url=http://codeigniter.com/forums/viewthread/57902/]Yield using hooks - http://codeigniter.com/forums/viewthread/57902/[/url]
 
 [b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
 
