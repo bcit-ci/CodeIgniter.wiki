@@ -49,3 +49,5 @@ $this->_display($cache); // This line changed
 [/code]
 
 These additions automatically write headers into the cache and incorporate the timestamping in the same mechanism.
+
+This code is given for demonstration; it could be cleaned up, by, for instance, adding a variable holding the timestamp pseudo-variable identifier, so that it needn't be repeated, and one for the delimiters too.
