@@ -7,14 +7,14 @@ http://dev.e-taller.net/dbtree/
 [[Category:Models::3rd Party]]
 <h2>Modified Preorder Tree Traversal (or Nested Sets) tree model</h2>
 
-Place the MPTtree.php file in your models directory.<br />
+To install, just unzip the file into your app dir. (you can delete the manual folder if you want, it isn't needed, neither is the custom loader (can be handy though)).<br />
 Load the model with $this->load->model(’MPTtree’), and then set the table name with $this->MPTtree->set_table(’tablename’)
 
 Check the comments in file or the accompanying html manual on how to use the model.
 
 <h3>Download</h3>
 <br />
-[[File:MPTtree_0_1_4_fix.zip]]
+[[File:MPTtree_0_1_5.zip]]
 
 <b>Thread:</b> http://codeigniter.com/forums/viewthread/72706/
 
@@ -26,6 +26,20 @@ Martin Wernstahl <m4rw3r at gmail dot com>
 MPTtree is licensed under LGPL
 
 <h3>Change Log</h3>
+
+<h4>Version 0.1.5</h4>
+Release Date: March 13, 2008</p>
+
+Introducing an ORM wrapper for MPTtree
+Added a MPTtreeIterator, to iterate over descendants in the tree
+Added a MPTtreeORMIterator, to iterate over descendants in the tree, returning ORM objects
+Added get_node_byid()
+Added an (optional) custom MY_Loader.php, to make it easier to have multiple instances at the same time (no need extending classes).
+Improved get_parent()
+Improved count_children(), not as much database traffic and counting is done in database
+Improved xpath(), more accurate (doesn't need xpath2() anymore)
+Changed the return values from the insert and move methods to return the new lft and rgt values instead of true.
+xpath() and xpath2() can now also accept an array as path (no need using separators)
 
 <h4>Version 0.1.4</h4>
 Release Date: February 26, 2008
