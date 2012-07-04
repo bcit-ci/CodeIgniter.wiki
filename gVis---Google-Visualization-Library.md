@@ -5,6 +5,11 @@ By no means is this  library complete, but it does provide a good framework of q
 
 For more information on Google Visualization: [url]http://code.google.com/apis/visualization/documentation/index.html[/url]
 
+
+<b>Download</b>
+[[File:Gvis_0.6.zip]]
+
+
 <b>Updates</b>
 -1/29/2010
 Added set_colors() method.  Accepts strings or arrays of colors which can be color names or hexidecimal.  
@@ -12,8 +17,7 @@ Example:
 [code]$this->gvis->set_colors('Pink', '#00d600', 'd66800'); [/code]
 
 <b>Usage</b>
-Add the gVis Library to you "libraries" folder
-[[File:Gvis_0.6.zip]]
+Add the gVis Library to your "libraries" folder
 
 Add the Google AJAX Library to the header of your page:
 [code]
