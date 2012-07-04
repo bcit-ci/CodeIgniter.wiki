@@ -2,7 +2,7 @@
 [quote]
 [b][size=4][[File:gz_asset_helper.zip]][/size][/b]
 [/quote]
-[b]The only area you need to change is the settings area at the beginning of the  class.[/b]
+[p]The only area you need to change is the settings area at the beginning of the  class.[/p]
 
 [code]
     var $debug = FALSE;
@@ -23,7 +23,8 @@
         'uri' => '',
         );
 [/code]
-[em]path2assests is the path to your assets folders [/em]
+[p]path2assests: is the path to your assets folders [/p]
+[p]asset_exp: is the expiry date of the cached asset (in milliseconds) [/p]
 [code]
     var $asset_types = array(
         "htm"  => "text/html",
