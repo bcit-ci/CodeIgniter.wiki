@@ -71,7 +71,7 @@ class RSSParser
     // Constructor      //
     // ================ //
     function RSSParser($params) {
-          $this->CI = &get;_instance();
+          $this->CI =& get_instance();
           $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? BASEPATH.'cache/' : $this->CI->config->item('cache_path');
 
           //$this->cache_dir = '/system/cache';
