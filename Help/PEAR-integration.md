@@ -45,7 +45,7 @@ Open hooks.php and add a hook:
 'filepath' => 'hooks'
 );[/code]
 
-Then write a new hook called pear_hook.php:
+Then create a new file called pear_hook.php:
 [code]system/application/hooks/pear_hook.php[/code]
 [code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
