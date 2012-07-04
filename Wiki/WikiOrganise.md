@@ -19,9 +19,9 @@ Core::Help
 Library
 [quote]
 [em]Various Library infos[/em]
-::Community
+[b]::Community[/b]
 [em]Community contributed libraries go here they must also be attached to an appropriate sub category like in the library example, below.[/em]
-::(subject)
+[b]::(subject)[/b]
 Where (object) is the name of the subject
 [/quote]
 Helper
@@ -50,6 +50,5 @@ Community
 [h5]Library[/h5]
 Say we have a new Authorization library we categorize it like Library, Library::Community and Library::Community::Authorization
 [h5]Core[/h5]
-
 [h3]Currently[/h3]
 I need to come back on this. I have already started doing many changes and fixing a few typos, formatting some code, categorizing entries as I go along...
