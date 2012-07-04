@@ -9,7 +9,13 @@ $this->render->wrap(’content’,$data);
 [/code]
 That’ll produce the equivalent of [code]<span class="bigbox"><span class="littlebox"><h1>Your content here...</h1></span></span>[/code]
 
-If your ‘wrap’ data doesn’t have a middle, it’ll prefix or post-fix the tags as you might expect.  I was aiming for the jQuery “wrap” function, if you’re familiar with it. 
+If your ‘wrap’ data doesn’t have a middle, it’ll prefix or post-fix the tags as you might expect.  I was aiming for the jQuery “wrap” function, if you’re familiar with it.
+
+[code]$this->render->wrap('header',array('wrap'=>'&lt;body onload="init()"&gt;'));
+$this->load->view('content');
+$this->render->wrap('footer',array('wrap'=>'&lt;/body&gt;'));[/code]
+
+I also threw in my XSLT send() function.
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
