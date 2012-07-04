@@ -1,3 +1,4 @@
+[[Category:Contributions::Applications::Database]]
 [h3][color=red]Attention: [url=http://cimyadmin.net/wiki/Download/] Essential Release 1.0b2.1.8[/url] is out. (Aug 10th, 2008, 12:00AM)[/color][/h3]
 
 [h3]Developmental replacement for PHPMyAdmin built on the Code Igniter Framework.[/h3]
@@ -24,3 +25,5 @@ It's time for a breath of fresh air. It's time for [url=http://cimyadmin.net/]CI
  * JavaScript Enabled
 
 * Note: because of the limited man power on this project, these requirements are simply what [url=http://cimyadmin.net/]CIMyAdmin[/url] has been known to work on. It may very well run on older systems as well. Feel free to [url=http://cimyadmin.net/wiki/Download]try it out[/url] and [url=mailto:robin@twilightcoders.net]let us know[/url]!
+
+[[Category:Contributions::Applications::Database]]
