@@ -32,8 +32,8 @@ Contribute on Github
 [url]https://github.com/eyoosuf/DX-Auth[/url]
 
 
-Download 
-[url]https://github.com/eyoosuf/DX-Auth/zipball/master[/url]
+Download for version 1.7+ 
+[url]https://github.com/eyoosuf/DX-Auth/zipball/version-1.0.6[/url]
 
 
 <del>
