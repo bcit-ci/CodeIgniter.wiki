@@ -19,17 +19,23 @@ class Menu
 {
     function setVars()
     {
-        $this->menu = array(
-            anchor('account', 'Account'),
-            anchor('news', 'News'),
-            anchor('ticket', 'Support')
-            );
-        
-        $this->sub['account'] = array(
-            anchor('account/secquestion','Security'),
-            anchor('account/password','Password'),
-            anchor('account/user','Profile')
-            );
+        $uid = $this->db_session->userdata('uid');
+
+    $this->menu = array(
+           '1' => anchor('news', 'News'),
+           '4' => anchor('ticket', 'Support'),
+           '5' => anchor('test', 'Test'),
+    );
+
+        if($uid > 0){
+            $this->['3'] = anchor('contact/person', 'Profile');
+            $this->sub['contact'] = array(
+                anchor('contact/person','User'),
+                anchor('contact/company','Comapny'),
+                anchor('contact/secquestion','Security'),
+                anchor('contact/password','Password')
+                );
+    }       
         
         $this->sub['news'] = array(anchor('news/post','Post'));
         
@@ -44,7 +50,7 @@ class Menu
     {
         $CI =& get_instance();
         $this->setVars();
-        
+        ksort($this->menu);
         $segment = $CI->uri->segment(1);
         foreach($this->menu as $k => $v){
             $menutmp[$k] = $v;
