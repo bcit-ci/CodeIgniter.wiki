@@ -39,10 +39,6 @@ $config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/err
 [b]application/core/MY_Lang.php[/b]
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
-
-/* load the MX core lang class */
-require dirname(__FILE__).'/Lang.php';
-
 /**
 * Language Identifier
 * 
