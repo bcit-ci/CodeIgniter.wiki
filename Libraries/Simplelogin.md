@@ -16,7 +16,7 @@ It is designed to help if you need it; otherwise, it stays out of your way.
 
 
 ************************
-INSTALLATION
+[b]INSTALLATION[/b]
 ************************
 
 To install, just copy Simplelogin.php to your application/libraries directory. You will need to load the database, session, and simplelogin libraries to run it (I recommend just autoloading them).
@@ -35,16 +35,25 @@ UNIQUE (
 
 
 ************************
-METHODS
+[b]METHODS[/b]
 ************************
 Simplelogin currently has four methods:
 login, logout, create, delete
 
 I debated about putting create and delete in the library. Simplelogin is basically designed to allow users to get up and running quickly with a login system &#40;it is simply designed to help you manage user logins, not write your login forms, not editing users, not remembering your users, etc. - those extras should be handled with Models, Views, and Controllers you setup yourself&#41;. Although I think that create and delete should fall in the "do it yourself" category, I figured it would probably be best for new users to see the basic concept (besides, advanced users can just ignore those methods if they want).
 
+To check if a user is logged in, you just do something like this:
+[code]
+if(!$this->session->userdata('logged_in')) {
+//User is logged in
+} else {
+//User is not logged in
+}
+[/code]
+
 
 ************************
-CONTROLLER EXAMPLES
+[b]CONTROLLER EXAMPLES[/b]
 ************************
 
 example.php and example_obsession_version.php are simply controller examples of how to work with the library (you should never use controllers like this in a real project) - these files are examples and are not necessary. They assume that you are auto loading 'database', 'session', 'simplelogin'.
@@ -55,7 +64,7 @@ I highly recommend Oscar Bajner's OBSession library. If you would like to use th
 
 
 ************************
-FINAL NOTES
+[b]FINAL NOTES[/b]
 ************************
 Since Simplelogin is released to the public domain, feel free to use it in any way you want. It is designed to be easily modified to work with your setup (for instance, you may want to add additional columns to your database or you may want to add error messages in the library itself).
 
