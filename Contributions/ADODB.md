@@ -35,10 +35,8 @@ if (!function_exists('_init_adodb_library')) {
             // fallback to using the CI database file
             include(APPPATH.'config/database'.EXT);
             $group = 'default';
-            $dsn = $db[$group]['dbdriver']
-                       .'://'.$db[$group]['username']
-                       .':'.$db[$group]['password'].'@'
-                       .$db[$group]['hostname']
+            $dsn = $db[$group]['dbdriver'].'://'.$db[$group]['username']
+                       .':'.$db[$group]['password'].'@'.$db[$group]['hostname']
                        .'/'.$db[$group]['database'];
         }
         
