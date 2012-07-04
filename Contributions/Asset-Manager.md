@@ -10,4 +10,4 @@ application>libraries>Assets.php
 
 and a simple adjustment to our application>config>routes.php file:
 
-$route["asset/:any"] = "loader/load_files";
+[code]$route["asset/:any"] = "loader/load_files";[/code]
