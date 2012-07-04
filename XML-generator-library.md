@@ -325,3 +325,4 @@ class MY_Xml_writer extends XMLWriter
 
 Enjoy!
 Joost van Veen
+Accent Webdesign
