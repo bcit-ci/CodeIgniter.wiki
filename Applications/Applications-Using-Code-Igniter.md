@@ -44,6 +44,9 @@ Simple multiple website manager.
 
 [h3]Projects using Code Igniter[/h3]
 
+[b][url=http://www.thephpcode.com/]PHP Code Generator[/url][/b]
+The PHP Code generator generates PHP code for using with Codeigniter framework. The generator itself powered by Codeigniter.
+
 [b][url=http://www.pliantcms.com/]PliantCMS[/url][/b]
 Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager and seo specialist.
 
