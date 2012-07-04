@@ -22,6 +22,23 @@ These are the things I tend to setup
 
 [h3]my .htaccess file - to remove the annoying index.php from the URL[/h3]
 
+This is documented in the CI user guide already, but there's a fair bit of choice on the format for your .htaccess file.  This is what mine looks like:
+[code]
+# jedd 2009-02 - obviates requirement for index.php in URLs
+RewriteEngine on
+RewriteCond $1 !^(index\.php|files|assets|robots\.txt)
+RewriteRule ^(.*)$ ./index.php/$1 [L]
+[/code]
+
+Observations ... I have directories in my root called [b]files[/b] and [b]assets[/b] that I don't want CI messing with, and you can easily add more in there as you need.  I call ./index.php - but you could hard code the PATH in there if you prefer (I like it this way as I never have to change it for a new project).
+
+And don't forget to change the the [b]config/config.php[/b] file:
+[code]
+$config['index_page'] = "";
+[/code]
+
+
+
 [h3]MY_Controller[/h3]
 
 [h3]MY_Model[/h3]
