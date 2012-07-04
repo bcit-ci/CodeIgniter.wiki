@@ -127,6 +127,8 @@ class Remote extends Controller
 [b](A)[/b] Open Flash CS3 and create a new ActionScript 3 Flash File.  Then open the actions panel and enter the following code.
 
 [code]
+import flash.net.*;
+
 var nc:NetConnection = new NetConnection();
 nc.connect("http://127.0.0.1/www.testsite.com/remote");
 
