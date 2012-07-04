@@ -10,7 +10,7 @@ September 29, 2006
 This library extends the Email library, adding the following functions:
 
 * parse message body for images and add them as inline attachments
-* caches base64 encoded attachements for better performance
+* caches base64 encoded attachments for better performance
 
 [b]Installation:[/b]
 The directories inside this archive should look familiar enough to you to know
