@@ -46,8 +46,8 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 The part "Urls" is only for the controllers. In my case I have a database with three tables: 
 
 Table "url_languages" > columns: lang_id, lang_ci, lang_cc
-Table "url_segments" > columns: urlseg_id, urlsec_first (bool), urlsec_line, lang
-Table "url_languages" > columns: urllang_id, urlseg_id, lang_id, urllang_line, urllang_lang
+Table "url_segments" > columns: urlseg_id, urlsec_first (bool), urlsec_line, urlsec_text
+Table "url_languages" > columns: urllang_id, urlseg_id, lang_id, urllang_text
 
 And I will generate the routes and language-files automaticaly. Later more on this...
 
