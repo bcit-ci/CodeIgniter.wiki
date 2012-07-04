@@ -180,7 +180,7 @@ function alt_site_url($uri = '')
     {
          if ($actual_lang!=$lang)
          {
-            $alt_url.='<li><a >config->item('base_url');
+            $alt_url.='<li><a>'.config_item('base_url');
             if ($lang==$ignore_lang)
             {
                 $new_uri=ereg_replace('^'.$actual_lang,'',$uri);
