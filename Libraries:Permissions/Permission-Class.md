@@ -1,7 +1,7 @@
 [[Category:Libraries:Permissions]]
 
 
-This class is a basic attempt at a permission system for CI. Basically keys are stored in a database and retrieved based on a groupID which is stored in a session and usually attached to a user. Once the keys have been handed out to a logged in user, IF statements decide whether can have access to parts of a view file, individual controllers or even a whole controller.
+This class is a basic attempt at a permission system for CI. Basically keys are stored in a database and retrieved based on a groupID which is stored in a session and usually attached to a user. Once the keys have been handed out to a logged in user, IF statements then decide whether or not a user has access to parts of a view file, individual controllers or even a whole controller.
 
 To see this class in action, [url=http://www.haloweb.co.uk/blog/2009/03/the-halogy-screencasts-permissions/]view the screencast here[/url].
 
