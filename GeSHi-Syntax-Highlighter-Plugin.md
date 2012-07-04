@@ -6,11 +6,13 @@ This is a plugin (aka "hook") for CodeIgniter that will convert anything between
 
 [h2]How to Install[/h2]
 
-1. Download the GeShi plugin from [url]http://caseyamcl.com/downloads/ci_geshi.zip[/url]
+1. Ensure that [b]$enable_hooks = TRUE;[/b] in your application/config/config.php file.
 
-2. Unzip the files, and extract the "geshi_hook.php" file and "geshi" folder to your hooks directory in your application folder.  (you may have to create the "hooks" folder if it doesn't already exist)
+2. Download the GeShi plugin from [url]http://caseyamcl.com/downloads/ci_geshi.zip[/url]
 
-3. Add the following code to your application/config/hooks.php:
+3. Unzip the files, and extract the "geshi_hook.php" file and "geshi" folder to your hooks directory in your application folder.  (you may have to create the "hooks" folder if it doesn't already exist)
+
+4. Add the following code to your application/config/hooks.php file:
 
 [code]
 /* ----------------------------------------------------- */
