@@ -29,23 +29,25 @@ $config['language_abbr'] = "es";
 /* set available language abbreviations */
 $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english", "ja" => "japanese");
 
-/* ignore the default language */
+/* ignore the language segment */
 $config['lang_ignore'] = TRUE;
 
-/* redirect on invalid language abbreviation */
-$config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/error_404";
 [/code]
 
 [b]application/core/MY_Lang.php[/b]
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
+
+/* load the MX core lang class */
+require dirname(__FILE__).'/Lang.php';
+
 /**
 * Language Identifier
 * 
 * Adds a language identifier prefix to all site_url links
 * 
 * @copyright     Copyright (c) 2011 Wiredesignz
-* @version         0.25
+* @version         0.26
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -65,59 +67,88 @@ $config['lang_redirect_url'] = $config['base_url'].$config['index_page']."es/err
 * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 * THE SOFTWARE.
 */
-class MY_Lang extends CI_Lang
+class MX_Language_Identifier extends MX_Lang
 {
     function __construct() {
         
-        global $URI, $CFG;
+        global $URI, $CFG, $IN;
         
-        $index_page    = $CFG->item('index_page');
-        $default_abbr  = $CFG->item('language_abbr');
-        $lang_uri_abbr = $CFG->item('lang_uri_abbr');
+        $config =& $CFG->config;
         
-        /* ignore the default abbreviation */
-        $lang_ignore = $CFG->item('lang_ignore') AND $lang_ignore = $default_abbr;
+        $index_page    = $config['index_page'];
+        $lang_ignore   = $config['lang_ignore'];
+        $default_abbr  = $config['language_abbr'];
+        $lang_uri_abbr = $config['lang_uri_abbr'];
         
-        /* get the lang_abbreviation from uri and check validity */
-        if ($lang_abbr = $URI->segment(1) AND isset($lang_uri_abbr[$lang_abbr])) {
+        /* get the language abbreviation from uri */
+        $uri_abbr = $URI->segment(1);
+        
+        if ($lang_ignore) {
+            
+            /* get the language_abbreviation from cookie */
+            $lang_abbr = $IN->cookie($config['cookie_prefix'].'user_lang');
+            
+            if (strlen($uri_abbr) == 2) {
+                
+                /* reset the uri identifier */
+                   $index_page .= empty($index_page) ? '' : '/';
+                
+                /* remove the invalid abbreviation */
+                $URI->uri_string = preg_replace("|^\/?$uri_abbr\/?|", '', $URI->uri_string);
+            
+                /* redirect */
+                header('Location: '.$config['base_url'].$index_page.$URI->uri_string);
+            }
+            
+        } else {
+            
+            /* set the language abbreviation */
+            $lang_abbr = $uri_abbr;
+        }
 
+        /* check validity against config array */
+        if (isset($lang_uri_abbr[$lang_abbr])) {
+           
            /* reset uri segments and uri string */
            $URI->_reindex_segments(array_shift($URI->segments));
-           $URI->uri_string = preg_replace("|^\/?$lang_abbr\/?|", '/', $URI->uri_string);
-            
-           /* set config language values to match the user language */
-           $CFG->set_item('language', $lang_uri_abbr[$lang_abbr]);
-           $CFG->set_item('language_abbr', $lang_abbr);
-            
-           /* check for default abbreviation to be ignored */
-           if ($lang_abbr != $lang_ignore) {
+           $URI->uri_string = preg_replace("|^\/?$lang_abbr|", '', $URI->uri_string);
            
-                   /* check and set the user uri identifier */
+           /* set config language values to match the user language */
+           $config['language'] = $lang_uri_abbr[$lang_abbr];
+           $config['language_abbr'] = $lang_abbr;
+            
+           /* if abbreviation is not ignored */
+           if ( ! $lang_ignore) {
+                   
+                   /* check and set the uri identifier */
                    $index_page .= empty($index_page) ? $lang_abbr : "/$lang_abbr";
                 
                 /* reset the index_page value */
-                $CFG->set_item('index_page', $index_page);
-           }            
-        
-        /* if uri segment has content */
-        } elseif ($lang_abbr) {
-            
-            /* check if default abbreviation is not ignored */   
-            if ($default_abbr != $lang_ignore) {
-                
+                $config['index_page'] = $index_page;
+           }
+               
+           $IN->set_cookie('user_lang', $lang_abbr, -1);
+           
+        } else {
+                       
+            /* if abbreviation is not ignored */   
+            if ( ! $lang_ignore) {                   
+                   
                    /* check and set the uri identifier to the default value */    
                 $index_page .= empty($index_page) ? $default_abbr : "/$default_abbr";
                 
-                /* clean up and redirect using the default value */
-                header('Location: '.$CFG->item('base_url').$index_page.$URI->uri_string);
-            }
-            
-            /* if the uri abbreviation length matches */
-            if (strlen($lang_abbr) == 2) {
+                if (strlen($lang_abbr) == 2) {
+                    
+                    /* remove invalid abbreviation */
+                    $URI->uri_string = preg_replace("|^\/?$lang_abbr|", '', $URI->uri_string);
+                }
                 
-                /* then the uri abbreviation must be invalid */
-                header('Location: '.$CFG->item('lang_redirect_url'));
+                /* redirect */
+                header('Location: '.$config['base_url'].$index_page.$URI->uri_string);
+            
             }
+                
+               $IN->set_cookie('user_lang', $default_abbr, -1);
         }
         
         log_message('debug', "MX_Language_Identifier Class Initialized");
