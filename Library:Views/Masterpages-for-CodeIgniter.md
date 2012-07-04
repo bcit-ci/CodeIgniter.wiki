@@ -1,4 +1,4 @@
-[[Category:Libraries]] [[Category:Views]] [[Category:Community]]
+[[Category:Library:Views]] [[Category:Library:Community]]
 
 Note: This is a PHP5 library.
 
