@@ -53,7 +53,7 @@ Strongly recommended <a href="http://www.okadadesign.no/blog/?p=1701#addpw">to a
 
 
 
-<h2>Shopping cart v1.0</h2>
+<h2>Shopping cart v1.0(Older version)</h2>
 <h2>Background and Credits</h2>
 I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452/ref=sr_1_2?ie=UTF8&s=books&qid=1257891007&sr=8-2">"Professional Codeigniter" by Mr. Thomas Myer.</a>
 
