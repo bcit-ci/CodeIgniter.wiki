@@ -137,7 +137,7 @@ Here is hooks configuration required to enable filters system &#40;system/applic
 |
 */
 
-$hook['pre_controller'][] = array(
+$hook['post_controller_constructor'][] = array(
                                 'class'    => '',
                                 'function' => 'pre_filter',
                                 'filename' => 'init.php',
