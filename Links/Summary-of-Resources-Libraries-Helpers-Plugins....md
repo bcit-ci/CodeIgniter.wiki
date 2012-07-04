@@ -4,8 +4,7 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
-
-[h3][b] LIBRARIES [/b][/h3]
+[b] LIBRARIES [/b]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
