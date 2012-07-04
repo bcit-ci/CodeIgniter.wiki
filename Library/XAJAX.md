@@ -11,7 +11,7 @@ To set this up, put xajax.php (originally called xajax.inc.php - removed the .in
 
 if ( ! class_exists('xajax'))
 {
-     require_once(APPPATH.'libraries/xajax'.EXT);
+     require_once(BASEPATH.'libraries/xajax'.EXT);
 }
 
 $obj =& get_instance();
