@@ -8,6 +8,8 @@ EDIT: (added by Hickeroar)  If you are using $this->load->database() (or loading
 
 I encountered a problem where commands such as $this->db->query() were giving me: "[b]Fatal error: Call to a member function on a non-object[/b]" and through playing around I noticed that this ceased when the library was autoloaded.
 
+Associated Forum Post:  http://codeigniter.com/forums/viewthread/54430/
+
 Thanks to MagicDuck for putting this together.  It's much appreciated.
 [/QUOTE]
 
