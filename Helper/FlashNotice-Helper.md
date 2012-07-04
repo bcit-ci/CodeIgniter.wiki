@@ -27,7 +27,7 @@ Then to display it in your view (preferably place this in a template header or s
 FlashNotice::display();
 
 // v1.1 - Optionally pass in the name of the FlashNotice view file you want to use
-// this ends up being passed to a $CI->load->view($viewFile) call
+// this ends up being passed to $CI->load->view($viewFile)
 FlashNotice::display($viewFile)
 
 // if there are any messages it will compile and display them,
