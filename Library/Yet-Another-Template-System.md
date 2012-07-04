@@ -39,7 +39,7 @@ Just open your browser and hit your CI project, and all should be running flawle
 
 [h3]Using YATS[/h3]
 
-You can pretty much do any crazy graphic design to your page, and YATS will build it together with CI for your users. Yet, before we dig in we need to clarify one thing, and here it is: leave the graphic design in the CSS file and all should be okay. In other words, all data you generate with CI is there on all view files. So create the layout of your dreams that YATS will get the job done.
+You can pretty much do any crazy graphic design for your page, and YATS will build it together with CI for your users. Yet, before we dig in we need to clarify one thing, and here it is: leave the graphic design in the CSS file and all should be okay. In other words, all data you generate with CI is there on all view files. So create the layout of your dreams that YATS will get the job done.
 
 [b]Theme Files[/b]
 
