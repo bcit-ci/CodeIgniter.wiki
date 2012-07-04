@@ -142,3 +142,40 @@ by
 
 
 <b>After that, the multiply exemple works fine for me on CI, I Hope it will help</b>
+
+[h3]Addendum By  [url=http://www.100procent.info]100procent[/url]  [/h3]
+
+One small thing in TinyAjax.js 
+
+If the page is longer and you have a scroll the loading text is not vivible so you need to add property to make it always visble:
+
+[code]
+function loading_show()
+{
+
+    if (document.documentElement && document.documentElement.scrollTop){
+        theTop = document.documentElement.scrollTop;
+    }else if (document.body){
+        theTop = document.body.scrollTop
+    }
+
+    var loading = document.getElementById('loading');
+    if (!loading)
+    {
+        loading = document.createElement('div');
+        loading.id = 'loading';
+        loading[removed] = '<font style="font-family:verdana; font-size:12px; color:white;">Loading...</' + 'font>';
+        loading.style.position = 'absolute';
+        loading.style.right = '4px';
+        loading.style.backgroundColor = 'red';
+        loading.style.width = '65px';
+        loading.style.padding = '2px';
+        document.getElementsByTagName('body').item(0).appendChild(loading);
+    }
+    loading.style.top = (theTop+4)+'px';
+    loading.style.display = 'block';
+    numLoading++;
+}
+[/code]
+
+*Just replace function loading_show with code above.
