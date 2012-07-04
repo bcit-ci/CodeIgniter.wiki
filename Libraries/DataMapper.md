@@ -1,4 +1,4 @@
-<p><img src="http://stensi.com/datamapper/images/datamapper.jpg" alt="DataMapper by stensi.com" /></p>
+<p><img src="http://codeigniter.com/wiki/c868c7e665efb7ec7b403dd8f7ccfcd8/" alt="DataMapper by stensi.com" /></p>
 
 <h2>About</h2>
 
