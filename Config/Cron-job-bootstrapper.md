@@ -1,10 +1,26 @@
 [[Category:Config]] | [[Category:Config::Community]] | [[Category:Config::Cron]]
 
-I've put together this simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
+[h2]Introduction[/h2]
+
+This is a simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
 
 [[File:cron-1.1.zip]]
 
-Note: this file must have UNIX-style line breaks. If you try to run it and it complains "Invalid interpreter: /usr/bin/php^M" then you probably need to  [url=http://www.tech-recipes.com/unix_tips200.html]convert your line breaks[/url].
+[h2]Troubleshooting[/h2]
+
+[b]"I get this error when I try to execute ./cron.php:"[/b]
+[code]Invalid interpreter: /usr/bin/php^M[/code]
+
+This is caused by not having UNIX-style line breaks, which usually happens by copying files created on other operating systems. Use this command to convert the line breaks to UNIX format:
+
+[code]
+mv cron.php cron.old
+tr -d '\15\32' < cron.old > cron.php
+rm cron.old
+[/code]
+
+
+
 
 [code]
 #!/usr/bin/php
