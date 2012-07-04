@@ -20,6 +20,9 @@
 [b]Forms and Input and POST data[/b]
 * [i]Is there a way to get [/i]all[i] the $this->input->post() items?[/i]
 
+[b]Images[/b]
+* [i]When I load an image in my code, it doesn't appear on the rendered page?[/i]
+
 [b]JavaScript and AJAX and JS libraries[/b]
 * [i]I'm confused[/i]
 
@@ -210,6 +213,8 @@ It's likely that the method you want to call should simply be relocated - this m
 
 
 
+
+
 [h2]Errors[/h2]
 
 [i]Frequently Seen Error messages, that kind of thing[/i]
@@ -222,6 +227,66 @@ It's likely that the method you want to call should simply be relocated - this m
  * residual debugging echo (print_r, var_dump, etc) in your non-view files
 
 The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your libraries, models, controllers and helpers.  Check those files for any whitespace at the start of the file.  Check for echo/print_r/var_dump/etc functions - usually you'll see the output of those on-screen before the error message, in any case.
+
+
+
+
+
+
+
+
+
+
+[h2]Forms and Input and POST data[/h2]
+
+[i]Handling incoming form data, ->input->post .v. $_POST, that kind of thing[/i]
+
+[h3]Is there a way to cycle $this->input->post() items?[/h3]
+There are no CodeIgniter functions to do this, but you can accomplish this easily with a construct such as this one.  Note that [b]$foo[/b] is never used, its presence just allows us get to [b]$key[/b].  The result of this function is a [b]$safe_post_array[/b] that contains all posted data that has passed your own [url="/user_guide/libraries/input.html"]Input Class[/url] rules.
+[code]
+foreach ($_POST as $key=>$foo)  {    // $foo is never actually used
+   $safe_post_array[$key] = $this->input->post($key);
+   }
+[/code]
+
+You can also do something neat like this, if you want to pull all the data out of $_POST into your own array, cleaning it as it comes across:
+[code]
+$data['fields'] = xss_clean($_POST);
+[/code]
+
+
+
+
+
+
+
+
+
+
+
+
+[h2]Images[/h2]
+
+[i]Embedding graphic images, that kind of thing[/i]
+
+[h3]When I load an image in my code, it doesn't appear on the rendered page?[/h3]
+
+This is a hugely common problem, and 99 times out of ten it's because you are confused about paths.  This is very much a PHP / HTML problem, not a CodeIgniter one, but the following hints might help you resolve this.
+
+[b]First[/b] - look at the page source in your browser - this is the [b][i]most important and most useful thing[/i][/b] you can examine.  It'll give you very strong hints immediately as to what's going wrong.  You can cut-n-paste the img src component into another browser, and then start modifying it until you find a path that works.
+
+[b]Second[/b] - utilise the CI helpers, if you're not already.  For example, if you keep your images at [b][i]/assets/images[/i][/b] then you can pull [b][i]foo.jpg[/i][/b] in with this code (modify to taste) in your view:
+[code]
+&lt;?php
+    $foovar = "foo.jpg";
+    $img_array = array ("src"=> "/assets/images/". $foovar, "border"=>"0");
+    echo anchor (img($img_array));
+?&gt;
+[/code]
+
+
+
+
 
 
 
@@ -259,55 +324,6 @@ There are a couple of CodeIgniter wrappers or libraries for simplifying (or at l
 
 
 
-[h2]Forms and Input and POST data[/h2]
-[i]Handling incoming form data, ->input->post .v. $_POST, that kind of thing[/i]
-
-[h3]Is there a way to cycle $this->input->post() items?[/h3]
-There are no CodeIgniter functions to do this, but you can accomplish this easily with a construct such as this one.  Note that [b]$foo[/b] is never used, its presence just allows us get to [b]$key[/b].  The result of this function is a [b]$safe_post_array[/b] that contains all posted data that has passed your own [url="/user_guide/libraries/input.html"]Input Class[/url] rules.
-[code]
-foreach ($_POST as $key=>$foo)  {    // $foo is never actually used
-   $safe_post_array[$key] = $this->input->post($key);
-   }
-[/code]
-
-You can also do something neat like this, if you want to pull all the data out of $_POST into your own array, cleaning it as it comes across:
-[code]
-$data['fields'] = xss_clean($_POST);
-[/code]
-
-
-
-
-
-
-
-
-
-
-
-[h2]Images[/h2]
-
-[i]Embedding graphic images, that kind of thing[/i]
-
-[h3]When I load an image in my code, it doesn't appear on the rendered page?[/h3]
-
-This is a hugely common problem, and 99 times out of ten it's because you are confused about paths.  This is very much a PHP / HTML problem, not a CodeIgniter one, but the following hints might help you resolve this.
-
-[b]First[/b] - look at the page source in your browser - this is the [b][i]most important and most useful thing[/i][/b] you can examine.  It'll give you very strong hints immediately as to what's going wrong.  You can cut-n-paste the img src component into another browser, and then start modifying it until you find a path that works.
-
-[b]Second[/b] - utilise the CI helpers, if you're not already.  For example, if you keep your images at [b][i]/assets/images[/i][/b] then you can pull [b][i]foo.jpg[/i][/b] in with this code (modify to taste) in your view:
-[code]
-&lt;?php
-    $foovar = "foo.jpg";
-    $img_array = array ("src"=> "/assets/images/". $foovar, "border"=>"0");
-    echo anchor (img($img_array));
-?&gt;
-[/code]
-
-
-
-
-
 
 [h2]Site migrations, relocations and platform differences[/h2]
 
@@ -335,8 +351,6 @@ Consult the user guide for specifics, but briefly - Model classes should be a ca
 
 
 
-
-
 [h3]How do I migrate my existing 'normal' PHP site to CodeIgniter?[/h3]
 
 [b]Answer 1 - provided by [url="http://codeigniter.com/forums/member/87583/"]n0xie[/url][/b]
@@ -356,6 +370,9 @@ One word of caution. This will seriously impact any pagerank google has given to
 
 [b]Answer 2[/b] provided by [url="http://codeigniter.com/forums/member/39899/"]sophistry[/url][/b]
 The [url="/wiki/site_migrate/"]Site Migrate[/url] wiki page provides a controller that lets you "drop in" an entire existing web site. Just place it in your "views" directory and CI can serve it up just like before (this can even be accomplished with no URI changes). No messing around with .htaccess and redirects. Uses CI's _remap() function.
+
+
+
 
 
 
