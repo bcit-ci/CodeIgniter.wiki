@@ -28,10 +28,6 @@ htdocs
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
-
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
-
-
 /**
  * Print the javascript
  *
