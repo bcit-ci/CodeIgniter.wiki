@@ -45,7 +45,7 @@ $config['sess_time_to_update']        = 300;
 
 
 [h2]Download[/h2]
-[[File:KNDB_Session.txt]] You can also cut and paste the code, below.
+[[File:KNDB_Session.zip]] You can also cut and paste the code, below.
 
 [h2]Code[/h2]
 [code]
