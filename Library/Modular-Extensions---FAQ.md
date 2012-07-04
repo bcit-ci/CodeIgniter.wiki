@@ -12,7 +12,7 @@
 
 Explanation:
 MODULE = The name of the module you want to use (required). Example: 'blog'
-$data  = The data which will be available in the method. This can be either a string or an array. (optional)
+$DATA  = The data which will be available in the method. This can be either a string or an array. (optional)
 METHOD = The controller->method you want to use. The default method is index. (optional). Example: 'blog_read'
 
 You may return a value as the output of a module controller or you can output a view or simply use echo, because the output is buffered and returned it can be used as needed. 
