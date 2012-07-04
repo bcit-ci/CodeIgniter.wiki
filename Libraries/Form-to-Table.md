@@ -12,10 +12,19 @@ This will create a row with a single iten and the key will be the heading:
 $form['Title'] = 'Title input filed goes here';
 [/code]
 This will create a row with two itens and the second keys will be the headings:
+Note the [1]. Numeric keys will be multi item rows. You can add as many items to a row as you need.
+
 [code]
 $form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
 $form[1]['Group'] = '&lt;input type="text" name="group" /&gt;';
 [/code]
+3 items:
+[code]
+$form[2]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
+$form[2]['Group'] = '&lt;input type="text" name="group" /&gt;';
+$form[2]['Template'] = '&lt;input type="text" name="Template" /&gt;';
+[/code]
+
 This will create the form and the table:
 [code]
 function addPage()
