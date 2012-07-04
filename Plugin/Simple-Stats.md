@@ -1,4 +1,4 @@
-[[Category:Plugin::Community]] [[Category:Plugin::Statistics]]
+[[Category:Plugin::Community]] | [[Category:Plugin::Statistics]]
 
 This is a plugin for recording some simple stats about page views. I autoload the simplestats plugin below and call [code]log_site(1);[/code] from the controllers class constructor.
 
