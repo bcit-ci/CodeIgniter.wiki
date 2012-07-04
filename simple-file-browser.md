@@ -12,6 +12,7 @@ This may allow us to browse files that are outside your web root, forcing the br
 
 [h3]todo[/h3]
 * stats for directories and files
+* links for sorting directories and files
 * clever css markup
 * several examples of stylesheets
 * bells and hooks and whistles and filters to check accesses
