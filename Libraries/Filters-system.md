@@ -201,6 +201,6 @@ class Test_filter extends Filter {
 
 The source code of Pipe, Filter and hook initialization can be found in the ZIP file below.
 
-[[File:filters_system.zip]]
+[[File:filters_hook.zip]]
 
 [[Category:Libraries]]
