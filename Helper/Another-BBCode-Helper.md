@@ -112,7 +112,7 @@ function js_insert_bbcode($form_name = '', $form_field = '')
             input.value = input.value.substr(0, pos) + bbopen + insText + bbclose + input.value.substr(pos);
         }
     } 
- 
+&lt;/script&gt; 
 EOF; 
 } 
 
