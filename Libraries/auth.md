@@ -57,7 +57,7 @@ PRIMARY KEY (session_id)
 
 The zip file contains the Auth and the DBSession library files. Simple unzip them to your Code Igniter location.  The zip file contains the correct directory structure for a standard Code Igniter installations.
 
-If you have a non-standard installation, I would recommend installing the DBSession and Auth libraries to the system\libraries folder so that is is available across applications.  The init script can handle the auth system being in either the application or system libraries folder. 
+If you have a non-standard installation, I would recommend installing the DBSession and Auth libraries to the system\libraries folder so that it is available across applications.  The init script can handle the auth system being in either the application or system libraries folder. 
 
 Autoload the following core libraries by editing the $autoload[’core’] array in your application\autoload.php config:
 'database', 'db_session', 'authlib'
