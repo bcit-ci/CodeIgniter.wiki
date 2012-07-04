@@ -40,17 +40,17 @@ Propel::init("conf/yourdb-conf.php");
 
 yourdb-conf.php should be altered to whichever database name you have decided to use.
 
-[b]3. Include in autoload (optional)[/b]
+[b]3. (optional)Include Propel in autoload.php[/b]
 If you don't want to include the Propel library for every Controller you will be creating you can include that in system/application/config/autoload.php
 
 [code]
 $autoload['libraries'] = array('propel');
 [/code]
 
-[b]4. include Propel files in controller[/b]
+[b]4. Include Propel files in controller[/b]
 You are ready to use Propel now so let's try to include it in your controller.
 
-For example, Home Controller in system/application/controller/home.php that loads Propel class "Message.php" in  looks like this:
+For example, Home Controller in system/application/controller/home.php that loads Propel class "Message.php" looks like this:
 
 [code]
 &lt;?php
@@ -71,5 +71,7 @@ class Home extends Controller {
 
 ?&gt;
 [/code]
+
+If you get error from CI not being able to load "Message.php" try giving read permission to the file by running something like "chmod -R 755 /home/me/propel_classes".
 
 Pretty simple, no? Enjoy!!
