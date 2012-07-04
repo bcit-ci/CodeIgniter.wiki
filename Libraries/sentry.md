@@ -244,3 +244,5 @@ $config['sentry_logout_location'] = 'logout/';
 
 ?&gt;
 [/code]
+
+[[Category:Libraries]]
