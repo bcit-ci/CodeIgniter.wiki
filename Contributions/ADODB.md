@@ -71,7 +71,7 @@ $obj->ci_is_loaded[] = 'adodb';
 ?&gt;
 [/code]
 
-Note that you need the patch at http://www.codeigniter.com/forums/viewthread/611/ for the init to work, or alternatively, you can create a config/adodb.php file, or comment out the whole IF block where it mentions that patch url. 
+Note that you need the patch at [url=http://www.codeigniter.com/forums/viewthread/611/]http://www.codeigniter.com/forums/viewthread/611/[/url] for the init to work, or alternatively, you can create a config/adodb.php file, or comment out the whole IF block where it mentions that patch url. 
 
 By default, it will create an "adodb" object ($this->adodb) that is connected to the database defined in application/config/database.php (currently hardcoded to use the 'default' group). Alternatively, you can create an application/config/adodb.php file:
 
@@ -83,7 +83,7 @@ $config['adodb']['debug'] = false;
 
 All values are optional.
 
-[b]dsn[/b] can be any valid DSN string, as described at http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex. If not specified, the settings in config/database.php are used.
+[b]dsn[/b] can be any valid DSN string, as described at [url=http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex]http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex[/url]. If not specified, the settings in config/database.php are used.
 [b]db_var[/b] if true will set $this->db to be a reference to $this->adodb, overwriting CodeIgniter's database object. Defaults to false.
 [b]debug[/b] sets ADOdb debug mode, defaults to false.
 
