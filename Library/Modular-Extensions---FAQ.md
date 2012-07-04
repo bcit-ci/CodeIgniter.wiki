@@ -82,4 +82,5 @@ The model can be stored in the application folder (system/application/models/mym
 5) Create a new folder in the CodeIgniter_1_6_3 directory. For example: 'myadmin'.
 6) Copy the index.php file into 'myadmin'.
 7) Open CodeIngiter_1_6_3/index.php to change the application_folder variable (line 44) and give it the name of your frontend. In this example: $application_folder = "frontend";
-8) Open CodeIngiter_1_6_3/myadin/index.php to change the application_folder variable (line 44) and give it the name of your backend. In this example: $application_folder = "backend";
+8) Open CodeIngiter_1_6_3/myadin/index.php to change the system_folder variable (line 26) and update the system folder location. In this example: $system_folder = "../system";
+9) Open CodeIngiter_1_6_3/myadin/index.php to change the application_folder variable (line 44) and give it the name of your backend. In this example: $application_folder = "backend";
