@@ -1,3 +1,9 @@
+After having rewritten the same function for different controllers and only changing minor things within the function itself, I finally got round to creating a helperfunction that does the trick. This helper should be able to generate just about any list you might want, whether is be a UL, OL, <select>/<option> or a Script.aculo.us inPlaceCollectionEditor list.
+
+This helper contains one function:
+[b][i]string generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
+
+
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 function generate_list($resource, $options, $template)
