@@ -1,6 +1,6 @@
 [[Category:Session]] 
 [[Category:Libraries::Session]] 
-Native Session makes good use of PHP's native session handling abilities, but it does not allow the use of a database for session storage. KNDB Session is a hybrid which is based upon Native Session but allows use of databases via PHP's ability to store sessions in a DB.
+Native Session makes good use of PHP's native session handling abilities, but it does not allow the use of a database for session storage. KNDB Session is a hybrid which is based upon Native Session (with some notable changes) but allows use of databases via PHP's ability to store sessions in a DB.
 
 [h2]Overview[/h2]
 - KNDB Session is based on a Native Session but has database functionality built in.
