@@ -588,3 +588,58 @@ class Form {
 }
 ?&gt;
 [/code]
+
+[h3] A little modification for supporting multiple selection in listbox() [/h3]
+
+After this modification, the listbox() could perform multi-selected in default status,
+for example ...
+
+[code]
+$options = array ( 1=> "option A", 2 => "option B", 3 => "option C");
+$default_selected_array = array (1, 3);  // maybe comes from some db querying results
+
+$form->listbox('example', $options, -1, $default_selected);
+[/code]
+
+$default_selected_array will make option A and option C to be selected as default.
+
+[h4] _input_set() [/h4]
+[code]
+
+    function _input_set($should, $have, $put) {     
+        // =========================
+        if (is_array($have)) {
+            $have = in_array($should, $have);   // exam if value exists in array $should
+        }
+        //=========================
+        if (!is_bool($have)) {
+            $have = ($have === $should);
+        }
+        return ($have) ? ' ' . $put . '="' . $put . '"' : '';
+    }
+
+[/code]
+
+[h4] function listbox() [/h4]
+[code]
+
+    function listbox($name = '', $options = array(), $size = -1, $selected = '', $attributes = null, $id = false, $append = true) {
+        if (!(is_array($attributes))) {
+            $attributes = array();
+        }
+        if ($size == -1) {
+            $size = count($options);
+        }
+        if (!array_key_exists('size', $attributes)) {
+            $attributes['size'] = $size;
+        }
+        //============================================
+        if (is_array($selected) && !array_key_exists('multiple', $attributes)) {
+            // if the $selected is an array, it will try to add multiple attributes into <select>
+            $attributes['multiple'] = 'multiple';                                                 
+        }
+        //============================================
+        return $this->dropdown($name, $options, $selected, $attributes, $id, $append);
+    }
+
+[/code]
