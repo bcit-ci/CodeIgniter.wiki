@@ -4,20 +4,18 @@
 
 This library was built to ease the use of the PHP DOM functions. I found it too tedious to always be writing this:
 [CODE]
-
-    $this->doc                        = new DOMDocument ('1.0', 'iso-8859-1');
-    $this->doc->preserveWhiteSpace    = false;
-    $this->doc->formatOutput          = true;
-    $root       = $this->doc->createElement('root');
-    $this->doc->appendChild($root);
+$this->doc                        = new DOMDocument ('1.0', 'iso-8859-1');
+$this->doc->preserveWhiteSpace    = false;
+$this->doc->formatOutput          = true;
+$root       = $this->doc->createElement('root');
+$this->doc->appendChild($root);
 [/CODE]
 
 An example of the above using this library would be:
 [CODE]
-
-    // Must load the library properly
-    $doc = $this->domlib->domNew(false); // Creates new DOMDocument object.
-    $this->domlib->domRoot('root', $doc); // Creates root element and appends to the document.
+// Must load the library properly
+$doc = $this->domlib->domNew(false); // Creates new DOMDocument object.
+$this->domlib->domRoot('root', $doc); // Creates root element and appends to the document.
 [/CODE]
 
 The XML version, encoding, and formatOutput are set as constants.
