@@ -41,3 +41,7 @@ Just save this in a helper file:
         return $return;
     }
 [/code]
+
+If you need help or even better have improvements let me know, please.
+I watch this thread:
+[url=http://codeigniter.com/forums/viewthread/48152/]Forum[/url]
