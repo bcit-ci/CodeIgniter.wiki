@@ -42,7 +42,7 @@ Display in view
 
 [h4]Configuration[/h4]
 
-[code]string $config['prefix'] A prefix that will be added to all select name values[/code]
+[code]string $config['prefix'] A prefix that will be added to all select name values[/code]
 
 [h4]formDate()[/h4]
 
