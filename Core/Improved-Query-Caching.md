@@ -184,3 +184,26 @@ $this->db->key_cache_single($key_name);
 $this->db->key_cache_delete($key_name);
 
 ?&gt;[/code]
+ 
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
+ 
+[size=4][b]Turn Caching off:[/b][/size]
+[code]&lt;?php
+
+$this->db->cache_off();
+
+?&gt;[/code]
+ 
+[size=4][b]Delete all Cache files:[/b][/size]
+[code]&lt;?php
+
+$this->db->cache_delete_all();
+
+?&gt;[/code]
+ 
+[size=4][b]Delete all Cache files of a particular caching mode:[/b][/size]
+[code]&lt;?php
+
+$this->db->cache_delete_all($mode);
+//$mode can either be "controller", "model", "table" or "key".
+?&gt;[/code]
