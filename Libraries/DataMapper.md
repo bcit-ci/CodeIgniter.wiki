@@ -12,6 +12,7 @@
 - Lazy Loading (related objects are only loaded upon access).<br />
 - Relations and their integrity are automatically managed for you.<br />
 - One to One, One to Many, and Many to Many relations fully supported.<br />
+- Select data in the style of <a href="http://codeigniter.com/user_guide/database/active_record.html#select">Active Record</a> (with or without Method Chaining).
 </p>
 
 <h2>Downloading, Installing and Using DataMapper</h2>
@@ -19,7 +20,7 @@
 <p>DataMapper is fully documented with instructions on how to get your CodeIgniter installation setup with DataMapper and how you can actually use it.</p>
 <p>&nbsp;</p>
 <p>- <a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
-<p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
+<p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a> (Latest Version is 1.2)</p>
 
 <p>&nbsp;</p>
 
