@@ -10,6 +10,8 @@ Here are a few of the features that it provides you, simply by installing the li
     * Simple mechanic for passing data to views and partials.
     * Automatically combines multiple stylesheets and javascript files to speed up page display for the user.
 
+[[File:ocular010.zip]]
+
 [h2]How to use Ocular[/h2]
 [h3]Getting Started[/h3]
 
