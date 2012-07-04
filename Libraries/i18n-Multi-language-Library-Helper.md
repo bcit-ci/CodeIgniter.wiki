@@ -154,35 +154,48 @@ class MY_Config extends CI_Config {
     /**
      * Site URL
      * 
-     * Note: First I renamed the function to i18n_url() but
-     * site_url() is used all over other functions as well.
-     * There is only one difference with the original site_url()
-     * Each segment is first checked if it exists in the language
-     * files with an "url_" prefix, if not then the given segment
-     * is used. 
+     * Note: There is only one difference with (the original) site_url()
+     * There is a country code placed in front of the url if necessary.
      * 
      * @access    public
      * @param    string    the URI string
-     * @param    bool    en-/disable lang
      * @return    string
      */
-    function site_url($uri = '', $lang = TRUE)
+    function site_url($uri = '')
     {
-        $CI =& get_instance();
-        
         if (is_array($uri))
         {
             $uri = implode('/', $uri);
         }
         
-        $uri = $CI->lang->localize($uri);            
+        $CI =& get_instance();
         
-        if ($uri == '' || $lang == FALSE)
+        $uri = $CI->lang->localize($uri);
+        
+        return parent::site_url($uri);
+    }
+
+    // --------------------------------------------------------------------
+    
+    /**
+     * I18n URL
+     * 
+     * Note: There is only one difference with (the original) site_url()
+     * Each segment is first checked if it exists in the language files 
+     * with an "url_" prefix, if not then the given segment is used.
+     * 
+     * @access    public
+     * @param    string    the URI string
+     * @return    string
+     */
+    function i18n_url($uri = '')
+    {
+        $CI =& get_instance();
+        
+        if ( ! is_array($uri))
         {
-            return parent::site_url($uri);
+            $uri = explode('/', $uri);
         }
-        
-        $uri = explode('/', $uri);
         
         $segments = array();
         
@@ -195,7 +208,7 @@ class MY_Config extends CI_Config {
         
         $uri = implode('/', $segments);
         
-        return parent::site_url($uri);
+        return $this->site_url($uri);
     }
 }
 
@@ -205,9 +218,6 @@ class MY_Config extends CI_Config {
 /* Location: ./system/application/libraries/MY_Config.php */
 
 [/code]
-
-
-
 
 
 [b]application/libraries/MY_Language.php[/b]
@@ -370,7 +380,9 @@ This is optional, only if you want to use the "param" feature you have to insert
  * Lang
  *
  * Fetches a language variable and optionally outputs a form label
- *
+ * 
+ * Note: Only difference with the original lang() is the added $param
+ * 
  * @access    public
  * @param    string    the language line
  * @param    string    the id of the form element
@@ -388,6 +400,27 @@ function lang($line, $id = '', $param = '')
     }
 
     return $line;
+}
+
+// --------------------------------------------------------------------
+
+/**
+ * I18n
+ *
+ * Fetches a language variable and optionally outputs a form label
+ * 
+ * Note: This is the exact same function as lang() this is only to
+ * use the same names for the same thing i18n_url() and i18n()
+ * 
+ * @access    public
+ * @param    string    the language line
+ * @param    string    the id of the form element
+ * @param    string
+ * @return    string
+ */    
+function i18n($line, $id = '', $param = '')
+{
+    return lang($line, $id, $param);
 }
 
 /* End of file MY_language_helper.php */
@@ -410,9 +443,69 @@ echo lang('time_met_you', '3rd');
 [/code]
 
 
+[b]application/helpers/MY_url_helper.php[/b]
+
+[code]
+
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+/**
+ * I18n URL
+ * 
+ * Note: There is only one difference with (the original) site_url()
+ * Each segment is first checked if it exists in the language files 
+ * with an "url_" prefix, if not then the given segment is used.
+ * 
+ * @access    public
+ * @param    string
+ * @return    string
+ */
+function i18n_url($uri = '')
+{
+    $CI =& get_instance();
+    return $CI->config->i18n_url($uri);
+}
+
+/* End of file MY_url_helper.php */
+/* Location: ./system/application/helpers/MY_url_helper.php */
+
+[/code]
+
+[code]
+
+// in the language files
+
+$lang['url_test'] = "test123";
+
+// in view file
+
+echo i18n_url('test');
+
+// prints: test123
+
+// another way
+
+echo site_url(i18n('url_test'));
+
+// prints: test123
+
+[/code]
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+...........
 
 [b]application/languages/dutch/urls_lang.php[/b]
 
