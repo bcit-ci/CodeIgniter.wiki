@@ -14,6 +14,8 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 * Cookies
 * FTP files
 
+[h3]Download[/h3]
+[[File:curl-library-1-0.zip]]
 
 [h3]Examples[/h3]
 
