@@ -34,4 +34,6 @@ Controller (admin_panel.php)
 ?&gt;
 [/code]
 
+Take note that I am auto loading my helper file in autoload.php
+
 Hope this helps!
