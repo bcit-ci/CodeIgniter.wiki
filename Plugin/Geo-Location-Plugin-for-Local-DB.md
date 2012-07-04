@@ -82,12 +82,12 @@ if (!function_exists('get_geolocation')) {
     {
         $CI             =& get_instance();
         $ip             = $CI->input->ip_address();
-        $geo_data         = get_geolocation('80.57.84.148');
+        $geo_data         = get_geolocation($ip);
         return($geo_data);
     }
     function get_geolocation($ip) {
         $CI             =& get_instance();
-        $sql            = 'SELECT * FROM `ip_group_city` where `ip_start` <= INET_ATON('."'".$CI->db->escape_str('80.57.84.148')."'".') order by ip_start desc limit 1;';
+        $sql            = 'SELECT * FROM `ip_group_city` where `ip_start` <= INET_ATON('."'".$CI->db->escape_str($ip)."'".') order by ip_start desc limit 1;';
         $query             = $CI->db->query($sql);
         if ($query->num_rows() == 1)
         {
