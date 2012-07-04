@@ -14,7 +14,7 @@ Check the comments in file or the accompanying html manual on how to use the mod
 
 <h3>Download</h3>
 <br />
-[[File:MPTtree_0_1_6.zip]]
+[[File:MPTtree_0_1_6-fix.zip]]
 
 <b>Thread:</b> http://codeigniter.com/forums/viewthread/74114/
 <br />
@@ -31,6 +31,16 @@ Martin Wernstahl &lt;m4rw3r at gmail dot com&gt;
 MPTtree is licensed under LGPL
 
 <h3>Change Log</h3>
+
+<h4>Version 0.1.6-fix</h4>
+Release Date: March 27, 2008
+
+Fixed error with call to db::get_where() in move_node()
+Corrected return values from move_node(), now it returns a normal array, just like insert_node()
+tree2array() now returns false if the root node cannot be found
+Added some debug messages
+Renamed MPTtree.php to mpttree.php to avoid include errors under linux
+Minor corrections in the manual
 
 <h4>Version 0.1.6</h4>
 Release Date: March 22, 2008
