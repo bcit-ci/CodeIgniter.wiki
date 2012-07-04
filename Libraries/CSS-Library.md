@@ -1,3 +1,5 @@
+[[Category:Libraries::External]]
+
 So this is actually attempt number two for this library.  The first one worked OK for me, but broke for just about anyone else.  This one should work much better all around.
 
 Here's what it does:  It collects CSS files into 'bundles,' it allows you to add CSS files from any model/controller/library/sub-view/wherever, it makes sure you never include the same CSS file more than once on the same page, and (depending on config) it will compress and GZIP your CSS.
