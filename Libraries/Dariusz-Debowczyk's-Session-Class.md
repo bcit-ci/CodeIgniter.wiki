@@ -1,3 +1,5 @@
+[[Category:Libraries::External]]
+
 As of version 1.7.2 CodeIgniter's built in session class still has problems setting cookies on Internet Explorer 6,7, and 8.  If you run into this problem, one possible solution is replacing the CI's session class with Dariusz Debowczyk's session class.
 
 Dariusz's class uses PHP's built-in session-handling routines which work without issue on all known browsers.
