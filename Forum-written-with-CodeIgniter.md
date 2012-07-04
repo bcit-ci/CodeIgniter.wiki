@@ -28,4 +28,5 @@ the post reply link use jquery to slide down for fast reply.
 
 and...thats about it so far =\
 
-to install set your user table, username column, userId column in the config/forums.php. config your auth system to set [code]$this->session->userdata('username')[/code] as the logged in users username, and [code]$this->sesion->userdata('id')[/code] as the users id, or modify the controller/model to use whatever method of session storing you're using.
+to install set your user table, username column, userId column in the config/forums.php. config your auth system to set [code]$this->session->userdata('username')
+$this->session->userdata('admin')[/code] as the logged in users username and if an admin, and [code]$this->sesion->userdata('id')[/code] as the users id, or modify the controller/model to use whatever method of session storing you're using.
