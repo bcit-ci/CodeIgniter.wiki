@@ -4,9 +4,8 @@ Openid.php (Library)
 /**
  * OpenID Library
  *
- * @package        CodeIgniter
- * @subpackage    Libraries
- * @author        bardelot
+ * @package    CodeIgniter
+ * @author     bardelot
  * @see        http://cakebaker.42dh.com/2007/01/11/cakephp-and-openid/
  *             & http://openidenabled.com/php-openid/
  */
@@ -24,90 +23,90 @@ class Openid{
   var $pape_enable = false;
   var $pape_policy_uris = null;
     
-    function Openid()
-    {        
-            $this->object =& get_instance();        
-            $this->_doIncludes();
-            
-      log_message('debug', "OpenID Class Initialized");
-    }
-    
-    function _doIncludes()
-    {
-      set_include_path(dirname(__FILE__) . PATH_SEPARATOR . get_include_path());
-    /**
-     * Require the OpenID consumer code.
-     */
-    require_once "Auth/OpenID/Consumer.php";
-
-    /**
-     * Require the "file store" module, which we'll need to store
-     * OpenID information.
-     */
-    require_once "Auth/OpenID/FileStore.php";
-
-    /**
-     * Require the Simple Registration extension API.
-     */
-    require_once "Auth/OpenID/SReg.php";
-
-    /**
-     * Require the PAPE extension module.
-     */
-    require_once "Auth/OpenID/PAPE.php";
+  function Openid()
+  {        
+     $this->object =& get_instance();        
+     $this->_doIncludes();       
+     log_message('debug', "OpenID Class Initialized");
   }
     
-    function set_sreg($required = null, $optional = null, $policy = null)
-    {
-    $this->sreg_enable = true;
-    $this->sreg_required = $required;
-    $this->sreg_optional = $optional;
-    $this->sreg_policy = $policy;
-    }
+  function _doIncludes()
+  {
+     set_include_path(dirname(__FILE__) . PATH_SEPARATOR . get_include_path());
+
+     /**
+      * Require the OpenID consumer code.
+      */
+     require_once "Auth/OpenID/Consumer.php";
+
+     /**
+      * Require the "file store" module, which we'll need to store
+      * OpenID information.
+      */
+     require_once "Auth/OpenID/FileStore.php";
+
+     /**
+      * Require the Simple Registration extension API.
+      */
+     require_once "Auth/OpenID/SReg.php";
+
+     /**
+      * Require the PAPE extension module.
+      */
+     require_once "Auth/OpenID/PAPE.php";
+  }
     
-    function unset_sreg()
-    {
-    $this->sreg_enable = false;
-    $this->sreg_required = null;
-    $this->sreg_optional = null;
-    $this->sreg_policy = null;
-    }
+  function set_sreg($required = null, $optional = null, $policy = null)
+  {
+     $this->sreg_enable = true;
+     $this->sreg_required = $required;
+     $this->sreg_optional = $optional;
+     $this->sreg_policy = $policy;
+  }
     
-    function set_pape($policy_uris)
-    {
-    $this->pape_enable = true;
-    $this->pape_policy_uris = $policy_uris;
-    }
+  function unset_sreg()
+  {
+     $this->sreg_enable = false;
+     $this->sreg_required = null;
+     $this->sreg_optional = null;
+     $this->sreg_policy = null;
+  }
     
-    function unset_pape()
-    {
-    $this->pape_enable = false;
-    $this->pape_policy_uris = null;
-    }
+  function set_pape($policy_uris)
+  {
+     $this->pape_enable = true;
+     $this->pape_policy_uris = $policy_uris;
+  }
     
-    function authenticate($openId, $processUrl, $trustRoot, $extensionArguments = null)
-    {
-            $consumer = $this->_getConsumer();
-            $authRequest = $consumer->begin($openId);
+  function unset_pape()
+  {
+     $this->pape_enable = false;
+     $this->pape_policy_uris = null;
+  }
+    
+  function authenticate($openId, $processUrl, $trustRoot, $extensionArguments = null)
+  {
+     $consumer = $this->_getConsumer();
+     $authRequest = $consumer->begin($openId);
             
-            // No auth request means we can't begin OpenID.
-      if (!$authRequest) {
+     // No auth request means we can't begin OpenID.
+     if (!$authRequest) {
         echo 'Authentication error; not a valid OpenID.';
         exit;
-      }
+     }
       
-      if ($this->sreg_enable)
-      {
+     if ($this->sreg_enable)
+     {
         $sreg_request = Auth_OpenID_SRegRequest::build($this->sreg_required, $this->sreg_optional, $this->sreg_policy);
 
         if ($sreg_request)
         {
-            $authRequest->addExtension($sreg_request);
+           $authRequest->addExtension($sreg_request);
         }
         else
         {
-            echo 'SREG failed';
-            exit;
+           echo 'SREG failed';
+           exit;
         }
       }
      
@@ -117,49 +116,49 @@ class Openid{
         
         if ($pape_request)
         {
-            $authRequest->addExtension($pape_request);
+           $authRequest->addExtension($pape_request);
         }
         else
         {
-            echo 'PAPE failed';
-            exit;
+           echo 'PAPE failed';
+           exit;
         }
       }
             
-            if ($extensionArguments != null) {
-                foreach ($extensionArguments as $extensionArgument) {
-                    if (count($extensionArgument) == 3)
-                    {
-                        $authRequest->addExtensionArg($extensionArgument[0], $extensionArgument[1], $extensionArgument[2]);
-                    }
-                }
+      if ($extensionArguments != null) {
+         foreach ($extensionArguments as $extensionArgument) {
+            if (count($extensionArgument) == 3)
+            {
+               $authRequest->addExtensionArg($extensionArgument[0], $extensionArgument[1], $extensionArgument[2]);
             }
+         }
+      }
             
-        // Redirect the user to the OpenID server for authentication.
-    // Store the token for this authentication so we can verify the
-    // response.
+      // Redirect the user to the OpenID server for authentication.
+      // Store the token for this authentication so we can verify the
+      // response.
 
-    // For OpenID 1, send a redirect.  For OpenID 2, use a Javascript
-    // form to send a POST request to the server.
-    if ($authRequest->shouldSendRedirect())
-    {
-        $redirect_url = $authRequest->redirectURL($trustRoot, $processUrl);
+      // For OpenID 1, send a redirect.  For OpenID 2, use a Javascript
+      // form to send a POST request to the server.
+      if ($authRequest->shouldSendRedirect())
+      {
+         $redirect_url = $authRequest->redirectURL($trustRoot, $processUrl);
 
-        // If the redirect URL can't be built, display an error
-        // message.
-        if (Auth_OpenID::isFailure($redirect_url))
-        {
+         // If the redirect URL can't be built, display an error
+         // message.
+         if (Auth_OpenID::isFailure($redirect_url))
+         {
             echo 'Could not redirect to server: ' . $redirect_url->message;
             exit;
-        }
-        else
-        {
+         }
+         else
+         {
             // Send redirect.
             header("Location: ".$redirect_url);
-        }
-    }
-    else
-    {
+         }
+      }
+      else
+      {
         // Generate form markup and render it.
         $form_id = 'openid_message';
         $form_html = $authRequest->formMarkup($trustRoot, $processUrl, false, array('id' => $form_id));
@@ -184,29 +183,29 @@ class Openid{
             print implode("\n", $page_contents);
         }
     }
-
-        }
+  }
         
-        function getResponse($input)
-        {
-            $consumer = $this->_getConsumer();
-            $response = $consumer->complete($input);
+  function getResponse($input)
+  {
+     $consumer = $this->_getConsumer();
+     $response = $consumer->complete($input);
             
-            return $response;
-        }
+     return $response;
+  }
         
-        function _getConsumer()
-        {
-            if (!file_exists($this->storePath) && !mkdir($this->storePath)) {
-                echo 'Could not create the FileStore directory ' . $this->storePath . '. Please check the effective permissions.';
-                exit;
-            }
+  function _getConsumer()
+  {
+     if (!file_exists($this->storePath) && !mkdir($this->storePath))
+     {
+        echo 'Could not create the FileStore directory ' . $this->storePath . '. Please check the effective permissions.';
+        exit;
+     }
 
-            $store = new Auth_OpenID_FileStore($this->storePath);
-            $consumer = new Auth_OpenID_Consumer($store);
+     $store = new Auth_OpenID_FileStore($this->storePath);
+     $consumer = new Auth_OpenID_Consumer($store);
             
-            return $consumer;
-        }
+     return $consumer;
+  }
 }
 [/code]
 
