@@ -84,4 +84,8 @@ the $vars array is the first argument an the $parts array the second.
 - add more CI generated data placeholders for the config file
 
 [size=4]Download[/size]
+1.0.1
+[[File:simpleview1.0.1.zip]]
+- Changed libraries/Simpleview.php to allow the master view file in folders 
+1.0.0
 [[File:simpleview.zip]]
