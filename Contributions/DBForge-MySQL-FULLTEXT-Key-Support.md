@@ -381,6 +381,7 @@ class CI_DB_forge {
         $this->fields         = array();
         $this->keys            = array();
         $this->primary_keys     = array();
+        $this->fulltext_keys     = array();
     }
 
 }
