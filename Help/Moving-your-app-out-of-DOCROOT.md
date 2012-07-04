@@ -1,3 +1,5 @@
+[[Category:Help:TipsAndTricks]]
+
 I know this is covered in the user_guide but I thought a brief, illustrated example would also help to show how the vast majority of your Code Igniter installation can be moved away from your web server's doc root (and therefore, enjoy a little extra security).
 
 For this, I'm going to assume a web server directory system path that looks something like this.
