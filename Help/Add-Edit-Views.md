@@ -131,3 +131,71 @@ function Edit($id, $data){
     return false;
   }
 }[/code]
+
+[h3]View[/h3]
+
+[code]&lt;?php
+if(!isset($department_id)){
+  $department_id = @field($this->uri->segment(3, NULL), $this->validation->department_id, 'X');
+}
+
+echo form_open(
+  'departments/save',
+  array('class' => 'cssform', 'id' => 'department_add'),
+  array('department_id' => $department_id)
+);
+?&gt;
+
+
+<fieldset><legend accesskey="D" tabindex="1">Department Information</legend>
+<p>
+  <label for="name" class="required">Name</label>
+  &lt;?php
+    $name = @field($this->validation->name, $department->name);
+    echo form_input(array(
+        'name' => 'name',
+        'id' => 'name',
+        'size' => '20',
+        'maxlength' => '50',
+        'value' => $name,
+    ));
+    ?&gt;
+</p>
+&lt;?php echo @field($this->validation->name_error) ?&gt;
+
+
+<p>
+  <label for="description">Description</label>
+  &lt;?php
+    $description = @field($this->validation->description, $department->description);
+    echo form_input(array(
+        'name' => 'description',
+        'id' => 'description',
+        'size' => '50',
+        'maxlength' => '255',
+        'value' => $description,
+    ));
+    ?&gt;
+</p>
+&lt;?php echo @field($this->validation->description_error) ?&gt;
+
+
+</fieldset>
+
+
+
+<div class="submit" style="border-top:0px;">
+  &lt;?php echo form_submit(array('value' => 'Save')) ?&gt; 
+  &nbsp;&nbsp; 
+  &lt;?php echo anchor('departments', 'Cancel') ?&gt;
+</div>[/code]
+
+
+[h3]Field() function - Script[/h3]
+
+[b]/scripts/field.php[/b]:
+
+[code]function field($validation, $database = NULL, $last = ''){
+  $value = (isset($validation)) ? $validation : ( (isset($database)) ? $database : $last);
+  return $value;
+}[/code]
