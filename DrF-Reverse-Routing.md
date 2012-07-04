@@ -17,5 +17,24 @@ DrF Reverse Routing is an extension of the URL Helper that overrides the site_ur
 [h2]Example[/h2]
 - setup a Test Controller
 [code]
+&lt;?php
+class Test extends MY_Controller{
+    
+    function Test()
+    {
+        parent::MY_Controller();
+    }
+    
+    function test( $param1 ){
+        echo '$param1';
+    }
 
+    function redirect()
+    {
+        $this->load->helper( 'url' );
+        redirect( 'test/test/from_redirect' )
+    }
+
+}
+?&gt;
 [/code]
