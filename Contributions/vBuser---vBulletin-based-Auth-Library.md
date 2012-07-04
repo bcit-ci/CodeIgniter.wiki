@@ -1,4 +1,5 @@
 [[Category:Contributions::Libraries::Authentication]]
+
 [code]######################################################################
 #---------------------------------------------------------------------
 #-    vBuser
@@ -84,3 +85,10 @@ You can get a user's avatar url with:
 [code]
 $this->vbuser->getAvatar($this->vbuser->info['userid']);
 [/code]
+
+
+
+[size=4][b]Download:[/b][/size]
+----------------------------------------------------------------------
+
+[[file:vBuser.zip]]
