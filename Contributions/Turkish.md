@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[[File:codeigniter_reactor_turkish_202.zip|Version Reactor 2.0.2]] translated by Mustafa NAVRUZ
 [[File:turkish_200_utf-8.zip|Version 2.0.0]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
 [[File:turkish_171_utf-8.zip|Version 1.7.1]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
 [[File:turkish_170_utf-8.zip|Version 1.7.0]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
