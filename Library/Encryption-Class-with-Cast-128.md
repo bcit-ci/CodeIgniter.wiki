@@ -1,3 +1,4 @@
+[[Category:Library::Community]] | [[Category:Library::Crypt]]
 Extends the Codeigniter Encryption Class to support Cast-128 Encryption if mcrypt is not available.
 
 Cast-128 implementation by Devin Doucette
