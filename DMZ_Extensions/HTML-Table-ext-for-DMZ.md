@@ -9,3 +9,5 @@ Features are:
 Docs are inside of distrib.
 
 [[File:html_table_for_dmz.zip]]
+
+[[Category:DMZ Extensions]]
