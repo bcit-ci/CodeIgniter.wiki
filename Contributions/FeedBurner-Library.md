@@ -27,8 +27,8 @@ class Test extends Controller {
     {
         $config = array();
         $config['username']        = 'your_feed_url_username';
-        $config['cache']         = TRUE;
-        $config['path']        = './tmp/';
+        $config['cache']           = TRUE;
+        $config['path']            = './tmp/';
         $config['filename']        = 'feedburner.xml';
         $config['ttl']             = 60;
  
