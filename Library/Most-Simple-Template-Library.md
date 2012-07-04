@@ -1,6 +1,4 @@
-[[Category:Libraries]]
-[[Category:Libraries::TEMPLATE_ENGINES]]
-
+[[Category:Library::Template Enginges]]
 
 It takes way too much time to write something on this wiki! Go there:
 [url=http://www.maestric.com/wiki/doku.php?id=php:codeigniter_template]Templates with CodeIgniter[/url]
