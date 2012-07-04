@@ -1,6 +1,6 @@
-[[Category:Helpers]]
+[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Text]]
 
-Use this helper to parse strings and turn BBCode style tags into basic HTML with settings available to offer protection from reprbate types who post ginourmous images.
+Use this helper to parse strings and turn BBCode style tags into basic HTML with settings available to offer protection from reprbate types who post enourmous images.
 
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
