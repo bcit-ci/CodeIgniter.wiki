@@ -38,6 +38,21 @@ Display in view
 &lt;/form&gt;
 [/code]
 
+[h3Date Validation[/h3]
+
+Date validations are easy to do with php's built in [url=http://be2.php.net/checkdate/]checkdate()[/url]. Put this function in a validation callback, feed it with the month, day and year from your POST array and it will return bool true if valid.
+
+[code]
+function valid_date()
+{
+    if (!checkdate($this->input->post['month'], $this->input->post['day'], $this->input->post['year']))
+    {
+        $this->validation->set_message('valid_date', 'The %s field is invalid.');
+        return FALSE;
+     }
+}
+[/code
+
 [h3]Methods and properties[/h3]
 
 [h4]Configuration[/h4]
