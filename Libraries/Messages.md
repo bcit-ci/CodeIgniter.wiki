@@ -1,7 +1,7 @@
 [[Category:Libraries::Messages]]
 
 [h3]Introduction[/h3]
-This is a library inpsired by (but not derived from) the Horde Notification [url=http://www.horde.org/] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels:
+This is a library inspired by (but not derived from) the Horde Notification [url=http://www.horde.org/] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels:
 
 * success - a successful event has take place
 * message - a notification message
@@ -39,7 +39,7 @@ $this->messages->add('You are not logged in.', 'warning');
 }
 [/code]
 
-[h3]Retreiving Messages and Outputting as HTML[/h3]
+[h3]Retrieving Messages and Outputting as HTML[/h3]
 In your Controller:
 [code]
 // NOTE: calling this function also clears the message stack!
@@ -100,11 +100,9 @@ margin-bottom: 3px;
 // display all messages
 if (is_array($messages)):
     foreach ($messages as $type => $msgs):
-        if (count($msgs > 0)):
-            foreach ($msgs as $message):
-                echo ('<span class="' .  $type .'">' . $message . '</span>');
-           endforeach;
-       endif;
+        foreach ($msgs as $message):
+            echo ('<span class="' .  $type .'">' . $message . '</span>');
+        endforeach;
     endforeach;
 endif;
 ?&gt;
