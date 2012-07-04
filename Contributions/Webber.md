@@ -2,6 +2,16 @@ Webber is a web application framework based on codeigniter allowing PHP develope
 
 Webber, at it's core, is an advanced membership manager built to help you better administrate all the details about your website's members. Webber also has the capability to expand in any direction using modules or plugins which makes it a very powerful tool for every webmaster or internet business owner.
 
+
+[h2]Further reading[/h2]
+
+[url=http://www.drsoft.com/p/Webber-21.html]Project url[/url]
+[url=http://www.drsoft.com/p/Features-27.html]Features page[/url]
+[url=http://www.drsoft.com/p/Support-9.html]Support page[/url]
+[url=http://www.drsoft.com/p/Modules-28.html]Webber modules[/url]
+[url=http://www.drsoft.com/p/Plugins-33.html]Webber plugins[/url]
+
+
 [h2]Key features[/h2]
 
 Below are some of the key features of Webber. For a full list along with a more detailed explanation please visit the [url=http://www.drsoft.com/p/Features-27.html]features[/url] page
@@ -47,10 +57,5 @@ Easily contact all your members or a full group of members by using the mass mai
 
 [i]And many more[/i]
 
-[url=http://www.drsoft.com/p/Webber-21.html]Project url[/url]
-[url=http://www.drsoft.com/p/Features-27.html]Features page[/url]
-[url=http://www.drsoft.com/p/Support-9.html]Support page[/url]
-[url=http://www.drsoft.com/p/Modules-28.html]Webber modules[/url]
-[url=http://www.drsoft.com/p/Plugins-33.html]Webber plugins[/url]
 
 [[Category:Contributions::Applications::User administration]]
