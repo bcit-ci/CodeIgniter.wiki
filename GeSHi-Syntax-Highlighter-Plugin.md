@@ -8,7 +8,7 @@ This is a plugin (aka "hook") for CodeIgniter that will convert anything between
 
 1. Ensure that [b]$enable_hooks = TRUE;[/b] in your application/config/config.php file.
 
-2. Download the GeShi plugin from [url]http://caseyamcl.com/downloads/ci_geshi.zip[/url]
+2. Download the GeShi plugin from [url]http://geshiforci.googlecode.com/files/ci_geshi.zip[/url]
 
 3. Unzip the files, and extract the "geshi_hook.php" file and "geshi" folder to your hooks directory in your application folder.  (you may have to create the "hooks" folder if it doesn't already exist)
 
