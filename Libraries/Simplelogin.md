@@ -44,7 +44,7 @@ I debated about putting create and delete in the library. Simplelogin is basical
 
 To check if a user is logged in, you just do something like this:
 [code]
-if(!$this->session->userdata('logged_in')) {
+if($this->session->userdata('logged_in')) {
 //User is logged in
 } else {
 //User is not logged in
