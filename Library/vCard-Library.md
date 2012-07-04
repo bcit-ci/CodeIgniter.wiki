@@ -384,7 +384,7 @@ class Vcard
 [/code]
 
 Finally we need the getvcard function to populate the vcard constructor, here is an example from Troy Wolf:
-[code]function getvcard(){
+[code]function getvcard($id = false){
 $datavcardrevision = array();
 /*
 filename is the name of the .vcf file that will be sent to the user if you
