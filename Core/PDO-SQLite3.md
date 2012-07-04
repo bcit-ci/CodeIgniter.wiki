@@ -604,7 +604,98 @@ class CI_DB_pdo_result extends CI_DB_result
     }
 }
 ?&gt;[/code]
+
 [h3]For CI 1.6.1 [/h3]
+
+To be able to use SQLite3 with CI 1.6.1 (and PHP 5.2.0) the following has to be done after the files have been created.
+
+2 Functions from sqlite_driver.php have to be copied over to pdo_driver.php:
+* _protect_identifiers()
+* _from_tables()
+
+For completeness, these the functions:
+[code]
+
+/**
+     * COPY FROM sqlite_driver.php
+     * Protect Identifiers
+     *
+     * This function adds backticks if appropriate based on db type
+     *
+     * @access  private
+     * @param   mixed   the item to escape
+     * @param   boolean only affect the first word
+     * @return  mixed   the item with backticks
+     */
+    function _protect_identifiers($item, $first_word_only = FALSE)
+    {
+        if (is_array($item))
+        {
+            $escaped_array = array();
+
+            foreach($item as $k=>$v)
+            {
+                $escaped_array[$this->_protect_identifiers($k)] = $this->_protect_identifiers($v, $first_word_only);
+            }
+
+            return $escaped_array;
+        {   
+
+        // This function may get "item1 item2" as a string, and so
+        // we may need "item1 item2" and not "item1 item2"
+        if (ctype_alnum($item) === FALSE)
+        {
+            if (strpos($item, '.') !== FALSE)
+            {
+                $aliased_tables = implode(".",$this->ar_aliased_tables).'.';
+                $table_name =  substr($item, 0, strpos($item, '.')+1);
+                $item = (strpos($aliased_tables, $table_name) !== FALSE) ? $item = $item : $this->dbprefix.$item;
+            }
+
+            // This function may get "field >= 1", and need it to return "field >= 1"
+            $lbound = ($first_word_only === TRUE) ? '' : '|\s|\(';
+
+            $item = preg_replace('/(^'.$lbound.')([\w\d\-\_]+?)(\s|\)|$)/iS', '$1$2$3', $item);
+        }
+        else
+        {
+            return "{$item}";
+        }
+
+        $exceptions = array('AS', '/', '-', '%', '+', '*');
+
+        foreach ($exceptions as $exception)
+        {
+            if (stristr($item, " {$exception} ") !== FALSE)
+            {
+                $item = preg_replace('/ ('.preg_quote($exception).') /i', ' $1 ', $item);
+            }
+        }
+        return $item;
+    }
+
+
+ /**
+     * From Tables
+     *
+     * This function implicitly groups FROM tables so there is no confusion
+     * about operator precedence in harmony with SQL standards
+     *
+     * @access  public
+     * @param   type
+     * @return  type
+     */
+    function _from_tables($tables)
+    { 
+        if (! is_array($tables))
+        {
+            $tables = array($tables);
+        }
+
+        return implode(', ', $tables);
+    }
+[/code]
+
 [h3]Ok; you're ready to 'rock & roll'.[/h3]
 
 SQLite use is beyond the intent of this WIKI posting; but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in 0.02 seconds (per CI benchmarking) ... not TOO pokey!  <G>
