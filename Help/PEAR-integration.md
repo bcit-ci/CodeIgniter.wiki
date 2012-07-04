@@ -23,7 +23,7 @@ PEAR is a community-driven project governed by its developers. PEAR's governing 
 [h4]PEAR and Codeigniter[/h4]
 [b]Preparation[/b]
 To use some of PEARs Libraries in Codeigniter you need to create a new folder.
-[code]system/application/pear[/code]
+[code]system/application/libraries/pear[/code]
 You must copy the PEAR.php to this directory. 
 [code]system/application/libraries/pear/PEAR.php[/code]
 
@@ -46,7 +46,7 @@ class PearLoader{
  function load($package, $class){
    $classname = $package."_".$class;
    if(array_key_exists($classname,$this->pear_objects)){
-    return $this->pear_objects[$classname];
+ return $this->pear_objects[$classname];
    }
    require_once("pear/$package/$class".".php");
    $this->pear_objects[$classname] = &new;$classname();
