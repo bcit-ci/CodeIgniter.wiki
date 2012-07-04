@@ -13,12 +13,12 @@ URL to the Propel-Framework: [url]http://propel.phpdb.org/trac/[/url]
 [b]Installation[/b]
 
 Installation of the Propel-Framework is quite easy with PEAR. Just execute the following statements:
-{{{
+[code]
 > pear channel-discover pear.phpdb.org
 > pear channel-discover pear.phing.info
 > pear install --alldeps --force phpdb/propel_generator
 > pear install --alldeps --force phpdb/propel_runtime
-}}}
+[/code]
 If you prefer to download and install the full package, refer to the installation manual of the Propel-Framwork. (see website)
 
 [b]Describing the model in XML[/b]
@@ -27,8 +27,8 @@ An easy description of building a schema.xml for propel you'll find at the [url=
 
 As a short overview I'll give a short example as you'd could need for an authentication system:
 
-{{{
-&lt;?xml version="1.0" encoding="ISO-8859-1" standalone="no"?&gt;
+[code]
+&lt;?xml version="1.0" encoding="ISO-8859-1" standalone="no">
 
 <database name="auth" defaultIdMethod="native">
     <table name="identity" description="Identity Table">
@@ -77,7 +77,7 @@ As a short overview I'll give a short example as you'd could need for an authent
         </foreign-key>
     </table>
 </database>
-}}}
+[/code]
 
 [b]Generating the model[/b]
 
