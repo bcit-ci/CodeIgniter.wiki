@@ -47,4 +47,6 @@ This would assign the article to the [strong]Sandwiches[/strong] and [strong]Pea
 
 Now the article is assigned to the [strong]Sandwiches[/strong] parent category and the [strong]Breakfast[/strong] sub-category.
 
+Please try to follow the layout of the current categories [Special:Categories], and don't add a new one unless it's really necessary (ie, you expect more than one or two pages to be added to it).
+
 You can do a lot more with [strong]Wiki Syntax[/strong], please see the [[Wiki Syntax]] section for details.
