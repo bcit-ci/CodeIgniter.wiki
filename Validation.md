@@ -56,13 +56,12 @@ $lang['alpha_dash']        = "The %s field may only contain alpha-numeric charac
 $lang['numeric']        = "The %s field must contain a number.";
 $lang['matches']        = "The %s field does not match the %s field.";
 
-$lang['no_space']        = "The %s field may not contain spaces.";
-[/code]
+$lang['no_space']        = "The %s field may not contain spaces.";[/code]
 
 
 =================[size=4]Code[/size]========================
 
-[size=3]is_country[/size]
+[size=3]valid_country[/size]
 [url=http://codeigniter.com/forums/member/49849/]Author: Higher Logic[/url]
 [code]
 /**
@@ -72,7 +71,7 @@ $lang['no_space']        = "The %s field may not contain spaces.";
 * @param    string
 * @return    string
 */    
-function is_country($countrycode='') {
+function valid_country($countrycode='') {
     if(empty($countrycode)) {
         return '';
     }
@@ -338,4 +337,55 @@ function is_country($countrycode='') {
     unset($ccodes);
 
     return '';
+}[/code]
+
+
+=================[size=4]Code[/size]========================
+
+[size=3]valid_ip[/size]
+[url=http://codeigniter.com/forums/member/49849/]Author: Higher Logic[/url]
+[code]
+/**
+* Checks for a valid IP address
+* 
+* @access    public
+* @param    string
+* @return    bool
+*/  
+function is_ipaddress($ip='') {
+    if(empty($ip)) {
+        return false;
+    }
+    
+    if(strlen($ip) > 15) {
+        return false;
+    }
+
+    $data = eregi_replace('([0-9\.]+)', '', $ip);
+
+    if(!empty($data)) {
+        return false;
+    }
+    
+    $chunks = explode('.', $ip);
+    
+    if(count($churnks) != 4) {
+        return false;
+    }
+
+    while(list($key, $val) = each($chunks)) {
+        if(ereg('^0', $val)) {
+            return false;
+        }
+        
+        $num = $val;
+        settype($num, 'integer');
+        
+        if($num > 255) {
+            return false;
+        }
+
+    }
+
+    return true;
 }[/code]
