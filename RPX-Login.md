@@ -20,7 +20,7 @@ function index(){
 }
 [/code]
 
-For help, comments, questions, or whatever please visit the forum thread.
+For comments, questions, or whatever please visit the forum thread.
 [url]http://codeigniter.com/forums/viewthread/142816/[/url]
 
 [b]Library Download: [[File:RPX Login.zip]][/b]
