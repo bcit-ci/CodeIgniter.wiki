@@ -1,5 +1,9 @@
 after integrating a few different forums with CI via FAL and CI_Auth, and realizing that there was literally nothing released as far as forum native in CI...i decided to try and start one. Below is the source for the database, model and controller for what i have so far. attached below that is a link for everything including the views, javascript, and helpers. it's by no means finished, i've just been writing code for like a month straight and wanted to release it before i go on hiatus incase anyone wanted to extend to it or critique my coding style. 
 
+*UPDATE*
+a bug with a blank line after the config/forums.php which caused headers to be malformed has been fixed.
+
+
 full source is at [url=http://chris.markup2go.com/dev/forums.tgz]source[/url]
 a live version(poorly styled) can be found at [url=http://chris.markup2go.com/dev/apps/devbox]live copy[/url]
 
