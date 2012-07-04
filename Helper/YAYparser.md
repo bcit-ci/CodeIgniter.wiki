@@ -15,8 +15,8 @@ Forum Thread: [url=http://codeigniter.com/forums/viewthread/81069]CodeIgniter Fo
 - Supports keys and sequences
 - Supports [short, list, format]
 - Supports: |
-   multiline
-   text
+&nbsp;&nbsp;&nbsp;multiline
+&nbsp;&nbsp;&nbsp;text
 - Good performance (a bit faster than Spyc)
 
 <h3>Disadvantages</h3>
