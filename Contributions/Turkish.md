@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[[File:turkish_200_utf-8.zip|Version 2.0.0]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
 [[File:turkish_171_utf-8.zip|Version 1.7.1]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
 [[File:turkish_170_utf-8.zip|Version 1.7.0]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
 [[File:turkish_163_utf8.zip|Version 1.6.3]] translated by Fatih BAZMAN / fatigue (Note: UTF8 Encoded)
