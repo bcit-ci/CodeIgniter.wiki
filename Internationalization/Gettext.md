@@ -1,4 +1,5 @@
 [[Category:Internationalization]]
+[[Category:Internationalization::Gettext]]
 
 [h3]Gettext extension of CI_Language library[/h3]
 
