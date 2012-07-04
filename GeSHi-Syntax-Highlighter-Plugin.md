@@ -32,6 +32,6 @@ It's simple.  Anywhere that you put <sourcecode>...</sourcecode> in your output 
 
 If you want to specify a language to highlight the code, simply add an attribute to the <sourcecode> tag:  <sourcecode language='php'>...</sourcecode> or <sourcecode language='sql'>...</sourcecode>, etc...  GeSHi supports dozens of langauges.
 
-[h2]More Inforamtion[/h2]
+[h2]More Information[/h2]
 
 I have a more detailed explanation of this plugin at my website: [url]http://caseyamcl.com/resources/geshiForCI[/url]
