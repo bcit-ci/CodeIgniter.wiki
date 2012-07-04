@@ -7,6 +7,10 @@ Fire Ignition allows you to see log messages and special messages on the fly, us
 [url=http://www.getfirebug.com/]Firebug[/url] (Firefox extension)
 [url=http://www.firephp.org/]FirePHP[/url] (Firebug extension)
 
+[h3]Download[/h3]
+
+[url=http://www.neonetsi.com.ar/seppo/fire_ignition.rar]Fire Ignition[/url] (Fire Ignition code + example)
+
 [h3]Included files[/h3]
 
 [b]Core[/b]
