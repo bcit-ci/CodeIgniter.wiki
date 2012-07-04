@@ -10,7 +10,7 @@ I really like some of the features in it, [url=http://phplens.com/lens/adodb/doc
 
 1. Grab ADODB from [url=http://sourceforge.net/project/showfiles.php?group_id=42718]http://sourceforge.net/project/showfiles.php?group_id=42718[/url]
 2. Unzip to system/application/libraries/adodb/
-3. Add the following to system/application/init/adodb.php:
+3. Add the following to system/application/init/init_adodb.php:
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -29,7 +29,7 @@ if (!function_exists('_init_adodb_library')) {
             }
             
             // set db_var if it's set in the config file, or false otherwise
-            $db_var = isset($cfg['db_var']) && $cfg['dsn'];
+            $db_var = isset($cfg['db_var']) && $cfg['db_var'];
             
             $debug = isset($cfg['debug']) && $cfg['debug'];
         } 
@@ -91,6 +91,10 @@ $this->load->library('adodb');
 $row = $this->adodb->getrow('SELECT * FROM users WHERE user_id = 1');
 echo 'hello '.$row['firstname'];
 [/code]
+
+You can also of course auto-load this like any other library, by adding it to the 'core' array in application/config/autoload.php:
+
+[code]$autoload['core'] = array('adodb');[/code]
 
 In the future..
 
