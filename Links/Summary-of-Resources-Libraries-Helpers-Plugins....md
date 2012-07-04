@@ -4,9 +4,8 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
-[size=4][b] ************* [/b][/size]
 [size=6][b] LIBRARIES [/b][/size]
-[size=4][b] ************* [/b][/size]
+[b] ************* [/b]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
@@ -166,8 +165,7 @@ Library: [url=http://codeigniter.com/wiki/captcha/] captcha [/url]
 An older CI plugin for generating captcha is converted to a library.
 
 
-[b] *********** [/b]
-[b] PLUGINS [/b]
+[size=6][b] PLUGINS [/b][/size]
 [b] *********** [/b]
 
 [b][i] PDF [/i][/b]
@@ -192,8 +190,7 @@ Library: [url=http://codeigniter.com/wiki/Excel_Reader_Class/] Excel Reader [/ur
 This library reads an Excel formatted spreadsheet document.  Currently it only works with newer versions of Excel but will be made to work with older versions in time.
 
 
-[b] ************ [/b]
-[b] HELPERS [/b]
+[size=6][b] HELPERS [/b][/size]
 [b] ************ [/b]
 
 [b][i] Forms [/i][/b]
@@ -226,16 +223,14 @@ Helper: [url=http://www.codeigniter.com/wiki/microformats/] Microformats [/url]
 Designed for humans first and machines second, microformats are a set of simple, open data formats built upon existing and widely adopted standards. This helper is meant to ease the creation of various well known microformats. So if you ever need to generate microformats on your site, consider using the Microformats plugin. Currently it supports the widely used hCard implementation, and the less widely used (but I needed it) rel="license". 
 
 
-[b] ******* [/b]
-[b] CORE [/b]
+[size=6][b] CORE [/b][/size]
 [b] ******* [/b]
 
 Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/url]
 Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 
-[b] ************************* [/b]
-[b] MINI-APPLICATIONS[/b]
+[size=6][b] MINI-APPLICATIONS[/b][/size]
 [b] ************************* [/b]
 
 Mini-Application: [url=http://www.ciforge.com/projects/codecrafter] CodeCrafter [/url]
