@@ -190,7 +190,7 @@ $login->render(); // = $this->object->render();
 
 [/code]
 
-[size=5]Add Parts:[/size]
+[size=5]Add Regions to Regions:[/size]
  
 Content parts can be added to as you go, simply create a partial, and use the returned object to add as many sub-partials as are needed.
 [code]
@@ -204,7 +204,7 @@ foreach ($sub_contents as $part)
 
 [/code]
 
-[size=5]Independent:[/size]
+[size=5]Create Independent Regions:[/size]
  
 View Objects can also be created independently, they can have their own partials and then they can be added to the master view.
 [code]
