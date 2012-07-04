@@ -2,14 +2,14 @@
 [[Category:Libraries::Template Engines]]
 This is a small template class that I am currently using on a university project.
 
-[h3]Setup[/h3]
+[h3]SETUP[/h3]
 
 1. Create [b]Template.php[/b] into [b]system/libraries[/b]
 
 2. Open [b]config/autoload.php[/b] and add 'template' and 'parser' to the array:
 [code]$autoload['libraries'] = array('template'.'parser');[/code]
 
-[h3]Source[/h3]
+[h3]SOURCE[/h3]
 
 [h4]Template.php[/h4]
 [code]
@@ -69,8 +69,6 @@ class Template {
 ?&gt;
 [/code]
 
-[h3]SOURCE[/h3]
-
 [h4]application/views/about.php[/h4]
 [code]
 <h1>Small Template Library</h1>
@@ -114,7 +112,7 @@ h1 {
 &lt;/html&gt;
 [/code]
 
-[h2]application/controller/home.php[/h2]
+[h4]application/controller/home.php[/h4]
 [code]
 &lt;?php
 
