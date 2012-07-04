@@ -1,4 +1,4 @@
-FilemakerPro is a database product from Apple. FX.php is a PHP library that makes it easy to use FilemakerPro over the web.
+FilemakerPro is a database product from Apple that works on Windows and Macintosh. FX.php is an opensource PHP library that makes it easy to use FilemakerPro over the web.
 
 I put together what I think is the cleanest integration possible between
 FX.php and CodeIgniter (CI). It's pretty easy to do.
