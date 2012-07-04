@@ -350,27 +350,21 @@ class Form {
 
 [b]Sample Form:[/b]
 [code]&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
-&lt;form&gt;
-    <name>User Login</name>
-    <action>/user/login</action>
-    <elements>
-        <username>
-            <type>text</type>
-            <maxlength>32</maxlength>
-            <required>true</required>
-        </username>
-        <password>
-            <type>password</type>
-            <maxlength>32</maxlength>
-            <required>true</required>
-        </password>
-        <submit>
-            <type>submit</type>
-            <value>Login</value>
-        </submit>
-    </elements>
-    <rules>
-        <username>trim|required|min_length[4]|max_length[32]|xss_clean</username>
-        <password>required|min_length[4]|max_length[32]|xss_clean</password>
-    </rules>
+&lt;form action="user/login" name="user_login"&gt;
+  <fieldset name="User Login">
+    <username rules="trim|required|min_length[4]|max_length[32]|xss_clean">
+      <type>text</type>
+      <maxlength>32</maxlength>
+      <required>true</required>
+    </username>
+    <password rules="required|min_length[4]|max_length[32]|xss_clean">
+      <type>password</type>
+      <maxlength>32</maxlength>
+      <required>true</required>
+    </password>
+    <submit>
+      <type>submit</type>
+      <value>Login</value>
+    </submit>
+  </fieldset>
 &lt;/form&gt;[/code]
