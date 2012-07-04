@@ -1,6 +1,10 @@
+[h3]Wiki Categories[/h3]
 [[Category:Contributions::Applications::Event Calendar]]
-<h3><a href="http://www.okadadesign.no/blog/?p=595">Full Article here</a></h3>
-<h3><a href="http://www.box.net/shared/1dxsp7m7al">Download Files</a></h3>
+
+<p><a href="http://www.okadadesign.no/blog/?p=595">Full Article here</a></p>
+<p><a href="http://www.box.net/shared/1dxsp7m7al">Download Files</a></p>
+
+
 <a href="http://iambari.com/2009/05/05/create-an-event-calendar-using-php-and-jquery/">This blog</a> inspired me to make an event calendar using Codeigniter. You can download <a href="http://dl.getdropbox.com/u/761758/eventcal.zip">Bari's source files here</a>. Please unzip it and save them. We are going to use them later. 
 I used most of Bari's codes and implemented in Codeigniter. I continue using BackendPro for this purpose. You can read more about it <a href="http://www.kaydoo.co.uk/backendpro/user_guide/contents.html">here</a>. It has an excellent manual.
  
