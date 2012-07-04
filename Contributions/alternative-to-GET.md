@@ -13,8 +13,8 @@ function getRequests()
         $pos = strrpos($request, ':');
         if($pos >0)
         {
-            list($key,$value)=explode(":", $request);
-            if(!empty($value) || $value=’’) $requestArray[$key]=$value;
+            list($key,$value)=explode(':', $request);
+            if(!empty($value) || $value='') $requestArray[$key]=$value;
         }
     }
     return $requestArray ; 
