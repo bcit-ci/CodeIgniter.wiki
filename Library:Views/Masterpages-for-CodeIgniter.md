@@ -107,7 +107,7 @@ application/views/masterpage_default.php
 
     &lt;body&gt;
 &lt;!-- MasterPage tags must be capitalized and rest lowercase. --&gt;
-<mp:Content>
+<mp:Content />
     &lt;/body&gt;
 &lt;/html&gt;
 [/code]
