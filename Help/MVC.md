@@ -15,7 +15,7 @@ Each of these elements are represented by the MVC model
 2.  Controller - application logic
 3.  View - HTML pages
 
-[h2]Some Rules[h2]
+[h2]Some Rules[/h2]
 When it comes to MVC programming, there are some rules that need to be considered.  Here are a few to help get started:
 [b]Don’t[b] do these:
 Views:
