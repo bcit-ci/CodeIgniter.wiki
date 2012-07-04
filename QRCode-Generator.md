@@ -1,5 +1,4 @@
-[h3]QRCode Generator[/h3]
-
+[b]INTRODUCTION[/b]
 This is a port of the QRcode image PHP scripts  version 0.50g, by [url=http://www.swetake.com/]Y.Swetake[/url] (Japanese page). The code itself is pretty much untouched from his original version, I simply converted it into a CodeIgniter helper file. The zip file below contains all of the original read-me files as well as his original source file.
 
 In a nutshell, these are 2D barcode images that can be read and interpreted by any one of several small applications you install on your mobile phone. The barcode can be a bit of text, a URL (in which case your smartphone will open the URL in your mobile browser), or can even send an SMS message. 
@@ -65,18 +64,18 @@ $qrdata = array(
 
 The variables represented above are:
 
-d = URL encoded data.
-e = ECC level: L, M, Q, H (default M)
-s = module size: 4-16 (default PNG:4, JPEG:8)
-v = version: 1-40 or Auto (default: Auto)
-t = image type: J = jpeg image, P = PNG image
+[b]d[/b] = URL encoded data - whatever you want to encode into the image.
+[b]e[/b] = ECC level: L, M, Q, H (default M)
+[b]s[/b] = module size: 4-16 (default PNG:4, JPEG:8)
+[b]v[/b] = version: 1-40 or Auto (default: Auto)
+[b]t[/b] = image type: J = jpeg image, P = PNG image
 
 In addition, there are structured append items m of n that are experimental:
 
-n = structure append n (2-16)
-m = structure append m (1-16)
-p = parity
-o = original data (URL encoded data)  for calculating parity
+[b]n[/b] = structure append n (2-16)
+[b]m[/b] = structure append m (1-16)
+[b]p[/b] = parity
+[b]o[/b] = original data (URL encoded data)  for calculating parity
 
 Once your array is set, simply pass it to the [em]qrencode()[/em] function:
 
