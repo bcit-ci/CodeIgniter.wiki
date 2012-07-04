@@ -79,6 +79,10 @@ Sudoku resources
 [url=http://solvesudoku.net/sudoku-techniques.html]sudoku techniques[/url]
 [url=http://solvesudoku.net/tipsandtricks.html]sudoku tips and tricks[/url]
 [url=http://suduko.sudukos.com]suduko[/url]
+[url=http://www.growtaller4idiotsweb.co.cc/]grow taller[/url]
+[url=http://www.jumpmanualweb.co.cc/]jump higher[/url]
+[url=http://gas4freeweb.co.cc/]fuel saving devices[/url]
+[url=http://earth4energyweb.co.cc/]earth4energy[/url]
 
 
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
