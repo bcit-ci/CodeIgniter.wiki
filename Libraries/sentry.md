@@ -39,13 +39,19 @@ Suggested:
 
 [h3] Installation [/h3]
 
-The zip file contains the Sentry and the NativeSession library files. Simple unzip them to your Code Ignitor location.  The zip file contains the correct directory structure for a standard Code Ignitor installations.  In your application\autoload.php config, add the 'sentry' and 'nativesession' libraries to the $autoload['core'] array.
+The zip file contains the Sentry and the NativeSession library files. Simple unzip them to your Code Ignitor location.  The zip file contains the correct directory structure for a standard Code Ignitor installations.
 
 If you have a non-standard installation, I would recommend installing the NativeSession and Sentry libraries to the system\libraries folder so that is is available across applications.  The init script can handle the sentry system being in either the application or system libraries folder.  
 
 If you wish to use it with the Filter system, see the [[Filters_system]] wiki.
 
 [h3] Configuration [/h3]
+
+Autload the following core libraries by editing the $autoload['helper'] array in your application\autoload.php config:
+[code]'array', 'form', 'sentry', 'url'[/code]
+
+Autload the following helpers by editing the $autoload['core'] array in your application\autoload.php config:
+[code]'database', 'nativesession', 'sentry'[/code]
 
 Almost all the configuration for the sentry system can be done via the application\sentry.php.  Almost anything from table and field names to views to security can be configured without any code changes to the sentry system.
 
