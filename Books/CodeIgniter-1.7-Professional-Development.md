@@ -15,7 +15,7 @@ ISBN-13: 978-1849510905
 
 [h3]Reviews by CodeIgniter Members[/h3]
 
-No reviews have been posted yet. This page will be updated as more are released.
+[url=http://blog.umnet.co.il]Udi Mosayev[/url] - [url=http://blog.umnet.co.il/2010/06/04/book-review-codeigniter-1-7-professional-development-by-adam-griffiths/]Book Review: CodeIgniter 1.7 Professional Development[/url]
 
 [h3]Reviews on external Websites[/h3]
 
