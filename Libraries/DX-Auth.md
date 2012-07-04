@@ -38,3 +38,10 @@ http://codeigniter.com/forums/viewthread/98465/
 
 Simple example:
 http://dexcell.shinsengumiteam.com/dx_auth/examples/simple.html
+
+[[Category:Libraries::Community]]
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
+[[Category:Contributions::Libraries::Authentication]]
