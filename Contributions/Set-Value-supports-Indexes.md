@@ -33,5 +33,4 @@ function set_value($field = '', $default = '')
 ?&gt;
 [/code]
 
-[[Category:Contributions::Helpers]] 
 [[Category:Contributions::Helpers::Form]]
