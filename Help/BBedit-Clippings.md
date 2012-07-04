@@ -1,3 +1,5 @@
+[[Category:Help:TipsAndTricks]] | [[Category:Help::BBEdit]]
+[h2]Introduction[/h2]
 To celebrate the release of BBEdit 8.7, CodeIgniter 1.5.4 is now available in your application menu.
 
 In order to remember the arguments available, every clipping contains the arguments from the CodeIgniter user guide within #SELSTART# and #SELEND# placeholders. After inserting a clipping, you can quickly select and navigate arguments for editing or deletion with the usual Control-Tilde keystroke.
@@ -6,13 +8,12 @@ It is recommended to establish two additional folders not included in the downlo
 
 You are now set to unleash the power of CodeIgniter in BBEdit.
 
-To use:
+[h2]Usage[/h2]
 Unzip the package and place the entire "CodeIgniter" folder in your application's Clippings Folder (available via a shortcut under the C -> Open Clippings Folder). Under Change Set, choose CodeIgniter.
 
-Download from CodeIgniter wiki:
+[h2]Download[/h2]
 [[File:bbedit_clippings_ci154.zip]]
-
-CodeIgniter:
+[pre]CodeIgniter:
     Benchmarking:
         elapsed_time
         mark (end)
@@ -459,4 +460,4 @@ CodeIgniter:
         download
         get_zip
         read_dir
-        read_file
+        read_file[/pre]
