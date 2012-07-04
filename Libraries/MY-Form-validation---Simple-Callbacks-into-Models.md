@@ -143,7 +143,12 @@ if ($callback === TRUE)
 }
 [/code]
 
-Resources:
+
+
+[size=6][color=#F93D00]Resources[/color][/size]
+
+
+
 [url=http://codeigniter.com/forums/viewthread/123780/]Forum announcement[/url]
 [url=http://code.google.com/p/margenn-ci-resources/source/browse/trunk/libraries/MY_Form_validation.php]Source browser[/url]
 
