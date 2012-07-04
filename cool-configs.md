@@ -40,4 +40,4 @@ if you want to access it from only localhost, than
         Allow from 127.0.0.1
     </IfModule>
 
-<b>note: always have a backup first. In case only you are responsible for miss configurations.</b>
+<b>note: always have a backup first. In any case you are responsible for miss configurations.</b>
