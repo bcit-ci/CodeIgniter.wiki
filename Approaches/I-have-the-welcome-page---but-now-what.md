@@ -2,7 +2,7 @@
 
 
 
-[b]The Goal:[/b]
+[h2]The Goal:[/h2]
 
 You've got the base system installed - you can see the Welcome to CodeIgniter page on your browser, but now you're a bit stuck.
 
@@ -17,7 +17,7 @@ Basically you want to know what other people do, so you can pinch all the ideas 
  
 
 
-[b]Discussion:[/b]
+[h2]Discussion:[/h2]
 
 Things you can expect to learn in here:
  [b]o[/b]  Wow -- nearly everyone uses MY_Controller - why doesn't CI just ship with an empty one?
@@ -28,7 +28,7 @@ Things you can expect to learn in here:
 
 
 
-[b]The approaches:[/b]
+[h2]The approaches:[/h2]
 
  [b]o[/b]  [[I have the welcome page - but now what - jedd | Jedd's take]] - MY_Controller & MY_Model extensions, view sub-directories, version tracking with git, phpdoc ...
  [b]o[/b]  [[I have the welcome page - but now what - yournamehere | Your take?]] -description of your approach goes here ...
