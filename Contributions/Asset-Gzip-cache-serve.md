@@ -1,11 +1,11 @@
 [h4]gzip/cache/serve js,css, jpg, png etc..[/h4]
 
-[code]## This helper can be used if ##
-// You wish to reduce your assets size
-// You wish cache your assets
-// You wish to hide the full path of assets in your html
-// You wish all of the above to be done with as little effort as possible 
-[/code]
+[pre]This helper can be used if
+1. You wish to reduce your assets size
+2. You wish cache your assets
+3. You wish to hide the full path of assets in your html
+4. You wish all of the above to be done with as little effort as possible 
+[/pre]
 [quote]
 [b][size=4][[File:gz_asset_helper.zip]][/size][/b]
 [/quote]
@@ -15,7 +15,7 @@
     var $debug = FALSE;
 [/code]
 [em] set for true to output all the settings instead of the asset[/em]
-[i]Hence the name $debug[/i]
+[i]Hence the name [color=red]debug[/color][/i]
 [code]
     var $headers = array();
     var $target_file = array();
