@@ -1,3 +1,5 @@
+[[Category:Helpers]]
+
 This is a simple helper module I wrote to make working with Australian formatted dates a little easier.  Provides functions for conversion of Unix date/time stamps to/from Australian style (d/m/y) strings.
 
 Hope this is useful to others.  With a bit of work it could become a geric date formatting/parsing helper, but it suits my needs for the time being.
