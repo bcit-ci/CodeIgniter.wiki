@@ -20,7 +20,12 @@ What’s new on YATS 1.1:
 What’s new on YATS 1.1.2: 
 - Improved helper
 
-[b]Download [url=http://www.codeigniter.com/wiki/File:yats-112.zip/]yats-112.zip[/url][/b]
+What’s new on YATS 1.1.3: 
+- Now the helper functions style(), script(), and image() check the existence of the file before returning the tag. First the shared folder is checked, followed by the theme folder. Then if the file is not found, an entry is added to CI's log.
+- Included a shared asset folder
+PS: thanks to [url=http://www.codeigniter.com/forums/member/805/]John[/url] for providing the ideas for this release.
+
+[b]Download [url=http://www.codeigniter.com/wiki/File:yats-113.zip/]yats-113.zip[/url][/b]
 
 [b][url="http://svn.mariomariani.net/yats/"]Subversion repository[/url][/b]
 
