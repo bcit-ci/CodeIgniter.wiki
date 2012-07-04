@@ -217,3 +217,5 @@ The source code of Pipe, Filter and hook initialization can be found in the ZIP 
 [[File:filters_hook_v2.1b.zip]]
 
 [[Category:Libraries]]
+
+[[Category:Contributions::Libraries::Miscallenous]]
