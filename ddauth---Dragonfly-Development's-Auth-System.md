@@ -10,6 +10,7 @@ The core security principles were inspired by [url=http://cookies.lcs.mit.edu/pu
 
 [h3]Goals[/h3]
 
+[ol][li]Unobtrusive to Model[ul][li]Does not require any Model interaction whatsoever[/li][li]Makes only the following assumptions about what is needed to authenticate a "user"[ul][/ul][/li][/ul][/li][/ol]
  # Unobtrusive to Model
    * Does not require any Model interaction whatsoever
    * Makes only the following assumptions about what is needed to authenticate a "user":
