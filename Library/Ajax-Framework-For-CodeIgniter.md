@@ -187,7 +187,7 @@ views/test.php
 &lt;/body&gt;
 [/code]
 
-When you click nn the link, it will fire the ajax request directed to: ajax.php?test/test/Hello.
+When you click on the link, it will fire the ajax request directed to: ajax.php?test/test/Hello.
 
 <h3>Server Side</h3>
 
