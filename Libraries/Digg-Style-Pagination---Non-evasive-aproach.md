@@ -63,9 +63,12 @@ class MY_Pagination extends CI_Pagination
 
         // Determine the current page number.        
         $CI =& get_instance();    
-        if ($CI->uri->segment($this->uri_segment) != 0)
+        $get_page = array('page');
+        $page_num = $CI->uri->uri_to_assoc($this->uri_segment, $get_page);
+
+        if ($page_num['page'] != FALSE)
         {
-            $this->cur_page = $CI->uri->segment($this->uri_segment);
+            $this->cur_page = $page_num['page'];
             
             // Prep the current page - no funny business!
             $this->cur_page = (int) $this->cur_page;
@@ -122,19 +125,7 @@ class MY_Pagination extends CI_Pagination
         {
             $output .= '<span class="disabled">'.$this->prev_link.'</span>';
         }
-        
-        //Prepare First pages string
-        $first_pages = $this->num_tag_open.'<a href="'.$this->base_url.'">1</a>'.$this->num_tag_close;
-        $first_pages .= $this->num_tag_open.'<a href="'.$this->base_url.$this->per_page.'">2</a>'.$this->num_tag_close;
-        $first_pages .= "...";
-        
-        //Prepare Second pages string
-        $num_pages_minus = $num_pages-1;
-        $last_page_url = (($num_pages * $this->per_page) - $this->per_page);
-        $secondlast_page_url = ($last_page_url - $this->per_page);
-        $second_pages = "...";
-        $second_pages .= $this->num_tag_open.'<a href="'.$this->base_url.$secondlast_page_url.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
-        $second_pages .= $this->num_tag_open.'<a href="'.$this->base_url.$last_page_url.'">'.$num_pages.'</a>'.$this->num_tag_close;
+    
         
         //not enough pages to bother breaking it up
         if ($num_pages < 7 + ($this->num_links * 2))   
@@ -144,6 +135,19 @@ class MY_Pagination extends CI_Pagination
         //enough pages to hide some
         elseif($num_pages > 5 + ($this->num_links * 2))    
         {
+            //Prepare First pages string
+            $first_pages = $this->num_tag_open.'<a href="'.$this->base_url.'">1</a>'.$this->num_tag_close;
+            $first_pages .= $this->num_tag_open.'<a href="'.$this->base_url.'page/'.$this->per_page.'">2</a>'.$this->num_tag_close;
+            $first_pages .= "...";
+            
+            //Prepare Second pages string
+            $num_pages_minus = $num_pages-1;
+            $last_page_url = (($num_pages * $this->per_page) - $this->per_page);
+            $secondlast_page_url = ($last_page_url - $this->per_page);
+            $second_pages = "...";
+            $second_pages .= $this->num_tag_open.'<a href="'.$this->base_url.'page/'.$secondlast_page_url.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
+            $second_pages .= $this->num_tag_open.'<a href="'.$this->base_url.'page/'.$last_page_url.'">'.$num_pages.'</a>'.$this->num_tag_close;
+        
             //close to beginning; only hide later pages
             if($this->cur_page < 1 + ($this->num_links * 2))
             {
@@ -213,7 +217,7 @@ class MY_Pagination extends CI_Pagination
                 }
                 else
                 {
-                    $n = ($i == 0) ? '' : $i;
+                    $n = ($i == 0) ? '' : 'page/'.$i;
                     $output .= $this->num_tag_open.'<a href="'.$this->base_url.$n.'">'.$loop.'</a>'.$this->num_tag_close;
                 }
             }
