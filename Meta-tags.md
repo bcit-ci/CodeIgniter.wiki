@@ -68,9 +68,9 @@ $config['keywords'] = array('great', 'php', 'framework');
  * $config['doctype'] = 'xhtml';
  * $this->load->library('meta_tags');
  * $this->meta_tags->initialize($config);
- * $this->meta_tags->set_tag('author', 'Per Sikker Hansen');
- * $this->meta_tags->set_robots_rule('NOINDEX');
- * $this->meta_tags->set_keyword('php');
+ * $this->meta_tags->set_meta_tag('author', 'Per Sikker Hansen');
+ * $this->meta_tags->add_robots_rule('NOINDEX');
+ * $this->meta_tags->add_keyword('php');
  * echo $this->meta_tags->generate_meta_tags();
  * -------------------
  * Optionally you can store a default configuration array in config.php with this prototype:
