@@ -101,8 +101,9 @@ echo <<< EOS
             cht=lc
             &chs=250x250
             &chd;:e{$encoded}
-    "
-    alt="line graph of 
+        "
+        alt="line graph of some example data"
+    />
 EOS;
 
 
