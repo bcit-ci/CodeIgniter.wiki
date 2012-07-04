@@ -50,8 +50,8 @@ Project repository:
 
 Forum discussion:
 [url]http://codeigniter.com/forums/viewthread/110993/[/url]
-
+[url="http://www.rushessay.com/"]Write My Essay[/url]
 
 Categories:
 [[Category:Libraries::Authentication]]
-[[Category:Contributions::Libraries::Authentication]]
+[[Category:Contributions::Libraries::Authentication]]0
