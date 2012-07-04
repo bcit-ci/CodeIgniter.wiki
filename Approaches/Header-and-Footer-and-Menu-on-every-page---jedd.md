@@ -109,13 +109,15 @@ $tmp_data['menu_data'] = $this->_generate_menu_data();
 $this->data['main_menu_view'] = $this->load->view ('common/create_table_main_menu', $tmp_data, TRUE);
 [/code]
 
-Things to note here - I'm using a private (to MY_Controller) function called [b]_generate_menu_data[/b] that just produces a big array of menu data.  No normal controllers will use that function.
+Things to note here:
+
+I'm using a private (to MY_Controller) function called [b]_generate_menu_data[/b] that just produces a big array of menu data.  No normal controllers will use that function.
 
 I generate the physical - the HTML version - of my menu by throwing that data out to my view [b]create_table_main_menu[/b], which lives in a directory of common view components.  (Most of my view files live in a sub-directory denoting the controller they belong to.)
 
 The [b]TRUE[/b] on that second line means that the view isn't rendered to the screen at this point - instead, CI returns the HTML back to me - and it's put into [b]$this->data['main_menu_view'][/b].
 
-You'll notice that in the [b]primary view[/b] file, shown earlier, there is a line that simply echo's [b]$main_menu_view[/b].
+You'll also notice that in the [b]primary view[/b] file, shown earlier, there is a line that is simply an [b]echo $main_menu_view[/b].
 
 
 [b]Actual page content:[/b]
@@ -130,7 +132,7 @@ The hint is in the code above - in my [b]primary view[/b] file, where I do this:
 
 So, in each of my normal Controllers, my logic is heading towards the generation of a [b]$this->data['main_content_view'][/b] variable, which is then passed out to the primary view, and it gets displayed just like the other prepared data.
 
-Here's a [i]very basic[/i] example from one of my index methods that I haven't worked out what I want to do in yet - it's a placeholder, in other words, but demonstrates the situation nicely:
+Here's a [i]very basic[/i] example from one of my  [color=green][b]Controller's index methods[/b][/color] that I haven't worked out what I want to do in yet - it's a place-holder, in other words, but demonstrates the situation nicely enough:
 
 [code]
 $disptext  = "Location stuff happens in here somewhere.";
@@ -140,12 +142,12 @@ $this->data['main_content_view'] = $disptext;
 $this->load->view ('default', $this->data);
 [/code]
 
-Of course, in some of my more complex methods I'm actually building up my $disptext from a number of calls to different views (generating tables usually) but the principle remains the same, and isn't substantively different from the 'conventional' approach.
+Of course, in some of my more complex methods I'm actually building up my [b]$disptext[/b] from a  calls to several different views (generating tables usually) but the principle remains the same, and isn't substantively different from the 'conventional' approach.
 
 
 [b]Additional material:[/b]
 
-For the sake of completeness I'll show you now my private MY_Controller functions to generate my menu data - though it's perhaps not hugely germane to this subject, it does show how you can generate subtly different information on each page load, depending on certain conditions.
+For the sake of completeness I'll show you now my private  [color=green][b]MY_Controller functions[/b][/color] to generate my menu data - though it's perhaps not hugely germane to this subject, it does show how you can generate subtly different information on each page load, depending on certain conditions.
 
 [code]
 private function  _generate_menu_data ()  {
@@ -174,6 +176,8 @@ private function  _generate_menu_data ()  {
                                             $this->session->userdata('login_name');
 
     /// If we're admin, we get the special menu additions!
+    /// (We merge, rather than a straight insert, as one day the admin menu
+    /// additions may interweave with the user ones above.)
     if ($this->session->userdata('admin'))  {
         $admin_menu_array = array_merge_recursive ( $admin_menu_data_array , $menu_data_array );
         return ($admin_menu_array);
@@ -183,5 +187,3 @@ private function  _generate_menu_data ()  {
     return ($menu_data_array);
     } 
 [/code]
-
-[i](The admin menu is merged, as it may one day include items that share the same main category as items in the primary menu)[/i]
