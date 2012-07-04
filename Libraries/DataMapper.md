@@ -1,5 +1,3 @@
-[[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]]
-
 <p><img src="http://stensi.com/datamapper/images/datamapper.jpg" alt="DataMapper by stensi.com" /></p>
 
 <h2>DataMapper</h2>
@@ -27,3 +25,5 @@
 <br />
 
 <p>Created by <a href="http://codeigniter.com/forums/member/66997/">stensi</a> of <a href="http://stensi.com">stensi.com</a></p>
+
+[[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]]
