@@ -6,7 +6,7 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - KNDB Session is based on a Native Session but has database functionality built in.
 - Should be compatible with Codeignitor version 1.54 and 1.6.
 - Designed as drop-in replacement for CI's bundled session library.
-- Config options (like encryption) and functionality (like flash data) are supported.
+- Config options and flash data are supported (with exception of session encryption).
 - When using with a database, only the session_id is stored in a cookie. Any other data is stored in the database.
 - When using without a database, only the session_id is stored in a cookie. Any other data is stored in a file on the server (as PHP does natively).
 
