@@ -17,7 +17,7 @@ Check the comments in file or the accompanying html manual on how to use the mod
 [[File:MPTtree_0_1_6.zip]]
 
 <b>Thread:</b> http://codeigniter.com/forums/viewthread/72706/
-
+<br />
 <br />
 A simple admin interface (supports moving, deleting and insertion of nodes (editing you have to implement yourselves)):<br />
 [[File:MPTtree_admin_0_1.zip]]
