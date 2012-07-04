@@ -1,4 +1,5 @@
 [[Category:Libraries::Extended]]
+
 Additional/overwritten methods for the Input library.
 
 Add the methods you find useful
