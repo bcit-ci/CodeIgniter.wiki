@@ -136,7 +136,7 @@ echo $this->book->name;
 * You can specify columns to be selected using [b]select()[/b] method. [b]select(null)[/b] returns nothing.
 
 * You can create vary complex join statements, join distant relatives, perform count_*(), sum_*() and other operations on joined tables using new join syntax: [code]
-$this->load->model('member','user');
+$this->load->model('member');
 $this->load->model('user_account','user');
 
 $member = $this->member
