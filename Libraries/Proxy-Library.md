@@ -19,7 +19,8 @@ This class enables you to make call to internal and external site with general H
 15. Log and error flag.
 
 [h3]DOWNLOAD[/h3]
-[[File:ProxyLibrary_v1.0.6.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.7.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.6.zip]]
 [[File:ProxyLibrary_v1.0.5.zip]]
 [[File:ProxyLibrary_v1.0.4.zip]]
 [[File:ProxyLibrary_v1.0.3.zip]]
