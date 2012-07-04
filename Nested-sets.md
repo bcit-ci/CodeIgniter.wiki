@@ -36,6 +36,28 @@ Also included in the package are files to provide a demo, using the notion of ca
 [h3]Download the package[/h3]
 [[File:CI_nested_sets.zip]]
 
+[h3][strong]Errata[/strong][/h3]
+PHP4.x users will need to modify the private function declarations at the bottom of Nested_sets_model.php by removing the "private" keyword. 
+
+[strong]e.g.[/strong]
+[code]
+private function _setNewNode() 
+{
+     ...
+}
+[/code]
+should become
+[code]
+function _setNewNode()
+{
+    ...
+}
+[/code]
+
+[h3]Credits[/h3]
+Author: thunder
+Sources: Joe Celko, Rolf Brugger
+
 [h3] References [/h3]
 [url=http://www.dbmsmag.com/9604d06.html]DBMS Online magazine: Joe Celko article[/url]
 [url=http://www.sitepoint.com/article/hierarchical-data-database/2]Sitepoint article: Hierarchical Data in a Database[/url]
