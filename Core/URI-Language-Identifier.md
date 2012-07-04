@@ -153,8 +153,8 @@ class MY_Lang extends CI_Lang
 
 /* translate helper */
 function t($line) {
-    global $CI;
-    return ($t = $CI->lang->line($line)) ? $t : $line;
+    global $LANG;
+    return ($t = $LANG->line($line)) ? $t : $line;
 }
 [/code]
 
