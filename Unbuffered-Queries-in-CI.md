@@ -18,12 +18,12 @@ function query($sql, $binds = FALSE, $return_object = TRUE, $buffered = TRUE)
 
 Then about line 295 in that same file, change this line:
 [code]
-if (FALSE === ($this->result_id = $this->simple_query($sql,$buffered)))
+if (FALSE === ($this->result_id = $this->simple_query($sql)))
 [/code]
 
 to this:
 [code]
-if (FALSE === ($this->result_id = $this->simple_query($sql)))
+if (FALSE === ($this->result_id = $this->simple_query($sql,$buffered)))
 [/code]
 
 Next, in the Code Igniter system/database/drivers/mysql/mysql_driver.php file, make the following changes:
