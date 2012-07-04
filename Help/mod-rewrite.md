@@ -22,6 +22,7 @@ You need to perform the following steps to get this working:
 
 Create a new file named .htaccess and put it in your web directory
 
+[code]
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
@@ -37,7 +38,7 @@ Create a new file named .htaccess and put it in your web directory
 
     ErrorDocument 404 /index.php
 </IfModule>
-
+[/code]
 
 Notes for Windows User:
 To create this file you must go to command prompt and type:
