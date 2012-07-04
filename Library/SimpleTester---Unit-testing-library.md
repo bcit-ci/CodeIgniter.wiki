@@ -1,4 +1,4 @@
-[[Category:Testing]]SimpleTester is a testing library for CodeIgniter, that wraps the Simpletest framework. 
+SimpleTester is a testing library for CodeIgniter, that wraps the Simpletest framework. 
 [h2]Installation instructions[/h2]
 
 [b]1.[/b] Download SimpleTester 1.0 here: [[File:SimpleTester-1.0.zip]]
@@ -21,3 +21,5 @@ If you haven't heard of the SimpleTest framework before, it's well worth a look:
 [h3]Note for machines with IP != 127.0.0.1[/h3]
 
 If you develop on a machine where PHP doesn’t see the server IP as 127.0.0.1, the tests won't run automatically in the default configuration. You must change the configuration file to allow the IP your development machine has.
+
+[[Category:Testing]]
