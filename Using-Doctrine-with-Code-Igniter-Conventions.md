@@ -65,11 +65,7 @@ class MY_Loader extends CI_Loader {
             return $ci->{$table};
         }
         
-        if (!isset($this->doctrine_migration)) {
-            $this->doctrine_migration = new Doctrine_Migration(MIGRATIONS_PATH);
-        }
-        
-        return $this->doctrine_migration;
+        return FALSE;
     }
 }
 [/code]
