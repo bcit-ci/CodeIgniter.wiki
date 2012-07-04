@@ -38,7 +38,7 @@ Download version 4.3: [[File:modular_extensions_4305.zip]]
  
 [h3]Notes[/h3]
 
-Each module may contain a config/routes.php file where routing and a default_controller can be defined for that module.
+Each module may contain a config/routes.php file where routing and a default controller can be defined for that module.
 
 Controllers may be loaded from application/controllers subdirectories.
 
