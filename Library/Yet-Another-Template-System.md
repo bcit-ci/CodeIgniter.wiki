@@ -20,7 +20,8 @@ What’s new on YATS 1.1:
 What’s new on YATS 1.1.2: 
 - Improved helper
 
-[b] Download [url=http://www.codeigniter.com/wiki/File:yats-112.zip/]yats-112.zip[/url][/b]
+[b]Download [url=http://www.codeigniter.com/wiki/File:yats-112.zip/]yats-112.zip[/url][/b]
+[b][url="http://svn.mariomariani.net/yats/"]Subversion repository[/url][/b]
 
 
 [h3]Installing[/h3]
