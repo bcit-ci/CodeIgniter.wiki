@@ -16,6 +16,6 @@ die();
 //outputs '/my/path/info'
 ?&gt;
 
-You see, some servers (such as the one i am hosted on) have this set to 'default' which often rejects path info....
+You see, some servers (such as the one i am hosted on) have this set to 'default' which often rejects path info - often when PHP is run as CGI module I have been told
 
 NB: This can be added to the same htaccess file as the mod_rewrite used to remove the index.php file
