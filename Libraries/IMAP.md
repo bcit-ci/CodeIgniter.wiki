@@ -4,6 +4,9 @@ The point of this article is to develop some kind of IMAP functionality to CI, t
 
 Also to make a Class with the most used functions in building a webmail service.
 
+EDIT... (by sophistry) A full wrapper class can be found at this page:
+A pretty complete wrapper class is on another wiki page.
+[url=http://codeigniter.com/wiki/IMAP_POP3_Wrapper_Class/]http://codeigniter.com/wiki/IMAP_POP3_Wrapper_Class/[/url]
 
 [code]
 
@@ -124,6 +127,3 @@ Quota: 8.27 Mb / 10 Mb (82.67%)
 &lt;/html&gt;
 
 [/code]
-
-I've put a pretty complete wrapper class on another wiki page.
-[url=http://codeigniter.com/wiki/IMAP_POP3_Wrapper_Class/]http://codeigniter.com/wiki/IMAP_POP3_Wrapper_Class/[/url]
