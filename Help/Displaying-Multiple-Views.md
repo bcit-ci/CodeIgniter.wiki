@@ -6,7 +6,7 @@ When you try and load more than one View (for whatever reason) in one function, 
 
 [h3]Method 1 - Concatenating views[/h3]
 
-This method combines the output of all your views sequentially, so for example, you might have a view that setups up your headers, then your content, then your footers.
+This method combines the output of all your views sequentially, so for example, you might have a view that sets up your headers, then your content, then your footers.
 
 Find your function (or functions) where you have more than one view call ($this->load->view('', '', '');), and replace them with:
 
