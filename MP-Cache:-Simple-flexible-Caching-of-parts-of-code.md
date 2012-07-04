@@ -6,7 +6,7 @@ I wanted to implement caching but neither solution provided with CodeIgniter doe
 
 So I thought of another way which probably isn’t either new or very special, but it works like a charm. It works by putting the part of the output you want to cache in an array and serializing that array into a custom file that would be accessable from every page/controller/model/etc…
 
-A code example:[code]$this->load->library('mp_cache');
+A code example:[code]$this->load->library('MP_Cache');
 
 $example = $this->mp_cache->get('example');
 if ($example === false)
