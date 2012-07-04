@@ -1,3 +1,4 @@
+[[Category:Library::Community]] | [[Category:Library::Loader]]
 [code]
 &lt;?
     /*****************************************************************
