@@ -1,5 +1,6 @@
 [h3]Wiki Categories[/h3]
-[[Category:Ajax applications::Todo list]]
+[[Category:Ajax applications::Todo List]]
+[[Category:Contributions::Applications::Todo List]]
 
 You can find full entry here.
 <p> <a href="http://www.okadadesign.no/blog/?p=518">Ajax Todo List system with Codeigniter Part 1</a></p>
