@@ -2,7 +2,7 @@ A simple security system [version 0.8.5].
 
 [h3] Introduction [/h3]
 
-The user authorization system that handles login and registration of users.  It uses a a configuration databse table to store user information and stores minimal information in the session. 
+The user authorization system that handles login and registration of users.  It uses a configuration database table to store user information and stores minimal information in the session. 
 
 [h3] Features [/h3]
 
