@@ -14,15 +14,17 @@ if (!defined('BASEPATH')) {
 
 class MY_Loader extends CI_Loader
 {
-    function model($model, $name = '', $db_conn = FALSE)
+    function model($model, $name = '', $db_conn = false)
     {
         $module = '';
         $CI = &get_instance();
 
+        // Is the requested model a module model?
         if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(1))) {
             $module = $CI->uri->segment(1);
         }
 
+        // Is the requested model a module model in a sub-folder?
         if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(2) . '/controllers/' . $CI->uri->segment(1))) {
             $module = $CI->uri->segment(2);
         }
@@ -34,15 +36,17 @@ class MY_Loader extends CI_Loader
         parent::model($model, $name, $db_conn);
     }
 
-    function view($view, $vars = array(), $return = FALSE)
+    function view($view, $vars = array(), $return = false)
     {
         $module = '';
         $CI = &get_instance();
 
+        // Is the requested view a module view?
         if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(1))) {
             $module = $CI->uri->segment(1);
         }
 
+        // Is the requested view a module view in a sub-folder?
         if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(2) . '/controllers/' . $CI->uri->segment(1))) {
             $module = $CI->uri->segment(2);
         }
@@ -51,7 +55,7 @@ class MY_Loader extends CI_Loader
             $view = '../modules/' . $module . '/views/' . $view;
         }
 
-        parent::view($view, $vars, $return);
+        return parent::view($view, $vars, $return);
     }
 }
 ?&gt;[/code]
