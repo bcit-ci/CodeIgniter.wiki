@@ -45,6 +45,43 @@ Just save this in a helper file:
     }
 [/code]
 
+
+Add this to your css file
+[code]
+table.form {
+    width: 100%;
+}
+[/code]
+
+This is the template, which only adds the class="form" value:
+[code]
+function table_form()
+{
+    return array (
+        'table_open'          => '<table class="form">',
+        
+        'heading_row_start'   => '<tr class="form">',
+        'heading_row_end'     => '</tr>',
+        'heading_cell_start'  => '<th class="form">',
+        'heading_cell_end'    => '</th>',
+        
+        'row_start'           => '<tr class="form">',
+        'row_end'             => '</tr>',
+        'cell_start'          => '<td class="form">',
+        'cell_end'            => '</td>',
+        
+        'row_alt_start'       => '<tr class="form">',
+        'row_alt_end'         => '</tr>',
+        'cell_alt_start'      => '<td class="form">',
+        'cell_alt_end'        => '</td>',
+        
+        'table_close'         => '</table>'
+        );
+}
+
+[/code]
+
+
 If you need help or even better have improvements let me know, please.
 I watch this thread:
 [url=http://codeigniter.com/forums/viewthread/48152/]Forum[/url]
