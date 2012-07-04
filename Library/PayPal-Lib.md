@@ -1,10 +1,6 @@
-<h1>PayPal_Lib :: Code Igniter PayPal Library (v. 0.1)</h1>
+<h1>PayPal_Lib</h1>
+<h2>Code Igniter PayPal Library (v. 0.1)</h2>
 
-
-&lt;!-- START CONTENT --&gt;
-<div id="content">
-
-<h1>User Guide</h1>
 <p>
     This library provides a neat and simple method to interface with PayPal and
     the PayPal Instant Payment Notification (IPN) interface. 
@@ -16,7 +12,7 @@
 <p>This library needs the following configuration items to be present:</p>
 <p>If (and where) to log IPN to file:</p>
 <code>
-    $config['paypal_lib_ipn_log_file'] = BASEPATH . 'logs/paypal_ipn.log';<br />
+    $config['paypal_lib_ipn_log_file'] = BASEPATH . 'logs/paypal_ipn.log';
     $config['paypal_lib_ipn_log'] = TRUE;
 </code>
 <p>Where are the buttons located at:</p>
