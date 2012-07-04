@@ -28,3 +28,5 @@ As CIEX is based on CodeIgniter, it also has an extremely small footprint, in fa
 For more detailed information of what features are in CIEXtended, please visit the [url=http://ciex.levallois.biz/documents/]documentations page[/url].
 
 If you need to contact us, please do not hesitate to do so [url=http://ciex.levallois.biz/contacts/]here[/url] and we will endeavor to respond to your request as soon as possible.
+
+Follow us on twitter: [url=http://twitter.com/ciextended/]CIEXtended[/url]
