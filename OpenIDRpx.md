@@ -1,4 +1,4 @@
-OpenID sure seems promising, right? But it's a mountain of work to implement, until now. Finally a company called RPX has made a simple solution for OpenID implementations. They can be found here: https://rpxnow.com/
+OpenID sure seems promising, right? But it's a mountain of work to implement, until now. Finally a company called RPX has made a simple solution for OpenID implementations. They can be found here: [url]https://rpxnow.com/[/url]
 
 I've made a library for this great service, which is free for up to 6 providers. When using the library, OpenID authentication becomes as easy as this (in a start controller):
 
@@ -27,4 +27,4 @@ function openidverify()
 }
 [/code]
 
-Download library here: [[File:openidrpx-0.9.zip]]
+[[File:openidrpx-0.9.zip]]
