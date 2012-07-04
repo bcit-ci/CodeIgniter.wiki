@@ -39,7 +39,7 @@ class Test extends Controller {
 [/code]
 
 Template(view):
-[pre]Today is {adate|date_format} and this link is no more... {alink|strip_tags|lower}.[/pre]
+[quote]Today is {adate|date_format} and this link is no more... {alink|strip_tags|lower}.[/quote]
 
 Will display:
 [pre]Today is Dec 30, 2002 and this link is no more... would've gone to google.[/pre]
