@@ -1,4 +1,4 @@
-[[Category:Libraries:Permissions]]
+[[Category:Libraries:Authentication]]
 
 
 This class is a basic attempt at a permission system for CI. Basically keys are stored in a database and retrieved based on a groupID which is stored in a session and usually attached to a user. Once the keys have been handed out to a logged in user, IF statements decide whether can have access to parts of a view file, individual controllers or even a whole controller.
