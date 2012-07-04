@@ -52,6 +52,10 @@ class MY_Output extends CI_Output {
         
         /*
          * Build the file path.  The file name is an MD5 hash of the full URI
+         *
+         * NOTE: if you use .htaccess to remove your "index.php" file in the url
+         * you might have to prepend a slash to the submitted$set_uri in order to 
+         * get it working.
          */
         $uri =    $CFG->item('base_url').
                 $CFG->item('index_page').
