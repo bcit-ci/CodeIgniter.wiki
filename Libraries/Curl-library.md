@@ -2,7 +2,7 @@
 
 [h3]Curl library[/h3]
 
-This library is the attempt to simplify Curl operations. This is the first but not last release.
+This library is the attempt to simplify Curl operations in CodeIgniter. This is the first but not last release I hope - look Future plans section for details.
 
 [h3]Usage[/h3]
 
