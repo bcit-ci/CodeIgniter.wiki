@@ -2,6 +2,7 @@ QuickAuth is an extremely flexible and easy to use authentication library for Co
 
 Features:
 
+-- Account Activation
 -- Login
 -- Logout
 -- Register
