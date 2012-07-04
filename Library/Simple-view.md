@@ -1,6 +1,8 @@
 [[Category:Libraries]]
 [[Category:Libraries::Template Engines]]
 
+[color:red](abandoned code)[/color]
+
 [size=4]Introduction[/size]
 
 Looking at the other template libraries and the native CI way of displaying pages i didn't find anything that was easy to use and yet powerful enough to handle complex lay-outs.
