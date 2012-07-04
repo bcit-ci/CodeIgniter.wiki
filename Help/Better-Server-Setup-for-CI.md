@@ -94,13 +94,13 @@ From:
 ..and then change:
 
 [code]
-  $system_folder = "application";
+  $application_folder = "application";
 [/code]
 
 ..to..
 
 [code]
-  $system_folder = "../app";
+  $application_folder = "../app";
 [/code]
 
 And that's it!
