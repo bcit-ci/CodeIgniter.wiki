@@ -21,10 +21,22 @@ Open up system/database/drivers/your_driver/your_driver_driver.php Find the db_s
 [code]
 function db_set_charset($charset, $collation)
     {
-        return TRUE;
+    if($charset == false || $collation == false)
+    {
+        return true;
+    }
+    else
+    {
+        return @mysql_query("SET NAMES '".$this->escape_str($charset)."' COLLATE '".$this->escape_str($collation)."'", $this->conn_id);
+    }
     }
 [/code]
-I'd just comment out the existing line, as this is a somewhat temporary fix.
+Then, in your database.php:
+[code]
+$db['default']['char_set'] = false;
+$db['default']['dbcollat'] = false;
+[/code]
+With this settings, CI keeps compatibility with any version of MySQL.
 
 Test your connection -- you should be good to go.
 
