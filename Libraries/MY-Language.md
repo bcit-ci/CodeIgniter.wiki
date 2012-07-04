@@ -1,3 +1,4 @@
+[[Category:Libraries::Extended]]
 If you want to add your own methods, go ahead
 
 [code]
