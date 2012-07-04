@@ -15,7 +15,7 @@ Rapyd is a set of components/classes that can help to develop CI applications "r
 
 
 Library: [url=http://www.ciforge.com/projects/freakauth]FreakAuth[/url]
-FreakAuth is a library to secure your application. It performs: - user login/logout - user registration - reset password - change password - website reserved areas locking. Along with these basic functionnalities, Freakauth is a backend administration application to manage users (roles, profiles...). 
+FreakAuth is a library to secure your application. It performs: - user login/logout - user registration - reset password - change password - website reserved areas locking. Along with these basic functionnalities, Freakauth is a backend administration application to manage users (roles, profiles...). [url=http://codeigniter.com/forums/viewthread/51699/]Forum[/url]
 
 Library: [url=http://www.codeigniter.com/wiki/sentry/]Sentry[/url]
 A simple security system written by thzero and actively discussed on the forums. Sentry is perfect for those mid-size applications that need a functional user authentication system but don't really warrant building your own. It is practically plug and play, and when combined with hooks is a very quick and easy authentication system. Sentry discussion in the forums says that the project is no longer being developed and that no one can get it to work with the newest release of CI. The auth project seems to fork sentry though and claims to work in 1.5.  That might be the best direction.
