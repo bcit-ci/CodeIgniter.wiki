@@ -280,4 +280,4 @@ And then
 </div>
 [/code]
 
-Thats all, hope it helps.
+Thats all, hope it helps. If you have anything to add/optimize please do.
