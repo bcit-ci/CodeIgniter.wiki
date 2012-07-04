@@ -16,7 +16,7 @@ Then, in each of those files you created, add this at line 46
 
 Then, add
 [code]define('APP_LANGUAGE', $language_index);[/code]
-at line 95, still, for all of the files you created.
+at line 97, still, for all of the files you created.
 
 And last, I changed, respectively, lines 26 and 40 for
 [code]$config['language']    = APP_LANGUAGE;
