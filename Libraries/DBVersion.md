@@ -31,8 +31,7 @@ DBVersion is a database versioning tool, used to synchronize and keep track of d
 $this->load->library('CIDBVersion');
 $this->cidbversion->DryRun();
 [/code]
-[b]5.[/b]
-If the xml validates and the output looks good, get ready to update! It's very simple as well, here's a code snippet:
+[b]5.[/b] If the xml validates and the output looks good, get ready to update! It's very simple as well, here's a code snippet:
 [code]
 $this->load->library('CIDBVersion');
 
