@@ -125,5 +125,63 @@ Paulo P. Marinas
 
 
 
-Thank you Paulo for this solution... It really helped me a lot.
+Thank you Paulo for this solution...
+It really helped me a lot.
+
 I created a plugin (as you suggested) in my system/application/plugins/ folder, but because I needed to show the links produced by your function more than once on a page, I decided to create another little function which takes as parameters the array returned by your function and a $links parameter.
+
+Here it is:
+
+[code]
+    function pagination($link, $paging_data) {
+        $links = "";
+        
+        // The first page
+        $links .= anchor($link . '/' . $paging_data['first'], 'First');
+        $links .= "\n";
+        // The previous page
+        $links .= anchor($link . '/' . $paging_data['prev'], '<');
+        $links .= "\n";
+
+        // The other pages        
+        for ($i = $paging_data['start']; $i <= $paging_data['end']; $i++) {
+            if ($i == $paging_data['page'])
+                $current = 'current';
+            else
+                $current = "";
+            
+            $links .= anchor($link . '/' . $i, $i);
+            $links .= "\n";
+        }
+
+        // The next page
+        $links .= anchor($link . '/' . $paging_data['next'], '>');
+        $links .= "\n";
+        // The last page
+        $links .= anchor($link . '/' . $paging_data['last'], 'Last');
+        $links .= "\n";
+        
+        return $links;
+    }
+[/code]
+
+I have a class named Components in which I have functions for creating navigational menus and other components/modules for my site, so I included here this tiny function. So now I am using it like this:
+
+Load the Components library in the controller:
+[code]
+$this->load->library('components');
+[/code]
+
+
+Including it into a view:
+[code]
+$data['pagination_links'] = $this->components->pagination("categories/view/page", paging($paging_current_page, $paging_results_per_page, $paging_total, $paging_limit));
+
+$this->load->view('views/categories', $data);
+[/code]
+
+And in the 'categories' view, where I need to show the links, I have the following:
+
+[code]
+&lt;?= $pagination_links ?&gt;
+[/code]
