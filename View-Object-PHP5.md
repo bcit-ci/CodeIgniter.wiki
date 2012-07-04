@@ -11,7 +11,6 @@ You can add a master template from which you can load View Objects as partials o
 * Renders partials only (header,content,footer. etc).
 * Allows a plugin or module to render a partial.
 * 
-* The source directory can be specified.
 * 
 * Version 3.0.5 Wiredesignz (c) 2008-08-16
 **/
