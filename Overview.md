@@ -25,10 +25,10 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [url=/wiki/Category:Contributions][color=black;cursor:pointer;font-weight:bold]Contributions »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/Category:Contributions::Applications]Applications[/url]
 [url=/wiki/Category:Contributions::Helpers]Helpers[/url]
+[url=/wiki/Category:Contributions::Languages]Languages[/url]
 [url=/wiki/Category:Contributions::Libraries]Libraries[/url]
 [url=/wiki/Category:Contributions::Modifications]Modifications[/url]
 [url=/wiki/Category:Contributions::Plugins]Plugins[/url]
-[url=/wiki/Category:Contributions::Translations]Translations[/url]
 [url=/wiki/Category:Contributions::Miscallenous]Miscallenous[/url]
 [/color][/style]
 
