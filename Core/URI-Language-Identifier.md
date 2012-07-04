@@ -13,6 +13,7 @@ application/config/routes.php
 
 //route example: http://domain.tld/en/controller => http://domain.tld/controller
 $route['(\w{2})/(.*)'] = '$2';
+$route['(\w{2})'] = $route['default_controller'];
 
 [/code]
 
