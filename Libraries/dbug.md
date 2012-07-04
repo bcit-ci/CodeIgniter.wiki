@@ -29,5 +29,5 @@ $obj->ci_is_loaded[] = 'dbug';
 [code]
 $this->load->library('dbug');
 ...
-print $this->dbug->dump("test");
+$this->dbug->dump("test");
 [/code]
