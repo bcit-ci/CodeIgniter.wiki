@@ -111,6 +111,9 @@ Library: [url=http://www.ciforge.com/projects/paypal-ipn-library] Paypal IPN Lib
 A complete Paypal IPN library. The library is complete, I am just getting it ready for public consumption. More details to follow...
 
 [h4]Charting, Graphing[/h4]
+Library: [url=http://codeigniter.com/wiki/Open_Flash_Chart_2]OFC2 Factory[/url]
+Simple library to use Open Flash Chart 2 in CI
+
 Library: [url=http://www.ciforge.com/projects/graphing] Graphing [/url]
 Simple graphing library for code igniter
 
