@@ -299,4 +299,4 @@ id    | date
 2#joe | 10/31/2009
 3#sam | 09/15/2009
 [/code]
-Formatting will also work on merged cells.
+Note formatting only works on merged cells after they have been merged so were you to merge the name column and the date column the format date function would fail.
