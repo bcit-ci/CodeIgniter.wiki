@@ -42,13 +42,21 @@ general example :
 partial example : 
 [code]$config['var_layout_main_title'] = 'Hello';[/code]
 
-tip 1 : if you have several variables with the same content make a variable and use that instead of defining each variable seperate.
+[b]The general variable gets overwritten by the partial variable with the same name and the partial variable gets overwritten by the controller variable for that partial.[b]
+[code]
+// config
+$config['var_layout_title'] = 'Hello';
+$config['var_layout_main_title'] = 'Hello partial';
+// controller
+$vars['main']['title'] = 'Hello controller';
+// shows Hello controller[/code]
+
+tip : if you have several variables with the same content or same filestructure make a variable and use that instead of defining each variable seperate.
 [code]$emptystr = '';
 $config['var_layout_main_input1'] = $emptystr;
-$config['var_layout_main_input2'] = $emptystr;[/code]
+$config['var_layout_main_input2'] = $emptystr;
 
-tip 2 : if you have view files in a deep filestructure define a variable to shorten the variable name.
-[code]$deepview = 'folder1/folder2/folder3/view';
+$deepview = 'folder1/folder2/folder3/view';
 $config['var_layout_'.deepview.'_input1'] = '';
 $config['var_layout_'.deepview.'_input2'] = '';[/code]
 
