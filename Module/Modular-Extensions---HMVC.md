@@ -76,7 +76,7 @@ However if you add the _remap() method to your controllers you can prevent unwan
  
 [h3]Download[/h3]
 Download version 4.0: [[File:modular_extensions_4032.zip]] (final)
-Download new version 4.2: [[File:modular_extensions_4202.zip]]
+Download new version 4.2: [[File:modular_extensions_4203.zip]]
  
 [b]Note: Version 4.2 is not backward compatible with version 4.0[/b]
  
