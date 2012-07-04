@@ -47,5 +47,10 @@ Easily contact all your members or a full group of members by using the mass mai
 
 [i]And many more[/i]
 
-[url]http://www.drsoft.com/p/Webber-21.html[/url]
+[url=http://www.drsoft.com/p/Webber-21.html]Project url[/url]
+[url=http://www.drsoft.com/p/Features-27.html]Features page[/url]
+[url=http://www.drsoft.com/p/Support-9.html]Support page[/url]
+[url=http://www.drsoft.com/p/Modules-28.html]Webber modules[/url]
+[url=http://www.drsoft.com/p/Plugins-33.html]Webber plugins[/url]
+
 [[Category:Contributions::Applications::User administration]]
