@@ -12,7 +12,7 @@ Between:
 * procedural vs. object-oriented (e.g. PDO) functions syntax and 
 * dismal SQLite.org docs, albeit a tad better at [url]http://us3.php.net/manual/en/book.sqlite3.php[/url] 
 
-... who can blame Rick Ellis & Co. for throwing up their hands and saying, 'Ya know what, I haven't got time to figure out all this SQLite confusion ... and why should CodeIgniter add to the confusion with yet another database abstraction layer?' 
+... who can blame Rick Ellis & Co. for throwing up their hands and saying, 'Ya know what, I haven't got time to figure out all this SQLite confusion ... and why should CodeIgniter add to the SQLite confusion with yet another database abstraction layer?' 
 
 To get PDO and SQLite3 working, I suppose one could copy the SQLite2 driver, rename it for SQLite3, place it in a <em> /PDO/ </em> directory and edit the function names to get them to make SQLite3_whateverFunction() calls.  Someone did that, here: [url]http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/[/url]
 
