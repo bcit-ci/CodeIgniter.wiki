@@ -35,6 +35,8 @@
 * [url=http://www.zenperfect.com/2007/07/27/sample-codeigniter-application/] zenperfect - Sample Application with Source Code[/url]
 shows Ajax with Prototype and script.aculo.us, models, sessions
 
+* [url=http://www.devshed.com/c/a/PHP/Introduction-to-the-CodeIgniter-PHP-Framework/]devshed - Introduction to the CodeIgniter Framework Part 1[/url]
+
 [h3]All CodeIgniter resources in 1 place:[/h3]
 [url=http://www.codeigniterdirectory.com/]www.codeigniterdirectory.com[/url]
 
