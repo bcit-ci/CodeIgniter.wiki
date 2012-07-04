@@ -1,5 +1,7 @@
 [[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Database]]
 
+<em> The following approach worked using a previous CodeIgniter version.  Current changes to CodeIgniter database classes preclude using the following class files as a CodeIgniter PDO database interface. </em>
+
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 Download the CodeIgniter Wiki file: [code]pdo_sqlite_driver.zip [/code]
 Create a /pdo/ subdirectory, as in: [code] CodeIgniter/system/database/drivers/pdo/ [/code]
