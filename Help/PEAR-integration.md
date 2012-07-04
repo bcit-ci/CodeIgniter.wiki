@@ -65,13 +65,13 @@ class Pear_hook{
 
 [b]3. Use It![/b]
 create a library called PearLoader.
-[code]system/application/PearLoader.php[/code]
+[code]system/application/libraries/Pearloader.php[/code]
 
-PearLoader.php:
+Pearloader.php:
 [code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
-class PearLoader{
+class Pearloader{
   function load($package, $class,$options = null){
    require_once($package.'/'.$class.'.php');
    $classname = $package."_".$class;
@@ -88,7 +88,7 @@ class PearLoader{
 
 Thats it!
 
-You can use the PearLoader in a codeigniter style. Load the Library and call 
+You can use the Pearloader in a codeigniter style. Load the Library and call 
 $this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
 
 The example performes a HTTP_REQUEST to yahoo:
