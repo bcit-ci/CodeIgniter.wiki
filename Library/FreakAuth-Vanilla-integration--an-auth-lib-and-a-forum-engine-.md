@@ -202,7 +202,7 @@ $Configuration['AUTHENTICATION_MODULE'] = 'People/People.Class.FAL_Authenticator
 $Configuration['SAFE_REDIRECT'] = '../index.php/auth/';
 [/code]
 
-The file People.Class.FAL_Authenticator.php must be created in [b]library/People/[/b].
+The file [b]People.Class.FAL_Authenticator.php[/b] must be created in [b]library/People/[/b].
 
 [code]
 &lt;?php
@@ -314,6 +314,8 @@ Do as the Vanilla docs suggest:
 [b]1)[/b] Copy the “Vanilla” folder within the root “themes” folder and paste it with your new name, like [b]themes/your_new_theme_name[/b]. Once this is complete, you have a skeleton of the folder structure, images, and css required for a theme.
 
 [b]2)[/b] Copy the template file&#40;s&#41; you want to change into this new directory. Then change the file&#40;s&#41; as much as you want. Only copy the template files you need to alter.
+
+[b]note[/b]: since [b]People.Class.FAL_Authenticator.php[/b] doesn't provide every  function, you'll have to hide some links or buttons (see below).
 
 [b]3)[/b] Finally, change the css and image files in the styles/default folder as necessary to work with your new templates.
 
