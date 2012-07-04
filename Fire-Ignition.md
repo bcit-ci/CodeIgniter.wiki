@@ -1,6 +1,6 @@
 [h3]Introduction[/h3]
 
-Fire Ignition allows you to see log messages and special messages on the fly, using Mozilla Firefox. Developed using CI 1.5.3. Probably compatible with CI 1.5.x.
+Fire Ignition allows you to see log messages and special messages on the fly, using Mozilla Firefox. Developed using CI 1.6.2. Probably compatible with CI 1.5.x and 1.6.x.
 
 [h3]Requirements[/h3]
 
@@ -9,16 +9,15 @@ Fire Ignition allows you to see log messages and special messages on the fly, us
 
 [h3]Download[/h3]
 
-[url=http://www.neonetsi.com.ar/seppo/fire_ignition.rar]Fire Ignition[/url] (Fire Ignition code + example)
+[[File:fireignition_0.1.1.zip]] (Fire Ignition code + example)
 
 [h3]Included files[/h3]
 
 [b]Core[/b]
 
-/system/application/config/config.php - Config value (fireignition) to enable/disable
-/system/application/libraries/Firephp.php - FirePHP Library
+/system/application/config/fireignition.php - Config value (fireignition_enabled) to enable/disable
+/system/application/libraries/Firephp_fake.php - FirePHP Fake Library to disallow the library and mantain interface
 /system/application/libraries/MY_Controller.php - Controller extension
-/system/application/libraries/MY_Log.php - Log extension
 
 [b]Example[/b]
 
@@ -27,15 +26,13 @@ Fire Ignition allows you to see log messages and special messages on the fly, us
 [h3]Usage[/h3]
 
 It is necesary to have Firebug + FirePHP installed on your browser.
-You have to enable fire_ignition on the config file
+You have to set fireignition_enabled to true on the config file
 
-$config['fireignition'] = TRUE;
+$config['fireignition_enabled'] = TRUE;
 
 and your controllers needs to extend MY_Controller instead of Controller.
 
-Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [url=http://www.neonetsi.com.ar/seppo/fire_ingition.jpg]this[/url].
-
-You can also send special messages using fire ignition and without logging to files using fireignition_message function
+Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [[File:fireignition_screenshot2_0.1.1.gif]]
 
 [h3]Tips[/h3]
 
@@ -43,6 +40,6 @@ For live sites, you can enable/disabled Fire Ignition in the config file. Also, 
 
 [code]
 
-$config['fireignition'] = $_SERVER['REMOTE_ADDR'] == '127.0.0.1';
+$config['fireignition_enabled'] = $_SERVER['REMOTE_ADDR'] == '127.0.0.1';
 
 [/code]
