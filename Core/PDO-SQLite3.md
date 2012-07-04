@@ -1,16 +1,16 @@
 [[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Database]]
 
-<em> The following approach worked using a previous CodeIgniter version.  Current changes to CodeIgniter database classes preclude using the following class files as a CodeIgniter PDO database interface. </em>
+<em> The following approach worked using a <strong> previous </strong> CodeIgniter version.  Current changes to CodeIgniter database classes preclude using the following class files as a CodeIgniter PDO database interface. </em>
 
-Since there have been some (justifiable) complaints about the length of this page ... AND since the approach has been 'broken', as of CodeIgniter 1.7 (or so), I'll attempt to trim the page, especially removing the printed version of the old code.  To see the old code, one can still open the files in an editor.
+The approach has been 'broken', as of CodeIgniter 1.7 (or so).  To see the old code, one can still open the files in an editor.
 
-To get PDO and SQLite3 working, I suppose one would need to copy the SQLite2 driver, rename it for SQLite3, place it in a <em> /PDO/ </em> directory and edit the function names to get them to make SQLite3_whateverFunction() calls.  If/when I get around to that, I'll upload them to the CodeIgniter WIKI "Files List" section and re-edit this page.
+Between the two SQLite versions ... and procedural vs. object-oriented (e.g. PDO) approaches, I can't blame Rick Ellis & Co. for throwing up their hands and saying, 'ya know what, I haven't got time to figure out all this confusion.'
 
-Meanwhile, you might want to check out: [url]http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/[/url]
+To get PDO and SQLite3 working, I suppose one could copy the SQLite2 driver, rename it for SQLite3, place it in a <em> /PDO/ </em> directory and edit the function names to get them to make SQLite3_whateverFunction() calls.  Someone did that, here: [url]http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/[/url]
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 
-Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]. Warning! This driver can not work with CI versions 1.7.x.
+Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]. Warning! This driver can not work with current CI versions 1.7.x.
 
 Create a /pdo/ subdirectory, as in: 
 [code] CodeIgniter/system/database/drivers/pdo/ [/code] 
