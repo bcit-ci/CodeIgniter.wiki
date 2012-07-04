@@ -34,7 +34,7 @@ class Layout
     }
 }
 ?&gt; 
-[/cpde]
+[/code]
 
 [h2]In Your Controller:[/h2]
 
