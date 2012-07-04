@@ -11,6 +11,9 @@ YAYparser is a regular expression driven YAML parser that is aimed to be small a
 - Supports multiple documents in the same string
 - Supports keys and sequences
 - Supports [short, list, format]
+- Supports: |
+   multiline
+   text
 - Good performance (a bit faster than Spyc)
 
 <h3>Disadvantages</h3>
@@ -18,6 +21,7 @@ YAYparser is a regular expression driven YAML parser that is aimed to be small a
 - Does not support tags, currently
 - Does not support spaces in keys
 - Does not support unicode (as far as I know)
+- May trim multiline entries too much
 - No escaping of characters
 - Due to the usage of regular expressions, errors in YAML will not be detected
 
