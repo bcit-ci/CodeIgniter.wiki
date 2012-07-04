@@ -1,4 +1,3 @@
-[[Category:Contributions:Libraries::AMF]]
 This is a clean Codeigniter AMFPHP Library, we do not use Zend, Hooks, bootstraps or hacks - really, we promise.
 
 At first glance there is a lot to digest, but it is actually a pretty simple installation and is basically just replacing the gateway file with a CI controller
@@ -169,3 +168,6 @@ package com.page12.hello_world {
 We use [url=http://www.charlesproxy.com]Charles Proxy debugging tool[/url] and highly recommedn it when developing with flash.
 
 If you get any weird errors, add soem comments so others can benefit.
+
+[[Category:Libraries::AMF]]
+[[Category:Contributions::Libraries::AMF]]
