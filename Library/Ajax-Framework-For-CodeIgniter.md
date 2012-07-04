@@ -225,7 +225,7 @@ We'll show a message in the screen, see below a list of messaging types.
  * info
  * warning
 
-At this point we are within within the  ajax server side scope, so we do not need to include any files, we just need to instantiate the ajax class.
+At this point we are within the  ajax server side scope, so we do not need to include any files, we just need to instantiate the ajax class.
 
 
 
