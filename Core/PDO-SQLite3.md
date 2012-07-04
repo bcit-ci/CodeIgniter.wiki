@@ -20,7 +20,9 @@ So, for now, there is no real CodeIgniter PDO SQLite3 support!  CodeIgniter is o
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 
-Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]. Warning! This driver can not work with current CI versions 1.7.x.
+Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]. 
+
+Warning! This driver can not work with current CI versions 1.7.x.
 
 Create a /pdo/ subdirectory, as in: 
 [code] CodeIgniter/system/database/drivers/pdo/ [/code] 
@@ -35,6 +37,34 @@ and
 Re-start the web server e.g. Apache.
 
 That's it for the setup.  The rest of this article explains the derivation of the above files and includes some getting started ideas.
+
+
+[h2] PDO SQLite3 driver for CodeIgniter v.1.7.x [/h2]
+
+This driver found on russian CI forum.
+
+Download file [[File:sqlite3_pdo_driver_0_01_by_xi.zip]]
+
+For connect to SQLite3 database, use next steps.
+
+1. Create directory /pdo in /database/drivers and copy to this directory
+   driver *.php files
+
+2. Create SQLite3 database file, and put him to any directory.
+   My database file is [APPPATH]/db/base.db
+
+3. In application database config [APPPATH]/config/database.php
+   set next settings:
+
+[code]
+$db['default']['hostname'] = '';
+$db['default']['username'] = '';
+$db['default']['password'] = '';
+$db['default']['database'] = 'sqlite:'.APPPATH.'db/base.db';
+$db['default']['dbdriver'] = 'pdo';
+[/code]
+
+Enjoy.
 
 
 [h3] Introduction [/h3]
