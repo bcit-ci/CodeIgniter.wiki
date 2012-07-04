@@ -1,4 +1,6 @@
 [b]CodeIgniter language packs[/b]
+[url=http://www.code-igniter.ru/forum/viewtopic.php?f=4&t=2779]CodeIgniter 2.0 language files[/url]
+
 [quote]
 [[File:CI_Russian_1.7.0.zip|Version 1.7.0]] by DyaGa
 [/quote]
