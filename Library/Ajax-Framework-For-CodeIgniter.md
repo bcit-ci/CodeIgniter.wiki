@@ -1,3 +1,4 @@
+[[Category:Ajax Frameworks]]
 [[Category:Library::AJAX]]
 [[Category:Ajax applications]]
 
