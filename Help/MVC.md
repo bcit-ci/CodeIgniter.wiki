@@ -125,7 +125,14 @@ Notice the similarity between this view and the database?
 [h4]The controller[/h4]
 Let's use the controller to put some of it together:
 application/controllers/welcome.php[code]
-...
+
+//function Welcome() (php5)
+function __construct()
+{
+  parent::Controller();
+  $this->load->helper('url');    
+}
+
 function index() 
 {
   $data = array(
@@ -144,7 +151,7 @@ You'll also notice that I left the 'content' blank. (I'll get to that in a minut
 
 [h4]The model[/h4]
 To get the list of links from the database, we need to build a model:
-application/models/Links.php (capital 'L')[code]
+application/models/links.php (lowercase 'L' for the file name)[code]
 &lt;?php
 //capital L for class name
 class Links extends Model {
