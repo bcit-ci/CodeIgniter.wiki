@@ -9,7 +9,5 @@ Just copy the contents of the ‘application’ folder into your application fol
 Sample chart
 
 [[Image:OFC2_sample.png]]
-
-
 [[Category:Contributions::Libraries::Charting|]]
 [[Category:Library::Charts|]]
