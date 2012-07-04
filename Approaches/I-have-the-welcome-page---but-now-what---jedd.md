@@ -10,6 +10,7 @@ Disclaimer - I'm using Quanta on KDE on Debian GNU/Linux, but that doesn't affec
 [h2]Approach (brief):[/h2]
 
 These are the things I tend to setup
+ [b]o[/b]  my .htaccess file is pretty stable now, and it's the first thing I setup
  [b]o[/b]  MY_Controller, with a few functions I would probably use in every project
  [b]o[/b]  MY_Model .. ditto
  [b]o[/b]  phpdoc - for automating the documentation of my code
@@ -18,6 +19,8 @@ These are the things I tend to setup
 
 
 [h2]Approach (in detail):[/h2]
+
+[h3]my .htaccess file - to remove the annoying index.php from the URL[/h3]
 
 [h3]MY_Controller[/h3]
 
