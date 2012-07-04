@@ -141,7 +141,7 @@ $example = $this->view->render(TRUE) // assign to a variable[/code]
 [code]&lt;?php $header->render(); ?&gt;
 
 &lt;body&gt;
-   &lt;?php $menu->render(); ?&gt;
+   &lt;?php echo $menu; ?&gt;
    <div id="mainContent">
       &lt;?php echo $content; ?&gt;
    </div>
