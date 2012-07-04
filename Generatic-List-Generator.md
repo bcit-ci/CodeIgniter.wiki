@@ -56,6 +56,7 @@ Will generate (without the spaces/linebreaks):
 
 [b]The contents of"generate_list_helper.php" (updated november 20, 11:33 GMT)[/b]
 Bugfix (11/20): added a str_replace at the end that replaces any double added $option['link'], should be prevented but don't have the time to figure out a decent patch.
+Bugfix (12/10): moved the foreach loop for external functions within and outside classes, which now detects if the expected class is the current controller. Though it still wouldn't handle a class correctly for which the classname and the variablename within CI aren't the same. (for example: a model "Example" would be instantiated on $this->example)
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 function generate_list($resource, $options, $template)
@@ -68,6 +69,7 @@ function generate_list($resource, $options, $template)
     if (!isset($options['indent']))             $options['indent'] = '';
     if (!isset($options['link']))                 $options['link'] = '';
     if (!isset($options['ignore']))             $options['ignore'] = array();
+    if (!isset($options['selected']))            $options['selected'] = array();
     if (!isset($options['template_head']))         $options['template_head'] = '';
     if (!isset($options['template_foot']))         $options['template_foot'] = '';
     if (!isset($options['use_top_wrapper']))    $options['use_top_wrapper'] = true;
@@ -93,6 +95,29 @@ function generate_list($resource, $options, $template)
     {
         // create a temporary variable for each item
         $item_output = $template;
+        
+        // if there are methods set, replace their tags
+        if (count($options['functions']) > 0)
+        {
+            foreach($options['functions'] as $function)
+            {
+                $ci =& get_instance();
+                
+                if (method_exists($function[1], $function[0]))
+                {
+                    if (get_class($ci) == $function[1])
+                        $replace_value = $ci->$function[0]($options['level'], $options['current_alternate'], $item['id']);
+                    else
+                        $replace_value = $ci->$function[1]->$function[0]($options['level'], $options['current_alternate'], $item['id']);
+                    $item_output = str_replace('{'.strtoupper($function[0]).'}', $replace_value, $item_output);
+                }
+                elseif (function_exists($function[1]))
+                {
+                    $replace_value = $function[0]($options['level'], $options['current_alternate'], $item['id']);
+                    $item_output = str_replace('{'.strtoupper($function[0]).'}', $replace_value, $item_output);    
+                }
+            }
+        }
         
         // place the values in the item variable
         if (!is_array($item))
@@ -159,26 +184,6 @@ function generate_list($resource, $options, $template)
         // place the indent
         $item_output = str_replace('{INDENT}', str_repeat($options['indent'], $options['level']), $item_output);
         
-        // if there are methods set, replace their tags
-        if (count($options['functions']) > 0)
-        {
-            foreach($options['functions'] as $function)
-            {
-                $ci =& get_instance();
-                
-                if (method_exists($ci->$function[1], $function[0]))
-                {
-                    $replace_value = $ci->$function[1]->$function[0]($options['level'], $options['current_alternate']);
-                    $item_output = str_replace('{'.strtoupper($function[0]).'}', $replace_value, $item_output);
-                }
-                elseif (function_exists($function[1]))
-                {
-                    $replace_value = $function[0]($options['level'], $options['current_alternate']);
-                    $item_output = str_replace('{'.strtoupper($function[0]).'}', $replace_value, $item_output);    
-                }
-            }
-        }
-        
         // place the alternation
         if (is_array($options['alternate']) && !empty($options['alternate']))
         {
@@ -209,9 +214,9 @@ function generate_list($resource, $options, $template)
     // close the list with the list footer
     if ($options['level'] > 0 or $options['use_top_wrapper']) $output .= $options['template_foot'];
     
-    // remove any double "link"-s  -- IMPROVE THIS FIX, PREVENT FROM HAPPENING, happens at the end of a sublist when its last item is ignored
+    // remove any double "link"-s  -- IMPROVE THIS FIX, PREVENT FROM HAPPENING, happens at the end of a sublist when its ignored
     $output = str_replace($options['link'].$options['link'], $options['link'], $output);
-
+    
     // ... and return the output
     return $output;
 }
