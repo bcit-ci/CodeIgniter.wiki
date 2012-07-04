@@ -3,10 +3,12 @@
 The XML library is an XML parser. It currently has limited features, and is more of a helper library.
 
 [b]Features:[/b]
+
 - XML file loading
 - XML -> array parsing
 
 [b]Example Usage:[/b]
+
 [code]$this->load->library('xml');
 if ($this->xml->load('data/forms/login')) { // Relative to APPPATH, ".xml" appended
   print_r($this->xml->parse);
@@ -14,6 +16,7 @@ if ($this->xml->load('data/forms/login')) { // Relative to APPPATH, ".xml" appen
 [/code]
 
 [b]Library:[/b]
+
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /***
