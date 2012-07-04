@@ -263,9 +263,9 @@ The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your
 [i]Handling incoming form data, ->input->post .v. $_POST, that kind of thing[/i]
 
 [h3]Is there a way to cycle $this->input->post() items?[/h3]
-There are no CodeIgniter functions to do this, but you can accomplish this easily with a construct such as this one.  Note that [b]$foo[/b] is never used, its presence just allows us get to [b]$key[/b].  The result of this function is a [b]$safe_post_array[/b] that contains all posted data that has passed your own [url="/user_guide/libraries/input.html"]Input Class[/url] rules.
+There are no CodeIgniter functions to do this, but you can accomplish this easily with a construct such as this one.  The result of this function is a [b]$safe_post_array[/b] that contains all posted data that has passed your own [url="/user_guide/libraries/input.html"]Input Class[/url] rules.
 [code]
-foreach ($_POST as $key=>$foo)  {    // $foo is never actually used
+foreach (array_keys($_POST) as $key)  {
    $safe_post_array[$key] = $this->input->post($key);
    }
 [/code]
