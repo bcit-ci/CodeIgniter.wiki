@@ -222,7 +222,4 @@ Well, there you have it. I hope that this helps someone out there as it has save
 
 
 [[Category:Contributions::Libraries::Miscallenous]]
-[[Categories:Library]]
-[[Categories:Library::Community]]
-[[Categories:Library::Assets]]
 [[Category:Assets]]
