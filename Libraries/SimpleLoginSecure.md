@@ -6,6 +6,8 @@ Author: [url=http://dunae.ca]Alex Dunae[/url]
 
 SimpleLogin-Secure for Code Igniter is a modified version of [[Simplelogin | Anthony Graddy's Simplelogin library]]. In Anthony&rsquo;s words:
 
+[strong]This library is now maintained by Stéphane Bourzeix at [url=https://github.com/DaBourz/SimpleLoginSecure]https://github.com/DaBourz/SimpleLoginSecure[/url].[/strong]
+
   [quote]Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help.[/quote]
 
 There are three primary modifications to Anthony&rsquo;s original code.  Most importantly, SimpleLogin-Secure uses the [url=http://www.openwall.com/phpass/]phpass framework[/url] for secure, portable password hashing instead of straight [em]md5[/em] without a salt.  Secondly, SimpleLogin-Secure uses an e-mail address instead of a user name as the login key.  And finally, it adds [em]user_date[/em], [em]user_modified[/em] and [em]user_last_login[/em] date/time fields to the default install.
