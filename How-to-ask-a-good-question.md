@@ -13,25 +13,6 @@ Think of each heading as a check-list item - if it doesn't make sense, read the 
 
 
 
-[color=RED;font-size:200%;font-weight:bold]
-After you have your answer
-[/color]
-
-[color=BLACK;font-size:150%;font-weight:bold]
-Update your Subject field to include the string [SOLVED]
-[/color]
-
-[color=GREY;inherited;display:block;margin-left:1em]If someone has provided the answer, it makes this thread an important resource for future hunters of knowledge - make it easier for them by making it clear this thread contains an ANSWER!
-[/color]
-
-[color=BLACK;font-size:150%;font-weight:bold]
-Describe the solution to your problem
-[/color]
-
-[color=GREY;inherited;display:block;margin-left:1em]If you worked out an answer to your own question, then be sure to detail what you've done in the thread, for the same reasons as above - it makes life better for those that come after you.
-[/color]
-
-
 
 
 
@@ -138,4 +119,22 @@ Finally - be polite, be patient and remain open-minded
 [/color]
 
 [color=GREY;inherited;display:block;margin-left:1em]Yes, it's frustrating when things don't Just Work - we all know that, and we try to be Sensitive and Caring New-Age Types - but try to be patient with us, even if we're asking you to do things, or answer things, that don't make much sense to you at the time.  And always be open to the idea that you might learn a totally new approach to your problem - even if it means throwing away a lump of your code, making a change to your database, or modifying your basic design.
+[/color]
+
+[color=RED;font-size:200%;font-weight:bold]
+After you have your answer
+[/color]
+
+[color=BLACK;font-size:150%;font-weight:bold]
+Update your Subject field to include the string [SOLVED]
+[/color]
+
+[color=GREY;inherited;display:block;margin-left:1em]If someone has provided the answer, it makes this thread an important resource for future hunters of knowledge - make it easier for them by making it clear this thread contains an ANSWER!
+[/color]
+
+[color=BLACK;font-size:150%;font-weight:bold]
+Describe the solution to your problem
+[/color]
+
+[color=GREY;inherited;display:block;margin-left:1em]If you worked out an answer to your own question, then be sure to detail what you've done in the thread, for the same reasons as above - it makes life better for those that come after you.
 [/color]
