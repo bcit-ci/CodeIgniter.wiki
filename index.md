@@ -31,7 +31,6 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [url=/wiki/Libraries]Libraries[/url]
 [url=/wiki/Modifications]Modifications[/url]
 [url=/wiki/Plugins]Plugins[/url]
-[url=http://www.airarticles.com]article directory[/url]
 [/color][/style]
 
 
