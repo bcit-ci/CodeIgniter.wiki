@@ -1,4 +1,6 @@
 [[Category:Contributions::Libraries::HTML]]
+[[Category:Libraries::HTML]]
+[[Category:Libraries::HTML Table Extension]]
 
 
 [h3]Introduction[/h3]
