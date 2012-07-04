@@ -1,5 +1,5 @@
-[[Category:Helper]]
-[[Category:Helpers]]
+[[Category:Helper]] | [[Category:Helper::Community]] | [[Category:Helper::FlashNotice]]
+
 2007-10-27 [[File:FlashNotice_v1.0.zip]] - Uses PHP Sessions
 2008-01-27 [[File:FlashNotice_v1.1_.zip]] - Uses CI sessions and view file for display
 
@@ -22,8 +22,7 @@ FlashNotice::add("I'm bringin' sexy back", 'info');
 Use those throughout your app and the helper stores them all in a Session var 'FlashNotice'
 
 Then to display it in your view (preferably place this in a template header or something, so you only have to write it once)
-[code]
-// v1.0
+[code]// v1.0
 FlashNotice::display();
 
 // v1.1 - Optionally pass in the name of the FlashNotice view file you want to use
@@ -32,14 +31,12 @@ FlashNotice::display($viewFile)
 
 // if there are any messages it will compile and display them,
 // then destroy the Session var that stored them. 
-// otherwise it won't print anything to the page
-[/code]
+// otherwise it won't print anything to the page[/code]
 
 I have created a default look and feel for the display. To use it, just include the folder with the Css and images, and include the stylesheet in your html.
 v1.1 Additionally copy the included view file into your views folder
 
-[code]
-// v1.1 - FlashNotice View design code
+[code]// v1.1 - FlashNotice View design code
 // To get the messages in your custom design use the following code
 $CI = get_instance();
 $FlashNotice = $CI->session->userdata('FlashNotice');
@@ -55,11 +52,9 @@ foreach(FlashNotice::getTypes() as $type):
             
         endforeach;
     endif;
-endforeach;
-[/code]
+endforeach;[/code]
 
-[code]
-// jQuery example of making the close buttons work
+[code]// jQuery example of making the close buttons work
 $(document).ready(
     function()
     {
@@ -70,8 +65,7 @@ $(document).ready(
              });
         });
     }
-);
-[/code]
+);[/code]
 
 Hope some people find it useful.
 
