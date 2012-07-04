@@ -51,7 +51,7 @@ function valid_date()
         return FALSE;
      }
 }
-[/code
+[/code]
 
 [h3]Methods and properties[/h3]
 
