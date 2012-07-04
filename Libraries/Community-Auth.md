@@ -19,3 +19,9 @@ I have currently tested Community Auth:
 Please see my website for download:
 
 [url=http://auth.brianswebdesign.com]Community Auth[/url]
+
+
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
+
+[[Category:Contributions::Libraries::Authentication]]
