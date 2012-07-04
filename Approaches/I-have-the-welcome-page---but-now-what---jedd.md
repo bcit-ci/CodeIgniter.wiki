@@ -1,6 +1,5 @@
 [[Category:Approaches::I have the welcome page - but now what]]
 
-[color=green]Very much a work in progress - 20090824T1300GMT[/color]
 
 [h2]Overview:[/h2]
 
