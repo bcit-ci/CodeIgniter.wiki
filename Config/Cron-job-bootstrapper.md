@@ -2,7 +2,7 @@
 
 I've put together this simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
 
-[b][url=http://codeigniter.com/wiki/634a97f1a882ae03fd871f15f33e98ed/]Download[/url][/b]
+[[File:cron-1.1.zip]]
 
 Note: this file must have UNIX-style line breaks. If you try to run it and it complains "Invalid interpreter: /usr/bin/php^M" then you probably need to  [url=http://www.tech-recipes.com/unix_tips200.html]convert your line breaks[/url].
 
@@ -13,7 +13,6 @@ Note: this file must have UNIX-style line breaks. If you try to run it and it co
 /*
 |--------------------------------------------------------------
 | CRON JOB BOOTSTRAPPER
-| @author Jonathon Hill (jonathon AT compwright DOT com)
 |--------------------------------------------------------------
 |
 | This section is used to get a cron job going, using standard
@@ -31,7 +30,7 @@ Note: this file must have UNIX-style line breaks. If you try to run it and it co
 |
 */
 
-    define('CRON_CI_INDEX', 'index.php');   // Your CodeIgniter main index.php file
+    define('CRON_CI_INDEX', '/var/www/vhosts/intranet/index.php');   // Your CodeIgniter main index.php file
     define('CRON', TRUE);   // Test for this in your controllers if you only want them accessible via cron
 
 
@@ -87,8 +86,9 @@ Note: this file must have UNIX-style line breaks. If you try to run it and it co
 
 # Run CI and capture the output
     ob_start();
-    
-    require('index.php');           // Main CI index.php file
+
+    chdir(dirname(CRON_CI_INDEX));
+    require(CRON_CI_INDEX);           // Main CI index.php file
     $output = ob_get_contents();
     
     if(CRON_FLUSH_BUFFERS === TRUE) {
@@ -107,5 +107,4 @@ Note: this file must have UNIX-style line breaks. If you try to run it and it co
 echo "\n\n";
 
 ?&gt;
-
 [/code]
