@@ -1,3 +1,7 @@
+[[Category:Libraries]]
+[[Category:Libraries::Language]]
+[[Category:Libraries::Internationalization]]
+
 These methods should work from CI 1.7.2 and higher (maybe also lower)
 
 Version 0.9 (optimization tips are welcome, CI not in root is not tested)
