@@ -22,9 +22,14 @@ By now I only add templates for almost all Database Class Functions and some oth
 
 I'm expect for your suggestions.
 
-[url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]Download CI Template Library for ZStudio[/url]
+[url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]CI Template Library for ZStudio v1.0 (for CI 1.5.2)[/url]
 
-Suggestions:
-- include the most common helper functions (probably su for site_url(), bu for base_url(), anc for anchor(), ...)
-- shorten some of the names (ciconfig could be ciconf, cicontroller could be cicont, etc.) since programmers are lazy (especially framework users ;-))
-- include the CI version in the download's file name like zstudio_library_ci-1.5.2.zip (could be good if development of this library continues)
+What's new on CI Template Library for ZStudio v1.2:
+Included templates for most used helpers:
+ * Array Helper
+ * Cookie Helper
+ * Form Helper
+ * HTML Helper
+ * URL Helper
+Change some types like:
+ cicontroller now is cicont, cimodel now is cimod and some others
