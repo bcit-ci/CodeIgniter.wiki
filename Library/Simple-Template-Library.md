@@ -69,10 +69,9 @@ class Template {
 ?&gt;
 [/code]
 
-[h3]Views[/h3]
+[h3]SOURCE[/h3]
 
-
-[h4]about.php[/h4]
+[h4]application/views/about.php[/h4]
 [code]
 <h1>Small Template Library</h1>
 
@@ -81,18 +80,41 @@ class Template {
 <p><br />Page rendered in {elapsed_time} seconds</p>
 [/code]
 
-[h4]main.php[/h4]
+[h4]application/views/main.php[/h4]
 [code]
-<h1>Small Template Library</h1>
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;{title}&lt;/title&gt;
+&lt;style type="text/css"&gt;
+body {
+ background-color: #fff;
+ margin: 40px;
+ font-family: Lucida Grande, Verdana, Sans-serif;
+ font-size: 14px;
+ color: #4F5155;
+}
+h1 {
+ color: #444;
+ background-color: transparent;
+ border-bottom: 1px solid #D0D0D0;
+ font-size: 16px;
+ font-weight: bold;
+ margin: 24px 0 2px 0;
+ padding: 5px 0 6px 0;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
 
-<p>You just called your first template!</p>
+<div id="header">Header</div>
+<div id="content">{content}</div>
+<div id="header">Footer</div>
 
-<p><br />Page rendered in {elapsed_time} seconds</p>
+&lt;/body&gt;
+&lt;/html&gt;
 [/code]
 
-[h3]Controllers[/h3]
-
-[h4]home[/h4]
+[h2]application/controller/home.php[/h2]
 [code]
 &lt;?php
 
