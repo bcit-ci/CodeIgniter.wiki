@@ -118,3 +118,41 @@ Which looks like this:
 [[Image:gchart.png]]
 
 The Google Chart API is pretty awesome. The above really doesn't do it justice. You should read the [url=http://code.google.com/apis/chart/]Google documentation[/url].
+
+
+Here's a more complicated example:
+
+[code]&lt;?php 
+
+$encoded = extendedencode(array(3.6, 1, 2, 1.5, 4.0, 5.6, 2.3), &$maxvalue);
+$halfmaxvalue = $maxvalue / 2;
+$chart = <<< EOS
+     <img src="
+         http://chart.apis.google.com/chart?
+            cht=bvg
+            &chs=300x400
+            &chd=e:{$encoded}
+            &chts=b1946c,20
+            &chxt=x,x,y,y
+            &chxl;=
+                0:|Jan|Feb|Mar|Apr|May|June|July|
+                1:||Months||
+                2:|0|{$halfmaxvalue}|{$maxvalue}|
+                3:||||(in bazillions)|Traffic||
+            &chf=c,ls,0,FFFFFF,.5,EEEEEE,.5
+        "
+        alt="line graph of some dummy example data"
+    />
+EOS;
+
+print $chart;
+
+?&gt;[/code]
+
+
+The above code generate this url as the img src:
+[url=http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA]http://chart.apis.google.com/chart?cht=lc&chs=250x250&chd=e:AAKqVVgAqq1VA[/url]
+[url=http://chart.apis.google.com/chart?cht=bvg&chs=300x400&chd=e:mZKqVVQAqq7uYi&chts=b1946c,20&chxt=x,x,y,y&chxl=0:|Jan|Feb|Mar|Apr|May|June|July|1:||Months||2:|0|3|6|3:||||(in bazillions)|Traffic||&chf=c,ls,0,FFFFFF,.5,EEEEEE,.5]http://chart.apis.google.com/chart?cht=bvg&chs=300x400&chd=e:mZKqVVQAqq7uYi&chts=b1946c,20&chxt=x,x,y,y&chxl=0:|Jan|Feb|Mar|Apr|May|June|July|1:||Months||2:|0|3|6|3:||||(in bazillions)|Traffic||&chf=c,ls,0,FFFFFF,.5,EEEEEE,.5[/url]
+Which looks like this:
+
+[[Image:gchart2.png]]
