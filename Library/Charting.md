@@ -1,5 +1,5 @@
 [[Category:Charting]]
-[h3]Panaci A Charting Library[/h3]
+[h3]Panaci: A Charting Library[/h3]
 
 Panaci is an application library for CodeIgniter.
 
