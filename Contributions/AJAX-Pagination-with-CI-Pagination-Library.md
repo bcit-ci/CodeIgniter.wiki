@@ -1,5 +1,5 @@
 I have modified CI Pagination Class (system/libraries/Pagination.php) into an Ajax based pagination. The code is below:
-
+<code>
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -265,7 +265,7 @@ class CI_Pagination {
 // END Pagination Class
 ?&gt;
 
-
+</code>
 -------------
 USAGE EXAMPLE:
 -------------
