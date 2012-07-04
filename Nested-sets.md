@@ -45,6 +45,45 @@ I've started a forum topic for this package to help with providing feedback, cri
 
 [url=http://codeigniter.com/forums/viewthread/47671/]http://codeigniter.com/forums/viewthread/47671/[/url]
 
+[h3]Adjacency List Emulation[/h3]
+It's been mentioned a few times on the forum, so here are some sample queries to help emulate retrieving parent node data 'adjacency list' style (parentid, parentname etc). These queries use the included category_demo data to illustrate the technique. Naturally, you'll need to modify them to suit your own implementation / database schema
+
+Select parentid and parentname for each row in the tree
+[code]
+SELECT     cat.categoryname       AS name,
+           cat.categoryid,
+           parent.categoryname  AS parentname,
+           parent.categoryid        AS parentid
+
+FROM       categories_demo    AS cat
+
+           LEFT JOIN categories_demo AS parent
+           ON parent.leftval = (
+                SELECT           MAX(rel.leftval)
+                FROM             categories_demo AS rel
+                WHERE            rel.leftval < cat.leftval AND rel.rightval > cat.rightval
+            )
+
+ORDER BY cat.leftval ASC;
+[/code]
+
+
+Get the level (depth) of each node
+[code]
+
+SELECT     cat.categoryname,
+           cat.categoryid,
+          (COUNT(parent.categoryname) - 1) AS depth
+FROM       categories_demo AS cat,
+           categories_demo AS parent
+WHERE      cat.leftval BETWEEN parent.leftval AND parent.rightval
+GROUP BY   cat.categoryid
+ORDER BY   cat.leftval;
+
+[/code]
+
+
+
 [h3][strong]Errata[/strong][/h3]
 PHP4.x users will need to modify the private function declarations at the bottom of Nested_sets_model.php by removing the "private" keyword. 
 
@@ -62,6 +101,10 @@ function _setNewNode()
     ...
 }
 [/code]
+
+[h3]Further Reading[/h3]
+[url=http://dev.mysql.com/tech-resources/articles/hierarchical-data.html]Excellent article on MySQL.com[/url]
+
 
 [h3]Credits[/h3]
 Author: thunder
