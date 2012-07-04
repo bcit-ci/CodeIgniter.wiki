@@ -43,7 +43,7 @@ $config['lang_ignore'] = TRUE;
 * Adds a language identifier prefix to all site_url links
 * 
 * @copyright     Copyright (c) 2011 Wiredesignz
-* @version         0.26
+* @version         0.27
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -78,6 +78,9 @@ class MY_Lang extends CI_Lang
         
         /* get the language abbreviation from uri */
         $uri_abbr = $URI->segment(1);
+
+        /* adjust the uri string leading slash */
+        $URI->uri_string = preg_replace("|^\/?|", '/', $URI->uri_string);
         
         if ($lang_ignore) {
             
