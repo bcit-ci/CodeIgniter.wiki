@@ -25,6 +25,7 @@ Suggestions:
  [b]o[/b]  [color=grey]Basic user authentication system - perhaps using thody's user-library as base[/color]
 
 
+[color=purple][b]Note to would-be contributors[/b] - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.[/color]
 
 
 
