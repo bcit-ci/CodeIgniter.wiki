@@ -1,3 +1,4 @@
+[[Category:Contributions::Applications::Event Calendar]]
 <h3><a href="http://www.okadadesign.no/blog/?p=595">Full Article here</a></h3>
 <h3><a href="http://www.box.net/shared/1dxsp7m7al">Download Files</a></h3>
 <a href="http://iambari.com/2009/05/05/create-an-event-calendar-using-php-and-jquery/">This blog</a> inspired me to make an event calendar using Codeigniter. You can download <a href="http://dl.getdropbox.com/u/761758/eventcal.zip">Bari's source files here</a>. Please unzip it and save them. We are going to use them later. 
@@ -10,6 +11,5 @@ If you want to know how to install it, please read <a href="http://www.kaydoo.co
 2. Add links to individula calendar</li>
 3. Clicking a pop up which has details take you to a edit page</li>
 ...
-...
-...
+
 <h3><a href="http://www.okadadesign.no/blog/?p=595">Continue Reading</a></h3>
