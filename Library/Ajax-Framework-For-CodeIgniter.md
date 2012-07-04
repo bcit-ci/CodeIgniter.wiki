@@ -174,7 +174,7 @@ As of version 5.0-beta, By default the minified version of cjax.js is invoked, b
 Simply include file in the head of your HTML document:
 [code]cjax/core/js/cjax-[version].min.js[/code]
 
-Replace [version] with the current  version of the framework you are using (for full version none minified remove the '.min' suffix.
+Replace [version] with the current  version of the framework you are using (for full none minified version remove the '.min' suffix).
 
 
 <h3>Event Request</h3>
