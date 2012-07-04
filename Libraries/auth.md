@@ -82,7 +82,7 @@ for use in controllers or as a helper method, i.e. isValidUser() in views.
 [h2]Download[/h2]
 Library: [[File:auth.zip]]
 SQL: [[File:auth_mysql.txt]]
-
+SQL(Postgres): [[File:auth_pg.zip]]
 [h2]Links[/h2]
 The relevant [strike][url=http://www.codeigniter.com/forums/viewthread/2586/]forum thread[/url][/strike] forum threads are [url=http://codeigniter.com/forums/viewthread/45791/P75/#225431]here[/url] and perhaps [url=http://codeigniter.com/forums/viewthread/47119/]here[/url].
 
