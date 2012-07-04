@@ -93,7 +93,7 @@ class Apps
 
 [h3]Part 2: Load Zend AMF and create a Remoting Class[/h3]
 
-[b](A)[/b] In your application directory, create a new controller called "remote.php" and implement Zend AMF by loading the server class and creating a new AMF Server object.  In the setClass method, use "$this" so the server knows to implements the requested method using those found in the Remote controller itself.  
+[b](A)[/b] In your application directory, create a new controller called "remote.php" and implement Zend AMF by loading the server class and creating a new AMF Server object.  In the setClass method, use "$this" so the server knows to find the requested method in the Remote controller itself.  
 
 Then call the handle() method which will process the incoming AMF request and return the data to your Flash application.  At this point you should also be able to point your browser to this controller and receive the message "Zend AMF Endpoint" which lets you know that everything is running as expected.
 
