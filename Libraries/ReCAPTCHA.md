@@ -249,6 +249,31 @@ $this->load->library('recaptcha');
 $data = array(
   'captcha' => $this->recaptcha->recaptcha_get_html()
 );
+
+
+// Add the following to regular form validation Rules 
+$rules = array(
+  'recaptcha_response_field'=>'required|callback_check_captcha'
+);
+
+$this->validation->set_rules($rules);
+
+
+// Function to check to see if captcha is correctly submitted
+
+function check_captcha($val) {
+  $this->recaptcha->recaptcha_check_answer($_SERVER["REMOTE_ADDR"],$this->input>post('recaptcha_challenge_field'),$val);
+  if ($this->recaptcha->is_valid) {
+    return true;
+  } else {
+    $this->validation->set_message('check_captcha','Incorrect Security Image Response');
+    return false;
+  }
+}
+
+
+
+// Load the view and $data as per normal
 $this->load->view('view_name',$data);
 [/code]
 
