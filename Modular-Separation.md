@@ -21,7 +21,7 @@ I would like to start with pointing out that you are still able to use models, v
 
 Modules must be placed in the /application/modules/ folder. A module is a folder (the foldername is the name of the module) containing folders for models, views, controllers and other resources. These are not required and you do not have to add folders for e.g. models if you are not including any models in the module.
 
-Just to make sure we are clear on the folderstructure, he is an example:
+Just to make sure we are clear on the folderstructure, here is an example:
 [code]
 system
   application
@@ -47,7 +47,7 @@ system
 [/code]
 
 [h2]Usage[/h2]
-Now, all you have to do in order to load a resource from the current module, is, well, what you have always done. CodeIgniter will automaticly look for the requested resource in your module folder first.
+Now, all you have to do in order to load a resource from the current module, is, well, what you have always done. CodeIgniter will automatically look for the requested resource in your module folder first.
 
 But what if the resource is located in another module, you may ask? Simply, add its name as the last argument of one of the loader methods and that will do the trick. But since most of those methods have additional arguments that are not commonly used, I have also made special module-methods where the name of the module is the first argument (following by all the standard arguments). The following methods have been added:
 [h3]$this->load->module_library()
