@@ -10,305 +10,160 @@ This helper can actualy :
 
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
-
  * CodeIgniter
-
  *
-
  * An open source application development framework for PHP 4.3.2 or newer
-
  *
-
  * @package        CodeIgniter
-
  * @author        Rick Ellis
-
  * @copyright    Copyright (c) 2006, EllisLab, Inc.
-
  * @license        http://www.codeignitor.com/user_guide/license.html
-
  * @link        http://www.codeigniter.com
-
  * @since        Version 1.0
-
  * @filesource
-
  */
-
-
 
 // ------------------------------------------------------------------------
 
-
-
 /**
-
  * CodeIgniter bbCode Helpers
-
  *
-
  * @package        CodeIgniter
-
  * @subpackage    Helpers
-
  * @category    Helpers
-
  * @author        Santoni Jean-André
-
  */
-
-
 
 // ------------------------------------------------------------------------
 
 /**
-
  * JS Insert bbCode
-
  *
-
  * Generates the javascrip function needed to insert bbcodes into a form field
-
  *
-
  * @access    public
-
  * @param    string    form name
-
  * @param    string    field name
-
  * @return    string
-
  */    
 
 function js_insert_bbcode($form_name = '', $form_field = '')
-
 {
-
-return <<<EOF
-
-
-
+    return <<<EOF
     function insert_bbcode(bbopen, bbclose)
-
     {
-
         var input = window.document.{$form_name}.{$form_field};
-
         input.focus();
-
         
         /* for Internet Explorer )*/
-
         if(typeof document.selection != 'undefined')
-
         {
-
             var range = document.selection.createRange();
-
             var insText = range.text;
-
             range.text = bbopen + insText + bbclose;
-
             range = document.selection.createRange();
-
             if (insText.length == 0)
-
             {
-
                 range.move('character', -bbclose.length);
-
             }
-
             else
-
             {
-
                 range.moveStart('character', bbopen.length + insText.length + bbclose.length);
-
             }
-
             range.select();
-
         }
-
         
         /* for newer browsers like Firefox */
 
         else if(typeof input.selectionStart != 'undefined')
-
         {
-
             var start = input.selectionStart;
-
             var end = input.selectionEnd;
-
             var insText = input.value.substring(start, end);
-
             input.value = input.value.substr(0, start) + bbopen + insText + bbclose + input.value.substr(end);
-
             var pos;
-
             if (insText.length == 0)
-
             {
-
                 pos = start + bbopen.length;
-
             }
-
             else
-
             {
-
                 pos = start + bbopen.length + insText.length + bbclose.length;
-
             }
-
             input.selectionStart = pos;
-
             input.selectionEnd = pos;
-
-        }
-        
+        }    
 
         /* for other browsers like Netscape... */
-
         else
-
         {
-
             var pos;
-
             var re = new RegExp('^[0-9]{0,3}$');
-
             while(!re.test(pos))
-
             {
-
                 pos = prompt("insertion (0.." + input.value.length + "):", "0");
-
             }
-
             if(pos > input.value.length)
-
             {
-
                 pos = input.value.length;
-
             }
-
             var insText = prompt("Veuillez taper le texte");
-
             input.value = input.value.substr(0, pos) + bbopen + insText + bbclose + input.value.substr(pos);
-
         }
-
     }
-
-
-
 EOF;
-
 }
 
 // ------------------------------------------------------------------------
 
-
-
 /**
-
  * Parse bbCode
-
  *
-
  * Takes a string as input and replace bbCode by (x)HTML tags
-
  *
-
  * @access    public
-
  * @param    string    the text to be parsed
-
  * @return    string
-
  */    
 
 function parse_bbcode($t)
-
 {
-
     // horizontal bar
-
     $t=str_replace("[/]", "<hr width=\"100%\" size=\"1\" />", $t);
-
     $t=str_replace("[hr]", "<hr width=\"100%\" size=\"1\" />", $t);
 
-
-
     // bold
-
     $t=str_replace("[b]", "<strong>", $t);
-
     $t=str_replace("[/b]", "</strong>", $t);
 
-
-
     // italic
-
     $t=str_replace("[i]", "<em>", $t);
-
     $t=str_replace("[/i]", "</em>", $t);
 
-
-
     // underline
-
     $t=str_replace("[u]", "<u>", $t);
-
     $t=str_replace("[/u]", "</u>", $t);
-
-
 
     // quotes
     for ($i = 1; $i <= 5; $i++) // loop for imbricated quotes
     {
-
         $regQuoteSimple="\[q\] ?([^\[]*) ?\[/q\]";
-
         $regQuoteEtendu="\[q ?=([^\[]*) ?] ?([^]]*) ?\[/q\]";
-
         if (ereg($regQuoteSimple, $t)) $t=ereg_replace($regQuoteSimple, "<blockquote>\\1</blockquote>", $t);
-
         else $t=ereg_replace($regQuoteEtendu, "<blockquote cite=\"\\1\">\\2</blockquote>", $t);
-
     }
 
-    
-
     // center
-
     $t=str_replace("[center]", "<div style=\"text-align: center\">", $t);
-
     $t=str_replace("[/center]", "</div>", $t);
 
-
-
     // right
-
     $t=str_replace("[right]", "<div style=\"text-align: right\">", $t);
-
     $t=str_replace("[/right]", "</div>", $t);
 
-
-
     // justify
-
     $t=str_replace("[justify]", "<div style=\"text-align: justify\">", $t);
-
     $t=str_replace("[/justify]", "</div>", $t);
-
-
 
     // color
 
