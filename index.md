@@ -1,10 +1,10 @@
-[b]Quickstart[/b] - [url=/wiki/Applications]Applications[/url] | [url=/wiki/Helpers]Helpers[/url] | [url=/wiki/Languages]Languages[/url] | [url=/wiki/Libraries]Libraries[/url] | [url=/wiki/Modifications]Modifications[/url] | [url=/wiki/Plugins]Plugins[/url] | [url=/wiki/Approaches]Approaches[/url]
+[b][i]Quickstart[/i][/b] ::: [url=/wiki/Applications]Applications[/url] :: [url=/wiki/Approaches]Approaches[/url] :: [url=/wiki/Helpers]Helpers[/url] :: [url=/wiki/Languages]Languages[/url] :: [url=/wiki/Libraries]Libraries[/url] :: [url=/wiki/Modifications]Modifications[/url] :: [url=/wiki/Plugins]Plugins[/url]
 
 
-[h3]Welcome![/h3]
-Welcome to the CodeIgniter Wiki!
 
-Search, browse, add, subscribe to the feeds; the wiki is yours to use to add to your own knowledge and share your knowledge with others!
+[h3]Welcome to the CodeIgniter Wiki[/h3]
+
+Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to
 
 The wiki is intended as a source of contribution for the members, and by the members.  Articles are added, categorized, and modified by the community, with only light moderation by EllisLab staff.
 
