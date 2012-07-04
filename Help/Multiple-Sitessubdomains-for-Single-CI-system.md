@@ -6,7 +6,7 @@ take this naming convention:
 make some folders as follows
 1- [root]/CommonCI : here you copy all system folder's content here. can remove application folder from here
 2- [root]/Application_1 : This is your one application you want for any domain or for root. this directory contains the data of your application folder ie controllers, models, views etc. 
-3- [root]/Application_1 : This is your one application you want for any domain or for root. this directory contains the data of your application folder ie controllers, models, views etc. 
+3- [root]/Application_2 : This is your one application you want for any domain or for root. this directory contains the data of your application folder ie controllers, models, views etc. 
 4- [root]/index.php : this is the file which is available in system folder. place it here.
 5- [root]/subdomain_folder : this is what you want as multiple subdomains sharing one CI.
 6- [root]/subdomain_folder/index.php : the same index.php from system folder to be here.
@@ -23,6 +23,10 @@ for [root]/subdomain_folder/index.php
        $application ="./" if you want every subdomains to have their application not common or if your subdomains contains the data of the application folder in itself.
 
 by this relative path (from the index.php) you can use any application being common in all or in certain while different for any other.
+
+bythis method you even can have site address as
+http://www.yoursite.com/yourclientsubdomains/index.php/controller/function
+
 
 Enjoy
 
