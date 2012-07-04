@@ -206,7 +206,18 @@ $results = $this->Person->find_all_by_first_name('John', $data);
 By passing in an array of additional query modifiers (WHERE clauses), we can be more precise with our result set - here we will get back an array of all records for people named John, over the age of 30, living in the UK.
 
 [code]
+$pages = $this->Page->find_and_limit_by(10, 10);
+[/code]
 
+The [b]find_and_limit_by()[/b] function is what you need when you're working with paging result sets. If you are paging through a subset of records, you'll need to pass in the query as well:
+
+[code]
+$data = array(
+    'title' => 'Untitled document'
+);
+$untitled_pages = $this->Page->find_and_limit_by(10, 10, array(
+    $data
+));
 [/code]
 
 [h3]What else does ActiveRecord do?[/h3]
@@ -226,6 +237,8 @@ function view($name)
     }
 }
 [/code]
+
+[h3]Administrative functions - Create and Delete[/h3]
 
 
 
