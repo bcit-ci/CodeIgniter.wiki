@@ -2,4 +2,4 @@ I found a bug in the Router class and on further inspection I thought the class 
 
 See http://codeigniter.com/forums/viewthread/184155/ for the bug details.
 
-[[File:Router.zip]]
+[[File:RouterTweaks-v0.1.zip]]
