@@ -1,6 +1,6 @@
 [[Category:Library::Template Engine]] | [[Category:Library::Community]]
 [h3]Introduction[/h3]
-On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using code ingniter it is sometimes easier to rip. Than to learn. 
+On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using codeigniter it is sometimes easier to rip. Than to learn. 
 
 When I started using CI I thought it would be easy to have only one view. But I never realised how many times you include a page into an other one. So it was time to create an solution  which will be help me out. Stop including and use the CI way!
 
