@@ -16,12 +16,7 @@ Native Session makes good use of PHP’s native session handling abilities, but 
 [b]Download on BitBucket: [/b] 
  <a href='https://bitbucket.org/Molchy/ndb-session-class-for-codeigniter/downloads'>LINK</a>.
 
-&lt;form action="https://www.paypal.com/cgi-bin/webscr" method="post"&gt;
-&lt;input type="hidden" name="cmd" value="_s-xclick"&gt;
-&lt;input type="hidden" name="hosted_button_id" value="AETGN3YLCJRZC"&gt;
-&lt;input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!"&gt;
-<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-&lt;/form&gt;
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=U5MC2DXW7WJQU"><img src="https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif" alt="Support development" /></a>
 
 [h2]Overview[/h2]
 
