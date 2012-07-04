@@ -7,7 +7,8 @@ Here's my sIFR helper.
 &lt;link rel="stylesheet" href="&lt;?php echo base_url(); ?&gt;statics/sifr/sIFR-screen.css" type="text/css" media="screen" /&gt;
 &lt;link rel="stylesheet" href="&lt;?php echo base_url(); ?&gt;statics/sifr/sIFR-print.css" type="text/css" media="print" /&gt;
     
-[removed][removed]
+&lt;script src="&lt;?php echo base_url(); ?&gt;statics/sifr/sifr.js" type="text/javascript"&gt;&lt;/script&gt;
+
 [/code]
 
    - You can change this line to specify your path for your swf-font, in sifr_helper.php.
