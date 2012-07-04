@@ -31,8 +31,8 @@ $this->curl->simple_post('controller/method', array('foo'=>'bar'));
 // Set advanced options in simple calls
 // Can use any of these flags http://uk3.php.net/manual/en/function.curl-setopt.php
 
-$this->curl->simple_get('http://example.com', array(CURLOPT_PORT => 8080);
-$this->curl->simple_post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFERSIZE => 10);
+$this->curl->simple_get('http://example.com', array(CURLOPT_PORT => 8080));
+$this->curl->simple_post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFERSIZE => 10));
 [/code]
 
 
