@@ -1,7 +1,6 @@
 By default code ignitors $_GET is unset. What do you do if you want to have the ease of query strings and uri segments at the same time, without having to optionary enable query strings? Try this simple helper function. 
 
-Create a simple helper and call it request. Use this function:
-[code]
+Create a simple helper and call it request. Use this function:[code]
 function getRequests() 
 { 
     //get the default object 
