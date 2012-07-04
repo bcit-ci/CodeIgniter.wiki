@@ -29,7 +29,7 @@ It might solve problems like:
 
 The downsides are:
 - It’s harder to keep track of your cache: when to delete and when to reuse. But that’s what the library is all about: it doesn’t have a build-in mechanism for managing cache which means more freedom to use it as you please.
-- Of course it's not really caching the code but the ouput, which means that in reusing cache you also have to reuse the code which generates it.
+- Of course it's not really caching the code but the output, which means that in reusing cache you also have to reuse the code which generates it.
 
 [b]FUNCTION OVERVIEW[/b]
 [i]$this->mp_cache->get($filename)[/i]
@@ -48,7 +48,7 @@ Deletes the full cache if no $dirname is set. Deletes a subdirectory and everyth
 [b]INSTALLATION REQUIREMENTS[/b]
 - Just put the library code in a file [i]MP_Cache.php[/i] and put it in your [i]application/libraries[/i] directory.
 - You can load the library with [i]$this->load->library('MP_Cache')[/i]
-- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory. For example:[code]$config['mp_cache_dir'] = APPPATH.'mp_cache/';[/code]
+- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory relative to your application directory. For example:[code]$config['mp_cache_dir'] = APPPATH.'mp_cache/';[/code]
 
 [b]THE LIBRARY[/b]
 Credit goes to the CodeIgniter folks, most of the code was copy-pasted from the Output class & the DB Cache files.
