@@ -5,9 +5,13 @@ You should be able to take any CodeIgniter application and place it into a modul
 
 [h3]Features[/h3]
 
-All module controllers are accessible from the URL via module/controller/method or simply module/method if the module and controller names match. 
- 
-If you add the _remap() method to your controllers you can prevent unwanted access to them and redirect or flag an error as you like. 
+- Modules can be stored in several locations by modifying MY_Router.php
+- Each module may contain a config/routes.php file where routing and a default controller can be defined for that module.
+- $route['404'] can be set in application/routes.php to send all 404 requests to a certain module.
+- Controllers may be loaded from application/controllers.
+- Controllers may also be loaded from module/controllers.
+- All module controllers are accessible from the URL via module/controller/method or simply module/method if the module and controller names match. 
+- You can still use _remap() in your controllers
 
 [h3]Module Directory Structure[/h3]
 [[Image:hmvc_structure.gif]]
