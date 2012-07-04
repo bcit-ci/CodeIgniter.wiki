@@ -1,4 +1,4 @@
-[[Category:Config]], [[Category:Config::Intergration]], [[Category:Config::Community]]
+[[Category:Config]] | [[Category:Config::Intergration]] | [[Category:Config::Community]]
 
 This is an easy way to integrate Amfphp with CI, without the need to modify core libraries by using hooks. This article is an expansion of my [url=http://codeigniter.com/forums/editreply/385743/]forum post here[/url] . 
 
