@@ -3,8 +3,9 @@
 
 [b]Current Version: [url=http://ciex.levallois.biz/downloads/]0.9 beta (download here)[/url][/b]
 
+CIEX (CI EXtended) is a PHP framework based on CI which includes by default an extremely light-weight ORM (object-relational mapping).
 
-The goal of CIEX is to extend what we think CI has missed, and to add some implementations which we think is useful to everyone for everyday use.
+The goal of CIEX is to extend what we think CI has missed, and to add some implementations which we think is useful to everyone for everyday use, whilst still keeping the flexibility of CI as much as possible.
 
 [u][url=http://ciex.levallois.biz/forum/]We love feedback[/url][/u], and we will base our features in the future heavily on what feedback we get, assuming it is practical and reasonable. So please provide any feedback on any new features you would like to see in the next release(s)!
 
