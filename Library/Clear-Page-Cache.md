@@ -20,7 +20,7 @@ For flashdata, call it before you redirect:
 [code]
 $this->clear_page_cache($newURI);
 $this->session->flashdata('logout','Laters!');
-redirect('welcome/index');
+redirect($newURI);
 [/code]
 
 [code]
