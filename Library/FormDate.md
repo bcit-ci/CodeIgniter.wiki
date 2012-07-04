@@ -29,7 +29,7 @@ $formdate->year['end'] = 2006;
 $formdate->month['values'] = 'numbers';[/code]
 
 Make formdate available in the view
-[code]$data['formdate'] = $formdata;
+[code]$data['formdate'] = $formdate;
 $this->load->view('index', $data);[/code]
 
 Display in view
