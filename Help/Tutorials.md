@@ -1,3 +1,4 @@
+[[Category:Links::Tutorials]]
 [h4]Official video tutorials[/h4]
 * [url=http://codeigniter.com/tutorials/watch/intro/]Hello World! Introduction to Code Igniter[/url]
 * [url=http://codeigniter.com/tutorials/watch/blog/]Create a Blog in 20 Minutes[/url]
