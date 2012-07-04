@@ -2,6 +2,7 @@
 [b]Forum Thread:[/b] [url=http://codeigniter.com/forums/viewthread/144755/]http://codeigniter.com/forums/viewthread/144755/[/url]
 [b]Project on Google Code:[/b] [url=http://code.google.com/p/a3m/]http://code.google.com/p/a3m/[/url]
 [b]Author's web:[/b] [url=http://www.sirwan.me/a3m]http://www.sirwan.me/a3m[/url]
+[b]Demo:[/b] [url=http://it.euphoriatwentythree.com/projects/a3m/]See A3M Demo[/url]
 
 [h2]Description[/h2]
 A3M is a CodeIgniter Module that leverages on bleeding edge web technologies like OpenID and OAuth to create a user-friendly user experience for Account Authentication & Authorization.
@@ -46,7 +47,6 @@ Installation Steps
 4. In module config, turn on reCAPTCHA (optional)
 5. In module config, turn on SSL (optional)
 
-
 [h2]Change Log[/h2]
 [h3]v0.6[/h3]
 [b]1.[/b] Linked Accounts
@@ -67,8 +67,6 @@ Installation Steps
 [b]1.[/b] Uses phpass to hash passwords
 [b]2.[/b] Signin with Google, Yahoo, AOL, MySpace and OpenID
    - with support for SREG, AX and PAPE
-
-
 
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
