@@ -8,6 +8,7 @@ Unlike other libraries and the native CI view loader, this view object does not 
 [h3]Source[/h3]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+
 /**
  * View Object
  * 
@@ -16,7 +17,7 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * Allows a plugin or module object to render a partial.
  * 
  * @copyright    Copyright (c) Wiredesignz 2010-11-01
- * @version     0.2
+ * @version     0.3
  * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -38,10 +39,10 @@ Unlike other libraries and the native CI view loader, this view object does not 
  **/
 class View
 {
-    public $layout;
-    private static $partials = array(), $vars = array();
+    public static $vars = array();
+    public $layout, $partials = array();
     
-    public function __construct($config = NULL) /* assign a template & data */
+    public function __construct($config = NULL) /* uses application/config/view.php */
     {
         if (is_array($config)) 
         {
@@ -50,29 +51,29 @@ class View
         }
     }
        
-    public function load($view, $config = NULL) /* add a partial & data */
+    public function load($view, $config = NULL) /* add a partial & config */
     {
-        if ( ! isset(self::$partials[$view]))
+        if ( ! isset($this->partials[$view]))
         {
-            self::$partials[$view] = (is_object($config)) ? $config : new self($config);
+            $this->partials[$view] = (is_object($config)) ? $config : new self($config);
         }
         
-        return self::$partials[$view];
+        return $this->partials[$view];
     }
     
-    public function __set($partial, $template = NULL)
+    public function __set($partial, $config = NULL)
     {
-        return $this->load($partial, $template);
+        return $this->load($partial, $config);
     }
     
-    public function set($var, $value = NULL) /* store data for this view */
+    public function set($var, $value = NULL) /* store static data for views */
     {
         ($var) ? (is_array($var)) ? self::$vars = self::$vars + $var : self::$vars[$var] = $value : NULL;
     }
 
     public function __get($partial)
     {
-        return (isset(self::$partials[$partial])) ? self::$partials[$partial] : NULL;
+        return (isset($this->partials[$partial])) ? $this->partials[$partial] : NULL;
     }
         
     public function get($var = NULL) /* returns data value(s) */
@@ -87,9 +88,9 @@ class View
     
     public function render($render = FALSE) /* render the view */
     {
-        $ci = CI_Base::get_instance();    
-    
-        $ci->load->vars(self::$partials);
+        $ci = CI_Base::get_instance();
+        
+        $ci->load->vars($this->partials);
         
         if ($this->layout)
         {
@@ -99,7 +100,7 @@ class View
         {
             ob_start();
             
-            foreach(self::$partials as $partial) 
+            foreach($this->partials as $partial) /* render partials */
             {
                 $partial->render();
             }
