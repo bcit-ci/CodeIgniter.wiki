@@ -1,9 +1,9 @@
 [[Category:Libraries::Session]]
 
-A MY_Session that includes a method to remove session cookie when browse closes.
-
+A MY_Session that includes a method to create a session cookie that expires when browse closes.
 
    * Create MY_Session.php in your system\application\libraries folder and paste the following code.
+
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -14,18 +14,22 @@ A MY_Session that includes a method to remove session cookie when browse closes.
 */
 class MY_Session extends CI_Session {
     
-      /**
-     * Cookie Monster eats up the session cookie just before browser closes!
+    // ------------------------------------------------------------------------
+
+    /**
+     * Cookie Monster eats up the session cookie just before browser closes if he's awake!
      *
-     * Okay, fine! It works by creating a cookie that tells CI_Session to
-     * create session cookies that expire when the browser closes
+     * Okay, fine! It works by creating a cookie that tells CI_Session
+     * to create session cookies that expire when the browser closes
      *
      * @access    public
      * @return    void
      */
-    function create_cookie_monster()
+    function cookie_monster($asleep)
     {
-        setcookie($this->sess_cookie_name.'_cm', '*munch*', 0, $this->cookie_path, $this->cookie_domain, 0);
+        $asleep ?
+            setcookie($this->sess_cookie_name.'_cm', 'true', 0, $this->cookie_path, $this->cookie_domain, 0) :
+                setcookie($this->sess_cookie_name.'_cm', 'false', 0, $this->cookie_path, $this->cookie_domain, 0);
         $this->sess_time_to_update = -1;
         $this->sess_update();
     }
@@ -36,7 +40,6 @@ class MY_Session extends CI_Session {
      * Write the session cookie
      *
      * @access    public
-     * @param    string
      * @return    void
      */
     function _set_cookie($cookie_data = NULL)
@@ -63,8 +66,8 @@ class MY_Session extends CI_Session {
         setcookie(
                     $this->sess_cookie_name,
                     $cookie_data,
-                    // determine if session cookie expires on browser close
-                    isset($_COOKIE[$this->sess_cookie_name.'_cm']) ? 0 : $this->sess_expiration + time(),
+                    // if cookie monster exist and is awake, generate a session cookie that expires on browser close
+                    isset($_COOKIE[$this->sess_cookie_name.'_cm']) && $_COOKIE[$this->sess_cookie_name.'_cm'] == 'true' ? 0 : $this->sess_expiration + time(),
                     $this->cookie_path,
                     $this->cookie_domain,
                     0
@@ -85,8 +88,5 @@ class MY_Session extends CI_Session {
    * In your controller, call create_cookie_monster
 
 [code]
-if ( ! $this->input->post('remember_me')) 
-{
-    $this->session->create_cookie_monster();
-}
+    $this->session->create_cookie_monster($this->input->post('remember_me') ? FALSE : TRUE);
 [/code]
