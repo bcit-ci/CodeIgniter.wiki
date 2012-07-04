@@ -97,6 +97,8 @@ The language setting $config['language'] in config.php is not used, use this con
 
 [code]
 
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
 // instead "dutch" you can also use "nl_NL" ("english" > "en_UK") etc.
 // don't forget to change the folder names in languages also
 // if you want to use this also as http://domain.com/nl_NL/...
@@ -133,6 +135,9 @@ $config['country_languages']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en'
 // debug if line is not found as [line]
 
 $config['language_debug']        = TRUE;
+
+/* End of file language.php */
+/* Location: ./system/application/config/language.php */
 
 [/code]
 
