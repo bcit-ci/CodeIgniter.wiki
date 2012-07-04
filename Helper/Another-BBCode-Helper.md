@@ -364,3 +364,31 @@ function _get_bbcode_array()
     return $bbcode;
 }
 ?&gt;[/code]
+
+And here is the config/bbcode.php file :
+
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+/*
+| -------------------------------------------------------------------
+| BBCODE
+| -------------------------------------------------------------------
+| This file contains an array of bbcode for use with the bbcode helper.
+|
+*/
+
+$bbcode = array(
+
+//    name                onClick
+
+    "b"            =>        "[removed]insert_bbcode('[b]', '[/b]');return(false)",
+    "i"            =>        "[removed]insert_bbcode('[i]', '[/i]');return(false)",
+    "u"            =>        "[removed]insert_bbcode('[u]', '[/u]');return(false)",
+    "center"        =>        "[removed]insert_bbcode('[center]', '[/center]');return(false)",
+    "right"        =>        "[removed]insert_bbcode('[right]', '[/right]');return(false)",
+    "justify"        =>        "[removed]insert_bbcode('[justify]', '[/justify]');return(false)",
+    "quote"        =>        "[removed]insert_bbcode('[q=AUTHOR]', '[/q]');return(false)",
+    "img"        =>        "[removed]insert_bbcode('[img]', '[/img]');return(false)",
+    "url"        =>        "[removed]insert_bbcode('[url=]', '[/url]');return(false)",
+    "email"        =>        "[removed]insert_bbcode('[email=]', '[/email]');return(false)"
+        );
+?&gt;[/code]
