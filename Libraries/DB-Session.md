@@ -44,7 +44,6 @@ PRIMARY KEY (session_id)
 [h3]4/ Installing the package[/h3]
 
 Just get the zip [[File:db_sessions.zip]] .
-If you are using CI 1.5 then you can use [[File:Session.php]]
 
 
 Move the file DB_Session.php in your "application/libraries" directory, and the file init_db_session.php inside you "application/init" directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
