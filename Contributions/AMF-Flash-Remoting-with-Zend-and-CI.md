@@ -104,8 +104,8 @@ class Remote extends Controller
     
     function index()
     {
-        $classes = array("Zend/Amf/Server");
-        $this->load->library("Apps",$classes);
+        $this->load->library("Apps");
+        $this->apps->load("Zend/AMF/Server");
         
         $server = new Zend_Amf_Server();
         $server->setClass($this);
@@ -116,6 +116,41 @@ class Remote extends Controller
     {
         $data = array(1,2,3,4,5);
         return $data;
+    }
+}
+[/code]
+
+Optionally, you can load a model as the server class.  This works well if you want to use a single controller to both display the flash website and function as the remote.
+
+Here you simply load the model, then pass the name of the model to the AMF server.  
+
+Just note that in this example the NetConnection path is "http://www.yoursite.com/home/remote" but the actual call would be nc.call("AmfModel.someMethod",resp); 
+
+[code]
+class Home extends Controller {
+
+    function Home()
+    {
+        parent::Controller();    
+    }
+    
+    function index()
+    {    
+        $info["title"] = "Flash App";
+        $this->load->view("flashapp",$info);
+    }
+    
+    function remote()
+    {
+        $this->load->model("amfmodel");
+        
+        $this->load->library("Apps");
+        $this->apps->load("Zend/AMF/Server");
+        
+        $server = new Zend_Amf_Server();
+        $server->setProduction(true);
+        $server->setClass("AmfModel");
+        echo $server->handle();
     }
 }
 [/code]
