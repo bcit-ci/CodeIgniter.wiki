@@ -91,4 +91,4 @@ $this->vbuser->getAvatar($this->vbuser->info['userid']);
 [size=4][b]Download:[/b][/size]
 ----------------------------------------------------------------------
 
-[[file:vBuser.zip]]
+[[File:vBuser.zip]]
