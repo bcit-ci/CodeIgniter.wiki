@@ -35,7 +35,7 @@ The original concept:
 
 [h3]Variable Session Times[/h3]
 
-* Locate the [code]_sess_run()[/code] function.  Add this at the start of the function:
+* Locate the _sess_run() function.  Add this at the start of the function:
 [code]
 $session_id_ttl = $this->object->config->item('sess_expiration');
         
@@ -52,9 +52,10 @@ $session_id_ttl = $this->object->config->item('sess_expiration');
         }
 [/code]
 
-* Remove the number set at the top of the class implementation: [code]var $session_id_ttl;[/code]
+* Remove the number set at the top of the class implementation:
+[code]var $session_id_ttl;[/code]
 
-* Add [code]$this->object =& get_instance();[/code] to the top of the [code]Native_session()[/code] function
+* Add [code]$this->object =& get_instance();[/code] to the top of the Native_session() function
 
 * It should now pick up the [code]$config['sess_expiration'] = 7200;[/code] line in your config.php file.
 
