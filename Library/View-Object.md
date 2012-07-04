@@ -130,4 +130,4 @@ Example of using partials inside the layout file:
    </div>
    &lt;? $footer->render(); ?&gt;
 &lt;/body&gt;
-[code]
+[/code]
