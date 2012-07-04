@@ -54,7 +54,8 @@ Will generate (without the spaces/linebreaks):
 </ul>[/code]
 
 
-[b]The contents of"generate_list_helper.php" (updated november 16, 13:25 GMT)[/b]
+[b]The contents of"generate_list_helper.php" (updated november 20, 11:33 GMT)[/b]
+Bugfix (11/20): added a str_replace at the end that replaces any double added $option['link'], should be prevented but don't have the time to figure out a decent patch.
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 function generate_list($resource, $options, $template)
