@@ -1,5 +1,4 @@
-[[Category:Libraries]]
-[[Category:Libraries::AJAX]]
+[[Category:Library::AJAX]]
 
 
 [b]Nov 6, 2007.  For updated references:[/b]
