@@ -29,7 +29,7 @@ $config['lang_ignore'] = "xx";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright     Copyright (c) Wiredesignz 2009-09-10
+* @copyright     Copyright (c) Wiredesignz 2009-10-09
 * @version         0.21
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
