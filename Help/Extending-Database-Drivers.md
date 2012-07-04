@@ -105,20 +105,6 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
 [size=4][b]Other Example Functions[/b][/size] (put them also in your Extended DB driver class)
  
 [code]
- 
-      /**
-      * easy to use filter function (instead of using a ton of where's)
-      */
-      function filter($filter=array()){
-        foreach($filter as $key=>$value){
-            if(is_int($key)){
-                $this->where($value);
-            }
-            $this->where($key, $value);
-        }
-        return $this;
-      }
-
 
     /**
     * nests like, where statements
