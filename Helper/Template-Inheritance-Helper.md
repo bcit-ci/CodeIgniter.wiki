@@ -1,4 +1,4 @@
-[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Templates]]
+[[Category:Helper::Community]] | [[Category:Helper::Templates]]
 [h3]CONFIGURATION:[/h3]
 If you are using Code Igniter, you shouldn't have to do anything. If not, you'll have to define a 'TI_VIEWS_DIR' constant, like[code]define ('TI_VIEWS_DIR', 'views/');[/code] which should be a path where PHP can find your view files. You can make it relative to the current PHP working dir or absolute, it shouldn't matter. If you don't do this, you'll have add the path to your files to your extend() calls. 
 Then just include this file somehow. CodeIgniter users can drop it into their 'helpers' directory and make sure that it gets loaded (via autoload or manually).
