@@ -10,7 +10,8 @@
 
 Επίσης τα ακόλουθα αρχεία δεν έχουν μεταφραστεί: db_lang.php, email_lang.php, number_lang.php, imglib_lang.php, profiler_lang.php, unit_test_lang.php.
 Ο λόγος είναι απλός. Περιέχουν κατά κανόνα error messages προς τον διαχειριστή/coder/designer του συστήματος. πχ 'The cache path you submitted is not valid or writable.'
-Πρώτον ΔΕΝ αφορούν τον τελικό χρήστη του application, και δεύτερον αν μεταφραστούν κάνουν τη δύσκολη τη ζωή του προγραμματιστή χωρίς λόγο. (εύρεσή στο google σχετικά με τα errors). 
+Πρώτον ΔΕΝ αφορούν τον τελικό χρήστη του application, και δεύτερον αν μεταφραστούν κάνουν τη δύσκολη τη ζωή του προγραμματιστή χωρίς λόγο. (αναζήτηση στο google σχετικά με τα errors). 
+
 
 [b]User Guide translations[/b]
 [quote]
