@@ -49,18 +49,20 @@ $lang['news_items'] = "nieuws item %s and %s";
 // if dutch
 echo lang('news');
 // prints: nieuws
-echo lang('news_item', '123');
+echo lang('news_item', '', '123');
 // prints: nieuws item 123
-echo lang('news_items', array('123','456'));
+echo lang('news_items', '', array('123','456'));
 // prints: nieuws item 123 en 456
 
 // if english
 echo lang('news');
 // prints: news
-echo lang('news_item', '123');
+echo lang('news_item', '', '123');
 // prints: news item 123
-echo lang('news_items', array('123','456'));
+echo lang('news_items', '', array('123','456'));
 // prints: news item 123 and 456
+
+// OR use i18n() to replace lang(), they do the same, just added for name compatibility with i18n_url()
 
 [/code]
 
@@ -436,7 +438,13 @@ $lang['time_met_you'] = "This is the %s time I met you";
 
 // in view file
 
-echo lang('time_met_you', '3rd');
+echo lang('time_met_you', '', '3rd');
+
+// prints: This is the 3rd time I met you
+
+// or this way
+
+echo i18n('time_met_you', '', '3rd');
 
 // prints: This is the 3rd time I met you
 
@@ -480,14 +488,17 @@ $lang['url_test'] = "test123";
 // in view file
 
 echo i18n_url('test');
-
-// prints: test123
-
-// another way
-
 echo site_url(i18n('url_test'));
+echo site_url(i18n_url('test'));
 
 // prints: test123
+
+// REMEMBER that functions like anchor, anchor_popup, form_open etc.
+// use site_url() and therefore if you want to translate the url parts
+// you have to use these functions like this:
+
+// anchor(i18n_url('test'), 'Link') OR anchor(i18n('url_test'), 'Link')
+// anchor(i18n_url('test/test/test'), 'Link') OR anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link')
 
 [/code]
 
