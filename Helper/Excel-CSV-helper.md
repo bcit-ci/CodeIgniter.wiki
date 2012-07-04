@@ -29,6 +29,12 @@ if ( ! function_exists('array_to_csv'))
 {
     function array_to_csv($array, $download = "")
     {
+        if ($download != "")
+        {    
+            header('Content-Type: application/csv');
+            header('Content-Disposition: attachement; filename="' . $download . '"');
+        }        
+
         ob_start();
         $f = fopen&#40;'php://output', 'w'&#41; or show_error("Can't open php://output");
         $n = 0;        
@@ -50,8 +56,6 @@ if ( ! function_exists('array_to_csv'))
         }
         else
         {    
-            header('Content-Type: application/csv');
-            header('Content-Disposition: attachement; filename="' . $download . '"');
             echo $str;
         }        
     }
