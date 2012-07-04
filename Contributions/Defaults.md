@@ -1,5 +1,5 @@
 [b]Introduction[/b]
-A while ago i was wild about [url=http://codeigniter.com/forums/viewthread/80439/]customizing codeigniter.php[/code] but it's possible to do this with hooks too and this is where the defaults library comes in
+A while ago i was wild about [url=http://codeigniter.com/forums/viewthread/80439/]customizing codeigniter.php[/url] but it's possible to do this with hooks too and this is where the defaults library comes in
 
 [b]The code[/b]
 
