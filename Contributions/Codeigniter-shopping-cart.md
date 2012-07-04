@@ -1,0 +1,43 @@
+<h2>Background and Credits</h2>
+I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452/ref=sr_1_2?ie=UTF8&s=books&qid=1257891007&sr=8-2">"Professional Codeigniter" by Mr. Thomas Myer.</a>
+
+I started learning PHP in June 2009 and read a couple of good books about PHP and I had basic but not practical experience of PHP.
+
+Professional Codeigniter was delightful to read. I have learnt a lot from the book. I highly recommend the book if you are a beginner like me and want to learn CI in practical ways.
+
+Especially I enjoyed it in three ways.
+1. There are some bugs which could not make it for the final edition. But I am glad that it did not make it. Because fixing these taught me more than I expected. I used the <a href="http://p2p.wrox.com/book-professional-codeigniter-isbn-978-0-470-28245-8-414/"> book forum</a>, CI forum and Stackoverflow to solve the problems.
+
+2. Reading a book which teach you one applicatoin, in this case is shopping cart, is the best way for me to learn PHP and CI. 
+
+3. Through reading the book, I wanted to change the application in my way. And this was again good learning for me.
+
+I strongly recommend to purchase the book and read through it to understand fully.      
+
+I obtained <a href="http://p2p.wrox.com/book-professional-codeigniter-isbn-978-0-470-28245-8/74799-what-license-shopping-cart-sample-codes.html">a permission from the author</a> and I'd like to add my version of updated code here.
+
+<h2>What are updated?</h2>
+<h3> Fixed ALL the bugs in front-end and back-end. (hopefully)</h3>
+As I stated it before the author's final code did not make the printed edition. So there are some mistakes and typos. So I corrected as much as possible. I don't say that it is complete, but nearly.
+
+<h3> Added captcha to newsletter subscribe.</h3>
+I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> about it.
+
+<h3>Added a contact page with captcha.</h3>
+
+<h3>Updated to CI 1.7.2</h3>
+<h3>Changed to jQuery</h3>
+<h3>Added a nudge menu to the front-end</h3>
+<h3>Random feature products images have a link to product page</h3>
+<h3>Changed admin/products to show more details including categor names</h3>
+<h3>Search function do not pick up inactive products</h3>
+<h3>Added table-sort function (jQuery) to all the backend pages</h3> This enables to sort in both ways, including show rows (10, 20, 30, etc) as well.
+
+
+<h2>Original code</h2>
+<a href="http://www.wrox.com/WileyCDA/Section/id-105001.html">
+<h2>Download</h2>
+
+I will add download to wiki upload files soon.
+
+<a >Shin</a>
