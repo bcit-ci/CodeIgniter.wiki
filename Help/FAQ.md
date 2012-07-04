@@ -27,6 +27,17 @@ A. This is related to the question above about nested templates and partials. Ba
 
 [url=http://codeigniter.com/forums/viewthread/56456/]The Sparks library[/url] is one approach. (NOTE: [url=http://codeigniter.com/forums/viewthread/56456/P20/]the Sparks object caching library is currently an orphan[/url] (as of 20070925) as the developer has moved on to Zend Framework - anyone want to step up and carry it on?)
 
+In case you have questions to ask on the forum, please review this general information on caches. There are many levels of caching and they can be broken down into a few categories and approaches: 
+
+PHP code itself: php opcode of some kind
+
+The following can be classed as session-specific or global caches depending on the approach:
+DB cache: db query, db object serialization
+HTML output cache: partial or full page caching
+
+Browser cache is always (by definition) session-specific:
+Browser cache: using headers to control cache, JS and CSS architecture to optimize browser cache-ability
+
 
 [b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
 
