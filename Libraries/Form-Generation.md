@@ -151,4 +151,23 @@ $this->form_generation->add_input(array(
 [h4]Loading posted values[/h4]
 The submitted values will overwrite the input value as default, except for the password field types.
 
+[h3]Fixes[/h3]
+I can't re-upload the class, and there are two small things to change.
+Line 379-381 (get_textarea method) should be overwritten with
+[code]
+function get_textarea($id) {
+    return form_textarea($this->_inputs[$id]);
+}
+[/code]
+
+Line 391-396 (get_linked_select)
+[code]
+function get_linked_select($id) {
+    $data = array($this->_inputs[$id]['name'],$this->_inputs[$id]['parent'],$this->_inputs[$id]['options'],isset($this->_inputs[$this->_inputs[$id]['parent']]['value']) ? $this->_inputs[$this->_inputs[$id]['parent']]['value'] : "",isset($this->_inputs[$id]['value']) ? $this->_inputs[$id]['value'] : "");
+    $parse = $this->_inputs[$id];
+    unset($parse['name'],$parse['parent'],$parse['options'],$parse['parent'],$parse['value'],$parse['type']);
+    return form_linked_dropdown($data[0],$data[1],$data[2],$data[3],$data[4],parse_form_attributes($parse,array()));
+}
+[/code]
+
 download: [[File:form_generation.zip]]
