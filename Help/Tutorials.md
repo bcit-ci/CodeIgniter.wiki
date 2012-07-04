@@ -1,6 +1,6 @@
 [h4]Official video tutorials[/h4]
 * [url=http://codeigniter.com/tutorials/watch/intro/]Hello World! Introduction to Code Igniter[/url]
-* [url=http://codeigniter.com/tutorials/watch/blog/]Create a Blog in 20 Minutes[/url]]
+* [url=http://codeigniter.com/tutorials/watch/blog/]Create a Blog in 20 Minutes[/url]
 
 [h4]Video tutorials on external sites[/h4]
 * [url=http://video.derekallard.com/]Derek Allard's Tutorial using AJAX, Scriptaculous, and Models[/url]
