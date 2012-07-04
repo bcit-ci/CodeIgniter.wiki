@@ -12,12 +12,22 @@ I got pretty sick of this and thus I of re-wrote pretty much CI's entire caching
 Using my code CI now supports [b]several[/b] different ways to cache database queries.
  
 [b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
+
+[size=4][color=red][b]Note: [/b][/color][/size]
+ 
+1. Functions ending with [b]"cache_single(…)"[/b] require parameters and run [b]$this->db->cache_off()[/b] automatically once a query has been sent.
+2. Functions ending with [b]"cache_on(…)"[/b] require no parameters (they gather all necessary data themselves). They need to be turned of manually by running [b]$this->db->cache_off()[/b].
+
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=6]1. [b]Controller[/b][/size]
  
 [color=orange][b]Purpose:[/b][/color]
 For controllers-centric and fairly [b]simple projects[/b] with mostly independent controllers.
 [color=green][i]This is just what you know from CI 1.6.x.[/i][/color]
+ 
+[color=orange][b]Where to use it:[/b][/color]
+In [b]Controllers[/b].
  
 [color=orange][b]File Storage:[/b][/color]
 [color=blue]application / cache_database / [b]controller/ + controller + function + md5hash[/b][/color]
@@ -30,17 +40,8 @@ For controllers-centric and fairly [b]simple projects[/b] with mostly independen
 
 //Create cache for current controller function:
 $this->db->cache_on(); //alias to controller_cache_on()
+//or better:
 $this->db->controller_cache_on();
-$this->db->controller_cache_on(__CLASS__,__FUNCTION__);
-
-//Create cache for current controller:
-$this->db->controller_cache_on(__CLASS__);
-
-//Create cache for custom controller:
-$this->db->controller_cache_on($controller_name);
-
-//Create cache for custom defined controller function:
-$this->db->controller_cache_on($controller_name, $function_name);
 
 ?&gt;[/code]
 
@@ -51,7 +52,7 @@ $this->db->controller_cache_on($controller_name, $function_name);
 $this->db->cache_delete(); //alias to delete_controller_cache()
 $this->db->controller_cache_delete();
 
-//Delete cache of current controller
+//Delete cache of custom defined controller
 $this->db->controller_cache_delete($model_name);
 
 //Delete cache of custom defined controller function:
@@ -66,6 +67,9 @@ $this->db->controller_cache_delete($model_name, $function_name);
 [color=orange][b]Purpose:[/b][/color]
 For model-centric and [b]semi-complex projects[/b] with multiple controllers sharing the same model.
  
+[color=orange][b]Where to use it:[/b][/color]
+In [b]Models[/b].
+ 
 [color=orange][b]File Storage:[/b][/color]
 [color=blue]application / cache_database / [b] model/ + model + function + md5hash[/b][/color]
 [i](Folder is created automatically)[/i]
@@ -75,17 +79,17 @@ For model-centric and [b]semi-complex projects[/b] with multiple controllers sha
 [size=4][b]Activating Model Caches:[/b][/size]
 [code]&lt;?php
 
-//Create cache for current model function:
-$this->db->model_cache_on(__CLASS__,__FUNCTION__);
-
 //Create cache for current model:
-$this->db->model_cache_on(__CLASS__);
+$this->db->model_cache_single(__CLASS__);
+
+//Create cache for current model function:
+$this->db->model_cache_single(__CLASS__,__FUNCTION__);
 
 //Create cache for custom model:
-$this->db->model_cache_on($model_name);
+$this->db->model_cache_single($model_name);
 
 //Create cache for custom defined model function:
-$this->db->model_cache_on($model_name, $function_name);
+$this->db->model_cache_single($model_name, $function_name);
 
 ?&gt;[/code]
  
@@ -113,6 +117,9 @@ $this->db->model_cache_delete($model_name, $function_name);
 [color=orange][b]Purpose:[/b][/color]
 For all of us who want the [b]best possible performance[/b] and [b]most advanced caching management[/b].
  
+[color=orange][b]Where to use it:[/b][/color]
+Wherever you need to.
+ 
 [color=orange][b]File Storage:[/b][/color]
 [color=blue]application / cache_database / [b]table/ + table1 + table2 + table3 + md5hash[/b][/color]
 [i](Folder is created automatically)[/i]
@@ -127,10 +134,10 @@ For all of us who want the [b]best possible performance[/b] and [b]most advanced
 [code]&lt;?php
 
 //Create cache for queries handling with one single table:
-$this->db->table_cache_on($table_name);
+$this->db->table_cache_single($table_name);
 
 //Create cache for queries handling with multiple tables:
-$this->db->table_cache_on(array($table_name_1, $table_name_2));
+$this->db->table_cache_single(array($table_name_1, $table_name_2));
 
 ?&gt;[/code]
  
@@ -149,6 +156,9 @@ $this->db->table_cache_delete($table_name);
 [color=orange][b]Purpose:[/b][/color]
 For a [b]lightweight[/b] but [b]useful[/b] caching option.
  
+[color=orange][b]Where to use it:[/b][/color]
+Wherever you need to.
+ 
 [color=orange][b]File Storage:[/b][/color]
 [color=blue]application / cache_database / [b]key / + key + md5hash[/b][/color]
 [i](Folder is created automatically)[/i]
@@ -159,7 +169,7 @@ For a [b]lightweight[/b] but [b]useful[/b] caching option.
 [code]&lt;?php
 
 //Create cache for a particular key:
-$this->db->key_cache_on($key_name);
+$this->db->key_cache_single($key_name);
 
 ?&gt;[/code]
  
@@ -169,4 +179,4 @@ $this->db->key_cache_on($key_name);
 //Delete all caches associated with a particular key:
 $this->db->key_cache_delete($key_name);
 
-?&gt;[/code]
+?
