@@ -60,25 +60,6 @@ This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.
 $foo = $this->db->insert_id();
 [/code]
 
-[h3]Can I extend the core Database class?[/h3]
-
-[b]Answer 1[/b]
-No, you can not.  This is quite explicitly described in the [url="/user_guide/general/creating_libraries.html"]Creating Libraries[/url] section of the user guide:
-[quote]
-[color=orange]
-The Database classes can not be extended or replaced with your own classes, nor can the Loader class in PHP 4. All other classes are able to be replaced/extended.
-[/color]
-[/quote]
-
-[b]Answer 2[/b]
-Yes, you can, using the [url="/wiki/Extending_Database_Drivers"]method described[/url] by [b]rafsoaken[/b] 
-
-
-
-
-
-
-
 
 
 
@@ -230,4 +211,77 @@ Read through the [url="/wiki/site_migrate/"]Site Migration[/url] page for an alt
 
 [i]Release schedules, contributions, that kind of thing[/i]
 
-[h3]When is the next version of Code Igniter coming out?  Wha
+[h3]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/h3]
+
+Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
+[url]http://codeigniter.com/forums/viewthread/53619/P15/#262381[/url]
+
+You can glean some insight from reading the [url="http://codeigniter.com/user_guide/changelog.html"]Changelog[/url], which shows the historical frequency of releases and the types and scale of changes.
+
+
+[h3]I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/h3]
+
+New code is welcome, but not all code can be included.  To maximize the chances of your code making it into CI, test (PHP 4 and 5) and document the code. All decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
+
+
+
+
+
+
+
+[h2]Plain old frequently asked questions[/h2]
+
+[i]Almost a 'misc' category, but categorically [b]not[/b] a dumping ground - these are simply uncategorised questions ... for things that aren't any obvious or particular kind of thing yet[/i]
+
+
+[h3]How do I find the name of the current controller and/or method?[/h3]
+
+There are standard PHP function that's good for this kind of thing, and you're encouraged to consult the PHP User Guide.
+
+[b]get_class()[/b] will return the current class's name.
+
+[b]get_class_methods()[/b] will return the full list of methods for a given class.
+
+
+Alternatively, consult the [url="http://codeigniter.com/user_guide/libraries/uri.html"]URI Class[/url] in the user manual, paying particular attention to the [b]rsegment()[/b] function - as you may be happy with pulling segment(1) for your class, and segment(2) for your method.
+
+
+Alternatively, you can query the CI Routing class directly, using these functions:
+[code]
+$this->Router->class;
+$this->Router->method;
+[/code]
+
+
+
+[h3]Can I cache only certain parts of a page? [/h3]
+
+A. This is related to the question above about nested templates and partials. Basically, CI cache library (1.5.4) only supports full page caching - it's all or nothing. There are several contributions that can help.
+
+[url=http://codeigniter.com/forums/viewthread/56456/]The Sparks library[/url] is one approach. (NOTE: [url=http://codeigniter.com/forums/viewthread/56456/P20/]the Sparks object caching library is currently an orphan[/url] (as of 20070925) as the developer has moved on to Zend Framework - anyone want to step up and carry it on?)
+
+In case you have questions to ask on the forum, please review this general information on caches. There are many levels of caching and they can be broken down into a few categories and approaches: 
+
+PHP code itself: php opcode of some kind
+
+The following can be classed as session-specific or global caches depending on the approach:
+DB cache: db query, db object serialization
+HTML output cache: partial or full page caching
+
+Browser cache is always (by definition) session-specific:
+Browser cache: using headers to control cache, JS and CSS architecture to optimize browser cache-ability
+
+
+
+
+[h3]How do I call methods in one controller via another controller?[/h3]
+
+[i]Often this question disguises a requirement for some shared methods - consult the earlier question on [b]View Partials[/b] and [b]Header/Footer/Menu common views[/b] first, and confirm your question isn't better answered there.[/i]
+
+Modular Extensions (ME) aka the HMVC library allows you to do this. [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]ME/HMVC[/url]<strike>You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url]</strike> for more discussion.
+
+
+
+
+
+[[Category:Help]]
