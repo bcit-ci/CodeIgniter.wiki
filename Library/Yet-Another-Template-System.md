@@ -1,240 +1,60 @@
-Reading the forums we can see how everyone seeks for the perfect template solution and since many heads think better than one here’s my two cents.  
+YATS is a template system designed as a library with helper functions for Code Igniter 1.5. This library was designed after the CI philosophies -- it's lean and straight forward. After installing YATS you'll see how easy is to create and edit templates for your projects!  
 
-Of course there’s room for improvement, yet this is running quite fast. Bellow you can see some of the features this library offers.
-
-Features:
+Here's some features of YATS 1.1:
 - Multiple templates support
 - Configurable items
+- Helper functions
 - Modular structure
 - Build a page with just one line of code
 - Resources folder outside the MVC structure
-- Easy for designers
+- Permissive license
+- Easy to design for and easy for designers
 
 
-<h3>Layout Library</h3> 
-Here we'll find the class that is going to put all the stuff together and display or dump it. Note that all things here run pretty by itself. We have two functions, [b]buildPage[/b] which you can call to build and send a page to the user, and for dumping a view inside a variable use [b]dumpPage[/b].
+[b]Download: [[File:yats11.zip]][/b]
 
+
+[h3]Installing[/h3]
+To get YATS up and running is quite easy, just a few steps, and you'll be running Code Igniter with a complete template system. See how you should do it.
+
+[b]Drag and Dropping[/b]
+1. Uncompress the file [[File:yats11.zip]] on your desktop and open the folder
+2. Copy the folder application to your CI folder (if you're on a mac you'll have to copy the files individually)
+3. Copy the assets folder called layout to your CI folder 
+
+[b]Configuring[/b]
+1. Open the file application/config/autoload.php on your favorite text editor
+2. Look for $autoload['libraries'] and set it to array('layout');
+3. Look for $autoload['helpers'] and set it to array('html', 'url', 'layout');
+4. Save and close it
+
+Optionally you can edit or even add settings to YATS. For that just open the file application/config/layout.php and do your business.
+
+[b]Now what?[/b]
+Just open your browser and hit your CI project, and all should be running flawlessly.  
+
+
+[h3]Using YATS[/h3]
+You can pretty much do any crazy graphic design to your page, and YATS will build it together with CI for your users. Yet, before we dig in we need to clarify one thing, and here it is: leave the graphic design in the CSS file and all should be okay. In other words, all data you generate with CI is there on all view files. So create the layout of your dreams that YATS will get the job done.
+
+[b]Theme Files[/b]
+Each theme has its own folder inside the assets folder which by default is [your-ci-project-folder]/layout/[theme]. There you'll see a folder for each type of common file that we use for making web pages. Just drop your theme files inside their folders and you can easily display it on the views.
+
+[b]Assets folder structure[/b]
 [code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
-/**
- * Layout Class
- *
- * @package        Code Igniter
- * @subpackage    Libraries
- * @category    Template
- * @author        Mario Mariani
- * @license        http://www.gnu.org/licenses/lgpl.txt
- */
-class Layout 
-{
-    /**
-     * Constructor
-     *
-     * @access    public
-     */    
-    function Layout()
-    {
-        $this->layout =& get_instance();
-        $this->layout->load->model('layout_model','layoutmodel');
-        log_message('debug','Layout class initialized');
-    }
-    
-    // --------------------------------------------------------------------
-
-    /**
-     * Build the whole thing
-     *
-     * @access    public
-     * @param    string    view file
-     * @param    mixed    array with the output data 
-     * @return    string
-     */    
-    function buildPage($view, $data)
-    {
-        /* Theme settings */
-        $data['settings'] = $this->layout->layoutmodel->settings();
-        
-        /* Layout commons */
-        // Is the user logged? (you can call your own user check routine here)
-        if ($this->layout->authenticator->check()) 
-        {
-            foreach ($this->layout->layoutmodel->commons($data['settings']['theme_name']) as $key => $function)
-            {
-                $data[$key] = $this->layout->layoutmodel->$key($function);
-            }
-        }
-        
-        /* Load the view file */
-        $this->layout->load->view('loader', array('view'=>$view, 'data'=>$data));
-    }
-
-    // --------------------------------------------------------------------
-
-    /**
-     * Dump the whole thing
-     *
-     * @access    public
-     * @param    string    view file
-     * @param    mixed    array with the output data 
-     * @return    string
-     */    
-    function dumpPage($view, $data)
-    {
-        /* Theme settings */
-        $data['settings'] = $this->layout->layoutmodel->settings();
-        
-        /* Return the view file */
-        return $this->layout->load->view($data['settings']['theme_name']."/content/$view", $data, true);
-    }
-}
-// EOF
-?&gt;
+layout
+     L theme_name
+                L css
+                L images
+                L script
 [/code]
 
+[b]View Files[/b]
+Each theme has its own folder inside the application/views folder, and its files are divided in two groups, commons and everything else. In the commons folder you'll place files shared by all theme, such as header.php, footer.php, and your custom layout elements files as well.
 
-[h3]Layout Model[/h3] 
+The other group of files are the views you create for your controllers. In order to keep things organized create a folder for each controller and there a view file for each action this controller does. For example we have a controller called welcome, then we create a folder after it, and inside that folder we create a view file to display the data which the controller generates.
 
-Here we'll set up all common elements on the template which I like to call layout regions. Some examples are the page title, the site menu or a statusbar for bread crumbs and copyright messages. Just remember, for each routine you create here is necessary to add it to the array in the function [b]commons()[/b].
-
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
-/**
- * Layout_model Class
- *
- * @package        Code Igniter
- * @subpackage    Models
- * @category    Template
- * @author        Mario Mariani
- * @license        http://www.gnu.org/licenses/lgpl.txt
- */
-class Layout_model extends Model 
-{
-    /**
-     * Constructor
-     *
-     * @access    public
-     */
-    function Layout_model()
-    {
-        parent::Model();
-        $this->layout =& get_instance();
-        $this->layout->config->load('your_config_file_goes_here');
-    }
-    
-    // --------------------------------------------------------------------
-
-    /**
-     * References all the functions in this model so the Library can
-     * automatically call each one of them
-     *
-     * @access    public
-     * @param    string
-     * @return    string
-     */    
-    function commons($theme)
-    {
-        return $retval = array(
-                                "menu"  => "$theme",
-                                "hello"   => "$theme",
-                                "status" => "$theme"
-                                );
-    }
-    
-    // --------------------------------------------------------------------
-
-    /**
-     * Return an array with all shared variables
-     *
-     * @access    public
-     * @param    null
-     * @return    string
-     */    
-    function settings()
-    {
-        $settings = array();
-        $settings['theme_name'] = $this->layout->config->item('spm_default_theme');
-        $settings['theme_path'] = $this->layout->config->site_url()."/application/views/". $settings['theme_name'] ."/";
-        $settings['theme_styles_path'] = base_url()."layout/". $settings['theme_name'] ."/css/";
-        $settings['theme_images_path'] = base_url()."layout/". $settings['theme_name'] ."/images/";
-        $settings['theme_script_path'] = base_url()."layout/". $settings['theme_name'] ."/script/";
-        $settings['app_title'] = $this->layout->config->item('spm_app_title');
-        $settings['meta_keywords'] = $this->layout->config->item('spm_meta_keywords');
-        $settings['meta_description'] = $this->layout->config->item('spm_meta_description');
-        $settings['meta_copyright'] = $this->layout->config->item('spm_meta_copyright');
-        return $settings;
-    }
-        
-    // --------------------------------------------------------------------
-
-    /**
-     * Build the site menu
-     *
-     * @access    public
-     * @param    null
-     * @return    string
-     */    
-    function menu($theme)
-    {
-        $retval['menu'] = array(
-                            anchor('/', 'Home'),
-                            anchor('news/home', 'News') => array(
-                                anchor('news/latest', 'Latest'),
-                                anchor('news/feed', 'Newsfeed'),
-                                anchor('news/archive', 'Archive')
-                                ),
-                            anchor('articles/home', 'Articles') => array(
-                                anchor('articles/ci', 'Code Igniter'),
-                                anchor('articles/design', 'Graphic Design'),
-                                anchor('articles/whatever', 'Whatever')
-                                ),
-                            anchor('contact/form', 'Articles'), 
-                            anchor('whatever/random', 'Whatever')                                        
-                            );
-        return $this->layout->load->view("$theme/common/menu", $retval, true);
-    }
-
-    // --------------------------------------------------------------------
-
-    /**
-     * Build the 'Hello User! (Logout)' thing
-     *
-     * @access    public
-     * @param    null
-     * @return    string
-     */    
-    function hello($theme)
-    {    
-         // you can call your own get user name routine here
-        $retval['hello'] = $this->layout->lang->item('hello_message').$this->layout->authenticator->getUser()."!"; 
-        $retval['logout'] = $this->layout->lang->fetch('logout_link');
-        return $this->layout->load->view("$theme/common/hello", $retval, true);
-    }
-
-    // --------------------------------------------------------------------
-
-    /**
-     * Build the site status bar
-     *
-     * @access    public
-     * @param    null
-     * @return    string
-     */    
-    function status($theme)
-    {
-        $retval['status'] = $this->layout->config->item('meta_copyright');
-        return $retval['status'];
-    }
-}
-// EOF
-?&gt;
-[/code]
-
-
-[b]The Views[/b] 
-
-Here things must follow a folder structure, yet everything else is pretty standard. Bellow we can see the folder structure and following the code.
-
-[b]inside the application folder[/b]
+[b]View folder structure[/b]
 [code]
 views
     L theme_name
@@ -242,132 +62,138 @@ views
     |          |      L footer.php
     |          |      L header.php                
     |          |      L hello.php                
-    |          |      L menu.php                
-    |          |      L status.php                
     |          L content
     |                  L module_name
     |                              L main.php
     |                              L form.php
     |
     L loader.php
-[/code]
-
-[b]in the root folder[/b]
 [code]
-/layout
-      L theme_name
-                  L css
-                  |   L layout.css
-                  L images
-                  |      L background.png
-                  |      L header.png
-                  |      L logo.png
-                  |      L whatever.png
-                  L script
-                         L basic.js
 
-[/code]
+As you can see here the view files are modular. So you'll never get lost while developing a project that needs a great deal of custom views. 
 
-[b]loader.php[/b]
+
+[h3]Building Layout Elements[/h3]
+Inside the layout_model.php we will code all common layout elements. For example, if a project has a menu we create a function inside this class,  and when the page is built YATS automatically will call this function and display the menu. On a side note, do not edit this file outside the specified area (on the distribution files you can edit between the lines 31 and 74) unless you know what you're doing. Bellow you can see a template for these functions.
+
 [code]
-&lt;?php
-/**
- * Loader File
- *
- * @package        Code Igniter
- * @subpackage    Views
- * @category    Template
- * @author        Mario Mariani
- * @license        http://www.gnu.org/licenses/lgpl.txt
- */
-
-$this->load->view($data['settings']['theme_name']."/common/header", $data);
-$this->load->view($data['settings']['theme_name']."/content/$view", $data);
-$this->load->view($data['settings']['theme_name']."/common/footer", $data['settings']);
-
-?&gt;
-[/code]
-
-[b]common/header.php[/b]
-[code]
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" 
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-&lt;html&gt;
-    &lt;head&gt;
-        &lt;meta http-equiv="Content-type" content="text/html; charset=utf-8" /&gt;
-        &lt;meta http-equiv="Content-Language" content="en-us" /&gt;
-        &lt;meta name="ROBOTS" content="NONE" /&gt;
-        &lt;meta name="MSSmartTagsPreventParsing" content="true" /&gt;
-        &lt;meta name="Keywords" content="&lt;?=$meta_keywords?&gt;" /&gt;
-        &lt;meta name="Description" content="&lt;?=$meta_description?&gt;" /&gt;
-        &lt;meta name="Copyright" content="&lt;?=$meta_copyright?&gt;" /&gt;
-        &lt;title&gt;&lt;?=$app_title?&gt;&lt;/title&gt;
-        &lt;link href="&lt;?=$theme_styles_path?&gt;layout.css" rel="stylesheet" type="text/css" media="all" /&gt;
-        &lt;/script&gt;
-    &lt;/head&gt;
-    &lt;body&gt;
-
-[/code]
-
-[b]common/menu.php[/b]
-[code]
-        <div id="menu">
-            &lt;!-- If you follow this example don't forget to load the HTML Helper ;-) --&gt;
-            &lt;?=ul($menu);?&gt; 
-        </div>
-
-[/code]
-
-As you can see here the view files are modular. So you'll never get lost while developing a project which needs a great deal of custom views. That's because every file is in its place. In other words, following this path you can add as many view files as you want in your project and you'll never get lost.
-
-
-[b]Controllers[/b] 
-Now we go for the kill. Here we can see how simple is to send a page to the user from any given controller.
-
-[b]controllers/home.php[/b]
-[code]
-&lt;?php
-
-class Home extends Controller
-{
-    function Home()
-    {
-        parent::Controller();
-        $this->load->library('layout');
-    }
-
-    function index()
-    {
-        /* 
-         * Do whatever you want and then...
-         */
-        
-        $data['whatever'] = "If you see me the Layout Library is working correctly. Good job!</strong></p>.";
-        
-        // Build the thing
-        $this->layout->buildPage('start/welcome', $data);
-    }
+function whatever()
+{     
+    $retval['whatever'] = "Hello world!"; 
+    return $this->layout->load->view($this->theme . "whatever", $retval, true);
 }
-
-?&gt;
 [/code]
 
-[h3]The config file[/h3]
-So far here things are very simple. We just have a few configurable options, but you can easily add more options if you need to.
+On the first line inside the function the $retval variable is where you'll put the common data that will be sent  to the function's view. On the second line we return the data completely formated to the YATS library. See that after $this->theme we have 'whatever' between double quotes, that's the view file for this function.
 
+Once you've coded the function, open the file config/layout.php and look for this array $config['layout_elements'], and add it there. The function's name as a key and its parameters as value, if you have more than one parameter set an array for them. This way YATS will automatically generate and make that element available to all CI's view system.
+
+Note: If you need to reset some of these parameters you can do it in the Constructor function bellow line 25.
+
+
+[h3]Building The Whole Thing[/h3]
+Here we can see how simple is to send a page to the user from any given controller. We have just two functions [b]buildPage[/b] which you can call to build and send a page to the user, and for dumping a view inside a variable use [b]dumpPage[/b]. Both functions work with a syntax that is very similar to the one used by CI views.
+
+Now to go for the kill we'd simply code something like this:
 [code]
-&lt;?php
-
-$config['default_theme']     = "default";
-$config['app_title']          = "Application Title";
-$config['meta_keywords']     = "some meta key words for the spiders";
-$config['meta_description'] = "a nice description goes here";
-$config['meta_copyright']    = "(c) 2006 Mario  Mariani All Rights Reserved.";
-
-?&gt;
+$this->layout->buildPage('welcome/home', $data);
 [/code]
 
 
-Here's all the code: [[File:yats.zip]]
+[h3]Need a Helper?[/h3]
+YATS has a built in helper which well helps you :-) It's a set of functions to make things easier while writing views. Using this helping is entirely up to you since all that these functions do is write code for you, code which is there in form of theme properties or layout variables. However, some functions may give you some advantages such as the possibility of running validation routines before displaying data. Following you can see these functions along its details.
 
-I hope that's useful for you guys. Happy coding!  :-)
+[b]display()[/b]
+Tests and outputs a template variable to display it on a view. Its use is recommended directly in the view files. The first parameter is a string    with the template variable or data to display. The second in an array with the     validation calls. Once called it will display the data if the optional validation ran successfully or it will simply echo null.
+
+Prototype:
+[code]display("template-variable", array("library" => "function"));[/code]
+
+The validation here is quite different from the CI's validation library, this one is more like a shortcut. For example, we need to display a hello user message, however we wouldn't need to show it for google's spider. So following we see an example code where we call the is_browser the CI's agent library. 
+
+Also you could use this function to test whether or not a user is logged therefore leaving for the helper to decide if the content is to be shown.
+
+Example:
+[code]display("hello_user", array("agent" => "is_browser"));[/code]
+
+[b]dump()[/b]
+This function works exactly like display(). However, instead of echoing the data it will just return it.
+ 
+Prototype:
+[code]dump("template-variable", array("library" => "function"));[/code]
+
+[b]property[/b]
+Outputs a template property which are those config variables started by 'app_' (See more about these variables on the following topic called Creating Application Properties). 
+
+Prototype:
+[code]property("template-property");[/code]
+
+Instead of writhing the following code...
+[code]&lt;?=settings['app_title']?&gt;[/code]
+You'd simply write...
+[code]&lt;?property("app_title")?&gt;[/code]
+
+[b]style()[/b]
+It outputs a css link tag with the specified file. The first parameter is the filename inside the template's css folder. The second is an array with additional attributes, having the key as the attribute name and the value as value.
+
+Prototype: 
+[code]style("archive.css", additional-attributes);[/code]
+Example:
+[code]style("main.css", array('media'=>'screen', 'charset'=>'utf-8'));[/code]
+
+Instead of writhing the following code...
+[code]&lt;link rel="stylesheet" href="&lt;?=settings['asset_style']?&gt;master.css" type="text/css" media="all" /&gt;[/code]
+You'd simply write...
+[code]&lt;?style('master.css)?&gt;[/code] 
+
+[b]script()[/b]
+It outputs a script tag to include javascript files. The only parameter is the filename inside the template's script folder. 
+
+Prototype: 
+[code]script("archive.js");[/code]
+Example:
+[code]style("init.js");[/code]
+
+Instead of writhing the following code...
+[code]&lt;/script&gt;
+You'd simply write...
+[code]&lt;?script('init.js)?&gt;[/code] 
+
+[b]image()[/b]
+It outputs a <img> tag. The first parameter is the image's filename. The second is a 'alt' description. The third is an array with additional attributes, having the key as the attribute name and the value as value.
+
+Prototype:
+[code]image("image.yyz", alt-attribute, additional-attributes);[/code]
+Example:
+[code]image("movingpictures.jpg", "Moving Pictures", array('style'=>'border:0;float:right;margin:10px;'));[/code]
+
+Instead of writhing the following code...
+[code]<img src="&lt;?=$seettings['asset_images']?&gt;logo.png" alt="The Logo" />[/code]
+You'd simply write...
+[code]&lt;?image('logo.png', "The Logo")?&gt;[/code] 
+
+
+[h3]Configuring YATS[/h3]
+Customizing YATS is quite easy. We have two groups of settings, the library's have the prefix 'layout_', and your custom properties having the prefix 'app_'.
+
+[b]Library Settings[/b]
+layout_default: name of the default theme 
+layout_folder: the path to the assets folder (make sure you don't forget the ending slash)
+layout_styles: path to css folder inside assets
+layout_images: path to images folder inside assets
+layout_script: path to javascript folder inside assets
+
+[b]Layout Elements[/b]
+References all the functions in this model so the Library can automatically call each one of them. Don't forget to write them on the layout_model.php ;-)
+
+Prototype: 
+[code]array("function" => "parameter", ...);[/code]
+       
+Where function is the function name and parameter is a single value or an array of them to send to that function as we'd usually do with a hard coded call.
+
+[b]Creating Application Properties[/b]
+In this section of the config/layout.php file you can come up with any setting you find necessary. From a site title to anything you need. Just remember that in order to work all properties must have the 'app_' prefix.
+
+
+[h3]Final Message[/h3]
+Happy coding!  :-)
