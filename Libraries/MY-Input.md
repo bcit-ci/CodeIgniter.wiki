@@ -139,5 +139,7 @@ class MY_Input extends CI_Input
         {
             return $_COOKIE[$index];
         }
-    }       
+    }
+
+}       
 [/code]
