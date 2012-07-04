@@ -370,4 +370,4 @@ graph_index.php
 
 <b>Download the example files</b>
 
-<a href="http://codeigniter.com/wiki/bea57f039c164e8b8d57f548b3b3a8fd/">Download</a>
+<a href="http://codeigniter.com/wiki/d39f0e6e592e2ff21a65aae64095c525/">Download</a>
