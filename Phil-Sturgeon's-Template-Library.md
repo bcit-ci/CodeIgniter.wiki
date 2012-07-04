@@ -9,7 +9,7 @@ CodeIgniter-Template is a Template library that helps your build complex views w
 
 [size=5]What is required?[/size]
 
-[url=http://bitbucket.org/philsturgeon/codeigniter-template/get/tip.zip]Download CodeIgniter-Template[/url]. The latest version of CodeIgniter and PHP5. It's also assumed you have the [b]HTML helper[/b] and [b]User Agent class[/b] auto-loaded.
+[url=http://bitbucket.org/philsturgeon/codeigniter-template/get/tip.zip]Download CodeIgniter-Template[/url]. The latest version of CodeIgniter and PHP5. It's also assumed you have the [b]HTML helper[/b] auto-loaded.
 
 
 [size=5]Where do I begin?[/size]
