@@ -1,5 +1,8 @@
-Warning: I just put this here since it was to big and couldn't fit it into a post. If it turns out it's ok it might remain here.
+Warning: nobody on the forums (with more experience) wanted to comment on this so use at own risk. 
 
+Sometimes you need to access ci models from other PHP scripts. The problem is that a ci model relies on the presence of a ci controller and inherits from the Model base class which relies on part of the code igniter system being active. The solution was to strip code igniter down to the essentials and include that prior to instantiating a model. Then you include the "de-activation" part in order to clean up. Note that the whole shebang(see example at bottom) could probably have been prettied up in a function instead of polluting the global namespace but I did not have time. It should not be hard to do.
+A potential use for this is making amfphp use your models for services. Especially with the new amfphp, this is really neat since you don't need a table describing each function so it's all automatic. 
+ 
 The system consists of 3 files.
 
 [b]config_constants.php:[/b]
@@ -13,22 +16,10 @@ The system consists of 3 files.
  *    - when setting $system_folder and $application_folder we check for previous
  *    existence of those variables so we can set them previous to including
  *    ci_model_remote_open.php. This way it's more flexible.
+ *    - error reporting control has been removed
  */
  
 //--------------------------------------------------------------------------------------
-
-
-/*
-|---------------------------------------------------------------
-| PHP ERROR REPORTING LEVEL
-|---------------------------------------------------------------
-|
-| By default CI runs with error reporting set to ALL.  For security
-| reasons you are encouraged to change this when your site goes live.
-| For more info visit:  http://www.php.net/error_reporting
-|
-*/
-    error_reporting(E_ALL);
 
 /*
 |---------------------------------------------------------------
@@ -267,5 +258,4 @@ require_once('ci_model_remote_open.php');
 ?&gt;
 [/code]
 
-Notice that you are not restricted even in loading a model from the application/models folder. You can even create models somewhere outside that inherit from Model in the standard CI way and they will know how to use the database defined in CI and do the usual stuff. Also, the example above could probably have been into a function to make it cleaner.
-What do you think?
+Notice that you are not restricted even in loading a model from the application/models folder. You can even create models somewhere outside that inherit from Model in the standard CI way and they will know how to use the database defined in CI and do the usual stuff.
