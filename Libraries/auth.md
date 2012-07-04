@@ -26,9 +26,8 @@ The Auth system is made up of the following components:
 * View in the system\application\views\auth
 
 * Sample Welcome controller and welcome_message view that shows simple usage.
-Requirements
-
-[h3]Requires:[/h3]
+[h3]Requirements[/h3]
+Requires:
 
 * DBSession (included)
 * Auth (included)
