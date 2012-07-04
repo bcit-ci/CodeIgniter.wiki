@@ -1,5 +1,5 @@
 [[Category:Help::TipsAndTricks]]
-
+[[Image:DynamicMenu.gif]]
 Menu library.
 Will show/hide sub-menus depending on in which, uri->segment the user is browsing.
 Just add it in to autoload.
@@ -19,35 +19,41 @@ $menu is your main menu. Each main menu may have one sub menu
 [code]
 class Menu
 {
-    function Menu()
+    function setVars()
     {
-        log_message('debug', 'Menu: initialized');
-    }
-    function mkMenu()
-    {
-        $CI =& get_instance();
-        
-        $menu = array(
+        $this->menu = array(
             anchor('account', 'Account'),
             anchor('news', 'News'),
             anchor('ticket', 'Support')
             );
         
-        $sub['account'] = array(
+        $this->sub['account'] = array(
             anchor('account/secquestion','Security'),
             anchor('account/password','Password'),
             anchor('account/user','Profile')
             );
         
-        $sub['news'] = array(anchor('news/post','Post'));
+        $this->sub['news'] = array(anchor('news/post','Post'));
+        
+    }
+    
+    function Menu()
+    {
+        log_message('debug', 'Menu: initialized');
+    }
+    
+    function mkMenu()
+    {
+        $CI =& get_instance();
+        $this->setVars();
         
         $segment = $CI->uri->segment(1);
-        foreach($menu as $k => $v){
+        foreach($this->menu as $k => $v){
             $menutmp[$k] = $v;
             if (strripos($v, $segment) !== FALSE){
-                $menu[$menu[$k]] = $sub[$segment];
+                $this->menu[$this->menu[$k]] = $this->sub[$segment];
                 unset($menutmp[$k]);
-                $menutmp[$menu[$k]] = $sub[$segment];
+                $menutmp[$this->menu[$k]] = $this->sub[$segment];
             }
         }
         return $menutmp;
