@@ -71,7 +71,7 @@ $lang['url_general'] = "algemeen";
 [/code]
 
 
-[b]application/languages/dutch/urls_lang.php[/b]
+[b]application/languages/english/urls_lang.php[/b]
 
 [code]
 
