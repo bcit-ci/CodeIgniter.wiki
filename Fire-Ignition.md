@@ -16,7 +16,7 @@ $this->firephp->log('ding');
 
 [url=http://www.getfirebug.com/]Firebug[/url] (Firefox extension)
 [url=http://www.firephp.org/]FirePHP[/url] (Firebug extension)
-PHP 5 (FirePHP library requires it)
+[del]PHP 5 (FirePHP library requires it)[/del] not any [url=http://www.firephp.org/Wiki/Development/Release03]more see here[/url]
 
 [h3]Download[/h3]
 
