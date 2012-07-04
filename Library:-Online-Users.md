@@ -4,22 +4,23 @@
 
     There is a "time_limit" that is used to know if the user is not active anymore. All the users that are not active anymore are deleted from the record file. We know how many users are online counting the records on the file.
 
-Class basic features
+<h2>Class basic features<h2>
+<ul>
+    <li>Auto-update hit times</li>
+    <li>Auto-clean expired hits</li>
+    <li>Easy-way to display how many users are online</li>
+    <li>Database server NOT needed (it uses text file instead)</li>
+</ul>
 
-    Auto-update hit times
-    Auto-clean expired hits
-    Easy-way to display how many users are online
-    Database server NOT needed (it uses text file instead)
+<h2>Class advanced features</h2>
+<ul>
+    <li>You can use custom data for the user; it's useful if you want to show off which members are logged in the system</li>
+    <li>Last page visited (returned by $_SERVER['REQUEST_URI']) is recorded</li>
+    <li>Robots are automatically detected using the USER_AGENT library</li>
+</ul>
+<h2>Using the class</h2>
 
-Class advanced features
-
-    You can use custom data for the user; it's useful if you want to show off which members are logged in the system
-    Last page visited (returned by $_SERVER['REQUEST_URI']) is recorded
-    Robots are automatically detected using the USER_AGENT library
-
-Using the class
-
-Loading the class
+<h3>Loading the class
 
     You can load this class as the same way you do to load another CI's classe
     $this->load->library('OnlineUsers');
@@ -28,19 +29,19 @@ Loading the class
     
     Note: If the user is a 'new' one, we load the USER_AGENT library if it's not loaded yet and destroy it after (to prevent bugs if you try to load it again). So, if you want to use the USER_AGENT library for other things, you should load it BEFORE the loading of the UsersOnline class so we'll need only one instance of it and get best performance.
 
-Showing the total number of online users
+<h3>Showing the total number of online users</h3>
 
     $this->onlineusers->total_users();
     Returns the number of users that are active
     Ex: &lt;?=$this->onlineusers->total_users());?&gt;
 
-Showing the number of online robots
+<h3>Showing the number of online robots</h3>
 
     $this->onlineusers->total_robots();
     Returns the number of robots that are visiting your site. The robots are discovered using the USER_AGENT class
     Tip: You can get the number of nom-robots visitors by subtracting the total_robots() value from total_users() value
 
-Setting custom data
+<h3>Setting custom data</h3>
 
     $this->onlineusers->set_data(array('key'=>$value));
     You can record the username of a logged user (for example) to show it in another page.
@@ -67,7 +68,7 @@ Setting custom data
 
     Note that you should prevent using it. Every user_id changes requires a new writing to the database file. I sugest you to use the second parametter only after an user authentication.
 
-    This is not a session class. Do not record so much data.
+    <strong>This is not a session class. Do not record so much data.</strong>
 
     This optimization was implemented because the user's session can be alive for longer than the TIMEOUT. For example, you have defined a session time to 1 hour and the timeout of this class to 15min, if the user returns after 30 minutes, he/she will still be logged, but not shown in the members online list. So, to prevent this, don't be afraid to use the set_id() function on every controller you have.
 
@@ -90,7 +91,7 @@ Setting custom data
         function index(){}
     }
 
-    Note: Robots get an ID automatically.
+    <b>Note:</b> Robots get an ID automatically.
 
 Advanced users listing
 
