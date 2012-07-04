@@ -9,3 +9,9 @@ Distributed under <a href="http://www.gnu.org/licenses/lgpl.html">LGPL</a> by <a
 Extensive documentation is available in the download and <a href="http://aroussi.com/ci/paypal_lib/">here</a>.
 
 Download: [[File:paypal_lib.zip]]
+
+
+Cheers!
+
+Ran Aroussi
+<a href="http://aroussi.com/weblog">Web Consultant & Entrepreneur</a>
