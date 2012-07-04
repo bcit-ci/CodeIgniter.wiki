@@ -1,4 +1,4 @@
-[[Category:Library::Community]]
+[[Category:Library::Community]] | [[Category:Library::AJAX]]
 
 AJAX for CodeIgniter is a CodeIgniter library that provides you with AJAX functionality for your CodeIgniter web applications. It comes with simple to use AJAX helpers that you can directly put in use in your apps.o AJAX fr CodeIgniter includes both Prototype and Scriptaculous helpers. This is compatible with CodeIgniter 1.5.1.
 
