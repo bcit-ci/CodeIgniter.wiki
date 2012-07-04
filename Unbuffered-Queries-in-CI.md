@@ -26,6 +26,18 @@ to this:
 if (FALSE === ($this->result_id = $this->simple_query($sql,$buffered)))
 [/code]
 
+
+
+Then about line 443, in the _simple_query($sql) method, change...
+[code]
+function simple_query($sql)
+[/code]
+
+to:
+[code]
+function simple_query($sql,$buffered=TRUE)
+[/code]
+
 Next, in the Code Igniter system/database/drivers/mysql/mysql_driver.php file, make the following changes:
 
 About line 165, after the definition of the _execute($sql) method, add a new method, _execute_unbuffered($sql), looking like this:
