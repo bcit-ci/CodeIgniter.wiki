@@ -4,7 +4,7 @@
 
 The existing pagination class is sufficient, however, I wanted to produce digg-style pagination. 
 
-See here for an example of what I mean - http://www.strangerstudios.com/sandbox/pagination/diggstyle.php . A lot of the updated code has been taken from the script provided there. However, some other improvements/alterations have also been made. Basically this is a mish-mash between the CI_Pagination library and the code found at the above link.
+See here for an example of what I mean - [url]http://www.strangerstudios.com/sandbox/pagination/diggstyle.php[/url]. A lot of the updated code has been taken from the script provided there. However, some other improvements/alterations have also been made. Basically this is a mish-mash between the CI_Pagination library and the code found at the above link.
 
 Benefits
 * ability to let the user control how many records per page they would like to see. The url's for this are in the form of /controller/function/perpage/page. E.g. /controller/function/10/2 means show 10 records per page, and show the second page. Therefore you would be getting records 11- 20. Make sense?
@@ -173,7 +173,7 @@ class CI_Pagination {
         // Render the "First" link
         if ($this->cur_page > 1)
         {
-            $pagination .= $this->first_tag_open.'<a href="'.$this->base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
+            $pagination .= $this->first_tag_open.'<a >base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
         }
         else
             $pagination.= "<span class=\"disabled\">".$this->first_link."</span>"; 
@@ -182,7 +182,7 @@ class CI_Pagination {
         if ($this->cur_page > 1)
         {
             $prev = $this->cur_page - 1;
-            $pagination .= $this->prev_tag_open.'<a href="'.$this->base_url.$prev.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
+            $pagination .= $this->prev_tag_open.'<a >base_url.$prev.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
         }
         else
             $pagination.= "<span class=\"disabled\"><</span>"; 
@@ -198,7 +198,7 @@ class CI_Pagination {
                 }
                 else
                 {
-                    $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
+                    $pagination .= $this->num_tag_open.'<a >base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
                 }
             }
         }
@@ -215,15 +215,15 @@ class CI_Pagination {
                     }
                     else
                     {
-                        $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
+                        $pagination .= $this->num_tag_open.'<a >base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
                     }
                 }
                 
                 $pagination.= "...";
                 
                 $num_pages_minus = $num_pages-1;
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$num_pages_minus.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$num_pages.'">'.$num_pages.'</a>'.$this->num_tag_close;    
+                $pagination .= $this->num_tag_open.'<a >base_url.$num_pages_minus.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
+                $pagination .= $this->num_tag_open.'<a >base_url.$num_pages.'">'.$num_pages.'</a>'.$this->num_tag_close;    
             }
             //in middle; hide some front and some back
             elseif($num_pages - ($this->num_links * 2) > $this->cur_page && $this->cur_page > ($this->num_links * 2))
@@ -231,8 +231,8 @@ class CI_Pagination {
                 $one=1;
                 $two=2;
         
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$one.'">'.$one.'</a>'.$this->num_tag_close;
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$two.'">'.$two.'</a>'.$this->num_tag_close;
+                $pagination .= $this->num_tag_open.'<a >base_url.$one.'">'.$one.'</a>'.$this->num_tag_close;
+                $pagination .= $this->num_tag_open.'<a >base_url.$two.'">'.$two.'</a>'.$this->num_tag_close;
                 
                 $pagination.= "...";
                 
@@ -244,14 +244,14 @@ class CI_Pagination {
                     }
                     else
                     {
-                        $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
+                        $pagination .= $this->num_tag_open.'<a >base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
                     }
                 }
                 $pagination.= "...";
         
                 $num_pages_minus = $num_pages-1;
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$num_pages_minus.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$num_pages.'">'.$num_pages.'</a>'.$this->num_tag_close;    
+                $pagination .= $this->num_tag_open.'<a >base_url.$num_pages_minus.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
+                $pagination .= $this->num_tag_open.'<a >base_url.$num_pages.'">'.$num_pages.'</a>'.$this->num_tag_close;    
             }
             //close to end; only hide early pages
             else
@@ -259,8 +259,8 @@ class CI_Pagination {
                 $one=1;
                 $two=2;
         
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$one.'">'.$one.'</a>'.$this->num_tag_close;
-                $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$two.'">'.$two.'</a>'.$this->num_tag_close;
+                $pagination .= $this->num_tag_open.'<a >base_url.$one.'">'.$one.'</a>'.$this->num_tag_close;
+                $pagination .= $this->num_tag_open.'<a >base_url.$two.'">'.$two.'</a>'.$this->num_tag_close;
                 
                 $pagination.= "...";
                 
@@ -272,7 +272,7 @@ class CI_Pagination {
                     }
                     else
                     {
-                        $pagination .= $this->num_tag_open.'<a href="'.$this->base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
+                        $pagination .= $this->num_tag_open.'<a >base_url.$counter.'">'.$counter.'</a>'.$this->num_tag_close;
                     }
                 }
             }
@@ -282,7 +282,7 @@ class CI_Pagination {
         if ($this->cur_page < $counter - 1)
         {
             $next = $this->cur_page + 1;
-            $pagination .= $this->next_tag_open.'<a href="'.$this->base_url.$next.'">'.$this->next_link.'</a>'.$this->next_tag_close;
+            $pagination .= $this->next_tag_open.'<a >base_url.$next.'">'.$this->next_link.'</a>'.$this->next_tag_close;
         }
         else
             $pagination.= "<span class=\"disabled\">></span>"; 
@@ -291,7 +291,7 @@ class CI_Pagination {
         // Render the "Last" link
         if ($this->cur_page < $counter - 1)
         {
-            $pagination .= $this->last_tag_open.'<a href="'.$this->base_url.$num_pages.'">'.$this->last_link.'</a>'.$this->last_tag_close;
+            $pagination .= $this->last_tag_open.'<a >base_url.$num_pages.'">'.$this->last_link.'</a>'.$this->last_tag_close;
          }
         else
             $pagination.= "<span class=\"disabled\">".$this->last_link."</span>"; 
