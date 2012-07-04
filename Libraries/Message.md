@@ -9,6 +9,9 @@ You can create message groups, for instance, if you have a feedback form and a n
 
 You can set an HTML wrapper around the messages, this is useful if you want to use css and javascript to show the messages overtop of your content.
 
+[b]v2.1[/b]
+Added the ability to get an array of messages, in case you don't want to echo them.
+
 [h3]Requirements:[/h3]
 Requires:
 * Sessions - If you set a message to appear on the next page, such as after a redirect, it requires a session.
@@ -75,6 +78,19 @@ You can also set a default wrapper in a config file.  Make a file message.php in
 $config['wrapper'] = array('<div id="messages">', '</div>');
 [/code]
 
+You can get an array of all messages, or just messages of a certain type, and get them by group.
+
+This will get all success messages:
+
+[code]
+$messages = $this->message->get('success');
+[/code]
+
+This will get all messages in a group:
+
+[code]
+$message = $this->message->get(FALSE, 'newsletter');
+[/code]
 
 [h2]Library 'Message.php'[/h2]
 Put this in your /application/libraries/ folder:
@@ -86,7 +102,7 @@ Put this in your /application/libraries/ folder:
  *
  * @author  Adam Jackett
  * @url http://www.darkhousemedia.com/
- * @version 2.0
+ * @version 2.1
  */
 
 class CI_Message {
@@ -121,15 +137,24 @@ class CI_Message {
         if(count($flash_messages)) $this->CI->session->set_flashdata('_messages', $flash_messages);
     }
     
-    function display($group=FALSE, $wrapper=FALSE){
-        if(count($this->messages)){
-            $output = array();
+    function get($type=FALSE, $group=FALSE){
+        $output = array();
+        if(count($this->messages)){            
             foreach($this->messages as $msg){
-                if($msg->group == $group){
+                if($type !== FALSE){
+                    $output[] = $msg->message;
+                } else {
                     if(!isset($output[$msg->type])) $output[$msg->type] = array();
                     $output[$msg->type][] = $msg->message;
                 }
             }
+        }
+        return $output;
+    }
+    
+    function display($group=FALSE, $wrapper=FALSE){
+        if(count($this->messages)){
+            $output = $this->get(FALSE, $group);
             echo ($wrapper !== FALSE ? $wrapper[0] : $this->wrapper[0])."\r\n";
             foreach($output as $type => $messages){
                 echo '<div class="message-'.$type.'">'."\r\n";
