@@ -3,7 +3,7 @@
 
 How to use phpDump as library for use in CI.
 
-1. Get latest version of phpDump from [[http://reallyshiny.com/scripts/php-dump.txt]]
+1. Get latest version of phpDump from [url=http://reallyshiny.com/scripts/php-dump.txt]here[/url]
 Create system/application/libraries/dbug/dbug.php and copy source from above
 
 2. Create init_dbug.php in map init with this code :
