@@ -109,7 +109,7 @@ Which of course allows you to do this:
 
 
 [b]GET THE FILE[/b]
-Download the archive: [url=http://bobsawyer.com/files/qr_image_helper.zip[/url]
+Download the archive: [url]http://bobsawyer.com/files/qr_image_helper.zip[/url]
 
 
 [b]VERSION HISTORY[/b]
