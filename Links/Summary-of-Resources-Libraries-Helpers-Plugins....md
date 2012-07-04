@@ -1,31 +1,21 @@
-I found the [[wiki]] (http://www.codeigniter.com/wiki/)
-and CIForge (http://www.ciforge.com/)
-to be difficult to navigate.  I thought I'd offer a list that might help people drudging 
+The [url=http://www.codeigniter.com/wiki/]wiki[/url]) and [url=http://www.ciforge.com/]CIForge [/url]) were a little difficult to navigate.
 
-around the forums.
+This is a compilation of community contributed resources. Most of the text is stolen from other contributors (wiki/CIForge/Derek Allard Blog/etc).
+
+Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
+
+[url=http]title[/url])
+
 
 LIBRARIES
 
-Library: 
-[url=http://www.rapyd.com/]Rapyd Library[/url])
+Library:[url=http://www.rapyd.com/]Rapyd Library[/url])
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". 
 
-It has data presentation components (grids, tables) and data editing components (forms, 
+It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
 
-filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to 
-
-join two or three components. Felix built this contribution up so much that it grew from 
-
-its humble wiki entry, into its own website! 
-
-Library: FreakAuth (http://www.ciforge.com/projects/freakauth)
-FreakAuth is a library to secure your application. It performs: - user login/logout - 
-
-user registration - reset password - change password - website reserved areas locking 
-
-Along with these basic functionnalities, Freakauth is a backend administration 
-
-application to manage users (roles, profiles...). 
+Library: [url=http://www.ciforge.com/projects/freakauth]FreakAuth [/url])
+FreakAuth is a library to secure your application. It performs: - user login/logout - user registration - reset password - change password - website reserved areas locking. Along with these basic functionnalities, Freakauth is a backend administration application to manage users (roles, profiles...). 
 
 Library: Sentry (http://www.codeigniter.com/wiki/sentry/)
 A simple security system written by thzero and actively discussed on the forums. 
