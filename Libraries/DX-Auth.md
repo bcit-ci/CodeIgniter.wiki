@@ -36,16 +36,18 @@ Download for version 1.7+
 [url]https://github.com/eyoosuf/DX-Auth/zipball/version-1.0.6[/url]
 
 
-<del>
-Documentation (very well documented)
-[url]http://dexcell.shinsengumiteam.com/dx_auth/[/url]
 
 Original forum thread:
 [url]http://codeigniter.com/forums/viewthread/98465/[/url]
 
+
+[del]
+Documentation (very well documented)
+[url]http://dexcell.shinsengumiteam.com/dx_auth/[/url]
+
 Simple example:
 [url]http://dexcell.shinsengumiteam.com/dx_auth/examples/simple.html[/url]
-</del>
+[/del]
 
 Categories:
 [[Category:Libraries::Community]]
