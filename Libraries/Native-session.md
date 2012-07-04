@@ -15,20 +15,33 @@ Contents of system/application/libraries/native_session.php:
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
-* Session class using native PHP session features and hardened against session fixation.
-*
-* @package        CodeIgniter
-* @subpackage    Libraries
-* @category    Sessions
-* @author        Dariusz Debowczyk
-*/
-class Native_session {
+ * Code Igniter
+ *
+ * An open source application development framework for PHP 4.3.2 or newer
+ *
+ * @package        CodeIgniter
+ * @author        Dariusz Debowczyk
+ * @copyright    Copyright (c) 2006, D.Debowczyk
+ * @license        http://www.codeignitor.com/user_guide/license.html 
+ * @link        http://www.codeigniter.com
+ * @since        Version 1.0
+ * @filesource
+ */
+ 
+/**
+ * Session class using native PHP session features and hardened against session fixation.
+ * 
+ * @package        CodeIgniter
+ * @subpackage    Libraries
+ * @category    Sessions
+ * @author        Dariusz Debowczyk
+ * @link        http://www.codeigniter.com/user_guide/libraries/sessions.html
+ */
+class CI_Native_session {
     var $session_id_ttl = 360; // session id time to live (TTL) in seconds
     
-    function Native_session()
+    function CI_Native_session()
     {
-        $this->object =& get_instance();
-
         log_message('debug', "Native_session Class Initialized");
         $this->_sess_run();
     }
@@ -127,9 +140,13 @@ class Native_session {
     {
         session_start();
         
+        //log_message('error', $_SERVER['REQUEST_URI'].' - session run - SID = '.session_id());
+        
         // check if session id needs regeneration
         if ( $this->_session_id_expired() )
         {
+            //log_message('error', $_SERVER['REQUEST_URI'].' - session expired - SID = '.session_id());
+            
             // regenerate session id (session data stays the
             // same, but old session storage is destroyed)
             $this->regenerate_id();
@@ -153,11 +170,10 @@ class Native_session {
         {
             return true;
         }
-        
+
         return false;
-    }
+    }    
 }
-?&gt;
 [/code]
 
 Contents of system/application/init/init_native_session.php:
