@@ -57,7 +57,7 @@ function i18n($p_Item, $p_Param = null) {
 /**
  * LangBuilder Class
  * 
- * $Id: langbuilder.php 138 2007-05-30 16:05:59Z Pierre-Jean $
+ * $Id: langbuilder.php 140 2007-06-03 22:12:19Z Pierre-Jean $
  * 
  * Build languages files from languages data as needed in the language/
  * sub directories. 
@@ -125,7 +125,7 @@ class LangBuilder {
         
         foreach( $php as $lang => $text ) {
             $filename = $p_LanguageDirectoryPath.'/'.trim($lang).'/'.$p_TargetName.'_lang.php';
-            $f = fopen&#40;$filename, 'w'&#41;
+            $f = fopen&#40;$filename, 'w'&#41;;
             fwrite($f, "&lt;?php\n");
             fwrite($f, $text);
             fwrite($f, "?&gt;\n");
