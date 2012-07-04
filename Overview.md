@@ -30,7 +30,7 @@ This Wiki is maintained by our community of users.  It serves as a repository fo
 [url=/wiki/Category:Contributions::Miscallenous]Miscallenous[/url]
 [/color]
 [url=/wiki/Category:Community][color=black;cursor:pointer;font-weight:bold]Community »[/color][/url]
-[color=inherited;display:block;margin-left:1em][url=/wiki/Category:Community::IRC]IRC channel[/url]
+[color=inherited;display:block;margin-left:1em][url=/wiki/IRC]IRC[/url]
 [url=/wiki/Category:Community::Websites]CodeIgniter websites[/url]
 [/color][/style]
 
