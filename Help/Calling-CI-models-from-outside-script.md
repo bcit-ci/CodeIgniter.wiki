@@ -10,7 +10,7 @@ I encountered a problem where commands such as $this->db->query() were giving me
 
 Associated Forum Thread:  [url]http://codeigniter.com/forums/viewthread/54430/[/url]
 
-[b]UPDATE:[/b] It was pointed out in the forum thread that I wasn't using $this->load->database(); inside the constructor of my method.  I haven't tried it, but apparently it works when that is done.  For my use, autoloading works just fine.  There's also a good example of how to integrate CI and AMFPHP in that forum thread, FYI.
+[b]UPDATE:[/b] It was pointed out in the forum thread that I wasn't using $this->load->database(); inside the constructor of my model (I used it in the method I was calling directly).  I haven't tried it, but apparently it works when that line is put right into the constructor.  For my use, autoloading works just fine.  There's also a good example of how to integrate CI and AMFPHP in that forum thread, FYI.
 [/QUOTE]
 
 The system consists of 3 files.
