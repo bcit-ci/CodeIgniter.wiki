@@ -2,6 +2,10 @@
 [[Category:Views]]
 [[Category::Libraries]]
 
+This library provides you with a view object in which to build your page views from partials (blocks). The view object is available to controllers and models in your application to store data and add partials as needed.
+
+Unlike other libraries and the native CI view loader, this view object does not create HTML until you use the render() method.
+
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
