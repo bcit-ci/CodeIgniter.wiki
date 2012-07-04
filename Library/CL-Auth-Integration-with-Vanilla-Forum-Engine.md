@@ -20,7 +20,7 @@ Before I proceed I must give thanks to Grahack, one of the contributors to [[Fre
 
 [b]Vanilla Installation[/b]
 
-This part through me for a loop at first. I wasn't sure where to place the Vanilla directory in relation to my main Codeigniter application and system directory. 
+This part threw me for a loop at first. I wasn't sure where to place the Vanilla directory in relation to my main Codeigniter application and system directory. 
 
 You have to install Vanilla in a subdirectory next to your System folder (In other words, it should live in your root folder). Run the installation and follow all of Vanilla's steps making sure to include Vanilla's database in the same table as your CI installation (Vanilla tables will be prefixed with "LUM_").
 
