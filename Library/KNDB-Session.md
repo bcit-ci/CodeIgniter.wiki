@@ -62,7 +62,7 @@ $config['sess_time_to_update']        = 300;
  * @copyright   Copyright (c) 2008, E.Bosse
  * @license     http://www.codeignitor.com/user_guide/license.html
  * @link        http://www.codeigniter.com
- * @since       Version 1.0
+ * @since       Version 1.1
  * @filesource
  */
 
