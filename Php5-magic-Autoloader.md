@@ -1,4 +1,4 @@
-[h2]Advantages[/h2]
+[b]Advantages[/b]
 
 [code]
 define('PROGRESS', 'less work for me :)');
