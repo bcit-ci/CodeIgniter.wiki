@@ -823,3 +823,53 @@ print "</pre>";
 
 Enjoy ...
 /Mike
+
+[h3]Field MetaData functions for SQLite3[/h3]
+(Kenzie)
+[h4]pdo_driver.php:[/h4]
+[code]    /**
+     * Field data query
+     *
+     * Generates a platform-specific query so that the column data can be retrieved
+     *
+     * @access public
+     * @param string the table name
+     * @return object
+     */
+    function field_data($table)
+    {
+        $sql = 'PRAGMA table_info(\'' . $this->escape_table($table) . '\')';
+        $query = $this->query($sql);
+
+        $result = $query->field_data();
+        return($result);
+    }
+[/code]
+[h4]pdo_result.php:[/h4]
+[code]    /**
+     * Field data
+     *
+     * Generates an array of objects containing field meta-data
+     *
+     * @access public
+     * @return array
+     */
+    function field_data()
+    {
+        $retval = array();
+        $table_info = $this->pdo_results;
+        for ($i = 0; $i < count($this->pdo_results); $i++)
+        {
+            $F                = new stdClass();
+            $F->name         = $table_info[$i]['name'];
+            $F->type         = $table_info[$i]['type'];
+            $F->maxlength    = 0;
+            $F->primary_key = $table_info[$i]['pk'];
+            $F->default        = $table_info[$i]['dflt_value'];
+            //$F->notnull        = $table_info[$i]['notnull'];
+            
+            $retval[] = $F;
+        }
+        return $retval;
+    }
+[/code]
