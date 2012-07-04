@@ -341,8 +341,8 @@ CodeIgniter changes the way libraries are created and used in Version 1.5. To up
 * Rename the libraries/native_session.php file to libraries/Session.php
 * Rename the Class in libraries/Session.php and Class Constructor to Session as follow:
 [code]
-// class  Native_session() {         // USE THE LINE BELOW INSTEAD
-class  CI_Session() {
+// class  Native_session {         // USE THE LINE BELOW INSTEAD
+class  CI_Session {
     var $session_id_ttl = 360; // session id time to live (TTL) in seconds
     var $flash_key = 'flash'; // prefix for "flash" variables (eg. flash:new:message)
 
