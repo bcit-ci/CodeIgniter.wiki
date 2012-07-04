@@ -62,11 +62,11 @@ Contents of system/application/libraries/native_session.php:
  * @author        Dariusz Debowczyk
  * @link        http://www.codeigniter.com/user_guide/libraries/sessions.html
  */
-class CI_Native_session {
+class Native_session {
     var $session_id_ttl = 360; // session id time to live (TTL) in seconds
     var $flash_key = 'flash'; // prefix for "flash" variables (eg. flash:new:message)
     
-    function CI_Native_session()
+    function Native_session()
     {
         log_message('debug', "Native_session Class Initialized");
         $this->_sess_run();
