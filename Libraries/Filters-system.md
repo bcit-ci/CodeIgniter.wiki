@@ -1,32 +1,32 @@
 [h3] Introduction [/h3]
 
-Filters allow you to execute code before calling a controller after its execution or even 'around' it - letting you take the complete control over its execution [b] without modifying the controller itself [/b]. This allows to change the behavior of the application accordingly to the deployers needs.
+Filters allow you to execute code before, after or 'around' a controller; modifing a controllers execution path [b] without modifying the controller itself [/b]. Filters permit customization of an application to specific deployment requirements, however [b]the filter system does require some minor changes the Code Igniter base class[/b].
 
-Filters system is similar to the servlet filters in Java or filters in Rails. The filter is a class that is called right before calling the controller method and / or just after returning back from the controller.
+The filters system is similar to servlet filters in Java or filters in Rails. A filter is a class that is called right before calling the controller method and / or just after returning back from the controller.
 
-Common usages:
-* to redirect user before calling controller action if he is not logged in
+Common usage:
+* to redirect a user before calling controller action if he is not logged in
 * to implement access rights verification (similar to detecting users not logged in)
 * to implement cache easily (check if cached version exists and return it before calling controller, store its results after returning from the controller)
 * benchmarking (store action execution data into the database or send email to admin if execution seems to be slow)
 
-Filter system is not limited to only one filter per request - you can configure as many filters
-as you like. The configuration of the filters is stored in system/application/config/filters.php.
-Filter classes should be placed in the system/filters (default filters provided
-with CI) and system/application/filters (application specific filters).
+The filter system is not limited to only one filter per request - you can configure as many filters
+as you like. The filter configuration is stored in system/application/config/filters.php.
+Filter classes should be placed in the system/filters folder (default filters provided
+with CI) and system/application/filters folder (application specific filters).
 
 The filter system is implemented by 2 classes (system/library/CI_Pipe and Filter). CI_Pipe is
-filter manager - it does all the rules matching and runs filters specified in the configuration file.
+the filter manager - it does all the rules matching and runs filters specified in the configuration file.
 
 [h3] How it works [/h3]
 
-First, CI will look for the 'auth.php' file containing filter definition in the 'system/application/filters' directory. If it won't be found there CI will look into 'system/filters' directory. As you can see, this is the way to override default filters included in CI distribution.
+CI will first read your system/config/filters.php and look for named filters under the 'system/application/filters' directory. If a filter is not found there, CI will look for it in the 'system/filters' directory. As you can see, this makes it possible to override default filters included with a CI distribution.
 
 If slashes are used in the filter name, CI will search for the filter in the given directory. For example, if the filter name is 'security/auth', CI will search for the 'auth.php' in the 'system/application/filters/security' and in case of failure - in the 'system/filters/security' directory.
 
-Each filter can define one or both filtering methods - before() and after(). Method before() is executed just before calling controller action (and before scaffolding code). Method after() is executed right after finishing controller action (but before displaying any output)
+Each filter can define one or both filtering methods - before() and after(). The before() method is executed just before calling controller action (and before scaffolding code). The after() method is executed right after finishing controller action (but before displaying any output)
 
-Remember that if you will use redirect() in the controller action or in the before() filter method, the after() method will [b] NOT [/b] be called.
+Note that if you use redirect() in the controller action or in the before() filter method, the after() method will [b] NOT [/b] be called.
 
 [h3] Request execution flow [/h3]
 
@@ -82,7 +82,7 @@ Example filter configuration file with some technical info (system/application/c
 | FILTERS
 |--------------------------------------------------------------------------
 |
-| Filters allow you to execute arbitrary code before calling controller,
+| Filters allow you to execute code before calling controller,
 | after its execution or even 'around' it - letting you take the complete
 | control over its execution.
 |
@@ -123,7 +123,7 @@ Example filter configuration file with some technical info (system/application/c
 | HOW IT WORKS
 | -------------------------------------------------------------------
 |
-| First, CI will look for the 'auth.php' file containing filter definition
+| First, CI will look for a filter file &#40;eg: 'auth.php'&#41; containing filter code
 | in the 'system/application/filters' directory. If it won't be found there
 | CI will look into 'system/filters' directory. As you can see, this is the
 | way to override default filters included in CI distribution.
@@ -321,7 +321,7 @@ class CI_Pipe {
     //-------------------------------------
     function _run($filter_name) {
         $this->_load_filter( $filter_name );
-        $class_name = $filter_name.'_filter';
+        $class_name = $filter_name; #.'_filter'; # ??
         $filter = new $class_name();
         $this->call_stack[] = $filter;
         $filter->before();
