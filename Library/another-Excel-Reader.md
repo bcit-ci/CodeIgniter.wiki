@@ -21,6 +21,5 @@ $this->load->library('Spreadsheet_Excel_Reader', $params);
 $data['xlsFile'] = $this->spreadsheet_excel_reader->dump(true, true);
 $this->load->view('yourView', $data);
 
-
-[b]and this to your View[/b]
+[b]4. and this to your View[/b]
 &lt;?php echo $xlsFile; ?&gt;
