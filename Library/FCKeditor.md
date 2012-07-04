@@ -45,7 +45,7 @@ $this->fckeditor->Create() ;
 That's it! Hope this helps.
 
 -Slith
-Iron Eye/The Seventh Letter
+Iron Eye / The Seventh Letter
 
 [h3]Update for CI 1.5[/h3]
 
