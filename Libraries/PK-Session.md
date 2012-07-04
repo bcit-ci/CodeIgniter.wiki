@@ -59,13 +59,6 @@ class MY_Session extends CI_Session {
 }
 [/code]
 
-[h3]What this does[/h3]
-
-- Extends CI_Session
--- Adds new variable 'close'.
--- Overwrites the '_set_cookie' method.
--- Creates new function 'expired_cookie'
-
 [h3]How to use[/h3]
 
    * Put MY_Session.php in your system\application\libraries folder
@@ -74,29 +67,26 @@ class MY_Session extends CI_Session {
 
 [h3]Example[/h3]
 
-   * In your view include a input[type=checkbox]
+   * In your view, create a input[type="checkbox"]
 
 [code]
 &lt;input type="checkbox" name="remember_me" id="remember" value="true" /&gt;
 [/code]
 
-   * In your controller
+   * In your controller, call expire_cookie
 
 [code]
-if (!$this->input->post('sign_in_remember')) 
+if ($this->input->post('remember_me')) 
+{
+    $this->CI->session->expire_cookie(false);
+}
+else 
 {
     $this->CI->session->expire_cookie(true);
 }
 [/code]
 
+[h3]How it works[/h3]
+The session cookie which CI_Session creates last between 1-63072000 sec depending on your config.php $config['sess_expiration'] setting.
 
-The session cookie which CI_Session creates always last between 1 sec to 2 years by default depending on what you set you config.php sess_expiration to.
-
-So if user checks "remember_me" you should make sess_expiration last "forever" (which is actually 2 years)
-
-And if the user doesn't check "remember_me" run the "expire_cookie(true)" method to make the cookie die on browser close
-
-Sorry for my bad english. Someone can clean it up.
-
-Regards,
-PK
+If the user checks "remember_me" the session cookie should last 'forever' (for 2 years). If the user doesn't check "remember_me" call "expire_cookie(true)" to make the cookie last only till the end of the browser session.
