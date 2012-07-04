@@ -49,6 +49,10 @@ assets>shared>css
 assets>shared>flash
 [/b]
 
+[h2]
+The files
+[/h2]
+
 [h3]
 application>config>assets.php
 [/h3]
@@ -210,5 +214,9 @@ Now lets take a look at how we would actually go about using this asset manager.
 &lt;?php
 $this->load->library("assets");
 
-// This will produce a url
-$this->assets->url("
+/*
+ * This will produce the url http://localhost/ci/assets/public/images/header.jpg
+ */
+
+$this->assets->url("header.jpg");
+[/code]
