@@ -5,10 +5,10 @@ You can use this module to prevent automated spams - especially if you do not wa
 This is a simple textual maths captcha that can be freely configured, and allows for multi-lingual operation. It reads and uses the language setting from the main applevel config.php file, included are an english and a (more advanced) hungarian message config file. You can create more language config files - if you do so, please include them here.
 
 [h3]Download[/h3]
-[[File:kcs_captcha_modulehmvc4.1.20.zip]]
+[[File:kcs_captcha_module_fix_for_4.1.11up.zip]]
 
 [h3]Installation:[/h3]
-You first need to install the [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]HMVC 4.1.x module[/url]. It is tested with CI 1.6.x (tested on latest 1.6.3 as well) and HMVC version 4.1.11 - should work with versions above this as well (I guess it's not up to me, though :) )
+You first need to install the [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]HMVC 4.1.x module[/url]. It is tested with CI 1.6.x (tested on latest 1.6.3 as well) and HMVC version 4.1.11 (and up) - should work with versions above this as well (I guess it's not up to me, though :) )
 After you download the file, extract the kcs_captcha_module folder from the attached zip to your app/modules folder. You are good.
 
 
