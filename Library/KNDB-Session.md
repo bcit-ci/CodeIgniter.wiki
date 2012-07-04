@@ -47,7 +47,7 @@ $config['sess_time_to_update']        = 300;
 - Use this lib as if you would CI's bundled session library.
 
 [h2]Changelog[/h2]
-March 31, 2008: Added ability for values to be retrieved from single-dimensional arrays in the session
+[b]March 31, 2008:[/b] Added ability for values to be retrieved from single-dimensional arrays in the session
 
 [h2]Code[/h2]
 [code]
