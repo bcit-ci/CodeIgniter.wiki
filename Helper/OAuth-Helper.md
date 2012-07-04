@@ -55,7 +55,7 @@ function sign_hmac_sha1($method, $baseurl, $secret, array $parameters)
     $data .= urlencode(substr($oauth, 1));
     $secret .= '&'.$parameters['oauth_token_secret'];
     
-    return hash_hmac('sha1', $data, $secret);
+    return base64_encode(hash_hmac('sha1', $data, $secret, true));
 }
 
 /**
@@ -203,3 +203,5 @@ Play around with this helper and let me know what you think.
 -UPDATE: Added OAUTH_ALGORITHM object to avoid having to type out the algorithms each time, thus decreasing a chance for (very difficult to detect) errors.
 
 -UPDATE: Made links real links.
+
+-UPDATE: Fixed HMAC signing I can confirm it works with atleast Twitter.
