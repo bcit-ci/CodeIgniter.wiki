@@ -1,4 +1,5 @@
 [[File:FlashNotice_v1.0.zip]]
+[[Image:FlashNoticePreview.png]]
 
 Time for me to contribute back to the community! So here's my first attempt...
 
