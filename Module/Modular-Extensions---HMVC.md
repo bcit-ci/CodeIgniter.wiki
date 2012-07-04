@@ -78,7 +78,7 @@ Download version 4.2: [[File:modular_extensions_4206.zip]]
 [h3]Version 5.1[/h3]
 ME 5.1 has undergone some major changes in codebase, since version 4.2
 
-modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. ie: modules::run(‘module/controller/method’, $...).
+modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. ie: modules::run('module/controller/method', $...).
 
 To call a module controller from within a controller you can use $this->load->module() or modules::load() and PHP5 method chaining is available for any object loaded by ME. ie: $this->load->library(‘validation’)->run().
 
@@ -99,7 +99,7 @@ Models and libraries can also be loaded from subdirectories in their respective 
 
 [h3]View Partials[/h3]
 Using a Module as a view partial from within a view is as easy as writing:
-[code]&lt;?php echo modules::run(‘module/controller/method’, $...). ?&gt;[/code] 
+[code]&lt;?php echo modules::run('module/controller/method', $...). ?&gt;[/code] 
 The 'method' is optional, The default method is index, Your may pass any number of $vars as parameters.
  
 [h3]Tips and Tricks:[/h3]
