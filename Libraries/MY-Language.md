@@ -124,6 +124,30 @@ class MY_Language extends CI_Language
          }
      }
      /*
+      * inserts line(s) using 2 parameters or uses the _set array
+      *
+      */
+     function insert($insert,$value=null)
+     {
+        if(is_string($insert) && is_string($value))
+        {
+            if(!isset($this->language[$key]))
+            {
+                $this->language[$insert] = $value;
+            }
+        }
+        if(count($this->_set) > 0)
+        {
+            foreach($this->_set as $key=>$val)
+            {
+                if(!isset($this->language[$key]))
+                {
+                    $this->language[$key] = $val;
+                }
+            }
+        }
+     }
+     /*
       * update line when parameter is string else update lines set by select,like
       *
       * examples (php5):
