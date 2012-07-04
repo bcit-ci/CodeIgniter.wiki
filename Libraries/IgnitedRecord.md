@@ -67,3 +67,4 @@ Or you can download the latest version via svn at this url: http://svn.assembla.
 
 
 [[Category:Contributions::Libraries::Database]]
+[[Category:Libraries::Database]]
