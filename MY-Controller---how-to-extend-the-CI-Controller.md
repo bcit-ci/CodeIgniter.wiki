@@ -93,8 +93,6 @@ A complete, functional, [b]MY_Controller.php[/b] file:
 &lt;?php
 
 class MY_Controller  extends  Controller  {
-    // Need to initialise $data before we use it.
-    var $data = array();
 
     function MY_Controller ()  {
         parent::Controller();
