@@ -6,8 +6,7 @@ Since there have been some (justifiable) complaints about the length of this pag
 
 To get PDO and SQLite3 working, I suppose one would need to copy the SQLite2 driver, rename it for SQLite3, place it in a <em> /PDO/ </em> directory and edit the function names to get them to make SQLite3_whateverFunction() calls.  If/when I get around to that, I'll upload them to the CodeIgniter WIKI "Files List" section and re-edit this page.
 
-Meanwhile, you might want to check out:
-   http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/
+Meanwhile, you might want to check out: [url]http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/[/url]
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 
