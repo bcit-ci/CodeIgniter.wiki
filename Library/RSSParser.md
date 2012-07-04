@@ -33,11 +33,11 @@ class RSSParser
     /*  we encounter an open tag or a close tag respectively */
     var $tag_stack;
 
-    /* We are parsing items one at a time, and at any time, this array will */
-    /* contain elements for the current item being parsed.  */
-    /*  Just prior to parsing the next item in the RSS, the data in this array */
-    /*  is emptied and pushed on to the $data associative array defined below */
-    /*  and the process is repeated till there are no further items in the RSS file */
+    /* We are parsing items one at a time, and at any time, this array will
+    contain elements for the current item being parsed.
+    Just prior to parsing the next item in the RSS, the data in this array
+    is emptied and pushed on to the $data associative array defined below
+    and the process is repeated till there are no further items in the RSS file */
     var $current_feed;
 
     /* Store character data between the current open and close tags being parsed */
