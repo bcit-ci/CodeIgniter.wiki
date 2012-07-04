@@ -23,10 +23,10 @@ Cheers
 class RSSParser
 {
     // ===================//
-        //Instance vars       //
-        // ===================//
+    //Instance vars       //
+    // ===================//
 
-        /* Feed URI */
+    /* Feed URI */
     var $feed_uri;
 
     /*  The idea is to push and pop tag names onto a stack depending upon whether */
@@ -52,67 +52,68 @@ class RSSParser
     /*  Boolean variable which indicates whether an RSS feed was unavailable */
     var $feed_unavailable;
 
-        /* Cache lifetime */
-        var $cache_life;
+    /* Cache lifetime */
+    var $cache_life;
 
-        /* Flag to write to cache - defaulted to false*/
-        var $write_cache_flag = false;
+    /* Flag to write to cache - defaulted to false*/
+    var $write_cache_flag = false;
 
-        /* Code Ignitor cache directory */
-        var $cache_dir;
+    /* Code Ignitor cache directory */
+    var $cache_dir;
 
-        // ================ //
-        // Constructor      //
-        // ================ //
-        function RSSParser($params) {
-                $this->CI = &get_instance();
-                $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? BASEPATH.'cache/' : $this->CI->config->item('cache_path');
+    // ================ //
+    // Constructor      //
+    // ================ //
+    function RSSParser($params) {
+         $this->CI = &get_instance();
+         $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? BASEPATH.'cache/' : $this->CI->config->item('cache_path');
 
-                //$this->cache_dir = '/system/cache';
-                $this->cache_life = $params['life'];
+         //$this->cache_dir = '/system/cache';
+         $this->cache_life = $params['life'];
 
-                $this->feed_uri = $params['url'];
+         $this->feed_uri = $params['url'];
  $this->tag_stack = array();
-                $this->character_data = '';
-                $this->current_feed["title"] = '';
-                $this->current_feed["description"] = '';
-                $this->current_feed["link"] = '';
-                $this->data = array();
-                $this->channel_data = array();
+         $this->character_data = '';
+         $this->current_feed["title"] = '';
+         $this->current_feed["description"] = '';
+         $this->current_feed["link"] = '';
+         $this->data = array();
+         $this->channel_data = array();
 
-                //Attempt to parse the feed
-                $this->parse();
+         //Attempt to parse the feed
+         $this->parse();
     }
 
-        // =============== //
-        // Methods         //
-        // =============== //
-        function parse() {
-        //Are we caching?
-                if ($this->cache_life != 0)
-                {
+    // =============== //
+    // Methods         //
+    // =============== //
+    function parse() {
+         //Are we caching?
+         if ($this->cache_life != 0)
+         {
 
-                        $filename = $this->cache_dir.'rss_Parse_'.md5($this->feed_uri);
+             $filename = $this->cache_dir.'rss_Parse_'.md5($this->feed_uri);
 
-                        //is there a cache file ?
-                        if (file_exists($filename))
-                        {
-                                //Has it expired?
-                                $timedif = (time() - filemtime($filename));
-                        if ($timedif < ( $this->cache_life * 60))
-                                {
-                                        //its ok - so we can skip all the parsing and just return the cached array here
-                                        $this->data = unserialize(implode('', file&#40;$filename&#41;));
-                                        return true;
-                                }
-                                //So raise the falg
-                                $this->write_cache_flag = true;
+             //is there a cache file ?
+             if (file_exists($filename))
+             {
+                  //Has it expired?
+                  $timedif = (time() - filemtime($filename));
+                  if ($timedif < ( $this->cache_life * 60))
+                  {
+                         //its ok - so we can skip all the parsing and just return the cached array here
+                         $this->data = unserialize(implode('', file&#40;$filename&#41;));
+                         return true;
+                   }
+     
+              //So raise the falg
+              $this->write_cache_flag = true;
 
-                        } else {
-                                //Raise the flag to write the cache
-                                $this->write_cache_flag = true;
-                        }
-                }
+              } else {
+                    //Raise the flag to write the cache
+                    $this->write_cache_flag = true;
+              }
+          }
 
                 /*  instantiate the in-built parser */
                 $parser =& xml_parser_create();
