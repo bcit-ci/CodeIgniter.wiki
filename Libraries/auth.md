@@ -46,7 +46,7 @@ Autoload the following helpers by editing the $autoload[’helper] array in your
 
 Almost all the configuration for the auth system can be done via the application\auth.php.  Almost anything from table and field names to views to security can be configured without any code changes to the auth system.
 
-You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide Email chapter, [url=http://www.codeigniter.com/user_guide/libraries/email.html]Guide Setting Email Preferences section[/url], for information on email configuration.  See the Code Igniter User Guide Database chapter, Database Configuration section, for information on database configuration. 
+You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide Email chapter, [url=http://www.codeigniter.com/user_guide/libraries/email.html]Guide Setting Email Preferences section[/url], for information on email configuration.  See the Code Igniter User Guide Database chapter, [url=http://www.codeigniter.com/user_guide/database/configuration.html]Database Configuration section[/url], for information on database configuration. 
 
 A system account has been provided with the database scripts.  It has a user name of ‘system’ and a password of ‘changeme’.
 
