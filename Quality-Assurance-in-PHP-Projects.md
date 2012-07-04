@@ -12,8 +12,8 @@ This case study will discuss Unit Testing bad practices and well as Test Smells 
 
 <b>MORE ARTICLES LIKE THIS</b>
 
-PHP Programming Model - <a href="http://ashresort.com/research-and-studies/ash-mvc-php-programming-framework.html">Ashresort.com</a>
-Web 2.0, Web Development, PHP Programming - <a href="http://dmmbaldazotes.blogspot.com/">Dmmbaldazotes</a>
-Php Programming hnd/hnc courses in North London - <a href="http://www.quantcast.com/superiorpapers.com">Superiorpapers.com</a>
-Famous Internet Programmer - <a href="http://www.famousinternetprogrammer.com/">Famousinternetprogrammer.com</a>
-Web Programming: Custom Site Development and Programming Outsourcing - <a href="http://www.polepositionmarketing.com/design-development/programming.php">Polepositionmarketing.com</a>
+PHP Programming Model - <a href="http:///">Ashresort.com</a>
+Web 2.0, Web Development, PHP Programming - <a href="http:///">Dmmbaldazotes</a>
+Php Programming hnd/hnc courses in North London - <a href="http:///">Superiorpapers.com</a>
+Famous Internet Programmer - <a href="http:///">Famousinternetprogrammer.com</a>
+Web Programming: Custom Site Development and Programming Outsourcing - <a href="http:///">Polepositionmarketing.com</a>
