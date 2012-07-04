@@ -285,6 +285,7 @@ class Ajax_pagination {
        $this->load->library('Ajax_pagination');
     }
     function index(){
+        $data['makeColums'] = $this->makeColums();
         $data['getTotalData'] = $this->getTotaData();
         $data['perPage'] = $this->perPage();
         $this->load->view('my_data_page', $data);
