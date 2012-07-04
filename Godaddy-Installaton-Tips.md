@@ -19,4 +19,6 @@ RewriteRule ^(.*)$ /index.php?$1 [L][/code]
 You should now be able to access everything as such:
 [code]http://yourdomain.com/controller/action/etc[/code]
 
+The .htaccess file must be in Unix LF only style. If you use Notepad or Wordpad and upload an .htaccess file in CR/LF style it won't work.
+
 Hope this is helpful.
