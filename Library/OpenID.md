@@ -1,5 +1,7 @@
-Download: [[File:OpenID-Library.zip]]
+[[Category:Library::Community]] | [[Category:Library::OpenID]]
 
+
+Download: [[File:OpenID-Library.zip]]
 
 libraries/Openid.php
 [code]
