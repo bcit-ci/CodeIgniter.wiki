@@ -36,8 +36,13 @@ Tank Auth is tested in CI 1.7.0, but should be working for above version.
 
 
 Library home:
-<a href="http://konyukhov.com/soft/tank_auth/">http://konyukhov.com/soft/tank_auth/</a>
+[url]http://konyukhov.com/soft/tank_auth/[/url]
 
 
 Original forum thread:
-<a href="http://codeigniter.com/forums/viewthread/110993/">http://codeigniter.com/forums/viewthread/110993/</a>
+[url]http://codeigniter.com/forums/viewthread/110993/[/url]
+
+
+Categories:
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
