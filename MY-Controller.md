@@ -108,7 +108,7 @@ class  MY_Controller  extends  Controller  {
      *
      * Takes an ISO8601 formatted date and returns a human-friendly form,
      * by rounding the time to the nearest hour.
-     * eg. 2009-05-31T16:42:07  ==>  "2009-05-31 ~ 4pm"
+     * eg. 2009-05-31T15:42:07  ==>  "2009-05-31 ~ 4pm"
      *
      * @param    $date_in    string (iso8601 date)
      * @return    string
