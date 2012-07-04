@@ -27,7 +27,7 @@ Create your database table using the following SQL sample.  You can also edit th
   `user_last_login` datetime NULL default NULL,
   PRIMARY KEY  (`user_id`),
   UNIQUE KEY `user_email` (`user_email`),
-) DEFAULT CHARSET=utf8;
+) DEFAULT CHARSET=utf8;[/code]
 
 
 <h3>Use</h3>
