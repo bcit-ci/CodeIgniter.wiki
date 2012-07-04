@@ -29,8 +29,9 @@ Excel_reader.php:
  * @copyright Copyright (c) 2006, James Gifford
  * @link http://jamesgifford.com My Website
  * @link sc.openoffice.org/excelfileformat.pdf Excel format documentation 
+ * @license http://opensource.org/licenses/gpl-license.php GNU Public License
  * @category Spredsheets
- * @version 0.1.1
+ * @version 0.1.2
  * @filesource
  * @todo Too many things to list at this time
  */
@@ -229,7 +230,7 @@ class Excel_reader
         
         if ((count($this->_sat) / ($this->_sector_size / 4)) != $this->_get_value($header, 44, 4))
         {
-            show_error('q');
+            show_error('Currupted data found in file');
         }
     }
     
@@ -268,7 +269,7 @@ class Excel_reader
         
         if ((count($this->_ssat) / ($this->_sector_size / 4)) != $ssat_size)
         {
-            show_error('j');
+            show_error('Corrupted data found in file');
         }
     }
     
@@ -528,7 +529,7 @@ class Excel_reader
                     {
                         $rk_value = $this->_get_value($this->worksheet, $j + 10 + ($i * 6), 4);
                         
-                        $this->worksheets[$index][$row][$i] = $this->_get_rk($rk_value);
+                        $this->worksheets[$index][$row][$first_col + $i] = $this->_get_rk($rk_value);
                     }
                     break;
                 
@@ -631,6 +632,7 @@ class Excel_reader
 }
 
 ?&gt;
+
 [/code]
 
 Please post any feedback to this thread: [url=http://www.codeigniter.com/forums/viewthread/2766/]http://www.codeigniter.com/forums/viewthread/2766/[/url]
