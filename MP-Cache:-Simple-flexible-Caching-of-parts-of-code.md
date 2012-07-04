@@ -6,20 +6,20 @@ I wanted to implement caching but neither solution provided with CodeIgniter doe
 
 So I thought of another way which probably isn’t either new or very special, but it works like a charm. It works by putting the part of the output you want to cache in an array and serializing that array into a custom file that would be accessable from every page/controller/model/etc…
 
-A code example:[code]$this->load->library('partial_caching');
+A code example:[code]$this->load->library('mp_cache');
 
-$example = $this->partial_caching->get('example');
+$example = $this->mp_cache->get('example');
 if ($example === false)
 {
     // parts of code that generate your $example array, like for example below
     $example = $this->my_model->get_pages_from_db();
     
-    $this->partial_caching->write($example, 'example');
+    $this->mp_cache->write($example, 'example');
 }[/code]
 
 Where the get() function either returns the cached values unserialized to the variable or returns false if there’s no cache. If it returns false the following code would be executed and the values would be cached afterwards (with the write() function).
 
-Other functions would include delete_all() for deleting all the cache (or all cache files within a certain directory when specified), and delete() for deleting specific caches. The above example would need the cache to be deleted when an update to the db occurs, so in keeping with the example I’d add the following code to my update function within “my_model”:[code]$this->partial_caching->delete('example');[/code]
+Other functions would include delete_all() for deleting all the cache (or all cache files within a certain directory when specified), and delete() for deleting specific caches. The above example would need the cache to be deleted when an update to the db occurs, so in keeping with the example I’d add the following code to my update function within “my_model”:[code]$this->mp_cache->delete('example');[/code]
 
 It might solve problems like:
 - Compared to DB caching: Reusable. Some parts (like your site menu’s) is the same on every page and probably doesnt need to be cached for each individual page (even highlighting the current page should’t be a problem with this solution).
