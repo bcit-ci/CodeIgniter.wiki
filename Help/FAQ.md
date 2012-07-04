@@ -79,14 +79,11 @@ Browser cache: using headers to control cache, JS and CSS architecture to optimi
 
 [h2]How do I call methods in one controller via another controller?[/h2]
 
+[i]Often this question disguises a requirement for some shared methods - consult the earlier question on [b]View Partials[/b] and [b]Header/Footer/Menu common views[/b] first, and confirm your question isn't better answered there.[/i]
+
 Modular Extensions (ME) aka the HMVC library allows you to do this. [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]ME/HMVC[/url]<strike>You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url]</strike> for more discussion.
 
 
-
-[h2]Why doesn't Code Igniter support table prefixes in JOIN statements?[/h2]
-
-As of 1.6.0 it does
-<strike>Because it doesn't work.  Use table aliases instead.</strike>
 
 
 
