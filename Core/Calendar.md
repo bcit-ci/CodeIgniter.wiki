@@ -1,4 +1,5 @@
-I am developing a multi-lingual project.
+New calendar libraries make CodeIgniter multi-calendar capable with completely old code compatibility.
+
 
 I have converted the whole code ,that is mentioned in PHP help (Calendar ref) from JS to PHP .
 http://www.fourmilab.ch/documents/calendar/
