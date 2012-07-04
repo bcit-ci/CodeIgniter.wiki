@@ -1,3 +1,7 @@
+[[Category:Validation]]
+[[Category:Libraries]]
+[[Category:Core Extensions]]
+ 
 Setting Up:
 [code]
         $this->validation->set_rules(array(
