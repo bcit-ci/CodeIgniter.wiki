@@ -37,4 +37,4 @@ Things you can expect to learn in here:
 
 
 
-[b][i][color=grey]Need to automatically insert category/subcategory listing here somehow, later - for the moment I'll handcode in the first couple of links[/color][/i][/b]
+[b][i][color=grey]probably don't want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.[/color][/i][/b]
