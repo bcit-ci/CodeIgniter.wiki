@@ -1,5 +1,3 @@
-[[Categories:Library]] | [[Categories:Library::Community]] | [[Categories:Library::Assets]]
-
 So I was checking out some of the assets extensions people have made and though they were useful and served their purpose, I had some additions I wanted to make and so I went off to make my own asset system.  Here is the scoop:
 
 I wanted to be able to use the CodeIgnitor system in my javascript and css files and I wanted a simple way to incorporate this as well as load images, js, css, swf, flv, etc...  So my system is as follows.
@@ -224,3 +222,7 @@ Well, there you have it. I hope that this helps someone out there as it has save
 
 
 [[Category:Contributions::Libraries::Miscallenous]]
+[[Categories:Library]]
+[[Categories:Library::Community]]
+[[Categories:Library::Assets]]
+[[Category:Assets]]
