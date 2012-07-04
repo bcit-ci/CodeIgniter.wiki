@@ -45,9 +45,12 @@ The differences between using a library and a “Modular HMVC” HMVC class is:
 
 [b]Q. Is Modular Extensions HMVC the same as Matchbox? [/b]
 
-A. Since version 3.0 it is. 
+A. Since version 3.0 it has similar capabilities. Like Matchbox, ME makes modules "portable" to other installations. For example, if you make a nice self-contained model-controller-view set of files you can bring that MVC into another project by copying just one folder - everything is in one place instead of spread around model, view and controller folders.
 
-Modular HMVC means modular MVC triads. Matchbox and Modular Extensions allows related controllers, models, libraries, views, etc. to be grouped together in module directories and used like a mini application.
+It is different because you can nest those modules. So, from another controller, you can get some of the nice output from the original, tidy MVC set without calling a controller via URI (i.e., another http call using file_get_contents&#40;&#41; or curl). You can get controller output without having to go out through the http interface again.
+
+Modular HMVC means modular MVC triads. Matchbox and Modular Extensions allows related controllers, models, libraries, views, etc. to be grouped together in module directories and used like a mini application. But, ME goes one step further and allows those modules to "talk" to each other.
+
 
 [h3]Features:[/h3]
 
