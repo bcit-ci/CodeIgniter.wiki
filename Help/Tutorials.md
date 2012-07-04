@@ -28,3 +28,6 @@
 * [url=http://www.zenperfect.com/2007/07/12/model-view-controller-and-codeigniter/] zenperfect - Introduction to MVC Approach[/url]
 * [url=http://www.zenperfect.com/2007/07/27/sample-codeigniter-application/] zenperfect - Sample Application with Source Code[/url]
 shows Ajax with Prototype and script.aculo.us, models, sessions
+
+[h4]All CodeIgniter resources in 1 place:[/h4]
+* [url=http://www.codeigniterdirectory.com/]www.codeigniterdirectory.com[/url]
