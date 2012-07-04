@@ -18,7 +18,7 @@
 
 <h2>Discussion</h2>
 
-<p>You can discuss DMZ in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/132772/">DataMapper thread</a>.</p>
+<p>You can discuss DMZ in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/132772/">DMZ thread</a>.</p>
 
 <p>&nbsp;</p>
 
