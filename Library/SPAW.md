@@ -50,5 +50,4 @@ There are many, many other configurable options (width, height, stylehseet to us
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.superiorpapers.com/]Custom Written Essays[/url]
 [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
