@@ -4,7 +4,7 @@ Google AJAX Libraries library is a one line code for loading CDN hosted, compres
 
 [size=3][b]Usage[/b][/size]
 Load the library as normal:
-[code]$this->load->library('carabiner');[/code]
+[code]$this->load->library('google_load');[/code]
 
 [size=3][b]Loading[/b][/size]
 To load one library: 
