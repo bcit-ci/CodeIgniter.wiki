@@ -2,112 +2,75 @@
 [[Category:Libraries::Database]]
 [[Category:Libraries::Model]]
 
-Hi out there. I saw, that nobody has ever tried to use the propel framework for generating a model.
+This document has not been updated sometime so I will try to complete it from the experience I had with Propel. I have been using Propel 1.3 with CI and it has been working great!!
 
-I will try to integrate the Propel-Framework in the next days, and will keep you up to date.
-
-For all of you, who are interested in diggin into the propel framework can check out the website of them. The framework has been integrated already in other MVC-Frameworks like symfony, and deals very well with realtionships.
+First, install Propel to your system. I recommend using Propel 1.3 as it uses PDO instead of Creole for DB abstraction and the performance gain is as much as 100% over PDO against Creole.
 
 URL to the Propel-Framework: [url]http://propel.phpdb.org/trac/[/url]
 
-[b]Installation[/b]
+Please follow the steps below to setup Propel in your system:
 
-Installation of the Propel-Framework is quite easy with PEAR. Just execute the following statements:
+[b]1. Installation of Propel 1.3[/b]
+[url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/Installation[/url]
+[b]2. Propel Quick Start Guide[/b]
+[url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/QuickStart[/url]
+
+Now you have Propel in your system and let's try to integrate it with CI
+
+[b]1. Setup include_path for Propel core and class files[/b]
+The directory where propel class files are generated needs to be included in include_path environment variable. Also directory for Propel core files can be included if you want to use relative path in the Propel library file for CI.
+
+I have set the include_path in my apache config file so the setting looks like this:
 [code]
-> pear channel-discover pear.phpdb.org
-> pear channel-discover pear.phing.info
-> pear install --alldeps --force phpdb/propel_generator
-> pear install --alldeps --force phpdb/propel_runtime
-[/code]
-If you prefer to download and install the full package, refer to the installation manual of the Propel-Framwork. (see website)
-
-[b]Describing the model in XML[/b]
-
-An easy description of building a schema.xml for propel you'll find at the [url=http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/QuickStart]quick start guide of propel[/url]
-
-As a short overview I'll give a short example as you'd could need for an authentication system:
-
-[code]
-&lt;?xml version="1.0" encoding="ISO-8859-1" standalone="no">
-
-<database name="auth" defaultIdMethod="native">
-    <table name="identity" description="Identity Table">
-        <column name="identity_id" type="integer" primaryKey="true"
-          autoIncrement="true" required="true" description="Identity Id"/>
-        <column name="username" type="varchar" size="255" required="true"
-          description="Username"/>
-        <column name="password" type="varchar" size="255" required="true"
-          description="Password"/>
-        <column name="email" type="varchar" size="255" required="true"
-          description="E-Mail"/>
-        <column name="created" type="timestamp" required="true"
-          description="when the account was created"/>
-        <column name="changed" type="timestamp" required="true"
-          description="when the account was last changed"/>
-        <column name="activated" type="boolean" required="true"
-          description="is the account activated"/>
-        <column name="locked" type="integer" required="true"
-          description="determines whether the account is locked, and why"/>
-    </table>
-    
-    <table name="activations" description="Activation Table">
-        <column name="activation_id" type="integer" required="true"
-          primaryKey="true" description="Activation Id"/>
-        <column name="identity_id" type="integer" required="true"
-          description="associated identity Id"/>
-        <column name="activationcode" type="varchar" size="255" required="true"
-          description="Activation code"/>
-        <column name="created" type="timestamp" required="true"
-          description="when the activation request was generated"/>
-        <foreign-key foreignTable="identity">
-            <reference local="identity_id" foreign="identity_id"/>
-        </foreign-key>
-    </table>
-
-    <table name="permissions" description="Permission Table">
-        <column name="permission_id" type="integer" required="true"
-          primaryKey="true" description="Permission Id"/>
-        <column name="parent_id" type="integer" required="true"
-          description="parent permission id"/>
-        <column name="permissionname" type="varchar" size="255" required="true"
-          description="Permissionname"/>
-        <column name="created" type="timestamp" required="true"
-          description="when the permission was created"/>
-    </table>
-
-    <table name="roles" description="Role Table">
-        <column name="role_id" type="integer" required="true" primaryKey="true"
-          description="Role Id"/>
-        <column name="parent_id" type="integer" required="true"
-          description="parent role id"/>
-        <column name="rolename" type="varchar" size="255" required="true"
-          description="Rolename"/>
-        <column name="created" type="timestamp" required="true"
-          description="when the role was created"/>
-    </table>
-
-    <table name="roles_permissions" description="Roles-Permission Mapping Table">
-        <column name="role_id" type="integer" required="true" primaryKey="true"
-          description="Role Id"/>
-        <column name="permission_id" type="integer" required="true"
-          primaryKey="true" description="Permission id"/>
-        <foreign-key foreignTable="permissions">
-            <reference local="permission_id" foreign="permission_id"/>
-        </foreign-key>
-        <foreign-key foreignTable="roles">
-            <reference local="role_id" foreign="role_id"/>
-        </foreign-key>
-    </table>
-</database>
+ php_value include_path ".:/home/me/htdocs:/home/me/propel_classes:/usr/share/php"
 [/code]
 
-[b]Generating the model[/b]
+This means that propel class files are found in "/home/me/propel_classes" and Propel include file "propel/Propel.php" is found under "/usr/share/php".
 
-just run the following commands
+Of course you can also set include_path at runtime or in .htaccess.
+
+[b]2. Create Propel library in CI[/b]
+In your system/application/library directory of CI, create a file called Propel.php with the following content.
 [code]
-> propel-gen
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+require_once('propel/Propel.php');
+Propel::init("conf/yourdb-conf.php");
+
+?&gt;
 [/code]
 
-[b]Runtime settings[/b]
+yourdb-conf.php should be altered to whichever database name you have decided to use.
 
-[b]Using the generated model with CodeIgniter[/b]
+[b]3. Include in autoload (optional)[/b]
+If you don't want to include the Propel library for every Controller you will be creating you can include that in system/application/config/autoload.php
+
+[code]
+$autoload['libraries'] = array('propel');
+[/code]
+
+[b]4. include Propel files in controller[/b]
+You are ready to use Propel now so let's try to include it in your controller.
+
+For example, Home Controller in system/application/controller/home.php that loads Propel class "Message.php" in  looks like this:
+
+[code]
+&lt;?php
+
+class Home extends Controller {
+
+  function __construct()
+  {
+    parent::Controller();
+
+    require_once('Message.php');
+  }
+
+  function index() {
+     //do whatever you need to do here 
+  }
+}
+
+?&gt;
+
+Pretty simple, no? Enjoy!!
