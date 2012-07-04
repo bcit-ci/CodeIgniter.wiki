@@ -1,0 +1,1 @@
+Nabila CRUD are additional controller,model and view for your codeigniter code.
