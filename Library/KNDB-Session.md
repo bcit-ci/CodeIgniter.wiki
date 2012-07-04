@@ -48,6 +48,7 @@ $config['sess_time_to_update']        = 300;
 
 [h2]Changelog[/h2]
 [b]March 31, 2008:[/b] Added ability for values to be retrieved from single-dimensional arrays in the session
+[b]April 10, 2008:[/b] Added ability for values to be retrieved from objects in the session
 
 [h2]Code[/h2]
 [code]
@@ -299,7 +300,12 @@ class CI_Session {
       if ($subitem == 'session_id'){ //added for backward-compatibility                                                                           
         return session_id();
       } else {
-        return ( ! isset($_SESSION[$item][$subitem])) ? false : $_SESSION[$item][$subitem];
+    // array vs. object: handled differently
+    if (isset($_SESSION[$item])) {
+      if (is_array($_SESSION[$item])) return (!isset($_SESSION[$item][$subitem])) ? false : $_SESSION[$item][$subitem];
+      if (is_object($_SESSION[$item])) return (!isset($_SESSION[$item]->$subitem)) ? false : $_SESSION[$item]->$subitem;
+      return false;
+    }
       }
     }
 
