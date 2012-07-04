@@ -4,9 +4,9 @@ Place your FCKeditor files in you CI base directory (in this example I've put th
 
 Copy FCKeditor's PHP connector file &#40;fckeditor.php&#41; to your applications libraries folder (/system/application/libraries), then add the following to the top of fckeditor.php:
 
-<code>
+[code]
 if (!defined('BASEPATH')) exit('No direct script access allowed');
-</code>
+[/code]
 
 Now create an initialization file that corresponds to your FCKeditor PHP connector class. Your intialization file must be named identically to your class. In your application/init folder create a file called 'init_fckeditor.php' and add the following code:
 
