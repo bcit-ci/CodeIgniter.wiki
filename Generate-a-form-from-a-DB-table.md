@@ -1,4 +1,4 @@
-This depends on [[XAJAX]] CI library.  If you don't want to use that then it should be simple to eliminate this dependency.
+As is this depends on [[XAJAX]] CI library.  If you just want to product forms based on DB tables then just use the "_formBuilder" function.  You only need to comment-out/remove on line of code for it to be independent.
 
 This code is released under the same license under which CI is released.
 
@@ -191,7 +191,7 @@ function _formBuilder($table,$values=array(),$valuesAsHidden=FALSE){
       foreach($columnInfo as $key => $val){
         if($key == 'Field'){
           $fieldName = $val;
-          if(!$this->data->getManagementStatus($table,$fieldName)) break;
+          if(!$this->data->getManagementStatus($table,$fieldName)) break;  //comment this out if you are using only this function and not the supporting "management" fuctions
         }
         $arrTableInfo[$fieldName][$key] = $val;
       }
