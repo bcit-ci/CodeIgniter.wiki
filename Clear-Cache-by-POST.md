@@ -1,9 +1,5 @@
 If you want use form->open() without setting the action while still caching the page, this modification will be sure to clear the page's cache once any form values are submitted.  Useful for global login forms, especially in conjunction with [url=http://codeigniter.com/wiki/Slightly_better_caching/]Slightly Better Caching[/url]
 
-
-Get_cache_URI can be refactored a step more, but I like to log the un-MD5ed URI as well, so I left it a little less optimized.
-
-
 [size=4]Output Modification Without Slightly Better Caching[/size]
 
 [code]
@@ -138,21 +134,4 @@ class MY_Output extends CI_Output {
 
 /* End of file MY_Output.php */
 /* Location: ./system/application/libraries/MY_Output.php */
-[/code]
-
-[size=4]Output Modification for Slightly Better Caching[/size]
-
-Add this above "return array($cache_path,$uri);" in get_cache_URI()
-[code]
-        // Get type type
-        if ( FALSE !== ($type = $this->_get_from_session($CFG->item('cache_type_source'))) )
-        {
-            $uri.= 'sess:'.$type;
-        }
-[/code]
-
-And add this to the beginning of _display_cache()
-[code]
-        // Start session
-        session_start();
 [/code]
