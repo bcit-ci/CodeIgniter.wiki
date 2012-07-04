@@ -124,3 +124,6 @@ Quota: 8.27 Mb / 10 Mb (82.67%)
 &lt;/html&gt;
 
 [/code]
+
+I've put a pretty complete wrapper class on another wiki page.
+[url=http://codeigniter.com/wiki/IMAP_POP3_Wrapper_Class/]http://codeigniter.com/wiki/IMAP_POP3_Wrapper_Class/[/url]
