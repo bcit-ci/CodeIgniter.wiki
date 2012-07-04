@@ -5,8 +5,11 @@
 The user authorization system that handles login and registration of users based on the Sentry-system.(yes it is the modified Sentry. this one is working on CI 1.5.0.1 and higher)  It uses a configuration database table to store user information and stores minimal information in the session.
 Features
 [b]
+<ul>
+<li>
 * Login/logout functionality.
-
+<li>
+</ul>
 * Registration, with activation.
 
 * Forgotten password reset.
