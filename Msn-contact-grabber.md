@@ -2,7 +2,7 @@ Hi all,
 
 After several attempts I managed to integrate a library for CodeIgniter extract hotmail contacts and so a user can send invitations for example, just how does facebook, hi5 .. etc.
 
-These libraries are made on the basis MSNPauth the phpListgrab and Daniel Winter.
+These libraries are made on the basis  phpListgrab and MSNPauth the Daniel Winter.
 
 In this moment, i use two libraries.. but later y make only one whit other sources.
 
