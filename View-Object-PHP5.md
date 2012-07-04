@@ -1,4 +1,4 @@
-This is a totally PHP5 object oriented View library.
+This is a PHP5 object oriented View library.
 
 You can add a master template from which you can load View Objects as partials or you can use the View Object to render partials only. (ie: header, menu, content, sidebar, footer)
 
