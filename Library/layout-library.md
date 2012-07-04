@@ -25,16 +25,17 @@ class Layout
     
     function view($view, $data=null, $return=false)
     {
-        $data['content_for_layout'] = $this->obj->load->view($view,$data,true);
+        $loadedData = array();
+        $loadedData['content_for_layout'] = $this->obj->load->view($view,$data,true);
         
         if($return)
         {
-            $output = $this->obj->load->view($this->layout,$data, true);
+            $output = $this->obj->load->view($this->layout, $loadedData, true);
             return $output;
         }
         else
         {
-            $this->obj->load->view($this->layout,$data, false);
+            $this->obj->load->view($this->layout, $loadedData, false);
         }
     }
 }
