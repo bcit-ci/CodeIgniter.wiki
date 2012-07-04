@@ -4,7 +4,7 @@ On the forums where many questions about embedded views. There is an article wri
 
 When I started using CI I thought it would be easy to have only one view. But I never realised how many times you include a page into an other one. So it was time to create an sulution  which will be help me out. Stop including and use the CI way!
 
-[h2]What does it do[/h2]
+[h3]What does it do[/h3]
 
 It is nog very difficult what this class will do for you but it saves some time when you always want to create multiview pages. The most important things what this lib will do for you are:
 
@@ -12,7 +12,7 @@ It is nog very difficult what this class will do for you but it saves some time 
 - Make it possible to use more themes. 
 
 
-[h2]How to use it[/h2]
+[h3]How to use it[/h3]
 It will be very easy to use this class. I will give you some examples to explane it.
 
 first we have to set some defaults in the config file. 
@@ -80,7 +80,7 @@ That's all fox.
 
 ohw I have forgotten something important. THE CODE of the LIB.
 
-
+[h3]CODE[/h3]
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 class Viewlib{
