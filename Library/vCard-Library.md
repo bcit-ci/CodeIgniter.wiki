@@ -1,6 +1,8 @@
 [[Category:Library::Export vCard Data]]
 
-[link]http://codeigniter.com/wiki/File:vcard1.0.zip/[/link]
+The code for installation (with steps): [url=http://codeigniter.com/wiki/File:vcard1.0.zip/]vCard Download[/url]
+
+The little explanation:
 
 The PHP vCard Class Library (applications/libraries/Vcard.php):
 
