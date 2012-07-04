@@ -1,9 +1,14 @@
-OFC2 Factory - A small library to use [url=http://teethgrinder.co.uk/open-flash-chart-2/]Open Flash Chart 2[/url] in CodeIgniter.
+OFC2 Plugin - A simple plugin to use [url=http://teethgrinder.co.uk/open-flash-chart-2/]Open Flash Chart 2[/url] with CodeIgniter.
 
 
-The file contains all you need (PHP5 only): [[File:ci_ofc2_factory.zip|ci_ofc2_factory.zip]]
+The file contains all you need: [[File:ci_ofc2_factory.zip|ci_ofc2_factory.zip]]
 
-Just copy the contents of the ‘application’ folder into your application folder and the contents of the ‘www’ folder into your web root. It should work out of the box.
+Instructions
+1) Drop the contents of the 'application' folder into your application folder
+2) Drop the 'assets' folder into your webroot (next to your index.php file)
+3) Open your.hostname.com/index.php/ofc2
+
+Should work out of the box.
 
 
 Sample chart
