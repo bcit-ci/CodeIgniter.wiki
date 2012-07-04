@@ -1,3 +1,8 @@
+[b]CodeIgniter language packs (with working link)[/b]
+[quote]
+[url=http://www.invernomuto.net/images/stories/applicazioni/codeigniter/italian_1.7.x.zip]CodeIgniter 1.7.x[/url] translated by invernomuto
+[/quote]
+
 [b]CodeIgniter language packs[/b]
 [quote]
 [url=http://www.rollcage.it/external/codeigniter/italian_1.7.zip]CodeIgniter 1.7.x[/url] translated by gyo
