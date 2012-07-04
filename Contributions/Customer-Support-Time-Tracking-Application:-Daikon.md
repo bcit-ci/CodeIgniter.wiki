@@ -1,3 +1,6 @@
+[h3]Wiki Categories[/h3]
+[[Category:Contributions::Applications::Customer Support Time Tracking: Daikon]]
+<br />
 <img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/08/daikon.gif" alt="" title="daikon" width="200" height="200" />
 
 Daikon is a simple customer support time tracking application created on Codeigniter and BackendPro.
