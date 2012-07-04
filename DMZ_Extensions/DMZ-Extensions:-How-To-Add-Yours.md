@@ -6,4 +6,4 @@ If you have developed an [[Category:DMZ_Extensions|extension]] for [[DMZ]], plea
     4. Click the <b>Edit This Page</b> button at the top of the new page.
     5. Edit the article to include a description, links, images, or whatever you want.
     6. At the end of the article, add this text: &#91;&#91;Category:DMZ Extensions]]
-    7. Save your article.  It should show up on this page automatically.
+    7. Save your article.  It should show up on the category page automatically.
