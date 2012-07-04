@@ -1,5 +1,6 @@
 [[Category:Contributions::Libraries]] | [[Category:Library::Barclays ePDQ]]
 
+Author: [url=http://toomanytabs.com]Ollie Rattue[/url]
 
 [b]Introduction[/b]
 
