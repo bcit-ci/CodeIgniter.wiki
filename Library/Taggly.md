@@ -1,9 +1,46 @@
 Taggly is a customizable CodeIgniter library that makes creating tag-clouds a snap. You can choose to use its basic functionality, or customize your tag-cloud by setting configurations options. 
 
-[[Category:What is a Tag-Cloud?]]
+[b]What is a Tag-Cloud?[/b]
+A tag-cloud is a collection of text links with varying size (and sometimes color) based on their popularity. Sites such as Flickr, Delicious and Tag-A-Cloud use this concept. 
 
-[[Category:What does it look like?]]
+[b]What does it look like?[/b]
+[url=http://qompile.com/demos/taggly]See Taggly in action[/url]
 
-[[Category:What is the Syntax?]]
+[b]What is the syntax?[/b]
+The syntax in its very basic form is this:
+[code]
+$myArray = array (
+    array(10, 'PHP', 'http://php.com'),
+    array(32, 'MySQL', 'http://mysql.com'),
+    array(5, 'CSS', 'http://css.com')
+);
 
-[[Category:Taggly Output?]]
+echo $this->taggly->cloud($myArray);
+[/code]
+
+You can get more complex by passing configuration parameters:
+[code]$configArray = array (
+    'min_font' => 20,
+    'max_font' => 60,
+    'html_start' => '<li>',
+    'html_end' => '</li>',
+    'shuffle' => TRUE,
+    'class' => 'my_css_class'
+);
+
+echo $this->taggly->cloud($myArray, $configArray);[/code]
+
+[b]Taggly Output[/b]
+Taggly creates and returns links with defined sizes based on the data given in your array.
+
+An example output:
+[code]<a style="font-size: 21px" class="taggly" href="http://example.com" title="Hue">Hue</a>
+<a style="font-size: 18px" class="taggly" href="http://example.com" title="Image Ready">Image Ready</a>
+<a style="font-size: 33px" class="taggly" href="http://example.com" title="Background">Background</a>
+<a style="font-size: 33px" class="taggly" href="http://example.com" title="CodeIgniter">CodeIgniter</a>
+<a style="font-size: 16px" class="taggly" href="http://example.com" title="Encode">Encode</a>
+<a style="font-size: 23px" class="taggly" href="http://example.com" title="Depth">Depth</a>
+<a style="font-size: 29px" class="taggly" href="http://example.com" title="Grafix">Grafix</a>
+<a style="font-size: 18px" class="taggly" href="http://example.com" title="Adobe">Adobe</a>[/code]
+
+You can find more information in the User Guide included in the Taggly download package.
