@@ -2,7 +2,7 @@ Download the distribution. Rename folder, phpmailerv2.3 to phpmailer. Save in Ap
 
 
 [h4]CREDITS:[/h4]
-[b]Author: Thorpe Obazee (danfreak)
+[b]Author: Thorpe Obazee
 
 website: [url=http://pinoytech.org/]pinoytech.org/[/url]
 doc: [url=http://pinoysmartlife.com/phpmailer-plugin-for-codeigniter/112/]Pinoy Smart Life[/url]
