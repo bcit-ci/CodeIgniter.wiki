@@ -11,17 +11,13 @@ Paging Simplified is an alternative paging class that is easier to use than Code
 
 Links are in the format:
 
-[code]
-# http://mysite.com/controller/function/...[segments].../[b][id]:[page number][/b]/...[segments]...
-[/code]
+http://mysite.com/controller/function/...[segments].../[b][id]:[page number][/b]/...[segments]...
 
 The segment containing the current page number can vary (there can be additional segments before or after). Paging Simplified will automatically parse the segments and find the id that you pass to the [b]Paging::init()[/b] function.
 
 Here's another example:
 
-[code]
-# http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
-[/code]
+http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
 
 [h2]Example Controller Code[/h2]
 [code]
