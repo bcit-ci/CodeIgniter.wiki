@@ -1,3 +1,4 @@
+[[Category:Single CI for Multiple sites]]
 Okey you want one CI system and multiple sites with it or multiple subdomains and thats also with different/same applications .. heres how to do that...
 take this naming convention:
 [root]=http://www.yoursite.com or http://localhost or http://localhost/trysite
