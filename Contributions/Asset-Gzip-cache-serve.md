@@ -46,4 +46,4 @@
         'swf'=>'sysFunc/cache/'    
     );
 
-[/oode]
+[code]
