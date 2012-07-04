@@ -7,7 +7,7 @@
 In your view file, include the SWFUpload javascript file:
 
 [code]
-&lt;/script&gt;
+&lt;script type="text/javascript" src="jscripts/SWFUpload/mmSWFUpload.js"&gt;&lt;/script&gt;
 [/code]
 
 In your controller, pass "Filedata" as the name value for the do_upload function:
