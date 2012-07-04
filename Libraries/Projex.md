@@ -15,7 +15,7 @@ include("Prototype.php");
 include("Scriptaculous.php");
 [/code]
 
-The create a test page in your CI/controler/test.php
+Then create a test page in your CI/controller/test.php
 [code]
     function ajax()
     {
