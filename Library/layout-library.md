@@ -2,6 +2,7 @@
 
 [h2]The Class File: (/application/libraries/Layout.php)[/h2]
 
+[code]
 &lt;?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -33,13 +34,16 @@ class Layout
     }
 }
 ?&gt; 
+[/cpde]
 
 [h2]In Your Controller:[/h2]
 
 <u>Place this in the Controllers Parent Constructor:</u>
-
+[code]
 $this->load->library(‘layout’, ‘layout_main’);
+[/code]
 
 <u>Place this in the Controllers Methods:</u>
-
+[code]
 $this->layout->view('/shop/view_cart', $data);
+[/code]
