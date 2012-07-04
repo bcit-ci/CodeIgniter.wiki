@@ -6,6 +6,10 @@ So, we created a new library that uses native PHP sessions to manage the session
 
 It is working for CI 1.7.1.  It's a drop in replacement, all standard session methods work as intended.  Just save this code in /system/application/libraries/Session.php
 
+[EDIT by mradlmaier]
+It seems to work with CI 1.7.0, too.
+[/EDIT]
+
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
