@@ -1,3 +1,4 @@
+[[Category:Helper::Community]] | [[Category::Helper::Phone Numbers]]
 [code]/**
  * CodeIgniter My Text Helpers
  *
