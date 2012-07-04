@@ -1,10 +1,39 @@
 [color=red][b]Need to type in the structure of the organisation, explain main categories, and special subcategories...[/b][/color]
+Watch out and help if you can ...
 
 [h3]Introduction[/h3]
-This wiki has to be clearly organised. 
+This wiki has to be clearly organised. If it is not organised logically it cannot be of use. If it is not of use there will not be any vistors. The less visitors there are the less contributions there are to expect. The less contributions expected means that the wiki dies. ;(
 
 [h3]The structure[/h3]
-The structure is easy to figure out. The hard part is to make all the entries compliant...
+The structure is easy to figure out. The hard part is to make all the entries compliant. The structure I propose is this.
+
+Categories:
+Core
+Everything that has to do with the core system of CodeIngiter goes here.
+Core::Tips
+
+Core::Intergration
+
+Core::Help
+
+Library
+[em]Various Library infos[/em]
+::Community
+[em]Community contributed libraries go here they must also be attached to an appropriate sub category like in the library example, below.[/em]
+::(subject)
+Where (object) is the name of the subject
+Helper
+Class
+Config
+Model
+View
+Controller
+Community
+
+[h3]Examples[/h3]
+[h5]Library[/h5]
+Say we have a new Authorization library we categorize it like Library, Library::Community and Library::Community::Authorization
+[h5]Core[/h5]
 
 [h3]Currently[/h3]
 I need to come back on this. I have already started doing many changes and fixing a few typos, formatting some code, categorizing entries as I go along...
