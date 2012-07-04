@@ -282,7 +282,10 @@ USAGE EXAMPLE
 In your CONTROLLER, load this library by adding:
 $this->load->library('Ajax_pagination');
 -------------------------
-In your VIEW, put this codes:
+----------------------------------------
+In your VIEW, put  code lines below:
+-----------------------------------------
+&lt;?
 $config['first_link'] = 'First'; //optional. (i want to replace first page link with 'first'
 $config['div'] = 'content'; //ID of your element to display the result
 $config['base_url'] = 'index.php/my_data_page'; //URL of your data contained page. dont use backslash at the end!
@@ -292,3 +295,7 @@ $config['postVar'] = 'page'; //the post variable to send (this class uses Post!)
 
 $this->ajax_pagination->initialize($config);
 print $this->ajax_pagination->create_links();
+?&gt;
+--------------------------------------------
+NOTES: URI_SEGMENT parameter can't be used.
+--------------------------------------------
