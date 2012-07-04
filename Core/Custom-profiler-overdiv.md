@@ -2,9 +2,17 @@
 
 Custom profiler, similar in function to Kohana profiler, overdiv on top and hidden, activated by mouse click.
 
-Uses jQuery, 
+Uses jQuery. 
+
 Hope can be a base to make a better visual profiler.
 
+Download: [[File:MY_Profiler.zip]]
+
+Install:
+
+Copy the file to your application/libraries directory
+Be sure your subclass_prefix config (in config.php), its MY_, else change the MY_Profiler.php name to your subclass_prefix name, also remember to modify class name in the MY_Profiler.php file.
+ 
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
