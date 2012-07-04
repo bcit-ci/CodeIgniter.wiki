@@ -11,6 +11,10 @@
 [url=http://www.sinsoft.pl/files/codeigniter-1.7.0-polish-utf8.zip]Version 1.7.0[/url] translated by sinsoft
 [/quote]
 
+[quote]
+[url=http://www.sinsoft.pl/files/codeigniter-1.7.2-polish-utf8.zip]Version 1.7.2[/url] translated by sinsoft
+[/quote]
+
 [b]User Guide translations[/b]
 [quote]
 None available.
