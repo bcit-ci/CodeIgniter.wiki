@@ -24,7 +24,7 @@ visit : <a href="http://intekhabrizvi.wordpress.com/">intekhabrizvi.wordpress.co
 
 [b]CodeIgniter Arabic language packs[/b]
 [quote]
-[[File:arabic_v1.zip|Version 1.7.2]] translated by Intekhab A rizvi
+[url=http://codeigniter-arabic-language-pack.googlecode.com/files/arabic_v1.zip]Version 1.0.0[/url] translated by Intekhab A Rizvi
 [/quote]
 
 [[Category:Contributions::Languages]]
