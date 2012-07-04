@@ -133,3 +133,5 @@ And here is more complex schema with relations:
             )
         ));
 [/code]
+
+[[File:schema.zip]]
