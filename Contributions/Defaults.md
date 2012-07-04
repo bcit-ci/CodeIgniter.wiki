@@ -53,7 +53,7 @@ class Defaults
        {
            $this->CI->load->model($defaultmodelfile,'',TRUE);
            // execute validation if it exists and is wanted
-           if(config_item('default_do_validation))
+           if(config_item('default_do_validation'))
            {
                $defaultvalidation = strtolower($this->class).config_item('default_validation_suffix');
                $defaultvalidationfile = $this->dir.$defaultvalidation;
