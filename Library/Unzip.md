@@ -1,8 +1,8 @@
 [[Unzip]]
 This class allows programmer to easily unzip files on the fly. The origial class was made by "Alexandre Tedeschi" I modified it to an code codeigniter library.
 
-[[Requirements:]]
-#  This class requires extension ZLib Enabled. It is default for most site hosts around the world, and for the PHP Win32 dist.
+[h2]Requirements:[/h2]
+This class requires extension ZLib Enabled. It is default for most site hosts around the world, and for the PHP Win32 dist.
 
 [[usage]]
 Simply load the class like any other CI library
