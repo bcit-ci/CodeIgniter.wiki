@@ -1,4 +1,5 @@
-You can find many php classes at <a href="http://www.phpclasses.org/">http://www.phpclasses.org/</a>.
+[[Category:Libraries::Other]]
+
 This time I'd like to add a new class called <a href="http://www.phpclasses.org/browse/package/5743.html">BBQQ calendar</a> to library. I know that there is <a href="http://codeigniter.com/user_guide/libraries/calendar.html">a calendar class</a> for CodeIgniter, but this will show you how simple is to add a third party php class to CI.
 
 <h3>Files</h3>
