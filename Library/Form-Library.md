@@ -3,11 +3,10 @@
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the XML library).
 
 [b]Features:[/b]
-  
-  * Built in validation using CI Validation
-  * 1 call data retrieval
-  * XHTML 1.0 output code
-  * written for PHP5
+- Built in validation using CI Validation
+- 1 call data retrieval
+- XHTML 1.0 output code
+- written for PHP5
 
 [b]Example Usage:[/b]
 [code]$this->load->library('form');
