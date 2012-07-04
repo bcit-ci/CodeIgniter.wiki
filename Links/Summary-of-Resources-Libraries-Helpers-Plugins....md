@@ -14,9 +14,9 @@ Rapyd is a set of components/classes that can help to develop CI applications "r
 [color=purple][b][i] User Management [/i][/b][/color]
 
 
-Library: [url=http://www.ciforge.com/projects/freakauth]FreakAuth[/url]
+Library: [url=http://www.ciforge.com/projects/freakauth]UserAuth Mini-App[/url]
 Library: [url=http://www.tomcode.com/inside/code-igniter/userauth/userauth_0.9.2t52/
-]UserAuth Mini-App
+]
 [/url]
 Simple useage, User Management System. Access Control List (ACL) Groups. Role based system, definable in config file 
 “Remember Me” with db backed cookies. User/Group Administration Management. UI, Tables and Forms are multi-lingual. Configurable, Inactive Login Expiration. Auto-install of required db tables. Supports table prefixes for db. 
