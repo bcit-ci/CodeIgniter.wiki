@@ -248,6 +248,12 @@ The JSON helper is a simple interface to the Pear Services_JSON class created by
 Helper: [url=http://codeigniter.com/wiki/Mootools/] Mootools [/url]
 A reference article to make it easy to utilize mootools in CI projects. 
 
+[color=purple][b][i] File Management [/i][/b][/color]
+
+Helper: [url=http://codeigniter.com/wiki/Asset_Helper/] Asset Helper [/url]
+Keep track of the digital media on your site without hardcoding any paths. Loading images, CSS and JavaScript the CodeIgnitor way!
+
+
 [color=purple][b][i] Validation [/i][/b][/color]
 
 Helper: [url=http://codeigniter.com/wiki/Useful_helper_function/] hexadecimal validation [/url]
