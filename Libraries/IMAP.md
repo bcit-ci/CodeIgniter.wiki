@@ -88,3 +88,31 @@ Also to make a Class with the most used functions in building a webmail service.
 ?&gt;
 
 [/code]
+
+[code]
+
+// mail_view
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+&lt;html xmlns="http://www.w3.org/1999/xhtml" xml:lang="no" lang="no"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=utf-8" /&gt;
+    &lt;meta name="robots" content="index,follow" /&gt;
+    &lt;meta name="description" content="" /&gt;
+    &lt;meta name="keywords" content="" /&gt;
+
+    &lt;title&gt;Title&lt;/title&gt;
+    
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    <p>Total messages: &lt;?=$totalmsg?&gt;</p>
+    <p>Quota: &lt;?=$quota?&gt;</p>
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+[/code]
