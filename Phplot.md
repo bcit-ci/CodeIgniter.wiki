@@ -69,21 +69,21 @@ Here are the following things need to be done in order to integrate PHPlot with 
         }
       }
       // Generate a directory to save the file
-      $this->base_path = isset($params['base_path'])? $params['base_path']: $this->base_path;
+      $this->base_path = isset($params['base_path']) ? $params['base_path']: $this->base_path;
       // Generate a random file of the file name prefix
-      $this->random_file_prefix = isset($params['random_file_prefix'])? $params['random_file_prefix']: $this->random_file_prefix;
+      $this->random_file_prefix = isset($params['random_file_prefix']) ? $params['random_file_prefix']: $this->random_file_prefix;
       // When a random file name prefix, suffix, excluding the length of
-      $this->random_file_name_length = isset($params['random_file_name_length'])?(Int) $params['random_file_name_length']: $this->random_file_name_length;
+      $this->random_file_name_length = isset($params['random_file_name_length']) ? (int) $params['random_file_name_length']: $this->random_file_name_length;
       // Delete old files after generation?
-      $this->old_file_del_flg = isset($params['old_file_del_flg'])? $params['old_file_del_flg']: $this->old_file_del_flg;
+      $this->old_file_del_flg = isset($params['old_file_del_flg']) ? $params['old_file_del_flg']: $this->old_file_del_flg;
       // Width
-      $this->width = isset($params['width'])?(Int) $params['width']: 450;
+      $this->width = isset($params['width']) ? (int) $params['width']: 450;
       // Height
-      $this->height = isset($params['height'])?(Int) $params['height']: 350;
+      $this->height = isset($params['height']) ? (int) $params['height']: 350;
       // Chart the path to save the file
-      $fpath = isset($params['path'])? $params['path']:'';
+      $fpath = isset($params['path']) ? $params['path']:'';
       // Graph file name, without specifying the file name at random. Png to
-      $fname = isset($params['name'])? $params['name']: $this->random_file_prefix. '_'. random_string('alnum', $this->random_file_name_length).'_'.time().'.png';
+      $fname = isset($params['name']) ? $params['name']: $this->random_file_prefix. '_'. random_string('alnum', $this->random_file_name_length).'_'.time().'.png';
       // Base path
       if($fpath && realpath($fpath)) {
         $this->file_path = rtrim(realpath($fpath),'/').'/'.$fname;
@@ -214,12 +214,12 @@ Here are the following things need to be done in order to integrate PHPlot with 
     // Generate a graph to obtain the URL of the file
     function geturl()
     {
-      return($this->status)? $this->url:'';
+      return ($this->status) ? $this->url:'';
     }
     // Generate a graph of the image files to obtain tags
     function getimg($index_page = FALSE)
     {
-      return($this->status)? img($this->url, $index_page):'';
+      return ($this->status) ? img($this->url, $index_page):'';
     }
     // Old image file &#40;an image file of random file name&#41; removed
     function gcfiles()
