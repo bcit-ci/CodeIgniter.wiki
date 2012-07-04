@@ -103,7 +103,7 @@ $filter['cache'][] = array('include', array('/news'), array('cache_timeout' => 1
 
 To enable the filter system you have to :
  - enable hooks in system/application/config/config.php (see below)
- - unpack [[File:filters_hook.zip]] into the top directory of your CI installation (the directory containing /system)
+ - unpack [[File:filters_hook_v2.zip]] into the top directory of your CI installation (the directory containing /system)
  - you should get following files in the system/application/ directory:
    * config/filters.php
    * config/hooks.php
@@ -208,6 +208,6 @@ class Test_filter extends Filter {
 
 The source code of Pipe, Filter and hook initialization can be found in the ZIP file below.
 
-[[File:filters_hook.zip]]
+[[File:filters_hook_v2.zip]]
 
 [[Category:Libraries]]
