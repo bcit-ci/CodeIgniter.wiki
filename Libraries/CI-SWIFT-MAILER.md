@@ -66,7 +66,7 @@ $config['enable_hooks'] = TRUE;
 [/code]
 
 [h3]
-6) add the following lines in [b]application/config/config.php[/b]
+6) add the following lines in [b]application/config/hooks.php[/b]
 [/h3]
 [code]
 $hook['pre_controller'][] = array(
