@@ -5,9 +5,9 @@ For simplification development I've created model which has basic methods for cr
 Here is example showing how we can create entity like text blocks:
 [code]
 &lt;?php
-include_once("schema.php");
+include_once("SchemeModel.php");
 
-class TextBlockModel extends Schema {
+class TextBlockModel extends SchemeModel {
     
     function addTextBlock($title, $body) {
         return $this->_addObject("text_block", array("title" => $title, "body" => $body));
