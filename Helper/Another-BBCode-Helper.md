@@ -119,194 +119,130 @@ function js_insert_bbcode($form_name = '', $form_field = '')
 // ------------------------------------------------------------------------
 
 /**
+
  * Parse bbCode
+
  *
+
  * Takes a string as input and replace bbCode by (x)HTML tags
+
  *
+
  * @access    public
+
  * @param    string    the text to be parsed
+
  * @return    string
+
  */    
 
-function parse_bbcode($t)
+function parse_bbcode($t, $bbcode_to_parse = NULL)
+
 {
-    // horizontal bar
-    $t=str_replace("[/]", "<hr width=\"100%\" size=\"1\" />", $t);
-    $t=str_replace("[hr]", "<hr width=\"100%\" size=\"1\" />", $t);
 
-    // bold
-    $t=str_replace("[b]", "<strong>", $t);
-    $t=str_replace("[/b]", "</strong>", $t);
 
-    // italic
-    $t=str_replace("[i]", "<em>", $t);
-    $t=str_replace("[/i]", "</em>", $t);
+    if ( ! is_array($bbcode_to_parse))
 
-    // underline
-    $t=str_replace("[u]", "<u>", $t);
-    $t=str_replace("[/u]", "</u>", $t);
-
-    // quotes
-    for ($i = 1; $i <= 5; $i++) // loop for imbricated quotes
     {
-        $regQuoteSimple="\[q\] ?([^\[]*) ?\[/q\]";
-        $regQuoteEtendu="\[q ?=([^\[]*) ?] ?([^]]*) ?\[/q\]";
-        if (ereg($regQuoteSimple, $t)) $t=ereg_replace($regQuoteSimple, "<blockquote>\\1</blockquote>", $t);
-        else $t=ereg_replace($regQuoteEtendu, "<blockquote cite=\"\\1\">\\2</blockquote>", $t);
+
+        if (FALSE === ($bbcode_to_parse = _get_bbcode_to_parse_array()))
+
+        {
+
+            return FALSE;
+
+        }        
+
     }
 
-    // center
-    $t=str_replace("[center]", "<div style=\"text-align: center\">", $t);
-    $t=str_replace("[/center]", "</div>", $t);
-
-    // right
-    $t=str_replace("[right]", "<div style=\"text-align: right\">", $t);
-    $t=str_replace("[/right]", "</div>", $t);
-
-    // justify
-    $t=str_replace("[justify]", "<div style=\"text-align: justify\">", $t);
-    $t=str_replace("[/justify]", "</div>", $t);
-
-    // color
-    $t=str_replace("[/color]", "</span>", $t);
-    $regCouleur="\[color= ?(([[:alpha:]]+)|(#[[:digit:][:alpha:]]{6})) ?\]";
-    $t=ereg_replace($regCouleur, "<span style=\"color: \\1\">", $t);
-
-    // characters size
-    $t=str_replace("[/size]", "</span>", $t);
-    $regCouleur="\[size= ?([[:digit:]]+) ?\]";
-    $t=ereg_replace($regCouleur, "<span style=\"font-size: \\1px\">", $t);
-
-    // link
-    $regLienSimple="\[url\] ?([^\[]*) ?\[/url\]";
-    $regLienEtendu="\[url ?=([^\[]*) ?] ?([^]]*) ?\[/url\]";
-    if (ereg($regLienSimple, $t)) $t=ereg_replace($regLienSimple, "<a href=\"\\1\">\\1</a>", $t);
-    else $t=ereg_replace($regLienEtendu, "<a href=\"\\1\" target=\"_blank\">\\2</a>", $t);
-
-    // link (upper case tag)
-    $regLienSimple="\[URL\] ?([^\[]*) ?\[/URL\]";
-    $regLienEtendu="\[URL ?=([^\[]*) ?] ?([^]]*) ?\[/URL\]";
-    if (ereg($regLienSimple, $t)) $t=ereg_replace($regLienSimple, "<a href=\"\\1\">\\1</a>", $t);
-    else $t=ereg_replace($regLienEtendu, "<a href=\"\\1\" target=\"_blank\">\\2</a>", $t);
-
-    // email
-    $regMailSimple="\[email\] ?([^\[]*) ?\[/email\]";
-    $regMailEtendu="\[email ?=([^\[]*) ?] ?([^]]*) ?\[/email\]";
-    if (ereg($regMailSimple, $t)) $t=ereg_replace($regMailSimple, "<a href=\"mailto:\\1\">\\1</a>", $t);
-    else $t=ereg_replace($regMailEtendu, "<a href=\"mailto:\\1\">\\2</a>", $t);
-
-    // image
-    $regImage="\[img\] ?([^\[]*) ?\[/img\]";
-    $regImageAlternatif="\[img ?= ?([^\[]*) ?\]";
-    if (ereg($regImage, $t)) $t=ereg_replace($regImage, "<img src=\"\\1\" alt=\"\" border=\"0\" />", $t);
-    else $t=ereg_replace($regImageAlternatif, "<img src=\"\\1\" alt=\"\" border=\"0\" />", $t);
-
-    // list
-    $t=str_replace("[list]", "<ul>", $t);
-    $t=str_replace("[/list]", "</ul>", $t);
-    $t=str_replace("[*]", "<li>", $t);
-    $t=str_replace("[/*]", "</li>", $t);
     
-    // base URL
-    $t=str_replace("base_url/", base_url(), $t);
+
+    foreach ($bbcode_to_parse as $key => $val)
+
+    {        
+        for ($i = 1; $i <= $bbcode_to_parse[$key][3]; $i++) // loop for imbricated tags
+        {
+            if ($bbcode_to_parse[$key][0] == "str")
+            {
+                $t = str_replace($key, $bbcode_to_parse[$key][1], $t);
+            }
+            elseif ($bbcode_to_parse[$key][0] == "ereg")
+            {
+                if (ereg($key, $t))
+                $t = ereg_replace($key, $bbcode_to_parse[$key][1], $t);
+            }
+        }
+    }
+
+    
 
     return $t;
+
 }
 
 // ------------------------------------------------------------------------
 
+
+
 /**
+
  * Clear bbCode
+
  *
+
  * Takes a string as input and remove bbCode tags
+
  *
+
  * @access    public
+
  * @param    string    the text to be parsed
+
  * @return    string
+
  */    
-function clear_bbcode($t)
+function clear_bbcode($t, $bbcode_to_parse = NULL)
+
 {
-    // horizontal bar
-    $t=str_replace("[/]", "", $t);
-    $t=str_replace("[hr]", "", $t);
 
-    // bold
-    $t=str_replace("[b]", "", $t);
-    $t=str_replace("[/b]", "", $t);
 
-    // italic
-    $t=str_replace("[i]", "", $t);
-    $t=str_replace("[/i]", "", $t);
+    if ( ! is_array($bbcode_to_parse))
 
-    // underline
-    $t=str_replace("[u]", "", $t);
-    $t=str_replace("[/u]", "", $t);
-
-    // quotes
-    for ($i = 1; $i <= 5; $i++) // loop for imbricated quotes
     {
-        $regQuoteSimple="\[q\] ?([^\[]*) ?\[/q\]";
-        $regQuoteEtendu="\[q ?=([^\[]*) ?] ?([^]]*) ?\[/q\]";
-        if (ereg($regQuoteSimple, $t)) $t=ereg_replace($regQuoteSimple, "<< \\1 >>", $t);
-        else $t=ereg_replace($regQuoteEtendu, "<< \\2 >> (\\1)", $t);
+
+        if (FALSE === ($bbcode_to_parse = _get_bbcode_to_parse_array()))
+
+        {
+
+            return FALSE;
+
+        }        
+
     }
+
     
-    // center
-    $t=str_replace("[center]", "", $t);
-    $t=str_replace("[/center]", "", $t);
 
-    // right
-    $t=str_replace("[right]", "", $t);
-    $t=str_replace("[/right]", "", $t);
+    foreach ($bbcode_to_parse as $key => $val)
 
-    // justify
-    $t=str_replace("[justify]", "", $t);
-    $t=str_replace("[/justify]", "", $t);
+    {        
+        for ($i = 1; $i <= $bbcode_to_parse[$key][3]; $i++) // loop for imbricated tags
+        {
+            if ($bbcode_to_parse[$key][0] == "str")
+            {
+                $t = str_replace($key, $bbcode_to_parse[$key][2], $t);
+            }
+            elseif ($bbcode_to_parse[$key][0] == "ereg")
+            {
+                if (ereg($key, $t))
+                $t = ereg_replace($key, $bbcode_to_parse[$key][2], $t);
+            }
+        }
+    }
 
-    // color
-    $t=str_replace("[/color]", "", $t);
-    $regCouleur="\[color= ?(([[:alpha:]]+)|(#[[:digit:][:alpha:]]{6})) ?\]";
-    $t=ereg_replace($regCouleur, "", $t);
-
-    // characters size
-    $t=str_replace("[/size]", "", $t);
-    $regCouleur="\[size= ?([[:digit:]]+) ?\]";
-    $t=ereg_replace($regCouleur, "", $t);
-
-    // link
-    $regLienSimple="\[url\] ?([^\[]*) ?\[/url\]";
-    $regLienEtendu="\[url ?=([^\[]*) ?] ?([^]]*) ?\[/url\]";
-    if (ereg($regLienSimple, $t)) $t=ereg_replace($regLienSimple, "\\1", $t);
-    else $t=ereg_replace($regLienEtendu, "\\1 (\\2)", $t);
-
-    // link (upper case tag)
-    $regLienSimple="\[URL\] ?([^\[]*) ?\[/URL\]";
-    $regLienEtendu="\[URL ?=([^\[]*) ?] ?([^]]*) ?\[/URL\]";
-    if (ereg($regLienSimple, $t)) $t=ereg_replace($regLienSimple, "\\1", $t);
-    else $t=ereg_replace($regLienEtendu, "\\1 (\\2)", $t);
-
-    // mail
-    $regMailSimple="\[email\] ?([^\[]*) ?\[/email\]";
-    $regMailEtendu="\[email ?=([^\[]*) ?] ?([^]]*) ?\[/email\]";
-    if (ereg($regMailSimple, $t)) $t=ereg_replace($regMailSimple, "\\1", $t);
-    else $t=ereg_replace($regMailEtendu, "\\1 (\\2)", $t);
-
-    // image
-    $regImage="\[img\] ?([^\[]*) ?\[/img\]";
-    $regImageAlternatif="\[img ?= ?([^\[]*) ?\]";
-    if (ereg($regImage, $t)) $t=ereg_replace($regImage, "", $t);
-    else $t=ereg_replace($regImageAlternatif, "", $t);
-
-    // list
-    $t=str_replace("[list]", "", $t);
-    $t=str_replace("[/list]", "", $t);
-    $t=str_replace("[*]", " - ", $t);
-    $t=str_replace("[/*]", "\n", $t);
     
-    // base URL
-    $t=str_replace("base_url/", base_url(), $t);
-    
+
     return $t;
+
 }
 
 // ------------------------------------------------------------------------
@@ -365,6 +301,59 @@ function _get_bbcode_array()
     
     return $bbcode;
 }
+
+// ------------------------------------------------------------------------
+
+
+
+/**
+
+ * Get bbCode Array for parsing
+
+ *
+
+ * Fetches the config/bbcode.php file
+
+ *
+
+ * @access    private
+
+ * @return    mixed
+
+ */    
+
+function _get_bbcode_to_parse_array()
+
+{
+
+    if ( ! file_exists(APPPATH.'config/bbcode'.EXT))
+
+    {
+
+        return FALSE;
+
+    }
+
+
+
+    include(APPPATH.'config/bbcode'.EXT);
+
+    
+
+    if ( ! isset($bbcode_to_parse) OR ! is_array($bbcode_to_parse))
+
+    {
+
+        return FALSE;
+
+    }
+
+    
+
+    return $bbcode_to_parse;
+
+}
+
 ?&gt;[/code]
 
 And here is the config/bbcode.php file :
