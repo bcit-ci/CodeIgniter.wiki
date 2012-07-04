@@ -1,3 +1,5 @@
+[[Category:Views]]
+
 At this time, CodeIgniter (1.3.2) does not support fragment caching. To overcome this limitation, here is a technique that can be used in the event that you do need a fragment caching feature.
 
 This technique involves breaking out a fragment into its own method, and from within the main view, referencing the URL of the fragment with a [b]require()[/b] statement.
