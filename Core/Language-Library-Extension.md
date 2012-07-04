@@ -1,3 +1,4 @@
+[[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Language]] 
 I created this language library extension for times when I might need to add a few parameters to a language line. This is most useful when you need to display a hash or some other non-language-specific value in your text.
 
 [code]
