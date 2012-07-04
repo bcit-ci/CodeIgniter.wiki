@@ -4,9 +4,15 @@ This page details an implementation of Active Record for CodeIgniter that more a
 
 [b]NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5![/b] But, check [url=http://codeigniter.com/forums/viewthread/61192/]the forum thread[/url] for the changes needed to make a partly-working PHP4 version.
 
-[b]In order to avoid useless notice when saving or updating, patch the save() and update() method like this:[/b]
+[b]In order to avoid useless notices when saving or updating, patch the save() and update() method like this:[/b]
 [code]
-if (($column->Field != 'id') && (property_exists($this,$column->Field))) {
+foreach ($this->_columns as $column)
+        {
+            if (($column->Field != 'id') && (property_exists($this,$column->Field))) 
+                        {
+                            eval&#40;'$data["' . $column->Field . '"] = $this->' . $column->Field . ';'&#41;;
+                        }
+        }
 [/code]
 
 [h3]Implementation[/h3]
