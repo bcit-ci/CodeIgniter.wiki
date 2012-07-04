@@ -2,6 +2,12 @@
 
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the [[Xml_Library]]).
 
+[b]Updates:[/b]
+
+2006-11-04: 
+ * Made validate() set the form values, no need to set the manually
+ * Tweaked the valid types and attributes a bit
+
 [b]Features:[/b]
 
 - Built in validation using CI Validation
@@ -78,6 +84,15 @@ class Form {
     return true;
   } /*** END load ***/
 
+  public function action ($location) {
+    if (! is_array($this->data)) {
+      return false;
+    }
+
+    $this->data['action'] = $location;
+    return true;
+  } /** END action ***/
+
   public function set ($element, $key, $value = false) {
     /***
      * @public
@@ -137,6 +152,12 @@ class Form {
       return true;
     }
     else {
+      foreach ($this->post_data (false) as $key => $val) {
+        if ($val != false) { // Set default values
+          $this->set($key, 'value', $val);
+        }
+      }
+
       $this->set_error = '';
       foreach ($this->ci->validation->_error_array as $error) {
         $this->set_error .= "<p class=\"error\">$error</p>";
@@ -171,7 +192,10 @@ class Form {
 
     $out =& $this->output;
     $out  = '';
-    $out .= sprintf("".'&lt;form action="%s" method="post"&gt;'."\n", site_url($this->data['action']));
+    $out .= sprintf("".'&lt;form action="%s" id="%s" method="post"&gt;'."\n",
+      site_url($this->data['action']),
+      strtolower(preg_replace('|\W|', '_', $this->data['name']))
+      );
     $out .= sprintf("\t".'<fieldset><legend>%s</legend>'."\n", $this->data['name']);
     $out .= $this->set_error;
 
