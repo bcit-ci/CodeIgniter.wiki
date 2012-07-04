@@ -1,3 +1,5 @@
+These methods should work from CI 1.7.2 and higher (maybe also lower)
+
 This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files. For ex. application/languages/dutch/url_lang.php
 
 
