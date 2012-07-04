@@ -2,7 +2,8 @@
 
 [h3]Introduction[/h3]
 
-Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.1. 
+Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x. 
+[b]IMPORTANT:[/b] To run this class in UNIX enviroment you must rename /system/application/config/form_generation.php to /system/application/config/[b]F[/b]orm_generation.php
 
 [h3]Included files[/h3]
 
