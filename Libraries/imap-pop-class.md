@@ -42,5 +42,6 @@ print_r($em);
 A zip file with the class:
 [[File:imap_pop.php.zip]]
 
+
 A modified version of this class with support for plaintext file attachments (i.e. .html, .php, .txt).
 [[File:imap_pop_text.zip]]
