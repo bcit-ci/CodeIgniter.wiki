@@ -30,7 +30,7 @@ $config['lang_ignore'] = "xx";[/code]
 * Adds a language identifier prefix to all site_url links
 * 
 * @copyright     Copyright (c) Wiredesignz 2009-10-09
-* @version         0.21
+* @version         0.22
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -104,7 +104,7 @@ class MY_Language extends CI_Language
         /* reset the index_page value */
         $RTR->config->set_item('index_page', $index_page);
         
-        /* load the user language file */
+        /* load the user language file &#40;comment out if not required&#41; */
         parent::load($user_lang, $user_lang);
         
         log_message('debug', "MY_Language Class Initialized");
