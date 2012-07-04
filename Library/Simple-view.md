@@ -82,6 +82,7 @@ the $vars array is the first argument an the $parts array the second.
 - set default master view file in the config file
 - better handling of files with deep filestructure in the config file
 - add more CI generated data placeholders for the config file
+- Add argument to the view method to automatically change the view files if someone has got a different status.
 
 [size=4]Download[/size]
 1.0.1
