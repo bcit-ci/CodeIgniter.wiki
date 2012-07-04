@@ -4,6 +4,8 @@ I've put together this simple bootstrapper file that you can use to directly run
 
 [b][url=http://codeigniter.com/wiki/634a97f1a882ae03fd871f15f33e98ed/]Download[/url][/b]
 
+Note: this file must have UNIX-style line breaks. If you try to run it and it complains "Invalid interpreter: /usr/bin/php^M" then you probably need to  [url=http://www.tech-recipes.com/unix_tips200.html]convert your line breaks[/url].
+
 [code]
 #!/usr/bin/php
 &lt;?php
