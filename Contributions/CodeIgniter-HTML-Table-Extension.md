@@ -83,7 +83,7 @@ class MY_Table extends CI_Table
             if(is_object($table_data))$this->_set_from_object($table_data);
             elseif(is_array($table_data))
             {
-                $set_heading = (count($this->heading) == 0 AND $this->auto_heading == FALSE) ? FALSE : TRUE;
+                $set_heading = !(count($this->heading) == 0 && !$this->auto_heading);
                 $this->_set_from_array($table_data, $set_heading);
             }
         }
@@ -140,7 +140,7 @@ class MY_Table extends CI_Table
                 if(!is_array($row))break;
                 
                 // We use modulus to alternate the row colors
-                $name = (fmod($i++, 2)) ? '' : 'alt_';
+                $name = fmod($i++, 2) ? '' : 'alt_';
                 
                 $out .= $this->template['row_'.$name.'start'];
                 $out .= $this->newline;        
@@ -202,8 +202,8 @@ class MY_Table extends CI_Table
     private function _merge_column($column)
     {
         //return if this column isn't a master column or a regular column (its a merged column)
-        return (array_key_exists($column, $this->merge_columns) === FALSE &&
-              !(array_search($column, $this->merge_columns) === FALSE)); 
+        return !array_key_exists($column, $this->merge_columns) &&
+              in_array($column, $this->merge_columns); 
     }
     
     /**
@@ -215,7 +215,7 @@ class MY_Table extends CI_Table
      **/
     private function _hide_column($column)
     {
-        return !(array_search($column, $this->hide_columns) === FALSE);
+        return in_array($column, $this->hide_columns);
     }
 }
 ?&gt;
