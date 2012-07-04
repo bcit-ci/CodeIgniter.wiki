@@ -1,5 +1,3 @@
-[[Category:Views]]
-
 [size=4]Sparks: The caching view library[/size]
 
 [b]Goals[/b]
@@ -132,3 +130,5 @@ Anyway, please let me know what you think in the [url=http://codeigniter.com/for
 
 [[File:Sparks.zip]]
 [[File:Sparks.v1.1.zip]]
+
+[[Category:Libraries::Caching]]
