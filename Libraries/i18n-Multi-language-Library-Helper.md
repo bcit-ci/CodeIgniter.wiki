@@ -91,7 +91,9 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 The part "Urls" is only for the controllers (or modules). Automated generated at the bottom of this tutorial...
 
 
-[b]application/config/config.php[/b]
+[b]application/config/language.php[/b]
+
+The language setting $config['language'] in config.php is not used, use this config file in stead.
 
 [code]
 
@@ -153,6 +155,8 @@ class MY_Config extends CI_Config {
         parent::CI_Config();
         
         log_message('debug', "MY Config Class Initialized");
+        
+        $this->load('language');
     }
 
     // --------------------------------------------------------------------
