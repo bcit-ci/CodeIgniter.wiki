@@ -341,13 +341,13 @@ CodeIgniter changes the way libraries are created and used in Version 1.5. To up
 * Rename the libraries/native_session.php file to libraries/Session.php
 * Rename the Class in libraries/Session.php and Class Constructor to Session as follow:
 [ocde]
-// class  Native_session() {         // THIS IS THE OLD WAY. USE THE LINE BELOW INSTEAD
-class  Session() {
+// class  Native_session() {         // USE THE LINE BELOW INSTEAD
+class  CI_Session() {
     var $session_id_ttl = 360; // session id time to live (TTL) in seconds
     var $flash_key = 'flash'; // prefix for "flash" variables (eg. flash:new:message)
 
-//    function Native_session()      // THIS IS THE OLD WAY. USE THE LINE BELOW INSTEAD
-    function Session()
+//    function Native_session()      // USE THE LINE BELOW INSTEAD
+    function CI_Session()
     {
         log_message('debug', "Native_session Class Initialized");
         $this->_sess_run();
@@ -357,6 +357,6 @@ class  Session() {
 
 * In your application code, change your native session loading code as follows:
 [code]
-      // $this->load->library('Native_session');      // THIS IS THE OLD WAY. USE THE LINE BELOW INSTEAD
+      // $this->load->library('Native_session');      //  USE THE LINE BELOW INSTEAD
       $this->load->library('session');
 [/code]
