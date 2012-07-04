@@ -385,6 +385,7 @@ class Vcard
 
 Finally we need the getvcard function to populate the vcard constructor, here is an example from Troy Wolf:
 [code]function getvcard(){
+$datavcardrevision = array();
 /*
 filename is the name of the .vcf file that will be sent to the user if you
 call the download() method. If you leave this blank, the class will 
@@ -480,7 +481,9 @@ If you leave this blank, the class will default to using last_name or company.
 /*
 Notes about this contact.
 */
-#$datavcarddata['note'] = "Troy is an amazing guy!";
+$datavcarddata['note'] = "Carlos and Troy are amazing devs!";
+
+return $datavcardrevision;
 }[/code]
 
 I hope this would be usefull for everyone.
