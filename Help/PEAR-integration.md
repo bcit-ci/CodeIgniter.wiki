@@ -18,11 +18,11 @@ PEAR is short for "PHP Extension and Application Repository" and is pronounced j
 
 PEAR is a community-driven project governed by its developers. PEAR's governing bodies are subdivided into the PEAR Group, Collectives, and a President. PEAR's constitution (adopted in March 2007) defining these groups is documented here. The PEAR project was founded in 1999 by Stig S. Bakken and quite a lot of people have joined the project. 
 
-[a]http://pear.php.net[/a]
+[url]http://pear.php.net[/url]
 
 
 
 [b]PEAR in Codeigniter[/b]
 To use some of PEARs Libraries in Codeigniter you need to create a new folder:
-system/application/pear.
+[code]system/application/pear[/code]
 You must copy the PEAR.php to this directory.
