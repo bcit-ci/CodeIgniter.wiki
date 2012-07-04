@@ -1,3 +1,5 @@
+[[Category:WYSIWYG]]
+
 SPAW is a very powerful and easy to use visual editor that I like to use in my applications.
 
 I wanted to keep it flowing with the rest of my CI app by using the loader class to load it (instead of including it at strange places in my views), so I turned it into a custom library which can be loaded.
