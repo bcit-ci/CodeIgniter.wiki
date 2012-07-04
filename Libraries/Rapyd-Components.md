@@ -22,7 +22,7 @@ Rapyd provides:
 
 [b]Multilanguage Support[/b]
 
-    * language & helper class to enable browser-to-language, ip-to-language, or uri-to-language detection
+    * language & helper class to enable browser-to-language, or uri-to-language detection
     * rapyd comes with 5 languages (including CI languages):
 [[Image:flags.gif]]
 
@@ -55,14 +55,14 @@ example of DataSet:
    $data["items"] = $dataset->data;
 
    //this is the navigator
-   //but thought $datagrid->parameter (What does this mean?)
-
    $data["navigator"] = $dataset->navigator;
     
    $this->load->view('myview', $data);
 
    // Note: page offset can be autodetected by uri (it assumes last segment if numeric)
-   // or can be set by uri_segment property (like CI pagination class)
+   // or can be set by $dataset->uri_segment property (like CI pagination class)
+   // you can also customize nav link as in the pagination library:
+   // $dataset->num_links = 10; ... and all other pagination config.
 [/code]
 
 
