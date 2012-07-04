@@ -1,6 +1,7 @@
-By default code ignitors $_GET is unset. What do you do if you want to have the ease of query strings and uri segments at the same time, without having to optionary enable query strings? Tyy this simple help function. 
+By default code ignitors $_GET is unset. What do you do if you want to have the ease of query strings and uri segments at the same time, without having to optionary enable query strings? Try this simple helper function. 
 
-Create a simple helper and call it request. Use ths function
+Create a simple helper and call it request. Use this function:
+[code]
 function getRequests() 
 { 
     //get the default object 
@@ -19,7 +20,7 @@ function getRequests()
     }
     return $requestArray ; 
 }
-
+[/code]
 Your url can be in the notation 
 www.yoursite.com/index.php/class/function/request1:value1/request2:value2
 
