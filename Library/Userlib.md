@@ -4,5 +4,5 @@ Userlib is a Library made by Mike Owens [Xikeon]. It will allow you to let peopl
 [b]Download[/b]
 [[File:Userlib.zip]]
 
-For instructions and support please go to:
+[b]Instructions and Support[/b]
 [url=http://codeigniter.com/forums/viewthread/55743/]http://codeigniter.com/forums/viewthread/55743/[/url]
