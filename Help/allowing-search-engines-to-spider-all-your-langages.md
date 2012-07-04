@@ -1,4 +1,4 @@
-[[Category:Help]] } [[Category:Help::TipsAndTricks]][[Category:Help::SEO]]
+[[Category:Help]] | [[Category:Help::TipsAndTricks]] | [[Category:Help::SEO]]
 
 This wiki is for CI 1.5.4. I assume it has to work with 1.5.3, but can't confirm with any other version.
 
