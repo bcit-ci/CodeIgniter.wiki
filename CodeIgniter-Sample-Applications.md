@@ -1,0 +1,1 @@
+Some sample applications with source code for learning how to code with CodeIgniter:
