@@ -1,4 +1,6 @@
 [[Category:AJAX]]
+[[Category:Form]]
+[[Category:FLASH]]
 
 Here is how to implement SWFUpload with CI 1.5x
 
