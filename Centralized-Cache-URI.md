@@ -19,6 +19,55 @@ I've included snippets for the two Cache libraries mentioned above.
  * @license    http://codeigniter.com/wiki/Copyrights_and_Content_License/
  */
 class MY_Output extends CI_Output {
+
+    
+    /**
+     * _get_from_session
+     *
+     * Attempts to get a value from a global object. If path is an array, attempts
+     * to digg deeper into that object. Returns FALSE on error.
+     *
+     * @access    public
+     * @param    string || array
+     * @return    string || FALSE
+     */
+    function _get_from_session ( $path )
+    {
+        if ( is_string($path) )
+        {
+            $path = array($path);
+        }
+        
+        do {
+            
+            $el = array_shift($path);
+            
+            if ( !isset($current) && isset($_SESSION[$el]) )
+            {
+                $current = $_SESSION[$el];
+            }
+            else if ( isset($current) && isset($current[$el]) )
+            {
+                $current = $current[$el];
+            }
+            else
+            {
+                unset($current);
+                break;
+            }
+            
+        } while (count($path) > 0);
+        
+        if ( isset($current) )
+        {
+            return $current;
+        }
+        else
+        {
+            return FALSE;
+        }
+    }
+
     
     /**
      * Get the uri of a given cached page
