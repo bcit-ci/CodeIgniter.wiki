@@ -52,7 +52,19 @@ p{color:red}. This is some text of dubious character. Isn't the use of "quotes" 
 * So is this
 * And this one, too![/code]
 
-The resulting page will contain a Size 3 heading, a red-coloured paragraph of text, and an unordered list.
+[b]Output[/b]
+
+The resulting page will contain a Size 3 heading, a red-coloured paragraph of text, and an unordered list:
+
+[code]<h3>This is a subhead</h3>
+
+<p style="color:red">This is some text of dubious character. Isn't the use of "quotes" just lazy writing -- and theft of 'intellectual property' besides? I think the time has come to see a block quote.</p>
+
+<ul>
+<li>This is a list item</li>
+<li>So is this</li>
+<li>And this one, too! </li>
+</ul>[/code]
 
 [h3]Using Textile - best practice[/h3]
 
