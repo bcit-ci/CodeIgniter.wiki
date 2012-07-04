@@ -1,3 +1,5 @@
+[[File:asset_manager.zip]]
+
 [b]
 So I was checking out some of the assets extensions people have made and though they were useful and served their purpose, I had some additions I wanted to make and so I went off to make my own asset system.  Here is the scoop:
 [/b]
