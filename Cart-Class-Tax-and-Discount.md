@@ -21,8 +21,44 @@ The MY_Cart extension below uses a product database to extract the actual coded 
 Now Create another new file called MY_Cart.php and paste the following in this file. This will update the _insert and _save_cart functions
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
+/* The MX_Controller class is autoloaded as required */
 class MY_Cart extends CI_Cart
 {
+ public function __construct($params = array())
+ {
+  // Set the super object to a local variable for use later
+  $this->CI =& get_instance();
+
+  // Are any config settings being passed manually?  If so, set them
+  $config = array();
+  if (count($params) > 0)
+  {
+   foreach ($params as $key => $val)
+   {
+    $config[$key] = $val;
+   }
+  }
+
+  // Load the Sessions class
+  $this->CI->load->library('session', $config);
+
+  // Grab the shopping cart array from the session table, if it exists
+  if ($this->CI->session->userdata('cart_contents') !== FALSE)
+  {
+   $this->_cart_contents = $this->CI->session->userdata('cart_contents');
+  }
+  else
+  {
+   // No cart exists so we'll set some base values
+   $this->_cart_contents['cart_total'] = 0;
+   $this->_cart_contents['total_items'] = 0;
+   $this->_cart_contents['cart_total_discount'] = 0;
+   $this->_cart_contents['cart_total_no_discount'] = 0;
+  }
+
+  log_message('debug', "Cart Class Initialized");
+ }
+
  function _insert($items = array())
  {
   // Was any cart data passed? No? Bah...
@@ -88,14 +124,6 @@ class MY_Cart extends CI_Cart
    log_message('error', 'An invalid price was submitted for product ID: '.$items['id']);
    return FALSE;
   }
-  
-  // if quantity is higher that multi discount then apply discount
-  if($items['qty'] >= $this->CI->config->item('discount_multiple_items'))
-   {
-   $multi = 100 - $this->CI->config->item('discount_multi_percent');
-   $multi_convert = '0.'.$multi;
-   $items['price'] =  $items['price'] * $multi_convert;
-   }
 
   // --------------------------------------------------------------------
 
@@ -141,134 +169,126 @@ class MY_Cart extends CI_Cart
   return $rowid;
  }
  
+ function contents()
+ {
+  $cart = $this->_cart_contents;
+
+  // Remove these so they don't create a problem when showing the cart table
+  unset($cart['total_items']);
+  unset($cart['cart_total']);
+  unset($cart['cart_total_discount']);
+  unset($cart['cart_total_no_discount']);
+
+  return $cart;
+ }
+ 
+ function destroy()
+ {
+  unset($this->_cart_contents);
+
+  $this->_cart_contents['cart_total'] = 0;
+  $this->_cart_contents['total_items'] = 0;
+  $this->_cart_contents['cart_total_discount'] = 0;
+  $this->_cart_contents['cart_total_no_discount'] = 0;
+
+  $this->CI->session->unset_userdata('cart_contents');
+ }
+ 
+ function total_discount()
+ {
+  return $this->_cart_contents['cart_total_discount'];
+ }
+ 
+ function total_no_discount()
+ {
+  return $this->_cart_contents['cart_total_no_discount'];
+ }
+ 
  function _save_cart()
  {
-  // Lets get the tax amount
-  $hst_tax = $this->CI->config->item('hst_tax');
-  $hst_calc = 100 - $hst_tax;
-  $hst_dec = '0.'.$hst_calc;
-  
-  // Unset these so our total can be calculated correctly below
-  unset($this->_cart_contents['total_items']);
-  unset($this->_cart_contents['cart_total']);
+ // Unset these so our total can be calculated correctly below
+ unset($this->_cart_contents['total_items']);
+ unset($this->_cart_contents['cart_total']);
+ unset($this->_cart_contents['cart_total_no_discount']);
+ unset($this->_cart_contents['cart_total_discount']);
 
-  // Lets add up the individual prices and set the cart sub-total
-  $total = 0;
-  $items = 0;
-  
-  foreach ($this->_cart_contents as $key => $val)
+ // Lets add up the individual prices and set the cart sub-total
+ $total = 0;
+ $total_discount = 0;
+ $items = 0;
+ foreach ($this->_cart_contents as $key => $val)
   {
-   // We make sure the array contains the proper indexes
-   if ( ! is_array($val) OR ! isset($val['price']) OR ! isset($val['qty']))
+  // We make sure the array contains the proper indexes
+  if ( ! is_array($val) OR ! isset($val['price']) OR ! isset($val['qty']))
    {
-    continue;
+   continue;
    }
-   
+
   #Lets Get the actual product stored in the database
   $this->CI->db->where('product_id', $val['id']);
   $get_product = $this->CI->db->get('products');
-  
+
   #Extract the Price of the product
   foreach($get_product->result() as $gp)
    {
    $product_price = $gp->price;
    }
-  
-  #Apply A Discount % if quantity is higher than discount multiple items.
-  if($val['qty'] >= $this->CI->config->item('discount_multiple_items'))
-   {
-   $multi = 100 - $this->CI->config->item('discount_multi_percent');
-   $multi_convert = '0.'.$multi;
-   $val['price'] = $product_price * $multi_convert;
-   $this->_cart_contents[$key]['price'] = $val['price'];
-   }
-  else
-   {
-   $val['price'] = $product_price;
-   $this->_cart_contents[$key]['price'] = $val['price'];
-   }
-
-   $total += ($val['price'] * $val['qty']);
-   $items += $val['qty'];
-
-  #Lets figure out the total tax
-  $tax_diff = $val['price'] * $hst_dec;
-  $tax_total = $val['price'] - $tax_diff;
    
-   // Set the subtotal
-   $this->_cart_contents[$key]['subtotal'] = ($this->_cart_contents[$key]['price'] * $this->_cart_contents[$key]['qty'] + $tax_total * $this->_cart_contents[$key]['qty']);
-  }
+  $items += $val['qty'];
   
-  // Lets make sure to only run if items in the car are higher than discount multiple items.
-  if($items >= $this->CI->config->item('discount_multiple_items'))
-  {
-   //Lets also make sure not to run this on the item qty is higher than discount multiple items.
-   if(!$val['qty'] >= $this->CI->config->item('discount_multiple_items'))
+   #Discount Multiplier
+   $discount_mult = 100 - $this->CI->config->item('discount_multi_percent');
+   $discount = $discount_mult / 100;
+   $price = $product_price * $discount;
+   
+   #Tax
+   $tax_value = $this->CI->config->item('hst_tax') / 100;
+   $tax_hst_discount = $price * $tax_value;
+   $tax_hst = $product_price * $tax_value;
+   
+   if($items >= $this->CI->config->item('discount_multiple_items'))
    {
-    foreach ($this->_cart_contents as $key => $val)
-    {
-     // We make sure the array contains the proper indexes
-     if ( ! is_array($val) OR ! isset($val['price']) OR ! isset($val['qty']))
-     {
-      continue;
-     }
-    
-    //Lets get the product from the database
-    $this->CI->db->where('product_id', $val['id']);
-    $get_product = $this->CI->db->get('products');
-    
-    //Extract the product price.
-    foreach($get_product->result() as $gp)
-    {
-    $product_price = $gp->price;
-    }
-    
-    //Do our fancy discount.
-    if($items >= $this->CI->config->item('discount_multiple_items'))
-     {
-     $multi = 100 - $this->CI->config->item('discount_multi_percent');
-     $multi_convert = '0.'.$multi;
-     $val['price'] = $product_price * $multi_convert;
-     $this->_cart_contents[$key]['price'] = $val['price'];
-     }
-    else
-     {
-     $val['price'] = $product_price;
-     $this->_cart_contents[$key]['price'] = $val['price'];
-     }
-     
-    $total += ($val['price'] * $val['qty']);
-    $items += $val['qty'];
-    
-    // Set the subtotal
-    $this->_cart_contents[$key]['subtotal'] = ($this->_cart_contents[$key]['price'] * $this->_cart_contents[$key]['qty'] + $tax_total * $this->_cart_contents[$key]['qty']);
-    }
+   $total += ($product_price * $val['qty'] + $tax_hst * $val['qty']);
+   $total_discount += ($price * $val['qty'] + $tax_hst_discount * $val['qty']);
+   $this->_cart_contents[$key]['price'] = $product_price;
+   $this->_cart_contents[$key]['price_discount'] = $price;
+   // Set the subtotal
+   $this->_cart_contents[$key]['subtotal'] = ($this->_cart_contents[$key]['price'] * $this->_cart_contents[$key]['qty'] + $tax_hst * $this->_cart_contents[$key]['qty']);
+   $this->_cart_contents[$key]['subtotal_discount'] = ($this->_cart_contents[$key]['price_discount'] * $this->_cart_contents[$key]['qty'] + $tax_hst_discount * $this->_cart_contents[$key]['qty']);
+   }
+   else
+   {   
+   $total += ($product_price * $val['qty'] + $tax_hst * $val['qty']);
+   $total_discount += ($price * $val['qty'] + $tax_hst_discount * $val['qty']);
+   $this->_cart_contents[$key]['price'] = $product_price;
+   $this->_cart_contents[$key]['price_discount'] = $price;
+   // Set the subtotal
+   $this->_cart_contents[$key]['subtotal'] = ($this->_cart_contents[$key]['price'] * $this->_cart_contents[$key]['qty'] + $tax_hst * $this->_cart_contents[$key]['qty']);
+   $this->_cart_contents[$key]['subtotal_discount'] = ($this->_cart_contents[$key]['price_discount'] * $this->_cart_contents[$key]['qty'] + $tax_hst_discount * $this->_cart_contents[$key]['qty']);
    }
   }
-  
-  #Lets figure out the total tax
-  $total_tax_diff = $total * $hst_dec;
-  $total_tax_total = $total - $total_tax_diff;
-  
-  // Set the cart total and total items.
-  $this->_cart_contents['total_items'] = $items;
-  $this->_cart_contents['cart_total'] = $total + $total_tax_total;
+ 
+ // Set the cart total and total items.
+ $this->_cart_contents['total_items'] = $items;
+ $this->_cart_contents['cart_total_no_discount'] = $total;
+ $this->_cart_contents['cart_total_discount'] = $total_discount;
+ $this->_cart_contents['cart_total'] = $total;
 
-  // Is our cart empty?  If so we delete it from the session
-  if (count($this->_cart_contents) <= 2)
+ // Is our cart empty?  If so we delete it from the session
+ if (count($this->_cart_contents) <= 2)
   {
-   $this->CI->session->unset_userdata('cart_contents');
+  $this->CI->session->unset_userdata('cart_contents');
 
-   // Nothing more to do... coffee time!
-   return FALSE;
+  // Nothing more to do... coffee time!
+  return FALSE;
   }
 
-  // If we made it this far it means that our cart has data.
-  // Let's pass it to the Session class so it can be stored
-  $this->CI->session->set_userdata(array('cart_contents' => $this->_cart_contents));
+ // If we made it this far it means that our cart has data.
+ // Let's pass it to the Session class so it can be stored
+ $this->CI->session->set_userdata(array('cart_contents' => $this->_cart_contents));
 
-  // Woot!
-  return TRUE;
+ // Woot!
+ return TRUE;
  }
     
 }
