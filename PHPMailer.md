@@ -44,7 +44,7 @@ From the controller:
     public function forgot_password()
     {
            $this->load->plugin('phpmailer');
-           send_mail('sample@sample.com', 'you@you.com', 'subject', 'message body');
+           send_email('sample@sample.com', 'you@you.com', 'subject', 'message body');
         }
 
 ?&gt;
