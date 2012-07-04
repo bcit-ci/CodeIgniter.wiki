@@ -52,6 +52,6 @@ I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for t
 I will add download to wiki upload files soon.
 
 <h2>Back-end</h2>
+<p>http://127.0.0.1/codeigniter_shopping/index.php/welcome/verify</p>
 <p>login name: admin<br />
 password: admin</p>
-<p>http://127.0.0.1/codeigniter_shopping/index.php/welcome/verify</p>
