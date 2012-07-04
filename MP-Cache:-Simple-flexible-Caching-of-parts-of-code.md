@@ -67,7 +67,7 @@ class MP_Cache
         if ($this->path == '') return false;
     }
     
-    function get($filename)
+    function get($filename, $use_expires = true)
     {
         $cache_path = $this->path;
             
@@ -100,16 +100,22 @@ class MP_Cache
         {
             $cache = NULL;
         }
-    
+        
         flock($fp, LOCK_UN);
         fclose($fp);
-
+        
+        if ($cache['mp_cache_expires_time'] > 0 && $cache['mp_cache_expires_time'] < time() && $use_expires)
+        {
+            $this->delete($filename);
+            return false;
+        }
+        
         // Return the cache
         log_message('debug', "MP_Cache retrieved: ".$filename);
         return $cache;
     }
     
-    function write($values, $filename)
+    function write($values, $filename, $expires = 0)
     {
         $cache_path = $this->path;
         
@@ -140,6 +146,10 @@ class MP_Cache
             log_message('error', "Unable to write MP_cache file: ".$cache_path);
             return;
         }
+        
+        // Add expires variable if its set
+        if ($expires > 0)
+            $values['mp_cache_expires_time'] = time() + $expires;
         
         if (flock($fp, LOCK_EX))
         {
