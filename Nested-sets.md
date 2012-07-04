@@ -114,3 +114,10 @@ Sources: Joe Celko, Rolf Brugger
 [url=http://www.dbmsmag.com/9604d06.html]DBMS Online magazine: Joe Celko article[/url]
 [url=http://www.sitepoint.com/article/hierarchical-data-database/2]Sitepoint article: Hierarchical Data in a Database[/url]
 [url=http://www.edutech.ch/contribution/nstrees/index.php]Nested Set trees[/url]
+
+
+[h3] Bug Found.... [/h3]
+In the file Nested_Sets_Model.php, on line 558, the line should be modified from 
+[code]$result = $query->result();[/code]
+to
+[code]$result = $query->row();[/code]
