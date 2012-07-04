@@ -7,6 +7,7 @@ and here; http://wiki.moxiecode.com/i
 
 Below I’ve put my configuration for TinyMCE. (take the + sign out of the script tags to get it to work… all this stuff goes in the HTML head.
 
+[code]
 <scri+pt src="&lt;?=base_url()?&gt;scripts/tiny_mce/tiny_mce.js" type="text/javascript"></scri+pt>
 <scri+pt language="javascript" type="text/javascript">
         tinyMCE.init({
@@ -36,3 +37,4 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
         });
         
     </scri+pt>
+[/code]
