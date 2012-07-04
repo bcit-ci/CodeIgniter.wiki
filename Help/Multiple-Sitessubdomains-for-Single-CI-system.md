@@ -12,14 +12,11 @@ make some folders as follows
 
 2- [root] / Application_1 : Application you want for any domain or for root.contains controllers, models, views etc. 
 
-3- [root] / Application_2 : This is your one application you want for any domain or for root. this directory contains the data of your application folder ie controllers, models, views etc. 
-
+3- [root] / Application_2 : Another Application. you can have as many as you want.
 
 4- [root] / index.php : this is the file which is available in system folder. place it here.
 
-
 5- [root] / subdomain_folder(s) : this is what you want as multiple subdomains sharing one CI.
-
 
 6- [root] / subdomain_folder / index.php : the same index.php from system folder to be here.
 [/code]
