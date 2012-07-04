@@ -13,12 +13,12 @@ I feel we don't have enough sample code so here is one from me on how to get stu
             // Remove id fields
             $tbresult = $this->fun->unsetids($tbresult);
             $this->load->library('table');
-            $this->table->set_heading(array_keys($tbresult[0]));
             foreach($tbresult as $row):
             $v = $row['Ticket No'];
             $row['Ticket No'] = anchor('ticket/view/'.$v,$v);
                 $this->table->add_row($row);
             endforeach;            
+            $this->table->set_heading(array_keys($row));
             $this->tpl['body'] = $this->table->generate();
             $this->table->clear();
 
