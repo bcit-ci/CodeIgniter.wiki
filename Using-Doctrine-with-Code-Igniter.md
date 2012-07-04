@@ -1,3 +1,10 @@
+[h3]Learning about Doctrine[/h3]
+
+The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
+
+[url=http://www.phpdoctrine.org/documentation/manual/0_9]Doctrine 0.9 Manual[/url]
+[url=http://www.phpdoctrine.org/documentation/api/0_9]Doctrine 0.9 API Docs[/url]
+
 [h3]Download Doctrine[/h3]
 
 First we must get the source of Doctrine from svn and place it in the system/database folder.
@@ -7,7 +14,8 @@ $ cd system/database
 $ svn co http://svn.phpdoctrine.org/branches/0.9/lib doctrine
 $ cd ..
 
-// If you use svn in your project you can set Doctrine as an external so you receive bug fixes automatically from svn
+// If you use svn in your project you can set Doctrine 
+// as an external so you receive bug fixes automatically from svn
 $ svn propedit svn:externals database
 
 // In your favorite editor add the following line
@@ -31,7 +39,11 @@ $db['default']['cachedir'] = "";
 Add this code
 [code]
 // Create dsn from the info above
-$db['default']['dsn'] = $db['default']['dbdriver'] . '://' . $db['default']['username'] . ':' . $db['default']['password']. '@' . $db['default']['hostname'] . '/' . $db['default']['database'];
+$db['default']['dsn'] = $db['default']['dbdriver'] . 
+                        '://' . $db['default']['username'] . 
+                        ':' . $db['default']['password']. 
+                        '@' . $db['default']['hostname'] . 
+                        '/' . $db['default']['database'];
 
 // Require Doctrine.php
 require_once(realpath(dirname(__FILE__) . '/../..') . DIRECTORY_SEPARATOR . 'database/doctrine/Doctrine.php');
@@ -60,5 +72,3 @@ require_once APPPATH.'config/database.php';
 require_once BASEPATH.'codeigniter/CodeIgniter'.EXT;
 ?&gt;
 [/code]
-
-[co
