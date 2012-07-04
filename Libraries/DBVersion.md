@@ -44,6 +44,6 @@ As you see, the LatestDBVersion() method can be used to test if the DB is up-to-
 
 [b]6.[/b] For every change you make on your database, update the XML file with a new version element.
 
-[b]7.[/b] All you need to do to synchronize another database with the DBVersion library installed is just to send the updated XML file to that server, and run Synchronize().
+[b]7.[/b] All you need to do to synchronize another database with the DBVersion library installed is just to send the updated XML file to that server, and run Synchronize() there.
 
 The forum thread for DBVersion is here:[url=http://codeigniter.com/forums/viewthread/69303/]http://codeigniter.com/forums/viewthread/69303/[/url], please post your comments, ideas or other things. Thank you!
