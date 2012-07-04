@@ -200,6 +200,18 @@ class CI_Native_session {
     }
     
     /**
+    * Keeps existing "flash" data available to next request.
+    */
+    function keep_flashdata($key)
+    {
+        $old_flash_key = $this->flash_key.':old:'.$key;
+        $value = $this->userdata($old_flash_key);
+
+        $new_flash_key = $this->flash_key.':new:'.$key;
+        $this->set_userdata($new_flash_key, $value);
+    }
+
+    /**
     * Returns "flash" data for the given key.
     */
     function flashdata($key)
