@@ -68,7 +68,7 @@ class Tbswrapper{
 ?&gt;
 [/code]
 
-Note: This is php5 code. Here is the php4 verion of the wrapper.
+Note: This is php5 code. [url=tbswrapper_for_php4]Here[/url] is the php4 verion of the wrapper.
 
 
 Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in [b]application/libraries/[/b] folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
