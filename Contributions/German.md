@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[url=https://bitbucket.org/tomcode/ci-german-language-set/get/c54af37995b8.zip]Reactor v2.0.0[/url] translated by tomcode
 Version 1.7.3 - no changes
 [url=/wiki/File:1.7.2_german_slackero.zip/]Version 1.7.2[/url] based on translation by tomcode, enhanced by slackero
 [url=http://tomcode.com/inside/codeigniter/zips/1.7.1_german_tomcode.zip]Version 1.7.1[/url] translated by tomcode
