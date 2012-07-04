@@ -4,7 +4,7 @@ How to use it:
 
 This will create a row with a single iten and the key will be the heading:
 [code]
-$form['Title'] = 'Title input filed goes here';
+$form['Group'] = '&lt;input type="text" name="group" /&gt;';
 [/code]
 This will create a row with two itens and the second keys will be the headings:
 Note the [1]. Numeric keys will be multi item rows. You can add as many items to a row as you need.
