@@ -1,3 +1,5 @@
+[size=2]Updated to work with the new Output library from CI 1.7svn[/size]
+
 Josh Surber's Suffix forking and header caching via his [url=http://codeigniter.com/forums/viewthread/76260/]forum post[/url].
 
 [size=5]$this->uri->suffix(string)[/size]
@@ -171,13 +173,13 @@ class MY_Output extends CI_Output {
         // --------------------------------------------------------------------
 
         // Are there any server headers to send?
-        if (count($this->headers) > 0)
-        {
+    if (count($this->headers) > 0)
+    {
             foreach ($this->headers as $header)
-            {
-                @header($header);
-            }
-        }        
+        {
+                @header($header[0], $header[1]);
+        }
+    }        
 
         // --------------------------------------------------------------------
 
@@ -264,7 +266,7 @@ class MY_Output extends CI_Output {
         
         $cache_path .= md5($uri);
 
-        if ( ! $fp = @fopen&#40;$cache_path, 'wb'&#41;)
+        if ( ! $fp = @fopen&#40;$cache_path, FOPEN_WRITE_CREATE_DESTRUCTIVE&#41;)
         {
             log_message('error', "Unable to write cache file: ".$cache_path);
              return;
@@ -276,11 +278,22 @@ class MY_Output extends CI_Output {
          * cache them. <josh@surber.us>
          */
         $this->set_header('X-CI-timestamp: '.(time() + ($this->cache_expiration * 60)));
-        $headers = implode("\n", $this->headers);
-         
-        flock($fp, LOCK_EX);
-        fwrite($fp, $headers."\n\n".$output);
+    $headers = '';
+    foreach ( $this->headers as $header )
+    {
+        $headers .= $header[0]."\n";
+    }
+
+    if (flock($fp, LOCK_EX))
+    {
+        fwrite($fp, $headers."\n".$output);
         flock($fp, LOCK_UN);
+    }
+    else
+    {
+        log_message('error', "Unable to secure a file lock for file at: ".$cache_path);
+        return;
+    }
         fclose($fp);
 //        @chmod($cache_path, 0777);
         @chmod($cache_path, DIR_WRITE_MODE);
@@ -325,7 +338,7 @@ class MY_Output extends CI_Output {
             return FALSE;
         }
     
-        if ( ! $fp = @fopen&#40;$filepath, 'rb'&#41;)
+        if ( ! $fp = @fopen&#40;$filepath, FOPEN_READ&#41;)
         {
             return FALSE;
         }
