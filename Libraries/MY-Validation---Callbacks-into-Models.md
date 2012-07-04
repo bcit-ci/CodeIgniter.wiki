@@ -27,6 +27,7 @@ The callback function in users_model
  
 This is a more advanced version of the previous callbacks into models extension. You must pass the calling object to the Validation class. ie: $this->validation->run($this);
 
+
 To use it in your library, simply pass in your library's instance of the CI super object.  Presuming that $CI is your instance, use $this->CI->validation->run($this->CI);
  
 application/libraries/MY_Validation.php
