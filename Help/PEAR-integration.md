@@ -35,6 +35,7 @@ system/application/pear/Net/URL.php[/code]
 
 [b]2. Enable Hooks[/b]
 [b]Note: the purpose of the hook is to set the include path to include the path to PEAR. As an alternative to a hook, you could put the same ini_set() function in your config.php file or the main CI index.php file.[/b]
+
 You need to enable hooks inside the config.php:
 [code]$config['enable_hooks'] = TRUE;[/code]
 
