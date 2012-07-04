@@ -33,7 +33,7 @@ then you add it to the Apache vhost configuration file &#40;httpd-vhosts.conf&#4
 [code]
 <VirtualHost *:80>
   ServerName mynew.site
-  DocumentRoot d:/www/php/[strong]mynew.site[/strong]
+  DocumentRoot d:/www/php/mynew.site
   ErrorLog logs/mynew-error_log
 </VirtualHost>
 [/code]
