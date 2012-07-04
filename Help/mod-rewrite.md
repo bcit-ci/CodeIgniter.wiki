@@ -131,3 +131,13 @@ RewriteEngine On
 RewriteCond %{REQUEST_URI} !^(/index\.php|/img|/js|/css|/robots\.txt|/favicon\.ico)
 RewriteRule ^(.*)$ /index.php/$1 [L]
 </IfModule>[/code]
+
+
+
+*Updated 11 June 2007*
+When trying the above on Windows XP / Apache 2.2.x the mod_rewrite.c had to be edited to mod_rewrite.so to work. Also, if you would like to keep your user_guide accessible you can add "/user_guide" to the RewriteCond
+[code]<IfModule mod_rewrite.so>
+  RewriteEngine On
+  RewriteCond %{REQUEST_URI} !^(/index\.php|/img|/js|/css|/robots\.txt|/favicon\.ico|/user_guide)
+  RewriteRule ^(.*)$ /index.php/$1 [L]
+</IfModule>[/code]
