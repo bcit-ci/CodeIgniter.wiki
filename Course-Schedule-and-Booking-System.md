@@ -20,8 +20,7 @@ You can play around with the demo. The demo will be reset every thirty minutes.
 <h4>
 <a href="http://websiteclub.skagerak.org/booking/index.php/fitness" target="_blank">Front-end Demo</a></h4> 
 <h4><a href="http://www.okadadesign.no/blog/downloads/#booking">Download page</a></h4> 
-<div class="clearboth">&nbsp;</div> 
-<p><u>Login details</u><br /> 
-admin: admin(at)gmail.com and pw: admin007 <br /> <br /> 
-email 1: cus7(at)gmail.com and pw: anneanne <br /> <br /> 
+<p>Login details
+admin: admin(at)gmail.com and pw: admin007 <br />
+email 1: cus7(at)gmail.com and pw: anneanne <br /> 
 email 2: cus2(at)gmail.com and pw: tonjetonje</p>
