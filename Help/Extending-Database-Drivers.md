@@ -1,8 +1,8 @@
+[[Category:Databases]]
+
 Much complaints about not being able to extend the CI database class. In the docs it says this can't be done, but here is a simple solution that fits it all! Don't believe it, well read on..
 
-
 [size=4][b]The solution comes in 3 simple steps:[/b][/size]
-
 
 1) If you haven't already extended your loader class, you do so by creating the file MY_Loader.php into your libraries directory in the application path. It's content is at first:
 
@@ -93,6 +93,3 @@ There you are done! Congrats, now you can use the following, where idonothing() 
 [code]
   $this->db->from('sometable')->idonothing()->limit(1)->get();
 [/code]
-
-
-[[Category:Databases]]
