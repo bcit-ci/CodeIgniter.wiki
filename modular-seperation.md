@@ -2,7 +2,7 @@ This is a solution for people that are looking for a way to keep associated mode
 
 [h3]Installaion[/h3]
 
-Modular separation uses two extended core classes; MY_Loader and MY_Router, both of which should be placed in your application/libraries/ folder.
+It uses two extended core classes; MY_Loader and MY_Router, both of which should be placed in your application/libraries/ folder.
 
 [b]application/libraries/MY_Loader.php[/b]
 [code]&lt;?php
