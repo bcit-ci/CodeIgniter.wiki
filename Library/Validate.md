@@ -1,4 +1,5 @@
-[[Category:Libraries]]
+[[Category:Library::Validation]]
+
 [strong]Introduction[/strong]
 
 Because the CI Validation library is too restrictive by validating only $_POST values and it also want to do more than only validating, altering input and setting default input field values, i decided to create a validation library that is more intuitive. 
