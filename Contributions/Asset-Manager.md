@@ -10,11 +10,11 @@ So I wanted to be able to use the CodeIgnitor system in my javascript and css fi
 The files used are:
 [/b]
 
-[h4]
+[b]
 application>controllers>asset_controller.php
 application>config>assets.php
 application>libraries>Assets.php
-[/h4]
+[/b]
 
 [h4]
 and a simple adjustment to our application>config>routes.php file:
