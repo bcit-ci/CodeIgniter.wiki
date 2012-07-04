@@ -1,4 +1,4 @@
-Introduction
+[b]Introduction[/b]
 
 DX Auth is an authentication library for Code Igniter. It’s goal to enable you to easily include secure and easy to use authentication library to your project, while giving you the flexibility to choose from simple authentication system to full fledged authentication system.
 
@@ -24,23 +24,6 @@ What is the feature of DX Auth?
   * Captcha (optional, native and reCAPTCHA is available).
   * Simple admin panel (So you can customize it, include it into your own admin panel, or delete if you don’t need it).
   * Most of the feature is optional, means you can turn it off in config file, delete it, or just don’t use it.
-
-
-What is changed since CL Auth 0.2.5
-
-If you are ever using CL Auth before, you might want to know what’s changed since CL Auth 0.2.5
-
-  * Bug fixes.
-  * Add and change function.
-  * Changed code structure.
-  * Group changed to role.
-  * Compatible with CI bundled session without hacking it.
-  * Added language file for internationalization.
-  * All function named lower_case instead of camelCase.
-  * Source code writing following CI User guide.
-  * Commented source code so you can follow along.
-  * Code Igniter style user guide with detailed explanation.
-  * And other that i don’t remember smile.
 
 DX Auth is tested in CI 1.7.0, but should be working for above version.
 
