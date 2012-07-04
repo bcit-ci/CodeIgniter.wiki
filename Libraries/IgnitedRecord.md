@@ -70,6 +70,8 @@ Or you can download the latest version via svn at this url: http://svn.assembla.
 
 <a name="ftn.id3" href="#id3">[3]</a> Another pattern for Object Relational Mapping, See <a href="http://www.martinfowler.com/eaaCatalog/dataMapper.html">An abbrevated text from Patterns of Enterprise Application Architecture</a>
 
+<a name="ftn.id4" href="#id3">[3]</a> Green technology updates - <a href="http://www.hippygreen.com/category/green-hacks/">Green Hacks</a>
+
 
 [[Category:Contributions::Libraries::Database]]
 [[Category:Libraries::Database]]
