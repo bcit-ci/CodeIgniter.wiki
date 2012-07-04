@@ -87,7 +87,7 @@ class MX_Language_Identifier extends MX_Lang
 
            /* reset uri segments and uri string */
            $URI->_reindex_segments(array_shift($URI->segments));
-           $URI->uri_string = str_replace(array("/$lang_abbr/", "/$lang_abbr", "$lang_abbr/"), '/', $URI->uri_string);
+           $URI->uri_string = preg_replace("#^\/?$lang_abbr\/?#", '/', $URI->uri_string);
             
            /* set config language values to match the user language */
            $CFG->set_item('language', $lang_uri_abbr[$lang_abbr]);
