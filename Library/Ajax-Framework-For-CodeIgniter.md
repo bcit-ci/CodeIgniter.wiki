@@ -53,6 +53,22 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * Extendible (through plugins)
 
 
+<h3>Some Video Featuring the demos Included</h3>
+    [url]http://www.youtube.com/watch?v=aX-jDynEuf8[/url]
+
+    [url]http://www.youtube.com/watch?v=UF9YvRdYZuI[/url]
+
+    [url]http://www.youtube.com/watch?v=WjFNG6-9kDE[/url]
+
+    [url]http://www.youtube.com/watch?v=PNJaSp8KUkQ[/url]
+
+    [url]http://www.youtube.com/watch?v=KCJkcLEK-X4[/url]
+
+    [url]http://www.youtube.com/watch?v=zEi8nd_XwfA[/url]
+
+    [url]http://www.youtube.com/watch?v=FPBgR-ZNN-Q[/url]
+
+
 <h3>Friendly URLS</h3>
 
 Full support for friendly URLS.
