@@ -70,7 +70,7 @@ To grab information about a user:
 [code]
 echo $this->users->getInfo($this->users->user,'fname');
 [/code]
-note: the second parameter is a reference to the database field containing the data. You may not request the password field.
+[b]Note:[/b] the second parameter is a reference to the database field containing the data. You may not request the password field.
 
 To update a user's information:
 [code]
@@ -88,19 +88,22 @@ if( $this->_validatePass($userdata['username'],$userdata['password']) )
      return true;
 }
 [/code]
-note: This function was built to only be used by internal functions, however there are some cases where it would be useful.
+[b]Note:[/b] This function was built to only be used by internal functions, however there are some cases where it would be useful.
 
 To recover a user's password:
 [code]
 $stored_password = $this->users->recoverPassword($email);
 //send an email
 [/code]
-note: This function needs work. Ideally a new password would be put in a temporary field in the database.
+[b]Note:[/b] This function needs work. Ideally a new password would be put in a temporary field in the database.
 
 To get the current logged in user:
 [code]
 echo $this->users->user;
 [/code]
+
+
+
 
 
 Sample controller:
