@@ -44,9 +44,6 @@ $config['sess_time_to_update']        = 300;
 - Use this lib as if you would CI's bundled session library.
 
 
-[h2]Download[/h2]
-[[File:KNDB_Session_1.zip]] You can also cut and paste the code, below.
-
 [h2]Code[/h2]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -276,9 +273,6 @@ class CI_Session {
       }
 
     session_destroy();
-
-    // go back and start new session
-    $this->_sess_run();
   }
 
 
