@@ -24,7 +24,7 @@ $this->db->last_query();
 
 [i]Architecture of your application, what goes where, design patterns, that kind of thing[/i]
 
-[h3]I keep repeating static HTML bits - CSS includes, headers, footers, or menus - is there some central location I can set that up just once?[/h3]
+[h3]I keep repeating static HTML bits - login-dialogs, stylesheets, headers, footers, or menus - is there some central location I can set that up just once?[/h3]
 
 This is covered in the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] part of this wiki.
 
