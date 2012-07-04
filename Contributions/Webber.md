@@ -6,7 +6,7 @@
 [h2]Further reading[/h2]
 
 [url=http://www.drsoft.com/p/Webber-21.html]Project url[/url]
-[url=http://www.drsoft.com/p/Features-27.html]Features page[/url]
+[url=http://www.drsoft.com/p/Webber-21.html#features]Features page[/url]
 [url=http://www.drsoft.com/p/Support-9.html]Support page[/url]
 [url=http://www.drsoft.com/p/Modules-28.html]Webber modules[/url]
 [url=http://www.drsoft.com/p/Plugins-33.html]Webber plugins[/url]
