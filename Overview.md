@@ -9,7 +9,8 @@
 [url=/wiki/Tutorials]Tutorials[/url]
 [/color]
 [url=/wiki/Category:Community][color=black;cursor:pointer;font-weight:bold]Community »[/color][/url]
-[color=inherited;display:block;margin-left:1em][url=/wiki/IRC]IRC[/url]
+[color=inherited;display:block;margin-left:1em][url=/forums/]Forums[/url]
+[url=/wiki/IRC]IRC[/url]
 [url=/wiki/Category:Community::Websites]CodeIgniter websites[/url]
 [/color][/style]
 
