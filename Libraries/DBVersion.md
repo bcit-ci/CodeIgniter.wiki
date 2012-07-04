@@ -7,6 +7,7 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <dbversion>
     <version id="1">
+        &lt;!-- Actions --&gt;
         <createColumn name="customer.personalnr" type="varchar(20)" after="column" />
         <createIndex name="table.indexname" columns="column1,column2" primary="true" unique="true" />
         <dropColumn name="table.column" />
@@ -42,7 +43,7 @@ if(!$this->cidbversion->LatestDBVersion())
 [/code]
 As you see, the LatestDBVersion() method can be used to test if the DB is up-to-date.
 
-[b]6.[/b] For every change you make on your database, update the XML file with a new version element.
+[b]6.[/b] For every new version you make on your database, update the XML file with a new version element, and corresponding actions.
 
 [b]7.[/b] All you need to do to synchronize another database with the DBVersion library installed is just to send the updated XML file to that server, and run Synchronize() there.
 
