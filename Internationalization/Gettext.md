@@ -1,8 +1,8 @@
 [[Category:Internationalization]]
 
-Placeholder KTNXBAI
+This is an extension library using Gettext for internationalization, based on the original CI_Language library.
 
-&lt;?php
+[code]&lt;?php
 
 /**
 * This class extends the original language library of Code Igniter
@@ -95,4 +95,4 @@ class MY_Language extends CI_Language {
 
 }
 
-?&gt;
+?&gt;[/code]
