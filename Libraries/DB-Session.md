@@ -64,3 +64,15 @@ Using this class, the cookie only stores a unique session identifier. Everything
 [[Category:Session]][[Category:Libraries::Session]]
 
 [[Category:Contributions::Libraries::PHP]]
+
+[h3]6/ Issues[/h3]
+
+Some people report an issue where error messages are shown when this library is being used the first time. The error messages refer to the Filename: libraries/DB_session.php and include
+
+- Message: Undefined index: user_agent
+- Message: Undefined index: ip_address
+- Message: Undefined index: session_id
+
+The fix requires changing FALSE to TRUE in the line $config[‘sess_use_database’]  = TRUE; in config.php
+
+More information in this <a href='http://codeigniter.com/forums/viewthread/59969/'>forum thread</a>.
