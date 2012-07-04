@@ -1,7 +1,7 @@
 Updating my contributions on the wiki has become a nightmare.
 Please check my svn at google for the latest revisions:
 http://code.google.com/p/tamer/ 
-
+[url=http://code.google.com/p/tamer/]CI_TaMeR SVN[/url]
 
 How would you like it if you could save your views in the database?
 You could save all your views in the db or just views you would like to give users access to change. I also save my flat files like Privacy Policy, ToS, About Us and success page etc in the db.
@@ -209,10 +209,6 @@ function unsetids($array)
 }
 [/code]
 
-If you need help or even better have improvements let me know, please.
-I watch this thread:
-[url=http://www.codeigniter.com/forums/viewthread/50756/]dbView Forum[/url]
-Please watch this thread also if you are using this code that is where I will post updates
 
 [[Category:Help::TipsAndTricks]]
 [[Category:Views]]
