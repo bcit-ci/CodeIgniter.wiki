@@ -43,3 +43,4 @@ other_asset_url('banner.swf', '', 'flash');
 Download File: [[File:asset_helper.zip]]
 
 [[Category:Contributions::Helpers::Assets]]
+[[Category:Assets]]
