@@ -10,8 +10,8 @@ TinyMCE is SUPER easy to put in a CI view. You just have to add the TinyMCE to y
 [h2]Instructions[/h3]
 Below I’ve put my configuration for TinyMCE. (take the + sign out of the script tags to get it to work… all this stuff goes in the HTML head.
 
-[code]<scri+pt src="&lt;?=base_url()?&gt;scripts/tiny_mce/tiny_mce.js" type="text/javascript"></scri+pt>
-<scri+pt language="javascript" type="text/javascript">
+[code]<scri+pt src="&lt;?=base_url()?&gt;scripts/tiny_mce/tiny_mce.js" type="text/javascript">
+
         tinyMCE.init({
             theme : "advanced",
             mode : "textareas",
@@ -34,7 +34,7 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
 
         });
         
-    </scri+pt>
+    
 [/code]
 
 Your init may vary based on the features you want. I didn’t want my clients to screw anything up by pasting in word html, so I made things like table tags & span tags invalid and removed formatting from p tags, etc. I also use imagemanager & filemanager (which I included in the plugins list at the top.
