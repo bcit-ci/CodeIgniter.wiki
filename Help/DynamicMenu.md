@@ -60,4 +60,4 @@ class Menu
 [/code]
 
 If you make an improvement or have questions post them here:
-http://www.codeigniter.com/forums/viewthread/3619/
+[url=http://www.codeigniter.com/forums/viewthread/3619/]Dynamic Menu Forum[/url]
