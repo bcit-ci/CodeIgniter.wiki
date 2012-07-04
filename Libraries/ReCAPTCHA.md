@@ -77,7 +77,7 @@ class Recaptcha {
   var $error;
   
   //set the default URLs for using Recaptcha
-  function __construct() {
+  function Recaptcha() {
     log_message('debug', 'Recaptcha class Initialized');
     $this->_ci =& get_instance();
     $this->_ci->config->load('recaptcha');
