@@ -42,7 +42,7 @@ application/libraries/MY_Language.php
 * Adds a language identifier prefix to all site_url links
 * Loads the default language file
 * 
-* version 0.10 (c) Wiredesignz 2008-04-13
+* version 0.10 (c) Wiredesignz 2008-04-21
 */
 class MY_Language extends CI_Language
 {
