@@ -40,7 +40,7 @@ An attempt to provide the best of all possible session worlds. By Oscar Bajner. 
 Library: [url=http://www.codeigniter.com/wiki/PHPSession/] PHPsession [/url]
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). This library also supports ‘flash’ variables, as described in this [url=http://codeigniter.com/forums/viewthread/45062/]forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL. 
 
-Library: [url=http://www.codeigniter.com/wiki/Filters_system//] Filters System [/url];
+Library: [url=http://www.codeigniter.com/wiki/Filters_system//] Filters System [/url]
 Filters allow you to execute code before, after or around a controller; modifying a controllers execution path without modifying the controller itself. Filters permit customization of an application to specific deployment requirements using CI hooks. Useful for for authentication, data cleanup, and other assorted and sundry uses. It also seems to be one of those features that other frameworks use and is a commonly requested feature. 
 
 Library: [url=http://codeigniter.com/wiki/Form_Library/] Form Library [/url]
