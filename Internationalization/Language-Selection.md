@@ -21,6 +21,49 @@ You can find a demo site [url=http://lang_select.blochberger.us/]here[/url].
 All files necessary for the Language Selection are here:
 [url=http://roland.blochberger.us/lang_select_20070401.zip]lang_select_20070401.zip Release 1, 2007-04-01[/url].
 
+[b]Installation and Configuration[/b]
+  1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
+
+  2. Modify your 'application/config/autoload.php' file:
+[code]...
+$autoload['libraries'] = array('session',[b]'lang_detect'[/b]);
+...
+$autoload['config'] = array([b]'lang_detect'[/b]);[/code]
+
+  3. Modify your [b]'application/config/lang_detect.php'[/b] file:
+Assign the standard ISO language code and optionally the ISO country code (that the browser sends) to the name of the respective language directory in the array [b]$config['lang_avail'][/b].
+And set one of the language-country codes as default value to [b]$config['lang_default'][/b].
+
+  4. Provide language flag images for each of the supported languages in your site's [b]'img/lang'[/b] directory. The images need to have the names [b]<language>.gif[/b] for the unselected and [b]<language>_sel.gif[/b] for the selected language, e.g. en-uk.gif and en-uk_sel.gif.
+
+  5. Modify all [b]'application/language/<language>/lang_lang.php[b] files of the supported languages so that the tool tips of the flag image buttons show up correctly.
+
+  6. Insert the language selection view element into your view file:
+[code]...
+[b]&lt;?=$this->load->view('elements/language');?&gt;[/b]
+...[/code]
+
+  7. Ensure that your web page is rendered in UTF-8 character encoding:
+[code]&lt;?php
+// get selected language
+$_lang = $this->config->item('lang_selected');
+// send raw HTTP headers to set the content type for MS IE
+$this->output->set_header('Content-Type: text/html; charset=[b]UTF-8[/b]');
+?&gt;
+...
+&lt;head&gt;
+  &lt;meta http-equiv='Content-Type' content='text/html; charset=[b]UTF-8[/b]'/&gt;
+  &lt;meta http-equiv='content-language' content='&lt;?=$_lang;?&gt;'/&gt;
+...[/code]
+
+  8. And last but not least - write the texts in your language files in [b]UTF-8[/b] character encoding.
+
+
+[b]Inspired by[/b]
+  * CakePHP Locale Package, by Andy Dawson
+  * Code Igniter Mini-App, Language Detect Library by George Dunlop
+
+
 [b]Further Documentation[/b]
 Please find more documentation [url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select]at my site[/url].
 
