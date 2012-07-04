@@ -18,8 +18,8 @@ htdocs
 |-----CodeIgniter
    |------xinha
    |------system
-       |------- controllers
-       |-------- etc
+    |------- controllers
+    |-------- etc
 [/code]
 
 [b]Second[/b], you need to create the plugin code as
@@ -58,39 +58,39 @@ function javascript_xihna( $textarea )
   xinha_init = xinha_init ? xinha_init : function()
   {
    
-    xinha_plugins = xinha_plugins ? xinha_plugins :
-    [
-     'CharacterMap',
-     'ContextMenu',
-     'FullScreen',
-     'ListType',
-     'ImageManager',
-     'TableOperations'
-    ];
+ xinha_plugins = xinha_plugins ? xinha_plugins :
+ [
+  'CharacterMap',
+  'ContextMenu',
+  'FullScreen',
+  'ListType',
+  'ImageManager',
+  'TableOperations'
+ ];
    // THIS BIT OF JAVASCRIPT LOADS THE PLUGINS, NO TOUCHING  :)
    if(!HTMLArea.loadPlugins(xinha_plugins, xinha_init)) return;
-    /** STEP 2 ***************************************************************
-     * Now, what are the names of the textareas you will be turning into
-     * editors?
-     ************************************************************************/
-    xinha_editors = xinha_editors ? xinha_editors :
-    [
+ /** STEP 2 ***************************************************************
+  * Now, what are the names of the textareas you will be turning into
+  * editors?
+  ************************************************************************/
+ xinha_editors = xinha_editors ? xinha_editors :
+ [
    
    &lt;?
    $area='';
    foreach ($textarea as $item){
-    $area.= "'$item',";
+ $area.= "'$item',";
    }
    $area=substr($area,0,-1);
    echo $area;
    ?&gt;
-    ];
+ ];
    
-      xinha_config = xinha_config ? xinha_config() : new HTMLArea.Config();
+   xinha_config = xinha_config ? xinha_config() : new HTMLArea.Config();
    xinha_config.pageStyle = 'body { font-family: verdana,arial,sans-serif; font-size: .9em; }';
-     xinha_editors   = HTMLArea.makeEditors(xinha_editors, xinha_config, xinha_plugins);
+  xinha_editors   = HTMLArea.makeEditors(xinha_editors, xinha_config, xinha_plugins);
    
-    HTMLArea.startEditors(xinha_editors);
+ HTMLArea.startEditors(xinha_editors);
   }
   window.onload = xinha_init;
  &lt;/script&gt;
@@ -134,12 +134,12 @@ and the view file
 
 &lt;?
 $data = array(
-     'name'  => 'txt',
-     'id'    => 'txt',
-     'value'    => 'Try',
-     'rows'    => '30',
-     'cols'  => '50',
-     'style'    => 'width:100%',
+  'name'  => 'txt',
+  'id' => 'txt',
+  'value' => 'Try',
+  'rows' => '30',
+  'cols'  => '50',
+  'style' => 'width:100%',
    );
 
 echo form_textarea($data);
@@ -151,7 +151,7 @@ echo form_textarea($data);
 &lt;/html&gt;
 [/code]
 
-Note: you need activate CI form_helper to use function form_textarea().
+Note: you need to activate CI form_helper to use function form_textarea().
 
 In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] points to txt textarea, but if you need two xinha areas, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
 
