@@ -11,7 +11,7 @@ this would be my first set of released code, and its still in the early stages o
 
 secondly, a few thing's that i know it needs...
 
-a config: primarily to set table prefix, map a user table username/id field
+/** ADDED **/a config: primarily to set table prefix, map a user table username/id field
 
 an acl: privilege levels are not currently implemented.
 
