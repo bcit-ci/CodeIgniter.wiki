@@ -6,6 +6,7 @@ September 29, 2006
 [[File:richmail-0.1.zip]]
 
 [b]Features:[/b]
+
 This library extends the Email library, adding the following functions:
 
 * parse message body for images and add them as inline attachments
