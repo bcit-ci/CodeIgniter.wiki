@@ -1,5 +1,5 @@
 [size=large][color=red]This has been rolled into CodeIgniter Reactor 2.0.1 so is no longer necessary. 
-For more info visit [url=http://codeigniter.com/user_guide/general/cli.html] http://codeigniter.com/user_guide/general/cli.html
+For more info visit [url=http://codeigniter.com/user_guide/general/cli.html] here
 [/url]
 [/color][/size]
 
