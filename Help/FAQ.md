@@ -31,6 +31,9 @@
 * [i]After moving from development to production, my site stopped working[/i]
 * [i]How do I migrate my existing 'normal' PHP site to CodeIgniter?[/i]
 
+[b]Tables[/b]
+* [i]I want to do {$SOMETHING_TRICKY} with a Table[/i]
+
 [b]CodeIgniter and EllisLab and ExpressionEngine[/b]
 * [i]When is the next version of CodeIgniter coming out?  What can I expect from the next version of CodeIgniter?[/i]
 * [i]I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/i]
@@ -298,11 +301,15 @@ This is a hugely common problem, and 99 times out of ten it's because you are co
 [h2]JavaScript and AJAX and JS libraries[/h2]
 [i]I'm confused[/i]
 
-Yes, but you needn't be.  JS / AJAX works the same in CI as it does in [i]conventional[/i] PHP - you still need to write your JS, ship it out, have URL's that can respond sensibly to JS queries and the like.
+Yes, but you needn't be.
 
-Do a search on the Intergoogle for some tutorials - there are bucketloads of the things out there.  [url="http://choosedaily.com/1052/9-ways-to-integrate-ajax-with-codeigniter/"]This page shows 9 ways to integrate AJAX with CodeIgniter[/url] for example (assuming the link is still alive).
+JS / AJAX works the same in CI as it does in [i]conventional[/i] PHP - you still need to write your JS, ship it out, have URL's that can respond sensibly to JS queries and the like.
 
-A neat trick suggested by [b][url="/forums/viewthread/135024/#666385"]eoinmcg[/url][/b] is to put this function into your [b]MY_Controller[/b]:
+Do a search on the Intergoogle for some tutorials - there are bucketloads of the things out there.
+
+For example, [url="http://choosedaily.com/1052/9-ways-to-integrate-ajax-with-codeigniter/"]this page shows 9 ways to integrate AJAX with CodeIgniter[/url] (assuming the link is still alive).
+
+A neat trick suggested by [b][url="/forums/viewthread/135024/#666385"]eoinmcg[/url][/b] is to put this function into your [b][url="/wiki/MY_Controller"]MY_Controller[/url][/b]:
 [code]
 function _is_ajax() 
     {
@@ -315,6 +322,7 @@ You can then call [b]$this->_is_ajax()[/b] in your controllers if you want diffe
 There are a couple of CodeIgniter wrappers or libraries for simplifying (or at least standardising) the way you implement Java_Script:
  [b]o[/b] [url="/wiki/Carabiner/"]Carabiner[/url], by [url="/forums/member/83507/"]tonydewan[/url]
  [b]o[/b] [url="/forums/viewthread/101236/"]External library[/url] by [url="/forums/member/72587/"]darkhouse[/url]
+
 
 
 
@@ -372,6 +380,25 @@ One word of caution. This will seriously impact any pagerank google has given to
 
 [b]Answer 2[/b] provided by [url="http://codeigniter.com/forums/member/39899/"]sophistry[/url][/b]
 The [url="/wiki/site_migrate/"]Site Migrate[/url] wiki page provides a controller that lets you "drop in" an entire existing web site. Just place it in your "views" directory and CI can serve it up just like before (this can even be accomplished with no URI changes). No messing around with .htaccess and redirects. Uses CI's _remap() function.
+
+
+
+
+
+
+
+
+[h2]Tables[/h2]
+
+[i]Generating HTML tables, that kind of thing[/i]
+
+[h3]I want to do {$SOMETHING_TRICKY} with a Table[/h3]
+
+The [url="/user_guide/libraries/table.html"]HTML Table Class[/url] is a convenient way of generating HTML tables quickly and easily.  However it does have its shortcomings, and consequently there are regular questions in the Forums about how to introduce dynamic href links into rows, implementing special CSS markup, and so on.
+
+Because of this - and also because generating HTML within the Controller goes a little against the usual MVC separation of responsibilities - most of the cool kids will recommend that you write your own [b]view partial[/b] that generates your [b]<table>...</table>[/b] string.  You can make this as specific or as generic as you need, of course.
+
+
 
 
 
