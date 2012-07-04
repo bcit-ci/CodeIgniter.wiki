@@ -14,4 +14,4 @@ Use the following Project Properties: [[Image:Screenshot phped.jpg|left|thumb|30
 
 [h3]How to start debugging[/h3]
 Don't use breakpoints in the code instead insert
-[code]DebugBreak();[code]this is unfortunately a limitation of useing PhpED and codeigniter. ([url=http://support.nusphere.com/viewtopic.php?t=3204]see here[/url])
+[code]DebugBreak();[/code]this is unfortunately a limitation of useing PhpED and codeigniter. ([url=http://support.nusphere.com/viewtopic.php?t=3204]see here[/url])
