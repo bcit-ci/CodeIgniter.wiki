@@ -1,7 +1,12 @@
 [[Category:Extensions]] | [[Category:Extensions::HMVC]] | [[Category:Module]]
 [h3]Modular Extensions - HMVC[/h3]
-Modular Extensions makes CodeIgniter modular. Modules are groups of independent CI components (typically, model, controller, view arranged in one application sub-directory) that can be dropped into CodeIgniter applications. HMVC stands for Hierarchical Model View Controller, which is a fancy way of saying nested modules!
- 
+
+Modular Extensions makes CodeIgniter modular. Modules are groups of independent CI components (typically, model, controller, view arranged in one application sub-directory) that can be dropped into CodeIgniter applications. 
+
+
+HMVC stands for Hierarchical Model View Controller.
+
+
 Module Controllers can be used as normal Controllers or HMVC Controllers and they can be used to help you build view partials.
 
 [h3]Modular Extensions installation[/h3]
