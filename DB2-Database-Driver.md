@@ -11,7 +11,7 @@ When those are up and running, feel free to use the DB2 drivers provided below. 
 DB2 Uncataloged/Remote Connections
 Filename: db2u.zip
 
-Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file.
+Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file. All 5 elements are required to successfully connect, and use, especially the database name element.
 
 $db['default']['hostname'] = "HOSTNAME";
 $db['default']['username'] = "username";
