@@ -11,7 +11,7 @@ Anyway, this is my solution for using SWIFT MAILER library with CI.
 
 => [url=http://www.4webby.com/freakauth/]4webby.com[/url] for tutorials
 
-
+[h2]CREDITS:[/h2]
 [b]Author: Daniel Vecchiato (danfreak)
 website: [url=http://www.4webby.com/freakauth/]http://www.4webby.com[/url]
 The original Swift Mailer package has been released by Chris Corbyn [url=http://www.swiftmailer.org/]http://www.swiftmailer.org/[/url][/b]
