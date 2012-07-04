@@ -7,19 +7,24 @@
 [code]
     var $debug = FALSE;
 [/code]
-[i] set for true to output all the settings instead of the asset[/i]
+[em] set for true to output all the settings instead of the asset[/em]
 [i]Hence the name $debug[/i]
 [code]
-
     var $headers = array();
     var $target_file = array();
     var $sysValues = array();
+[/code]
+[em] set some arrays for storing values[/em]
+[code]
     var $set =  array(
         'VERSION' => '0.75',
         'path2assets' => APPPATH, 
         'asset_exp' => 25920000,
         'uri' => '',
         );
+[/code]
+[em]path2assests is the path to your assets folders [/em]
+[code]
     var $asset_types = array(
         "htm"  => "text/html",
         "html" => "text/html",
