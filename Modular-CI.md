@@ -39,6 +39,8 @@ Modular CI is fully documented in the readme included in the download. You can r
 Modular CI is available on [url=http://bitbucket.org/wanwizard/modular-ci/]BitBucket[/url]. 
 Click on the 'get source' button to download the code, or clone the repository using Mercurial.
 
+Alternatively, you can download the latest version directly [url=http://bitbucket.org/wanwizard/modular-ci/get/tip.zip]here[/url].
+
 
 [b]Discuss:[/b]
 
