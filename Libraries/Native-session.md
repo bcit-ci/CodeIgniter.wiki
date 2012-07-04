@@ -166,8 +166,6 @@ Contents of system/application/init/init_native_session.php:
 
 /**
 * Loads and instantiates native session class
-*
-* @access    private called by the app controller
 */    
 
 if ( ! class_exists('Native_session'))
