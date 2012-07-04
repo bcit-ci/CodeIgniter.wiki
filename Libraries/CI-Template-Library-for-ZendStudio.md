@@ -1,3 +1,4 @@
+[[Category:Libraries]]
 This is a first release of the CI Template Library for Zend Studio. How it works? Simply ... instead of write a lot of code like:
 [code]
 class News extends Controller 
