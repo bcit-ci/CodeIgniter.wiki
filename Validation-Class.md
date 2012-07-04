@@ -28,7 +28,7 @@ var $_inputdata            = array();
 
 
 [b]2.[/b] Replace all $_POST vars to : (ctrl+h)
-[code]$this->_inputdata[code]
+[code]$this->_inputdata[/code]
 
 
 [b]3.[/b] You need to add this function into Validation library : (system/libraries/Validation.php)
