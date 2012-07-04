@@ -1,4 +1,4 @@
-[Category:Libraries::Language]
+[[Category:Libraries::Language]]
 
 [h3]Language Files Builder[/h3]
 
@@ -16,7 +16,7 @@ The first column name ([em]line[/em]) must be strictly respected.
 
 [h3]Note[/h3]
 
-You have probably noticed that I do not prefix item names as recommended in the [url=http://www.codeigniter.com/user_guide/libraries/language.html]language[/url] manual page. This is because I use a helper which display the name of the required line in case of missing definition, at least, it display something [em]more readable[/em] to the user.
+You have probably noticed that I do not prefix item names as recommended in the [url=http://www.codeigniter.com/user_guide/libraries/language.html]language[/url] manual page and that I extensively use spaces. In case of missing definition, it allows to display an [em]understandable[/em] (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
 
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
