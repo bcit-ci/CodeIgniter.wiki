@@ -146,11 +146,11 @@ Here it is:
         // The other pages        
         for ($i = $paging_data['start']; $i <= $paging_data['end']; $i++) {
             if ($i == $paging_data['page'])
-                $current = 'current';
+                $current = ' current';
             else
                 $current = "";
             
-            $links .= anchor($link . '/' . $i, $i, array('title' => 'Go to page ' . $i, 'class' => 'page ' . $current));
+            $links .= anchor($link . '/' . $i, $i, array('title' => 'Go to page ' . $i, 'class' => 'page' . $current));
             $links .= "\n";
         }
 
