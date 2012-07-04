@@ -13,3 +13,17 @@ You have to edit the config.php file to enable hooks. Set the $config['enable_ho
 [code]
 $config['enable_hooks'] = TRUE;
 [/code]
+You can find the file in the application/config folder
+
+[h4]Step two[/h4]
+To let the system know what hook to use we need to edit hooks.php. This is in the application/config folder aswell
+
+you need to insert the follwing code 
+[code]
+$hook['pre_system'][] = array(
+                                'class'    => 'site_offline_hook',
+                                'function' => 'is_offline',
+                                'filename' => 'site_offline_hook.php',
+                                'filepath' => 'hooks'
+                                );
+[/code]
