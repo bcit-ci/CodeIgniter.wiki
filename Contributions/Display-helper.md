@@ -35,7 +35,7 @@ define('DEFAULT_NUMBER',                         '0');
 [/code]
 Add as many constants as you need.
 
-The display_helper.php file contain the functions used in the view file
+The display_helper.php file contains the functions used in the view file
 [code]
 /* 
 | ----------------------------
