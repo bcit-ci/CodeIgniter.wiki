@@ -10,12 +10,7 @@ Here's my sIFR helper.
 &lt;script src="&lt;?php echo base_url(); ?&gt;statics/sifr/sifr.js" type="text/javascript"&gt;&lt;/script&gt;
 
 [/code]
-
-   - You can change this line to specify your path for your swf-font, in sifr_helper.php.
-[code]
-    $swfpath = base_url().'statics/sifr/';
-[/code]
-
+ ----------------
 NOW, load your new helper by editing config/autoload.php
 [code]
 $autoload['helper'] = array('url', 'html', 'sifr');
@@ -24,6 +19,7 @@ OR by loading it in you controller
 [code]
 $this->load->helper('sifr');
 [/code]
+ ----------------
 Finally you're ready to use it !
 just write this code in your view ...!
 [code]
