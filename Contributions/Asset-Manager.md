@@ -109,7 +109,7 @@ class Assets {
             // Generate the Paramaters
             $image_params = $this->generate_params($params);
             // Create Image Tag
-            $output = "<img src='$image_link'$image_params />";
+            $output = "<img src='$image_link'>";
             return $output;
         }elseif($type=="js"){
             if(array_key_exists("extra",$params) && $params["extra"] != ""){
@@ -192,19 +192,19 @@ echo $this->assets->url("style.css","shared");
 
 /*
  *  Image
- *  <img src="http://localhost/ci/assets/public/images/header.jpg" />
+ *  <img src="http://localhost/ci/assets/public/images/header.jpg">
  */
 echo $this->assets->load("header.jpg");
 
 /*
  *  Image
- *  <img src="http://localhost/ci/assets/shared/images/header.png" />
+ *  <img src="http://localhost/ci/assets/shared/images/header.png">
  */
 echo $this->assets->load("header.png","shared");
 
 /*
  *  Image
- *  <img src="http://localhost/ci/assets/public/images/header.gif" border="0" class="img_class" />
+ *  <img src="http://localhost/ci/assets/public/images/header.gif" border="0" class="img_class">
  */
 echo $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_class"));
 
@@ -221,3 +221,6 @@ echo $this->assets->display_header_assets();
 ?&gt;[/code]
 
 Well, there you have it. I hope that this helps someone out there as it has saved me tons of time.
+
+
+[[Category:Contributions::Libraries::Miscallenous]]
