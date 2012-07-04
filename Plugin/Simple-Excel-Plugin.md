@@ -1,4 +1,5 @@
 [[Category:Plugin::Data Conversion]]
+
 This is a simple plugin to create excel output.
 
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
