@@ -28,7 +28,7 @@ The SQL is at the bottom of the page. You will need this.
 *    http://www.haloweb.co.uk/blog/
 *
 *    Version:    0.9.1
-*    Wiki:        http://www.
+*    Wiki:       http://codeigniter.com/wiki/Permission_Class/
 *
 *    Description:
 *    The Permission class uses keys in a session to allow or disallow functions
