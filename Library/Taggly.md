@@ -12,8 +12,11 @@ A tag-cloud is a collection of text links with varying size (and sometimes color
 [h2]Download Taggly[/h2]
 [[File:taggly.zip]]
 
+[h2]Download Taggly 1.1[/h2]
+[[File:Taggly-1.1.zip]]
+
 [h2]Usage[/h2]
-You can find more information in the User Guide included in the Taggly download package.
+You can find more information in the User Guide included in the Taggly download package. Version 1.1 has the ability to hightlight tags within your cloud. 
 [h4]Code[/h4]
 The syntax in its very basic form is this:
 [code]$myArray = array (
@@ -31,7 +34,9 @@ You can get more complex by passing configuration parameters:
     'html_start' => '<li>',
     'html_end' => '</li>',
     'shuffle' => TRUE,
-    'class' => 'my_css_class'
+    'class' => 'my_css_class',
+    'find_Match' => $matchTags,
+    'match_Class' => 'bold',
 );
 
 echo $this->taggly->cloud($myArray, $configArray);[/code]
