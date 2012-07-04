@@ -1,7 +1,7 @@
+[[Category:Library::Database]] | [[Category:Library::Community]]
+[h3]Introduction[/h3]
 Since CodeIgniter config class doesn't handles sql based configuration variables, i came up with this simple library.
-
-[code]
-&lt;?php if(!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php if(!defined('BASEPATH')) exit('No direct script access allowed');
 class Site_Config
 {
     private $CI;
@@ -48,15 +48,11 @@ class Site_Config
     $this->CI->db->insert($this->_table, array('id' =>1, 'cfg' => addslashes(serialize($config))));
     }
 }
-?&gt;
-[/code]
+?&gt;[/code]
 
 This is the needed table schema.
-
-[code]
-CREATE TABLE IF NOT EXISTS `settings` (
+[code]CREATE TABLE IF NOT EXISTS `settings` (
   `id` int(10) unsigned NOT NULL auto_increment,
   `cfg` text NOT NULL,
   KEY `id` (`id`)
-);
-[/code]
+);[/code]
