@@ -19,4 +19,4 @@ Live application - [url]http://formigniter.org/formigniter[/url]
 
 Further explanation and code - [url]http://formigniter.org[/url]
 
-CodeIgniter forum post - [url]http://codeigniter.com/forums/viewthread/111570/[/url]
+CodeIgniter forum discussion - [url]http://codeigniter.com/forums/viewthread/111570/[/url]
