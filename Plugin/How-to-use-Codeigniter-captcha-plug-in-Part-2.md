@@ -266,5 +266,5 @@ if ($this->session->flashdata('subscribe_msg')){
 &lt;/body&gt;
 &lt;/html&gt;
 </code>
-
+<a href="http://www.okadadesign.no/blog/?p=384">http://www.okadadesign.no/blog/?p=384</a>
 <img src="http://www.okadadesign.no/blog/wp-content/uploads/2009/11/newsletter1.jpg" alt="newsletter1" title="newsletter1" width="314" height="403" class="alignleft size-full wp-image-389" />
