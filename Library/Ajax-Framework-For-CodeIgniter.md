@@ -320,7 +320,7 @@ application/response/test.php
 [/code]
 
 
-<h2>Overlays</h2>
+<h2>Overlays Lightbox</h2>
 
 [b]Watch Video Demonstration[/b]
 [quote]
