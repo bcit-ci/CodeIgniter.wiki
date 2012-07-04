@@ -48,7 +48,7 @@ echo unicode2iso($yourString);
     $str = htmlentities($str, ENT_QUOTES, 'UTF-8');
         
     //ISO-8859-1 conversion
-        $str = utf8_decode($str);
+    $str = utf8_decode($str);
         
         //Now, we resore our HTML elements
         foreach($retrieve as $row) {
