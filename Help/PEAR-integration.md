@@ -1,6 +1,4 @@
-[b]This is a tutorial how to integrate PEAR into Codeigniter by [email=code@manjie.net]Fabian Wesner[/email][/b]
-
-
+[b]This is a tutorial how to integrate PEAR into Codeigniter by [url=http://www.tecsteps.de/codeigniter]Fabian Wesner[/url][/b]
 
 [h4]What is PEAR?[/h4]
 [quote]PEAR is short for "PHP Extension and Application Repository" and is pronounced just like the fruit. The purpose of PEAR is to provide: 
