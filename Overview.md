@@ -11,7 +11,7 @@
 [/style]
 
 [style=left" style="display:block;width:33%" id="]
-  Featured Article
+  [h3]Featured Article[/h3]
   [[Library1]]
   [[Library2]]
 [/style]
