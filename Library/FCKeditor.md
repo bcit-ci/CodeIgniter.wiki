@@ -48,3 +48,59 @@ That's it! Hope this helps.
 Iron Eye/The Seventh Letter
 
 [h3]Update for CI 1.5[/h3]
+
+Since CI 1.5 works a bit different with libraries this is how you would do it in CI 1.5
+
+1) change the class and constructor to "Fckeditor" so the beginning of the code looks like this
+
+[code]
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+class Fckeditor
+{
+    var $InstanceName ;
+    var $BasePath ;
+    var $Width ;
+    var $Height ;
+    var $ToolbarSet ;
+    var $Value ;
+    var $Config ;
+
+    // PHP 5 Constructor (by Marcus Bointon <coolbru@users.sourceforge.net>)
+    function __construct( $instanceName )
+     {
+        $this->InstanceName    = $instanceName ;
+        $this->BasePath        = '/fckeditor/' ;
+        $this->Width        = '100%' ;
+        $this->Height        = '200' ;
+        $this->ToolbarSet    = 'Default' ;
+        $this->Value        = '' ;
+        $this->Config        = array() ;
+    }
+
+[/code]
+
+2) Put this into your controller 
+[code]$this->load->library('fckeditor','FCKEDITOR1');[/code]
+
+3) Put this code inside a form element in your view
+[code]
+&lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
+      $this->fckeditor->ToolbarSet = 'Basic';
+      echo $this->fckeditor->Create() ;
+?&gt;
+[/code]
+
+This is BaseBath that worked for my setup.
+
+This  [code]$this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';[/code]
+
+didn't work for me.
+
+4)  This is how you can retreive the POST var after submitting
+
+[code]
+$wysiwyg= $this->input->post('FCKEDITOR1');
+[/code]
+
+Update by Jens Wolters
