@@ -158,6 +158,16 @@ You may instantiate ajax by using the following method:
 
 [code]$ajax = ajax();[/code]
 
+
+[b]Important:[/b] 
+As you Cjax 4.1RC1 you may instantionate Cjax as Follows:
+[code]$ajax = ajax();[/code]
+
+If you are using a previous version, you will need to do it this way:
+[code]$ajax = CJAX::getInstance();[/code]
+
+
+
 <h3>Hello Application</h3>
 
 Now lets make some anchors fire an ajax request, and handle the hello request with the server.
@@ -190,6 +200,8 @@ We'll show a message in the screen, see below a list of messaging types.
  * warning
 
 At this point we are within within the  ajax server side scope, so we do not need to include any files, we just need to instantiate the ajax class.
+
+
 
 [code]class controller_test extends CI_Controller {
 
