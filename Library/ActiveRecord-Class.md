@@ -240,9 +240,9 @@ function view($name)
 
 [h3]I want to do something different - how do I create new functionality?[/h3]
 
-If you want to add a new method to your model, you do it in exactly the same way as you normally would in CodeIgniter - create a new function in the model. Just remember that the [b]$this[/b] variable refers to an instance of the model class,, though.
+If you want to add a new method to your model, you do it in exactly the same way as you normally would in CodeIgniter - create a new function in the model. Just remember that the [b]$this[/b] variable refers to an instance of the model class.
 
-For example, let's add a shortcut to retrieve the full name of a person to our [b]Person[/b] model:
+For example, let's add a shortcut for retrieving the full name of a person to our [b]Person[/b] model:
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -267,7 +267,7 @@ class Person extends ActiveRecord {
 ?&gt;
 [/code]
 
-It's that simple! Add useful extensions to your model and keep data-related manipulation out of your controllers where appropriate.
+It's that simple! Now there is a [b]$me->fullname();[/b] method that can be used in controllers or views. Add useful extensions to your model and keep data-related manipulation out of your controllers where appropriate.
 
 [h3]Administrative functions - Create and Delete[/h3]
 
