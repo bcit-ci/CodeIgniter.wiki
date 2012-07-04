@@ -135,7 +135,6 @@ $chart = <<< EOS
             cht=bvg
             &chs=300x400
             &chd=e:{$encoded}
-            &chts=b1946c,20
             &chxt=x,x,y,y
             &chxl;=
                 0:|Jan|Feb|Mar|Apr|May|June|July|
