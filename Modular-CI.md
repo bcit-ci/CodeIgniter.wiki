@@ -4,7 +4,7 @@
 [b]Requirements:[/b]
 - CodeIgniter version 1.7.2
 - CodeIgniter version 2.0
-- requires PHP5+
+- PHP5+
 
 
 [b]Introduction:[/b]
