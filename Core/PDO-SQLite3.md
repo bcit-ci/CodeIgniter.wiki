@@ -628,7 +628,7 @@ For completeness, these are the functions:
             }
 
             return $escaped_array;
-        {   
+        }
 
         // This function may get "item1 item2" as a string, and so
         // we may need "item1 item2" and not "item1 item2"
