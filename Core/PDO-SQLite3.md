@@ -1,7 +1,4 @@
 [[Category:databases]]
-[[Category:databases:SQLite]]
-[[Category:databases:PDO]]
-[[Category:Database Drivers]]
 
 INTRODUCTION/BACKGROUND
 PHP5 core now includes the SQLite (file-based) database and PDO (PHP Data Objects) database interface layer.
