@@ -1,3 +1,5 @@
+(Now with [b]_iterated[/b] support)
+
 [b][color=red]ATTENTION:[/color][/b] this extension is third-party, so don't bother Phill with questions about it.
 
 Features are:
@@ -16,15 +18,11 @@ This extension works in the similar way as original HTML Form extension.
 
 All it does is provide [b]render_table()[/b] method that builds html code based on settings given by user. It can save some time for you and make table-generation part of the view more readable. Extension is shipped with two table templates: object_per_row and object_per_column.
 
-Docs are included in distrib.[[File:dmz_htmltable.zip]]
+Docs are included in [url=http://codeigniter.com/wiki/File:dmz_htmltable.zip/]Distrib[/url].
 
-[b]Installation[/b]:
+[b]Installation:[/b] To make HTML Table available, copy application folder’s content from distrib into your application folder. 
 
-To make HTML Table available, copy application folder's content from distrib into your application folder WARNING! If you have your own MY_html_helper, be careful not to rewrite it with same file from this distrib, just append your own with it's content. 
+[b][color=red]WARNING![/color][/b]
+     If you have your own MY_html_helper, be careful not to rewrite it with same file from this distrib, just append your own with it’s content. 
 
-MY_html_helper contains one single function wrap() that makes output of optional parts of page more convinient. It's used in table templates.
-
-
-[url=http://codeigniter.com/forums/viewthread/150077/]Forum thread.[/url]
-
-[[Category:DMZ Extensions]]
+MY_html_helper contains one single function wrap() that makes output of optional parts of page more convinient. It’s used in table templates.
