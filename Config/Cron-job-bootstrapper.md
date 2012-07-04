@@ -1,7 +1,5 @@
 [[Category:Config]] | [[Category:Config::Community]] | [[Category:Config::Cron]]
 
-[h2]Introduction[/h2]
-
 This is a simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
 
 [h2]Installation[/h2]
