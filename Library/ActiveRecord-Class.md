@@ -339,4 +339,4 @@ echo "Hooray! I wrote everything!";
 
 Most functions accept a few other arguments too - the class is fully commented, so have a look at the code to see what else ActiveRecord can do.
 
-[Category:Libraries::ActiveRecord]
+[[Category:Libraries::ActiveRecord]]
