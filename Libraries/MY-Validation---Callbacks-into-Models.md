@@ -265,7 +265,7 @@ class MY_Validation extends CI_Validation
         return FALSE;
     }
 }
-// END MY_validation Class
+
 [/code]
 To integrate a "unique" validation into models based on the Activerecord_Class_Mod library, simply tie in the object features and put your standard callback functions into application/libraries/Activerecord.php:
 [code]    function is_unique($value, $field)
