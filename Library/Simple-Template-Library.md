@@ -106,7 +106,7 @@ h1 {
 
 <div id="header">Header</div>
 <div id="content">{content}</div>
-<div id="header">Footer</div>
+<div id="footer">Footer</div>
 
 &lt;/body&gt;
 &lt;/html&gt;
