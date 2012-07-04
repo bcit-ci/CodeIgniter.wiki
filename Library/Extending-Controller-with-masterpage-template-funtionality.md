@@ -16,7 +16,7 @@ Create a MY_Controller.php, insert the class that follows and store it in
 [b]APPPATH/libraries/[/b] folder
 
 [h3]Download[/h3]
-[[File:MY_Controller.zip]]
+[[File:MY_Controller_2.zip]]
 
 [code]
 &lt;?php
