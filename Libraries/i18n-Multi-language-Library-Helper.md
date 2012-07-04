@@ -59,3 +59,64 @@ And I will generate the routes and language-files automaticaly. Later more on th
 
 
 [/code]
+
+
+[b]application/helper/i18n_helper.php[/b]
+
+[code]
+
+function i18n_url ($item, $param = null)
+{
+    $CI =& get_instance();
+    
+    if (is_array($item))
+    {
+        $items = $item;
+        
+        $segments = array();
+        
+        foreach ($items as $item)
+        {
+            $line = $CI->lang->line('url_' . $item);
+            
+            $segments[] = ($line == null) ? $item : $line;
+        }
+        
+        $line = implode('/', $segments);
+    }
+    else if (stripos($item, '/'))
+    {
+        $items = explode('/', $item);
+        
+        foreach ($items as $item)
+        {
+            $line = $CI->lang->line('url_' . $item);
+            
+            $segments[] = ($line == null) ? $item : $line;
+        }
+        
+        $line = implode('/', $segments);
+    }
+    else
+    {
+        $line = $CI->lang->line('url_' . $item);
+        
+        if ($line == null)
+        {
+            $line = $item;
+        }
+    }
+    
+    $line = site_url($line);
+    
+    if ($param == null)
+    {
+        return $line;
+    }
+    else
+    {
+        if (is_array($param)) return vsprintf($line, $param); else return sprintf($line, $param);
+    }
+}
+
+[/code]
