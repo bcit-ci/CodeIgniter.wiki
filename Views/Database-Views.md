@@ -20,7 +20,7 @@ INSERT INTO `view` (`id`, `slug`, `Title`, `Body`, `Groups`) VALUES (1, 'privacy
 (3, 'terms_of_service', 'Terms of Service', '<h1>&lt;?=$this->title?&gt;</h1>', 1);
 [/code]
 
-Controller file called dbview.php: 
+Controller file called pages.php: 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
