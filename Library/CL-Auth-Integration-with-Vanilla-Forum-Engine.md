@@ -2,7 +2,7 @@
 
 After a week of picking through code upon code, and even more time wasted on debugging errors, I finally managed to come up with a viable solution for using CL Auth (A New Codeigniter authentication system) in conjunction with the Vanilla Forum Engine. This is huge for so many reasons but mainly, it gives CI users another authentication/open source forum solution.
 
-Before I proceed I must give thanks to George Petsagourakis (Grahack - One of the creators of FAL). I used his integration AND Dip method/Vanilla integration doc as a foundation for this write up and the eventual code that lead to it's completion.
+Before I proceed I must give thanks to Grahack, one of the contributors to [[FreakAuth]]. I used his integration AND Dip method/Vanilla integration doc as a foundation for this write up and the eventual code that lead to it's completion.
 
 [b]Requirements[/b]
 
