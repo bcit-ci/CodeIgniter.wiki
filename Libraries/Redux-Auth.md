@@ -1,10 +1,8 @@
-[b]The Redux Authentication System[/b]
+[b]Redux Authentication Library[/b]
 
+Redux Authentication is a great CodeIgniter? Auth library. It's light, easy to use and fully featured. It's a great choice for your new or existing project due to the power it gives to the developer.
 
-The Redux Authentication library is a great addition for CodeIgniter?. It's a light, easy to use and fully featured. It's a great choice for your new or existing project due to the power it gives to the developer.
-Features
-
-
+[b]Features[/b]
     * Registration
     * Login and Logout
     * Forgotten Password
