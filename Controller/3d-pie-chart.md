@@ -37,7 +37,7 @@ $this->piechart->Generate("webroot/images/reports/$hash.png");
 $layout['title'] = 'Reports';
 $layout['showtitle'] = $layout['title'];
 $layout['body'] = $this->load->view('reports/reports_index', NULL, True);
-$layout['body'] .= '<img src="webroot/images/reports/'.$hash.'.png" />';
+$layout['body'] .= '<img src="webroot/images/reports/'.$hash.'.png">';
         
 $this->load->view('layout', $layout);[/code]
 
