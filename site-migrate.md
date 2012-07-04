@@ -107,4 +107,7 @@ class Site_migrate extends Site_migrate_base {
 
 Routes: 
 This is not required, but if you want to remove the site_migrate string from the URI, you can use routes. You can use the following "catchall" route to send all URIs to the site_migrate controller. Other routing techniques are discussed in the forum thread attached to this wiki page.
+
+NOTE: if you use this "catchall" route, be careful because it routes EVERYTHING into the site_migrate controller!
+
 [code]$route['(:any)'] = 'site_migrate/$1';[/code]
