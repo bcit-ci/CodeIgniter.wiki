@@ -3,7 +3,7 @@
 Native Session makes good use of PHP's native session handling abilities, but it does not allow the use of a database for session storage. KNDB Session (which stands for Kirilisa's Native Database session) is a hybrid which is based upon Native Session (with some notable changes) but allows use of databases via PHP's ability to store sessions in a DB.
 
 [h2]Overview[/h2]
-- KNDB Session is based on a Native Session but has database functionality built in.
+- KNDB Session is based on Native Session but has database functionality built in.
 - Should be compatible with Codeignitor version 1.54 and 1.6.
 - Designed as drop-in replacement for CI's bundled session library.
 - Allows you to access values from single-dimensional arrays stored in the session
