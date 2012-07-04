@@ -22,7 +22,7 @@ And there are two ways your app can respond to different image size requests:
 [h2]The approaches[/h2]
 
  [b]o[/b]  [[How do I handle images and thumbnails - jedd | Jedd's take]] - (summary - store images in file system, using UUID's),
- [b]o[/b] [[{Your CI login-name goes here}'s take?]] - summary of your approach goes here - [color=grey]COPY-THIS-LINE-WHEN-ADDING-YOURS[/color]
+ [b]o[/b] [[t'mo_s take]] - summary of your approach goes here - [color=grey]COPY-THIS-LINE-WHEN-ADDING-YOURS[/color]
 
 
 
