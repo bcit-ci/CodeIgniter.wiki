@@ -2,14 +2,13 @@ Openid.php (Library)
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * ...
- *
- * ...
+ * OpenID Library
  *
  * @package        CodeIgniter
  * @subpackage    Libraries
- * @author        ...
- * @link        ...
+ * @author        bardelot
+ * @see        http://cakebaker.42dh.com/2007/01/11/cakephp-and-openid/
+ *             & http://openidenabled.com/php-openid/
  */
 
 class Openid{
@@ -230,6 +229,7 @@ class Test extends Controller {
     
     function index()
     {
+        redirect('test/login');
     }
     
     function check()
