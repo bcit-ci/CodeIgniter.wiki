@@ -47,6 +47,8 @@ When creating the template with Open Office, make sure you put the variables to 
 {title}
 [/code]
 
+
+function code to export the generated document
 [code]
 
 $this->load->plugin('odf');
