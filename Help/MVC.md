@@ -67,7 +67,7 @@ I will assume you can configure the rest of CI, so I'm not going to discuss that
 The Model expects input from the controller
 the view needs a controller to be displayed
 the controller needs input from the view
-the model needs to put it's data somewhere
+the model needs to put its data somewhere
 ...ugh
 
 Here's the easiest approach that I've found:
