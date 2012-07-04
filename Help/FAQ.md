@@ -19,9 +19,9 @@ $this->db->last_query();
 
 
 
-[h3]How do I find out the ID of the row I just inserted?[/h3]
+[h3]How do I find out the ID of the row I just inserted (like the native mysql_insert_id() function)?[/h3]
 
-This is covered in the user guide's section on database interactions - the function you're looking for is:
+This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
 [code]
 $foo = $this->db->insert_id();
 [/code]
