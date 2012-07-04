@@ -5,7 +5,7 @@ Extract the file and put GoogleMapAPI.class.php into your libraries folder. Next
 Make the following file and put it into your libraries folder: Cigooglemapapi.php
 This file extends the original class and turns the original DB Pear layer into something that makes sense to CI. I made this in an afternoon so it's not perfect. 
 Apart from the database functions I also changed the fetchURL function since it didn't work on my host (I emailed him and it's fine now but I left the function intact). Instead of file_get_contents&#40;&#41; it now uses Curl to get the data.
-[php]
+[code]
 
 require('GoogleMapAPI.class.php');
 
@@ -19,7 +19,7 @@ function CiGoogleMapAPI(){
     
     if(ini_get('allow_url_fopen')==true)
                 {
-            return file_get_contents&#40;$url&#41;;
+            return file_get_contents&#40;$url&#41;
                 }else{
                     return $this->curlFetchURL($url);
                 
@@ -35,7 +35,7 @@ function CiGoogleMapAPI(){
             curl_setopt($ch, CURLOPT_HEADER, 0);
             curl_setopt($ch, CURLOPT_RETURNTRANSFER,1);
             // grab URL and pass it to the browser
-            $content= curl_exec&#40;$ch&#41;;
+            $content= curl_exec&#40;$ch&#41;
             
             // close curl resource, and free up system resources
             curl_close($ch);
@@ -77,12 +77,12 @@ function CiGoogleMapAPI(){
                 $this->ci->db->insert($this->_db_cache_table, $data); 
                 return true;
      }
-[/php]
+[/code]
 
 When that's done we can begin loading the library and the code to show something. The example is taken from the original website and adapted to CI. It should work, I haven't tested it. Hopefully it shows [url]http://www.phpinsider.com/php/code/GoogleMapAPI/demo/[/url]
 
 More functions to use in the library are available here[url]http://www.phpinsider.com/php/code/GoogleMapAPI/[/url]
-[php]
+[code]
 $this->load->library('Cigooglemapapi');
 $this->cigooglemapapi->setAPIKey('yourapikey'); 
 
@@ -112,4 +112,4 @@ $this->cigooglemapapi->addMarkerByAddress('3457 Holdrege St Lincoln NE 68502',"V
     </table>
     &lt;/body&gt;
     &lt;/html&gt;
-[/php]
+[/code]
