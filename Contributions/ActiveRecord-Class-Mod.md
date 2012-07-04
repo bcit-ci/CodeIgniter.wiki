@@ -3,6 +3,8 @@ This page describes a heavily modified version of the great [[ActiveRecord_Class
 [b]Last updated on 15 Nov 2007.[/b]
 
 [h3]Changelog[/h3]
+[h4]Version 0.5.2[/h4]
+* Added: ordering function
 [h4]Version 0.5.1[/h4]
 * Fixed: a bug in find() when it did not return a record by id.
 * Changed: Renamed joining_related_*() to joining_*().
@@ -91,4 +93,5 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 
 [h3]Download[/h3]
 
+[[File:ActiveRecord_Mod_v0.5.2.zip | Download Version 0.5.2 of this library]].
 [[File:ActiveRecord_Mod_v0.5.1.zip | Download Version 0.5.1 of this library]].
