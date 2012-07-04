@@ -24,6 +24,7 @@ I'm expect for your suggestions.
 
 [url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]Download CI Template Library for ZStudio[/url]
 
-Ideas:
+Suggestions:
 - include the most common helper functions (probably su for site_url(), bu for base_url(), anc for anchor(), ...)
 - shorten some of the names (ciconfig could be ciconf, cicontroller could be cicont, etc.) since programmers are lazy (especially framework users ;-))
+- include the CI version in the download's file name like zstudio_library_ci-1.5.2.zip (could be good if development of this library continues)
