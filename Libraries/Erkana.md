@@ -91,7 +91,4 @@ Once again, this library requires a table named users with an ID field - any oth
 
 [h3]Download[/h3]
 
-The library can be downloaded [url=http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip]Here[/url] and should be extracted into your \system\ directory within CodeIgniter. This archive contains the following:
-
-[h3]Download Mirror[/h3]
-Since the original source of the file was not found i decided to mirroring the file.The file can be found [url=http://codeigniter.com/wiki/File:erkanaauth.zip/]Here[/url]
+<strike>[url=http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip] download[/url]</strike> [url=http://codeigniter.com/wiki/File:erkanaauth.zip/]download from mirror[/url], extract and copy into your CodeIgniter /system/ directory.
