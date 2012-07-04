@@ -22,6 +22,7 @@ Now you can:
 [b]Library class file - authorization.php:[/b]
 [code]
 &lt;?php
+
 class Authorization
 {
 
@@ -38,10 +39,10 @@ class Authorization
     /**
      * Constructor
      *
-         * @access  public
-         * @param   string  name of the area
-         * *
-         */    
+     * @access  public
+     * @param   string  name of the area
+     * *
+     /    
     function Authorization($area)
     { 
         $this->obj =& get_instance();
@@ -66,7 +67,8 @@ class Authorization
      *
      * @access    public
      * @param    string  ID of the user
-     * @param    bool    true - use the 'remember me' functionality / false - do not use the 'remember me'                    functionality
+     * @param    bool    true - use the 'remember me' functionality / 
+     *                           false - do not use the 'remember me' functionality
      */        
     function login($auth_id, $remember = false)
     {
@@ -74,13 +76,13 @@ class Authorization
         
         if ($remember)
         {
-            set_cookie($this->auth_cookie_name, $encoded_auth_cookie, $this->remembered_cookie_lifetime, 
-                $this->obj->config->item('cookie_domain'));        
+            set_cookie($this->auth_cookie_name, $encoded_auth_cookie, 
+                $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));        
             set_cookie($this->remember_cookie_name, $this->obj->encrypt->encode($this->control_string), 
                 $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));
             if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
             {
-                set_cookie($this->userdata_cookie_name, $encoded_userdata, $this->remembered_cookie_lifetime, 
+                set_cookie($this->userdata_cookie_name, $encoded_userdata,  $this->remembered_cookie_lifetime, 
                     $this->obj->config->item('cookie_domain'));
             }
         }
@@ -90,7 +92,7 @@ class Authorization
                 $this->obj->config->item('cookie_domain'));
             if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
             {
-                set_cookie($this->userdata_cookie_name, $encoded_userdata,    $this->obj->config->item('sess_expiration'), 
+                set_cookie($this->userdata_cookie_name, $encoded_userdata,      $this->obj->config->item('sess_expiration'), 
                     $this->obj->config->item('cookie_domain'));
             }                
             delete_cookie($this->remember_cookie_name, $this->obj->config->item('cookie_domain'));    
@@ -211,7 +213,8 @@ class Authorization
      * Get the userdata array
      *
      * @access    public
-     * @return  mixed   array - decoded userdata array / false - if the userdata does not exist or when it is incorrect
+     * @return  mixed   array - decoded userdata array / 
+     *                          false - if the userdata does not exist or when it is incorrect
      */        
     function get_decoded_userdata()
     {
@@ -233,8 +236,10 @@ class Authorization
      * Get the userdata array
      *
      * @access    public  
-     * @param   bool    true - verify the userdata cookie's content / false - do not verify the userdata cookie's content
-     * @return  mixed   array - encoded userdata array / false - if the userdata does not exist or when it is incorrect
+     * @param   bool    true - verify the userdata cookie's content / 
+     *                          false - do not verify the userdata cookie's content
+     * @return  mixed   array - encoded userdata array / 
+     *                          false - if the userdata does not exist or when it is incorrect
      */        
     function get_encoded_userdata($verify = false)
     {
@@ -260,7 +265,8 @@ class Authorization
      *
      * @access    public  
      * @param   string  the key of the item in the userdata array
-     * @return  mixed   string - the value of the item / false - if the userdata array is incorrect or when the specified item does not exist
+     * @return  mixed   string - the value of the item / 
+     *                          false - if the userdata array is incorrect or when the specified item does not exist
      */        
     function get_userdata_item($key)
     {
@@ -279,7 +285,8 @@ class Authorization
      * @access    public  
      * @param   string  the key of the item
      * @param   string  the value of the item
-     * @param   bool    true - use the 'remember me' functionality / false - do not use the 'remember me' functionality
+     * @param   bool    true - use the 'remember me' functionality / 
+     *                          false - do not use the 'remember me' functionality
      */        
     function set_userdata_item($key, $value, $remember = false)
     {
@@ -303,12 +310,14 @@ class Authorization
     }
 
 }
+
 ?&gt;
 [/code]
 
 [b]Library config file - authorization.php:[/b]
 [code]
 &lt;?php
+
 $obj &= get_instance();
 
 /*
@@ -316,7 +325,8 @@ $obj &= get_instance();
 | Authorization ID Cookie Name
 |--------------------------------------------------------------------------
 |
-| Name of the cookie that stores the ID of the authorized user (e.g. e-mail, some ID from DB, etc.).
+| Name of the cookie that stores the ID of the authorized user 
+| (e.g. e-mail, some ID from DB, etc.).
 | This name is later hashed using MD5 function.
 |
 */
@@ -338,7 +348,8 @@ $config['client_area']['remember_cookie_name'] = 'remember_client';
 | Userdata Cookie Name
 |--------------------------------------------------------------------------
 |
-| Name of the cookie that stores some user defined data, e.g. first name, nick or e-mail of the authorized user.
+| Name of the cookie that stores some user defined data, 
+| e.g. first name, nick or e-mail of the authorized user.
 | This name is later hashed using MD5 function.
 |
 */
@@ -381,12 +392,14 @@ $config['admin_area']['userdata_cookie_name'] = 'userdata_admin';
 $config['admin_area']['remembered_cookie_lifetime'] = 365 * 24 * 60 * 60; /* 1 year */
 $config['admin_area']['login_page'] = 'admin/login';
 $config['admin_area']['control_string'] = 'control_string_admin';
+
 ?&gt;
 [/code]
 
 [b]Init Library file - init_authorization.php:[/b]
 [code]
 &lt;?php
+
 $obj =& get_instance();
 $obj->load->library('encrypt');
 $obj->load->helper('cookie');
@@ -401,5 +414,6 @@ if (!class_exists('Authorization'))
 
 $obj->authorization = new Authorization($params);
 $obj->ci_is_loaded[] = 'authorization';
+
 ?&gt;
 [/code]
