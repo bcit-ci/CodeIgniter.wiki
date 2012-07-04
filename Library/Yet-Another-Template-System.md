@@ -368,6 +368,6 @@ $config['meta_copyright']    = "(c) 2006 Mario  Mariani All Rights Reserved.";
 [/code]
 
 
-Here's all the code: [[file:yats.zip]]
+Here's all the code: [[File:yats.zip]]
 
 I hope that's useful for you guys. Happy coding!  :coolsmile:
