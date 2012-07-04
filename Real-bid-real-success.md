@@ -1,4 +1,4 @@
-Real bid real success(RBS) is a free to use bidding system, developed by Cogzidel Technologies. It is a turn key script and people can create their own bidding system or reverse bidding system within minutes. RBS has vast features and we are actively updating the system and you can expect frequent updates.
+Real bid real success(RBS) is a free to use bidding system, developed by Cogzidel Technologies. It is a turn key script and people can create their own [url=http://www.umbrellaonline.com]Real Estate[/url] bidding system or reverse bidding system within minutes. RBS has vast features and we are actively updating the system and you can expect frequent updates.
 
 
 Why RBS?
