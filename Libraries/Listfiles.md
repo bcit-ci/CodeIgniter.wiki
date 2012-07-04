@@ -40,7 +40,7 @@ class Listfiles{
                             $fileinfo = pathinfo($this->dir . "/" . $file);
                             foreach($this->filetype as $type){
                                 if($type == $fileinfo['extension']){
-                                    $t['img']= $this->dir . "/" . $file;
+                                    $t['file']= $this->dir . "/" . $file;
                                     list($f,$e) = explode('.', $file);
                                     $t['title']= str_replace('_',' ',ucfirst($f));
                                     array_push($this->files,$t);
