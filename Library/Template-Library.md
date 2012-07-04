@@ -34,6 +34,7 @@ $this->template->extra_head('&lt;meta name="keywords" content="bla, bla, bla " /
 $this->template->extra_head( css_asset('blog.css') );
 [/code]
 
+Download this Library! - [[File:Template_Lib.zip]]
 
 Here is an [url=http://styledna.pastebin.com/f67fbc057]example layout.php[/url] file to get you started. Put this in your main views folder and modify away!
 
