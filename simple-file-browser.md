@@ -30,7 +30,7 @@ class Browser extends Controller {
         'test' => '/home'
         );
     
-    function Welcome()
+    function Browser()
     {
         parent::Controller();
         // FAL check here
