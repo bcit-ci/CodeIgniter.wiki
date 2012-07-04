@@ -80,6 +80,7 @@ And I will generate the routes and language-files automaticaly. Later more on th
 // instead "dutch" you can also use "nl_NL" ("english" > "en_UK") etc.
 // don't forget to change the folder names in languages also
 // if you want to use this also as http://domain.com/nl_NL/...
+// don't forget to change the router (\w{2}) to (\w{2}_\w{2})
 
 #$config['language']    = 'dutch';
 
@@ -139,7 +140,7 @@ class MY_Config extends CI_Config {
      * site_url() is used all over other functions as well.
      * There is only one difference with the original site_url()
      * Each segment is first checked if it exists in the language
-     * files with an "url_" prefix if not then the given segment
+     * files with an "url_" prefix, if not then the given segment
      * is used. 
      * 
      * @access    public
@@ -225,6 +226,18 @@ class MY_Language extends CI_Language {
             {
                 $language = $languages[$segment];
                 
+                if ($language == $CFG->item('language'))
+                {
+                    $uri = $URI->segment_array();
+                    
+                    array_shift($uri);
+                    
+                    $uri = implode('/', $uri);
+                    
+                    header("Location: /" . $uri, TRUE, 302);
+                    exit;
+                }
+                
                 $CFG->set_item('language', $language);
             }
         }
@@ -258,7 +271,7 @@ class MY_Language extends CI_Language {
                 
                 if ($languages[$uri[0]] == $language)
                 {
-                    $uri = array_shift($uri);
+                    array_shift($uri);
                 }
                 
                 return implode('/', $uri);
