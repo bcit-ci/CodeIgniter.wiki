@@ -1,7 +1,7 @@
 1) Create a [b]3rdparty[/b] folder inside your application folder:
 [code]application/3rdparty[/code]
 
-2) Download TCPDF and extract it into the [b]3rdparty[/b] folder you just created. You should now have:
+2) [url=http://sourceforge.net/project/showfiles.php?group_id=128076]Download TCPDF[/url] and extract it into the [b]3rdparty[/b] folder you just created. You should now have:
 [code]application/3rdparty/tcpdf/...[/code]
 
 3) Download the [url=http://codeigniter.com/wiki/5b16a3c51a694839b3470eaa8d838b2e/]TCPDF integration library[/url] and install it in your application folder:
