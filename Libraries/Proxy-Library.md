@@ -5,18 +5,20 @@ This class enables you to make call to internal and external site with general H
 1. Get Full HTTP Header.
 2. Get Full HTTP Response (Content).
 3. Get Crawled web content.
-4. Maintained css path, js path, image, anchor tag and form at rendered option.
-5. Set Proxy Call support.
-6. Set Delay HTTP Call support.
-7. Set User Agent (Browser Identity)  support.
-8. Internal cache (using gzip).
-9. Persistent Call (processing redirect, either from header or meta)
-10. NO NEED FANCY CURL STUFF DEPEDENCIES! PURE PHP.
-11. Cookie support.
-12. Log and error flag.
+4. Google Geocoding Functionality [NEW].
+5. Maintained css path, js path, image, anchor tag and form at rendered option.
+6. Set Proxy Call support.
+7. Set Delay HTTP Call support.
+8. Set User Agent (Browser Identity)  support.
+9. Internal cache (using gzip).
+10. Persistent Call (processing redirect, either from header or meta)
+11. NO NEED FANCY CURL STUFF DEPEDENCIES! PURE PHP.
+12. Cookie support.
+13. Log and error flag.
 
 [h3]DOWNLOAD[/h3]
-[[File:ProxyLibrary_v1.0.3.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.4.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.3.zip]]
 [[File:ProxyLibrary_v1.0.2.zip]]
 [[File:ProxyLibrary_v1.0.1.zip]]
 [[File:ProxyLibrary_v1.zip]]
@@ -88,6 +90,21 @@ cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
 // Get crawled page of CodeIgniter Forums...
 $this->load->library('proxy');
 $this->proxy->crawl('codeigniter.com/forums',TRUE);
+[/code]
+============================================================================
+[i][from version 1.0.4][/i]
+[b]MORE FEATURES(All old feature still there):[/b]
+
+1. Google Geocoding Functionality.
+
+[code]
+$this->load->library('proxy');
+// Generate json response by address
+$map_data = $this->proxy->geocode('1600 Amphitheatre Parkway, Mountain View, CA');
+// Generate json response by latlng
+$map_data = $this->proxy->geocode(array('40.714224','-73.961452'));
+// Generate xml response by latlng and set sensor to TRUE
+$map_data = $this->proxy->geocode(array(40.714224,-73.961452),'XML',TRUE);
 [/code]
 ============================================================================
 
