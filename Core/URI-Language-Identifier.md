@@ -56,8 +56,8 @@ class MY_Language extends CI_Language
                 /* check and set the default uri identifier */
                 $index_page .= ($index_page == '') ? "{$deft_abbr}" : "/{$deft_abbr}";
                 
-            /* redirect after inserting language id */
-            header("Location:".$RTR->config->item('base_url').$index_page.$RTR->uri->uri_string);
+                /* redirect after inserting language id */
+                header("Location:".$RTR->config->item('base_url').$index_page.$RTR->uri->uri_string);
             }
             
             /* get the language name */
