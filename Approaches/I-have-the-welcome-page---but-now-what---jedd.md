@@ -88,7 +88,13 @@ phpdoc -d /var/www/devel/pdb/app \
 
 
 [h3]git - version control[/h3]
-There are lots of resources out on the Intergoogle about setting up and using git - and I highly recommend this one for starters: [url="http://www.spheredev.org/wiki/Git_for_the_lazy"]Git for the lazy person[/url].  git is insanely easy to set up - pretty much 'git init' - and it's very easy to get your head around the basic functions within a half hour.  It lets you revert to a given point in time copy - assuming you get into the habit of committing your changes regularly - and that alone is worth the price of admission.  Yes, you'll use a bit more space, but disk is cheap, and you are likely doing regular backups of your development environment anyway.  This just makes those backups even more useful (note - it doesn't replace the need for backups - oh no).
+There are lots of resources out on the Intergoogle about setting up and using git - and I recommend this one for starters: [url="http://www.spheredev.org/wiki/Git_for_the_lazy"]Git for the lazy person[/url].
+
+git is insanely easy to set up - pretty much 'git init' - and it's about a half hour to get your head around the basic functions.  Perhaps less if you're already familiar with Subversion or something similar.
+
+git lets you easily revert to (and come back from just as easily) a 'given point in time copy' - assuming you get into the habit of committing your changes regularly - and that alone is worth the price of admission.
+
+Yes, you'll use a smidgen more space, but disk is cheap, and you are likely doing regular backups of your development environment anyway.  This just makes those backups even more useful (note - it doesn't replace the need for backups - oh no).
 
 
 [h3]Various little things ... [/h3]
