@@ -63,7 +63,9 @@ foreach($books as $book)
     echo '<li>'.$book->name.' by '.$book->authors. ('.$book->genre_name.')</li>';
 echo '</ul>';[/code]
 
-[h3]Other notable changed[/h3]
+[b]Warning![/b] You cannot use counting_*() and concatenating_*() together.
+
+[h3]Other notable changes[/h3]
 
 [h4]No caching for now[/h4]
 The discover_table_columns() method and all caching logic were ditched. Some hacky benchmarking's shown no difference, but the library got cleaner and there is no more "OMG, I changed my DB structure, but the old one stuck in the cache, and I forgot about that!"
