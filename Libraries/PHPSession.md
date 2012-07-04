@@ -1,6 +1,6 @@
 [[Category:Libraries]]
 
-(Originally discussed at http://www.codeigniter.com/forums/viewthread/412/)
+(Originally discussed at [url=http://www.codeigniter.com/forums/viewthread/412/]http://www.codeigniter.com/forums/viewthread/412/[/url])
 
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). 
 
