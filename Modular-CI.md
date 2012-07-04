@@ -1,3 +1,6 @@
+[color=red][b]Current version: 1.6, 2010-08-25, by WanWizard[/b][/color]
+
+
 [b]Introduction:[/b]
 
 Modular extensions for CodeIgniter have been around for quite some time: Modular Extensions, HMVC, Matchbox and Modular Separation.
@@ -18,6 +21,8 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - Introduces $this->load->module() via a Loader library extension
 - [color=red]Support for both version 1.7.2 and 2.0[/color], [b]requires PHP5+[/b]
 - Support for the default index() method and the _remap() method
+- Supports loading models without CI object assignment, to support ORM libraries
+- Supports module controller return values for true HMVC (as suggested by @noxie)
 
 
 [b]Solution:[/b]
@@ -56,6 +61,25 @@ $this->my_module->helper('test');
 
 // and see if it works
 testhelper();[/code]
+
+
+[b]Using models in an ORM environment:[/b]
+
+If you are using an ORM solution, you can't use the traditional CodeIgniter way of loading models. Most ORM solutions provide an autoload feature so you could use:
+[code]// load the datamapper User model
+$user = new User();[/code]
+
+As the datamapper libraries aren't aware that your models should now be loaded from module model directories, this method can no longer be used. Modular CI provides you with the following solution to load ORM models:
+[code]// load the datamapper User model
+$user = $this->my_module->model->User();[/code]
+
+
+[b]Controllers in HMVC:[/b]
+
+Modular CI also supports controller return values, so you can use it in a true HMVC environment. To use this functionality, simply use:
+[code]// call a method in a controller of our module, and get the return value
+$result = $this->my_module->controller->testcntrlr->func('varX', 'varY', 'varZ');
+[/code]
 
 
 [b]Library configuration:[/b]
@@ -106,7 +130,7 @@ $route['(:any)/controller/(.*)'] = 'modulerouter/$1/$2';[/code]
 
 [b]Download:[/b]
 
-[[File:modular_ci_v1.5.zip]]
+[[File:modular_ci_v1.6.zip]]
 
 
 [b]Discuss:[/b]
