@@ -14,3 +14,81 @@ htdocs
                    |------- controllers
                    |-------- etc
 [/code]
+
+[b]Second[/b], you need to create the plugin code as
+
+[code]
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+
+/**
+ * Print the javascript
+ *
+ * @param  string  $textarea  Arry with the name of textareas to turn in xinha area
+ * @return  script javascript for enable xinha text area
+ */
+function javascript_xihna( $textarea )
+{
+    $obj =& get_instance();
+    $base = $obj->config->item('base_url', 1);
+    ob_start();
+?&gt;
+    
+    _editor_url  = "&lt;?=$base?&gt;xinha/"  // (preferably absolute) URL (including trailing slash) where Xinha is installed
+    _editor_lang = "it";      // And the language we need to use in the editor.
+    &lt;/script&gt;
+    &lt;/script&gt;
+    &lt;link rel="StyleSheet" href="&lt;?=$base?&gt;xinha/skins/titan/skin.css" type="text/css"&gt;
+    
+        xinha_editors = null;
+        xinha_init    = null;
+        xinha_config  = null;
+        xinha_plugins = null;
+        // This contains the names of textareas we will make into Xinha editors
+        xinha_init = xinha_init ? xinha_init : function()
+        {
+         
+          xinha_plugins = xinha_plugins ? xinha_plugins :
+          [
+           'CharacterMap',
+           'ContextMenu',
+           'FullScreen',
+           'ListType',
+           'ImageManager',
+           'TableOperations'
+          ];
+         // THIS BIT OF JAVASCRIPT LOADS THE PLUGINS, NO TOUCHING  :)
+         if(!HTMLArea.loadPlugins(xinha_plugins, xinha_init)) return;
+          /** STEP 2 ***************************************************************
+           * Now, what are the names of the textareas you will be turning into
+           * editors?
+           ************************************************************************/
+          xinha_editors = xinha_editors ? xinha_editors :
+          [
+            
+            &lt;?
+            $area='';
+            foreach ($textarea as $item){
+                $area.= "'$item',";
+            }
+            $area=substr($area,0,-1);
+            echo $area;
+            ?&gt;
+          ];
+         
+               xinha_config = xinha_config ? xinha_config() : new HTMLArea.Config();
+            xinha_config.pageStyle = 'body { font-family: verdana,arial,sans-serif; font-size: .9em; }';
+              xinha_editors   = HTMLArea.makeEditors(xinha_editors, xinha_config, xinha_plugins);
+            
+          HTMLArea.startEditors(xinha_editors);
+        }
+        window.onload = xinha_init;
+    &lt;/script&gt;
+&lt;?
+    $r = ob_get_contents();
+    ob_end_clean(); 
+    return $r;
+}
+?&gt;
+[/code]
+and save it in the plugins folder as xinha_pi.php. The file use the data in config file of CodeIgniter for link the javascript and css files at the xinha area.
