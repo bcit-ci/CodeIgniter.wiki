@@ -1,6 +1,6 @@
 [[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Libraries::Connectivity]]
 This class enables you to make call to internal and external site with general HTTP request by opening a socket connection to the remote host. No cURL or other fancy stuff dependencies.
-
+[h4][url=https://github.com/toopay/CI-Proxy-Library]Public Repo (@Github)[/url][/h4]
 [h3]FEATURES[/h3]
 1. Support all HTTP method (GET, POST, PUT, DELETE) [NEW].
 2. Support custom HTTP header, and basic HTTP Authorization [NEW].
