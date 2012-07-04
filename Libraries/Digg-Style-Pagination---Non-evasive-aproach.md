@@ -110,7 +110,7 @@ class MY_Pagination extends CI_Pagination
         /* Render the "First" link (Optional)
         if  ($this->cur_page > $this->num_links)
         {
-            $output .= $this->first_tag_open.'<a href="'.$this->base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
+            $output .= $this->first_tag_open.'<a >base_url.'">'.$this->first_link.'</a>'.$this->first_tag_close;
         }
         */
         
@@ -119,7 +119,7 @@ class MY_Pagination extends CI_Pagination
         {
             $i = $uri_page_number - $this->per_page;
             if ($i == 0) $i = '';
-            $output .= $this->prev_tag_open.'<a href="'.$this->base_url.$i.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
+            $output .= $this->prev_tag_open.'<a >base_url.$i.'">'.$this->prev_link.'</a>'.$this->prev_tag_close;
         } 
         else
         {
@@ -136,8 +136,8 @@ class MY_Pagination extends CI_Pagination
         elseif($num_pages > 5 + ($this->num_links * 2))    
         {
             //Prepare First pages string
-            $first_pages = $this->num_tag_open.'<a href="'.$this->base_url.'">1</a>'.$this->num_tag_close;
-            $first_pages .= $this->num_tag_open.'<a href="'.$this->base_url.'page/'.$this->per_page.'">2</a>'.$this->num_tag_close;
+            $first_pages = $this->num_tag_open.'<a >base_url.'">1</a>'.$this->num_tag_close;
+            $first_pages .= $this->num_tag_open.'<a >base_url.'page/'.$this->per_page.'">2</a>'.$this->num_tag_close;
             $first_pages .= "...";
             
             //Prepare Second pages string
@@ -145,8 +145,8 @@ class MY_Pagination extends CI_Pagination
             $last_page_url = (($num_pages * $this->per_page) - $this->per_page);
             $secondlast_page_url = ($last_page_url - $this->per_page);
             $second_pages = "...";
-            $second_pages .= $this->num_tag_open.'<a href="'.$this->base_url.'page/'.$secondlast_page_url.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
-            $second_pages .= $this->num_tag_open.'<a href="'.$this->base_url.'page/'.$last_page_url.'">'.$num_pages.'</a>'.$this->num_tag_close;
+            $second_pages .= $this->num_tag_open.'<a >base_url.'page/'.$secondlast_page_url.'">'.$num_pages_minus.'</a>'.$this->num_tag_close;
+            $second_pages .= $this->num_tag_open.'<a >base_url.'page/'.$last_page_url.'">'.$num_pages.'</a>'.$this->num_tag_close;
         
             //close to beginning; only hide later pages
             if($this->cur_page < 1 + ($this->num_links * 2))
@@ -176,7 +176,7 @@ class MY_Pagination extends CI_Pagination
         // Render the "next" link
         if ($this->cur_page < $num_pages)
         {
-            $output .= $this->next_tag_open.'<a href="'.$this->base_url.($this->cur_page * $this->per_page).'">'.$this->next_link.'</a>'.$this->next_tag_close;
+            $output .= $this->next_tag_open.'<a >base_url.($this->cur_page * $this->per_page).'">'.$this->next_link.'</a>'.$this->next_tag_close;
         } 
         else
         {
@@ -187,7 +187,7 @@ class MY_Pagination extends CI_Pagination
         if (($this->cur_page + $this->num_links) < $num_pages)
         {
             $i = (($num_pages * $this->per_page) - $this->per_page);
-            $output .= $this->last_tag_open.'<a href="'.$this->base_url.$i.'">'.$this->last_link.'</a>'.$this->last_tag_close;
+            $output .= $this->last_tag_open.'<a >base_url.$i.'">'.$this->last_link.'</a>'.$this->last_tag_close;
         }
         */
         
@@ -218,7 +218,7 @@ class MY_Pagination extends CI_Pagination
                 else
                 {
                     $n = ($i == 0) ? '' : 'page/'.$i;
-                    $output .= $this->num_tag_open.'<a href="'.$this->base_url.$n.'">'.$loop.'</a>'.$this->num_tag_close;
+                    $output .= $this->num_tag_open.'<a >base_url.$n.'">'.$loop.'</a>'.$this->num_tag_close;
                 }
             }
         }
@@ -285,3 +285,5 @@ And then
 [/code]
 
 Thats all, hope it helps. If you have anything to add/optimize please do.
+
+[[Category:Contributions::Libraries::PHP]]
