@@ -32,7 +32,7 @@ Here’s an example controller method showing it working:
   function index() {
     function test_function($number) {
       $objResponse = new xajaxResponse();
-      $objResponse->addAssign("SomeElementId","innerHTML", "Xjax is working. Lets add: ".($number+3));
+      $objResponse->addAssign("SomeElementId","innerHTML", "Xajax is working. Lets add: ".($number+3));
       return $objResponse->getXML();
     }
 
@@ -86,9 +86,9 @@ Class Testajax Extends Controller
     {
         $template['xajax_js'] = $this->xajax->getjavascript(null, '/js/xajax.js');
 
-        $template['content'] = '&lt;div id="SomeElementId"></div>&lt;input type="button" value="test" onclick="xajax_test_function(2);"&gt;';
+        $template['content'] = '&lt;div id="SomeElementId">&lt;/div>&lt;input type="button" value="test" onclick="xajax_test_function(2);"&gt;';
 
-        $this-&gt;load->view('template', $template);
+        $this-&gt;load-&gt;view('template', $template);
     
     }
    
