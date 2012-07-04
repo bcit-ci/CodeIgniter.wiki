@@ -144,6 +144,10 @@ Lanka matters is a real estate completely free website offers to deal with prope
 
 [h3]Websites using Code Igniter[/h3]
 
+[b][url=http://ratemymechanic.us]Rate My Mechanic[/url][/b]. Rate My Mechanic is a website based on helping people find mechanics they can trust based on user ratings and reviews.
+
+[b][url=http://appliedcodingtech.com]Applied Coding Technologies[/url][/b]. Applied Coding Technologies is a company that specializes in printing and coding machinery for industrial use.
+
 [b][url=http://kanji.ligona.org/]Mainichi Kanji[/url][/b] Is a Kanji dictionary based on CI 1.7.2.
 
 [b][url=http://www.bientek.com/]BienTek[/url][/b] is a computer repair business with a contractor job dispatch system written from the ground-up in CI 1.7.2.
