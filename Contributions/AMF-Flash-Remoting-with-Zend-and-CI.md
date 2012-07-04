@@ -1,3 +1,5 @@
+[[Category:Contributions::Libraries::AMF]]
+
 [h3]This is a tutorial on how to implement Flash Remoting in CodeIgniter using the Zend Framework.[/h3]
 
 [h3]Description:[/h3]
