@@ -112,7 +112,7 @@ $this->view->layout = 'master_layout_file';    // or leave this empty to render 
 Add data to the master template view
 [code]
 
-$this->view->set($site->data);
+$this->view->set($data);
 
 [/code]
 
