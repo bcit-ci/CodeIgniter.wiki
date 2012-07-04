@@ -30,6 +30,7 @@ $this->template->create('something', $data);
 $this->template->extra_head('&lt;meta name="keywords" content="bla, bla, bla " /&gt;');
 
 // Extra Head combines well with my asset helper
+// http://codeigniter.com/wiki/Asset_Helper/
 $this->template->extra_head( css_asset('blog.css') );
 [/code]
 
