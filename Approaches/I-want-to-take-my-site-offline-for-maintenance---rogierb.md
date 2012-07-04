@@ -1,5 +1,3 @@
-This is my first attempt to creat a WIKI page so bare with me.
-
 [h2]Overview[/h2]
 
 This approach relies on the build-in hook system.
@@ -55,7 +53,7 @@ Almost there. We need to create a new hook-file.
 Create a new file called site_offline_hook.php in the application/hooks folder.
 If there is no such folder, then create it.
 
-Insert the following code into application/hookssite_offline_hook.php
+Insert the following code into application/hooks/site_offline_hook.php
 
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
@@ -96,6 +94,9 @@ class site_offline_hook {
 
 [h4]Step five - the final step[/h4]
 You can set you site offline by setting $config['is_offline'] = TRUE;
+To put the site online again, change it back to: $config['is_offline'] = FALSE;
 
 [h2]Customize the maintenance message[/h6]
-Just edit the echo statement in the function show_site_offline(). This function is located in application/hookssite_offline_hook.php
+Just edit the echo statement in the function show_site_offline(). This function is located in application/hooks/site_offline_hook.php
+
+[i][color=purple][b]Note to PHP4 users[/b] This is build for PHP5, if you want to use this, then rename the contructor to "site_offline_hook". That should be all, but this is untested![/color][/i]
