@@ -1,3 +1,4 @@
+[[Category:Help::TipsAndTricks]] | [[Category:Help::CSS]]
 When using CSS in your site it is usually best to place all CSS code in separate files and include them using a link in your head tag.
 
 [code]&lt;link rel="stylesheet" href='css/fonts.css' type="text/css" media="screen, projection" /&gt;[/code]
@@ -22,9 +23,7 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
 To make for more portable code use the url helper class to link your css file.  
 
 Load the url helper class in your controller.
-[code]
-$this->load->helper('url');
-[/code]
+[code]$this->load->helper('url');[/code]
 
 Then use the url helper to link your css file.
 [code]&lt;link rel="stylesheet" href='&lt;?=base_url()?&gt;css/reset.css' type="text/css" media="screen, projection" /&gt;[/code]
