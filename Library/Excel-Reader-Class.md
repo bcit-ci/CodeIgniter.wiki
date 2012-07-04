@@ -29,7 +29,6 @@ Excel_reader.php:
  * @copyright Copyright (c) 2006, James Gifford
  * @link http://jamesgifford.com My Website
  * @link sc.openoffice.org/excelfileformat.pdf Excel format documentation 
- * @license http://opensource.org/licenses/gpl-license.php GNU Public License
  * @category Spredsheets
  * @version 0.1.1
  * @filesource
