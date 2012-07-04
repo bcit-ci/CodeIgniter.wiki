@@ -2,9 +2,6 @@
 
 I have been working on a few random things in spare time at work, one of them is getting CI to work on the command line. Getting it to accept parameters was much easier than I expected, all it requires is a simple extension to the URI class.
 
-[h3]Download[/h3]
-[[File:MY_URI.zip]]
-
 [h3]Installation[/h3]
 
 Copy the file to application/libraries/
