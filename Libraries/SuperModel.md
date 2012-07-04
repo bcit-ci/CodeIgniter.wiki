@@ -54,10 +54,10 @@ class user_model extends SuperModel {
 ?&gt;
 [/code]
 
-For more information on fields, see [[SuperModel:Fields]]. For types and their corresponding HTML controls, see [[SuperModel:Controls]].
+For more information on fields, see [[SuperModel::Fields]]. For types and their corresponding HTML controls, see [[SuperModel::Controls]].
 
 [b]$table[/b] defines the database table this model represents.
 
 [b]$primary[/b] is the primary ID field of this database. It should be unique. Normally it will have an auto increment or sequence attached to it, though it doesn't necessarily have to be numeric, and it can also be defined for user input in the $fields array.
 
-[b]$lists[/b] is an array with lists for use by [[SuperModel:GetList]]. See [[SuperModel:GetList]] for more information.
+[b]$lists[/b] is an array with lists for use by GetList(). See [[SuperModel::API::GetList]] for more information.
