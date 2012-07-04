@@ -1,7 +1,21 @@
 [b]Internationalization (i18n) for CodeIgniter 2.x[/b] is small modification to: [url]http://maestric.com/doc/php/codeigniter_i18n[/url] to work with CodeIgniter 2.1.
+[h2]Credits:[/h2]
+Original Author: [b]Jérôme Jaglale[/b].
+Original Post (and instructions): [url]http://maestric.com/doc/php/codeigniter_i18n[/url].
+Modifications by [b]Yeb Reitsma[/b]
+[h2]What it does:[/h2]
+Use [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class[/url] through the language in the URI:
+[pre]http://example.com/en/welcome
+http://example.com/es/welcome[/pre]
+[h2]Installation and configuration:[/h2]
+[h3]1. Use pretty URLs (without index.php)[/h3]
+a) With Apache it's usually achieved with [b]mod_rewrite[/b] through an .htaccess. (See [url=http://codeigniter.com/user_guide/general/urls.html]CodeIgniter User Guide for URLs[/url] for more information about this)
 
 
-1. Create [b]application/core/MY_Lang.php[/b]:
+b) In [b].application/config/config.php[/b] set to blank
+[pre]$config['index_page'] = ””[/pre]
+
+[h3]2. Create [b]application/core/MY_Lang.php[/b]:[/h3]
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 
@@ -30,7 +44,7 @@ class MY_Lang extends CI_Lang {
         'en' => 'english',
         'de' => 'german',
         'fr' => 'french',
-  'nl' => 'dutch'
+        'nl' => 'dutch'
     );
    
     // special URIs (not localized)
@@ -186,7 +200,20 @@ class MY_Lang extends CI_Lang {
 /* Location: ./application/core/MY_Lang.php */
 [/code]
 
-2. Create [b]application/core/MY_Config.php[/b] :
+Add your languages to the "$language" array. [b]The first language will be the default language[/b].
+
+
+
+[h4]Special URIs:[/h4]
+A special URI is not prefixed by a language. The root URI (/) is by default a special URI.
+
+You might need other special URIs, like for an "admin" section, which would be in just one language.
+
+Add "admin" to the "$special" array.
+
+Now, links to "admin" won't be prefixed by the current language.
+
+[h3]3. Create [b]application/core/MY_Config.php[/b]:[/h3]
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -229,11 +256,67 @@ class MY_Config extends CI_Config {
 /* Location: ./application/core/MY_Config.php */ 
 [/code]
 
+[h3]4. Add routes[/h3]
+Add these lines to [b]./application/config/routes.php[/b]:
+[code]// URI like '/en/about' -> use controller 'about'
+$route['^(en|de|fr|nl)/(.+)$'] = "$2";
 
-I hope it helps!
+// '/en', '/de', '/fr' and '/nl' URIs -> use default controller
+$route['^(en|de|fr|nl)$'] = $route['default_controller'];[/code]
+where [b]en|de|fr|nl[/b] are the same languages as in your "MY_Lang"'s "$languages" array.
+
+[h3]5. Creating languages files[/h3]
+As explained in [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class user guide[/url]. Read this carefully to learn how to load, store and write language files.
+
+[h3]6. Create Controller[/h3]
+[code]&lt;?php
+class About extends Controller {
+ 
+ function index()
+ {
+  // you might want to just autoload these two helpers
+  $this->load->helper('language');
+  $this->load->helper('url');
+ 
+  // load language file
+  $this->lang->load('about');
+ 
+ 
+  $this->load->view('about');
+ }
+}
+ 
+/* End of file about.php */
+/* Location: ./application/controllers/about.php */[/code]
+
+[h3]Create View[/h3]
+To fetch a lang line or add an anchor:
+[code]<p>&lt;?=lang('about.gender')?&gt;</p>
+ 
+<p>&lt;?=anchor('music','Shania Twain')?&gt;</p>[/code]
+
+Read [url=http://codeigniter.com/user_guide/helpers/language_helper.html]CodeIgniter's Language Helper user guide[/url] to learn more on how to fetch language lines.
 
 
-[b]Original instructions[/b]: [url]http://maestric.com/doc/php/codeigniter_i18n[/url]
+
+That's all. Try it, it should work!
+
+[h2]Notes[/h2]
+- You might need to [b]translate some of CodeIgniter's language files[/b] in system/language. Example: if you're using the “Form Validation” library for French pages, translate system/language/form_validation_lang.php to system/application/language/french/form_validation_lang.php.
+
+- Links to internal pages are prefixed by the current language, but links to files are not:
+[code]site_url('about/my_work');
+// http://mywebsite.com/en/about/my_work
+
+site_url('css/styles.css');
+// http://mywebsite.com/css/styles.css[/code]
+
+- Get the current language:
+[code]$this->lang->lang();
+// en[/code]
+
+- Switch to another language:
+[code]anchor($this->lang->switch_uri('fr'),'Display current page in French');[/code]
 
 
 [[Category:Internationalization]]
