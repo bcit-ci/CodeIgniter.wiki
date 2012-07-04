@@ -39,6 +39,8 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 $this->load->library('CIDBVersion');
 $this->cidbversion->DryRun();
 [/code]
+The default DB adapter will highlight the SQL when a column, table or index doesn't exist. Some warnings can be ignored if many versions are executed and the later versions operates on structures that doesn't exist yet.
+
 [b]7.[/b] If the xml validates and the output looks good, get ready to update! It's very simple as well, here's a code snippet:
 [code]
 $this->load->library('CIDBVersion');
