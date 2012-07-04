@@ -17,7 +17,7 @@ http://yoursite.com/ajax.php?controller=test&function=test
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
 
-<h3>Friendly Urls</h3>
+<h3>Friendly URLS</h3>
 
 Full support for friendly URLS.
 
