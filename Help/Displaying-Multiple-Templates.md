@@ -31,8 +31,6 @@ MAIN template
 
 MAIN controller
 [code]
-[code]
-[code]
 $maindata['navside'] = $this->parser->parse('navside',$data,true);
 $maindata['intro'] = $this->parser->parse('intro',$data,true);
 $maindata['bread'] = $this->parser->parse('bread',$data,true);
@@ -41,7 +39,4 @@ $maindata['middle'] = $this->parser->parse('cust/view',$data,true);
 $maindata['foot'] = $this->parser->parse('foot',$data,true);
 
 $this->parser->parse('main',$maindata);
-[code]
-
-
-[[Category:Templates]]
+[/code]
