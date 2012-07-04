@@ -113,6 +113,7 @@ $this->view->load(array(             // load the page partials
     'footer'     => 'footer',
 ));
 
-$this->view->render();             // create the view
+$this->view->render();               // create the view or
+$example = $this->view->render(TRUE) // to assign to a variable
 
 [/code]
