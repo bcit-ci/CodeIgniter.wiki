@@ -8,11 +8,13 @@ Here is a given scenario: You have a table containing countries and you would li
 - Define which table shall be editable
 - Define which column shall be editable
 - Define if it is possible to add or delete items
+- Order your items in the table by moving them up and down, or define according to which column the data should be sorted
 - Order your items in the table by moving them up and down
 - Use CI's form-validation - no need to relearn that
 - Define your own labels for column-names, language-depending if needed
 - Supports check for uniqueness of a given value before saving it into the table
 - Supports check before deleting an item from a table (delete restrict - constraint)
+- Generates search form for the fields you define as searchable
 - Hooking up of lookup-tables
 - Hooks: Provide custom behavour</p>
 
