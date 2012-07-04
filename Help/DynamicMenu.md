@@ -1,5 +1,14 @@
 [[Category:Help::TipsAndTricks]]
 [[Image:DynamicMenu.gif]]
+
+
+Updating my contributions on the wiki has become a nightmare.
+Please check my svn at google for the latest revisions:
+http://code.google.com/p/tamer/ 
+[url=http://code.google.com/p/tamer/]CI_TaMeR SVN[/url]
+
+
+
 Menu library.
 Will show/hide sub-menus depending on in which, uri->segment the user is browsing.
 Just add it in to autoload.
