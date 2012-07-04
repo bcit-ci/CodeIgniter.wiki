@@ -2,18 +2,37 @@
 
 [h3]Language Files Builder[/h3]
 
-This utility class eases the process of translation management for CI language files. The goal is to centralize all translated items in one CSV file. This allows to keep a consistent baseline for translated data and to keep track of those who need to be translated (the blank columns) after a huge amount of change/improvement in the multilingual views.
+This utility class eases the process of translation management for CI language files. The goal is to centralize all translated items in one CSV file. This allows to keep a consistent baseline for translated data and to keep track (thanks to OpenOffice) of those who need to be translated (the blank columns) after a huge amount of change/improvement in your multilingual views.
 
 The data could be retrieved and organized as needed from a CSV file through the use of the [url=http://www.codeigniter.com/Wiki/CSVReader]CSVReader[/url] library.
 
-Here is an example of CSV file:
+Here is an example of CSV file that I use:
 
 [code]line;français;english
 Checkout;Commander;Checkout
-Remove item;Retirer l'article;Remove item
-[/code]
+Remove item;Retirer l'article;Remove item[/code]
 
-The first column name ([em]line[/em]) must be strictly respected. The other columns name could be whatever language you need.
+The first column name ([em]line[/em]) must be strictly respected.
+
+[h3]Note[/h3]
+
+You have probably noticed that I do not prefix item names as recommended in the [url=http://www.codeigniter.com/user_guide/libraries/language.html]language[/url] manual page. This is because I use a helper which display the name of the required line in case of missing definition, at least, it display something [em]more readable[/em] to the user.
+
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+/**
+ * Internationalization helper
+ * 
+ * $Id: i18n_helper.php 139 2007-05-30 16:37:41Z Pierre-Jean $
+ *  
+ * @author        Pierre-Jean Turpeau
+ * @link        n/a
+ */
+function i18n($p_Item) {
+    $CI =& get_instance();
+    $line = $CI->lang->line($p_Item);
+    return $line ? $line : $p_Item; 
+}
+?&gt;[/code]
 
 [h3]Requirements[/h3]
 
@@ -102,5 +121,4 @@ class LangBuilder {
         }
     }    
 }
-?&gt;
-[/code]
+?&gt;[/code]
