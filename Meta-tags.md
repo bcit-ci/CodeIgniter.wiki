@@ -95,8 +95,16 @@ class Meta_tags {
         {
             $config = $this->CI->config->item('meta_tags');
         }
-        $this->doctype = $config['doctype'];
-        
+
+        if(isset($config['doctype']))
+        {
+            $this->doctype = $config['doctype'];
+        }
+        else
+        {
+            $this->doctype = 'xhtml'; //if no doctype is given, default to XHTML
+        }      
+
         if(isset($config['tags']))
             $this->tags = $config['tags'];
         
