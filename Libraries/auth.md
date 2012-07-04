@@ -102,3 +102,9 @@ Bugfix - 2008-08-24
 in file \system\application\controllers\auth.php, line 232
 should be: [code]$this->validation->set_message('username_duplicate_check', (omissis...));[/code]
 instead of:  [code]$this->validation->set_message('username_check', (omissis...));[/code]
+
+Moreover, throughout the code (in \Controllers\auth.php and in Helpers\auth_helper.php and in most of views) a mix of Sentry and Auth language fields are used.
+I solved creating a copy of language\english\sentry_lang.php named auth_lang.php.
+In this second copy I renamed all the fields accordingly from "Sentry_" to "Auth_"
+and then i added a $this->lang->load('auth') where needed.
+Not a clean fix, but ijw :)
