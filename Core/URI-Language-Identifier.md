@@ -69,14 +69,14 @@ class MY_Language extends CI_Language
             //replace an invalid abbreviation with default language abbreviation
             if (strlen($lang_abbr) == 2)
             {
-                $uri_string = str_replace("/{$lang_abbr}/", '', $RTR->uri->uri_string);
+                $uri_string = str_replace("/{$lang_abbr}/", '/', $RTR->uri->uri_string);
             }
             else 
                 //or just get the URI if no abbreviation is found
                 $uri_string = $RTR->uri->uri_string;
             
             //check and set config index_page value
-            $index_page .= ($index_page) ? '/'.$deft_abbr.'/' : $deft_abbr.'/';
+            $index_page .= ($index_page) ? '/'.$deft_abbr : $deft_abbr;
                 
             header("Location:".$base_url.$index_page.$uri_string);
             exit();
