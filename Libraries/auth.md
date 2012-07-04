@@ -33,6 +33,25 @@ Requires:
 * Auth (included)
 * Database (MySQL sample scripts for user and country tables included)
 
+[b]Database:[/b]
+Create the necessary tables in your database importing the following file:
+
+>[url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
+
+Create the db_session tables:
+[code]
+CREATE TABLE IF NOT EXISTS `ci_sessions` (
+session_id varchar(40) DEFAULT '0' NOT NULL,
+ip_address varchar(16) DEFAULT '0' NOT NULL,
+user_agent varchar(50) NOT NULL,
+last_activity int(10) unsigned DEFAULT 0 NOT NULL,
+session_data text default '' not null,
+PRIMARY KEY (session_id)
+);
+[/code]
+
+[b]Files[/b]
+
 The zip file contains the Auth and the DBSession library files. Simple unzip them to your Code Igniter location.  The zip file contains the correct directory structure for a standard Code Igniter installations.
 
 If you have a non-standard installation, I would recommend installing the DBSession and Auth libraries to the system\libraries folder so that is is available across applications.  The init script can handle the auth system being in either the application or system libraries folder. 
