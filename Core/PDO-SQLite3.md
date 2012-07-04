@@ -2,7 +2,7 @@
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 Download the CodeIgniter Wiki file: [code]pdo_sqlite_driver.zip [/code]
-Create a /pdo/ subdirectory, as in: [code] CodeIgnite/system/database/drivers/pdo/ [/code]
+Create a /pdo/ subdirectory, as in: [code] CodeIgniter/system/database/drivers/pdo/ [/code]
 Unzip pdo_sqlite_driver.zip into the new [code] /pdo/ [/code] directory.
 
 That's it.  The rest of this article explains the derivation of the above files and includes some getting started ideas.
