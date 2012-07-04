@@ -68,8 +68,8 @@ You can have a view that formats a menu, one that displays the contents of an ar
 [b]views/article.php:[/b]
 [code]<div id="article">
 <h1>&lt;?= $title ?&gt;</h1>
-<span class="date">&lt;?= $date =></span>
-<span class="author">&lt;?= $author =></span>
+<span class="date">&lt;?= $date ?&gt;</span>
+<span class="author">&lt;?= $author ?&gt;</span>
 <p>&lt;?php echo nl2br( str_replace("\n\n","</p><p>", $body )); ?&gt;</p>
 </div>[/code]
 
