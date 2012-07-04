@@ -1,7 +1,5 @@
-[h2]Introduction[/h2]
 Paging Simplified is an alternative paging class that is easier to use than CodeIgniter's default paging library.
 
-[h2]Features & Limitations[/h2]
 * Extremely lightweight
 * Very easy to configure and use
 * Won't tear up your URI string
