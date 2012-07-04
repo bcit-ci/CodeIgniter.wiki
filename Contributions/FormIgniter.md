@@ -1,3 +1,4 @@
+[[Category:Contributions::Applications]]
 [b]A Code Generator for CodeIgniter Forms[/b]
 
 [b]The problem[/b]
