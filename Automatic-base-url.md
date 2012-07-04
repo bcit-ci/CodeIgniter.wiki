@@ -10,3 +10,4 @@ $config['base_url']    = "$root";
 [/code]
 
 Once thats added, Codeigniter base_url will adapt to whatever the url your using.
+But it won't work if CI launchs from cron
