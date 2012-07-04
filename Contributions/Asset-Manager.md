@@ -259,10 +259,8 @@ $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_clas
 /*
  *  Put this in between the &lt;head&gt;&lt;/head&gt; tag to load up some php enabled
  *  javascript and css pages.  Will produce: 
- *  
-
-&lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/public/style/' /&gt;
-&lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/shared/calendar/' /&gt;
+ *  &lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/public/style/' /&gt;
+ *  &lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/shared/calendar/' /&gt;
  */
 
 $this->assets->load("test.js");
