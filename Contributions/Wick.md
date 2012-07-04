@@ -25,4 +25,4 @@ $this->load->uri('news/local/123');
 
 This will call the requested controller and show any output it migth give, before continuing execution of your current controller.
 
-[[Category:Community::Libraries::Miscallenous]]
+[[Category:Community::Libraries]]
