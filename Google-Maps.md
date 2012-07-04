@@ -5,6 +5,16 @@ Extract the file and put GoogleMapAPI.class.php into your libraries folder. Next
 Make the following file and put it into your libraries folder: Cigooglemapapi.php
 This file extends the original class and turns the original DB Pear layer into something that makes sense to CI. I made this in an afternoon so it's not perfect. 
 Apart from the database functions I also changed the fetchURL function since it didn't work on my host (I emailed him and it's fine now but I left the function intact). Instead of file_get_contents&#40;&#41; it now uses Curl to get the data.
+
+ps database functions are not necessary for the functioning of this class, they do speed it up. You need to make this table. The name of the table might be adjusted within the class. See the original website.
+[code]        CREATE TABLE GEOCODES (
+          address varchar(255) NOT NULL default '',
+          lon float default NULL,
+          lat float default NULL,
+          PRIMARY KEY  (address)
+        );[/code]
+
+The actual CI library
 [code]
 
 require('GoogleMapAPI.class.php');
