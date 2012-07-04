@@ -48,3 +48,4 @@ A modified version of this class with support for plaintext file attachments (i.
 
 [[Category:Libraries::Email]]
 [[Category:Libraries::E-Mail]]
+[[Category:Libraries::E-mail]]
