@@ -106,7 +106,7 @@ Activate the URL rewriting engine, if not already done (in main Apache configura
 [code]
 RewriteBase /
 [/code]
-Define the part of the URL that won't change nor be used for rewriting. In fact, this part will be removed before processing, and prepended after processing. This's a good way to use subfolder-independent rewrite rules. For example, if your CodeIgniter index.php is placed in /tests/, set RewriteBase to /tests/.
+Define the part of the URL that won't change nor be used for rewriting. In fact, this part will be removed before processing, and prepended after processing. This's a good way to use subfolder-independent rewrite rules. For example, if your CodeIgniter index.php is placed in a virtual host directory, like /tests/, set RewriteBase to /tests/.
 [code]
 RewriteCond %{REQUEST_FILENAME} !-f
 [/code]
