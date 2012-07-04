@@ -67,6 +67,10 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 - [url=http://codeigniter.com/forums/viewreply/229932/]Possible captcha exploit and how to fix[/url]
 - [url=http://codeigniter.com/forums/viewreply/238149/]Session expires as soon as I load a new page[/url]
 - [url=http://codeigniter.com/forums/viewreply/235101/]Fatal error: Call to a member function on a non-object in C:\ci-test\system\application\libraries\Freakauth_light.php on line 1196[/url]
+- [url=http://codeigniter.com/forums/viewreply/237698/]How would I let levels 3 and 4 to access the admin console upon login?[/url]
+- [url=http://codeigniter.com/forums/viewreply/236158/]Redirect when to the URL that the user was originally trying to reach when the login page came up. 
+[/url]
+
 
 [b]COMMUNITY UPDATES (unstable)[/b]
 
