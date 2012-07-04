@@ -21,7 +21,91 @@ Write your templates with the following syntax:
 
 Thus, non-cacheable PHP blocks have an extra $ in the start and end tags.
 
+Your controller will have the following structure:
 
+1) Load libraries and helpers for non-cacheable content
+2) Calculate non-cacheable content
+3) Check for a current cached version of the template. If it exists, display it and return.
+4) Load libraries and helpers for cacheable content.
+5) Calculate cacheable content.
+6) Render page to cache.
+7) Display page.
 
+Also, within your templates you can use the sparks helpers:
+
+[code]
+&lt;html&gt;
+&lt;body&gt;
+&lt;?php sparks_include('another/view/file.php');?&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+[/code]
+
+This inserts a 'part' into the view.
+
+[b]Example[/b]
+
+Controller:
+
+[code]
+class Test extends Controller {
+    
+    function index()
+    {
+        $this->load->library('Sparks');
+        //$this->import->library('com.purplesagelabs.template.Sparks');
+        
+        //     Set template and content files. Set time to live to 5 seconds.
+        
+        $this->sparks->template('template.php')->content('content.php')->ttl(5);
+        
+        //    Calculate data for non-cacheable content
+        
+        $this->sparks->set('username', 'Al James'); //Would be get username from session or whatever
+        $this->sparks->set('view_time', time());
+        
+        // Check for cached version of page, if its there display it and return
+        
+        if ($this->sparks->is_cached()) return $this->sparks->display();
+        
+        //Otherwise, generate cacheable content
+        
+        $this->sparks->set('headline', 'Welcome to Sparks!');
+        $this->sparks->set('generate_time', time());
+        
+        // Store and display the page
+        
+        $this->sparks->store()->display();
+        
+    }
+} 
+[/code]
+
+Template view file: (wrapper)
+
+[code]
+&lt;html&gt;
+&lt;body&gt;
+
+    <h1>Template header!</h1>
+    
+    &lt;?php sparks_content(); ?&gt;
+
+&lt;/body&gt;
+&lt;/html&gt; 
+[/code]
+
+Content page view file:
+
+[code]
+<h4>Content file. Todays headline: &lt;?= $headline ?&gt;</h4>
+
+Username <$?= $username ?$> <br/>
+Cache file generated at: &lt;?= $generate_time ?&gt;, this page generated at: <$?= $view_time ?$> 
+[/code]
+
+This example demonstrates automatically wrapping files with a 'wrapper template'. The default template can be configured from config/sparks.php if you want.
+
+Anyway, please let me know what you think in the [url=http://codeigniter.com/forums/viewthread/56456/]Forum post[/url]
 
 [[File:Sparks.zip]]
