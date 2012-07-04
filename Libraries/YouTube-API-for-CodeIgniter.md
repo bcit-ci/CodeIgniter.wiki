@@ -59,7 +59,7 @@ I wrote a library to get an OAuth access token from a google service it can be f
 
 Here is the complete library. If you would rather download a copy you can do so at my blog: 
 
-[url]http://jimdoescode.blogspot.com[/url]
+[url]http://jimdoescode.blogspot.com/2010/10/codeigniter-and-youtube-api-this-is.html[/url]
 
 [code]
 
