@@ -1,5 +1,8 @@
 Taggly is a customizable CodeIgniter library that makes creating tag-clouds a snap. You can choose to use its basic functionality, or customize your tag-cloud by setting configurations options. 
 
+[b]Download Taggly[/b]
+[[File:taggly.zip]]
+
 [b]What is a Tag-Cloud?[/b]
 A tag-cloud is a collection of text links with varying size (and sometimes color) based on their popularity. Sites such as Flickr, Delicious and Tag-A-Cloud use this concept. 
 
