@@ -31,7 +31,8 @@ function addPage()
 [/code]
 
 [[Form to Table]]
-Just save this in a libraries file as MY_Table.php
+Just save this as
+/system/application/libraries/MY_Table.php
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
