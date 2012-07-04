@@ -45,7 +45,7 @@ I hope this is of use :-)
 
 [h3]My httpd.conf[/h3]
 [code]
-#----- Base Setup --------------------------------------------------------
+#----- Base Setup -----------------------------------------------------------
 ServerRoot "d:/dev/apache"
 Listen *:80
 
@@ -60,22 +60,6 @@ EnableSendfile Off
 EnableMMAP Off
 Win32DisableAcceptEx
 
-<Directory />
-    Options Indexes FollowSymLinks
-    AllowOverride ALL
-    Order allow,deny
-    Allow from all
-</Directory>
-
-<IfModule dir_module>
-    DirectoryIndex dispatch.fcgi index.php index.html
-</IfModule>
-
-<FilesMatch "^\.ht">
-    Order allow,deny
-    Deny from all
-</FilesMatch>
-
 #----- Module Loading -------------------------------------------------------
 LoadModule authn_default_module modules/mod_authn_default.so
 LoadModule authz_host_module modules/mod_authz_host.so
@@ -84,6 +68,23 @@ LoadModule mime_module modules/mod_mime.so
 LoadModule rewrite_module modules/mod_rewrite.so
 LoadModule setenvif_module modules/mod_setenvif.so
 LoadModule php5_module d:/dev/php/php5apache2.dll
+
+#----- Root Directory -------------------------------------------------------
+<Directory />
+    Options Indexes FollowSymLinks
+    AllowOverride ALL
+    Order allow,deny
+    Allow from all
+</Directory>
+
+<IfModule dir_module>
+    DirectoryIndex index.php  dispatch.fcgi index.html
+</IfModule>
+
+<FilesMatch "^\.ht">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
 
 
 #----- Logging Configuration ------------------------------------------------
@@ -107,7 +108,7 @@ DefaultType text/plain
   TypesConfig conf/mime.types
   AddType application/x-compress .Z
     AddType application/x-gzip .gz .tgz
-    AddType application/x-httpd-php .php
+  AddType application/x-httpd-php .php
     AddType application/x-httpd-phps .phps
 </IfModule>
 
@@ -126,6 +127,7 @@ DefaultType text/plain
 
 #----- Extra Configurations -------------------------------------------------
 Include conf/extra/httpd-vhosts.conf
+
 [/code]
 
 [h3]My httpd-vhosts.conf[/h3]
