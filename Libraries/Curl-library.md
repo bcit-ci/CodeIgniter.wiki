@@ -12,7 +12,7 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 * Cookies
 
 [h3]Download[/h3]
-[[File:curl-library-1-1.zip]]
+[url]http://github.com/philsturgeon/codeigniter-curl/tree/master[/url]
 
 [h3]Examples[/h3]
 
@@ -23,16 +23,16 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 These do it all in one line of code to make life easy. They return the body of the page, or FALSE on fail.
 
 [code]// Simple call to remote URL
-echo $this->curl->get('http://example.com');
+echo $this->curl->simple_get('http://example.com/');
 
 // Simple call to CI URI
-$this->curl->post('controller/method', array('foo'=>'bar'));
+$this->curl->simple_post('controller/method', array('foo'=>'bar'));
 
 // Set advanced options in simple calls
 // Can use any of these flags http://uk3.php.net/manual/en/function.curl-setopt.php
 
-$this->curl->get('http://example.com', array(CURLOPT_PORT => 8080);
-$this->curl->post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFERSIZE => 10);
+$this->curl->simple_get('http://example.com', array(CURLOPT_PORT => 8080);
+$this->curl->simple_post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFERSIZE => 10);
 [/code]
 
 
@@ -41,7 +41,7 @@ $this->curl->post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFE
 These methods allow you to build a more complex request.
 
 [code]// Start session (also wipes existing/previous sessions)
-$this->curl->create('http://example/com');
+$this->curl->create('http://example.com/');
 
 // Option & Options
 $this->curl->option(CURLOPT_BUFFERSIZE, 10);
