@@ -18,11 +18,12 @@ to
 
 After setting this, you can use the return value of database operation methods. Example:
 
-<pre>
+[code]
 if ($this->USER->insert($id, $name, $password) === FALSE) {
       $data['result'] = 'failed';
     } else {
       $data['result'] = 'successful';
 }
-</pre>
+[/pre]
+
 See: http://codeigniter.com/forums/viewthread/49739/#243753
