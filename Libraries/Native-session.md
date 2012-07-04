@@ -5,6 +5,15 @@ Native_session library was written for those who prefer to use native PHP sessio
  * you can use all available PHP session storage drivers (database, memcache, etc.)
  * "flash" session attributes (see: "Flash" attributes)
 
+[h3] Benefits over PHPsession [/h3]
+ * compatible with CI_Session
+    - the same way of use, just load the library, set_userdata(), userdata()
+    - easy to migrate existing apps to Native_session
+    - need docs - use the CI manual :)
+ * better security (automatic and manual session id regeneration)
+
+PHPsession introduces concept of session namespace, which IMHO encourages you to use large number of the the session vars. I prefer to limit the use of sessions as much as possible (because of the potential scalability problems), so the Native_session won't implement session namespaces.
+
 [h3] Usage [/h3]
  * the same as the original CI session library - just load the library and access the session data via session->userdata() and session->set_userdata() methods
  * allows to regenerate cookie id manually by calling session->regenerate_id()
