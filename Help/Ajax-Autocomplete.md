@@ -2,12 +2,16 @@ Trick for implement easily an Autocomplete Ajax.
 
 <b>Advantages!</b>
 
-You dont need other plugin for use autocomplete, works whit all browsers, faster, customizable whit css, easy implementation in CI.
+You dont need other plugin for use autocomplete
+works whit all browsers
+faster
+customizable whit css
+easy implementation in CI.
 
 <b>Implementation</b>
 
 
-In your<b>View:</b>Put this code for javascript.
+In your <b>View:</b>Put this code for javascript.
 [code]
 function lookup(inputString) {
         if(inputString.length == 0) {
