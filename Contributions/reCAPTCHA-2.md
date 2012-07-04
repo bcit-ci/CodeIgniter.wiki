@@ -7,9 +7,6 @@ This one is packed and it uses new version of validation class.
 
 This package includes ReadMe and with Quick Start guide.
 
-[size=6][b][[File:recaptcha.zip|DOWNLOAD]][/b][/size]
-
-
 [size=4][u][b]Information[/b][/u][/size]
 [b]Author:[/b] [url=http://codeigniter.com/forums/member/78099/]Blazeme[/url]
 [b]Version:[/b] 1.0
@@ -20,3 +17,6 @@ This package includes ReadMe and with Quick Start guide.
 Version 1.0:
       Script is released.
 [/code]
+
+[size=6][b][[File:recaptcha.zip|DOWNLOAD]][/b][/size]
+[size=4][b][url=http://codeigniter.com/forums/viewthread/96365/]Topic[/url][/size]
