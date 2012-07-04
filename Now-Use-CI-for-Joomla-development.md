@@ -32,3 +32,5 @@ INSTALL BOTH COMPONENTS (in any order) FOR DEVELOPMENT
 Download URL 
 
 http://xavoc.com/index.php?option=com_rokdownloads&view=folder&Itemid=156&id=3:xcideveloper
+
+EDIT: Not v 0.3 is released as Component and modules both can be developed by xCIDeveloper
