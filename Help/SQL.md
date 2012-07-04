@@ -14,6 +14,7 @@ This page is where we should be able to point those people, and hopefully reduce
 [b]SELECT queries[/b]
 * [i]How do I see the raw SQL query that AR is generating?[/i]
 * [i]How do I do a COUNT('foo') using AR?[/i]
+* [i]How do I JOIN two tables, using AR, if both tables have a common column, eg. [b]id[/b]?[/i]
 * [i]How do I emulate a [b]BETWEEN[/b] clause using AR?[/i]
 
 [b]INSERT queries[/b]
@@ -67,6 +68,63 @@ $this->db->select("COUNT('foo') AS foo_count", FALSE);
 // Run your query, and then use the foo_count variable.
 [/code]
 Refer to the CI User Manual's section on [url="/user_guide/database/active_record.html"]Active Record Class[/url] for more information.
+
+
+
+
+
+[h3]How do I JOIN two tables, using AR, if both tables have a common column, eg. [b]id[/b]?[/h3]
+If you JOIN two tables that share an identically named column, your result set will include only one column with that name.
+
+The simple answer is to use the [b]AS[/b] feature, as described for the previous [b]COUNT('foo') AS foo_count[/b] question.  This works best when you are SELECTING specific columns.  For example:
+[code]
+$this->db->select ("foo.id AS foo_id, bar.id AS bar_id, ... ");
+
+// Results will include: foo_id, bar_id
+[/code]
+
+In [i]general[/i] terms you should strive to specify all your SELECT fields - it reduces load on the database and network, memory requirements, and (arguably) also contentions and bugs.  SELECT(*) constructs are, by definition, heavier.  However there are times when, for various reasons, you want to use a SELECT(*).
+
+You can work around the problem by redefining your AS casts [i]after[/i] the SELECT(*) - these have been shown in separate function calls to highlight what we're doing here.
+[code]
+// A select("*") is the assumed default, but ONLY ABSENT any other ->select() calls
+$this->db->select ("*");
+
+// We now append the two renamed-using-AS 'id' fields
+$this->db->select ("foo.id AS foo_id");
+$this->db->select ("bar.id AS bar_id");
+
+// We do the JOIN here, using whatever criteria you want
+$this->db->join ("bar", "bar.thing = foo.otherthing", "LEFT");
+
+// Initiate the actual database query
+$query = $this->db->get ("foo");
+
+
+// The result_array() output from this would look like:
+Array
+(
+    [0] => Array
+        (
+             [id] => 27           // This SHOULD BE IGNORED (it's *probably* = bar.id)
+             [name] => Brian
+             [email] => brian@life.of
+             . . .
+             [foo_id] => 42       // We use and trust this field
+             [bar_id] => 27       // We use and trust this field
+        )
+
+    [1] => Array
+        (
+. . .
+[/code]
+
+To clarify:
+ 1.  The [b][id][/b] field should be ignored - the contents is predictable, as it will reflect the most recent JOINed table with an [b]id[/b] column - but using it will inspire ambiguity.  We basically just discard it for the sake of coding consistency and clarity.
+ 2. The [b][foo_id][/b] and [b][bar_id][/b] fields are what we rely on here.
+ 3. You only need to do this trick - forcing the first SELECT("*"), with subsequent [b]AS[/b] constructs - when you do not know what specific fields you should SELECT - but this should be an exceptional, rather than your normal use case.
+
+
 
 
 
