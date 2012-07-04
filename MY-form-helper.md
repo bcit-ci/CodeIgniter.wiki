@@ -1,6 +1,6 @@
 The extended class is a part of my validate library but i release it as a stand alone class too.
 
-The methods of this class are input sensitive. The input can come from $_POST or $_GET.
+The methods of this class are input sensitive. The input can come from $_POST or $_GET. Save the code as MY_form_helper.php in the application/helpers directory. And load the form helper as usual.
 
 [code]
 &lt;?php
