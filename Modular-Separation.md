@@ -65,7 +65,7 @@ if (!defined('BASEPATH')) {
 class MY_Router extends CI_Router
 {
     function _set_route_mapping()
-    {
+    {        
         if ($this->config->item('enable_query_strings') === true && isset($_GET[$this->config->item('controller_trigger')])) {
             $this->set_class($_GET[$this->config->item('controller_trigger')]);
 
@@ -80,7 +80,7 @@ class MY_Router extends CI_Router
         $this->routes = (!isset($route) || !is_array($route)) ? array() : $route;
         unset($route);
 
-        $this->default_controller = (!isset($this->routes['default_controller']) || $this->routes['default_controller'] == '') ? false : strtolower($this->routes['default_controller']);
+        $this->default_controller = (!isset($this->routes['default_controller']) || $this->routes['default_controller'] == '') ? false : strtolower($this->routes['default_controller']);    
 
         $this->uri_string = $this->_get_uri_string();
 
@@ -93,7 +93,7 @@ class MY_Router extends CI_Router
                 show_error("Unable to determine what should be displayed. A default route has not been specified in the routing file.");
             }
 
-            // Is the default_controller an accelerant?
+            // Is the default_controller a module?
             if (is_dir(APPPATH . 'modules/' . $this->default_controller)) {
                 $this->set_directory('../modules/' . $this->default_controller . '/controllers/');
             }
@@ -110,7 +110,7 @@ class MY_Router extends CI_Router
             $this->uri_string = preg_replace("|" . preg_quote($this->config->item('url_suffix')) . "$|", "", $this->uri_string);
         }
 
-        foreach (explode("/", preg_replace("|/*(.+?)/*$|", "\\1", $this->uri_string)) as $val) {
+        foreach(explode("/", preg_replace("|/*(.+?)/*$|", "\\1", $this->uri_string)) as $val) {
             $val = trim($this->_filter_uri($val));
 
             if ($val != '') {
@@ -118,14 +118,14 @@ class MY_Router extends CI_Router
             }
         }
 
-        $this->_parse_routes();
+        $this->_parse_routes();        
 
         $this->_reindex_segments();
     }
 
     function _validate_segments($segments)
     {
-        // Is the requested controller an accelerant but not the default accelerant controller?
+        // Is the requested controller a module but not the default module controller?
         if (count($segments) > 1 && file_exists(APPPATH . 'modules/' . $segments[0] . '/controllers/' . $segments[1] . EXT)) {
             $this->set_directory('../modules/' . $segments[0] . '/controllers');
             $segments = array_slice($segments, 1);
@@ -133,14 +133,14 @@ class MY_Router extends CI_Router
             return $segments;
         }
 
-        // Is the requested controller an default accelerant controller?
+        // Is the requested controller a default module controller?
         if (file_exists(APPPATH . 'modules/' . $segments[0] . '/controllers/' . $segments[0] . EXT)) {
             $this->set_directory('../modules/' . $segments[0] . '/controllers');
 
             return $segments;
         }
 
-        // Is the requested controller an accelerant but not the default accelerant controller in a sub-folder?
+        // Is the requested controller a module but not the default module controller in a sub-folder?
         if (count($segments) > 2 && file_exists(APPPATH . 'modules/' . $segments[1] . '/controllers/' . $segments[0] . '/' . $segments[2] . EXT)) {
             $this->set_directory('../modules/' . $segments[1] . '/controllers/' . $segments[0]);
             $segments = array_slice($segments, 2);
@@ -148,7 +148,7 @@ class MY_Router extends CI_Router
             return $segments;
         }
 
-        // Is the requested controller an default accelerant controller in a sub-folder?
+        // Is the requested controller a default module controller in a sub-folder?
         if (count($segments) > 1 && file_exists(APPPATH . 'modules/' . $segments[1] . '/controllers/' . $segments[0] . '/' . $segments[1] . EXT)) {
             $this->set_directory('../modules/' . $segments[1] . '/controllers/' . $segments[0]);
             $segments = array_slice($segments, 1);
@@ -156,7 +156,7 @@ class MY_Router extends CI_Router
             return $segments;
         }
 
-        parent::_validate_segments($segments);
+        return parent::_validate_segments($segments);
     }
 }
 ?&gt;[/code]
