@@ -4,7 +4,7 @@ If you use Smarty as your template engine in CodeIgniter you may find this usefu
 
 Usage:
 
-=Regular form=
+Regular form
 
 [code]
 {form url='module/function'}
@@ -14,7 +14,7 @@ Usage:
 {form}
 [/code]
 
-Upload Form
+'''Upload Form'''
 
 [code]
 {form url='module/function' type='upload'}
@@ -29,7 +29,7 @@ Note:
 if you use {form} without the url parameter this will close the form.
 
 
-Installation
+==Installation==
 Create a file "function.form.php" in Smarty-x.y.z/libs/plugins where x.y.z are the version number of Smarty.
  
 [code]
