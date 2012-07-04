@@ -1,4 +1,4 @@
-[[Category:Plugin::Data Conversion]]
+[[Category:Plugin::Data Presentation]]
 
 In the new Code Igniter the older plugin for generate captcha don't exist; i have simply transform this old plugin in a library:
 The code of captcha library
