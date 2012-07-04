@@ -23,6 +23,7 @@ PHPsession introduces concept of session namespace, which IMHO encourages you to
 You can set the session attribute that will persist only for the next request. The usage is similar to the  session->set_userdata($key, $value), userdata($key):
  * set_flashdata($key, $value) - sets the flash attribute
  * flashdata($key) - gets the value of the given flash attribute
+ * keep_flashdata($key) - make the given flash attribute valid for one more request
 
 The implementation of flash attributes is based on the Native_session session implementation, which means it uses the PHP native session handling features.
 
