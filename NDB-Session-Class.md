@@ -113,20 +113,22 @@ if(!defined('BASEPATH')) exit('No direct script access allowed');
  * |
  * | Custom Session library.
  * | 
- * | @package    eCMS
- * | @subpackage    Libraries
- * | @category    Libraries
- * | @since    Version 1.1
+ * | @package   eCMS
+ * | @subpackage        Libraries
+ * | @category  Libraries
+ * | @since     Version 1.2
  * | @author    Denis Molan Dev
- * | @copyright    Copyright (c) 2011, Denis Molan
- * | @license    http://www.spletna-evolucija.com
- * | @link    http://www.spletna-evolucija.com
+ * | @copyright Copyright (c) 2011, Denis Molan
+ * | @license   http://www.spletna-evolucija.com
+ * | @link      http://www.spletna-evolucija.com
  * |
  */
 class CI_Session{
 
      var $sess_table_name = '';
      var $sess_expiration = 7200; // 2 H
+     var $expire = 0;
+     var $expire_id = 0;
      var $sess_time_to_update = 300; // 5 min
      var $sess_match_ip = TRUE;
      var $sess_match_useragent = TRUE;
@@ -174,15 +176,17 @@ class CI_Session{
           // Detecting user preferences which will need later
           $this->user_ip = $this->CI->input->ip_address();
           $this->user_useragent = substr($this->CI->input->user_agent(), 0, 50);
-          $this->user_time = $this->_get_time();
+          $this->user_time = time();
 
           // Client side session cookie name which contains only session id
           ini_set('session.name', $this->sess_cookie_name);
 
           // If session expiration not set we set it to 1 month
           if($this->sess_expiration == 0){
-               $this->sess_expiration = (1314000); // 15 days
+               $this->sess_expiration = (7200); // 2 h
           }
+          $this->expire = $this->user_time - $this->sess_expiration;
+          $this->expire_id = $this->user_time - $this->sess_time_to_update;
 
           // Overwriting normal session functions with our own -> userdata goes into database
           session_set_save_handler(
@@ -190,10 +194,7 @@ class CI_Session{
           );
           // Session starts starts session and generate or use session id (Client side cookie)  
           session_start();
-
-          // Does session exists in db if not create one
-          $this->_sess_exists();
-          // We change session id every X min which u set in config file "sess_time_to_update" + running garbage collector same time
+          // Updating session ID every X min
           $this->_sess_update();
           // Codeigniter flashdata manage
           $this->_flashdata_sweep();
@@ -237,13 +238,14 @@ class CI_Session{
       * | FUNCTION: _sess_close
       * |==========================================================
       * |
-      * | We dont need as saving data into database via CI Database
+      * | Session closed will chech garbage.
       * |
       * | @access   private
       * | @return   bool
       * |
       */
      function _sess_close(){
+          $this->_sess_gc();
           return true;
      }
 
@@ -261,12 +263,22 @@ class CI_Session{
       * |
       */
      function _sess_read($sess_id){
+          $this->CI->db->start_cache();
+          $this->CI->db->select('user_data');
           $this->CI->db->where('session_id', $sess_id);
           $this->CI->db->where('ip_address', $this->user_ip);
+          $this->CI->db->where("last_activity > ".$this->expire);
           if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
-          $row = $this->CI->db->get($this->sess_table_name)->row();
+          $this->CI->db->stop_cache();
 
-          return (isset($row->user_data) AND $row->user_data != '') ? $row->user_data : '';
+          if($this->CI->db->count_all_results($this->sess_table_name) == 0){
+               $this->CI->db->flush_cache();
+               return '';
+          }else{
+               $row = $this->CI->db->get($this->sess_table_name)->row();
+               $this->CI->db->flush_cache();
+               return (isset($row->user_data) AND $row->user_data != '') ? $row->user_data : '';
+          }
      }
 
      /**
@@ -283,36 +295,20 @@ class CI_Session{
       * |
       */
      function _sess_write($sess_id, $sess_data){
+          $this->CI->db->start_cache();
           $this->CI->db->where('session_id', $sess_id);
           $this->CI->db->where('ip_address', $this->user_ip);
+          $this->CI->db->where("last_activity > ".$this->expire);
           if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
-          $this->CI->db->update($this->sess_table_name, array('user_data' => $sess_data));
-          return true;
-     }
+          $this->CI->db->stop_cache();
 
-     /**
-      * |==========================================================
-      * | FUNCTION: _sess_create
-      * |==========================================================
-      * |
-      * | Creating new session if not exist or after destroy.
-      * |
-      * | @access   private
-      * | @param    string    session id
-      * | @return   void
-      * |
-      */
-     function _sess_create(){
-          session_regenerate_id();
-          $sess_id = $this->CI->db->escape_str(session_id());
-          $data = array(
-              'session_id' => $sess_id,
-              'ip_address' => $this->user_ip,
-              'user_agent' => $this->user_useragent,
-              'last_activity' => $this->user_time,
-              'user_data' => ''
-          );
-          $this->CI->db->insert($this->sess_table_name, $data);
+          if($this->CI->db->count_all_results($this->sess_table_name) == 0){
+               $status = $this->_sess_create($sess_id, $sess_data);
+          }else{
+               $status = $this->CI->db->update($this->sess_table_name, array('user_data' => $sess_data));
+          }
+          $this->CI->db->flush_cache();
+          return $status;
      }
 
      /**
@@ -323,7 +319,7 @@ class CI_Session{
       * | removing session cookie and database data.
       * |
       * | @access   public
-      * | @param    string    session id given automaticly
+      * | @param    string    session id given automaticly or in CI not
       * | @return   void
       * |
       */
@@ -336,15 +332,14 @@ class CI_Session{
           $this->CI->db->where('session_id', $sess_id);
           $this->CI->db->where('ip_address', $this->user_ip);
           if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
-          $this->CI->db->delete($this->sess_table_name);
+          $status = $this->CI->db->delete($this->sess_table_name);
 
           // Forcing browser to remove cookie on client side
           setcookie(
                   $this->sess_cookie_name, addslashes(serialize(array())), ($this->user_time - 31500000), $this->cookie_path, $this->cookie_domain, 0
           );
-          // Lets start new session for user
           $this->_sess_create();
-          return true;
+          return $status;
      }
 
      /**
@@ -362,13 +357,43 @@ class CI_Session{
       * |
       */
      function _sess_gc(){
-          $sess_id = session_id();
-          $expire = $this->user_time - $this->sess_expiration;
-          $this->CI->db->where("last_activity < {$expire}");
-          $this->CI->db->or_where("session_id !=", $sess_id);
+          $this->CI->db->where("last_activity < ", $this->expire);
+          $this->CI->db->or_where("session_id !=", session_id());
           $this->CI->db->where("ip_address", $this->user_ip);
-          $this->CI->db->where('user_agent', $this->user_useragent);
-          $this->CI->db->delete($this->sess_table_name);
+          if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
+          $status = $this->CI->db->delete($this->sess_table_name);
+          return $status;
+     }
+
+     /**
+      * |==========================================================
+      * | FUNCTION: _sess_create
+      * |==========================================================
+      * |
+      * | Creating new session if not exist or after destroy.
+      * |
+      * | @access   private
+      * | @param    string    session id
+      * | @param    string    session data
+      * | @return   void
+      * |
+      */
+     function _sess_create($sess_id = '', $sess_data = ''){
+          if($sess_id == ''){
+               session_regenerate_id();
+               $sess_id = $this->CI->db->escape_str(session_id());
+               $sess_data = '';
+          }
+
+          $data = array(
+              'session_id' => $sess_id,
+              'ip_address' => $this->user_ip,
+              'user_agent' => $this->user_useragent,
+              'last_activity' => $this->user_time,
+              'user_data' => $sess_data
+          );
+          $status = $this->CI->db->insert($this->sess_table_name, $data);
+          return $status;
      }
 
      /**
@@ -385,53 +410,24 @@ class CI_Session{
       */
      function _sess_update(){
           $old_id = session_id();
-          $expire = $this->user_time - $this->sess_time_to_update;
-
           // Checking if user session should be updated
+          $this->CI->db->start_cache();
           $this->CI->db->where('session_id', $old_id);
           $this->CI->db->where('ip_address', $this->user_ip);
           if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
-          $this->CI->db->where("last_activity < {$expire}");
+          $this->CI->db->where("last_activity < ".$this->expire_id);
+          $this->CI->db->stop_cache();
 
-          // Updating user session and running garbage collector
-          if($this->CI->db->count_all_results($this->sess_table_name) > 0){
+          if($this->CI->db->count_all_results($this->sess_table_name) == 1){
+               // FALSE because we dont wanna delete data in database just update it
                session_regenerate_id(FALSE);
                $new_id = session_id();
-               $data = array(
-                   'session_id' => $new_id,
-                   'last_activity' => $this->user_time
-               );
-               $this->CI->db->where('session_id', $old_id);
-               $this->CI->db->where('ip_address', $this->user_ip);
-               if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
-               $this->CI->db->update($this->sess_table_name, $data);
-               // That we dont collect session garbage every request we collect it same time we regenerate id.
-               $this->_sess_gc();
+               $status = $this->CI->db->update($this->sess_table_name, array('session_id' => $new_id, 'last_activity' => $this->user_time));
+          }else{
+               $status = FALSE;
           }
-     }
-
-     /**
-      * |==========================================================
-      * | FUNCTION: _sess_exists
-      * |==========================================================
-      * |
-      * | Just checking if valid session exists.
-      * |
-      * | @access   private
-      * | @param    string    session id passed
-      * | @return   bool
-      * |
-      */
-     function _sess_exists(){
-          $sess_id = session_id();
-          $expire = $this->user_time - $this->sess_expiration;
-
-          $this->CI->db->where('session_id', $sess_id);
-          $this->CI->db->where('ip_address', $this->user_ip);
-          if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
-          $this->CI->db->where("last_activity > {$expire}");
-
-          if($this->CI->db->count_all_results($this->sess_table_name) === 0) $this->_sess_create();
+          $this->CI->db->flush_cache();
+          return $status;
      }
 
      /**
@@ -517,17 +513,6 @@ class CI_Session{
      function flashdata($key){
           $flashdata_key = $this->flashdata_key.':old:'.$key;
           return $this->userdata($flashdata_key);
-     }
-
-     function _get_time(){
-          if(strtolower($this->time_reference) == 'gmt'){
-               $now = time();
-               $time = mktime(gmdate("H", $now), gmdate("i", $now), gmdate("s", $now), gmdate("m", $now), gmdate("d", $now), gmdate("Y", $now));
-          }else{
-               $time = time();
-          }
-
-          return $time;
      }
 
      /**
