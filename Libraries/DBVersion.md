@@ -1,7 +1,7 @@
 [[Category:Databases]]
 [[Category:Versioning]]
-DBVersion is a database versioning tool, used to keep track of database changes. It can also be used to make sure your development and production database are synchronized!
-[h2]Installation instructions[/h2]
+
+DBVersion is a database versioning tool, used to keep track of database changes. It can also be used to make sure your development and production database are synchronized![h2]Installation instructions[/h2]
 [b]1.[/b] Download DBVersion here: [[File:dbversionci-0.9.zip]], unzip contents to the application folder.
 
 [b]2.[/b] Dump your current database structure to a file, it will be version 0 of the DB.
