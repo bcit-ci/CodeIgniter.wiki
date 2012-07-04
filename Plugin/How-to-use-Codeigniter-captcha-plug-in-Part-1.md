@@ -1,5 +1,6 @@
 [h3]Wiki Categories[/h3]
-[[Category:Contributions::Applications::captcha]]
+
+[[Category:Plugin::Tutorials::captcha]]
 [h3]Full Article[/h3]
 <a href="http://www.okadadesign.no/blog/?p=276">http://www.okadadesign.no/blog/?p=276</a>
 [h3]Introduction[/h3]
