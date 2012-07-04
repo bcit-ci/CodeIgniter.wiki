@@ -1,26 +1,22 @@
-<h3>3D Pie Chart Library</h3>
+[[Category:Controller]] | [[Category:Controller::Charts]] | [[Category:Controller::Community]]
 
+<h3>3D Pie Chart Library</h3>
 This library is an implementation of the [url=http://www.peters1.dk/webtools/php/lagkage.php?sprog=en]Script to 3D pie chart with PHP[/url] by [url=http://www.peters1.dk]Rasmus Petersen[/url] - all credits go to him.
 
 [b]My changes[/b]
-
 * Accepts data and labels as arrays
 * Allows TTF fonts in the labels (optional)
 * Handles direct stream output or save to file
 
 [h3]Requirements[/h3]
-
 * GD 2.0.1 or later
 * PNG Support
 
 [h3]Output[/h3]
-
 [[Image:3d-pie-chart.png]]
 
 [h3]Controller[/h3]
-
-[code]
-$this->load->library('piechart');
+[code]$this->load->library('piechart');
 
 // Set variables etc
 $this->piechart->showLabel(true);
@@ -43,13 +39,7 @@ $layout['showtitle'] = $layout['title'];
 $layout['body'] = $this->load->view('reports/reports_index', NULL, True);
 $layout['body'] .= '<img src="webroot/images/reports/'.$hash.'.png" />';
         
-$this->load->view('layout', $layout);
-[/code]
+$this->load->view('layout', $layout);[/code]
 
 [h3]Download[/h3]
-
 [[File:Piechart.zip]]
-<hr>
-[[Category:Controller]]
-[[Category:Controller::Charts]]
-[[Category:Controller::Community]]
