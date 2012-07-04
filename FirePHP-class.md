@@ -1,6 +1,9 @@
 Here is a new FirePHP library for printing variables to the firebug console. Its much simpler than the original Firephp core and easier to use(I think so anyway)
 
 It supports most of the FirePHP protocol except for types = table and group.
+It is php5 only. 
+
+There are some known bugs around logging some custom objects. Also I've noticed that large arrays do not seem to print to the console. This may be due to a bug in Firephp or a limitation to the allowed size of http headers.?
 
 Usage:
 [code]
