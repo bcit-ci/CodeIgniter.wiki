@@ -96,7 +96,7 @@ class MY_Language extends CI_Language
                 //check and set config index_page value
                 $index_page .= ($index_page) ? '/'.$lang_abbr.'/' : $lang_abbr.'/';
                 
-                //append the language abbreviation to the config index_page value
+                //reset the config index_page value
                 $RTR->config->set_item('index_page', $index_page);
             }
             
