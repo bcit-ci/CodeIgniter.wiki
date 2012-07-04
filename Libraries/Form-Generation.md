@@ -157,7 +157,13 @@ I can't re-upload the class, and there are two small things to change.
 Line 379-381 (get_textarea method) should be overwritten with
 [code]
 function get_textarea($id) {
-    return form_textarea($this->_inputs[$id]);
+    $att = $this->_inputs[$id];
+    if (isset($att['value'])) {
+        $value = $att['value'];
+        unset($att['value']);
+    }
+    unset($att['type']);
+    return form_textarea($att);
 }
 [/code]
 
