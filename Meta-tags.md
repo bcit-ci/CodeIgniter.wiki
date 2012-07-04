@@ -1,6 +1,7 @@
 <p>Meta_tags is a flexible PHP4-compatible library for CodeIgniter, easening the process of creating meta tags for your pages. Often when you're juggling with lots of different views with different access levels(differing ROBOTS tags) and various keywords for SEO, it can be beneficial to let CodeIgniter handle the manual labor of meta tags. This is made easy by Meta_tags.</p>
 
 <h3>How to use it</h3>
+<p>Here follows prototypes for usage and configuration. Scroll to the bottom for a full function reference.</p>
 
 <h4>Example of usage:</h4>
 [code]
@@ -8,8 +9,8 @@ $config['doctype'] = 'xhtml';
 $this->load->library('meta_tags');
 $this->meta_tags->initialize($config);
 $this->meta_tags->set_tag('author', 'Per Sikker Hansen');
-$this->meta_tags->set_robots_rule('NOINDEX');
-$this->meta_tags->set_keyword('php');
+$this->meta_tags->add_robots_rule('NOINDEX');
+$this->meta_tags->add_keyword('php');
 echo $this->meta_tags->generate_meta_tags();
 [/code]
 
@@ -107,6 +108,8 @@ class Meta_tags {
         if(empty($config))
         {
             $config = $this->CI->config->item('meta_tags');
+            if(!$config)
+                $config = array();
         }
 
         if(isset($config['doctype']))
@@ -278,4 +281,62 @@ class Meta_tags {
 
 /* End of file meta_tags.php */
 /* Location: ./system/application/libraries/meta_tags.php */
+[/code]
+
+<h3>Function reference</h3>
+<p>The methods of the library are explained here, with examples and corresponding configuration keys.</p>
+
+<h4>initialize()</h4>
+<p>The initializing method, called by the constructor when the library is loaded and can be optionally called by a controller. This is useful if you're autoloading the library but need to pass custom configurations. The method takes one optional parameter, $config, which should be an array conforming to the prototype stated at the top of this document. If no array is passed, it will get the configurations from config.php (if any)</p>
+[code]
+$this->meta_tags->initialize(); //no config array
+$this->meta_tags->initialize(array('doctype'=>'xhtml'));
+[/code]
+
+<h4>set_doctype()</h4>
+<p>Changes the doctype. The doctype is either 'xhtml' or 'html' and is used by the library to determine how the meta tags should look, enabling generation of valid (x)html at your leisure. The default doctype is XHTML.</p>
+[code]
+$this->meta_tags->set_doctype('html');
+[/code]
+
+<h4>set_tag()</h4>
+<p>Sets a meta tag. If the tag exists, it is overwritten.</p>
+[code]
+$this->meta_tags->set_tag('author', 'Per Sikker Hansen');
+[/code]
+
+<h4>unset_tag()</h4>
+<p>Removes a meta tag.</p>
+[code]
+$this->meta_tags->remove_tag('author');
+[/code]
+
+<h4>add_keyword()</h4>
+<p>Adds a keyword to the keywords array if it does not exist.</p>
+[code]
+$this->meta_tags->add_keyword('CodeIgniter');
+[/code]
+
+<h4>remove_keyword()</h4>
+<p>Removes a keyword from the keywords array.</p>
+[code]
+$this->meta_tags->remove_keyword('CodeIgniter');
+[/code]
+
+<h4>add_robots_rule()</h4>
+<p>Adds a rule for ROBOTS to follow(or nofollow...)</p>
+[code]
+$this->meta_tags->add_robots_rule('ALL');
+[/code]
+
+<h4>remove_robots_rule()</h4>
+<p>Removes a rule from the robots array.</p>
+[code]
+$this->meta_tags->remove_robots_rule('ALL');
+[/code]
+
+<h4>generate_meta_tags()</h4>
+<p>Runs through the arrays built by configuration as well as methods, implodes and wraps in (x)html, returning the compiled meta tags as a string, ready to echo from a view.</p>
+[code]
+$data['meta_tags'] = $this->meta_tags->generate_meta_tags();
 [/code]
