@@ -1,6 +1,9 @@
 [h3]Wiki Categories[/h3]
 [[Category:Contributions::Applications::E-Commerce]]
 <h3>Related articles</h3>
+...
+...
+...
 <p><a href="http://www.okadadesign.no/blog/?p=1090">Shopping cart v1.1 Part 8: customers  module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=1057">Shopping cart v1.1 Part 7: orders  module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=970">Shopping cart v1.1 Part 6: products  module</a></p>
