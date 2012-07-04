@@ -85,16 +85,17 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
     log_message('debug', 'Extended DB driver class instantiated!');
   }
   
-  function idonothing(){
-     return $this;
+  function get_first($table){
+     return $this->limit(1)->get($table);
   }
 
 }
 ?&gt;
 [/code]
  
-There you are done! Congrats, now you can use the following, where idonothing() is the sample function from above, that just does nothing else than pass on your db object. 
+There you are done! Congrats, now you can use your own db functions!
+Eg. the get_first(), the sample function from above, that just fetches the first entry from your table: 
  
 [code]
-  $this->db->from('sometable')->idonothing()->limit(1)->get();
+  $this->db->get_first('sometable');
 [/code]
