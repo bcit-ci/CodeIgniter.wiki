@@ -28,9 +28,13 @@ Note: If you are working on a test server and do not have a mysql password set f
 
 Once Vanilla has been installed properly, we get to the good stuff.
 
-Database Mapping
+[b]Database Mapping[/b]
 
-in [b]/conf/database.php[/b], add the following lines before the closing php bracket ([code]?&gt;[/code]) replace "YOUR USER TABLE NAME HERE" with the actual name of your User table. I used a prefix for my user table, but the default CL auth table is "users".
+in [b]/conf/database.php[/b], add the following lines before the closing php bracket 
+
+[code]?&gt;[/code] 
+
+replace "YOUR USER TABLE NAME HERE" with the actual name of your User table. I used a prefix for my user table, but the default CL auth table is "users".
 
 [code]
 //Integrate with CI here
