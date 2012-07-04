@@ -1,12 +1,11 @@
-Download the distribution. Look for the 'library' folder. Save in Application/plugins directory. Create file and name to htmlpurifier_pi.php 
+[url=http://htmlpurifier.org/download]Download[/url] the distribution. Save in Application/helpers directory. Create file and name to htmlpurifier_helper.php 
 
 
 [h4]CREDITS:[/h4]
 [b]Author: [url=http://pinoytech.org/]Thorpe Obazee[/url]
-doc: [url=http://pinoysmartlife.com/htmlpurifier-plugin-for-codeigniter/144/]HTMLPurifier Plugin for CodeIgniter[/url]
 The original HTML Purifier package [url=http://htmlpurifier.org/]http://htmlpurifier.org/[/url][/b]
 
-htmlpurifier_pi.php
+htmlpurifier_helper.php
 
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -29,12 +28,12 @@ function purify($dirty_html)
         return $dirty_html;
     }
 
-    require_once(APPPATH."plugins/htmlpurifier/HTMLPurifier.auto.php"); 
-    require_once(APPPATH."plugins/htmlpurifier/HTMLPurifier.func.php");
+    require_once(APPPATH."helpers/library/htmlpurifier/HTMLPurifier.auto.php"); 
+    require_once(APPPATH."helpers/library/htmlpurifier/HTMLPurifier.func.php");
 
     $config = HTMLPurifier_Config::createDefault();
 
-    $config->set('HTML', 'Doctype', 'XHTML 1.0 Strict');
+    $config->set('HTML.Doctype', 'XHTML 1.0 Strict');
 
     return HTMLPurifier($dirty_html, $config);
 
@@ -45,11 +44,12 @@ From the controller:
 
 [code]
 &lt;?php
-    public function save()
+    public function cleanmyhtml()
     {
-           $this->load->plugin('htmlpurifier');
-           $clean_html = purify($this->input->post('html_content', TRUE));
-           $this->content_model->save($clean_html);
+           $this->load->helper('htmlpurifier');
+           $dirty_html = '<a >ds</a><p>test<br /><img src="noalt.jpg">';
+           $clean_html = purify($dirty_html);
+           echo $clean_html;
     }
 
 ?&gt;
