@@ -75,7 +75,7 @@ Download version 4.3: [[File:modular_extensions_4305.zip]]
 
 4) Drop Modular Extensions third_party files into the CI 2.0 application/third_party directory or create a new application/third_party directory for CI 1.7
 
-5) Drop Modular Extensions core files into application/core for CI 2.0 or into the application/libraries directory for CI 2.0
+5) Drop Modular Extensions core files into application/core for CI 2.0 or into the application/libraries directory for CI 1.7
 
 6) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
 
