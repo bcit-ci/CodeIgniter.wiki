@@ -1,6 +1,6 @@
-Thank you to everyone who's posted godaddy installation issues.
+Thank you to everyone who's posted on Godaddy installation issues.
 
-Having just struggled with this issue myself, this seems to be the shortest path to proper performance on godaddy.  This is entirely based on other people's posts but, I didn't really see this all in one place so I thought I do just that.
+Having just struggled with this issue myself, this seems to be the shortest path to proper performance on Godaddy.  This is entirely based on other people's posts but, I didn't really see this all in one place so I thought I do just that.
 
 In config.php:
 [code]$config['index_page'] = "index.php?";
