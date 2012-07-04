@@ -744,7 +744,7 @@ To be able to use SQLite3 with CI 1.6.2 (and PHP 5.2.0) two additional Functions
 
 [h3]Ok; you're ready to 'rock & roll'.[/h3]
 
-SQLite use is beyond the intent of this wiki-posting (again, see: [strong]"The Definitive Guide to SQLite" by Michael Owens[/strong] ... to really get into SQLite); but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in <0.02 seconds (per the CI benchmarking) ... not TOO pokey!  <G>
+SQLite use is beyond the intent of this wiki-posting (again, see: [strong]"The Definitive Guide to SQLite" by Michael Owens[/strong] ... to really get into SQLite); but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in <0.02 seconds on a cheap $5/month web-hosting server (per the CI benchmarking) ... not TOO pokey!  <G>
 
 [code]&lt;?php
 /**
