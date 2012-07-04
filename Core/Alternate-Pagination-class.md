@@ -1,5 +1,4 @@
 [[Category:Libraries]]
-[[Category:Libraries::Altpage]]
 
 [h3]An Alternate CI Pagination Library[/h3]
 
