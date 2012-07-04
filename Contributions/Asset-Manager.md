@@ -17,12 +17,37 @@ application>libraries>Assets.php
 [/b]
 
 [b]
-And then just add in a simple route in our application>config>routes.php file.
+And you just need to add in a simple route in our application>config>routes.php file.
 [/b]
 
 [code]
 $route["asset/:any"] = "asset_controller/index";
 [/code]
+
+[b]
+An then wherever you set your assets path to in your config file &#40;see below&#41; you need to create the folder (in this code it is in our root).  Here would be the default directory structure.
+[/b]
+
+[b]
+assets>public>images
+assets>public>js
+assets>public>css
+assets>public>flash
+[/b]
+
+[b]
+assets>admin>images
+assets>admin>js
+assets>admin>css
+assets>admin>flash
+[/b]
+
+[b]
+assets>shared>images
+assets>shared>js
+assets>shared>css
+assets>shared>flash
+[/b]
 
 [h3]
 application>config>assets.php
@@ -178,5 +203,12 @@ Onto the fun stuff
 [/h3]
 
 [b]
-Now lets take a look at how we would actually go about using this asset handler
+Now lets take a look at how we would actually go about using this asset manager. You can use the functions below in any controller, view, or model as long as you load the asset library.
 [/b]
+
+[code]
+&lt;?php
+$this->load->library("assets");
+
+// This will produce a url
+$this->assets->url("
