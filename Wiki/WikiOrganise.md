@@ -17,7 +17,7 @@ When this has been decided, you will need to choose a subcategory. It is prefera
 .... Tips
 .... Intergration
 .... Help
-[color=#f93d00][size=5][[Category:Applications]][/size][/color]
+[color=#f93d00][size=5]Applications[/size][/color]
 .... [color=#f93d00][size=4]Invoicing[/size][/color]
 ........ [size=3]BambooInvoice[/size]
 [color=#f93d00][size=5]Libraries[/size][/color]
