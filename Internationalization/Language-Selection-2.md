@@ -18,7 +18,7 @@ The language selection results in a change of the standard Code Igniter language
 
 [b]Requirements[/b]
   * CodeIgniter  - I have tested it on 1.7.0 but other versions should work fine too.
-  * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.7[/url], and [url=http://php5ci.blochberger.us/]5.2.1[/url].
+  * PHP of course - I have tested it on PHP [url=http://php4ci.blochberger.us/]4.4.9[/url], and [url=http://roland.blochberger.us/]5.2.1[/url].
 
 [b]See It Run[/b]
 [url=http://lang_select.blochberger.us/]Here you can find a demo site[/url].
