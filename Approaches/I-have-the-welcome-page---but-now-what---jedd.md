@@ -14,6 +14,7 @@ These are the things I tend to setup
  [b]o[/b]  MY_Model .. ditto
  [b]o[/b]  phpdoc - for automating the documentation of my code
  [b]o[/b]  git - my version control system of choice
+ [b]o[/b]  trac - for ticketing and wiki
  [b]o[/b]  various little approaches I follow from here ...
 
 
@@ -94,6 +95,11 @@ git is insanely easy to set up - pretty much 'git init' - and it's about a half 
 git lets you easily revert to (and come back from just as easily) a 'given point in time copy' - assuming you get into the habit of committing your changes regularly - and that alone is worth the price of admission.
 
 Yes, you'll use a smidgen more space, but disk is cheap, and you are likely doing regular backups of your development environment anyway.  This just makes those backups even more useful (note - it doesn't replace the need for backups - oh no).
+
+
+[h3]trac - for project ticketing and documenting[/h3]
+This is yet another tool that people assume works best for multi-people projects, but I find it's handy to have one dedicated to each project, even little ones.  It's inexpensive (it uses sqlite) and easy to set up, and gives me a place to make notes to myself about wishlist items and bugs that I've found but haven't got around to fixing yet.  It's also a great source-code browser, with plugins for git and svn and a few other CVS suites.
+
 
 
 [h3]Various little things ... [/h3]
