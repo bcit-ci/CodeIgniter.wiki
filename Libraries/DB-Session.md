@@ -48,7 +48,11 @@ Just get the zip [[File:db_sessions.zip]] .
 
 Move the file [b]DB_Session.php[/b] in your [b]application/libraries[/b] directory, and (for CI < 1.5) the file [b]init_db_session.php[/b] inside your [b]application/init[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
 
+For ci < 1.5:
 [code]$autoload['core'] = array('database','db_session');[/code]
+
+For ci > 1.5
+[code]$autoload['libraries'] = array('database', 'db_session');[/code]
 
 For CI 1.5 the init_db_session.php files is not needed.  Simply rename the DB_Session.php file to Session.php and change the class name constructor function to Session. Then of course autoload or load session.
 
