@@ -191,6 +191,8 @@ Extends the CI Input and Validation libraries so it now supports associative arr
 Library: [url=http://codeigniter.com/wiki/Messages/] Message Notification Class [/url]
 This is a library inpsired by (but not derived from) the [url=http://www.horde.org/] Horde Notification[/url] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels: success - a successful event has take place, message - a notification message, warning - a warning about something, error - an error has occurred. [url=http://codeigniter.com/forums/viewthread/52128/]Forum[/url]
 
+Library: [url=http://code.google.com/p/firestick/]FireStick[/url] Add-on for CodeIgniter that makes recording historical performance easy.  Performance measuring and logging is an important part of application maintenance and improvement. FireStick makes it easy to record page render times, MySQL call times, and other related information that you can use to track down performance issues. [url=http://codeigniter.com/forums/viewthread/91696/]Forum[/url]
+
 [h3]Plugins[/h3]
 [h4]Editor WYSIWYG[/h4]
 Plugin: [url=http://codeigniter.com/wiki/FCKeditor/] FCKeditor [/url]
