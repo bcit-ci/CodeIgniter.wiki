@@ -1,6 +1,8 @@
 [[Category:Ajax Frameworks]]
 [[Category:Library::AJAX]]
 [[Category:Ajax applications]]
+[[Category:Applications]]
+
 
 A very basic but powerful implementation of Ajax Framework that complements Codeigniter.
 
