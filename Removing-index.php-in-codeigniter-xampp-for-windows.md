@@ -99,7 +99,7 @@ then use
 
 [quote]
 Example:
-C:\xampp\apache\conf\extra\httpd.conf[/quote]
+C:\xampp\apache\conf\httpd.conf[/quote]
 
 2.) Search for the line
 [code]
