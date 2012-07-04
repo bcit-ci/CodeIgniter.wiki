@@ -11,7 +11,9 @@ You would end up with dozens of duplicates and handling those caches would suck 
 I got pretty sick of this and thus I of re-wrote pretty much CI's entire caching storage mechanisms.
 Using my code CI now supports [b]several[/b] different ways to cache database queries.
  
-Documentation:
+[color=orange][size=6][b]Documentation:[/b][/size][/color]
+
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=6]1. [b]Controller[/b][/size]
  
@@ -59,7 +61,7 @@ $this->db->controller_cache_delete($model_name, $function_name);
 
 ?&gt;[/code]
  
-# # # # #
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=6]2. [b]Model[/b][/size]
  
@@ -106,7 +108,7 @@ $this->db->model_cache_delete($model_name, $function_name);
 
 ?&gt;[/code]
  
-# # # # #
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=6]3. [b]Database Table[/b][/size]
  
@@ -142,7 +144,7 @@ $this->db->table_cache_delete($table_name);
 
 ?&gt;[/code]
  
-# # # # #
+[b]# # # # # # # # # # # # # # # # # # # # # # # # # # # # # #[/b]
  
 [size=6]4. [b]Key-Value[/b][/size]
  
@@ -170,5 +172,3 @@ $this->db->key_cache_on($key_name);
 $this->db->key_cache_delete($key_name);
 
 ?&gt;[/code]
- 
-# # # # #
