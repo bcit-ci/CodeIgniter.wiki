@@ -1,5 +1,7 @@
 [[Category:Internationalization]]
 
+[h3]Gettext extension of CI_Language library[/h3]
+
 This is an extension library using Gettext for internationalization, based on the original CI_Language library.
 
 [code]&lt;?php
