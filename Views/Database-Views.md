@@ -1,3 +1,8 @@
+Updating my contributions on the wiki has become a nightmare.
+Please check my svn at google for the latest revisions:
+http://code.google.com/p/tamer/ 
+
+
 How would you like it if you could save your views in the database?
 You could save all your views in the db or just views you would like to give users access to change. I also save my flat files like Privacy Policy, ToS, About Us and success page etc in the db.
 [code]
