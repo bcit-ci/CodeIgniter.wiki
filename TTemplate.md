@@ -9,7 +9,7 @@ If you need to pass data to views, you place the data in $this->stash, in the co
 
 Example:
 wrapper.php - wrapper file, in views folder
-<code>
+[code]
 &lt;html&gt;
 &lt;body&gt;
 <div >&lt;?php $tt->load_template('menus/top') ?&gt;</div>
@@ -17,7 +17,7 @@ wrapper.php - wrapper file, in views folder
 <div >&lt;?php $tt->load_template('menus/bottom') ?&gt;</div>
 &lt;/body&gt;
 &lt;/html&gt;
-</code>
+[/code]
 
 menus/top.php in views folder
 <code>
