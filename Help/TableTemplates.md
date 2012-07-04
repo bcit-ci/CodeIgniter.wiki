@@ -1,7 +1,8 @@
-Code Igniter supports use of multidimensional arrays as parameters to a table template
+[[Category:Help]] | [[Category:Help::TipsAndTricks]]
 
-[code]
-<table class="tbl" >
+Code Igniter supports use of multidimensional arrays as parameters to a table template.
+[h3]Example[/h3]
+[code]<table class="tbl" >
     <thead>
     <tr>
         {fields}
@@ -18,8 +19,4 @@ Code Igniter supports use of multidimensional arrays as parameters to a table te
             </tr>
         {/rows}
     </tbody>
-</table>
-
-[/code]
-
-[[Category:Templates]] [[Category:Views]]
+</table>[/code]
