@@ -120,14 +120,15 @@ $example = $this->view->render(TRUE) // assign to a variable
 
 Example of using partials inside the layout file:
 [code]
-&lt;head&gt;
-   &lt;? $header->render(); ?&gt;
-&lt;/head&gt;
+
+&lt;? $header->render(); ?&gt;
+
 &lt;body&gt;
    &lt;? $menu->render(); ?&gt;
    <div id="mainContent">
       &lt;? $content->render(); ?&gt;
    </div>
-   &lt;? $footer->render(); ?&gt;
 &lt;/body&gt;
+
+&lt;? $footer->render(); ?&gt;
 [/code]
