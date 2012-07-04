@@ -417,12 +417,12 @@ function prova(){
         }
     }
 
-    function _captcha_check($str)
+    function captcha_check()
     {
             // Then see if a captcha exists:
             $exp=time()-600;
             $sql = "SELECT COUNT(*) AS count FROM captcha WHERE word = ? AND ip_address = ? AND captcha_time > ?";
-            $binds = array($_POST['captcha'], $this->input->ip_address(), $exp);
+            $binds = array($this->input->post('captcha'), $this->input->ip_address(), $exp);
             $query = $this->db->query($sql, $binds);
             $row = $query->row();
 
