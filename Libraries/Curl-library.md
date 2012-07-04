@@ -14,14 +14,15 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 [h3]Download[/h3]
 [[File:curl-library-1-1.zip]]
 
+[code]$this->load->library('curl');[/code]
+
+
 [h3]Examples[/h3]
 
-[code]$this->load->library('curl');
+[h4]Simple calls[/h4]
+These do it all in one line of code to make life easy. They return the body of the page, or FALSE on fail.
 
-// Simple Calls -------------------------------------------
-// These do it all in one line of code to make life easy
-
-// Simple call to remote URL
+[code]// Simple call to remote URL
 echo $this->curl->get('http://example.com');
 
 // Simple call to CI URI
@@ -32,22 +33,38 @@ $this->curl->post('controller/method', array('foo'=>'bar'));
 
 $this->curl->get('http://example.com', array(CURLOPT_PORT => 8080);
 $this->curl->post('http://example.com', array('foo'=>'bar'), array(CURLOPT_BUFFERSIZE => 10);
+[/code]
 
-// Advance calls ---------------------------------------------
 
-// Start session (also wipes existing/previous sessions)
+[h4]Advanced calls[/h4]
+
+These methods allow you to build a more complex request.
+
+[code]// Start session (also wipes existing/previous sessions)
 $this->curl->create('http://example/com');
 
-// OPTIONAL: Option & Options
+// Option & Options
 $this->curl->option(CURLOPT_BUFFERSIZE, 10);
 $this->curl->options(array(CURLOPT_BUFFERSIZE => 10));
 
-// OPTIONAL: Login
-$this->curl->login('username', 'password');
+// Login to HTTP user authentication
+$this->curl->http_login('username', 'password');
 
-// OPTIONAL: Post - If you do not use post, it will just run a GET request
+// Post - If you do not use post, it will just run a GET request
 $post = array('foo'=>'bar');
 $this->curl->post($post);
+
+// Cookies - If you do not use post, it will just run a GET request
+$vars = array('foo'=>'bar');
+$this->curl->set_cookies($vars);
+
+// Proxy - Request the page through a proxy server
+// Port is optional, defaults to 80
+$this->curl->proxy('http://example.com', 1080);
+$this->curl->proxy('http://example.com');
+
+// Proxy login
+$this->curl->proxy_login('username', 'password');
 
 // Execute - returns responce
 echo $this->curl->execute();
