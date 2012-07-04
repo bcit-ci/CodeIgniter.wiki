@@ -1,7 +1,7 @@
-[[Category:Helper::Form]]
-[[Category:Helper::Table]]
-[[Category::Form]]
-[[Category::Table]]
+[[Category:Helper::Form to Table]]
+[[Category:Helper::Form to Table]]
+[[Category:Form::Form to Table]]
+[[Category:Table::Form to Table]]
 
 How about not having to create any tables around forms anymore?
 
