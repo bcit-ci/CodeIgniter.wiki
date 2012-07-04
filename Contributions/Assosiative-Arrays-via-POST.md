@@ -7,7 +7,7 @@ this wasn't handy in anyway so I had to write this contribution.
 read more about this topic into the original forum thread
 http://codeigniter.com/forums/viewthread/51260/ (any comments & bug reports should go there also, please )
 
-[h1]Usage and Installation[/h1]
+[h2]Usage and Installation[/h2]
 
 [h2]Usage[/h2]
 
