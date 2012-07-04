@@ -4,6 +4,8 @@
 
 [h4]Video tutorials on external sites[/h4]
 * [url=http://video.derekallard.com/]Derek Allard's Tutorial using AJAX, Scriptaculous, and Models[/url]
+* [url=http://www.filepanda.com/get/pelzttpw/]Elliot Haughin's 1st screencast: Basic Pages Module & App Structure[/url] (See also: [url=http://www.haughin.com/2007/03/23/codeigniter-screencast-1-basic-pages-module-app-structure/]his blog post[/url] and [url=http://codeigniter.com/forums/viewthread/49148/]CI forum thread[/url])
+* [url=http://www.filepanda.com/get/gdvfyee3/]Elliot Haughin's 2nd screencast: Dynamic Routing, Models and Page Navigation[/url] (See also: [url=http://www.haughin.com/2007/03/28/codeigniter-screencast-2-dynamic-routing-models-and-page-navigation/]his blog post[/url] and [http://codeigniter.com/forums/viewthread/49489/]CI forum thread[/url])
 
 [h4]Written tutorials on external sites[/h4]
 * [url=http://godbit.com/article/introduction-to-code-igniter]Godbit Project - Introduction to Code Igniter: Part 1[/url]
