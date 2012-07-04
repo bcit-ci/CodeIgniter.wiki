@@ -96,7 +96,7 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 [[File:ActiveRecord_Mod_v0.5.2.zip | Download Version 0.5.2 of this library]].
 [[File:ActiveRecord_Mod_v0.5.1.zip | Download Version 0.5.1 of this library]].
 
-[h3]Development version[/h3]
+[h3]Development version (January 19, 2008)[/h3]
 
 [[File:Activerecord_v0.7_dev.zip | Download the development version now]]. It is under constant development, so visit this page from time to time to see if a new version gets available.
 
@@ -149,11 +149,10 @@ $member = $this->member
 // $member->credit_amount_sum
 // $member->user_reviews_count
 // $member->user_responses_count
-// $member->user_responses_count
 // $member->user_name
 [/code]
 
-* Implement serialize() and unserialize() methods in your own model to serialize data when you save() or update() and unserialize() it when retrieved from the database using find_*() methods. [code] 
+* Implement [b]serialize()[/b] and [b]unserialize()[/b] methods in your own model to serialize data when you save() or update() and unserialize() it when retrieved from the database using find_*() methods. [code] 
 function serialize ( &$data )
 {
     if ( property_exists($data,'some_blob'))
