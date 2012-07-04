@@ -4,7 +4,7 @@ a live version can be found
 [url=http://aesync.com/forums]here[/url]
 
 source is available at 
-[url=http://frown.org/~chris/forums.tgz]here[/url]
+[url=http://frown.org/~chris/forums.tgz]here[/url] (temporarily down while i finish writing the installer)
 
 a bulk of the source code in html 
 [url=http://aesync.com/code.html]here[/url]
