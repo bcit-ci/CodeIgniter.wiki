@@ -14,7 +14,7 @@ This is the main library file. The class has two methods:
 
 - view : which you use in the controllers to display the layout you want.
 
-- ci_replace : this is a helper function to get data from various CI resources. For now it supports:
+- ci_replace : this is a helper function to get data from various CI resources defining them in the config file. For now it supports:
 -- config->item() use : ConfigItem-xxx|
 -- argumentless config functions use : ConfigFunct-xxx|
 -- argumentless uri functions use : UriFunct-xxx|
@@ -31,23 +31,26 @@ The variables are divided into three sections : page parts, general variables an
 
 - Part parts : 
 there are two prefixes used:
--- partials_ :  this is a comma delimited string which holds the variable names     used in the master pages. The second part has to be the file name of the master view file, for example $config['partials_layout'] = 'header,main,footer';
--- part_ : these variables define the default view files, for example $config['part_main'] = 'main';
+-- partials_ :  this is a comma delimited string which holds the variable names     used in the master pages. The second part has to be the file name of the master view file, for example 
+[code]$config['partials_layout'] = 'header,main,footer';[/code]
+-- part_ : these variables define the default view files, for example [code]$config['part_main'] = 'main';[/code]
 
 - general and partial variables : 
 the prefix used for these variables is var_. A general variable has 3 sections and a partial variables 4. the second section is the master view file and the third section is the partial view file. The last section is always the variable name used in the view file&#40;s&#41;.
-general example : $config['var_layout_pagetitle'] = 'Welcome';
-partial example : $config['var_layout_main_title'] = 'Hello';
+general example : 
+[code]$config['var_layout_pagetitle'] = 'Welcome';[/code]
+partial example : 
+[code]$config['var_layout_main_title'] = 'Hello';[/code]
 
 tip 1 : if you have several variables with the same content make a variable and use that instead of defining each variable seperate.
-$emptystr = '';
+[code]$emptystr = '';
 $config['var_layout_main_input1'] = $emptystr;
-$config['var_layout_main_input2'] = $emptystr;
+$config['var_layout_main_input2'] = $emptystr;[/code]
 
 tip 2 : if you have view files in a deep filestructure define a variable to shorten the variable name.
-$deepview = 'folder1/folder2/folder3/view';
+[code]$deepview = 'folder1/folder2/folder3/view';
 $config['var_layout_'.deepview.'_input1'] = '';
-$config['var_layout_'.deepview.'_input2'] = '';
+$config['var_layout_'.deepview.'_input2'] = '';[/code]
 
 [size=3]views/layout.php[/size]
 As this master view file is defined as default in the library. For now the master view file can only be changed in the controllers. 
@@ -58,16 +61,16 @@ I explained the use of the config file above so now we are going to explore how 
 In the config/autoload.php file add Simpleview to the libraries array and simpleview to the config array.
 
 To view the page with the default configuration just add 
-$this->simpleview->view();
+[code]$this->simpleview->view();[/code]
 
 The view method has two arguments: $vars and $parts
 - $vars is an array that can be used for general and partial variables. General variables have as the first key an empty string, for the partial variables the first key is the variable name used in the master view file. The second key is the variable name.
-$var['']['pagetitle'] = 'Welcome 2';
-$var['main']['input1'] = 'name'; 
+[code]$var['']['pagetitle'] = 'Welcome 2';
+$var['main']['input1'] = 'name';[/code]
 
 - $parts is an array where the first key is the variable name used in the master view file. A predefined variable master is used to switch the master view file.
-$parts['main'] = 'main2';
-$parts['master'] = 'layout2';
+[code]$parts['main'] = 'main2';
+$parts['master'] = 'layout2';[/code]
 
 the $vars array is the first argument an the $parts array the second.
 
