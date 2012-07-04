@@ -1,6 +1,9 @@
 [h3]Wiki Categories[/h3]
 
 [[Category:Libraries::Image Manipulation::Tutorials]]
+
+[h3]<a href="http://www.okadadesign.no/blog/?p=316">Full article</a>[/h3]
+
 [h3]Introduction[/h3]
 CodeIgniter has a class called <a href="http://codeigniter.com/user_guide/libraries/image_lib.html">Image Manipulation Class</a>. This class enables you to manipulate the followings.
     * Image Resizing
@@ -25,8 +28,7 @@ If you don't have image directory, then create it as the same level as system an
 Create a file controlles/imglist.php and add the following code.
 Please read explanations in the code. 
 ...
-...
-...
+
 
 (I pasted codes, but it does not show it correctly, so please read it in my blog)
 
