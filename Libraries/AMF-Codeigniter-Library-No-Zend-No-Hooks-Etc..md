@@ -1,3 +1,4 @@
+[[Category:Libraries]]
 This is a clean Codeigniter AMFPHP Library, we do not use Zend, Hooks, bootstraps or hacks - really, we promise.
 
 At first glance there is a lot to digest, but it is actually a pretty simple installation and is basically just replacing the gateway file with a CI controller
@@ -10,7 +11,7 @@ Instead of trying to bootstrap CI, or use models outside of your app.  We create
 
 [b]Full Working Example[/b]
 We have packaged up the entire working sample that includes a fresh CI 1.7.1, AMF 1.9 and 2 flash samples modified from the Open Source Flash Development book chapter by ([url=http://www.wadearnold.com/blog] Wade Arnold[/url]) and a sample product mysql table.
-[[Category:Libraries::AMF]]
+
 
 All of the sample code assumes you ARE NOT using a .htaccess file, and also assumes you are using the default everything.  If you have moved your app and system path outside your webroot (as you should) it should still work fine too.
 
