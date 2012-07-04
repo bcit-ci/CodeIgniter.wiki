@@ -30,6 +30,7 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 
 
 [b]Documentation[/b]
+
 Modular CI is fully documented in the readme included in the download. You can read this online on the [url=http://bitbucket.org/wanwizard/modular-ci/src/]bitbucket[/url] website.
 
 
