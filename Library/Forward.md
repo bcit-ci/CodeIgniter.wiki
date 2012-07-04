@@ -37,3 +37,4 @@ an array with strings (array("welcome", "index", "argument"))
 Any of these examples will generate the same URI.
 The URI [b]will be[/b] routed using your custom route rules.
 If any of the forwarded controllers is not found, a 404 error page will be displayed.
+Also, all loaded models and libraries will persist on the forwarded CI object.
