@@ -1,1 +1,4 @@
-A very simple fork of Html::List Helper for generate a menu with current page check.
+An 3+ hours library. Simple but elegantly fork of Html::List Helper for generate a menu with current page check (for css styling). Config Manager.
+
+Pretty User Guide Inside:
+[[File:menu_library_1.0.zip]]
