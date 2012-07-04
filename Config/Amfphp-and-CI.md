@@ -1,4 +1,8 @@
-This is an easy way to integrate Amfphp with CI, without the need to modify core libraries by using hooks. This article is an expansion of my forum post here http://codeigniter.com/forums/editreply/385743/. 
+[[Category:Config]]
+[[Category:Config::Intergration]]
+[[Category:Config::Community]]
+
+This is an easy way to integrate Amfphp with CI, without the need to modify core libraries by using hooks. This article is an expansion of my [url=http://codeigniter.com/forums/editreply/385743/]forum post here[/url] . 
 
 It seems that CI will output headers even if no views are defined, causing errors. The following prevents output from displaying when using Amfphp, but allows output for standard page display.
 
@@ -10,17 +14,13 @@ It seems that CI will output headers even if no views are defined, causing error
         'function' => 'output',
         'filename' => 'amfphp.php',
         'filepath' => 'hooks'
-        );
-[/code]
+        );[/code]
 
 3. Create a new file in application/hooks called amfphp.php and add this text:
-[code]
-&lt;?php
-
+[code]&lt;?php
 class Amfphp
 {
     var $ci;
-    
     function output()
     {
         if(!defined('AMFPHP'))
@@ -30,14 +30,10 @@ class Amfphp
         }
     }
 }
-
-?&gt;
-[/code]
+?&gt;[/code]
 
 4. Create an Amfphp gateway service. This code assumes that your Code Igniter index.php file and the Amfphp gateway folder are in the main web root directory. Optional vars are sent to $_POST, thanks frenzal.
-[code]
-&lt;?php
-
+[code]&lt;?php
 class action
 {
     function execute($path, $vars=false)
@@ -60,12 +56,11 @@ class action
         return $value;
     }
 }
-?&gt;
-[/code]
+?&gt;[/code]
 
 5. Create your controllers. It seems that using hooks solved the problem with loading libraries in the controller functions.
-[code]
-&lt;?php if (!defined('AMFPHP')) exit('No direct script access allowed');
+[code]&lt;?php
+if (!defined('AMFPHP')) exit('No direct script access allowed');
 
 class Cont extends Controller {
 
@@ -83,12 +78,10 @@ class Cont extends Controller {
         $value = $test; // $value can be any data type. If it's an array, it should be sent back as an array collection.
     }
 }
-?&gt;
-[/code]
+?&gt;[/code]
 
 6. Setup a remote event Flex or Flash to call your controllers. The following is Flex 3 Actionscript code. Create a file called RemoteEvent.as in src/events directory.
-[code]
-package events
+[code]package events
 {
     import flash.events.Event;
 
@@ -103,12 +96,10 @@ package events
         }
         
     }
-}
-[/code]
+}[/code]
 
 7. Create an event dispatcher to send the request to Amfphp which calls your CI controller and function. There is probably a better way to implement this, but it works. This is also Actionscript code. Create this file as Remote.as in src/events directory in Flex 3.
-[code]
-package events
+[code]package events
 {
     import flash.events.EventDispatcher;
     
@@ -197,12 +188,10 @@ package events
             }
         }              
     }
-}
-[/code]
+}[/code]
 
 8. Make sure you have a file called services-config.xml in the src directory in Flex 3. Replace the codeigniger.com address in endpoint with your domain name and path to gateway.php. It should look like this:
-[code]
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+[code]&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <services-config>
     <services>
         <service id="amfphp-flashremoting-service"
@@ -223,26 +212,22 @@ package events
             <endpoint uri="http://www.codeigniger.com/gateway/gateway.php" class="flex.messaging.endpoints.AMFEndpoint"/>
         </channel-definition>
     </channels>
-</services-config>
-[/code]
+</services-config>[/code]
 
 9. Go to the Project menu > Properties > Flex Compiler. Add this to the Additional compiler arguments:
 
 -services "services-config.xml"
 
 10. Create the mxml file to test this code.
-[code]
-    &lt;!--Scripts--&gt;
+[code]    &lt;!--Scripts--&gt;
     <mx:Script source="as/code.as"/>
     
     
     <mx:Button x="159" y="25" label="Button" click="{this.remoteTest();}"/>
-    <mx:Label x="79" y="75" text="{this.strRemoteTest}"/>
-[/code]
+    <mx:Label x="79" y="75" text="{this.strRemoteTest}"/>[/code]
 
 11. Create the Actionscript file to initiate the call to your CI code.
-[code]
-    import events.RemoteEvent;
+[code]    import events.RemoteEvent;
     import events.Remote;
     
     // Send request
@@ -274,8 +259,5 @@ test.send('cont/func');
 // This function is triggered when a problem is occurs.
     private function RemoteTestFault(event:RemoteEvent):void {
         trace(event.data);
-    }
-[/code]
-
-
-Noinx
+    }[/code]
+Author: Noinx
