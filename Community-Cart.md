@@ -6,9 +6,11 @@ I built this application because I was sick of using other people's e-commerce s
 
 Also, I realize that this e-commerce solution may not be geared towards online sales in countries outside the USA. Because I don't have a lot of knowledge in regards to doing business outside the USA, it's really impossible for me to make an e-commerce application that is suitable for everyone.
 
-Please keep in mind, that as an initial release, you might consider this application an alpha or beta product. Make sure to test test test before using it in a production environment! I've worked on this alone, and if you see bugs or problems, I'd appreciate if you would let me know.
+Please keep in mind, I haven't received much feedback regarding this application, and you might consider this application an beta version. Make sure to test test test before using it in a production environment! I've worked on this alone, and if you see bugs or problems, I'd appreciate if you would let me know.
 
-I'll gladly answer questions about Community Cart as I am able. Paid support is of course available.
+If you would like to contribute to this project, get in touch with me either through the CodeIgniter forum, or using the contact page of my website. I'd really like to perfect this application by making it as efficient as it can be, while maintaining security, PCI compliance, and the ability to customize it quickly.
+
+If you are an end user, I'll gladly answer questions about Community Cart as I am able. Paid support is of course available.
 
 Blessings,
 Brian Gottier
