@@ -132,3 +132,11 @@ $config['gearman_port'] = array('4730');
 
 ?&gt;
 [/code]
+
+Example of use
+
+[code]
+$this->load->library('gearman_library');
+$this->gearman_library->gearman_client();
+$this->gearman_library->do_job_background('identifier',serialize($params));
+[/code]
