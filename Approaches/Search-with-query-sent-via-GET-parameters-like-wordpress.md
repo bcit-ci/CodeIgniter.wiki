@@ -1,4 +1,5 @@
 [[Category:Approaches]]
+[[Category:Search]]
 
 Advantages: you can bookmark your searches, and they show up in your history, etc. (I guess this is why wordpress uses it, or maybe its just convenient, whatever).
 
