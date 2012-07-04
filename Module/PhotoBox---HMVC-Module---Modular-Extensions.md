@@ -33,8 +33,8 @@ class Photobox extends Controller {
         // so concatenate here to get the proper path
        // detect if we are in module context
        // so this controller can be used out of module too
-    $mod_base = (defined('MODBASE')) ? MODBASE.__CLASS__.'/' : '';
-    $this->photo_dir = $mod_base.$this->photo_dir;
+        $mod_base = (defined('MODBASE')) ? MODBASE.__CLASS__.'/' : '';
+        $this->photo_dir = $mod_base.$this->photo_dir;
         $this->load->helper('file');
     }
     
