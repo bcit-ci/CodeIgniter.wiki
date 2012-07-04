@@ -114,7 +114,12 @@ Like any CI library, you can either autoload it:
 
 [b]configs/autoload.php[/b]
 
-[code]$autoload['core'] = array('phpsession');[/code]
+For CI 1.4.x
+[code]
+$autoload['core'] = array('phpsession');
+[/code]
+For CI 1.5.x because $autoload['code'] is deprecated in this version
+[code]$autoload['libraries'] = array('phpsession');[/code]
 
 Or, load it manually inside any controller method:
 
