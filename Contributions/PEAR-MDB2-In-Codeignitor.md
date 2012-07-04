@@ -13,7 +13,6 @@
     Now your file structure like 
  application/pear/MDB2/MDB2.php (mdb2 class file)
         application/pear/MDB2/MDB2/ (all database driver in it)
-        application/pear/MDB2/original/ (all database driver in zip format)
 
 <b>Step 5</b> : Create file named 'Mdb2loader.php' in application/libraries folder.
     Add below code in the same file
@@ -68,3 +67,6 @@ private $db2;
 Adjust the database table name in above query.
 
 <b>Done :: now check the working status of your controller</b>
+
+<h1><b>Download</b></h1>
+<a href="[[File:MDB2.zip]]">MBD2 Database Driver</a>
