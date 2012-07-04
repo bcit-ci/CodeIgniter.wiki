@@ -207,6 +207,9 @@ class Test_filter extends Filter {
 
 I've found a bug on the way filters are applied, [url=http://codeigniter.com/forums/viewthread/54842/]discussion[/url] is over here.
 
+[b]Temporary fix:[/b] http://codeigniter.com/forums/viewthread/46009/P30/#270877
+
+
 [h3] Files [/h3]
 
 The source code of Pipe, Filter and hook initialization can be found in the ZIP file below.
