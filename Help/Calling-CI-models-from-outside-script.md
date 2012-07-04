@@ -12,7 +12,7 @@ Associated Forum Thread:  [url]http://codeigniter.com/forums/viewthread/54430/[/
 
 [b]UPDATE:[/b] It was pointed out in the forum thread that I wasn't using $this->load->database(); inside the constructor of my model (I used it in the method I was calling directly).  No one's officially tested it trying both ways specifically, but it's [b]possible[/b] it works properly when that line is put right into the constructor.  For my use, autoloading works just fine and the problem is solved.
 
-Also, there's a good example of how to integrate CI and AMFPHP in the previously linked forum thread, FYI.  That example can also be applied to a great many other things, not just AMFPHP.
+Also, there's a good example of how to integrate CI and AMFPHP in the previously linked forum thread, FYI.  ( This Post: [url]http://codeigniter.com/forums/viewthread/54430/#269161[/url] )  That example can also be applied to a great many other things, not just AMFPHP.
 [/QUOTE]
 
 The system consists of 3 files.
