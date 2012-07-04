@@ -24,9 +24,9 @@ Brian Gottier
 
 This doesn't mean that Community Auth won't work for other versions of CI or PHP, but I haven't tested it yet.
 
-[h3]Download Site[/h3]
+[h3]Download[/h3]
 
-[url=http://auth.brianswebdesign.com]Community Auth[/url]
+[[File:Community_auth_v1.zip]]
 
 [h3]Wiki Categories[/h3]
 
