@@ -1,9 +1,8 @@
 [[Category:Help::ApacheConfig]]
 
-This article explains how to take away "index.php" from your CI application URLs. To quote the User Guide,
+This article explains how to take away "index.php" from your CI application URLs. However, it does NOT remove the need for Index.php, which is the CI front controller i.e. even though Index.php will not appear in the URL, it still needs to be present at the top level of your site (above the /system/ directory).  To quote the User Guide,
 
 [quote]You can easily remove this file by using a .htaccess file with some simple rules.[/quote]
-
 
 You need to perform the following steps to get this working:
 
