@@ -8,13 +8,13 @@ This library is an implementation of the [url=http://www.peters1.dk/webtools/php
 [b]My changes[/b]
 
 * Accepts data and labels as arrays
-* Allows TTF fonts in the labels (optional)[/red]
+* Allows TTF fonts in the labels (optional)
 * Handles direct stream output or save to file
 
 [h3]Requirements[/h3]
 
-* GD 2.0.1 or later to be installed
-* PNG Support enabled
+* GD 2.0.1 or later
+* PNG Support
 
 [h3]Output[/h3]
 
@@ -23,8 +23,7 @@ This library is an implementation of the [url=http://www.peters1.dk/webtools/php
 [h3]Controller[/h3]
 
 [code]
-// Load library
-$this->load->library('Piechart');
+$this->load->library('piechart');
 
 // Set variables etc
 $this->piechart->showLabel(true);
@@ -49,3 +48,7 @@ $layout['body'] .= '<img src="webroot/images/reports/'.$hash.'.png" />';
         
 $this->load->view('layout', $layout);
 [/code]
+
+[h3]Download[/h3]
+
+[[File:Piechart.zip]]
