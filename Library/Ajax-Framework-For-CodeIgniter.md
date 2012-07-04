@@ -216,6 +216,10 @@ At this point we are within within the  ajax server side scope, so we do not nee
 
 The word [b]Hello[/b] is passed through the ajax call parameter, and we make use of the ajax messaging api to display a success message in the middle screen. You may  use any of these messaging API functions:
 
+Each message function is per-configured to stay on the screen for three seconds, but you may change that with a second parameter, lets just 10 seconds:
+
+[code]$ajax->success($hello, 10);[/code]
+
 Try them.. one at a time.
 [code]
 $ajax->success($hello);
