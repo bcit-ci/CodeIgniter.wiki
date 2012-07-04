@@ -28,77 +28,77 @@ Now you can:
 class Authorization
 {
 
-    var $obj;
-    var $area;
-    var $auth_cookie_name;
-    var $remember_cookie_name;
-    var $userdata_cookie_name;
-    var $remembered_cookie_lifetime;
-    var $login_page;
-    var $control_string;
+var $obj;
+var $area;
+var $auth_cookie_name;
+var $remember_cookie_name;
+var $userdata_cookie_name;
+var $remembered_cookie_lifetime;
+var $login_page;
+var $control_string;
     
 
-    /**
-     * Constructor
-     *
-     * @access  public
-     * @param   string  name of the area
-     */  
-    function Authorization($area)
-    { 
-        $this->obj =& get_instance();
+/**
+ * Constructor
+ *
+ * @access  public
+ * @param   string  name of the area
+*/  
+function Authorization($area)
+{ 
+    $this->obj =& get_instance();
         
-        $this->area = $area;
-        $config = $this->obj->config->item($area);
+    $this->area = $area;
+    $config = $this->obj->config->item($area);
         
-        $this->auth_cookie_name = md5($config['auth_cookie_name']);
-        $this->remember_cookie_name = md5($config['remember_cookie_name']);
-        $this->userdata_cookie_name = md5($config['userdata_cookie_name']);
-        $this->remembered_cookie_lifetime = $config['remembered_cookie_lifetime'];
-        $this->login_page = $config['login_page'];
-        $this->control_string = $config['control_string'];
-    }
+    $this->auth_cookie_name = md5($config['auth_cookie_name']);
+    $this->remember_cookie_name = md5($config['remember_cookie_name']);
+    $this->userdata_cookie_name = md5($config['userdata_cookie_name']);
+    $this->remembered_cookie_lifetime = $config['remembered_cookie_lifetime'];
+    $this->login_page = $config['login_page'];
+    $this->control_string = $config['control_string'];
+}
     
 
-    /**
-     * Login user
-     *
-     * If the 'remember me' functionality is used 
-     * the lifetimes of the authorization cookies will be extended.
-     *
-     * @access    public
-     * @param    string  ID of the user
-     * @param    bool    true - use the 'remember me' functionality / 
-     *                           false - do not use the 'remember me' functionality
-     */        
-    function login($auth_id, $remember = false)
+/**
+ * Login user
+ *
+ * If the 'remember me' functionality is used 
+ * the lifetimes of the authorization cookies will be extended.
+ *
+ * @access    public
+ * @param    string  ID of the user
+ * @param    bool    true - use the 'remember me' functionality / 
+ *                           false - do not use the 'remember me' functionality
+ */        
+function login($auth_id, $remember = false)
+{
+    $encoded_auth_cookie = $this->obj->encrypt->encode($this->control_string . $auth_id);
+        
+    if ($remember)
     {
-        $encoded_auth_cookie = $this->obj->encrypt->encode($this->control_string . $auth_id);
-        
-        if ($remember)
+        set_cookie($this->auth_cookie_name, $encoded_auth_cookie, 
+            $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));        
+        set_cookie($this->remember_cookie_name, $this->obj->encrypt->encode($this->control_string), 
+            $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));
+        if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
         {
-            set_cookie($this->auth_cookie_name, $encoded_auth_cookie, 
-                $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));        
-            set_cookie($this->remember_cookie_name, $this->obj->encrypt->encode($this->control_string), 
-                $this->remembered_cookie_lifetime, $this->obj->config->item('cookie_domain'));
-            if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
-            {
-                set_cookie($this->userdata_cookie_name, $encoded_userdata,  $this->remembered_cookie_lifetime, 
-                    $this->obj->config->item('cookie_domain'));
-            }
-        }
-        else 
-        {
-            set_cookie($this->auth_cookie_name, $encoded_auth_cookie, $this->obj->config->item('sess_expiration'), 
+            set_cookie($this->userdata_cookie_name, $encoded_userdata,  $this->remembered_cookie_lifetime, 
                 $this->obj->config->item('cookie_domain'));
-            if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
-            {
-                set_cookie($this->userdata_cookie_name, $encoded_userdata,      $this->obj->config->item('sess_expiration'), 
-                    $this->obj->config->item('cookie_domain'));
-            }                
-            delete_cookie($this->remember_cookie_name, $this->obj->config->item('cookie_domain'));    
         }
     }
+    else 
+    {
+        set_cookie($this->auth_cookie_name,$encoded_auth_cookie, 
+            $this->obj->config->item('sess_expiration'), $this->obj->config->item('cookie_domain'));
+        if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
+        {
+            set_cookie($this->userdata_cookie_name,$encoded_userdata,
+                $this->obj->config->item('sess_expiration'), $this->obj->config->item('cookie_domain'));
+        }                
+        delete_cookie($this->remember_cookie_name, $this->obj->config->item('cookie_domain'));    
+    }
+}
 
 
     /**
