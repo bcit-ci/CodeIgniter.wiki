@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[url=https://github.com/tomcode/ci-german-language-set/zipball/v2.1.2]Version v2.1.2[/url] Version 2.1.2 same as Version 2.1.0
 [url=https://github.com/tomcode/ci-german-language-set/zipball/v2.1.1]Version v2.1.1[/url] Version 2.1.1 same as Version 2.1.0
 [url=https://github.com/tomcode/ci-german-language-set/zipball/v2.1.0]Version v2.1.0[/url] translated by tomcode
 [url=https://github.com/tomcode/ci-german-language-set/zipball/v2.0.3]Version v2.0.3[/url] translated by tomcode
