@@ -17,7 +17,7 @@ Rapyd is a set of components/classes that can help to develop CI applications "r
 Library: [url=http://tomcode.com/inside/code-igniter/userauth/userauth_0.9.2t52/
 ]UserAuth Mini-App
 [/url]
-Simple useage, User Management System. Access Control List (ACL) / Groups. Role based system, definable in config file 
+Simple useage, User Management System. Access Control List (ACL) Groups. Role based system, definable in config file 
 “Remember Me” with db backed cookies. User/Group Administration Management. UI, Tables and Forms are multi-lingual. Configurable, Inactive Login Expiration. Auto-install of required db tables. Supports table prefixes for db. 
 [url=http://codeigniter.com/forums/viewreply/232047/
 ]Forum
