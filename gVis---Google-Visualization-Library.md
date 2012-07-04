@@ -5,6 +5,12 @@ By no means is this  library complete, but it does provide a good framework of q
 
 For more information on Google Visualization: [url]http://code.google.com/apis/visualization/documentation/index.html[/url]
 
+<b>Updates</b>
+-1/29/2010
+Added set_colors() method.  Accepts strings or arrays of colors which can be color names or hexidecimal.  
+Example: 
+[code]$this->gvis->set_colors('Pink', '#00d600', 'd66800'); [/code]
+
 <b>Usage</b>
 Add the gVis Library to you "libraries" folder
 [url]http://codeigniter.com/wiki/f4c2769439b82eb6d6c285219445362b/[/url]
@@ -70,11 +76,12 @@ Generate your visualization:
 
 There are also optional parameters to be set:
 [code]
-    $this->gvis->set_height(number);    // default: 200
-    $this->gvis->set_width(number);        // default: 450 
+    $this->gvis->set_height(integer);    // default: 200
+    $this->gvis->set_width(integer);        // default: 450 
     $this->gvis->set_title('string');    // default: ''
     $this->gvis->set_is3D(boolean);        // default false
     $this->gvis->set_legend(string);    // default: right, options: top, bottom, left, right, none
+    $this->gvis->set_colors(string or array);   //default: ''
 [/code]
 
 There is still lots to be done on this.  I would like to add more validation for the different visualizations, and add more optional parameters.
