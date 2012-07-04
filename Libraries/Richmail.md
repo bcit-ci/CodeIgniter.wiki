@@ -54,3 +54,39 @@ $this->richmail->send();
   
 * Base64 caching speeds up attachment building about 2 times, but I'm not too
   happy about having to duplicate the whole Email::_build_message() method.
+
+* It does not currently appear to support two inline images with the same name correctly - solve this by making sure all images have unique filenames.
+
+[h3]Updated to work with CodeIgniter 1.5.3[/h3]
+This is the same class updated to work with Code Igniter 1.5.3
+[[File:MY_Email.php]]. 
+
+Just drop it into the /application/libraries directory and use as you would use the email class. The only really new thing is calling the inline function.
+
+[code]
+$this->load->library('email');
+$email_config = array
+(
+'mailtype'    => 'html',
+'multipart'    => 'related',
+'base64cache' => false
+);
+$this->email->initialize($email_config);
+
+// Since it subclasses CI_Email, this is all the same:
+$this->email->from('your@your-site.com', 'Your Name');
+$this->email->to('someone@some-site.com');
+$this->email->cc('another@another-site.com');
+$this->email->bcc('them@their-site.com');
+$this->email->subject('Email Test');        
+                
+// Load message like any CI view:
+$email_message = $this->load->view("email_message.html", array(), true);
+
+// Convert message to have images reference inline content-id's.
+$this->email->inline($email_message);
+
+// This is like Email again:
+$this->email->message($email_message);
+$this->email->send(); 
+[/code]
