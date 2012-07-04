@@ -10,7 +10,7 @@ What are you meant to do next?  [color=grey][i](Well, obviously you're meant to 
 
 You want to know the kinds of things that long-time CodeIgniter users set up on all their new installs.  These are the add-ons, the changes they make to config files and directory layouts.
 
-Basically you want to know what other people do, so you can pinch all the ideas that think will work for you.
+Basically you want to know what other people do, so you can pinch all the ideas that you think might work for you.
 
 [i][b]Important:[/b] this is [b]not[/b] a tutorial on setting up auth libraries, configuring specific plug-ins, and so on - that stuff is much better covered by the wiki pages specific to that auth library, or that plug-in.  This is much more a personal 'This is what I do after installing a clean CI environment and before I start doing Actual Stuff'.[/i]
 
@@ -37,4 +37,4 @@ Things you can expect to learn in here:
 
 
 
-[b][i][color=grey]probably don't want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.[/color][/i][/b]
+[b][i][color=grey]We probably [/i]don't[i] want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.[/color][/i][/b]
