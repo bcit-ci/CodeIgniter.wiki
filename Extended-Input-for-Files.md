@@ -6,6 +6,10 @@ Use $this->input->file&#40;"user_file"&#41;; to return an array of uploaded file
 
 Returned array includes remapped 'key' for ease of use as well as all appropriate $_FILES array key and value pairs.
 
+Note:
+The class prefix "SM_" and file name should be replaced with the appropriate configuration value ("subclass_prefix") in your config.php file.
+
+
 Usage:
 
 [code]
