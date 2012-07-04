@@ -22,13 +22,16 @@ The syntax in its very basic form is this:
 [code]$myArray = array (
     array(10, 'PHP', 'http://php.com'),
     array(32, 'MySQL', 'http://mysql.com'),
-    array(5, 'CSS', 'http://css.com')
+    array(5, 'CodeIgniter', 'http://codeigniter.com')
 );
 
 echo $this->taggly->cloud($myArray);[/code]
 
 You can get more complex by passing configuration parameters:
-[code]$configArray = array (
+[code]
+$matchTags = array ('PHP','CodeIgniter');
+
+$configArray = array (
     'min_font' => 20,
     'max_font' => 60,
     'html_start' => '<li>',
@@ -45,11 +48,11 @@ echo $this->taggly->cloud($myArray, $configArray);[/code]
 Taggly creates and returns links with defined sizes based on the data given in your array.
 
 An example output:
-[code]<a style="font-size: 21px" class="taggly" href="http://example.com" title="Hue">Hue</a>
+[code]<a style="font-size: 21px" class="taggly bold" href="http://example.com" title="PHP">PHP</a>
 <a style="font-size: 18px" class="taggly" href="http://example.com" title="Image Ready">Image Ready</a>
 <a style="font-size: 33px" class="taggly" href="http://example.com" title="Background">Background</a>
 <a style="font-size: 33px" class="taggly" href="http://example.com" title="CodeIgniter">CodeIgniter</a>
-<a style="font-size: 16px" class="taggly" href="http://example.com" title="Encode">Encode</a>
+<a style="font-size: 16px" class="taggly bold" href="http://example.com" title="CodeIgniter">CodeIgniter</a>
 <a style="font-size: 23px" class="taggly" href="http://example.com" title="Depth">Depth</a>
 <a style="font-size: 29px" class="taggly" href="http://example.com" title="Grafix">Grafix</a>
 <a style="font-size: 18px" class="taggly" href="http://example.com" title="Adobe">Adobe</a>[/code]
