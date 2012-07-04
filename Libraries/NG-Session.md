@@ -93,6 +93,7 @@ $this->table_user: tablename of table that holds the user / user_id's
 $this->field_user_id: name of the field that holds the user_id
 Note: Uses CI 1.6 activerecord syntax and PHP5 syntax 
 [code]
+
     /**
      * Validate login using credentials (typically email/password or username/password)
      * On succuess it sets the user_id field in the session userdata and returns the user object
