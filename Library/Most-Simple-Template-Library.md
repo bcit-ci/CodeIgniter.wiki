@@ -2,6 +2,6 @@
 [[Category:Libraries::Template Engines]]
 
 
-<code php>
+[code]
 $this->load->view('about', $data);
-</code>
+[/code]
