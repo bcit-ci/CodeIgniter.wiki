@@ -1,7 +1,7 @@
 [[Category:Libraries]]
 [[Category:Libraries::Template Engines]]
 
-[bold](abandoned code)[/bold]
+[b](abandoned code)[/b]
 
 [size=4]Introduction[/size]
 
