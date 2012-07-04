@@ -280,3 +280,8 @@ $config['postVar'] = 'page'; //Post variable to send (this pagination query stri
 $this->pagination->initialize($config);
 print $this->pagination->create_links();
 </code>
+
+=========
+NOTES
+=========
+This pagination uses an element id named 'response' to show the ajax callback. You can make div element with that id name or modify the class. Check a function named   'my_link_to_remote' and feel free to modify the ajax options.
