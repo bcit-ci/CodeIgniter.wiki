@@ -121,9 +121,11 @@ There are some other [url="/wiki/Oracle:Known_Issues/"]Known Issues with Oracle[
 
 [h3]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/h3]
 
-[i]Short answer[/i] - you probably want to [url="/user_guide/general/core_classes.html"]extend the core Controller[/url], so do a search in the forums for '[b]MY_Controller[/b]', or check out the section covering this on the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]different Approaches Guide[/url] page.
+[i]Short answer[/i] - you probably want to [url="/user_guide/general/core_classes.html"]extend the core Controller[/url], so do a search in the forums for '[b]MY_Controller[/b]', or check out the section covering this on the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]different Approaches Guide[/url] page.  This works well when you want to seamlessly introduce data into the CI superobject ($this-> ...).
 
-It is also covered by the next section (on nested templates, view partials etc) which in turn contains many links into the forums - this will provide a wealth of alternative approaches.
+[i]Less short answer[/i] - in very general terms, if you want to call a function that doesn't require access to the CI superobject, then you probably want a Helper (and you probably want to autoload it).  If you want some functions that needs database access to a small number of tables, and is likely to be used through many controllers, you might be best with an autoloaded Model.
+
+[i]Longer answer[/i] - this is also covered by the next section (on nested templates, view partials etc) which in turn contains many links into the forums - this will provide a wealth of alternative approaches.
 
 It is also asked frequently (hence its presence here - duh!) on the forums -- about once every 36 hours on average, usually prefaced with the lie [i]'I couldn't find anything about how to do this...'[/i].  You're advised (read strongly encouraged) to use the forum search feature and [b]Search in Titles Only[/b] for the words 'header' and 'footer'.
 
