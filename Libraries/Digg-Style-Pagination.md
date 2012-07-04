@@ -333,7 +333,7 @@ function init_paginate ($cur_page_seg, $total_rows, $per_page_val, $per_page_seg
     $obj->load->library('pagination');
     
     //pagination setup
-    echo $per_page_val;
+    //echo $per_page_val;
     $pbase_url = $pbase_url."/".$per_page_val;
     $config['base_url'] = $pbase_url;
     $config['total_rows'] = $total_rows;
