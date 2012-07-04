@@ -144,3 +144,17 @@ RewriteEngine On
 RewriteCond %{REQUEST_URI} !^(/index\.php|/img|/js|/css|/robots\.txt|/favicon\.ico)
 RewriteRule ^(.*)$ /index.php/$1 [L]
 </IfModule>[/code]
+
+[h2]Configuring mod_rewrite and virtual hosting with Apache 2.2[/h2]
+
+[code]<VirtualHost *>
+        ServerName www.mydomain.com
+        DocumentRoot /path/to/ci/directory
+        <Directory /path/to/ci/directory>
+                RewriteEngine On
+                RewriteBase /
+                RewriteCond %{REQUEST_FILENAME} !-f
+                RewriteCond %{REQUEST_FILENAME} !-d
+                RewriteRule ^(.*)$ index.php/$1 [L]
+        </Directory>
+</VirtualHost>[/code]
