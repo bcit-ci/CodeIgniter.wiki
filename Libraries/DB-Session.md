@@ -2,7 +2,7 @@ Code Igniter bundles a session class, working with cookies. Unfortunately, this 
 
 [h3]1/ Using the class[/h3]
 
-This class works with the new CodeIgniter v1.4 !
+This class works with the new CodeIgniter v1.4 ! (and 1.5)
 
 The usage is the same as the bundled Code Igniter session class. So you use it like :
 
@@ -48,6 +48,8 @@ Just get the zip [[File:db_sessions.zip]] .
 Move the file DB_Session.php in your "application/libraries" directory, and the file init_db_session.php inside you "application/init" directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
 
 [code]$autoload['core'] = array('database','db_session');[/code]
+
+For CI 1.5 name the library Session.php and change the class Session and the constructor function Session. Then of course autoload or load session.
 
 [h3]5/ Inside working[/h3]
 
