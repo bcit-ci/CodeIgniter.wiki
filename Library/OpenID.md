@@ -1,5 +1,9 @@
 [[Category:Library::Community]] | [[Category:Library::OpenID]]
 
+** Move documentation is required to get this fully working, come members in the forum has mentioned that adding & and ? into the URI is a requirement, by default CI only allows: 
+[code]$config['permitted_uri_chars'] = 'a-z 0-9~%.:_\-';[/code]
+
+Also you need to download the OpenID package from: http://www.openidenabled.com/php-openid/
 
 Download: [[File:OpenID-Library.zip]]
 
