@@ -4,7 +4,7 @@ PHPlot is a graph library for dynamic scientific, business, and stock-market cha
 
 <a href="http://phplot.sourceforge.net/">Official site</a>
 
-
+<b>Instructions</b>
 Here are the following things need to be done in order to integrate PHPlot with CI:
 
 1) Download PHPlot source package from the official site,extract the downloaded file
@@ -244,7 +244,7 @@ Here are the following things need to be done in order to integrate PHPlot with 
 
 5) Create the controller file named graphtest.php , as follows :
 
-graphtest.php
+<b>graphtest.php</b>
 
 [code]
 &lt;?php 
@@ -352,7 +352,7 @@ graphtest.php
 
 6) Create the new file named graph_index.php, place in view directory, for output purpose with the following contents:
 
-graph_index.php
+<b>graph_index.php</b>
 
 [code]
 <h2>&lt;?=$title?&gt;</h2>
