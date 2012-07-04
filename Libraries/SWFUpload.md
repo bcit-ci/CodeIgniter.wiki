@@ -17,3 +17,6 @@ In you mimes.php file, add 'application/octet-stream' for all allowed image form
 'jpe'    =>    array('image/jpeg', 'image/pjpeg', 'application/octet-stream'),
 'png'    =>    array('image/png',  'image/x-png', 'application/octet-stream'),
 [/code]
+
+- Slith
+The Seventh Letter/Iron Eye
