@@ -48,7 +48,7 @@ Project repository:
 [url]https://sourceforge.net/projects/tankauth/[/url]
 
 
-Original forum thread:
+Forum discussion:
 [url]http://codeigniter.com/forums/viewthread/110993/[/url]
 
 
