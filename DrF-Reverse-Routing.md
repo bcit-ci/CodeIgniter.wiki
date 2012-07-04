@@ -52,7 +52,6 @@ system/application/helpers/MY_url_helper.php
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
-
 /**
  * DrF Reverse Routing
  *
