@@ -1,4 +1,4 @@
-FLV Player Class to play the video flash on your application.
+FLV Player Class to play the video flash on your application, by http://www.dwi.web.id/.
 Download here: http://www.dwi.web.id/public/shared/ci_flv_player.zip
 
  *--------------------------------------------------------------------------------------------------------
