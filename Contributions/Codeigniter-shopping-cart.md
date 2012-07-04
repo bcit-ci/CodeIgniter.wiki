@@ -1,5 +1,9 @@
 [[Category:Libraries::External]]
+<h5>Related articles</h5>
+<h6><a href="http://www.okadadesign.no/blog/?p=665">Codeigniter shopping cart v1.1 updates Part 1</a></h6>
+<h6><a href="http://www.okadadesign.no/blog/?p=677">Codeigniter shopping cart v1.1 updates Part 2</a></h6>
 
+<h1>Codeigniter shopping cart v0.9</h1>
 <h2>Background and Credits</h2>
 I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452/ref=sr_1_2?ie=UTF8&s=books&qid=1257891007&sr=8-2">"Professional Codeigniter" by Mr. Thomas Myer.</a>
 
