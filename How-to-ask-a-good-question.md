@@ -1,5 +1,7 @@
 [color=green] (You should read this before venturing into the [url=/forums]Forums[/url] for the first time.)[/color].
 
+ 
+ 
 
 
 You may have been taught at school that there's no such thing as a stupid question - if so, it'll come as something of a shock to learn that stupid questions do exist.  The CI Forums are full of stupid questions, as it happens.
