@@ -623,4 +623,4 @@ class Excel_reader
 ?&gt;
 [/code]
 
-Please post any feedback to this thread: http://www.codeigniter.com/forums/viewthread/2766/
+Please post any feedback to this thread: [url=http://www.codeigniter.com/forums/viewthread/2766/]http://www.codeigniter.com/forums/viewthread/2766/[/url]
