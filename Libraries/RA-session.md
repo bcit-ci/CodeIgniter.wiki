@@ -2,7 +2,7 @@
 
 [[Category:Libraries::Session]]
 A session library from systemsos;
-Version 2.2 - Updated 21/02/2008 Working
+Version 2.3 - Updated 26/02/2008 Working (better even)
 
 Welcome to RA_Session, using native PHP sessions and two great features.
 
@@ -70,6 +70,9 @@ $this->ra_session->sess_id()        //Returns the Native Session ID
 
 If you wish to use the Persistant Session option - you should consider having your  $sess_length (at the top of this file, or set in your config.php file) to 0. Zero defaults to close this session on browser exit.  Anything higher and you'll get some unexpected results.
 
+****ChangeLog V2.3
+Joe_Archer from the community forums pointed out a problem in the code not session destroy function not working.  Nailed down to an improper use of testing for NULL and '' (should be === or is_null rather than to check for == NULL).  Thanks Joe.
+
 ****ChangeLog V2.2
 * Added flash session abilities from orginal session library
 ****
@@ -97,20 +100,13 @@ If you wish to use the Persistant Session option - you should consider having yo
  * @package    RA_Session
  * @author        Darren Nolan - Rapid Hosting
   * @link        http://www.rapidhosting.com.au
- * @since        Version 2.1
+ * @since        Version 2.3
 *
 * Native PHP Session library
 * including two main features
 * Persistant Login (Able to set the session length on a per session basis)
 * Remember Me (Set 1 variable to remember, normally a username)
 *
-* Update-Log
-* Version 2.1
-* Session expiry is renewed each time a new page is loaded (Reduces the need for a regnerate session function to be run)
-* Cookie for persistant session now reflects your base session name with _persist
-* Code was cleaned up (there were a few 1=1 statements)
-* Productive comments Added
-* Less coffee was drank - although was not completed remove.  I make no warrenty against coffee stains found in this code
 */
  
 class RA_Session {
@@ -246,6 +242,9 @@ class RA_Session {
         //Destroy the Session Array
         $_SESSION = array();
         
+        //Destroy the userdata array - in case any further calls after the destory session is called, "stale" information is not called upon.
+        $this->userdata = array();
+        
         //Complete the session destory process by calling PHP's native session_destroy() function
         session_destroy();
     }
@@ -311,19 +310,21 @@ class RA_Session {
         //Set the "Remember Me" cookie name
         $cookie_name = $this->sess_name . '_remember';
         
-        if ($remember_me == FALSE) {
+        if ($remember_me === FALSE) {
             //Destroy the "Remember Me" setting
             setcookie($cookie_name, '', time()-42000);
             return FALSE;
-        } elseif ($remember_me =='' OR $remember_me == NULL) {
+        }
+        if ($remember_me === '' OR $remember_me === NULL) {
             //Return the value of the "Remember Me" setting
             if (isset($_COOKIE[$cookie_name])) {
                 return $this->_ra_decode($_COOKIE[$cookie_name]);
             }
-        } else {    
-            setcookie($cookie_name, $this->_ra_encode($remember_me), (time() + (60*60*24*365)), '/');
-            return TRUE;
         }
+
+        //We must be setting the remember me setting
+        setcookie($cookie_name, $this->_ra_encode($remember_me), (time() + (60*60*24*365)), '/');
+        return TRUE;
     }
     
     function persistant_session ($time_to_stay_active = NULL)
@@ -345,7 +346,7 @@ class RA_Session {
         //Set the "Persistant Session" cookie name
         $cookie_name = $this->sess_name . '_persist';
         
-        if ($time_to_stay_active == '' OR $time_to_stay_active == NULL) {
+        if ($time_to_stay_active === '' OR $time_to_stay_active === NULL) {
             //Return the length of the Persistant Session setting
             if (isset($_COOKIE[$cookie_name])) {
                 //Persistant Session setting exists, return the value
@@ -354,7 +355,9 @@ class RA_Session {
                 //Persistant Session setting does not already exist, return FALSE
                 return FALSE;
             }
-        } elseif ($time_to_stay_active == FALSE) {
+        } 
+        
+        if ($time_to_stay_active === FALSE) {
             //Destory the Persistant Session setting (next page load will give the user the default session expiry)
             $this->sess_length = 0;
             setcookie($cookie_name, $this->_ra_encode('0'), time() - 42000, '/');
@@ -362,25 +365,29 @@ class RA_Session {
             //Return FALSE (the current setting)
             return FALSE;
         
-        } elseif (is_numeric($time_to_stay_active)) {
-            //If we have a valid number, set the Persistant Session setting
-            $this->sess_length = $time_to_stay_active;
-            setcookie($cookie_name, $this->_ra_encode($time_to_stay_active), time() + $time_to_stay_active, '/');
-            
-            return $time_to_stay_active;
-        } elseif ($time_to_stay_active==TRUE) {
+        }
+        
+        if ($time_to_stay_active === TRUE) {
             //Remember this session for 2 years
             $this->sess_length = (60 * 60 * 24 * 365 * 2);
             setcookie($cookie_name, $this->_ra_encode($this->sess_length), (time() + $this->sess_length), '/');
             
             return $this->sess_length;
-        } else {
-            //Unable to determine correct setting - destory Persistant Session setting
-            $this->sess_length = 0;
-            setcookie($cookie_name, $this->_ra_encode('0'), time() - 42000, '/');
-            
-            return FALSE;
         }
+        
+        if (is_numeric($time_to_stay_active)) {
+            //If we have a valid number, set the Persistant Session setting
+            $this->sess_length = $time_to_stay_active;
+            setcookie($cookie_name, $this->_ra_encode($time_to_stay_active), time() + $time_to_stay_active, '/');
+            
+            return $time_to_stay_active;
+        }
+        
+        //Unable to determine correct setting - destory Persistant Session setting
+        $this->sess_length = 0;
+        setcookie($cookie_name, $this->_ra_encode('0'), time() - 42000, '/');
+            
+        return FALSE;
     }
     
     function regenerate_session ($session_id = '')
@@ -416,7 +423,7 @@ class RA_Session {
         ini_set('session.cookie_lifetime', $this->sess_length);
         
         //Check if we need to generate a new Session ID, define the Session ID or leave the current Session ID in tact.
-        if ($session_id == '' OR $session_id == NULL) {
+        if ($session_id === '' OR $session_id === NULL) {
             //Session ID is blank, give them their old Session ID
             session_id($saved_session_id);
         } elseif (strtoupper($session_id == 'NEW')) {
@@ -486,10 +493,6 @@ class RA_Session {
         return $value;
     }
     
-
-//BELOW CODE FOR FLASHDATA DIRECT FROM CI SOURCE
-//NOT MY PERSONAL WORK.
-
         // ------------------------------------------------------------------------
 
     /**
