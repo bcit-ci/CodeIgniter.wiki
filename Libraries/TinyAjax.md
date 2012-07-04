@@ -18,7 +18,6 @@ $obj =& get_instance();
 $obj->tinyajax = new TinyAjax();
 $obj->tinyajax->setScriptPath('../../js');
 $obj->tinyajax->setRequestType('post');
-$obj->ci_is_loaded[] = 'tinyajax';
 
 ?&gt;[/code]
 
