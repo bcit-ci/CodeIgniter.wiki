@@ -1,27 +1,18 @@
-<ul>
-<li>Admin featuers
-  <ol>
-<li>CRUD weeks</li>
-<li>CRUD date</li>
-<li>CRUD trainers/teachers</li>
-<li>Sorting by type whose names are given by colors </li>
-<li>CRUD bookings </li>
-<li>Booking details by course</li>
-<li>Youtube url input to show video</li>
-</ol>
- </li>
-<li>Front-end features
-<ol>
-<li>Student/customer login</li>
-<li>Modal for course details and video</li>
-<li>Individual Booking display</li>
-<li>Total booking number display</li>
-<li>Booking control </li>
+* Admin featuers
+         1. CRUD weeks
+         2. CRUD date
+         3. CRUD trainers/teachers
+         4. Sorting by type whose names are given by colors
+         5. CRUD bookings
+         6. Booking details by course
+         7. Youtube url input to show video
+    * Front-end features
+         1. Student/customer login
+         2. Modal for course details and video
+         3. Individual Booking display
+         4. Total booking number display
+         5. Booking control
 
-</ol>
-</li>
-
-</ul>
 
 You can play around with the demo. The demo will be reset every thirty minutes.
 <div class="clearboth">&nbsp;</div> 
