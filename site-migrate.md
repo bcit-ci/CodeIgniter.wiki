@@ -68,9 +68,10 @@ class Site_migrate_base extends CI_Controller {
             $view_file = (is_dir($server_path_to_view.$view_file)) ? $view_file.'/'.$this->default_view_and_method : $view_file;
             // change the current working directory
             // to support relative include/require paths
-            chdir(dirname($server_path_to_view.$view_file));
+           // 20110625 removed chdir() for temporary compatibility with CI2
+           // chdir(dirname($server_path_to_view.$view_file));
             $this->load->view($view_file);
-            chdir(dirname(FCPATH));
+            //chdir(dirname(FCPATH));
         }
     }
     
