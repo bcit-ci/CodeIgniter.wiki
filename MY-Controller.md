@@ -176,6 +176,6 @@ More often you would use a MY_Controller for 'on-every-page-load' activities lik
  [b]o[/b] calling models to retrieve database information,
  [b]o[/b] setting / retrieving Session data,
  [b]o[/b] applying an authentication layer - often tied in with Session data,
- [b]o[/b] generating common view partials (headers, footers, menus).
+ [b]o[/b] generating [url=http://www.designerevaluation.com/web-design/]Web Design[/url] [url=http://www.designerevaluation.com/logo-design/]Logo Design[/url] common view partials (headers, footers, menus).
 
 As an example of the last one there, have a read of Jedd's [url="/wiki/Header_and_Footer_and_Menu_on_every_page_-_jedd/"]header, footer and menu on every page[/url] article.
