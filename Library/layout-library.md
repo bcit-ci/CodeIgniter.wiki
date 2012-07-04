@@ -12,10 +12,15 @@ class Layout
     var $obj;
     var $layout;
     
-    function Layout($layout)
+    function Layout($layout = "layout_main")
     {
         $this->obj =& get_instance();
         $this->layout = $layout;
+    }
+
+    function setLayout($layout)
+    {
+      $this->layout = $layout;
     }
     
     function view($view, $data=null, $return=false)
