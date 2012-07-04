@@ -17,7 +17,7 @@ Example:
 &lt;?php
 class Blog extends Controller {
 
-    function blog()
+    function Blog()
     {
         parent::Controller();   
     }
