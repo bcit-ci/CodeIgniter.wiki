@@ -80,10 +80,10 @@ echo shortify('long_url','service',html_hyperlink);
 
 'long_url' is the URL that needs to be made shorter. 'Service' is the service you want to use. You can use the following names:
 
-  * TinyURL : 'tinyurl'
-  * Tr.im : 'tr.im'
-  * Is.gd : 'is.gd'
-  * U.nu: 'u.nu'
+  * [b]TinyURL[/b] : 'tinyurl'
+  * [b]Tr.im[/b] : 'tr.im'
+  * [b]Is.gd[/b] : 'is.gd'
+  * [b]U.nu[/b] : 'u.nu'
 
 The last parameter is set to FALSE by default, changing this to TRUE will return the URL as an HTML hyperlink using the following format:
 
@@ -97,7 +97,9 @@ For example:
 <a href="http://is.gd/2" title="Shorter URL using is.gd">http://is.gd/2</a>  
 [/code]
 
-A screenshot with an example on how to use the plugin can be seen here: http://i41.tinypic.com/8zqukw.jpg
+A screenshot with an example on how to use the plugin can be seen here: 
+
+http://i41.tinypic.com/8zqukw.jpg
 
 [h2]Download[/h2]
 
