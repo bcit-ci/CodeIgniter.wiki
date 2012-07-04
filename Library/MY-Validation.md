@@ -174,5 +174,21 @@ class MY_Validation extends CI_Validation
         }        
     }
     
+    /**
+     * Single Space
+     *
+     * - converts multiple spaces to one space
+     * 
+     * eg. "a      b" -> "a b"
+     *
+     * @access    public
+     * @param    string
+     * @return    bool
+     */
+    function single_space($str)
+    {
+        $_POST[$this->_current_field] = preg_replace('/  +/', ' ', $str);
+    }
+
 }
 [/code]
