@@ -13,7 +13,7 @@ $output  = $this->load->view('your_view', 'your_data', true);
 $output .= $this->load->view('your_other_view', 'your_other_data', true);
 $output .= $this->load->view('your_last_view', 'your_last_data', true);
 
-echo $output;
+$this->output->set_output($output);
 [/code]
 
 As you can see, all the View calls are assigned to the $output variable. Also, *every* View call must have that last bit of TRUE at the end, like so:
@@ -25,7 +25,7 @@ $output  = $this->load->view('your_view', 'your_data', true);
 $output .= $this->load->view('your_other_view', 'your_other_data', true);
 $output .= $this->load->view('your_last_view', 'your_last_data', true);
 
-echo $output;
+$this->output->set_output($output);
 [/code]
 
 Incorrect:
@@ -35,7 +35,7 @@ $output  = $this->load->view('your_view', 'your_data');
 $output .= $this->load->view('your_other_view', 'your_other_data');
 $output .= $this->load->view('your_last_view', 'your_last_data');
 
-echo $output;
+$this->output->set_output($output);
 [/code]
 
 Also, the first View call must have [code]$output = [/code] before it. Then the View calls after the first one, have to have [code]$output .=[/code] before them.
@@ -48,7 +48,9 @@ $output .= $this->load->view('your_other_view', 'your_other_data', true);
 $output .= $this->load->view('your_last_view', 'your_last_data', true);
 
 $this->output->set_output($output);
+
 ... your output parsing, caching, etc code here ...
+
 [/code]
 
 [h3]Method 2 - Embedding views[/h3]
