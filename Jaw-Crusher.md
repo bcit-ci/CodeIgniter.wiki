@@ -1,0 +1,6 @@
+[url=http://www.unisbm.com]Jaw Crusher[/url] Overview
+Jaw Crusher is one of the main types of primary crushers in a mine or ore processing plant and also is one of the most widely used crushing equipment in mining industry. This series of jaw crusher can reach the crushing ratio of 4-6 and the shape of final product is even. Because it is primary crusher, Jaw crusher is designed for long life service with minimum maintenance for hard, tough, abrasive material and overload high capacity.
+Jaw Crusher Parts 
+Jaw crusher mainly consists of two jaw plates, one is fixed jaw plate, the other is movable jaw plate. In addition, there are flywheel, toggle plate whose application is to protect jaw plate, and tension rod used to adjust the size of discharging open to meet different jaw crusher need.
+Jaw Crusher Application
+Jaw Crusher can be used in mining, metallurgical industry, construction, road and railway building, conversancy, chemistry, etc. In these industryes Jaw crusher is widely applied to crush high hardness, mid hardness and soft rocks and ores such as slags, construction materials, marble, etc.,whose pressure resistance strength is under 200Mpa.
