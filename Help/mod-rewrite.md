@@ -25,6 +25,15 @@ Create a new file named .htaccess and put it in your web directory
     RewriteRule ^(.*)$ index.php/$1 [L]
 </IfModule>
 
+<IfModule !mod_rewrite.c>
+    # If we don't have mod_rewrite installed, all 404's
+    # can be sent to index.php, and everything works as normal.
+    # Submitted by: ElliotHaughin
+
+    ErrorDocument 404 /index.php
+</IfModule>
+
+
 Notes for Windows User:
 To create this file you must go to command prompt and type:
 copy con .htaccess [Enter]
