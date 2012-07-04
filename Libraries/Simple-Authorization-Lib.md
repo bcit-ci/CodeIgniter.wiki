@@ -278,7 +278,7 @@ function get_encoded_userdata($verify = false)
  * @param   string  the key of the item in the userdata array
  * @return  mixed   string - the value of the item / 
  *                  false - if the userdata array is incorrect or when 
- *                            the specified item does not exist
+ *                          the specified item does not exist
  */        
 function get_userdata_item($key)
 {
