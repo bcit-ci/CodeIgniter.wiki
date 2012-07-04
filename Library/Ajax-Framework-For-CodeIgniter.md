@@ -292,6 +292,24 @@ Using the same [b]Hello[/b] Application, we'll create recursive ajax requests, e
 The above example will trigger ajax requests to the same method, recursively every 5 seconds. 
 
 
+<h2>Update Containers</h2>
+
+You can update any div, span containers or text/HTML elements on the page using the update(); function.
+
+<h3>Example</h3>
+application/response/test.php
+[code]class controller_test extends CI_Controller {
+
+    function test()
+    {
+        $ajax  = ajax();
+
+        $ajax->update("Div_id","html here");
+    }
+
+}
+[/code]
+
 
 <h2>Overlays</h2>
 
