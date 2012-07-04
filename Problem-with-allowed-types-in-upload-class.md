@@ -4,6 +4,8 @@ I looked into Upload class, specifically is_allowed_filetype method. I found tha
 
 There are two solutions:
 
-1. rewrite allowwed types so that images extensions will be at the end ('iso|dmg|zip|rar|doc|docx|xls|xlsx|ppt|pptx|csv|ods|odt|odp|pdf|rtf|sxc|sxi|txt|exe|avi|mpeg|mp3|mp4|3gp|gif|jpg|jpeg|png')
+1. rewrite allowed types so that images extensions will be at the end ('iso|dmg|zip|rar|doc|docx|xls|xlsx|ppt|pptx|csv|ods|odt|odp|pdf|rtf|sxc|sxi|txt|exe|avi|mpeg|mp3|mp4|3gp|gif|jpg|jpeg|png')
 
 2. download my correct file MY_Upload class - I added one "if", that check file_type by calling method is_image.
+
+[[File:MY_Upload.zip]]
