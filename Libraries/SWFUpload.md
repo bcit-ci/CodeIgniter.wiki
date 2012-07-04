@@ -4,7 +4,7 @@
 
 Here is how to implement SWFUpload with CI 1.5x
 
-In your controller, specify "Filedata" as the field name in the do_upload function:
+In your controller, pass "Filedata" as the name value for the do_upload function:
 
 [code]
 $this->upload->do_upload('Filedata')
