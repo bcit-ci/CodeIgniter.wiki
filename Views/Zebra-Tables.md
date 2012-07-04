@@ -1,3 +1,5 @@
+[[Category:Views]]
+
 Zebra tables is a term used to describe tables that have alternating row colours:
 
 [img]http://alistapart.com/d/stripedtables/itunes.png[/img]
