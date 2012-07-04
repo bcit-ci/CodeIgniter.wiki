@@ -7,7 +7,7 @@ This is a solution for people that are looking for a way to keep associated mode
 [h2]Installation[/h2]
 First of all you should go ahead and grab yourself a copy of the [[File:Modular_Separation_2.3.zip | MY_Config, MY_Language, MY_Loader and MY_Router files]].
 
-When you are done grabbing, you should place both files in your [i]/application/libraries/[/i] folder.
+When you are done grabbing, you should place all the files in your [i]/application/libraries/[/i] folder.
 
 Finally, you must create the directory [i]/modules/[/i] in your [i]/application/[/i] folder.
 
