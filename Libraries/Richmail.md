@@ -20,7 +20,7 @@ where to put the files...
 Usage example:
 --------------
 [code]
-
+;
 // Load Richmail library instead of 'email':
 $this->load->library('richmail');
 
