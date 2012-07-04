@@ -25,9 +25,7 @@ The callback function in users_model
 
 [/code]
  
-This is a more advanced version of the previous callbacks into models extension.
-You must pass the calling object to the Validation class 
-ie: $this->validation->run($this);
+This is a more advanced version of the previous callbacks into models extension. You must pass the calling object to the Validation class. ie: $this->validation->run($this);
  
 application/libraries/MY_Validation.php
 [code]
