@@ -39,11 +39,13 @@ The output of the above will be:
 //output would be
 <div class="vcard">
     <a href="http://yoursite.com" class="fn n">
+        <img src="/images/your_photo.png" alt="avatar" class="photo" />
         <span class="given-name">Firstname</span>
         <span class="additional_name">Middlename</span>
         <span class="family_name">Lastname</span>
     </a>
     <div class="org">OrganizationName</div>
+    <div class="title">title</div>
 <a class="email" href="mailto:email@yoursite.com">email@yoursite.com</a>
     <div class="adr">
         <div class="street-address">123 Street</div>
