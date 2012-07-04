@@ -30,7 +30,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 [b]ChangeLog:[/b]
 [quote][url]http://code.google.com/p/ajax-framework-for-codeigniter/source/browse/trunk/CHANGELOG.txt[/url][/quote]
 
-<h3>Key Points</h3>
+<h3>Ajax Framework Key Points</h3>
 
 * Lightweight > 100kb
 * 100% Ajax
