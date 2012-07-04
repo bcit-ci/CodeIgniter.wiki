@@ -158,3 +158,5 @@ from now you can initialize your FCK-editor like this:
         $this->fckeditor->initialize($FCK_config);
 
 [/code]
+
+updated by Jaapio
