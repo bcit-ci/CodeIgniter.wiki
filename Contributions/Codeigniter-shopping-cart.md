@@ -1,4 +1,6 @@
-[[Category:Libraries::External]]
+[h3]Wiki Categories[/h3]
+[[Category:Applications::E-Commerce]]
+[[Category:Contributions::Applications::E-Commerce]]
 <h3>Related articles</h3>
 
 <p><a href="http://www.okadadesign.no/blog/?p=956">Codeigniter shopping cart v1.1 Part 4: pages module</a></p>
