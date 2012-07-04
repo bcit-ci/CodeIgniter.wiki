@@ -1,4 +1,4 @@
-[[Category:Libraries::HTML Table Extension]]
+[[Category:Libraries::HTML]]
 
 
 [h3]Introduction[/h3]
