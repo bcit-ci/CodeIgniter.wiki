@@ -1,8 +1,14 @@
+[[Category:Libraries]]
+
+This library was built to ease the use of the PHP DOM object. I found it too tedious to always be writing this:
+
+
+
 Here is an extension for the Output Library that aims to retrieve cached file contents and let you do fragment caching.
 
 You just have to create a file called MY_Output.php in the system/application/libraries folder and put this code in the file :
 
-
+[CODE]
 &lt;?
 
 class MY_Output extends CI_Output {
@@ -45,11 +51,16 @@ class MY_Output extends CI_Output {
 }
 
 ?&gt;
+[/CODE]
 
 Then the usage is pretty simple. Imagine you've called the $this->output->cache(); function from the sample_controller, within the sample_method, then you would access this fragment this way:
 
+[CODE]
 http://www.yoursite.com/sample_controller/sample_method/
+[/CODE]
 
 Then you can use the new get_cached_file function to get the cached contents of this page. And you can do it this way:
 
+[CODE]
 $this->output->get_cached_file&#40;'sample_controller/sample_method'&#41;;
+[/CODE]
