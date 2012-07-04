@@ -87,6 +87,8 @@ application/response/test.php
 [/code]
 You may use your ajax controller the same way you would use any other CI controller including the creation of any dependencies.
 
+You may also name use the "_" keyword instead of "controller_", in this  case would be "_test", the keyword is to avoid name conflicts. You may also Name the class simply "test". 
+
 
 <h2>Passing Parameters</h2>
 
