@@ -15,7 +15,10 @@ class MY_Validation extends CI_Validation
     {
         parent::CI_Validation();
     }
-    
+    /**
+    * numeric rules
+    *
+    */
     function greater_than($str,$min)
     {
         if(!is_numeric($str)){ return false; }
@@ -27,7 +30,11 @@ class MY_Validation extends CI_Validation
         if(!is_numeric($str)){ return false; }
         return $str < $max;
     }
-    
+    /*
+    *  checkbox rules
+    *
+    * use with required rule
+    */
     function equal_to($str,$eq)
     {
         if(!is_numeric($str)){ return false; }
@@ -43,12 +50,37 @@ class MY_Validation extends CI_Validation
     {
         return count($str) >= $min;
     }
-    
+    /**
+    *  email rules
+    *
+    */
+    function domain_email($str,$params)
+    {
+        $parts = explode("@", $str);
+        $domain = $parts[1];
+        $allowed_array = explode(',',$params);
+        return in_array($domain, $allowed_array);
+    }
+    /**
+    *   general rules
+    *
+    */
     function exact_count($str,$eq)
     {
-        return count($str) == $eq;
+       if(is_string($str))
+       { 
+           return (strlen($str) == $eq)?true:false;
+       }
+       else
+       {
+          return count($str) == $eq;
+       }
     }
-
+    
+    /*
+    *  set fields alternative
+    *
+    */
     function set_fields($data = '', $field = '', $separator = '_') {    
         if ($data == '') {
             if (count($this->_fields) == 0 && count($this->_rules) == 0) {
