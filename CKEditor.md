@@ -8,7 +8,7 @@ Place the entire ckeditor folder into the CodeIgniter’s system/plugins folder.
 
 Download and place the ckeditor_helper.php file into the CodeIgniter’s system/application/helpers folder.
 
-[[File:CKEditor.zip]]
+[[File:CKEditor-1.2.zip]]
 
 [h3]The controller[/h3]
 [code]
