@@ -1,7 +1,13 @@
-[[Category:Wiki]]
+Welcome to the CodeIgniter Wiki!
+
+Search, browse, add, subscribe to the feeds; the wiki is yours to use to add to your own knowledge and share your knowledge with others!
+
+The wiki is intended as a source of contribution for the members, and by the members.  Articles are added, categorized, and modified by the community, with only light moderation by EllisLab staff.
+
+We encourage you to post your tutorials, tidbits, examples, and other resources on the wiki and to help expand and clarify existing resources.
 
 [h3]Selected categories & articles[/h3]
-(To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.)
+To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
 
 [style=" style="display:block;float:left;width:33%]
 [url=/wiki/Category:Help][color=black;cursor:pointer;font-weight:bold]Help »[/color][/url]
