@@ -56,7 +56,7 @@ Will generate (without the spaces/linebreaks):
 
 [b]The contents of"generate_list_helper.php" (updated november 20, 11:33 GMT)[/b]
 Bugfix (11/20): added a str_replace at the end that replaces any double added $option['link'], should be prevented but don't have the time to figure out a decent patch.
-Bugfix (12/10): moved the foreach loop for external functions within and outside classes, which now detects if the expected class is the current controller. Though it still wouldn't handle a class correctly for which the classname and the variablename within CI aren't the same. (for example: a model "Example" would be instantiated on $this->example)
+Bugfix (12/10): moved the foreach loop for external functions within and outside classes, which now detects if the expected class is the current controller. Though it still wouldn't handle a class correctly for which the classname and the variablename within CI aren't the same. (for example: a library "Example" would be instantiated on $this->example)
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 function generate_list($resource, $options, $template)
