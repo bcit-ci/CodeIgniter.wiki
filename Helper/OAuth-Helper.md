@@ -19,6 +19,16 @@ http://googlecodesamples.com/oauth_playground/
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
+ * Defines the different OAuth Signing algorithms. You 
+ * should use this instead of writing them out each time.
+ */
+class OAUTH_ALGORITHMS
+{
+    const HMAC_SHA1 = 'HMAC-SHA1';
+    const RSA_SHA1 = 'RSA-SHA1';
+}
+
+/**
  * Signs an array of oauth parameters according to the 1.0 spec using
  * the hmac-sha1 hasing algorithm
  *
@@ -110,7 +120,7 @@ function build_auth_string(array $authparams)
  * @param string $algo either HMAC-SHA1 or RSA-SHA1 (NOTE: this affects what you put in for the secret parameter)
  * @return array of all the oauth parameters
  */
-function build_auth_array($baseurl, $key, $secret, $extra = array(), $method = 'GET', $algo = 'RSA-SHA1')
+function build_auth_array($baseurl, $key, $secret, $extra = array(), $method = 'GET', $algo = OAUTH_ALGORITHMS::RSA_SHA1)
 {
     $auth['oauth_consumer_key'] = $key;
     $auth['oauth_signature_method'] = $algo;
@@ -119,8 +129,8 @@ function build_auth_array($baseurl, $key, $secret, $extra = array(), $method = '
     $auth['oauth_version'] = '1.0';
 
     $auth = array_merge($auth, $extra);
-    if(strtoupper($algo) == 'HMAC-SHA1')$auth['oauth_signature'] = sign_hmac_sha1($method, $baseurl, $secret, $auth);
-    else if(strtoupper($algo) == 'RSA-SHA1')$auth['oauth_signature'] = sign_rsa_sha1 ($method, $baseurl, $secret, $auth);
+    if(strtoupper($algo) == OAUTH_ALGORITHMS::HMAC_SHA1)$auth['oauth_signature'] = sign_hmac_sha1($method, $baseurl, $secret, $auth);
+    else if(strtoupper($algo) == OAUTH_ALGORITHMS::RSA_SHA1)$auth['oauth_signature'] = sign_rsa_sha1 ($method, $baseurl, $secret, $auth);
   
     $auth['oauth_signature'] = urlencode($auth['oauth_signature']);
     return $auth;
@@ -139,7 +149,7 @@ function build_auth_array($baseurl, $key, $secret, $extra = array(), $method = '
  * @param string $algo either HMAC-SHA1 or RSA-SHA1 (NOTE: this affects what you put in for the secret parameter)
  * @return string the header authorization portion with trailing \r\n
  */
-function get_auth_header($baseurl, $key, $secret, $extra = array(), $method = 'GET', $algo = 'RSA-SHA1')
+function get_auth_header($baseurl, $key, $secret, $extra = array(), $method = 'GET', $algo = OAUTH_ALGORITHMS::RSA_SHA1)
 {
     $auth = build_auth_array($baseurl, $key, $secret, $extra, $method, $algo);
     return build_auth_string($auth);
@@ -189,3 +199,5 @@ return $response;
 Play around with this helper and let me know what you think.
 
 -UPDATE: Fixed issue where oauth_token_secret was not getting hashed with consumer_secret for HMAC signatures. Also changed some wording that could be confusing.
+
+-UPDATE: Added OAUTH_ALGORITHM object to avoid having to type out the algorithms each time, thus decreasing a chance for (very difficult to detect) errors.
