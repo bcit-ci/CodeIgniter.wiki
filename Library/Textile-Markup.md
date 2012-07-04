@@ -1,7 +1,7 @@
 [[Category:Libraries]]
 [[Category:Libraries::Other]]
 
-[url=http://textism.com/tools/textile/]Textile[/url] is a sort of markup language which is used in Wikis and Forums etc, and translates plain text into the appropriate HTML tags.
+[url=http://textism.com/tools/textile/]Textile[/url] is a lightweight markup language originally developed by Dean Allen and billed as a "humane Web text generator". Textile converts its marked-up text input to valid, well-formed XHTML and also inserts character entity references for apostrophes, opening and closing single and double quotation marks, ellipses and em dashes.
 
 Integrating [url=http://jimandlissa.com/project/textilephp]TextilePHP[/url] it in to Code Igniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
 
