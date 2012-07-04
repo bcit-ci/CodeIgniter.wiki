@@ -7,6 +7,7 @@ This page will keep track of all Regex improvements. Once the code improvement h
 ****************************************************************************************************
 [b][color=red]NOT APPROVED BY:[/color][/b] 
 ****************************************************************************************************
+
 [b][color=red]BEFORE:[/color][/b] 10000 iterations take about [b]0.0873 seconds[/b]
 [code]
 function reduce_double_slashes($str)
@@ -32,9 +33,10 @@ function reduce_double_slashes($str)
 ****************************************************************************************************
 [b][color=red]NOT ADDED[/color][/b] [b]system/REPLACE/REPLACE.php - line ??[/b]
 ****************************************************************************************************
-[b][color=red]APPROVED BY:[/color][/b] 
+[b][color=green]APPROVED BY:[/color][/b] 
 ****************************************************************************************************
-
+[b][color=red]NOT APPROVED BY:[/color][/b] 
+****************************************************************************************************
 [b][color=red]BEFORE:[/color][/b]
 [code]
 //put the original code here
