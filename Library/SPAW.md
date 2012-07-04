@@ -57,4 +57,6 @@ $this->spaw
 
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 
-Form thread >> here
+Form thread >> [url=http://codeigniter.com/forums/viewthread/53053/]here[/url]
+
+SPAW documentation homepage (needed!) >> [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]here[/url]
