@@ -128,4 +128,16 @@ function view($id)
 }
 [/code]
 
+Pretty cool, right? We didn't have to write anything special in our [b]Page[/b] model to be able to use a neat [b]find()[/b] method. But suddenly we realise that our URL structure isn't that great - most wikis use the page name, not the database ID! Not a problem, we just need to make a simple change:
+
+[code]
+function view($name)
+{
+    $data['page'] = $this->Page->find_by_name($name);
+    $this->load->view('single_page', $data);
+}
+[/code]
+
+That's right - you can use [b]find_by_[i]fieldname[/i]()[/b] to query your data using any field name you want! (Actually there are probably encoding issues, or at the very least you'd want to prevent the use of spaces or special characters in the [b]name[/b] field, but the principle is sound.)
+
 __PAGE UNDER CONSTRUCTION__
