@@ -1,66 +1,42 @@
+[[Categories:Library]]
+[[Categories:Library::Community]]
+[[Categories:Library::Assets]]
+
+So I was checking out some of the assets extensions people have made and though they were useful and served their purpose, I had some additions I wanted to make and so I went off to make my own asset system.  Here is the scoop:
+
+So I wanted to be able to use the CodeIgnitor system in my javascript and css files and I wanted a simple way to incorporate this as well as load images, js, css, swf, flv, etc...  So my system is as follows.
+
+[h2]Download[/h2]
 [[File:asset_manager.zip]]
 
-[b]
-So I was checking out some of the assets extensions people have made and though they were useful and served their purpose, I had some additions I wanted to make and so I went off to make my own asset system.  Here is the scoop:
-[/b]
-
-[b]
-So I wanted to be able to use the CodeIgnitor system in my javascript and css files and I wanted a simple way to incorporate this as well as load images, js, css, swf, flv, etc...  So my system is as follows.
-[/b]
-
-[b]
+[h2]Details[/h2]
 The files used are:
-[/b]
+- application>config>assets.php
+- application>controllers>asset_controller.php
+- application>libraries>Assets.php
 
-[b]
-application>config>assets.php
-application>controllers>asset_controller.php
-application>libraries>Assets.php
-[/b]
-
-[b]
 And you just need to add in a simple route in our application>config>routes.php file.
-[/b]
+[code]$route["asset/:any"] = "asset_controller/index";[/code]
 
-[code]
-$route["asset/:any"] = "asset_controller/index";
-[/code]
+An then wherever you set your assets path to in your config file &#40;see below&#41; you need to create the folder (in this code it is in our root). Here would be the default directory structure.
+[pre]assets/public/images
+assets/public/js
+assets/public/css
+assets/public/flash
 
-[b]
-An then wherever you set your assets path to in your config file &#40;see below&#41; you need to create the folder (in this code it is in our root).  Here would be the default directory structure.
-[/b]
+assets/admin/images
+assets/admin/js
+assets/admin/css
+assets/admin/flash
 
-[b]
-assets>public>images
-assets>public>js
-assets>public>css
-assets>public>flash
-[/b]
+assets/shared/images
+assets/shared/js
+assets/shared/css
+assets/shared/flash[/pre]
 
-[b]
-assets>admin>images
-assets>admin>js
-assets>admin>css
-assets>admin>flash
-[/b]
-
-[b]
-assets>shared>images
-assets>shared>js
-assets>shared>css
-assets>shared>flash
-[/b]
-
-[h2]
-The files
-[/h2]
-
-[h3]
-application>config>assets.php
-[/h3]
-
-[code]
-&lt;?php
+[h2]The files[/h2]
+[b]application>config>assets.php[/b]
+[code]&lt;?php
 $config["assets_folder"] = "assets";
 $config["assets_path"] = $_SERVER["DOCUMENT_ROOT"]."/".$config["assets_folder"];
 $config["default_level"] = "public";
@@ -75,18 +51,12 @@ $config["asset_types"] = array(
                                 "js"        =>    "js",
                                 "css"        =>    "css"
                                 );
-?&gt;
-[/code]
+?&gt;[/code]
 
-[h3]
-application>controllers>asset_controller.php
-[/h3]
-
-[code]
-&lt;?php
+[b]application>controllers>asset_controller.php[/b]
+[code]&lt;?php
 
 class Asset_controller extends Controller {
-
     function Asset_controller()
     {
         parent::Controller();
@@ -108,15 +78,10 @@ class Asset_controller extends Controller {
         require_once($files_path.$file.$ext);
     }
 }
-?&gt;
-[/code]
+?&gt;[/code]
 
-[h3]
-application>libraries>Assets.php
-[/h3]
-
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[b]application>libraries>Assets.php[/b]
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Assets {
     
@@ -201,19 +166,12 @@ class Assets {
     }
 }
 
-?&gt;
-[/code]
+?&gt;[/code]
 
-[h2]
-Onto the fun stuff
-[/h2]
-
-[b]
+[h2]Onto the fun stuff[/h2]
 Now lets take a look at how we would actually go about using this asset manager. You can use the functions below in any controller, view, or model as long as you load the asset library.
-[/b]
 
-[code]
-&lt;?php
+[code]&lt;?php
 $this->load->library("assets");
 
 /*
@@ -262,11 +220,6 @@ $this->assets->load("style.css");
 $this->assets->load("calendar.css","shared");
 echo $this->assets->display_header_assets();
 // Javascript will work too but won't render in this wiki
-?&gt;
-[/code]
+?&gt;[/code]
 
-[b]
-Well, there you have it.  I hope that this helps someone out there as it has saved me tons of time.  Oh, and I didn't forget, here is a download for you:
-[b]
-
-[[File:asset_manager.zip]]
+Well, there you have it. I hope that this helps someone out there as it has saved me tons of time.
