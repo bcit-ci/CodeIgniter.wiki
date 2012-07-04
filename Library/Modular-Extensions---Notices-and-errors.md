@@ -11,3 +11,12 @@ If your module seems to stop working after updating to latest 4.2.x version, che
 
 [b]Undefined property:  YourController::some_method() after loading CI library[/b]
 CodeIgniter assigns the last controller loaded as the value for get_instance, and CI_Loader uses get_instance to load system libraries, it is necessary to load system libraries in your module controller constructor to avoid this problem.
+
+
+[b]An Error Was Encountered
+
+Unable to load your default controller. Please make sure the controller specified in your Routes.php file is valid.[/b]
+
+If you are trying to access at your module using something like "http://mydomain/folder/index.php/mymodule", to call the default controller, you could get the message above.
+
+If you want to load a default controller from a module then it must have the same name as the module directory.
