@@ -344,10 +344,12 @@ function valid_country($countrycode='') {
 
 [size=3]valid_ip[/size]
 
-[size=4]
+[size=5][b]
 NOTE: Why this function ?
 We have in CI $this->input->valid_ip($ip)
-[/size]
+
+Edit by Elite Media
+[/b][/size]
 
 
 [url=http://codeigniter.com/forums/member/49849/]Author: Higher Logic[/url]
