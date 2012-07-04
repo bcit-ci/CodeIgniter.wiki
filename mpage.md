@@ -175,3 +175,6 @@ class mPage {
 
 ?&gt;
 [/code]
+
+
+[b]IMPORTANT:[/b] If you take a session error, change text encoding(UTF-8 to ANSI) mpage.php
