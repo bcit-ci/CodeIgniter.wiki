@@ -101,6 +101,10 @@ class Native_session {
         // update the session creation time
         $_SESSION['regenerated'] = time();
 
+        // This is a patch, based on this thread, 
+        // http://www.codeigniter.com/forums/viewthread/1624/
+        // there is a question mark ?? as to side affects
+
         // end the current session and store session data.
         session_write_close();
     }
