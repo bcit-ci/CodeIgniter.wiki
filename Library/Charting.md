@@ -14,7 +14,7 @@ PHP 4 or 5
 Codeigniter 1.4.0 or higher  No changes to CI code
 The graphics library GD version 2
 
-Update:
+[b]Update:[/b]
 There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
 
 Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but
