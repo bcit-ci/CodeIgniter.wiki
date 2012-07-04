@@ -1,5 +1,3 @@
-[[Category:Libraries]]
-[[Category:Libraries::Database]]
 [url=http://codeigniter.com/forums/viewthread/52680/]Discussion Thread at the forums.[/url]
 FilemakerPro is a database product from Apple that works on Windows and Macintosh. It has a SQL interface in the form of ODBC but most people just use the XML export and URL query interface to get data over HTTP. So, it does not fit neatly into the SQL-driven world of database drivers. It would be nice to integrate it with those to take advantage of Active Record and all that, but it's query syntax is quite different and works over HTTP. So, we use FX.php to get it to work nicer with PHP.
 
@@ -141,3 +139,6 @@ Let me know if you have problems with this. I'd like to get a little
 feedback from the FX folks. Post at the CI forums.
 
 Did it take you an hour and 20 minutes? Let me know!
+
+[[Category:Libraries]]
+[[Category:Libraries::Database]]
