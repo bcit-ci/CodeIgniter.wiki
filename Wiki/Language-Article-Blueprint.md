@@ -4,12 +4,16 @@ In order to maintain consistency you are encouraged to follow these instructions
 When the article is done, it the markup should look somewhat like this
 [code]
 [b]CodeIgniter language packs[/b]
-[url=http://example.com/file.zip]x.x.x[/url] (author)
-[url=http://example.com/file.zip]x.x.x[/url] (author)
+[quote]
+[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[/quote]
 
 [b]User Guide translations[/b]
-[url=http://example.com/file.zip]x.x.x[/url] (author)
-[url=http://example.com/file.zip]x.x.x[/url] (author)
+[quote]
+[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[/quote]
 
 [[Category:Contributions::Languages]]
 [/code]
