@@ -1,20 +1,21 @@
-[[Category:Libraries]]
-[[Category:Libraries::Database]]
+[[Category:Libraries::External]] | [[Category:Libraries::Database]]
 
-(Originally discussed at [url]http://www.codeigniter.com/forums/viewthread/612/[/url])
-
+[h3]Introduction[/h3]
+([url=http://www.codeigniter.com/forums/viewthread/612/]Originally discussed here[/url])
 Here's an [url=http://adodb.sourceforge.net/]ADOdb[/url] library for use in CI.
 
 What are the benefits of Adodb? It's mature, and supports [url=http://phplens.com/adodb/supported.databases.html]lots of databases[/url].
-I really like some of the features in it, [url=http://phplens.com/lens/adodb/docs-adodb.htm#autoexecute]autoexecute()[/url], and [url=http://phplens.com/lens/adodb/docs-adodb.htm#getrow]getrow()[/url] are particularily useful. 
+I really like some of the features in it, [url=http://phplens.com/lens/adodb/docs-adodb.htm#autoexecute]autoexecute()[/url], and [url=http://phplens.com/lens/adodb/docs-adodb.htm#getrow]getrow()[/url] are particularly useful. 
 
-1. Grab ADODB from [url=http://sourceforge.net/project/showfiles.php?group_id=42718]http://sourceforge.net/project/showfiles.php?group_id=42718[/url]  
+[h3]Setup[/h3]
+1. [url=http://sourceforge.net/project/showfiles.php?group_id=42718]Grab ADODB[/url]
 2. Unzip to system/application/libraries/adodb/
 3. Optionally apply [[ConfigLoadPatch]] (as of CI 1.3.3, this is not included), otherwise you'll have to create a valid config/adodb.php or you'll get a CI error (if you apply the patch, ADOdb will be able to detect that config/adodb.php doesn't exist and instead read your config/database.php file).
-4. Add the following to system/application/init/init_adodb.php:
+4. Add the following source code to the appropriate directory
 
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h3]Source[/h3]
+[b]system/application/init/init_adodb.php[/b]
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if (!function_exists('_init_adodb_library')) {
     function _init_adodb_library(&$ci) {
@@ -68,11 +69,8 @@ $obj =& get_instance();
 _init_adodb_library($obj);
 $obj->ci_is_loaded[] = 'adodb';
 
-?&gt;
-[/code]
-
-Note that you need the patch at [url=http://www.codeigniter.com/forums/viewthread/611/]http://www.codeigniter.com/forums/viewthread/611/[/url] for the init to work, or alternatively, you can create a config/adodb.php file, or comment out the whole IF block where it mentions that patch url. 
-
+?&gt;[/code]
+[h3]Usage[/h3]
 By default, it will create an "adodb" object ($this->adodb) that is connected to the database defined in application/config/database.php (currently hardcoded to use the 'default' group). Alternatively, you can create an application/config/adodb.php file:
 
 [code]&lt;?php
@@ -88,18 +86,19 @@ All values are optional.
 [b]debug[/b] sets ADOdb debug mode, defaults to false.
 
 You can get going very fast:
-[code]
-$this->load->library('adodb');
+[code]$this->load->library('adodb');
 $row = $this->adodb->getrow('SELECT * FROM users WHERE user_id = 1');
-echo 'hello '.$row['firstname'];
-[/code]
+echo 'hello '.$row['firstname'];[/code]
 
 You can also of course auto-load this like any other library, by adding it to the 'core' array in application/config/autoload.php:
 
 [code]$autoload['core'] = array('adodb');[/code]
 
-In the future..
+[h3]Notes[/h3]
+[h4]Patch Notice[/h4]
+Note that you need the patch described at this [url=http://www.codeigniter.com/forums/viewthread/611/]thread[/url] for the init to work, or alternatively, you can create a config/adodb.php file, or comment out the whole IF block where it mentions that patch url. 
 
+[h4]In the future..[/h4]
 Something that may be useful is to write wrappers for the ADOdb object that emulate all the functions in the CI database class, as well as the QueryResult class. Now, this adds abstraction to an abstraction layer.. so it may be unnecessarily complex, not to mention you kind of defeat the purpose of using ADOdb.
 
 I have not yet played with the ADOdb [url=http://phplens.com/lens/adodb/docs-active-record.htm]active record[/url] stuff, but it may be possible to integrate it with models somehow.
