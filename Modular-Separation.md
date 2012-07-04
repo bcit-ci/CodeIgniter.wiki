@@ -1,4 +1,4 @@
-[color=red][size=4]Update 17/09/2010: Modular Separation has been merged into [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC]Modular Extensions[/url].[/size]
+[color=red][size=4]Update 17/09/2010: Modular Separation has been merged into [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC]Modular Extensions[/url].[/size][/color]
 
 Modular Extensions adds HMVC aspects to your modules which means you can load controllers from other controllers which Modular Separation did not support. To continue using modules in the same way as in Modular Separation simply do not use or include the MX/Controller or extend from MX_Controller, just use the old Controller in the same way.
 
