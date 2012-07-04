@@ -192,20 +192,32 @@ class youtube
         $response = '';
         //Get the chunk size
         $chunksize = rtrim(fgets($handle));
+        //Convert hex chunk size to int
         if(ctype_xdigit($chunksize))$chunksize = hexdec($chunksize);
         else $chunksize = 0;
         
+        if(self::DEBUG)error_log("\nCHUNKSIZE: {$chunksize}");
+        
         while($chunksize > 0 && !$this->_timedout($handle))
         {
-            $line = fgets($handle, $chunksize+3);
+            $line = fgets($handle, $chunksize);
+            //If fgets stops on a newline before reaching
+            //chunksize. Loop till we get to the chunksize.
+            while(strlen($line) < $chunksize)
+                $line .= fgets($handle);
+
             $response .= rtrim($line);
+            if(self::DEBUG)error_log("\nCHUNK: {$line}");
             
             $chunksize = rtrim(fgets($handle));
             //If we have a valid number for chunksize and we
             //didn't get an error while reading the last line
             if(ctype_xdigit($chunksize) && $line !== false)$chunksize = hexdec($chunksize);
             else break;
+            
+            if(self::DEBUG)error_log("\nCHUNKSIZE: {$chunksize}");
         }
+        if(self::DEBUG)error_log("\nRESPONSE: {$response}");
         return $response;
     }
 
@@ -434,3 +446,5 @@ class youtube
 [/code]
 
 EDIT: Updated the library to fix a bug with multi-chunked responses from youtube. Also added an API method to add a comment to a video.
+
+EDIT: Fixed issue where newlines in youtube descriptions would cause the library to stop reading even if more data was available.
