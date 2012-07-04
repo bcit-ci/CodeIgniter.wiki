@@ -6,7 +6,7 @@ I released an advanced alpha version of [b]FreakAuth_light[/b] for all of you to
 
 - [url=http://www.4webby.com/freakauth/]official website & downloads[/url]
 
-- [url=http://www.4webby.com/freakauth/documentation]documentation[/url]
+- [url=http://www.4webby.com/freakauth/documentation.html]documentation[/url]
 
 - [url=http://www.codeigniter.com/forums/viewthread/47679/]official forum[/url]!
 
