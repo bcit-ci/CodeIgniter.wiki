@@ -17,6 +17,8 @@ system/application/libraries/doctrine/lib/Doctrine/
 Create a new file in `system/application/config/` named `doctrine.php`. This file should contain the following:
 
 [code]
+&lt;?php
+
 define('DOCTRINE_PATH', APPPATH . 'libraries' . DIRECTORY_SEPARATOR . 'doctrine' . DIRECTORY_SEPARATOR . 'lib');
 define('DATA_FIXTURES_PATH', APPPATH . DIRECTORY_SEPARATOR . 'data' . DIRECTORY_SEPARATOR . 'fixtures');
 define('MODELS_PATH', APPPATH . 'models');
