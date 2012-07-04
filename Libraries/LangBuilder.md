@@ -39,7 +39,7 @@ function i18n($p_Item) {
 * CI: tested on 1.5.3
 * PHP: tested on 5.2.1
 
-[h3]The code[/h3]
+[h3]The library code[/h3]
 
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
