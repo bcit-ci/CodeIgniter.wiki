@@ -8,10 +8,6 @@ This page is where we should be able to point those people, and hopefully reduce
 [color=grey][i](Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.[/color]
 
 
-
-
-
-
 [b]SELECT queries[/b]
 * [i]How do I see the raw SQL query that AR is generating?[/i]
 * [i]How do I do a COUNT('foo') using AR?[/i]
@@ -74,18 +70,14 @@ SELECT ‘whatever’ FROM ‘tablename’ WHERE ‘field_name’ BETWEEN ‘low
 There's two obvious ways you can effect this with AR:
 [code]
 // First
-$this->db->where('field_name >', $lower_value);
-$this->db->where('field_name <', $higher_value);
+$this->db->where('field_name >=', $lower_value);
+$this->db->where('field_name <=', $higher_value);
 [/code]
 
 [code]
 // Second
-$this->db->select('whatever');
-$this->db->from('tablename');
 $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
 [/code]
-
-
 
 
 
@@ -103,8 +95,6 @@ This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.
 $foo = $this->db->insert_id();
 [/code]
 
-
-[h3]placeholder[/h3]
 
 
 
