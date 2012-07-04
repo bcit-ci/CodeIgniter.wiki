@@ -31,7 +31,6 @@ Note:
 - Of cause, the database library must be loaded.
 
 <h2>Example configuration (config.php)</h2>
-===================================
 In fact these are the orginal CI (version 1.6) configuration options.
 "$config['sess_use_database']" defines wether to use cookie or database mode.
 [code]
