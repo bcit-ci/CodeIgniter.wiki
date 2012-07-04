@@ -272,3 +272,6 @@ require_once('ci_model_remote_close.php');
 [/code]
 
 Notice that you are not restricted even in loading a model from the application/models folder. You can even create models somewhere outside that inherit from Model in the standard CI way and they will know how to use the database defined in CI and do the usual stuff.
+
+
+[[Category:Help::Tutorials]]
