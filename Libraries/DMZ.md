@@ -10,6 +10,7 @@
 - Better Self References
 - Add Fields from a Related Model into One Query
 - Update, View, and Query Extra Columns on Join Tables
+- The ability to generate and use subqueries
 - A shareable extension mechanism</p>
 
 <p>DMZ has updated documentation based on the original DataMapper docs.</p>
@@ -18,7 +19,7 @@
 
 <h2>Discussion</h2>
 
-<p>You can discuss DMZ in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/132772/">DMZ thread</a>.</p>
+<p>You can discuss DMZ in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/136039/">DMZ thread</a>.</p>
 
 <p>&nbsp;</p>
 
