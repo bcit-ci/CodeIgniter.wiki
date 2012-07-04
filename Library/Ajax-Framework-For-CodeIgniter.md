@@ -119,8 +119,7 @@ application/response/test.php
 <h2>Advanced Usage</h2>
 
 
-Bellow are some more advanced ways to use this ajax framework. The level of expertize required is advanced intermediate, if you feel confident, do read through it.
-
+Bellow are some more advanced ways to use this ajax framework. The level of expertize required is advanced intermediate, if you feel confident, do read through it. Not all the APIs will be covered here, however some of the most used ones will.
 
 
 <h2>Using Ajax Framework JavaScript Library</h2>
