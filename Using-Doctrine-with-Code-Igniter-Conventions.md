@@ -57,7 +57,7 @@ class MY_Loader extends CI_Loader {
         }
         
         if ($table !== FALSE) {
-            if ($ci->{$table}) {
+            if (isset($ci->{$table})) {
                 return $ci->{$table};
             }
             
