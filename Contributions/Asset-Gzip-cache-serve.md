@@ -8,7 +8,7 @@ This helper can be used if you wish
 * to hide the full path of assets in your html
 * all of the above to be done with as little effort as possible
 
-File:[url =http://www.flexablecontrol.com/downloads/gz_asset_helper_example.zip]gz_asset_helper_example.zip[/url]
+[[File:gz_asset_helper_example.zip]]
 
 The only area you need to change is the settings area at the beginning of the  class.
 [code]    var $debug = FALSE;[/code]
