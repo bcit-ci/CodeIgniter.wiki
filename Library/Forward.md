@@ -1,3 +1,4 @@
+[[Category:Library::Controller]] | [[Category:Library::Community]]
 [h3]Introduction[/h3]
 
 Forward allows you to jump from one controller to other once the execution of the first is finished.
