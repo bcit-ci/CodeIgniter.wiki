@@ -4,7 +4,8 @@ If you want to add your own methods, go ahead
 [code]
 class MY_Language extends CI_Language
 {
-    
+    var $_get = array();
+    var $_set = array();
     
     function MY_Language()
     {
@@ -32,19 +33,23 @@ class MY_Language extends CI_Language
     }
     /**
      * sql like syntax to get one or more language lines
-     * 
+     *
      */
      /*
       * select more than one line using the full line keys
       */
-    function select($select)
+    function select($select,$prefix='')
     {
+        
         if(is_string($select))
         {
-            $this->_get = explode(',',$select);
+            $temp = explode(',',$select);
+            array_walk($temp, create_function('&$v,$k,$pre', '$v = $pre.$v;'),$prefix);
+            $this->_get = $temp;
         }
         elseif(is_array($select))
         {
+            array_walk($select, create_function('&$v,$k,$pre', '$v = $pre.$v;'),$prefix);
             $this->_get = $select;
         }
     }
@@ -55,9 +60,9 @@ class MY_Language extends CI_Language
     {
         switch($side)
         {
-            case 'both': $pattern = '/'.$like.'/'; break;
-            case 'before': $pattern = '/'.$like.'$/'; break;
-            default: $pattern = '/^'.$like.'/'; break;
+            case 'before': $pattern = '/^'.$like.'/'; break;
+            case 'after': $pattern = '/'.$like.'$/'; break;
+            default: $pattern = '/'.$like.'/'; break;
         }
         $keys = array_keys($this->language);
         foreach($keys as $key)
@@ -74,9 +79,10 @@ class MY_Language extends CI_Language
      * examples (php5):
      *
      *  $this->lang->get('line');
-     *  $this->lang->select('line1','line2')->get();
+     *  $this->lang->select('line1,line2')->get();
+     *  $this->lang->select('1,2','line')->get();
      *  $this->lang->like('line')->get(); // gets line,line1,line2
-     *  $this->lang->like('1','after')->get(); // gets line1
+     *  $this->lang->like('1','before')->get(); // gets line1
      *  $this->lang->select('line1','line2')->like('line')->get(); // gets line, line1,line2
      */
     function get($line=null)
@@ -104,7 +110,7 @@ class MY_Language extends CI_Language
      */
      function set($set,$value=null)
      {
-         if(is_string($set) && isset($this->language[$set]) && is_string($value))
+         if(is_string($set) && is_string($value))
          {
              $this->_set[$set] = $value;
          }
@@ -112,7 +118,7 @@ class MY_Language extends CI_Language
          {
              foreach($set as $key=>$val)
              {
-                 if(isset($this->language[$key])){ $this->_set[$key] = $$val; }
+                $this->_set[$key] = $val; 
              }
              
          }
@@ -121,7 +127,7 @@ class MY_Language extends CI_Language
       * update line when parameter is string else update lines set by select,like
       *
       * examples (php5):
-      * 
+      *
       * $this->lang->set('[0]','10')->update('line');
       *
       * $set = array('[0]'=>10,'[1]'=>'you');
@@ -142,12 +148,14 @@ class MY_Language extends CI_Language
          }
          if(count($this->_get) > 0 && count($this->_set) > 0)
          {
+             $i = 0;
              foreach($this->_get as $line)
              {
                  foreach($this->_set as $key2=> $val2)
                  {
                      $this->language[$line] = str_replace($key2,$val2,$this->language[$line]);
                  }
+                 $i++;
              }
              return true;
          }
@@ -164,7 +172,7 @@ class MY_Language extends CI_Language
     function delete($file=null,$idiom = '')
     {
         $langfile = $file.'_lang'.EXT;
-        if(is_string($file) && in_array($langfile,$this->is__loaded))
+        if(is_string($file) && in_array($langfile,$this->is_loaded))
         {
             if ($idiom == '')
         {
