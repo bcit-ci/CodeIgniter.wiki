@@ -26,6 +26,10 @@ Base controller - the parent class
 class Site_migrate_base extends Controller {
 
     var $default_view_and_method = 'index';
+    // override in the child controller
+    // if you want to change PHP's CWD
+    // to deal with path issues
+    var $use_chdir = FALSE;
     
     function Site_migrate_base()
     {
@@ -49,8 +53,13 @@ class Site_migrate_base extends Controller {
             // if there is a question mark, pull out the filename for passing to view
             $view_file = strtok($local_view_path, '?');
             // append the default_view string if ruri targets a directory
-            $view_file = (is_dir(APPPATH.'views/'.$view_file)) ? $view_file.'/'.$this->default_view_and_method : $view_file;
+            $server_path_to_view = APPPATH.'views/';
+            $view_file = (is_dir($server_path_to_view.$view_file)) ? $view_file.'/'.$this->default_view_and_method : $view_file;
+            // change the current working directory
+            // to support relative include/require paths
+            chdir(dirname($server_path_to_view.$view_file));
             $this->load->view($view_file);
+            chdir(dirname(FCPATH));
         }
     }
     
