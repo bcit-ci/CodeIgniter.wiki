@@ -11,6 +11,15 @@ $this->meta_tags->set_keyword('php');
 echo $this->meta_tags->generate_meta_tags();
 [/code]
 
+Configuration follows this prototype:
+[code]
+$config['meta_tags']['doctype'] = 'xhtml';
+$config['meta_tags']['tags'] = array('tagname'=>'tagcontent', 'another tag'=>'some other content');
+$config['meta_tags']['robots'] = array('NOINDEX', 'FOLLOW', 'NOARCHIVE');
+$config['meta_tags']['keywords'] = array('great', 'php', 'framework');
+[/code]
+These configurations can be passed to the library constructor or the initialize() method, and default values can optionally be stored in config.php
+
 Installation is easy. Copy the code below into a file called meta_tags.php and place it in application/libraries on your server. The code is fully documented, so you shouldn't have to worry too much about how it works.
 
 The library:
