@@ -4,7 +4,7 @@
 This is a solution for people that are looking for a way to keep associated models, views and controllers in the same directory and thereby making their application more modular.
 
 [h2]Installation[/h2]
-First of all you should go ahead and grab yourself a copy of the [[File:Modular_Separation.zip | MY_Loader and MY_Router files]].
+First of all you should go ahead and grab yourself a copy of the [[File:Modular_Separation_2.1.zip | MY_Loader and MY_Router files]].
 
 When you are done grabbing, you should place both files in your [i]/application/libraries/[/i] folder.
 
@@ -17,6 +17,12 @@ In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custo
 
 [h2]Usage[/h2]
 I would like to start with pointing out that you are still able to use controllers, models and views as usual when using Modular Separation. This also means that you can have global models and views in your standard folders and call them from your modules. If you, on the other hand, want to get rid of the folders then you are free to do so, [b]with the exception of the controllers folder[/b].
+
+[h3]Current version[/h3]
+[[File:Modular_Separation_2.1.zip | Modular Separation 2.1]]
+
+[h3]Previous versions[/h3]
+[[File:Modular_Separation.zip | Modular Separation 2.0]]
 
 [h2]-----------------------------------------[/h2]
 [h2]Old documentation[/h2]
