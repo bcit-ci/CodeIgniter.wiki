@@ -1,42 +1,22 @@
-[[Category:Integration]]
+[[Category:Core]] | [[Category:Core::Integration]] | [[Category:Library::Authorization]]
 
-[b]SUMMARY[/b]
-If you use [[Freakuth light authentication API]] (FAL), you'll be able to integrate the Vanilla forum engine.
-
-If you already use Vanilla, you won't find a way here to insert your users in FAL's tables. But we'll be glad
-if you explain how you managed to do so in a week or two.
-
-[b]REQUIREMENTS[/b]
-This integration of Vanilla needs to [[dip into CI]], CI 1.5.1 or 1.5.2, [[Freakuth light authentication API]] and [url=http://getvanilla.com]Vanilla[/url].
-
-[url=http://codeigniter.com/forums/viewthread/51174/]forum thread[/url]
+[h3]Summary[/h3]
+If you use [[Freakuth light authentication API]] (FAL), you'll be able to integrate the Vanilla forum engine. 
+If you already use Vanilla, you won't find a way here to insert your users in FAL's tables. But we'll be glad if you explain how you managed to do so in a week or two.
+[h3]REQUIREMENTS[/h3]
+This integration of Vanilla needs to [[dip into CI]], CI 1.5.1 or 1.5.2, [[Freakuth light authentication API]] and [url=http://getvanilla.com]Vanilla[/url]. Check out the relative [url=http://codeigniter.com/forums/viewthread/51174/]forum thread[/url]
 
 The following steps are based on [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress]this article[/url].
 
-[b]VANILLA INSTALL[/b]
-First, you will run the Vanilla installation and put all of the Vanilla tables into your existing database.
+[h3]Vanilla Installation[/h3]
+First, you will run the Vanilla installation and put all of the Vanilla tables into your existing database. In the step 3 of the Vanilla Installation Wizard, you have to set up some administrative stuff. Since we now use FAL, this admin won't be used after integration has succeeded.
+[b]WARNING[/b]: if testing with a weak local mysql account with a blank password,
+you'll have to be sure to have this line in [b]/conf/database.php[/b][code]$Configuration['DATABASE_PASSWORD'] = '';[/code]
 
-In the step 3 of the Vanilla Installation Wizard, you have to set up some administrative stuff.
-Since we now use FAL, this admin won't be used after integration has succeeded
-
-WARNING: if testing with a weak local mysql account with a blank password,
-you'll have to be sure to have this line in [b]/conf/database.php[/b]
-[code]
-$Configuration['DATABASE_PASSWORD'] = '';
-[/code]
-
-
-[b]DATABASE MAPPING[/b]
-
-In [b]/conf/database.php[/b], add this line:
-[code]
-include 'FAL_integration_database.php';
-[/code]
-
+[h4]Database Mapping[/h4]
+In [b]/conf/database.php[/b], add this line:[code]include  FAL_integration_database.php';[/code]
 Now create the [b]FAL_integration_database.php[/b], where we will tell Vanilla the right table and columns.
-
-[code]
-// Vanilla-FreakAuth light Integration
+[code]// Vanilla-FreakAuth light Integration
 
 // Map to the FAL user table
 $DatabaseTables['User'] = 'fa_user';
@@ -57,13 +37,10 @@ $DatabaseColumns['User']['created'] = 'created';
 $DatabaseColumns['User']['modified'] = 'modified';
 [/code]
 
-[b]OTHER NEEDED COLUMNS[/b]
-
+[h4]Other Needed Columns[/h4]
 Now you have to add all of the fields from the Vanilla User table, that your [i]fa_user[/i] table doesn't already have.
-
 VANILLA (LUM_User)
-[code]
-+-------------------------------+---------------+------+-----+---------------------+---------------+
+[code]+-------------------------------+---------------+------+-----+---------------------+---------------+
 | Field                         | Type          | Null | Key | Default             | Extra         |
 +-------------------------------+---------------+------+-----+---------------------+---------------+
 | UserID                        | int(10)       |      | PRI | NULL                | auto_increment|
@@ -97,12 +74,10 @@ VANILLA (LUM_User)
 | Discovery                     | text          | YES  |     | NULL                |               |
 | Preferences                   | text          | YES  |     | NULL                |               |
 | SendNewApplicantNotifications | enum('1','0') |      |     | 0                   |               |
-+-------------------------------+---------------+------+-----+---------------------+---------------+
-[/code]
++-------------------------------+---------------+------+-----+---------------------+---------------+[/code]
 
 FAL (fa_user)
-[code]
-+-------------------------+--------------+------+-----+---------------------+----------------+
+[code]+-------------------------+--------------+------+-----+---------------------+----------------+
 | Field                   | Type         | Null | Key | Default             | Extra          |
 +-------------------------+--------------+------+-----+---------------------+----------------+
 | id                      | int(11)      |      | PRI | NULL                | auto_increment |
@@ -116,13 +91,9 @@ FAL (fa_user)
 | last_visit   *          | datetime     | YES  |     | NULL                |                |
 | created      *          | timestamp    | YES  |     | CURRENT_TIMESTAMP   |                |
 | modified     *          | timestamp    | YES  |     | 0000-00-00 00:00:00 |                |
-+-------------------------+--------------+------+-----+---------------------+----------------+
-[/code]
-
++-------------------------+--------------+------+-----+---------------------+----------------+[/code]
 Thanks to this script:
-
-[code]
-ALTER TABLE fa_user
+[code]ALTER TABLE fa_user
  ADD RoleID int(2) NOT NULL default '3',
  ADD StyleID int(3) NOT NULL default '1',
  ADD CustomStyle varchar(255) default NULL,
@@ -153,13 +124,9 @@ ALTER TABLE fa_user
  
  ADD KEY `user_role` (`RoleID`),
  ADD KEY `user_style` (`StyleID`),
- ADD KEY `user_name` (`user_name`);
-[/code]
-
+ ADD KEY `user_name` (`user_name`);[/code]
 Now you have to give to the FAL superadmin the settings of the Vanilla superadmin you just created.
-
-[code] 
-update fa_user set
+[code]update fa_user set
     RoleID=(select RoleID from LUM_User where id=1),
     StyleID=(select StyleID from LUM_User where id=1),
     CustomStyle=(select CustomStyle from LUM_User where id=1),
@@ -187,25 +154,17 @@ update fa_user set
     Discovery=(select Discovery from LUM_User where id=1),
     Preferences=(select Preferences from LUM_User where id=1),
     SendNewApplicantNotifications=(select SendNewApplicantNotifications from LUM_User where id=1)
-    where id=1;
-[/code]
+    where id=1;[/code]
 
-[b]AUTH CLASS[/b]
-
+[h4]Auth Class[/h4]
 Eventually, you will need to write a new Authenticator class, to make Vanilla use your existing session management code.
 
 In [b]conf/settings.php[/b], please add:
-
-[code]
-// FAL integration
+[code]// FAL integration
 $Configuration['AUTHENTICATION_MODULE'] = 'People/People.Class.FAL_Authenticator.php';
-$Configuration['SAFE_REDIRECT'] = '../index.php/auth/';
-[/code]
-
+$Configuration['SAFE_REDIRECT'] = '../index.php/auth/';[/code]
 The file [b]People.Class.FAL_Authenticator.php[/b] must be created in [b]library/People/[/b].
-
-[code]
-&lt;?php
+[code]&lt;?php
 /*
 * Copyright 2003 Mark O'Sullivan
 * This file is part of People: The Lussumo User Management System.
@@ -303,32 +262,25 @@ class Authenticator {
          false); // fail silently
    }
 }
-?&gt;
-[/code]
+?&gt;[/code]
 
-
-[b]VISUAL STUFF[/b]
-
+[b]Visual Stuff[/b]
 Do as the Vanilla docs suggest:
-
-[b]1)[/b] Copy the “Vanilla” folder within the root “themes” folder and paste it with your new name, like [b]themes/your_new_theme_name[/b]. Once this is complete, you have a skeleton of the folder structure, images, and css required for a theme.
+[quote][b]1)[/b] Copy the “Vanilla” folder within the root “themes” folder and paste it with your new name, like [b]themes/your_new_theme_name[/b]. Once this is complete, you have a skeleton of the folder structure, images, and css required for a theme.
 
 [b]2)[/b] Copy the template file&#40;s&#41; you want to change into this new directory. Then change the file&#40;s&#41; as much as you want. Only copy the template files you need to alter.
 
 [b]note[/b]: since [b]People.Class.FAL_Authenticator.php[/b] doesn't provide every  function, you'll have to hide some links or buttons (like in menu.php, see below).
 
-[b]3)[/b] Finally, change the css and image files in the styles/default folder as necessary to work with your new templates.
+[b]3)[/b] Finally, change the css and image files in the styles/default folder as necessary to work with your new templates.[/quote]
 
 What I personnaly did:
-- override [b]menu.php[/b] (removed the <div id="Session"> and used '&lt;?php $obj =& get_instance();echo $obj->load->view('my_menu', null, true); ?&gt;' to catch the menu I use everywhere on my site)
+[quote]- override [b]menu.php[/b] (removed the <div id="Session"> and used '&lt;?php $obj =& get_instance();echo $obj->load->view('my_menu', null, true); ?&gt;' to catch the menu I use everywhere on my site)
 - override [b]head.php[/b] (hardcoded the css link because of a bug (the bug consists of the css sytle sheet path being saved in the vanilla database, in PREFIX_style. If you relocate your vanilla installation path, make sure you change this path too!)  change path to favicon.ico)
-- override [b]foot.php[/b] (added my footer with the same trick than for the menu)
+- override [b]foot.php[/b] (added my footer with the same trick than for the menu)[/quote]
 
-
-[b]WHAT'S NEXT[/b]
-
+[h3]What's Next[/h3]
 Merging FAL and Vanilla accounts of existing installations is another story...
 
-[b]Discussions[/b]
-
-[url=http://codeigniter.com/forums/viewthread/63771/]63771[/url]
+[h3]Discussions[/h3]
+[url=http://codeigniter.com/forums/viewthread/63771/]Forum thread[/url]
