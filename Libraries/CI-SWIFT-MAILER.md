@@ -2,9 +2,8 @@ Well I wanted to call this library/plugin Freak_Swift_Mailer, but then... somebo
 
 Anyway, this is my solution for using SWIFT MAILER library with CI.
 
--------------------------------------------------------------------------------------------------------------------------------
 
-[b]RESOURCES:[/b]
+[h2]RESOURCES:[/h2]
 
 => [url=http://www.codeigniter.com/forums/viewthread/3049/]FORUM[/url]
 
