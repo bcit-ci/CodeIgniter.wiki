@@ -2,7 +2,7 @@
 
 The user authorization system that handles login and registration of users based on the Sentry-system.(yes it is the modified Sentry. this one is working on CI 1.5.0.1 and higher)  It uses a configuration database table to store user information and stores minimal information in the session.
 Features
-
+[b]
 * Login/logout functionality.
 
 * Registration, with activation.
@@ -12,7 +12,7 @@ Features
 * Auto-login via cookie.
 
 * Support for multiple languages.
-
+[/b]
 The Auth system is made up of the following components:
 
 * AuthLib core library class in the system\application\libraries - AuthLib core library handles the heavy lifting of performing the security functions.
@@ -60,17 +60,17 @@ The check() method determines if a user is logged on and if not redirects them t
 
 [h3]Other useful methods are:[/h3]
 
-* isValid() library or helper methods are places you can check for whether a user has been authenticated.
+* [b]isValid()[/b] library or helper methods are places you can check for whether a user has been authenticated.
 
-* isAdmin allows you to use a user authorization system to determine if user is an admin.
+* [b]isAdmin[/b] allows you to use a user authorization system to determine if user is an admin.
 
-* hasPermission allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
+* [b]asPermission[/b] allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
 
-* getUserName returns the name of the logged in user.
+* [b]getUserName[/b] returns the name of the logged in user.
 
-* getSecurityRole returns the name of the security role of the logged in user.
+* [b]getSecurityRole[/b] returns the name of the security role of the logged in user.
 
-* getSecurityRoleId returns the id of the security role of the logged in user.
+* [b]getSecurityRoleId[/b] returns the id of the security role of the logged in user.
 
 These methods can be called from the auth object, i.e.
 [code]$this->authlib->isValid()[/code]
