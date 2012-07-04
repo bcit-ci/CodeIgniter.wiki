@@ -205,6 +205,9 @@ class MY_Config extends CI_Config {
 [/code]
 
 
+
+
+
 [b]application/libraries/MY_Language.php[/b]
 
 [code]
@@ -352,6 +355,72 @@ class MY_Language extends CI_Language {
 [/code]
 
 
+[b]application/helper/MY_language_helper.php[/b]
+
+This is optional, only if you want to use the "param" feature you have to insert this file.
+
+[code]
+
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+/**
+ * Lang
+ *
+ * Fetches a language variable and optionally outputs a form label
+ *
+ * @access    public
+ * @param    string    the language line
+ * @param    string    the id of the form element
+ * @param    string
+ * @return    string
+ */    
+function lang($line, $id = '', $param = '')
+{
+    $CI =& get_instance();
+    $line = $CI->lang->line($line);
+
+    if ($param != '')
+    {
+        if (is_array($param))
+        {
+            $line = vsprintf($line, $param);
+        }
+        else
+        {
+            $line = sprintf($line, $param);
+        }
+    }
+    
+    if ($id != '')
+    {
+        $line = '<label for="'.$id.'">'.$line."</label>";
+    }
+
+    return $line;
+}
+
+
+/* End of file MY_language_helper.php */
+/* Location: ./system/application/helpers/MY_language_helper.php */
+
+[/code]
+
+[code]
+
+// in the language files
+
+$lang['time_met_you'] = "This is the %s time I met you";
+
+// in view file
+
+echo lang('time_met_you', '3rd');
+
+// prints: This is the 3rd time I met you
+
+[/code]
+
+
+
 
 
 
@@ -376,137 +445,6 @@ $lang['url_general'] = "general";
 
 When you begin coding the line "url_forum" without url_ is the same as text "forum". But later in your project when the line is used everywhere you can still change the text by simply change it in the language-file.
 
-
-[b]application/helpers/MY_url_helper.php[/b]
-
-[code]
-
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
-
-/**
- * I18n URL
- *
- * Create a local URL based on your basepath. Segments can be passed via the
- * first parameter either as a string or an array. The only difference with
- * site_url() is that i18n_url() will try to get the segments from your
- * language url_lang.php files. If one or more segments do not exists in these
- * files, the segments which are not found the ones you entered are used. 
- * 
- * Note: If you don't want to rename all site_url() functions to i18n_url(),
- * just rename the function i18n_url() below to site_url().
- * 
- * @access    public
- * @param    string
- * @return    string
- */
-function i18n_url($uri = '')
-{
-    $CI =& get_instance();
-    return $CI->config->i18n_url($uri);
-}
-
-/* End of file MY_url_helper.php */
-/* Location: ./system/application/helpers/MY_url_helper.php */
-
-[/code]
-
-
-[b]application/helper/i18n_helper.php[/b]
-
-[code]
-
-function i18n ($item, $param = null)
-{
-    $CI =& get_instance();
-    
-    $line = $CI->lang->line($item);
-    
-    if ($line == null)
-    {
-        log_message('error', 'i18n: unknown item [' . $item . '] in ' . $_SERVER['REQUEST_URI']);
-        
-        $line = "{" . $item . "}";
-    }
-    
-    if ($param == null)
-    {
-        return $line;
-    }
-    else
-    {
-        if (is_array($param)) return vsprintf($line, $param); else return sprintf($line, $param);
-    }
-}
-
-function i18n_url ($item, $param = null)
-{
-    $CI =& get_instance();
-    
-    if (is_array($item))
-    {
-        $items = $item;
-        
-        $segments = array();
-        
-        foreach ($items as $item)
-        {
-            $line = $CI->lang->line('url_' . $item);
-            
-            $segments[] = ($line == null) ? $item : $line;
-        }
-        
-        $line = implode('/', $segments);
-    }
-    else if (stripos($item, '/'))
-    {
-        $items = explode('/', $item);
-        
-        foreach ($items as $item)
-        {
-            $line = $CI->lang->line('url_' . $item);
-            
-            $segments[] = ($line == null) ? $item : $line;
-        }
-        
-        $line = implode('/', $segments);
-    }
-    else
-    {
-        $line = $CI->lang->line('url_' . $item);
-        
-        if ($line == null)
-        {
-            $line = $item;
-        }
-    }
-    
-    $line = site_url($line);
-    
-    if ($param == null)
-    {
-        return $line;
-    }
-    else
-    {
-        if (is_array($param)) return vsprintf($line, $param); else return sprintf($line, $param);
-    }
-}
-
-[/code]
-
-i18n() is a replacement for lang() and does almost the same. Parameter is added to do the folowing:
-
-[code]
-
-// in language file
-
-$lang['time_met_you'] = "This is the % time I met you";
-
-// in view file
-
-echo i18n('time_met_you', '3rd'); // produces: This is the 3rd time I met you
-
-[/code]
 
 i18n() is used for text (not urls) but you can if you would like to use it for urls also. If the line is not found it produces {line} to identify the text is missing. (In the future I would like to rebuild this to show always the default language if line is not found instead of the {line} text.
 
