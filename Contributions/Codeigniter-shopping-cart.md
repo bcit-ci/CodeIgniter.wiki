@@ -58,7 +58,7 @@ I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-Cod
 
 I started learning PHP at the beginning of 2009 and read a couple of good books about PHP and I had basic knowledge but not practical experience of PHP.
 
-Professional Codeigniter was delightful to read. I have learnt a lot from the book. I highly recommend the book if you are a beginner like me and want to learn CI in practical ways.
+Professional Codeigniter was delightful to read. I have learnt a lot from the book. I highly recommend the book if you are a beginner and want to learn CI in practical ways.
 
 Especially I enjoyed it in three ways.
 1. There are some bugs which could not make it for the final edition. But I am glad that it did not make it. Because fixing these taught me more than I expected. I used the <a href="http://p2p.wrox.com/book-professional-codeigniter-isbn-978-0-470-28245-8-414/"> book forum</a>, CI forum and Stackoverflow to solve the problems.
