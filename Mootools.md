@@ -2,7 +2,9 @@ This Mootools article was written to make it easy to utilize mootools in CI proj
 
 [h3]Javascript to accompany your Mootools library[/h3]
 
-This wraps up mootools to make is easier to use with the helpers.
+This wraps up mootools to make is easier to use with the helpers.  Hopefully someone finds it useful.
+
+[b]NB:[/b] This was written when Mootools r83 was around.  I haven't tested with with v1 release, so it may or may not work.  With some minor tweaks I suspect it would work like a charm.
 
 [code]
 // For AJAX Forms
