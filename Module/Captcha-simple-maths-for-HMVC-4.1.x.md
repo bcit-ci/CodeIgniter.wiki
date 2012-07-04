@@ -9,6 +9,8 @@ You first need to install the HMVC 4.1.x module. It is tested with CI 1.6.1 / 1.
 
 http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/
 
+Download [[File:kcs_captcha_module.zip]] and
+
 extract the kcs_captcha_module folder from the attached zip to your app/modules folder. You are good.
 
 
