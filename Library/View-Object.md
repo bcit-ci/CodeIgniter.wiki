@@ -41,10 +41,13 @@ class View
     public $layout;
     private static $partials = array(), $vars = array();
     
-    public function __construct($file = NULL, $data = NULL) /* assign a template & data */
+    public function __construct($config = NULL) /* assign a template & data */
     {
-        $this->layout = (is_array($file)) ? $file['layout'] : $file;
-        if (is_array($data)) $this->set($data);
+        if (is_array($config)) 
+        {
+            $this->layout =  $config['layout'];
+            $this->set($config);
+        }
     }
        
     public function load($view, $template = NULL, $data = NULL) /* add a partial & data */
