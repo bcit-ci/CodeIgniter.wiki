@@ -12,3 +12,6 @@ Note:
 This requires that you've downloaded the standard nusoap files located here: 
 http://sourceforge.net/projects/nusoap/
 And have installed them relative to this file &#40;in your library folder&#41;
+
+A working example:
+http://codeigniter.com/forums/viewthread/60879/
