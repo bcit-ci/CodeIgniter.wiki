@@ -21,7 +21,7 @@ With sections:
 $this->config->load('myconfig', true);
 $cfg = $this->config->item('myconfig');
 $value = $cfg['foo'];
-[code]
+[/code]
 
 
 The 3rd parameter, $fail_gracefully, controls if a CI error page is displayed if the file cannot be loaded or doesn't contain the config array (if false), or if it just returns true or false depending on if it was successful or not (true). Default is to display a CI error message and halt processing of the rest of the application.
