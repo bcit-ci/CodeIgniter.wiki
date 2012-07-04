@@ -16,6 +16,13 @@ $filepath = $this->config->item('cache_path').'67d8b8110269ea53756e4d7090152bfc'
 $this->output->clear_page_cache(null, $filepath);
 [/code]
 
+For flashdata, call it before you redirect:
+[code]
+$this->clear_page_cache($newURI);
+$this->session->flashdata('logout','Laters!');
+redirect('welcome/index');
+[/code]
+
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
