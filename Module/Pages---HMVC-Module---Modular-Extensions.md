@@ -2,6 +2,8 @@
 
 My First Module Contribution: a simple module that can autoload views - Pages! It is useful to help migrate a old-school, page-based website to a CI/HMVC site.
 
+NOTE: this module can be used "as-is" with no modifications as a normal controller - it does not need to be a module; i just like modules. ;-)
+
 To use, create a new module directory called "pages" and put these files into pages/controllers and pages/views:
 
 the parent controller class
