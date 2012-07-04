@@ -63,6 +63,8 @@ $OUT->_display();
 
 [b]ci_dip controller[/b]
 Add the CI_dip controller to your controllers directory. It will basically reconstruct $_GET or $_REQUEST arrays.
+
+The controller's file name should be "cidip.php"
 [code]
 &lt;?php
 class CIdip extends Controller {
