@@ -26,13 +26,12 @@ All module controllers are accessible from the URL via module/controller/method 
  
 If you add the _remap() method to your controllers you can prevent unwanted access to them and redirect or flag an error as you like. 
  
+[h3]Support development of Modular Extensions - HMVC[/h3]
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FK79XNCUE9P5C"><img src="https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif" alt="Support development" /></a>
  
 [h3]Download[/h3]
 Download new version 5.2:[url=http://modular-extensions-php5.googlecode.com/files/modular_extensions_5231.zip]modular_extensions_5231.zip[/url] (PHP5 only)
-Download version 4.3: [[File:modular_extensions_4305.zip]] 
-
-[h3]Support development of Modular Extensions - HMVC[/h3]
-<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FK79XNCUE9P5C"><img src="https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif" alt="Support development" /></a> 
+Download version 4.3: [[File:modular_extensions_4305.zip]]  
  
 [h3]Module Directory Structure[/h3]
 [[Image:hmvc_structure.gif]]
