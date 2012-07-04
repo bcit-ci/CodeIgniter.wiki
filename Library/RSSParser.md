@@ -32,7 +32,7 @@ The constructor expects the url of the rss feed, and the lifetime of the cache f
 [h3]RSSParser class[/h3]
 
 [code]
-<php if (!defined('BASEPATH')) exit('No direct script access allowed');
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
  * This class is written based entirely on the work found below
