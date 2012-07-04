@@ -1,3 +1,5 @@
+[[Category:Plugin::Data Conversion]]
+
 [size=4]What is it?[/size]
 - Geo Locater lets you turn IP Address into geographical locations.
 
