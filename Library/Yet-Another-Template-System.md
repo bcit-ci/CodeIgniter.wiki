@@ -33,7 +33,7 @@ To get YATS up and running is quite easy, just a few steps, and you'll be runnin
 
 1. Open the file application/config/autoload.php on your favorite text editor
 2. Look for $autoload['libraries'] and set it to array('layout');
-3. Look for $autoload['helpers'] and set it to array('html', 'url', 'layout');
+3. Look for $autoload['helper'] and set it to array('html', 'url', 'layout');
 4. Save and close it
 
 Optionally you can edit or even add settings to YATS. For that just open the file application/config/layout.php and do your business.
