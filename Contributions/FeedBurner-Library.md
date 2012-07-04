@@ -26,11 +26,11 @@ class Test extends Controller {
     function index()
     {
         $config = array();
-        $config['username']    = 'Kromack';
-        $config['cache']     = TRUE;
-        $config['path']     = './tmp/';
-        $config['filename']    = 'feedburner.xml';
-        $config['ttl']         = 60;
+        $config['username']        = 'your_feed_url_username';
+        $config['cache']         = TRUE;
+        $config['path']        = './tmp/';
+        $config['filename']        = 'feedburner.xml';
+        $config['ttl']             = 60;
  
         $this->load->library('feedburner', $config);
  
