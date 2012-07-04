@@ -24,9 +24,7 @@ the post reply link use jquery to slide down for fast reply.
 
 and...thats about it so far =\
 
-
-to install make sure you map the fm_stats userId foreign key to your actual usertable, and any calls for the "users" table and "userId, username" need to match for your live user account table, and update accordingly to the user table calls in the model/controller.
-
+to install set your user table, username column, userId column in the config/forums.php. set your auth system to set [code]$this->session->userdata('username')[/code] as the logged in users username, and [code]$this->sesion->userdata('id')[/code] as the users id, or modify the controller/model to use whatever method of session storing you're using.
 
 
 and now...to the meat of the app.
