@@ -1,6 +1,6 @@
 Josh Surber's Suffix forking and header caching via his [url=http://codeigniter.com/forums/viewthread/76260/]forum post[/url].
 
-$this->uri->suffix(string)
+[size=5]$this->uri->suffix(string)[/size]
  
 This function grabs the suffix from the URI, allowing you to (for example) serve differant page formats when a page is requested with differant suffixes. For example, /blog/entries.html would format your page as HTML but /blog/entries.rss would be your RSS feed.
 
@@ -12,14 +12,14 @@ You can pass in a default value to be returned if there is no URI suffix:
 
 [code]$suffix = $this->uri->suffix('html');[/code]
 
-Header caching
+[size=5]Header caching[/size]
 
 When a page is loaded for the first time, the cache file will be written to your system/cache folder.  On subsequent page loads the cache file will be retrieved
 and sent to the requesting user's browser, along with any headers set via $this->output->set_header().  If it has expired, it will be deleted and refreshed before being sent to the browser.
  
 Note: Headers sent via a direct header() call are not cached.
 
-MY_URI
+[size=4]MY_URI[/size]
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -88,7 +88,7 @@ class MY_URI extends CI_URI {
 /* Location: ./system/application/libraries/MY_URI.php */
 [/code]
 
-MY_Output
+[size=4]MY_Output[/size]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -246,7 +246,6 @@ class MY_Output extends CI_Output {
     {
         $CI =& get_instance();    
         $path = $CI->config->item('cache_path');
-        $page_type = $CI->config->item('cache_type_source');
     
         $cache_path = ($path == '') ? BASEPATH.'cache/' : $path;
         
@@ -299,11 +298,8 @@ class MY_Output extends CI_Output {
      */    
     function _display_cache(&$CFG, &$RTR)
     {
-        // Start session
-        session_start();
-        
-        $CFG =& load_class('Config');
-        $RTR =& load_class('Router');
+
+        $URI =& load_class('URI');
     
         $cache_path = ($CFG->item('cache_path') == '') ? BASEPATH.'cache/' : $CFG->item('cache_path');
         
@@ -319,8 +315,8 @@ class MY_Output extends CI_Output {
          */
         $uri =    $CFG->item('base_url').
                 $CFG->item('index_page').
-                $RTR->uri->uri_string . '.' .
-                $RTR->uri->suffix;
+                $URI->uri_string . '.' .
+                $URI->suffix;
         
         $filepath = $cache_path.md5($uri);
         
