@@ -6,6 +6,7 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - KNDB Session is based on a Native Session but has database functionality built in.
 - Should be compatible with Codeignitor version 1.54 and 1.6.
 - Designed as drop-in replacement for CI's bundled session library.
+- Allows you to access values from single-dimensional arrays stored in the session
 - Config options and flash data are supported (with exception of session encryption).
 - When using with a database, only the session_id is stored in a cookie. Any other data is stored in the database.
 - When using without a database, only the session_id is stored in a cookie. Any other data is stored in a file on the server (as PHP does natively).
@@ -15,6 +16,7 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - Allows use of a database for session storage
 - Keeps track of both sess_expiration and sess_time_to_update (in config) and thus distinguishes between session id needing regeneration and the session actually expiring (Native session considered sess_expiration as the time needed to regenerate a session id and never expires the session)
 - Added method all_userdata() to get all session data: this method is in CI's bundled session library but missing from Native Session
+- Allows you to access values from single-dimensional arrays stored in the session
 - Made some changes to regenerate_id() method to shorten code and a fix potential bug there
 
 [h2]Required Database Structure[/h2]
@@ -201,7 +203,7 @@ class CI_Session {
    * Checks if stored IP matches current IP
    */
   function _ips_match() {
-    // if this is the first time coming in, initialize access time
+    // if this is the first time coming in, initialize IP address
     if (!$this->userdata('sess_ip_address')) {
       $this->set_userdata('sess_ip_address',  $this->object->input->ip_address());
       return TRUE;
@@ -214,7 +216,7 @@ class CI_Session {
    * Checks if stored user agent matches current user agent
    */
   function _useragents_match() {
-    // if this is the first time coming in, initialize access time
+    // if this is the first time coming in, initialize user agent
     if (!$this->userdata('sess_useragent')) {
       $this->set_userdata('sess_useragent', trim(substr($this->object->input->user_agent(), 0, 50)));
       return TRUE;
@@ -267,6 +269,7 @@ class CI_Session {
     session_unset();
     if ( isset( $_COOKIE[session_name()] ) )
       {
+    //@@@ was having trouble just using setcookie() because it wasn't unsetting fast enough
     unset($_COOKIE[session_name()]);
     setcookie(session_name(), '', time()-42000, '/'); //@@@
       }
@@ -275,16 +278,37 @@ class CI_Session {
   }
 
 
+  /**                                                                                                                                             
+   * returns the session id of the current session                                                                                                
+   */
+  function get_sess_id() {
+    return session_id();
+  }
+
+
   /**
    * Reads given session attribute value
    */    
-  function userdata($item)
+  function userdata($item, $subitem=null)
   {
-    if($item == 'session_id'){ //added for backward-compatibility
-      return session_id();
-    }else{
-      return ( ! isset($_SESSION[$item])) ? false : $_SESSION[$item];
+    // this item is in an array
+    if ($subitem) {
+      if ($subitem == 'session_id'){ //added for backward-compatibility                                                                           
+        return session_id();
+      } else {
+        return ( ! isset($_SESSION[$item][$subitem])) ? false : $_SESSION[$item][$subitem];
+      }
     }
+
+    // this item is not in an array
+    else {
+      if($item == 'session_id'){ //added for backward-compatibility
+        return session_id();
+      } else {
+        return ( ! isset($_SESSION[$item])) ? false : $_SESSION[$item];
+      }
+    }
+
   }
 
   /**
