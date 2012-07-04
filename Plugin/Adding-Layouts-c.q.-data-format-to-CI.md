@@ -8,7 +8,8 @@
 In this article I'll explain why this snippet is a nice thing to have when developping large applications which need to present their data in different formats. (i.e. .xhtml; .rss/xml; .xml; .csv; .msg; etc...)
 
 If we take a look on a popular application on the web today, the blog, you see people adding posts and comments. Those posts and comments are then displayed in xhtml. A large portion of a blog is it's feeds. Now you wouldn't want to have to write a lot of extra code just to be able to provide those feeds as they provide essentially the same data as the html pages.
-This is where layouts step in. They control in which data format the provided is shown. There is no need to regulate this from within your controller (you could ofcourse) as the appropiate format is automatically determined from the url. This makes adding rss feeds to your blog quite easy. It's just a questing of writing the code for the generating the feed code itself and nothing more.
+
+This is where layouts step in. They control in which data format the provided is shown. There is no need to regulate this from within your controller (but you could ofcourse) as the appropiate format is automatically determined from the url. This makes adding rss feeds to your blog quite easy. It's just a questing of writing the code for the generating the feed code itself and nothing more.
 
 Compare the following urls:
 [code]http://someurl/blog/latest/10[/code]
@@ -104,3 +105,5 @@ class MY_Controller extends Controller {
   }
 }
 [/code]
+
+Well, that's really all there is to it. If you have any questions, feel free to ask them in the discussion topic.
