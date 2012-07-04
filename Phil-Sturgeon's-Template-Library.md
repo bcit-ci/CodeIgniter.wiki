@@ -22,11 +22,11 @@ Create a file called [b]MY_Controller.php[/b] in [b]/application/libraries/[/b] 
 [code]
 &lt;?php
 
-class MY_Controller extends Controller
+class MY_Controller extends CI_Controller
 {
     function __construct()
     {
-        parent::Controller();
+        parent::__construct();
     }
 }
 
@@ -154,17 +154,19 @@ Let's say you want to detect the user's user-agent and serve different templates
 [code]
 &lt;?php
 
-class MY_Controller extends Controller
+class MY_Controller extends CI_Controller
 {
     function __construct()
     {
-        parent::Controller();
+        parent::__construct();
 
         if ($this->agent->is_mobile()):
             $this->template->set_theme('mobile');
         elseif ($this->agent->is_browser()):
             $this->template->set_theme('desktop');
         endif;
+
+        $this->template->set_layout('main');
     }
 }
 
