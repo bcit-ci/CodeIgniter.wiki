@@ -83,6 +83,7 @@ View:
 
 And here's the source code. Just name it MY_Form_validation.php and place it into your application/libraries folder to be used automatically when loading the Form_validation library.
 
+[b]Update 24-01-2010: Added check on existence of POST data. The pre population will only kick in if there aren't any, so when you'd deselect all of one group, it will return as being turned all off, instead of being pre populated again.[/b]
 [code]
 &lt;?php
 
@@ -122,7 +123,7 @@ class MY_Form_validation extends CI_Form_validation
 
             if(is_bool($default))
             {
-                //Do the standard behvior of the function
+                //Do the standard behavior of the function
 
                 if ($default === TRUE AND count($this->_field_data) === 0)
                 {
@@ -131,24 +132,28 @@ class MY_Form_validation extends CI_Form_validation
                 return '';
 
             }
-            elseif(is_array($default))
+            else
             {
-                //An array means there is a set of default values we need to check against
-                if(in_array($value, $default))    
-                    return ' selected="selected"';
-                else
-                    return '';
+                if(count($_POST) === 0)    //only execute this part if there hasn't been any $_POST data yet
+                {
+                    if(is_array($default))
+                    //An array means there is a set of default values we need to check against
+                    if(in_array($value, $default))    
+                        return ' selected="selected"';
+                    else
+                        return '';
+                }
+                elseif(is_int($default) || is_string($default))
+                {
+                    //An integer or string means we can litteraly compare the two values with each other
+                    if($value == $default)
+                        return ' selected="selected"';
+                    else
+                        return '';
+                }
+    
+                return '';
             }
-            elseif(is_int($default) || is_string($default))
-            {
-                //An integer or string means we can litteraly compare the two values with each other
-                if($value == $default)
-                    return ' selected="selected"';
-                else
-                    return '';
-            }
-
-            return '';
 
         }
     
@@ -193,7 +198,7 @@ class MY_Form_validation extends CI_Form_validation
 
             if(is_bool($default))
             {
-                //Do the standard behvior of the function
+                //Do the standard behavior of the function
 
                 if ($default === TRUE AND count($this->_field_data) === 0)
                 {
@@ -202,24 +207,28 @@ class MY_Form_validation extends CI_Form_validation
                 return '';
 
             }
-            elseif(is_array($default))
+            else
             {
-                //An array means there is a set of default values we need to check against
-                if(in_array($value, $default))    
-                    return ' checked="checked"';
-                else
-                    return '';
+                if(count($_POST) === 0)    //only execute this part if there hasn't been any $_POST data yet
+                {
+                    if(is_array($default))
+                    //An array means there is a set of default values we need to check against
+                    if(in_array($value, $default))    
+                        return ' checked="checked"';
+                    else
+                        return '';
+                }
+                elseif(is_int($default) || is_string($default))
+                {
+                    //An integer or string means we can litteraly compare the two values with each other
+                    if($value == $default)
+                        return ' checked="checked"';
+                    else
+                        return '';
+                }
+    
+                return '';
             }
-            elseif(is_int($default) || is_string($default))
-            {
-                //An integer or string means we can litteraly compare the two values with each other
-                if($value == $default)
-                    return ' checked="checked"';
-                else
-                    return '';
-            }
-
-            return '';
 
         }
     
@@ -264,7 +273,7 @@ class MY_Form_validation extends CI_Form_validation
 
             if(is_bool($default))
             {
-                //Do the standard behvior of the function
+                //Do the standard behavior of the function
 
                 if ($default === TRUE AND count($this->_field_data) === 0)
                 {
@@ -273,30 +282,29 @@ class MY_Form_validation extends CI_Form_validation
                 return '';
 
             }
-            elseif(is_array($default))
-            {
-                //An array means there is a set of default values we need to check against
-                if(in_array($value, $default))    
-                {
-                    return ' checked="checked"';
-                }
-                else
-                {
-                    return '';
-                }
-            }
-            elseif(is_int($default) || is_string($default))
-            {
-                //An integer or string means we can litteraly compare the two values with each other
-                if($value == $default)
-                    return ' checked="checked"';
-                else
-                    return '';
-            }
             else
             {
+                if(count($_POST) === 0)    //only execute this part if there hasn't been any $_POST data yet
+                {
+                    if(is_array($default))
+                    //An array means there is a set of default values we need to check against
+                    if(in_array($value, $default))    
+                        return ' checked="checked"';
+                    else
+                        return '';
+                }
+                elseif(is_int($default) || is_string($default))
+                {
+                    //An integer or string means we can litteraly compare the two values with each other
+                    if($value == $default)
+                        return ' checked="checked"';
+                    else
+                        return '';
+                }
+    
                 return '';
             }
+
         }
     
         $field = $this->_field_data[$field]['postdata'];
