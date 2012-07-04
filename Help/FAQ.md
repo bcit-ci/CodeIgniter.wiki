@@ -338,6 +338,7 @@ There are several [b]sub-categories[/b] to this problem, depending what you mean
  [b]o[/b]  use [b]phpinfo.php[/b] and confirm [b]mod_rewrite[/b] is available
  [b]o[/b]  cycled through the [b]$config['uri_protocol'][/b] options - trying ALL of the FIVE choices there
  [b]o[/b]  checked / changed your [b].htaccess[/b] for host-specific paths
+ [b]o[/b]  confirmed your PHP versions (CI doesn't care whether you use PHP4 or PHP5 - but it's quite likely that the code you've written [i]does[/i])
 
 
 [b][i][u]Subcategory[/u] - my index.php isn't being hidden anymore[/i][/b]
