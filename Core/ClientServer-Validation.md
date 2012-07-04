@@ -1,19 +1,16 @@
 [[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Validation]]
 
+[h3]Information[/h3]
 Implementing client-side and server-side validation usually requires a significant duplication of effort. Despite following the same logic rules, the code usually must be developed in two different environments - e.g. javascript and php.
-
 
 For those who are too lazy to do the same work twice (like I am), here is a crude prototype of a validation library (subclass of built-in Validation class) that would do this work for you.
 
-
+[h3]Usage[/h3]
 The usage is simple:
-
 1. Add a method to your controller, where you set up your validation rules.
 2. Call this method twice per form life-cycle: once before rendering the form (html), and again after it has been submitted.
 
-
-For example:
-
+[h3]Example[/h3]
 1. Set up validation:
 [code]
     function _setup_validation()
