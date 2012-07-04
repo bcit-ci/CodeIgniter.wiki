@@ -1,11 +1,10 @@
-[[Category:Profiler]]
+[[Category:Help::TipsAndTricks]] | [[Category:Help::Profiler]]
 
 If you are using div and css to construct your html pages then the profiler will hide behind your divs. But if you are reading this then you know that probably already.
 
 Here is the easiest solution I could come up with.
 
-[code]
-#Controller:
+[code]#Controller:
 function __construct() {
     parent::Controller();
     $this->load->library('profiler');
@@ -13,12 +12,9 @@ function __construct() {
 $this->load->view('blank');
 }
 
-
-
 #anywhere you like in your view file:
 // view/blank.php
-if(isset($this->profiler)){print($this->profiler->run());}
-[/code]
+if(isset($this->profiler)){print($this->profiler->run());}[/code]
  
 [url=http://codeigniter.com/forums/member/41074/]Contact me link[/url]
 [url=http://codeigniter.com/forums/viewthread/50997/]Forum Link[/url]
