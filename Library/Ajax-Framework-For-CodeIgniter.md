@@ -437,7 +437,7 @@ There is available documentation for plugins, you may download plugin samples  h
 
 [url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.ExamplePlugin.API.zip[/url]
 
-[b]Download Basil Plugin Example[/b]
+[b]Download Basic Plugin Example[/b]
 
 [url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.basic-plugin.zip[/url]
 
