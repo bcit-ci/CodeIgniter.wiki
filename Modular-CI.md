@@ -130,7 +130,8 @@ $route['(:any)/controller/(.*)'] = 'modulerouter/$1/$2';[/code]
 
 [b]Download:[/b]
 
-[[File:modular_ci_v1.6.zip]]
+Modular CI is available on [url=http://bitbucket.org/wanwizard/modular-ci/]BitBucket[/url]. 
+Click on the 'get source' button to download the code, or clone the repository using Mercurial.
 
 
 [b]Discuss:[/b]
