@@ -10,7 +10,10 @@ Current list only includes the wiki and CIForge.  Might be good to post links to
 [size=6][b] LIBRARIES [/b][/size]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
-Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
+Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website!
+
+Library: [url=http://code.google.com/p/rabbit-forms/]Rabbit Forms[/url]
+Rabbit Forms provides a fast CRUD application development by simple using configuration files with a high customizable library.
 
 [color=purple][b][i] User Management [/i][/b][/color]
 
