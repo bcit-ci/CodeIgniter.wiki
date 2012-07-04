@@ -201,3 +201,37 @@ class MY_Validation extends CI_Validation
     }
 
 }[/code]
+
+Here's an addition, only returns true if the domain for an e-mail actually has MX or A records
+[code]
+/**
+ * Checks if the given domain has e-mailadresses by checking MX an A records
+ * on the fly.
+ *
+ * It takes a little longer but will return false for input with valid
+ * syntax but a non-existing domain.
+ *
+ * @param String $str
+ * @return Boolean
+ */
+function dns_email($str){
+
+    // First, check syntax using CI valid_email function
+    if (parent::valid_email($str)) { // email syntax is OK
+
+        // This will split the email into its front
+        // and back (the domain) portions
+        list($name, $domain) = split('@',$str);
+
+        // Check if domain has MX or A records (btw, this does NOT tell us if the
+        // individual email address existst!)
+        //return (!checkdnsrr($domain,'MX')) ? FALSE : TRUE;
+        return (!(checkdnsrr($domain,"MX") || checkdnsrr($domain, "A"))) ? FALSE : TRUE;
+
+    }
+    else { // syntax is not OK
+        return false;
+    }
+
+}
+[/code]
