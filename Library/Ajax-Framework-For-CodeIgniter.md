@@ -257,3 +257,57 @@ $ajax->warning($hello);
 You will be able to see each one of the message for three seconds. There is no real world use for this, but it is a demonstration of the usage of timeouts. You may use timeouts for most API functions within the framework.
 
 
+<h2>Overlays</h2>
+
+One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging.
+
+<h3>Basic use of OverlayCotent()</h3>
+[code]class controller_test extends CI_Controller {
+
+    function test($hello)
+    {
+        $ajax = ajax();
+        $ajax->overlayContent($hello);
+    }
+}
+[/code]
+
+Above is the raw basic use of an overlay, you may pass any html or template in the first parameter, and it will show it in  the overlay.
+
+Now lets show some configuration  and customization:
+
+You may control, how transparent the overlay is, color, and position within the screen, top and left positioning.
+
+<h3>Overlay using Options</h3>
+[code]class controller_test extends CI_Controller {
+
+    function test($hello)
+    {
+        $ajax = ajax();
+        
+        $options['transparent'] = 10;
+        $options['color'] = '#425769';
+        $options['top']  =  200;
+        $options['left'] = "50%";
+        
+        $ajax->overlayContent($hello, $options);
+    }
+}
+[/code]
+
+You may  also format the dialog message within the overlay as follows (you maybe still pass the options if desired.):
+
+<h3>Overlay using formatting</h3>
+[code]class controller_test extends CI_Controller {
+
+    function test($hello)
+    {
+        $ajax = ajax();
+        
+        $html = $ajax->dialog($hello,"Hello Application");
+        
+        $ajax->overlayContent($html);
+    }
+}
+[/code]
+
