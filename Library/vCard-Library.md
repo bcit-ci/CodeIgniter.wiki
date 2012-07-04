@@ -372,3 +372,109 @@ class Vcard
 }
 ?&gt;
 </code>
+
+Finally we need the getvcard function to populate the vcard constructor, here is an example from Troy Wolf:
+<code>function getvcard(){
+/*
+filename is the name of the .vcf file that will be sent to the user if you
+call the download() method. If you leave this blank, the class will 
+automatically build a filename using the contact's data.
+*/
+#$datavcardfilename = "";
+
+/*
+If you leave this blank, the current timestamp will be used.
+*/
+#$datavcardrevision_date = "";
+
+/*
+Possible values are PUBLIC, PRIVATE, and CONFIDENTIAL. If you leave class
+blank, it will default to PUBLIC.
+*/
+#$datavcardclass = "PUBLIC";
+
+/*
+Contact's name data.
+If you leave display_name blank, it will be built using the first and last name.
+*/
+#$datavcarddata['display_name'] = "";
+$datavcarddata['first_name'] = "Troy";
+$datavcarddata['last_name'] = "Wolf";
+#$datavcarddata['additional_name'] = ""; //Middle name
+#$datavcarddata['name_prefix'] = "";  //Mr. Mrs. Dr.
+#$datavcarddata['name_suffix'] = ""; //DDS, MD, III, other designations.
+$datavcarddata['nickname'] = "TJ";
+
+/*
+Contact's company, department, title, profession
+*/
+$datavcarddata['company'] = "TroyWolf.com";
+#$datavcarddata['department'] = "";
+$datavcarddata['title'] = "Web Developer";
+#$datavcarddata['role'] = "";
+
+/*
+Contact's work address
+*/
+#$datavcarddata['work_po_box'] = "";
+#$datavcarddata['work_extended_address'] = "";
+$datavcarddata['work_address'] = "7027 N. Hickory";
+$datavcarddata['work_city'] = "Kansas City";
+$datavcarddata['work_state'] = "MO";
+$datavcarddata['work_postal_code'] = "64118";
+#$datavcarddata['work_country'] = "United States of America";
+
+/*
+Contact's home address
+*/
+#$datavcarddata['home_po_box'] = "";
+#$datavcarddata['home_extended_address'] = "";
+$datavcarddata['home_address'] = "7027 N. Hickory";
+$datavcarddata['home_city'] = "Kansas City";
+$datavcarddata['home_state'] = "MO";
+$datavcarddata['home_postal_code'] = "64118";
+#$datavcarddata['home_country'] = "United States of America";
+
+/*
+Contact's telephone numbers.
+*/
+$datavcarddata['office_tel'] = "";
+#$datavcarddata['home_tel'] = "";
+$datavcarddata['cell_tel'] = "(816) 739-9653";
+$datavcarddata['fax_tel'] = "";
+#$datavcarddata['pager_tel'] = "";
+
+/*
+Contact's email addresses
+*/
+$datavcarddata['email1'] = "troy@troywolf.com";
+#$datavcarddata['email2'] = "";
+
+/*
+Contact's website
+*/
+$datavcarddata['url'] = "http://www.troywolf.com";
+
+/*
+Some other contact data.
+*/
+#$datavcarddata['photo'] = "";  //Enter a URL.
+$datavcarddata['birthday'] = "1971-08-13";
+$datavcarddata['timezone'] = "-06:00";
+
+/*
+If you leave this blank, the class will default to using last_name or company.
+*/
+#$datavcarddata['sort_string'] = "";
+
+/*
+Notes about this contact.
+*/
+#$datavcarddata['note'] = "Troy is an amazing guy!";
+}</code>
+
+I hope this would be usefull for everyone.
+
+Thanks for your comments,
+
+Carlos
