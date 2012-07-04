@@ -6,11 +6,15 @@ The user authorization system that handles login and registration of users.  It 
 
 [h3] Features [/h3]
 
-Login/logout functionality.
-Registration, with security code image and activation.
-Forgotten password reset.
-Auto-login via cookie.
-Support for multiple languages.
+* Login/logout functionality.
+
+* Registration, with security code image and activation.
+
+* Forgotten password reset.
+
+* Auto-login via cookie.
+
+* Support for multiple languages.
 
 The Sentry system is made up of the following components:
 
@@ -60,6 +64,28 @@ Almost all the configuration for the sentry system can be done via the applicati
 You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide [url=http://www.codeigniter.com/user_guide/libraries/email.html]Email[/url] chapter, Guide Setting Email Preferences section, for information on email configuration.  See the Code Igniter User Guide [url=http://www.codeigniter.com/user_guide/libraries/database/]Database[/url] chapter, [url=http://www.codeigniter.com/user_guide/libraries/database/configuration.html]Database Configuration[/url] section, for information on database configuration.  
 
 Lastly, in order to use the security_code feature, you will need to enable the GD/GD2 image manipulation library.  See the Code Igniter User Guide [url=http://www.codeigniter.com/user_guide/libraries/image_lib.html]Image Manipulation[/url] chapter.
+
+[h3] Usage [/h3]
+
+Use of the Sentry system is as easy as calling the check() method as follows:
+
+[code]$this->obj->sentry->check();[/code]
+
+Make sure you declare a definition for obj as follows:
+
+[code]$this->obj =& get_instance();[/code]
+
+The check() method determines if a user is logged on and if not redirects them to a login page.  You can use the check() method either in the controller constructor in order to secure an entire controller such as an admin controller or from individual actions.  The check() method only ever returns a true value.
+
+Other useful methods are:
+
+* isValid() library or helper methods are places you can check for whether a user has been authenticated. 
+
+* isAdmin allows you to use a user authorization system to determine if user is an admin.
+
+* hasPermission allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
+
+These methods can be called from the sentry object, i.e. [code]$this->obj->sentry->isValid()[/code], for use in controllers or as a helper method, i.e. [code]isValid()[/code] in views.
 
 [h3] Login sequence [/h3]
 
@@ -146,7 +172,7 @@ Go to the \sentry\register URL and you should see your new field(s) in the regis
 
 [h3] Code [/h3]
 
-[url=http://www.thzero.com/programming/codeigniter/sentry.zip]Sentry[/url]
+Code can be found [url=http://www.thzero.com/programming/codeigniter/sentry.zip]here[/url].
 
 [h3] Discussion [/h3]
 
