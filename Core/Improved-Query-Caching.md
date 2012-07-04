@@ -108,7 +108,7 @@ $this->db->model_cache_delete($model_name, $function_name);
  
 # # # # #
  
-[size=6]2. [b]Database Table[/b][/size]
+[size=6]3. [b]Database Table[/b][/size]
  
 [color=orange][b]Purpose:[/b][/color]
 For all of us who want the [b]best possible performance[/b] and [b]most advanced caching management[/b].
@@ -144,7 +144,7 @@ $this->db->table_cache_delete($table_name);
  
 # # # # #
  
-[size=6]2. [b]Key-Value[/b][/size]
+[size=6]4. [b]Key-Value[/b][/size]
  
 [color=orange][b]Purpose:[/b][/color]
 For a [b]lightweight[/b] but [b]useful[/b] caching option.
