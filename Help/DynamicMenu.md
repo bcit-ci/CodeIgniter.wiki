@@ -58,3 +58,6 @@ class Menu
     }
 }
 [/code]
+
+If you make an improvement or have questions post them here:
+http://www.codeigniter.com/forums/viewthread/3619/
