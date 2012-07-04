@@ -19,7 +19,7 @@
 
 <h2>Discussion</h2>
 
-<p>You can discuss DMZ in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/136039/">DMZ thread</a>.</p>
+<p>You can discuss DMZ in the CodeIgniter forum's <a href="http://codeigniter.com/forums/viewthread/149388/">DMZ thread</a>.</p>
 
 <p>&nbsp;</p>
 
