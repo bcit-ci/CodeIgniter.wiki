@@ -869,3 +869,12 @@ Enjoy ...
         return $retval;
     }
 [/code]
+
+[h4]A 'gotcha' to look out for[/h4]
+This code is great, but a thing to look out for for any 'newbs' to PHP/CodeIgniter/Sqlite3/PDO(like myself)...
+
+You may have a situation where you get an unexplainable error message of [pre]SQLSTATE[HY000] [14] unable to open database file[/pre]
+
+If so, check in config/database.php that your $db['default']['database'] setting value is enclosed in single quotes. Double quotes (the default) will cause escaping and should you (like me) have a sequence of characters like c:\xa..., etc. the \xa will be escaped into a new-line character, causing a weird database path to be provided and the database will never be found.
+
+Thanks to all for this great article.
