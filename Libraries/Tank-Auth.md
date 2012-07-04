@@ -45,7 +45,7 @@ Download link:
 
 
 Project repository:
-[url]https://sourceforge.net/projects/tankauth/[/url]
+[url]https://github.com/ilkon/Tank-Auth/[/url]
 
 
 Forum discussion:
@@ -55,4 +55,4 @@ Forum discussion:
 
 Categories:
 [[Category:Libraries::Authentication]]
-[[Category:Contributions::Libraries::Authentication]]0
+[[Category:Contributions::Libraries::Authentication]]
