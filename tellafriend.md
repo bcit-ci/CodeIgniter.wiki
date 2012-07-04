@@ -12,5 +12,8 @@ In the download you find an sql file, you have to import that in your database u
 
 If you are having problems with the script you can reply at the forums that is found here: [url=http://codeigniter.com/forums/viewthread/146324/]http://codeigniter.com/forums/viewthread/146324/[/url].
 
-[[File:tellafriend.zip]] <= database tell a friend script
+Database:
+[[File:tellafriend.zip]]
+[[File:tellafriend_-_V1.1.zip]]
+
 Coming up is one that does not use a database.
