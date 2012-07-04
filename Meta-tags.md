@@ -305,13 +305,13 @@ $this->meta_tags->set_doctype('html');
 <h4>set_meta_tag()</h4>
 <p>Sets a meta tag. If the tag exists, it is overwritten.</p>
 [code]
-$this->meta_tags->set_tag('author', 'Per Sikker Hansen');
+$this->meta_tags->set_meta_tag('author', 'Per Sikker Hansen');
 [/code]
 
 <h4>unset_meta_tag()</h4>
 <p>Removes a meta tag.</p>
 [code]
-$this->meta_tags->unset_tag('author');
+$this->meta_tags->unset_meta_tag('author');
 [/code]
 
 <h4>add_keyword()</h4>
