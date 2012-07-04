@@ -21,6 +21,13 @@ Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses
 Another similar approach using a basic class rather than a class as a hook: [url=http://codeigniter.com/wiki/layout_library/]http://codeigniter.com/wiki/layout_library/[/url]
 A thread where esra lists a few threads on this topic: [url=http://codeigniter.com/forums/viewthread/57965/]http://codeigniter.com/forums/viewthread/57965/[/url]
 
+[b]Q. Can I cache only certain parts of a page? [/b]
+
+A. This is related to the question above about nested templates and partials. Basically, CI cache library (1.5.4) only supports full page caching - it's all or nothing. There are several contributions that can help.
+
+[url=http://codeigniter.com/forums/viewthread/56456/]The Sparks library[/url] is one approach.
+
+
 [b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
 
 A. Because it doesn't work.  Use table aliases instead.
