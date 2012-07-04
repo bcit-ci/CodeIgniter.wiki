@@ -7,6 +7,8 @@ A potential use for this is making amfphp use your models for services. Especial
 EDIT: (added by Hickeroar)  If you are using $this->load->database() (or loading any other library for that matter) in your model and it's not working, try putting that library into the autoload.php file in the system/application/config folder.  
 
 I encountered a problem where commands such as $this->db->query() were giving me: "[b]Fatal error: Call to a member function on a non-object[/b]" and through playing around I noticed that this ceased when the library was autoloaded.
+
+Thanks to MagicDuck for putting this together.  It's much appreciated.
 [/QUOTE]
 
 The system consists of 3 files.
