@@ -71,7 +71,7 @@ A system account has been provided with the database scripts.  It has a user nam
 
 [h3]Usage:[/h3]
 
-Use of the Auth system is as easy as calling the check() method as follows:
+Use of the Auth system is as easy as calling the [b]check()[/b] method as follows:
 
 [code]$this->authlib->check();[/code]
 
