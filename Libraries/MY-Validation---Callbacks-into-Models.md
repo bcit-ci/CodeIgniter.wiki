@@ -1,35 +1,26 @@
-[[Category:Validation]]
-[[Category:Libraries]]
-[[Category:Libraries::Validation]]
-[[Category:Libraries::Core Extensions]]
- 
+[[Category:Libraries::Validation]] | [[Category:Libraries::Community]]
+
+[h3]Usage[/h3]
 Setting Up:
-[code]
-        $this->validation->set_rules(array(
+[code]        $this->validation->set_rules(array(
             'username'    => 'trim|required|callback_users_model->is_unique[username]',
             'password'    => 'trim|required|matches[confirm]',
-        ));
-
-[/code]
+        ));[/code]
 
 The callback function in users_model
-[code]
-    /**
+[code]    /**
      * Validation callback
      **/
     function is_unique($value, $field)
     {
         $this->validation->set_message('users_model->is_unique', "The %s {$value} is not available. Try a different username");
         return (bool)(!$this->findBy("{$field} = '{$value}'"));
-    }
-
-[/code]
+    }[/code]
  
 This is a more advanced version of the previous callbacks into models extension. You may pass the calling object to the Validation class. ie: $this->validation->run($this); If not it wil use the CI super object by default.
- 
-application/libraries/MY_Validation.php
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[h3]Source[/h3]
+[b]application/libraries/MY_Validation.php[/b]
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
  * MY_Validation extension
@@ -196,91 +187,3 @@ class MY_Validation extends CI_Validation
                          * If our own wrapper function doesn't exist we see
                          * if a native PHP function does. Users can use
                          * any native PHP function call that has one param.
-                         */
-                        if (function_exists($rule))
-                        {
-                            $_POST[$field] = $rule($_POST[$field]);
-                            $this->$field = $_POST[$field];
-                        }
-                                            
-                        continue;
-                    }
-                    
-                    $result = $this->$rule($_POST[$field], $param);
-                }
-                                
-                // Did the rule test negatively?  If so, grab the error.
-                if ($result === FALSE)
-                {
-                    if ( ! isset($this->_error_messages[$rule]))
-                    {
-                        if (FALSE === ($line = $parent->lang->line($rule)))
-                        {
-                            $line = 'Unable to access an error message corresponding to your field name.';
-                        }                        
-                    }
-                    else
-                    {
-                        $line = $this->_error_messages[$rule];
-                    }                
-
-                    // Build the error message
-                    $mfield = ( ! isset($this->_fields[$field])) ? $field : $this->_fields[$field];
-                    $mparam = ( ! isset($this->_fields[$param])) ? $param : $this->_fields[$param];
-                    $message = sprintf($line, $mfield, $mparam);
-                    
-                    // Set the error variable.  Example: $this->username_error
-                    $error = $field.'_error';
-                    $this->$error = $this->_error_prefix.$message.$this->_error_suffix;
-
-                    // Add the error to the error array
-                    $this->_error_array[] = $message;                
-                    
-                    continue 2;
-                }                
-            }
-            
-        }
-        
-        $total_errors = count($this->_error_array);
-
-        /*
-         * Recompile the class variables
-         *
-         * If any prepping functions were called the $_POST data
-         * might now be different then the corresponding class
-         * variables so we'll set them anew.
-         */    
-        if ($total_errors > 0)
-        {
-            $this->_safe_form_data = TRUE;
-        }
-        
-        $this->set_fields();
-
-        // Did we end up with any errors?
-        if ($total_errors == 0)
-        {
-            return TRUE;
-        }
-        
-        // Generate the error string
-        foreach ($this->_error_array as $val)
-        {
-            $this->error_string .= $this->_error_prefix.$val.$this->_error_suffix."\n";
-        }
-
-        return FALSE;
-    }
-}
-[/code]
-To integrate a "unique" validation into models based on the Activerecord_Class_Mod library, simply tie in the object features and put your standard callback functions into application/libraries/Activerecord.php:
-[code]    
-function is_unique($value, $field)
-{
-    $this->validation->set_message($this->_class_name.'->is_unique','The %s "'.$value.'" is not available. Try a different %s.');
-    $this->db->where($field,$value);
-    $this->db->from($this->_table);
-    return ($this->db->count_all_results() == 0);
-}
-[/code]
