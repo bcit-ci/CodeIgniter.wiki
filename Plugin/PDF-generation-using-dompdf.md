@@ -8,13 +8,18 @@ So here's how to implement it in your own project.
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/plugins/dompdf
 3) Create the plugin.  I've named it "to_pdf_pi.php"[code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
-function pdf_create($html, $filename) 
+function pdf_create($html, $filename, $stream=TRUE) 
 {
-     require_once("dompdf/dompdf_config.inc.php");
+    require_once("dompdf/dompdf_config.inc.php");
+    
     $dompdf = new DOMPDF();
     $dompdf->load_html($html);
     $dompdf->render();
-    $dompdf->stream($filename.".pdf");
+    if ($stream) {
+        $dompdf->stream($filename.".pdf");
+    } else {
+        write_file&#40;"./invoices_temp/invoice_$filename.pdf", $dompdf->output(&#41;);
+    }
 }
 ?&gt;
 [/code]
