@@ -86,7 +86,7 @@ You can have a view that formats a menu, one that displays the contents of an ar
       <div id="header">My Embedded-View Site</div>
       <div id="menu">&lt;?= $menu ?&gt;</div>
       <div id="content">&lt;?= $content ?&gt;</div>
-      <div id="footer">&copy; 2006&lt;?php $endyear = date("Y"); if ($year != 2006) echo '-'.$endyear; ?&gt; Me</div>
+      <div id="footer">&copy; 2006&lt;?php $endyear = date("Y"); if ($endyear != 2006) echo '-'.$endyear; ?&gt; Me</div>
    </div>
 &lt;/body&gt;
 &lt;/html&gt;[/code]
