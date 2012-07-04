@@ -59,7 +59,7 @@ function access_token()
 }
 [/code]
 
-Here is the full library, if you would rather download a copy you can do so at my blog: 
+Here is the full library, if you would rather download a copy you can do so at my blog: [url]http://jimdoescode.blogspot.com/2010/10/twitter-oauth-codeigniter-library-that.html[/url]
 
 [code]
 
