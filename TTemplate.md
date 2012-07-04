@@ -1,14 +1,14 @@
 TTemplate output library
 
-The main purpose of this library is to automate the loading view process, so you don't have to call every time you want to load a view, in the controller $this->load->view(). A default view is calculated based upon routing informations, and is placed in $default_template variable.
-It first loads, the wrapper view, the view that contains the whole information of your site, and within the view you call &lt;?php $tt->load_template($default_template) ?&gt;. You can also load multiple views, just by calling this in any of the views, just as you would call $this->load->view() in controllers, but without passing data array.
+The main purpose of this library is to automate the loading view process, so you don't have to call every time you want to load a view, in the controller [b]$this->load->view()[/b]. A default view is calculated based upon routing informations, and is placed in [b]$default_template[/b] variable.
+It first loads, the wrapper view, the view that contains the whole information of your site, and within the view you call [b]&lt;?php $tt->load_template($default_template) ?&gt;[/b]. You can also load multiple views, just by calling this in any of the views, just as you would call [b]$this->load->view()[/b] in controllers, but without passing data array.
 
 Passing data to views
 
-If you need to pass data to views, you place the data in $this->stash, in the controller, and the data would be available within any view.
+If you need to pass data to views, you place the data in [b]$this->stash[/b], in the controller, and the data would be available within any view.
 
 Example:
-wrapper.php - wrapper file, in views folder
+[b]wrapper.php[/b] - wrapper file, in views folder
 [code]
 &lt;html&gt;
 &lt;body&gt;
@@ -19,19 +19,19 @@ wrapper.php - wrapper file, in views folder
 &lt;/html&gt;
 [/code]
 
-menus/top.php in views folder
+[b]menus/top.php[/b] in views folder
 [code]
 Here is my top menu | <a href="somewhere">Menulink</a>
 [/code]
 
-menus/top.php in views folder
+[b]menus/top.php[/b] in views folder
 [code]
 Here is my bottom menu | <a href="somewhereelse">BottomMenulink</a>
 [/code]
 
 You must name the content view, upon the folder/controller/method, so in our example let's say we use action path the default controller, '/'.
 
-You must have a view 'welcome/index.php', or setup in the controller the view yout want to load like this $this->stash['default_template'] = 'another/path';
+You must have a view [b]'welcome/index.php'[/b], or setup in the controller the view yout want to load like this [b]$this->stash['default_template'] = 'another/path'[/b];
 
 In the first case you must have. Basicly, your view can contain everything, even load other templates.
 
