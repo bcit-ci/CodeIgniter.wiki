@@ -39,3 +39,24 @@ function charAt($str, $pos)
    }
 ?&gt;
 [/code]
+
+This helper funcrion can be changed for a simple regexp. So
+
+[code]
+&lt;?php
+// ------------------------------------------------------------------------
+/**
+ * Hexadecimal validation function
+ *
+ * Useful for validating hexadecimal value
+ *
+ * @access    public
+ * @param    string     input string.
+ * @return    Boolean
+ */
+function is_hex($entry)
+{
+  return (bool) preg_match ('/[^0-9a-fA-F]/', $entry);
+}
+?&gt;
+[/code]
