@@ -604,7 +604,7 @@ class CI_DB_pdo_result extends CI_DB_result
     }
 }
 ?&gt;[/code]
-
+[h3]For CI 1.6.1 [/h3]
 [h3]Ok; you're ready to 'rock & roll'.[/h3]
 
 SQLite use is beyond the intent of this WIKI posting; but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in 0.02 seconds (per CI benchmarking) ... not TOO pokey!  <G>
