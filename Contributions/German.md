@@ -1,5 +1,3 @@
-[[User:zdknudsen]]
-
 [b]CodeIgniter language packs[/b]
 [quote]
 [url=http://tomcode.com/inside/codeigniter/zips/1.6.3_german_tomcode.zip]Version 1.6.3[/url] translated by tomcode
