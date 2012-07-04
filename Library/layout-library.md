@@ -1,4 +1,4 @@
-<h1>This is a cake-like layout/view system... <h1>
+[h1]This is a cake-like layout/view system... [/h1]
 
 [h2]The Class File: (/application/libraries/Layout.php)[/h2]
 
