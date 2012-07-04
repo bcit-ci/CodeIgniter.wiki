@@ -9,7 +9,8 @@ It's works with database store enabled only!
 [u]sess_expiration[/u] - 0 -> never expire (2 years), -1 -> browser session, greater 0 -> your special expire
 [i]Warning![/i]
 [u]public data[/u] has never expire setting
-[b]SQL (PostgreSQL example)[/b]
+
+[b]SQL[/b]
 [code]
 create table ci_sessions (
 session_id varchar(40) default '0' not null primary key,
