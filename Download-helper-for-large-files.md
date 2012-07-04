@@ -4,34 +4,6 @@ MY_download_helper.php (place it in, application > helpers)
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * CodeIgniter
- *
- * An open source application development framework for PHP 5.1.6 or newer
- *
- * @package        CodeIgniter
- * @author        ExpressionEngine Dev Team
- * @copyright    Copyright (c) 2008 - 2011, EllisLab, Inc.
- * @license        http://codeigniter.com/user_guide/license.html
- * @link        http://codeigniter.com
- * @since        Version 1.0
- * @filesource
- */
-
-// ------------------------------------------------------------------------
-
-/**
- * CodeIgniter Download Helpers
- *
- * @package        CodeIgniter
- * @subpackage    Helpers
- * @category    Helpers
- * @author        ExpressionEngine Dev Team
- * @link        http://codeigniter.com/user_guide/helpers/download_helper.html
- */
-
-// ------------------------------------------------------------------------
-
-/**
  * Force Download
  *
  * Generates headers that force a download to happen
@@ -43,9 +15,9 @@ MY_download_helper.php (place it in, application > helpers)
  */
 if ( ! function_exists('force_download'))
 {
-    function force_download($filename = '')
+    function force_download($filename = '', $file = '')
     {
-        if ($filename == '')
+        if ($filename == '' OR $file == '')
         {
             return FALSE;
         }
@@ -83,7 +55,7 @@ if ( ! function_exists('force_download'))
             header('Cache-Control: must-revalidate, post-check=0, pre-check=0');
             header("Content-Transfer-Encoding: binary");
             header('Pragma: public');
-            header("Content-Length: ".filesize($filename));
+            header("Content-Length: ".filesize($file));
         }
         else
         {
@@ -92,22 +64,33 @@ if ( ! function_exists('force_download'))
             header("Content-Transfer-Encoding: binary");
             header('Expires: 0');
             header('Pragma: no-cache');
-            header("Content-Length: ".filesize($filename));
+            header("Content-Length: ".filesize($file));
         }
 
-        readfile_chunked($filename);
+        readfile_chunked($file);
+        die;
     }
 }
 
+/**
+ * readfile_chunked
+ *
+ * Reads file in chunks so big downloads are possible without changing PHP.INI
+ *
+ * @access    public
+ * @param    string    file
+ * @param    boolean    return bytes of file
+ * @return    void
+ */
 if ( ! function_exists('readfile_chunked'))
 {
-    function readfile_chunked($filename, $retbytes=TRUE)
+    function readfile_chunked($file, $retbytes=TRUE)
     {
        $chunksize = 1 * (1024 * 1024);
        $buffer = '';
        $cnt =0;
 
-       $handle = fopen&#40;$filename, 'r'&#41;;
+       $handle = fopen&#40;$file, 'r'&#41;;
        if ($handle === FALSE)
        {
            return FALSE;
@@ -130,13 +113,13 @@ if ( ! function_exists('readfile_chunked'))
 
        if ($retbytes AND $status)
        {
-           return $cnt; // return num. bytes delivered like readfile&#40;&#41; does.
+           return $cnt;
        }
 
        return $status;
     }
 }
 
-/* End of file download_helper.php */
-/* Location: ./system/helpers/download_helper.php */
+/* End of file MY_download_helper.php */
+/* Location: ./application/helpers/MY_download_helper.php */
 [/code]
