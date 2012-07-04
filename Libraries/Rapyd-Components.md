@@ -24,11 +24,7 @@ Rapyd provide:
 
     * language & helper class to enable browser-to-language, ip-to-language, or uri-to-language detection
     * rapyd coms with 5 language (including CI languages):
-[[Image:http://www.rapyd.com/application/rapyd/images/flags/english.gif]] 
-[[Image:http://www.rapyd.com/application/rapyd/images/flags/italian.gif]] 
-[[Image:http://www.rapyd.com/application/rapyd/images/flags/french.gif]] 
-[[Image:http://www.rapyd.com/application/rapyd/images/flags/german.gif]] 
-[[Image:http://www.rapyd.com/application/rapyd/images/flags/spanish.gif]] 
+[[Image:flags.gif]]
 
 
 [b]Authorization ACL[/b]
