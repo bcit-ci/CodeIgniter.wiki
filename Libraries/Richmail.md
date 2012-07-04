@@ -59,7 +59,7 @@ $this->richmail->send();
 
 [h3]Updated to work with CodeIgniter 1.5.3[/h3]
 This is the same class updated to work with Code Igniter 1.5.3
-[[File:MY_Email.php]]. 
+[http://in.solit.us/archives/show/36964 MY_Email.php]
 
 Just drop it into the /application/libraries directory and use as you would use the email class.
 
