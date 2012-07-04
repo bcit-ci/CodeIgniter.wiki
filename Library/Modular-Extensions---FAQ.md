@@ -17,7 +17,7 @@ Module = The module you want to use (required).
 $data  = The data which will be available in the method. This can be either be a string or an array. (optional)
 Method = The controller->method you want to use. The default method is index. (optional)
 
-You may return a value as the output of a module controller or you can output a view or simply use echo, because the output is buffered and returned and should be echoed there as needed. 
+You may return a value as the output of a module controller or you can output a view or simply use echo, because the output is buffered and returned and can be echoed there or used as needed. 
 
 Example:
 [code]
