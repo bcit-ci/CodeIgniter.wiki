@@ -15,3 +15,4 @@
 * [url=http://godbit.com/article/pagination-with-code-igniter]Godbit Project - Pagination with Code Igniter[/url]
 * [url=http://www.4webby.com/freakauth/tutorials/ci-swift-mailer]4webby.com - Using SWIFT MAILER with Code Igniter[/url]
 * [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com - Using Zend Framework components in Code Igniter[/url]
+* [url=http://www.derekallard.com/blog/post/building-an-rss-feed-in-code-igniter/]Building an RSS Feed in Code Igniter[/url]
