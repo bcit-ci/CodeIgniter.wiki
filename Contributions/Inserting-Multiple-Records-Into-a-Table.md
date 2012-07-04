@@ -75,7 +75,8 @@ class MY_Model extends Model {
         if( $escape ) array_walk_recursive( $rows, array( $this, 'escape_value' ) );
         
         /* Collapse each rows of values into a single string */
-        for($i = 0; $i < count($rows); $i++) $rows[$i] = implode(',', $rows[$i]);
+        $length = count($rows);
+        for($i = 0; $i < $length; $i++) $rows[$i] = implode(',', $rows[$i]);
 
         /* Collapse all the rows into something that looks like
          *  (r1_val_1, r1_val_2, ..., r1_val_n),
