@@ -82,5 +82,7 @@ Sudoku resources
 
 
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.puredissertation.com/]Custom Dissertation[/url] | [url=http://www.professays.com/]Custom Essay[/url] | [url=http://www.pureresearchpapers.com/]Custom Research Paper[/url] | [url=http://www.puretermpapers.com/]Custom Term Paper[/url] | [url=http://www.hqessays.com/]Buy Essay[/url]
+[url=http://www.puredissertation.com/]Custom Dissertation[/url] | [url=http://www.professays.com/]Custom Essay[/url] | 
+[url=http://www.cheappoolproducts.com/Jandy~digital~Colors~Pool~Light_34_6771~product.html]Jandy[/url] |
+[url=http://www.pureresearchpapers.com/]Custom Research Paper[/url] | [url=http://www.puretermpapers.com/]Custom Term Paper[/url] | [url=http://www.hqessays.com/]Buy Essay[/url]
 [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
