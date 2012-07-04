@@ -2,7 +2,7 @@
 
 The days of [b]PHPMyAdmin[/b] are numbered, and the count-down just reached 0. I appreciate what [b]PHPMyAdmin[/b] has done for the community, but all good things must come to an end. With death, comes rebirth. [b]CIMyAdmin[/b] is the new child. A cleaner, faster, better, stronger MySQL Administration tool. [b]CIMyAdmin[/b] is built on the light-weight [url= http://codeigniter.com/] Code Igniter Framework[/url]. it is designed with  simplicity, elegance, and power in mind. It isn't tied to stigmas of the past, and in looking to the future, supports the latest and greatest of technologies. For those of you running on legacy systems, you're limited to legacy software.
 
-It's time for a breath of fresh air. It's time for [url=http://cimyadmin.twilightcoders.net/]CIMyAdmin[/url]!
+It's time for a breath of fresh air. It's time for [url=http://trac.cimyadmin.twilightcoders.net/]CIMyAdmin[/url]!
 
 [b]Features[/b]
  * Lightweight / small footprint
@@ -21,4 +21,4 @@ It's time for a breath of fresh air. It's time for [url=http://cimyadmin.twiligh
  * or Safari 2.0+
  * JavaScript Enabled
 
-* Note: because of the limited man power on this project, these requirements are simply what [url=http://cimyadmin.twilightcoders.net/]CIMyAdmin[/url] has been known to work on. It may very well run on older systems as well. Feel free to [url=http://trac.cimyadmin.twilightcoders.net/wiki/Download]try it out[/url] and [url=mailto:robin@twilightcoders.net]let us know[/url]!
+* Note: because of the limited man power on this project, these requirements are simply what [url=http://trac.cimyadmin.twilightcoders.net/]CIMyAdmin[/url] has been known to work on. It may very well run on older systems as well. Feel free to [url=http://trac.cimyadmin.twilightcoders.net/wiki/Download]try it out[/url] and [url=mailto:robin@twilightcoders.net]let us know[/url]!
