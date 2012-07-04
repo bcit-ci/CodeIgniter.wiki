@@ -12,7 +12,7 @@ MAIN template
 &lt;body&gt;
 
 <div id="logo">
-    <img src="http://newcust.pwn/img/powwownow.gif" alt="logo"/>
+    <img src="logo.gif" alt="logo"/>
 </div>
 
 <div id="navside"> {navside} </div>
