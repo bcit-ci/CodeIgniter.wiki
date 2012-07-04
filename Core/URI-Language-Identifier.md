@@ -29,8 +29,8 @@ $config['lang_ignore'] = "xx";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright     Copyright (c) Wiredesignz 2009-12-20
-* @version         0.23
+* @copyright     Copyright (c) 2011, Wiredesignz
+* @version         0.24
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -50,9 +50,9 @@ $config['lang_ignore'] = "xx";[/code]
 * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 * THE SOFTWARE.
 */
-class MY_Language extends CI_Language
+class MY_Lang extends CI_Lang
 {
-    function MY_Language() {
+    function __construct() {
         
         global $RTR;
         
