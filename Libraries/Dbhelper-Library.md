@@ -12,7 +12,8 @@ This class is intend to help you crafting an SQL statement with funky way.
 7. Log and error flag.
 
 [h3]DOWNLOAD[/h3]
-[[File:DbhelperLibrary_v1.0.2.zip]] [LATEST]
+[[File:DbhelperLibrary_v1.0.2-rev.zip]] [LATEST]
+[[File:DbhelperLibrary_v1.0.2.zip]]
 [[File:DbhelperLibrary_v1.0.1.zip]]
 
 [h3]VERSION HISTORY AND DESCRIPTION[/h3]
