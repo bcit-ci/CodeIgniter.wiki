@@ -1,4 +1,4 @@
-/**
+[code]/**
  * CodeIgniter My Text Helpers
  *
  * @package    CodeIgniter
@@ -31,4 +31,4 @@ function phone ($str)
     $strPhone = "(".$strArea.") ".$strPrefix."-".$strNumber;
     
     return ($strPhone);
-}
+}[/code]
