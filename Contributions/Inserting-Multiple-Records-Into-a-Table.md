@@ -12,7 +12,7 @@ This article will document an extension of the CodeIgniter model with methods th
 Although this isn't a terribly difficult task, the focus of this contribution is to provide a tested, optimized solution to a common problem that CodeIgniter developers have. 
 
 [h3]Performance[/h3]
-This solution has successfully prepared a 10,000 row insertion (complete with escaping of 40,000 strings) in under 1 second on a Core 2 Duo WAMP setup with the default PHP memory limits. It relies heavily on speedier built-in PHP functions such as array_walk_recursive to do heavy lifting.
+This solution has successfully prepared a 10,000 row insertion (complete with escaping of 40,000 strings) in under 1 second on a 1.8 Ghtz Core 2 Duo WAMP setup with 3 GB of RAM and the default PHP memory limits. It relies heavily on speedier built-in PHP functions such as array_walk_recursive to do heavy lifting.
 
 [h3]Example Usage[/h3]
 An example call would look like:
