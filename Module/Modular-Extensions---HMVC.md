@@ -92,7 +92,8 @@ Download version 4.3: [[File:modular_extensions_4305.zip]]
 12) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
 
 You should now have a running Modular Extensions installation.
-Installation Guide Hints:
+
+[h3]Installation Guide Hints[/h3]
 
 -Steps 1-3 tell you how to get a standard CI install working - if you have a clean/tested CI install, skip to step 4.
 
@@ -101,7 +102,8 @@ Installation Guide Hints:
 -Steps 6-8 show ME working alongside CI - controller moved to the ME “welcome” module, the view file remains in the CI application/views directory - ME can find module resources in several places, including the application directory.
 
 -Steps 9-11 show ME working with both controller and view in “welcome” module - there should be no files in the application/controllers or application/views directories.
-FAQ
+
+[h3]FAQ[/h3]
 
 Q. What are modules, why should I use them?
 
