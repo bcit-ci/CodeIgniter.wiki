@@ -3,6 +3,7 @@ Library to implement gearman http://gearman.org/
 This is a very basic library and can be improved substantially
 
 Name : Gearman_library.php
+path: system/application/libraries
 [code]
 &lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed gearman');
 /**
@@ -121,6 +122,7 @@ class Gearman_library
 [/code]
 Config file for Gearman
 Name : gearman.php
+path: system/application/config
 [code]
 
 &lt;?php
