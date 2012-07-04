@@ -46,7 +46,7 @@ if (! function_exists('ip_bouncer'))
     function ip_bouncer($ip)
     {        
         // restrict to these IP addresses
-        $ip_addresses = array('173.162.26.18');
+        $ip_addresses = array('12.124.10.18');
         
         // check if the ip is allowed, and whether we're on the dev or staging servers
         if( !in_array($ip, $ip_addresses) && strstr(getcwd(),'/subdomains/') )
