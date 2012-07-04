@@ -8,7 +8,8 @@ With a few simple alterations to the Output class, headers will also be cached a
 
 [code]// Implode all the headers into a newline-delimited string
 // String is prepended with a pseudo-header giving the expiration time
-$headers = "X-CI-Timestamp: " . (time() + ($this->cache_expiration * 60)) . "\n" . implode("\n", $this->headers);
+$headers = "X-CI-Timestamp: " . (time() + ($this->cache_expiration * 60)) . "\n";
+$headers .= implode("\n", $this->headers);
 
 flock($fp, LOCK_EX);
 fwrite($fp, $headers . "\n\n" . $output); // This line changed
