@@ -20,11 +20,17 @@ Rapyd provide:
     * A form class (based on field classes and CI libs, helpers)
     * An elegant way to create CRUD interfaces (like CI scaffolding feature, but totally customizable)
 
-[b]Other features[/b]
+[b]Multilanguage Support[/b]
 
-    * A user class (simple with rules)
-    * A Session Class (PHP)
+    * language & helper class to enable browser-to-language, ip-to-language, or uri-to-language detaction
 
+    
+[b]Authorization ACL[/b]
+
+    * Rapyd auth class provide a simple acl support.
+tables: users, roles, permissions, roles_pemissions, users_permissions.
+It has also helpers (to be used in views) for each method.
+    * Some samples help you to build in 5 minuts password protected aread, 
 
 
 [[Image:components.gif]]
@@ -176,4 +182,4 @@ Online download / Support site:
 
 [h3]P.S.[/h3]
 
-current version : 0.9.6 based on CI 1.5.2
+current version : 0.9.7 based on CI 1.5.3
