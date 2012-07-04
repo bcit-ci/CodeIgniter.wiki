@@ -1,4 +1,4 @@
-[[Category:Profiler]]
+[[Category:Core::Profiler]]
 
 [h3]Tips and tricks[/h3]
 [h4]The profiler like the scaffolding feature[/h4]
