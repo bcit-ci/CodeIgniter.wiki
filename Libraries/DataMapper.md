@@ -1,3 +1,5 @@
+[[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]]
+
 <p><img src="http://stensi.com/datamapper/images/datamapper.jpg" alt="DataMapper by stensi.com" /></p>
 
 <h2>DataMapper</h2>
