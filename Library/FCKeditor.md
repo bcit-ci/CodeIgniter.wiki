@@ -205,4 +205,4 @@ from now you can initialize your FCK-editor like this:
 
 [/code]
 
-updated by Jaapio
+Note: XSS filtering may result in an empty post being returned.
