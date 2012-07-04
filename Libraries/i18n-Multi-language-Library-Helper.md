@@ -1,7 +1,7 @@
 [size=4][b]Not yet finished !!![/b][/size]
 
 
-[b]This tutorial is about three language things:[/b]
+[b]This tutorial is about four language things:[/b]
 
 [b]1) Using multi-language websites[/b]
 
@@ -22,6 +22,25 @@ http://domain.com/nl/nieuws
 http://domain.nl/nieuws
 http://domain.com/news
 
+[b]3) Using multi-language text[/b]
+
+[code]
+// dutch
+$lang['news'] = "nieuws";
+$lang['news_item'] = "nieuws item %s";
+
+// english
+$lang['news'] = "news";
+$lang['news_item'] = "news item %s";
+
+// if dutch
+echo lang('news');
+// news
+
+// if dutch
+echo lang('news_item', '123');
+// nieuws item 123
+[/code]
 
 [b]Used ideas from:[/b]
 
