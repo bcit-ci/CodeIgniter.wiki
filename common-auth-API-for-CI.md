@@ -1,11 +1,11 @@
-[h1]Goals[h1]
+[h2]Goals[h2]
 This page is a kind of RFC for building a common API for authentication libraries. Since there is no such core lib, at least we could decide a [b]common interface[/b].
 
 [url=http://codeigniter.com/forums/viewthread/53036/]here is the forum thread[/url]
 
 Feel free to add/edit/delete, but if you do so, please fill in the small [b]notes[/b] field below the edit area.
 
-[h1]structure[/h1]
+[h2]structure[/h2]
 
 Quoting benlm, we could start with this structure:
 
@@ -16,50 +16,50 @@ Quoting benlm, we could start with this structure:
   [b]Level 3[/b] would have the kitchen sink (views,flash messages, emails sent on password change, etc. with a million configurable parameters)
 
 
-[h1]components[/h1]
+[h2]components[/h2]
 
 
-[h2]permissions[/h2]
+[h3]permissions[/h3]
 
-[h3]user group or level[/h3]
+[h4]user group or level[/h4]
 permissions levels
 
-[h3]acl[/h3]
+[h4]acl[/h4]
 ...
 
-[h3]'inside code checking'[/h3]
+[h4]'inside code checking'[/h4]
 ...
 
 
 
-[h2]user interface[/h2]
+[h3]user interface[/h3]
 
-[h3]registration[/h3]
+[h4]registration[/h4]
 config for manual or automatic activation
 
-[h3]custom user profiles[/h3]
+[h4]custom user profiles[/h4]
 ...
 
-[h3]remember me[/h3]
+[h4]remember me[/h4]
 remember login ID only or password also
 
-[h3]password reset[/h3]
+[h4]password reset[/h4]
 ...
 
-[h3]password change[/h3]
+[h4]password change[/h4]
 ...
 
-[h3]retrieve user info[/h3]
+[h4]retrieve user info[/h4]
 
 
 
-[h2]security[/h2]
+[h3]security[/h3]
 
-[h3]captcha[/h3]
+[h4]captcha[/h4]
 ...
 
-[h3]track logged in users[/h3]
+[h4]track logged in users[/h4]
 ...
 
-[h3]enable black list / kick out[/h3]
+[h4]enable black list / kick out[/h4]
 ...
