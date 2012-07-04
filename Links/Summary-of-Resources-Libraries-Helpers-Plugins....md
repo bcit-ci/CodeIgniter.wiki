@@ -6,6 +6,8 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
+[url=http://www.custom-made-paper.com]Essay Writing[/url]
+
 PDF version of this page: [[File:ignitedcode.zip]]
 [h3]Libraries[/h3]
 
