@@ -14,5 +14,5 @@ Load the model with $this->load->model(’MPTtree’), and then set the tablenam
 Check the comments in file or the accompanying html file on how to use the model
 
 <h3>Download</h3>
-
-[[File:MPTtree.zip]]
+<br />
+[[File:MPTtree0_1.zip]]
