@@ -83,9 +83,7 @@ Download new version 4.2: [[File:modular_extensions_4204.zip]]
 [b]Note: Version 4.2 is not backward compatible with version 4.0[/b]
  
 [h3]View Partials[/h3]
-Your modules output will be buffered by the modules::run() function and the explicit return used in earlier versions is no longer required. If your module seems to stop working after updating to latest 4.2.x version, check this and [color=red]remove the return[/color] first.
- 
-[code]return $this->load->view('partial', $data)[/code]
+Your modules output will be buffered by the modules::run() function and the explicit return used in earlier versions is no longer required.
  
 Using a Module as a view partial from within a view is as easy as writing:
 [code]&lt;?php echo modules::run('module', $data, 'method') ?&gt;[/code] 
