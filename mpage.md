@@ -3,7 +3,7 @@ For example:
 
 base.html (Our layout page)
 [code]&lt;html&gt;
-&lt;head&gt;&lt;title>{% block title %}{%endblock%}&lt;/head&gt;
+&lt;head&gt;&lt;title>{% block title %}{%endblock%}&lt;/title&gt;&lt;/head&gt;
 &lt;body&gt;
 text text text
 lorem ipsom dolar is amet bla bla bla
