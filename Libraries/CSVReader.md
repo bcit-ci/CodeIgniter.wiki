@@ -6,10 +6,14 @@ This is a utility class built to support my own strategy for multilingual and tr
 
 But I'm sure you'll find other kind of usage...
 
+[h3]Requirements[/h3]
+
+* CI: tested on 1.5.3
+* PHP: tested on 5.2.1
+
 [h3]The Code[/h3]
 
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CSVReader Class
  * 
@@ -67,7 +71,7 @@ class CSVReader {
      * @return    array
      */
     function parseFile&#40;$p_Filepath&#41; {
-        $lines = file&#40;$p_Filepath&#41;;
+        $lines = file&#40;$p_Filepath&#41;
         return $this->parseLines($lines);
     }
     
