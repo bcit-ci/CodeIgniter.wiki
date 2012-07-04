@@ -18,7 +18,7 @@ $config['flat_shipping_price'] = '15.00';
 
 The MY_Cart extension below uses a product database to extract the actual coded pricing. So you will want to update those lines to link your products to your database. The query used in the example below is a very dirty query I suggest only extracting the information you need rather than the entire products table.
 
-Now Create another new file called MY_Cart.php and paste the following in this file. This will update the most of the updates take place in the _save_cart() function.
+Now Create another new file called MY_Cart.php and paste the following in this file. Most of the updates take place in the _save_cart() function.
 
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
