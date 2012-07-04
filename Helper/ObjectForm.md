@@ -1,4 +1,4 @@
-[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Forms]]
+[[Category:Helper::Community]] | [[Category:Helper::Forms]]
 
 The form helper provided with CodeIgniter is a good idea to help view creators in managing forms ; for example, the form_dropdown() function is really time and code length improving, but some function prototypes don't suit me. I hope this new helper will be useful to you as it was for me. I first created it with PHP5 notations, but I revised my jugement to make it PHP4 compatible and share it.
 
