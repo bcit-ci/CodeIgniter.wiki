@@ -8,7 +8,7 @@ A. Code Igniter is a product of EllisLab.  New releases and new features in the 
 
 [b]Q. I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/b]
 
-A. New code is not welcome; tested and documented code will be considered for inclusion but all decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
+A. New code is welcome, but not all code can be included.  To maximize the chances of your code making it into CI, test (PHP 4 and 5) and document the code. All decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
 
 [b]Q. How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments?[/b]
 
