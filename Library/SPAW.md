@@ -49,7 +49,6 @@ There are many, many other configurable options (width, height, stylehseet to us
 
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
-Wiki resource
+[url=http://www.eluneart.com]Web design company[/url] [url=http://www.realdissertationwriting.com/]Dissertation[/url] [url=http://www.realessaywriting.com/]Essay[/url] [url=http://www.realthesiswriting.com/]Thesis[/url] [url=http://www.realassignmentwriting.com/]Assignment[/url]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.allweekwalls.com/]Temporary walls[/url]
 [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
