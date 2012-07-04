@@ -29,4 +29,4 @@ In your mimes.php file, add 'application/octet-stream' for all allowed image for
 That's it!
 
 - Slith
-The Seventh Letter/Iron Eye
+The Seventh Letter / Iron Eye
