@@ -29,7 +29,7 @@ $config['lang_ignore'] = "xx";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright     Copyright (c) Wiredesignz 2009-09-06
+* @copyright   Copyright (c) Wiredesignz 2009-09-06
 * @version     0.19
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -124,7 +124,7 @@ function current_url() {
 [/code]
 
 [b]Note: Updated URI Language Identifier does load language files[/b]
-Use the $config['language'] value to determine the language files loaded for your application or module.
+Use the $config['language'] value or $this->uri->segment(0) to determine the correct language abbreviation when loading your application or module.
 
 [h3]Extending url helper to display links to content in another language[/h3] 
 If you want to display links to another languages for your content, you can extend url helper.
