@@ -3,7 +3,7 @@
 [[Category:Contributions::Libraries::PHP]]
 
 [h2] NDB Session Class for CodeIgniter - Version 1.2[/h2]
-[h2](Last update 21.06.2011)[/h2]
+[h2](Last update 24.06.2011)[/h2]
 
 Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. Saving user session data into database is more secure on any type of hosting (Shared ... ). This library overwrites normal native sassion functions too save user data directly into database and gives us some extra functions over CI Session.
 
@@ -96,12 +96,15 @@ $config['sess_table_name'] = 'Sessions';
 $config['sess_match_ip'] = TRUE;
 $config['sess_match_useragent'] = TRUE;
 $config['sess_time_to_update'] = 300; // 5 min
+
+$config['cookie_prefix'] = '';
+$config['cookie_domain'] = '.URI.com';
+$config['cookie_path'] = '/';
 [/code]
 
 [h2]Code[/h2]
 
 [code]
-
 &lt;?php
 
 if(!defined('BASEPATH')) exit('No direct script access allowed');
@@ -113,7 +116,6 @@ if(!defined('BASEPATH')) exit('No direct script access allowed');
  * |
  * | Custom Session library.
  * | 
- * | @package   eCMS
  * | @subpackage        Libraries
  * | @category  Libraries
  * | @since     Version 1.2
@@ -135,7 +137,7 @@ class CI_Session{
      var $time_reference = 'time';
      var $sess_cookie_name = 'ci_session';
      var $cookie_prefix = '';
-     var $cookie_path = '';
+     var $cookie_path = '/';
      var $cookie_domain = '';
      var $cookie_secure = FALSE;
      var $flashdata_key = 'flash';
@@ -178,9 +180,6 @@ class CI_Session{
           $this->user_useragent = substr($this->CI->input->user_agent(), 0, 50);
           $this->user_time = time();
 
-          // Client side session cookie name which contains only session id
-          ini_set('session.name', $this->sess_cookie_name);
-
           // If session expiration not set we set it to 1 month
           if($this->sess_expiration == 0){
                $this->sess_expiration = (7200); // 2 h
@@ -188,10 +187,14 @@ class CI_Session{
           $this->expire = $this->user_time - $this->sess_expiration;
           $this->expire_id = $this->user_time - $this->sess_time_to_update;
 
+          // Client side session cookie name which contains only session id
+          session_name($this->sess_cookie_name);
+          session_set_cookie_params($this->sess_expiration, $this->cookie_path, $this->cookie_domain, false, false);
           // Overwriting normal session functions with our own -> userdata goes into database
           session_set_save_handler(
                   array(&$this, '_sess_open'), array(&$this, '_sess_close'), array(&$this, '_sess_read'), array(&$this, '_sess_write'), array(&$this, 'sess_destroy'), array(&$this, '_sess_gc')
           );
+
           // Session starts starts session and generate or use session id (Client side cookie)  
           session_start();
           // Updating session ID every X min
@@ -333,11 +336,6 @@ class CI_Session{
           $this->CI->db->where('ip_address', $this->user_ip);
           if($this->sess_match_useragent == TRUE) $this->CI->db->where('user_agent', $this->user_useragent);
           $status = $this->CI->db->delete($this->sess_table_name);
-
-          // Forcing browser to remove cookie on client side
-          setcookie(
-                  $this->sess_cookie_name, addslashes(serialize(array())), ($this->user_time - 31500000), $this->cookie_path, $this->cookie_domain, 0
-          );
           $this->_sess_create();
           return $status;
      }
