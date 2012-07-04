@@ -1,21 +1,30 @@
-CIEXtended: The Object-relational mapping PHP Framework
+[h3]CIEXtended: The Object-relational mapping PHP Framework[/h3]
 
-Current Version: 0.9 (beta)
+
+[b]Current Version: [url=http://ciex.levallois.biz/downloads/]0.9 beta (download here)[/url][/b]
+
 
 The goal of CIEX is to extend what we think CI has missed, and to add some implementations which we think is useful to everyone for everyday use.
 
-We love feedback, and we will base our features in the future heavily on what feedback we get, assuming it is practical and reasonable. So please provide any feedback on any new features you would like to see in the next release(s)!
+[u][url=http://ciex.levallois.biz/forum/]We love feedback[/url][/u], and we will base our features in the future heavily on what feedback we get, assuming it is practical and reasonable. So please provide any feedback on any new features you would like to see in the next release(s)!
 
 As CIEX is based on CodeIgniter, it also has an extremely small footprint, in fact probably smaller than CodeIgniter as CIEX has been optimized thoroughly. You should also find that CIEX is easier to use, and more convenient. Some of the missed features in CodeIgniter has been implemented/changed in CIEX, which will make your job (as web developers) more efficient and with ease.
 
-Features:
+
+[b]Features:[/b]
 - Modular code separation
 - File structure re-organized
 - Optimizations and tweaks
 - Simple template library
 - Light-weight CIEX ORM
 
-Server Requirements:
+-------------------------------
+
+[b]Server Requirements:[/b]
 - PHP 5 or later
 
-For more detailed information of what features are in CIEXtended, please visit the documentations page.
+
+
+For more detailed information of what features are in CIEXtended, please visit the [url=http://ciex.levallois.biz/documents/]documentations page[/url].
+
+If you need to contact us, please do not hesitate to do so [url=http://ciex.levallois.biz/contacts/]here[/url] and we will endeavor to respond to your request as soon as possible.
