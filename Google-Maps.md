@@ -129,3 +129,5 @@ $this->cigooglemapapi->addMarkerByAddress('3457 Holdrege St Lincoln NE 68502',"V
 I hope it's clear. The database class could be abstracted more with ActiveRecord, feel free to do so if you can.
 
 Ya its working.
+
+It's a good thing I came across this library, I had plans to make this EXACT Google Maps class into a CI Library.
