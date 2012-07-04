@@ -37,6 +37,7 @@ The first function named "lookup" is call in the the event onKeyUp from the inpu
 
 The second function named fill, is call when the user select a item from the list shown for the ajax.
 
+
 <b>Html objects.</b>
 This its a example the divs and inputbox.
 
@@ -49,6 +50,7 @@ This its a example the divs and inputbox.
     </div>
 </div>
 [/code] 
+
 
 <b>Controller</b>
 In the controller return the result whit an echo, in this echo you print a tag <li> for show the results, you can add the id and the value both.
@@ -67,6 +69,7 @@ In the controller return the result whit an echo, in this echo you print a tag <
 [/code]
 
 Necessary use (\"" and "\") if the return is a string, for handled the white spaces in javascript.. example "house here"
+
 
 <b>Model</b>
 A query....
