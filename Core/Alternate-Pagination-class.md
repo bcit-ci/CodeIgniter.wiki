@@ -1,13 +1,12 @@
-[[Category:Libraries]]
+[[Category:Core]]
+[[Category:Core::Community]]
+[[Category:Core::Pagination]]
 
 [h3]An Alternate CI Pagination Library[/h3]
-
 This alternate pagination lib (Requires PHP5) uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
 
 [h3]The library init code[/h3]
-
-This is the library init code 
-
+This is the library init code
 [b]application/init/init_altpage.php[/b]
 
 [code]&lt;?php if (!defined('BASEPATH')) exit('Direct access not permitted!');
