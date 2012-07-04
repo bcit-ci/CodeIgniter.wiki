@@ -79,6 +79,7 @@ A. In config/routes.php you can change the default controller
 - [url=http://codeigniter.com/forums/viewreply/237698/]How would I let levels 3 and 4 to access the admin console upon login?[/url]
 - [url=http://codeigniter.com/forums/viewreply/236158/]Redirect when to the URL that the user was originally trying to reach when the login page came up.[/url]
 - [url=http://codeigniter.com/forums/viewreply/236357/]Creating profiles that can be viewed by users using FreakAuth[/url]
+- [url=http://codeigniter.com/forums/viewreply/245313/]Is there a way to change login to use email instead of username?[/url]
 
 [h2]RELATED PACKAGES[/h2]
 
