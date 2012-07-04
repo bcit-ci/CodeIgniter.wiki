@@ -78,6 +78,7 @@ And I will generate the routes and language-files automaticaly. Later more on th
 // default language
 
 // instead "dutch" you can also use "nl_NL" ("english" > "en_UK") etc.
+// don't forget to change the folder names in languages if you choose this
 
 #$config['language']    = 'dutch';
 
