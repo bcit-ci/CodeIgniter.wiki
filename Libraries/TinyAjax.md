@@ -65,7 +65,8 @@ And here is the ajax_multiply.php views file:
 
 [h3]Example with Behavior[/h3]
 Add this code to the controller:
-[code]    function ajax_multiplyb($x, $y) 
+[code]    
+    function ajax_multiplyb($x, $y) 
     {
       $res = $x * $y;
       $res_text = "Multiplying $x and $y results in $res";
