@@ -59,7 +59,7 @@ class Test extends Controller {
     }
 function index(){
            $this->load->library('jquery');
-                $this->jquery->addExternalScript('jquery.tablesorter.js'); //load jQuery plugin
+      $this->jquery->addExternalScript('jquery.tablesorter.js'); //load jQuery plugin
                  
            $this->jquery->setJqDocumentReady(true); //add $(document).ready(){ } stuff, saves a line of code to write
            
@@ -71,7 +71,7 @@ function index(){
         
            $vars=array('id'=>1,'CodeIgniter'=>'CodeIgniter rocks','jQuery'=>'jQuery is awesome'); //will be passed in the ajax request
            
-          $this->jquery->JqueryObject('ajaxcall','ajax');
+          $this->jquery->JqueryObject('ajaxcall','ajax'); //new object of type ajax
             
             $this->jquery->ajaxcall->setRequestUrl('http://www.creatieve-cursussen.nl/test/output_ajax');
             $this->jquery->ajaxcall->setDataType('script'); //says that the page will output javascript (could be 'html','xml' or 'json' check jquery api)
@@ -82,19 +82,19 @@ function index(){
           $ajax=$this->jquery->getJqueryObject('ajaxcall');
 
 //$this->jquery->addJqueryScript();
-      $this->jquery->JqueryObject('pclick','event');
-      $this->jquery->pclick->assignEventTo("a.wronglink");
+      $this->jquery->JqueryObject('pclick','event'); //new object of type event
+      $this->jquery->pclick->assignEventTo("a.wronglink"); //attach to a.wronglink
       $this->jquery->pclick->assignJavascript('function(){ '.$ajax.' }');
-      $this->jquery->pclick->assignType('bind');
-      $this->jquery->pclick->assignEvent('click');//triggerEvent
-      $this->jquery->addJqueryObject('pclick');
+      $this->jquery->pclick->assignType('bind'); //bind it
+      $this->jquery->pclick->assignEvent('click');//trigger event on click
+      $this->jquery->addJqueryObject('pclick'); //back to original class
       
       
 
           
-      $template['js']=$this->jquery->processJquery();
+      $template['js']=$this->jquery->processJquery(); //load it all up in one script
       
-      $this->load->view('test_view',$template);
+      $this->load->view('test_view',$template); //into the view
       
 }
 function output_ajax(){
@@ -122,4 +122,5 @@ $newP=$this->input->post('jQuery').'<br>'.$this->input->post('CodeIgniter');
 }
 }
 ?&gt;
+
 [/code]
