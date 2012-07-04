@@ -102,4 +102,4 @@ in views.
 download: [[File:auth.zip]]
 sql: [[File:auth_mysql.txt]]
 
-Discusion on the forums about auth, you wil find here [[link:http://www.codeigniter.com/forums/viewthread/2586/]]
+Discusion on the forums about auth, you wil find here http://www.codeigniter.com/forums/viewthread/2586/
