@@ -32,6 +32,18 @@ $output .= $this->load->view('your_last_view', 'your_last_data');
 echo $output;
 [/code]
 
-Also, the first View call must have [code]$output = [/code] before it. Then the View calls after the first one, have to have [code]$output .=[/code]
+Also, the first View call must have [code]$output = [/code] before it. Then the View calls after the first one, have to have [code]$output .=[/code] before them.
+
+You can also, alternatively, pass the $output variable to the Output Class than CodeIgniter has (for caching or things like that), like so:
+
+[code]
+$output  = $this->load->view('your_view', 'your_data');
+$output .= $this->load->view('your_other_view', 'your_other_data');
+$output .= $this->load->view('your_last_view', 'your_last_data');
+
+$this->output->set_output($output);
+... your output parsing, caching, etc code here ...
+echo $this->output->get_output();
+[/code]
 
 And that's it, now you can have more than one view in a function.
