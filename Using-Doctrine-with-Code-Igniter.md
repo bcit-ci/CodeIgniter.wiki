@@ -89,6 +89,7 @@ Place this code in system/application/doctrine
 [code]
 #!/usr/bin/env php
 &lt;?php
+define('BASEPATH','.'); // mockup that this app was executed from ci ;)
 chdir(dirname(__FILE__));
 include('doctrine.php');
 [/code]
@@ -164,7 +165,7 @@ On Microsoft Windows, call the script via the PHP binary (because the script won
 [h3]Start Using Doctrine[/h3]
 
 It is simple to start using Doctrine now. First we must create a yaml schema file.
-
+(save it at schema with filename like : user.yml)
 [code]
 ---
 User:
