@@ -30,7 +30,7 @@ class Parser extends Module
         {            
             $template = $this->_parse($template, $data);
                         
-            while(preg_match('/\{\@(\w*)\("(.*)"\)\}/siU', $template, $match))
+            while(preg_match('/\{\@(\w*)\("??(.*)"??\)\}/siU', $template, $match))
             {
                 $template = str_replace($match[0], $match[1]($match[2]), $template);
             }
