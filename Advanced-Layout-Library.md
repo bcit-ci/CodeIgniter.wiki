@@ -51,7 +51,7 @@ class MY_Controller extends CI_Controller {
 [/code]
 
 
-Location: ./application/libraries/layout.php
+Library File: ./application/libraries/layout.php
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
