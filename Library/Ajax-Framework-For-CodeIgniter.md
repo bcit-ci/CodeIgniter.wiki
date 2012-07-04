@@ -178,13 +178,12 @@ Now lets make some anchors fire an ajax request, and handle the hello request wi
 Same result using Jquery:
 [code]
 $(document).ready(function(){
-   $('#achor1').click(function(){
-      $.get('ajax.php?test/test/Hello', function(response) {
-
-      })
-   });
-
-});
+ $('#achor1').click(function(){
+  $.get('ajax.php?test/test/Hello', function(response) {
+ 
+  })
+ });
+}); 
 [/code]
 
 
