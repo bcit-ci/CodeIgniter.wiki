@@ -195,6 +195,13 @@ foreach ($_POST as $key=>$foo)  {    // $foo is never actually used
    }
 [/code]
 
+You can also do something neat like this, if you want to pull all the data out of $_POST into your own array, cleaning it as it comes across:
+[code]
+$data['fields'] = xss_clean($_POST);
+[/code]
+
+
+
 
 
 
