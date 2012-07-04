@@ -10,3 +10,4 @@ logs which pictures were clicked
 filter albums by name
 
 PhotoBox2_CI application files with CSS and JS.
+[[File:PhotoBox2_CI.zip]]
