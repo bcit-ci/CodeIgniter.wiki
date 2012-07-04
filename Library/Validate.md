@@ -8,7 +8,8 @@ More information about the library you can find in the zip file.
 [strong]To do[/strong]
 
 - more rules
-- separate error messages
+- more meaningful error messages
+- extended input library for altering input and repopulating forms
 
 [strong]Downloads[/strong]
 
