@@ -155,9 +155,13 @@ class Recaptcha {
     if ($error) {
        $errorpart = "&amp;error=" . $error;
     }
-    
-    return $this->object->load->view('snippets/recaptcha',array('server'=>$server,'key'=>$this->_rConfig['public'],'theme'=>$this_rConfig['theme'],'errorpart'=>$errorpart),true);
-    
+    $data = array(
+      'server'=>$server,
+      'key'=>$this->_rConfig['public'],
+      'theme'=>$this->_rConfig['theme'],
+      'errorpart'=>$errorpart
+    );
+    return $this->object->load->view('recaptcha',$data,true);
   }
 
   /**
@@ -223,8 +227,7 @@ class Recaptcha {
 ?&gt;
 [/code]
 
-view:
-[code]
+view:[code]
 
   var RecaptchaOptions = { 
     theme:"&lt;?= $theme ?&gt;"
