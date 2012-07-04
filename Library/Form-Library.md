@@ -19,8 +19,6 @@ else {
   print $this->form->build();
 }[/code]
 
-$html = $this->form->build();[/code]
-
 [b]Library:[/b]
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
