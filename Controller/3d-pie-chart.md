@@ -45,5 +45,5 @@ $this->load->view('layout', $layout);[/code]
 [[File:Piechart.zip]]
 
 [h3]Reference[/h3]
-[url=http://webspacehosting.com]Hosting[/url]
+[url=http://webspacehosting.com]Hosting[/url] Wiki Sample
 [url=http://www.besttermpaper.com]research papers[/url]: Piechart Sample
