@@ -12,19 +12,21 @@ Additionally you can insert a view element for language selection at some positi
 The language selection results in a change of the standard Code Igniter language configuration ($config['language']), so no further modifications of your web application is necessary.
 
 [b]Requirements[/b]
-  * CodeIgniter 1.5.2, 1.5.3
+  * CodeIgniter - I have tested it on 1.5.x.
   * [[DB Session]], [[OB Session]], etc.
-  * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.4[/url], 5.1.6, and [url=http://php5ci.blochberger.us/]5.2.1[/url].
+  * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.4[/url], and [url=http://php5ci.blochberger.us/]5.2.1[/url].
 
 [b]See It Run[/b]
-You can find a demo site [url=http://lang_select.blochberger.us/]here[/url].
+[url=http://lang_select.blochberger.us/]Here you can find a demo site[/url].
 
 [b]Download[/b]
 All files necessary for the Language Selection are here:
+
 - [[File:lang_select_20090114.zip]] Release 2, 2009-01-14, 
-    fixed cookie_prefix bug.
-- [url=http://roland.blochberger.us/dl/lang_select_20070401.zip]lang_select_20070401.zip[/url] Release 1, 2007-04-01,
-    original release.
+      fixed cookie_prefix bug.
+
+- [[File:lang_select_20070401.zip]] Release 1, 2007-04-01,
+      original release.
 
 [b]Installation and Configuration[/b]
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
