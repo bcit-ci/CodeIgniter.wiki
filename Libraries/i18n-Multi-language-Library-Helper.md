@@ -117,6 +117,18 @@ Needed for "multi-language segments"
 class MY_Config extends CI_Config {
 
     /**
+     * Constructor
+     *
+     * @access    public
+     */
+    function MY_Config()
+    {
+        log_message('debug', "MY Config Class Initialized");
+    }
+
+    // --------------------------------------------------------------------
+    
+    /**
      * Site URL
      * 
      * Note: First I renamed the function to i18n_url() but
