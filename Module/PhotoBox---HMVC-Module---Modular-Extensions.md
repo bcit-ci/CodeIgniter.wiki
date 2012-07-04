@@ -31,11 +31,10 @@ class Photobox extends Controller {
         parent::Controller();
         // PHP4 has problems with var declaration
         // so concatenate here to get the proper path
-       // detect if we are in module context
-       // so this controller can be used out of module too
+        // detect if we are in module context
+        // so this controller can be used out of module too
         $mod_base = (defined('MODBASE')) ? MODBASE.__CLASS__.'/' : '';
         $this->photo_dir = $mod_base.$this->photo_dir;
-        $this->load->helper('file');
     }
     
     // generate an index page that lists the files
@@ -62,6 +61,8 @@ class Photobox extends Controller {
     // the image directly to the browser
     function show($size, $file)
     {
+        $this->load->helper('file');
+        
         $path =  $this->photo_dir.'/'.$file;
         
         if ($size === 'thumb')
