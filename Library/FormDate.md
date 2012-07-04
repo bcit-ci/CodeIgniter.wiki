@@ -4,12 +4,12 @@
 
 FormDate is a class that creates select and option tags for date and time elements.
 It relies on the form helpers form_dropdown function.
-Also see this [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url].
+The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] were it all started.
 
 [h3]Installation[/h3]
 
-• Code Igniter v1.5 or newer required!
-• Download & unzip [url=http://lab.rotsen.be/php/ci/formdate015.zip]formdate.php[/url].
+• Code Igniter version 1.5 or newer required.
+• [url=http://lab.rotsen.be/php/ci/formdate015.php.zip]Download & unzip formdate[/url].
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
 [h3]Example[/h3]
