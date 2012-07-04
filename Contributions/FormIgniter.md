@@ -21,7 +21,7 @@ Forms tend to have some bespoke element (AJAX, sessions, custom callbacks etc). 
 
 [b]Where can I find this?[/b]
 
-Live application - [url]http://formigniter.org/formigniter[/url]
+Live application - [url]http://formigniter.org/app[/url]
 
 Further explanation and source code - [url]http://formigniter.org[/url]
 
