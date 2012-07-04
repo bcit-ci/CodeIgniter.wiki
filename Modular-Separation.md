@@ -14,48 +14,157 @@ if (!defined('BASEPATH')) {
 
 class MY_Loader extends CI_Loader
 {
-    function model($model, $name = '', $db_conn = false)
+    function model($model, $name = '', $db_conn = false, $module = '')
     {
-        $module = '';
-        $CI = &get;_instance();
-
-        // Is the requested model a module model?
-        if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(1))) {
-            $module = $CI->uri->segment(1);
+        if ($model == '') {
+            return;
         }
 
-        // Is the requested model a module model in a sub-folder?
-        if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(2) . '/controllers/' . $CI->uri->segment(1))) {
-            $module = $CI->uri->segment(2);
+        if (strpos($model, '/') === false) {
+            $path = '';
+        } else {
+            $x = explode('/', $model);
+            $model = end($x);
+            unset($x[count($x) - 1]);
+            $path = implode('/', $x) . '/';
         }
 
-        if (file_exists(APPPATH . 'modules/' . $module . '/models/' . $model . EXT)) {
-            $model = '../modules/' . $module . '/models/' . $model;
+        if ($name == '') {
+            $name = $model;
         }
 
-        parent::model($model, $name, $db_conn);
+        if (in_array($name, $this->_ci_models, true)) {
+            return;
+        }
+
+        $ci =& get_instance();
+
+        if (isset($ci->$name)) {
+            show_error('The model name you are loading is the name of a resource that is already being used: ' . $name);
+        }
+
+        $model = strtolower($model);
+
+        if ($module == '') {
+            $module = $ci->uri->router->fetch_module();
+        } else {
+            $module = 'modules/' . $module . '/';
+        }
+
+        if (!file_exists(APPPATH . $module . 'models/' . $path . $model . EXT)) {
+            $module = '';
+            if (!file_exists(APPPATH . 'models/' . $path . $model . EXT)) {
+                show_error('Unable to locate the model you have specified: '.$model);
+            }
+        }
+
+        if ($db_conn !== false && !class_exists('CI_DB')) {
+            if ($db_conn === true) {
+                $db_conn = '';
+            }
+
+            $ci->load->database($db_conn, false, true);
+        }
+
+        if (!class_exists('Model')) {
+            require_once(BASEPATH . 'libraries/Model' . EXT);
+        }
+
+        require_once(APPPATH . $module . 'models/' . $path . $model . EXT);
+
+        $model = ucfirst($model);
+
+        $ci->$name = new $model();
+        $ci->$name->_assign_libraries();
+
+        $this->_ci_models[] = $name;    
     }
 
-    function view($view, $vars = array(), $return = false)
+    function module_model($module, $model, $name = '', $db_conn = false)
     {
-        $module = '';
-        $CI = &get;_instance();
+        return $this->model($model, $name, $db_conn, $module);
+    }
 
-        // Is the requested view a module view?
-        if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(1))) {
-            $module = $CI->uri->segment(1);
+    function view($view, $vars = array(), $return = false, $module = '')
+    {
+        return $this->_ci_load(array('view' => $view, 'vars' => $this->_ci_object_to_array($vars), 'return' => $return), $module);
+    }
+
+    function module_view($module, $view, $vars = array(), $return = false)
+    {
+        return $this->view($view, $vars, $return, $module);
+    }
+    
+    function _ci_load($data, $module = '')
+    {
+        foreach (array('view', 'vars', 'path', 'return') as $val) {
+            $$val = (!isset($data[$val])) ? false : $data[$val];
         }
 
-        // Is the requested view a module view in a sub-folder?
-        if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(2) . '/controllers/' . $CI->uri->segment(1))) {
-            $module = $CI->uri->segment(2);
+        if ($path == '') {
+            $ext = pathinfo($view, PATHINFO_EXTENSION);
+            $file = ($ext == '') ? $view . EXT : $view;
+            $path = $this->_ci_view_path . $file;
+
+            if ($module == '') {
+                $ci = &get;_instance();
+                $module = $ci->uri->router->fetch_module();
+            }else{
+                $module = 'modules/' . $module . '/';
+            }
+
+            $orig = $path;
+            $path = APPPATH . $module . 'views/' . $file;
+
+            if (!file_exists($path)) {
+                $path = $orig;
+            }
+        } else {
+            $x = explode('/', $path);
+            $file = end($x);
         }
 
-        if (file_exists(APPPATH . 'modules/' . $module . '/views/' . $view . EXT)) {
-            $view = '../modules/' . $module . '/views/' . $view;
+        if (!file_exists($path)) {
+                show_error('Unable to load the requested file: ' . $file);
         }
 
-        return parent::view($view, $vars, $return);
+        if ($this->_ci_is_instance()) {
+            $ci = &get;_instance();
+            foreach (get_object_vars($ci) as $key => $var) {
+                if (!isset($this->$key)) {
+                    $this->$key = &$ci->$key;
+                }
+            }
+        }
+
+        if (is_array($vars)) {
+            $this->_ci_cached_vars = array_merge($this->_ci_cached_vars, $vars);
+        }
+        extract($this->_ci_cached_vars);
+
+        ob_start();
+
+        if ((bool) @ini_get('short_open_tag') === false && config_item('rewrite_short_tags') == true) {
+            echo eval&#40;'?&gt;' . preg_replace("/;*\s*\?&gt;/", "; ?&gt;", str_replace('&lt;?=', '&lt;?php echo ', file_get_contents($path&#41;)) . '&lt;?php ');
+        } else {
+            include($path);
+        }
+
+        log_message('debug', 'File loaded: ' . $path);
+
+        if ($return === true) {
+            $buffer = ob_get_contents();
+            @ob_end_clean();
+            return $buffer;
+        }
+
+        if (ob_get_level() > $this->_ci_ob_level + 1) {
+            ob_end_flush();
+        } else {
+            global $OUT;
+            $OUT->set_output(ob_get_contents());
+            @ob_end_clean();
+        }
     }
 }
 ?&gt;[/code]
