@@ -97,4 +97,4 @@ CREATE TABLE `roles` (
 
 [b]Download[/b]
 
-The library can be downloaded [url href="http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip"]Here[] and should be extracted into your \system\ directory within CodeIgniter. This archive contains the following:
+The library can be downloaded [url=http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip]Here[/url] and should be extracted into your \system\ directory within CodeIgniter. This archive contains the following:
