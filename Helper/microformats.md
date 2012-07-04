@@ -112,9 +112,9 @@ Save the following as  system/helpers/microformats_helper.php
  * Generates an microformats hCard.  Accepts either distinct variable references
  * (for example hCard ("Firstname", "Middlename", "Lastname", "Organizationname")
  * or more commonly an array such as
- * $hCard_data = array (
+ * $hCard_data = array ( 
  *    'given_name' => 'Firstname',
- *    'middle_name' => 'Middlename',
+ *    'middle_name' => 'Middlename', 
  *    'family_name' => 'Lastname',
  *    'organization' => 'OrganizationName',
  *    'street' => '123 Street',
@@ -126,8 +126,10 @@ Save the following as  system/helpers/microformats_helper.php
  *    'email' => 'email@yoursite.com',
  *    'url' => 'http://yoursite.com',
  *    'aim_screenname' => 'aimname',
- *    'yim_screenname' => 'yimname'
- *);
+ *    'yim_screenname' => 'yimname'  
+ *     'avatar' => '/images/your_photo.png',
+ *     'title' => 'title',
+ *); 
  *
  * @access    public
  * @param    array
