@@ -25,6 +25,7 @@ DBVersion is a database versioning tool, used to synchronize and keep track of d
 </dbversion>
 [/code]
 [b]3.[/b] Check out the configuration file for the CIDBVersion library, point it to the XML file and make sure you have a DB user that can ALTER, CREATE and DROP.
+
 [b]4.[/b] Execute a Dry run of the library, testing what it looks like. Here's an example (from a controller) how to run it:
 [code]
 $this->load->library('CIDBVersion');
@@ -41,6 +42,7 @@ if(!$this->cidbversion->LatestDBVersion())
 } 
 [/code]
 As you see, the LatestDBVersion() method can be used to test if the DB is up-to-date.
+
 [b]6.[/b] For every change you make on your database, update the XML file with a new version element.
 
 [b]Remember:[/b] If something goes wrong or the XML isn't validated, no changes will be made to the DB!
