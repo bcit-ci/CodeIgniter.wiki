@@ -1,13 +1,14 @@
-Lang_uri Library
+[b]Lang_uri Library[/b]
 Supplementary code for URI Language Identifier.
 
 File [[File:Lang_uri.zip]]
 
-Installation
+[b]Installation[/b]
 copy Lang_uri.php to application/libraries
 Autoload or load whenever needed.
 
-Configuration (config.php)
+[b]Configuration[/b]
+(config.php)
 [code]
 //from ci configuration
 $config['language'] = "greek"; 
@@ -36,55 +37,55 @@ $config['lang_img_path'] = 'img/'; //
 //end of multilanguage
 [/code]
 
-Parameters
+[b]Parameters[/b]
 [quote]
-uri
+[b]uri[/b]
 Leave blank for current url
 ____________________________________________________________
-slug
+[b]slug[/b]
 pass array in the format ('lang_abbr'=>'slug-to-add')
 ____________________________________________________________
-stripsegment
+[b]stripsegment[/b]
 if needed to delete last segment (when using slug)
 ____________________________________________________________
-exclude_current
+[b]exclude_current[/b]
 don't return anything for current language
 ____________________________________________________________
-nolink_current
+[b]nolink_current[/b]
 don't return link for current language but display
 ____________________________________________________________
-link_open_tag
+[b]link_open_tag[/b]
 open tag for link
 ____________________________________________________________
-link_close_tag
+[b]link_close_tag[/b]
 close tag for link
 ____________________________________________________________
-nolink_open_tag
+[b]nolink_open_tag[/b]
 open tag for no link
 ____________________________________________________________
-nolink_close_tag
+[b]nolink_close_tag[/b]
 close tag for no link
 ____________________________________________________________
-divider
+[b]divider[/b]
 divider, ie '<div class="divider"></div>', leave empty for no use
 ____________________________________________________________
-link_extra_global
+[b]link_extra_global[/b]
 accepts a string for global link class, ie 'class="lang_links"'
 ____________________________________________________________
-link_extra_lang
+[b]link_extra_lang[/b]
 array for specific lang details ('lang_abbr'=>'class="some" id="en_lang"'), leave empty for no use
 ____________________________________________________________
-lang_useimg
+[b]lang_useimg[/b]
 Values TRUE/FALSE.if not set it reads setting from config file
 ____________________________________________________________
-lang_img_path
+[b]lang_img_path[/b]
 path for flag imgs. needs trailing slash. path is absolute (using base_url()). empty for value from config
 ____________________________________________________________
-lang_img_ext
+[b]lang_img_ext[/b]
 file extension for flag imgs. imgs must have the lang_ as filename, ie en.png, el.png, etc
 [/quote]
 
-Usage.
+[b]Usage[/b]
 Load your library
 [code]
 $this->load->library('lang_uri');
@@ -112,7 +113,7 @@ $this->lang_uri->create_links();
 [/code]
 
 To use slugs for languages, ie news/article/post-title-in-english, news/article/post-title-in-greek 
-Note if your current url is news/article/post-title-in-english you'll need to set stripsegment to true too.
+Note: if your current url is news/article/post-title-in-english you'll need to set stripsegment to true too.
 
 [code]
 $config['stripsegment'] = TRUE;
