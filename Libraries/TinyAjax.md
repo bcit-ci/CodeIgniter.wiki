@@ -101,7 +101,7 @@ And the views file ajax_multiplyb.php look  like this:
 &lt;/body&gt;
 &lt;/html&gt;[/code]
 
-[h3]Addendum By  [url=http://www.syscool.com]syscool[/url]  [/h3]
+[h3]Addendum By  [url=http://www.gogoshopper.com/eCost-coupons.html]ecost[/url]  [/h3]
 It seems that this code doesn't work for me on CI 1.5.1 
 I think thats because the init folder is now deprecated
 
@@ -142,7 +142,7 @@ by
 
 <b>After that, the multiply exemple works fine for me on CI, I Hope it will help</b>
 
-[h3]Addendum By  [url=http://www.100procent.info]100procent[/url]  [/h3]
+[h3]Addendum By  [url=http://www.gogoshopper.com/Adobe-coupons.html]adobe[/url]  [/h3]
 
 One small thing in TinyAjax.js 
 
