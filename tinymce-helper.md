@@ -1,3 +1,4 @@
+[code]
 if(!function_exists('initialize_tinymce')){
 function initialize_tinymce()
 {
@@ -30,3 +31,4 @@ $ci->load->helper('url_helper');
     return $tinymce;
 }
 }
+[/code]
