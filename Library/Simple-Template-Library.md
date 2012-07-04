@@ -1,4 +1,4 @@
-[[Category:Library::Template Engines]] | [[Category:Library::Community]]
+[[Category:Library::Template Engine]] | [[Category:Library::Community]]
 
 This is a small template class that I am currently using on a university project.
 
