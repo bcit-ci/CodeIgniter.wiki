@@ -31,4 +31,4 @@ function set_value($field = '', $default = '')
     return form_prep($OBJ->set_value($field, $default));
 }
 ?&gt;
-</code>
+[/code]
