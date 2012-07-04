@@ -2,9 +2,9 @@
 
 [b]WARNING[/b]
 Please note that this mechanism leads to unstable software.
-If you want a forum or a wiki for a production environment, have a look at EE at http://expressionengine.com/.
+If you want a forum or a wiki for a production environment, have a look at [url=http://expressionengine.com/]Expression Engine[/url].
 
-forum thread: http://codeigniter.com/forums/viewthread/49423
+[url=http://www.codeigniter.com/forums/viewthread/49423/]forum thread[/url]
 
 
 [b]PURPOSE[/b]
@@ -116,7 +116,7 @@ Some applications that work with a database of members and authentication can no
 
 I personnaly disabled the login process of the external app (in the config file or removing it from the template...) and use only [[Freakuth light authentication API ]] login.
 
-[b]THE little trick[/b]
+[b][u]THE[/u] little trick[/b]
 Most of the external apps you will integrate uses the auth system very early,
 so you will often have CI functions available everywhere in the external code
 (useful in templates to integrate our header or footer views with
