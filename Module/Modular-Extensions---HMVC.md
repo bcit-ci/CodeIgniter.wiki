@@ -28,7 +28,7 @@ If you add the _remap() method to your controllers you can prevent unwanted acce
  
  
 [h3]Download[/h3]
-Download new version 5.2: [url=http://modular-extensions-php5.googlecode.com/files/modular_extensions_5223.zip]modular_extensions_5224.zip[/url] (PHP5 only)
+Download new version 5.2: [url=http://modular-extensions-php5.googlecode.com/files/modular_extensions_5224.zip]modular_extensions_5224.zip[/url] (PHP5 only)
 Download version 4.3: [[File:modular_extensions_4305.zip]] 
  
  
