@@ -63,7 +63,7 @@ function form_dropdown($name = '', $options = array(), $selected = '', $extra = 
             
             $name = str_replace('[]','',$name);
             $send = (isset($_POST[$name]))?$_POST[$name]:((isset($_GET[$name]))?$_GET[$name]:$selected);
-            print_r($send);
+           
             $sel = (is_array($send) && in_array($key, $send))?' selected="selected"':(($key == $send)?' selected="selected"':'');
         
             $form .= '<option value="'.$key.'"'.$sel.'>'.$val."</option>\n";
