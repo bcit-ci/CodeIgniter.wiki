@@ -46,3 +46,7 @@ Let’s say that FreakAuth_light is much better in terms of performance than Aut
 And, more important, more secure!
 
 Test it and post your feedbacks on the [url=http://www.codeigniter.com/forums/viewthread/3146/]official forum[/url]!
+
+[b]COMMUNITY UPDATES (unstable)[/b]
+
+[[Unstable Updates]]
