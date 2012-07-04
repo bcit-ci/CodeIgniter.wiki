@@ -107,6 +107,6 @@ In this second copy I renamed all the fields accordingly from "Sentry_" to "Auth
 and then i added a $this->lang->load('auth') where needed.
 Not a clean fix, but ijw :)
 
-[[Category:Library]]
-[[Category:Library::Community]]
-[[Category:Library::Authentication]]
+[[Category:Libraries]]
+[[Category:Libraries::Community]]
+[[Category:Libraries::Authentication]]
