@@ -10,3 +10,6 @@
 * [url=http://godbit.com/article/introduction-to-code-igniter-part-2]Godbit Project - Introduction to Code Igniter: Part 2[/url]
 * [url=http://godbit.com/article/introduction-to-code-igniter-part-3]Godbit Project - Introduction to Code Igniter: Part 3[/url]
 * [url=http://godbit.com/article/pagination-with-code-igniter]Godbit Project - Pagination with Code Igniter[/url]
+* [url=http://godbit.com/article/pagination-with-code-igniter]Godbit Project - Pagination with Code Igniter[/url]
+* [url=http://www.4webby.com/freakauth/tutorials/ci-swift-mailer]4webby.com - Using SWIFT MAILER with Code Igniter[/url]
+* [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com - Using Zend Framework components in Code Igniter[/url]
