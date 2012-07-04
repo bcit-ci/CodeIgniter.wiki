@@ -12,7 +12,7 @@ You can add a master template from which you can load View Objects as partials o
 * Allows a plugin or module to render a partial.
 * 
 * 
-* Version 3.0.6 Wiredesignz (c) 2008-08-19
+* Version 3.0.7 Wiredesignz (c) 2008-10-01
 **/
 class View
 {
@@ -26,7 +26,7 @@ class View
     
     public function __construct($file = NULL, $data = NULL) /* you can assign a template & data */
     {
-        (isset(self::$ci)) OR self::$ci =& get_instance();
+        (isset(self::$ci)) OR self::$ci = get_instance();
         
         $this->layout = $file;
         
