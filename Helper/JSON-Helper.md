@@ -2,7 +2,7 @@ The JSON helper is a simple interface to the Pear Services_JSON class created by
 
 Only two functions exist, json_encode and json_decode.  Both functions take one parameter, the data to be encoded/decoded.
 
-Once data is encoded, it is decoded in Javascript as so (brackets should be parentheses):
+Once data is encoded, it is decoded in Javascript as so (javascript brackets should be parentheses):
 [code]
 //PHP
 $data['encoded_data'] = json_encode($my_data);
