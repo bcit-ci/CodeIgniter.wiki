@@ -3,6 +3,7 @@ This is a simple helper module I wrote to make working with Australian formatted
 Hope this is useful to others.  With a bit of work it could become a geric date formatting/parsing helper, but it suits my needs for the time being.
 
 [code]
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*
 This File licensed under the terms of the BSD License:
 
