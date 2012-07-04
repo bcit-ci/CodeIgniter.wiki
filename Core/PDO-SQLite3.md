@@ -5,7 +5,7 @@ Download the CodeIgniter Wiki file: [code]pdo_sqlite_driver.zip [/code]
 Create a /pdo/ subdirectory, as in: [code] CodeIgniter/system/database/drivers/pdo/ [/code]
 Unzip pdo_sqlite_driver.zip into the new [code] /pdo/ [/code] directory.
 
-That's it.  The rest of this article explains the derivation of the above files and includes some getting started ideas.
+That's it for the setup.  The rest of this article explains the derivation of the above files and includes some getting started ideas.
 
 [h3]Introduction[/h3]
 PHP5 core now includes the SQLite (file-based) database and PDO (PHP Data Objects) database interface layer.
