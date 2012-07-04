@@ -13,13 +13,13 @@ It allows the use of function calls from inside parsed templates.
 * 
 * Allows the use of functions in parsed templates ie: {@site_url("home/{page}"}
 *
-* Version 0.6 (c) Wiredesignz 2008-02-28
+* Version 0.7 (c) Wiredesignz 2008-06-13
 **/
-class Parser extends Module
+class Parser extends Controller
 {
     function Parser()
     {
-        parent::Module();
+        parent::Controller();
     }
     
     function parse($view, $data = array())
