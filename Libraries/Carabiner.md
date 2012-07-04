@@ -62,26 +62,35 @@ BOOLEAN Flags whether to minify CSS. Defaults to TRUE.
 
 
 Add assets like so:
-[code]$this->carabiner->js('scripts.js');
-        
+[code]// add a js file
+$this->carabiner->js('scripts.js');
+    
+// add a css file
 $this->carabiner->css('reset.css');
-        
-$this->carabiner->css('admin/styles.css');[/code]
+    
+// add a css file with a mediatype
+$this->carabiner->css('admin/print.css','print');[/code]
 
 
 To set a (prebuilt) production version of an asset:
-[code]// pass a second string to the method with a path to the production version
-$this->carabiner->css('wymeditor/wymeditor.js', 'wymeditor/wymeditor.pack.js' );[/code]
+[code]//JS: pass a second string to the method with a path to the production version
+$this->carabiner->js('wymeditor/wymeditor.js', 'wymeditor/wymeditor.pack.js' );
+
+// CSS: add a css file with prebuilt production version
+$this->carabiner->css('framework/type.css', 'screen', 'framework/type.pack.css');[/code]
 
 
 And to prevent a file from being combined:
-[code]// pass a boolean FALSE as the third attribute of the method
-$this->carabiner->css('wymeditor/wymeditor.js', 'wymeditor/wymeditor.pack.js', FALSE );[/code]
+[code]// JS: pass a boolean FALSE as the third attribute of the method
+$this->carabiner->js('wymeditor/wymeditor.js', 'wymeditor.pack.js', FALSE );
+
+// CSS: pass a boolean FALSE as the fourth attribute of the method
+$this->carabiner->css('framework/type.css', 'screen', 'framework/type.pack.css', FALSE);;[/code]
 
 
 You can also pass arrays (and arrays of arrays) to these methods. Like so:
 [code]// a single array
-$this->carabiner->css( array('base.css', 'base.prod.css') );
+$this->carabiner->css( array('mobile.css', 'handheld', 'mobile.prod.css') );
         
 // an array of arrays
 $js_assets = array(
@@ -111,4 +120,4 @@ $this->carabiner->empty_cache('js');
 $this->carabiner->empty_cache();[/code]
 
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/103890/]Ignited Code thread[/url].
+Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/105693/]Ignited Code thread[/url].
