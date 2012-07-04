@@ -1,4 +1,15 @@
-Please download first the last release of my [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor Helper for CodeIgniter[/url].
+[b]Please note that the wiki tutorial is outdated, please visit the [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor helper homepage[/url] to read the up-to-date tutorial.[/b]
+
+[i]Changelog[/i]
+
+    * 2010-08-28: Ronan’s patch for custom toolbar definition added (thanks dude!).
+    * 2010-08-28: Configuration options are now only applied on the associated CKEditor.
+    * 2010-08-28: Several editors can now be displayed on the same page.
+    * 2010-01-12: All the stuff moved out of system/plugins.
+    * 2010-01-30: Fixed Internet Explorer compatibility issue.
+
+
+Please download first the last release of my [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor Helper for CodeIgniter[/url].
 
 This helper can, for the moment, manage all CKEditor’s available configuration options and custom styles definitions.
 
@@ -92,7 +103,7 @@ class Ckeditor extends Controller {
 [/code]
 
 [h3]More...[/h3]
-For more information or for feature request, please see [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
+For more information or for feature request, please see [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
 
 [h3]CKEditor 3.2 [/h3]
 Today March 23th, I changed my FCK to CK with awesomes features in this new version. first of all, I just teach HOW TO Install and load this plugin into CI, no more!! the optional features, I do not need.
