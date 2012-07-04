@@ -1,4 +1,4 @@
-[[Category:Helpers]] | [[Category:Helpers::Community]]| [[Category:Helpers::Text]]
+[[Category:Helper::Community]]| [[Category:Helper::Text]]
 
 I wanted a bbCode helper similar to the original smiley helper (wich is so usefull) but i couldn't find it. This is my first Ignited code and i hope it will help someone. Remarks are welcome on the forum topic.
 
