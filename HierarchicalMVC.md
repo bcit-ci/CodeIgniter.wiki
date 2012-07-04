@@ -1,4 +1,4 @@
-[[Category:Extensions]] | [[Category:Extensions::HMVC]] | [[Category:Module]]
+[[Category:Extensions]] | [[Category:Extensions::HMVC]]
 [h3]HierarchicalMVC[/h3]
 
 HierarchicalMVC makes CodeIgniter modular. The idea behind an hmvc is that controllers can now be used to help you build view partials. Modules here are groups of independent CI controllers that can be dropped into CodeIgniter applications (be it directly in other controllers or views).
