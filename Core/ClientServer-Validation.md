@@ -1,3 +1,8 @@
+[[Category:Validation]]
+[[Category:Libraries]]
+[[Category:Libraries::Validation]]
+[[Category:Libraries::Core Extensions]]
+
 Implementing client-side and server-side validation usually requires a significant duplication of effort. Despite following the same logic rules, the code usually must be developed in two different environments - e.g. javascript and php.
 
 
