@@ -1,5 +1,43 @@
 [h3]Wiki Categories[/h3]
 [[Category:Contributions::Applications::E-Commerce]]
+<img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" class="alignleft size-full wp-image-1796" />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.
+
+<a href="http://sourceforge.net/donate/index.php?group_id=314447"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>
+<div class="clearboth"></div>
+<h5>How to install</h5>
+
+
+If you are installing Kaimono Kago on your laptop/desktop, you need XAMPP,  WAMP or PHP/Apache installed on your computer. 
+
+Download the latest version. Unzip it in your server. Transfer the folder in the htdocs, if you are using XAMPP or www if you are using WAMP. 
+
+Create a database called "kaimonokago" through PHPmyadmin. 
+
+You can find db in a sql folder. Import the sql zip file in PHPmyadmin.
+
+Modify system/application/config/config.php and database.php to suit you.
+
+[php]
+$config['base_url'] = "http://127.0.0.1/kaimonokago/";
+[/php]
+
+[php]
+$db['default']['hostname'] = "localhost";
+$db['default']['username'] = "root";
+$db['default']['password'] = "";
+$db['default']['database'] = "kaimonokago";
+[/php]
+
+
+Login at http://127.0.0.1/kaimonokago/index.php/auth/login
+or http://localhost/kaimonokago/index.php/auth/login
+login email: admin(at)gmail.com
+password: admin
+
+Strongly recommended <a href="http://www.okadadesign.no/blog/?p=1701#addpw">to add password in Ajax filemanagement</a>. 
+<h4><a href="http://www.okadadesign.no/blog/?p=665">Read Article</a></h4>
+
+<a href="http://www.okadadesign.no/blog/?page_id=1712">READ DETAILS OF UPDATE LOG</a>
 <h3>Related articles</h3>
 ...
 ...
