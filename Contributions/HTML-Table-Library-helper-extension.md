@@ -44,7 +44,7 @@ Usage examples:
         // Now hide the "name" column. Note that links are still working.
         // Note that this gives you a nice way to build links from database query ID columns
         // and hide ID columns from viewing. :)
-        $this->table->remove_column('another');
+        $this->table->remove_column('name');
         echo $this->table->generate();
         echo "--------------";
         
