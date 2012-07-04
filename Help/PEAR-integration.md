@@ -25,13 +25,13 @@ PEAR is a community-driven project governed by its developers. PEAR's governing 
 To use some of PEARs Libraries in Codeigniter you need to create a new folder.
 [code]system/application/pear[/code]
 You must copy the PEAR.php to this directory. 
-[code]system/application/pear/PEAR.php[/code]
+[code]system/application/libraries/pear/PEAR.php[/code]
 
 Then you copy some more PEAR-Directories and Classes. Pay attention to dependencies!
 Example:
-[code]system/application/pear/HTTP/Request.php
-system/application/pear/Net/Socket.php
-system/application/pear/Net/URL.php[/code]
+[code]system/application/libraries/pear/HTTP/Request.php
+system/application/libraries/pear/Net/Socket.php
+system/application/libraries/pear/Net/URL.php[/code]
 
 For the integration into Codeigniter you create a library called PearLoader.
 [code]system/application/libraries/PearLoader.php[/code]
@@ -44,13 +44,13 @@ class PearLoader{
  private $pear_objects = array();
 
  function load($package, $class){
-      $classname = $package."_".$class;
-      if(array_key_exists($classname,$this->pear_objects)){
-          return $this->pear_objects[$classname];
-      }
-      require_once("$package/$class".".php");
-      $this->pear_objects[$classname] = &new $classname();
-      return $this->pear_objects[$classname];
+   $classname = $package."_".$class;
+   if(array_key_exists($classname,$this->pear_objects)){
+    return $this->pear_objects[$classname];
+   }
+   require_once("pear/$package/$class".".php");
+   $this->pear_objects[$classname] = &new;$classname();
+   return $this->pear_objects[$classname];
   }
  }[/code]
 
@@ -62,11 +62,11 @@ $this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
 
 The example performes a HTTP_REQUEST to yahoo:
 [code]function example(){
-    $url = 'http://www.yahoo.com';
-    $this->load->library('PearLoader');
-    $http_request = $this->pearloader->load('HTTP','Request');
-    $http_request->setURL($url);
-    $http_request->sendRequest();
-    echo $http_request->getResponseBody();
+ $url = 'http://www.yahoo.com';
+ $this->load->library('PearLoader');
+ $http_request = $this->pearloader->load('HTTP','Request');
+ $http_request->setURL($url);
+ $http_request->sendRequest();
+ echo $http_request->getResponseBody();
 }
 [/code]
