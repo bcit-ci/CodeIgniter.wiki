@@ -1,5 +1,4 @@
 [[Category:Plugin::Data_Presentation]]
-This is a work in progress, so be gentle:
 @todo: Add detection of missing layout for a certain view and an (error) message accordingly.
 @todo: add examples
 
