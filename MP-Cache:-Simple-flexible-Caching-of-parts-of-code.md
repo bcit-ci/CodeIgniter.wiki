@@ -34,10 +34,12 @@ The downsides are:
 [b]FUNCTION OVERVIEW[/b]
 [i]$this->mp_cache->get($filename)[/i]
 Retrieves the cache from the file set by the $filename variable, the actual files are suffixed by '.cache' which you don't include in the variable. Directories are allowed, so a filename like 'pages/page1' actually links to a file 'page1.cache' in the subdirectory 'pages' of your main cache directory.
+[i]Optional second parameter $use_expires: Ignores an expires time set with write() when set to false, defaults to true.[/i]
 
 [i]$this->mp_cache->write($values, $filename)[/i]
 Writes the cache by serializing the $values array to a file set by the $filename variable. For the $filename variable the same rules apply as with get(). You don't have to create subdirectories in advance, any specified subdirectory will be created if it doesn't exist.
 Note: This isn't tested with PHP4. PHP5 allows for directly creating a subdirectory of a subdirectory, like creating 'example/sub/sub' in an empty directory - PHP4 doesn't allow this and would need to create each subdirectory recursively.
+[i]Optional third parameter $expires: time in seconds after which this cache expires and should be refreshed.[/i]
 
 [i]$this->mp_cache->delete($filename)[/i]
 Deletes the cache file specified by $filename.
