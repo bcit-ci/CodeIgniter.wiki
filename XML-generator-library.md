@@ -1,6 +1,8 @@
 By [url=http://codeigniter.com/forums/member/57801/]JoostV[/url]
 Forum thread [url=http://codeigniter.com/forums/viewthread/108264/]http://codeigniter.com/forums/viewthread/108264/[/url]
 
+[b]EDIT: most recent code is on Github: [url=https://github.com/accent-interactive/xml_writer]https://github.com/accent-interactive/xml_writer[/url][/b]
+
 This is a very easy to use XML writer library I developed to write XLM for communication with a Flash app. But it can be used to generate any well-formed XML document. Thought I’d share. Any comments welcome, of course smile
 
 It can be used to create any XML, not matter how deep. Every branche and node can have one or more attributes, if needed. Need CDATA? Just set a parameter to true. The library prints XML directly to screen, setting XML headers first, or it can return the XML as a string. Just place the library in applications/library and you’re good to go.
@@ -328,4 +330,5 @@ class MY_Xml_writer extends XMLWriter
 
 Enjoy!
 Joost van Veen
-Accent Webdesign
+Accent Interactive
+[url=http://twitter.com/joostvanveen]http://twitter.com/joostvanveen[/url]
