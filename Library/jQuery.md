@@ -1,292 +1,124 @@
 For all my fancy Web 2.0 stuff I use jQuery (www.jquery.com). It's lean, it's easy, it's fast and it's fun. Anyway, to speed up production I put some stuff into a jquery class. It's far from complete, probably has bugs, error handling broke but I'll post it anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using [url]http://www.visualjquery.com/index.xml[/url] is very much recommended, the jquery API is on it.
 
 Name the code below; jquery.php and put in the libraries folder. $this->load->library('jquery'); loads it.
+
+[url]http://www.creatieve-cursussen.nl/jquery.phps[/url] This is the class
+
+[h2]How it works[/h2]
+Example is here: [url]http://www.creatieve-cursussen.nl/test[/url]
+The view file
 [code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
-
-class Jquery {
-
-var $externalJquery='jquery.js';
-var $jqueryScript='';
-
-var $jqDocumentReady=false; //whether to automatically output $(document).ready()stuff
-
-var $externalScripts=array();
-var $errors=array();
-
-//php4 constructor points to php5 constructor
-function Jquery(){
-  $this->__constructor();
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+&lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+&lt;meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" /&gt;
+&lt;title&gt;CI,jquery test&lt;/title&gt;
+&lt;link href="/style.css" rel="stylesheet" type="text/css" /&gt;
+&lt;style type="text/css"&gt;
+body {
+ margin: 0;
+ padding: 0;
+ font-family: Lucida Grande, Verdana, Geneva, Sans-serif;
+ font-size: 14px;
+ color: #4F5155;
+ background: #fff url(images/background.jpg) repeat-x left top;
 }
-//php5 constructor
-function __constructor(){
 
-  //from php.net
-  //in php4 http_build_query is not available, this is a handwritten version
-  //php5 has such a function //is used for POST and GET stuff
-  if (!function_exists('http_build_query')) {
-        function http_build_query($data, $prefix='', $sep='', $key='') {
-           $ret = array();
-           foreach ((array)$data as $k => $v) {
-               if (is_int($k) && $prefix != null) $k = urlencode($prefix . $k);
-               if (!empty($key)) $k = $key.'['.urlencode($k).']';
-              
-               if (is_array($v) || is_object($v))
-                   array_push($ret, http_build_query($v, '', $sep, $k));
-               else    array_push($ret, $k.'='.urlencode($v));
-           }
+
+&lt;/style&gt;
+
+&lt;base href="http://www.creatieve-cursussen.nl" /&gt;
+&lt;?php if(isset($js)) echo $js; ?&gt;
+&lt;/head&gt;<h2>Welcome to Code Igniter</h2>
+
+<p>Code Igniter is an Application Development Framework - a toolkit - for people who build web sites using PHP.
+Its goal is to enable you to develop projects much faster than you could if you were writing code
+from scratch, by providing a rich set of libraries for commonly needed tasks, as well as a simple interface and
+logical structure to access these libraries. Code Igniter lets you creatively focus on your project by
+minimizing the amount of code needed for a given task.</p>
+
+
+<p>Please read the Introduction section of the User Guide to learn the broad concepts behind Code Igniter,
+then read the <a href="general/index.html">Getting Started</a> page.</p>
+
+<div id='ajaxc'><Br><hr></div>
+&lt;/body&gt;
+&lt;/html&gt;
+[/code]
+
+The CI stuff
+I think it should be clear. Some jQuery stuff is loaded in the beginning. The stuff in red on the test page for example. Then we put an AJAX function into a variable before tying it up with a click on a link with class 'wronglink'. clicking will ajax load test/output_ajax with some POST variables. The ajax page consists of more script, executed when loaded. This scripts alters the wrong link, adds the POST variables and changes some texts.
+[code]
+&lt;?PHP
+class Test extends Controller {
+    function Test()
+    {
+        parent::Controller();    
+
+    }
+function index(){
+           $this->load->library('jquery');
+                $this->jquery->addExternalScript('jquery.tablesorter.js'); //load jQuery plugin
+                 
+           $this->jquery->setJqDocumentReady(true); //add $(document).ready(){ } stuff, saves a line of code to write
+           
+           $this->jquery->addJqueryScript('$("p").eq(0).after("<p class=\'wronglink\'>You can see that the link in the next paragraph is wrong. <a class=\'wronglink\'>Click here to fix it</a> Clicking will start an AJAX request to another file which will output some script that will alter the link.</p>"); '); //manually add jQuery stuff setJqueryScript() replaces, addJqueryScript appends
+           
+           $this->jquery->addJqueryScript('$("p.wronglink").css("background","red").css("color","white");');
+           
+
         
-           if (empty($sep)) $sep = ini_get('arg_separator.output');
-           return implode($sep, $ret);
-        }
-    }
-}
-//set the url of jquery.js //defaults to jquery.js but if you want to alter name/path 
-function setExternalJquery($url){
+           $vars=array('id'=>1,'CodeIgniter'=>'CodeIgniter rocks','jQuery'=>'jQuery is awesome'); //will be passed in the ajax request
+           
+          $this->jquery->JqueryObject('ajaxcall','ajax');
+            
+            $this->jquery->ajaxcall->setRequestUrl('http://www.creatieve-cursussen.nl/test/output_ajax');
+            $this->jquery->ajaxcall->setDataType('script'); //says that the page will output javascript (could be 'html','xml' or 'json' check jquery api)
+            $this->jquery->ajaxcall->setData($vars);// what will be passed
+          //  $this->jquery->ajaxcall->setDataRaw('html=fancy'); //setDataRaw is also possible, use GET/POST syntax
+            $this->jquery->ajaxcall->setRequestType('POST');
+            //$this->jquery->weird->getJqAjaxCall();
+          $ajax=$this->jquery->getJqueryObject('ajaxcall');
 
-  $this->externalJquery=$url;
-}
-//add external script like , loads into an array to be looped in the final jqeury process
-function addExternalScript($url,$type='text/javascript'){
-  $this->externalScripts[]='&lt;/script&gt;';
-  return true;
-}
-//sets $this->jqueryScript
-function setJqueryScript($script=''){
+//$this->jquery->addJqueryScript();
+      $this->jquery->JqueryObject('pclick','event');
+      $this->jquery->pclick->assignEventTo("a.wronglink");
+      $this->jquery->pclick->assignJavascript('function(){ '.$ajax.' }');
+      $this->jquery->pclick->assignType('bind');
+      $this->jquery->pclick->assignEvent('click');//triggerEvent
+      $this->jquery->addJqueryObject('pclick');
+      
+      
 
-  $this->jqueryScript=$script;
-  return true;
+          
+      $template['js']=$this->jquery->processJquery();
+      
+      $this->load->view('test_view',$template);
+      
+}
+function output_ajax(){
 
-}
-//appends $script to $this->jqueryScript
-function addJqueryScript($script=''){
+     $this->load->library('jquery');
+       $this->jquery->JqueryObject('replace','assign'); //initiate new object of type 'assign' with name replace
+       $this->jquery->replace->assignValue('http://www.codeigniter.com/user_guide/');//value to be added
+       $this->jquery->replace->assignValueTo('a');//value is added to all A in the DOM
+       $this->jquery->replace->assignLocation('href');//value is added to href attribute
+        $this->jquery->addJqueryObject('replace'); //add the object to the script 
+        
+    $this->jquery->addJqueryScript('$("p.wronglink").empty().after("<p class=\'wronglink\'>Yeah, you fixed it by some leet AJAX. Next to that you added some of the variables passed to the ajaxpage to this page. What it says is true :)</p>");');
+    $this->jquery->addJqueryScript('$("p.wronglink").css("background","red").css("color","white");');
 
-  $this->setJqueryScript($this->jqueryScript . $script);
-  return true;  
-}
-//outputs the variable $this->jqueryScript (no  stuff, handy if you want to load some jquery via ajax)
-function printJqueryScript(){
-  echo $this->jqueryScript;
-}
-//If set to true $(document).ready(function(){ $this->jqueryScript }); will be outputted, instead of without the $(document).ready stuff //saves a line of code that is often used. Defaults to false
-function setJqDocumentReady($int){
-  $this->jqDocumentReady=$int;
-  return true;
-}
-function jQueryError($error, $description=false){
-  $this->errors[]=$error . ' - '. $description;
-  return true;
-}
-///outputs the entire Jquery Javascript stuff, including the externally loaded scripts.
-function processJquery(){
-  $result= 'externalJquery.'">&lt;/script&gt;';
 
-  foreach($this->externalScripts as $externalScript){
-    $result.=$externalScript;
-  }
-  if(!empty($this->errors)) {
-    $result.='';
-    $result.='$(document).ready(function(){';
-    $errors='';
-    foreach($this->errors as $error)
-      $errors.=$error;
-    $result.='alert&#40;"'.trim($errors&#41;.'")';
-    $result.='});';
-    $result.='&lt;/script&gt;';
-    return $result;
-  }
-  
-  $result.='';
-  
-  if($this->jqDocumentReady==true) $this->jqueryScript='$(document).ready(function(){'. $this->jqueryScript . '});';
-  
-  
-  $result.=$this->jqueryScript;
-  
-
-  
-  $result.='&lt;/script&gt;';
-  return $result;
-}
-    //outputs the script, include  stuff
-  function printJquery(){
-    echo $this->processJquery();
-  }
-
-    function JqueryObject($instanceName,$type){
-    $type=strtolower($type);
-  if($type=='ajax') $oName='JqueryAjax';
-  elseif($type=='assign') $oName='JqueryAssign';
-  elseif($type=='event') $oName='JqueryEvent';
-  
-  /*
-   $arg_list = func_get_args();
-  // print_r($arg_list);
-  $args='';
-   foreach ($arg_list as $key=>$arg) {
-   //echo $arg;
-     if($key!=0){
-        $args.= $arg. ',';
-     
-     }
+$newP=$this->input->post('jQuery').'<br>'.$this->input->post('CodeIgniter');
+       $this->jquery->JqueryObject('newp','assign'); //initiate new object of type 'assign' with name replace
+       $this->jquery->newp->assignValue($newP);//value to be added
+       $this->jquery->newp->assignValueTo('#ajaxc');//value is added to the element with the id ajaxc attached to it
+       $this->jquery->newp->assignLocation('prepend');//value is added to prepended in the element
+        $this->jquery->addJqueryObject('newp'); //add the object to the script 
+          
+    $this->jquery->printJqueryScript(); // output the script (without all the  stuff since this is AJAX loaded and not really a document and all
     
-     //  echo "Argument  is: ";// . //$arg_list[$i] . "<br />\n";
-   }
-   $args=substr($args,0,-1);
-     //echo $args;
-     */
-  $this->$instanceName=new $oName();
-  
-  }
-    function addJqueryObject($instanceName){
-      $result=$this->$instanceName->getJquery();
-      $this->addJqueryScript($result);
-    }
-    function getJqueryObject($instanceName){
-      $result=$this->$instanceName->getJquery();
-      return $result;//$this->getJqueryScript($result);
-    }
-
-
 }
-
-class JqueryEvent{
-
-  var $script;
-  var $eventType='bind';
-  var $value='ddddd';
-  var $elementName;
-  var $objectName;
-  var $event='click';
-  function JqueryEvent(){}
-
-  function assignEventTo($elementName){
-  $this->elementName=$elementName;
-  }
-  function assignJavascript($script){
-  $this->script=$script;
-  }
-  function assignType($eventType){ //Bind, Unbind that list
-    $this->eventType=$eventType;
-  }
-  function assignEvent($event){
-    $this->event=$event;
-  }
-  function getJquery(){
-   return '$("'.$this->elementName.'").'.$this->eventType.'("'.$this->event.'",'.$this->script.');';
-   //$("p").bind( "click", function() { alert&#40; $(this&#41;.text() ); } )
-  }
-}
-class JqueryAjax{
-
-var $ajaxTypes=array();
-var $ajaxDataTypes=array();
-
-var $requestType='POST';
-var $datatype='html';
-var $data=array();
-var $url=false;
-var $success_function=false;
-var $errors=array();
-function JqueryAjax(){
-
-$this->__constructor();
-}
-function __constructor($dd='',$ss='',$sa=''){
-  $this->ajaxTypes=array('POST','GET');
-  $this->ajaxDataTypes=array('html','script','xml','json');
-  $this->requestType='POST';
-  
-    // $arg_list = func_get_args();
- // print_r($arg_list);
-}
-
-
-function jQueryAjaxError($error, $description=false){
-  $this->errors[]=$error . ' - '. $description;
-  print_r($this->errors);
-  die();
-}
-function setDataType($datatype){
-
-  $this->datatype=strtolower($datatype);
-  if(!in_array($this->datatype,$this->ajaxDataTypes))  $this->jQueryAjaxError('Wrong datatype given','$datatype = '.$this->datatype);
-}
-function setRequestType($requestType){
-  $this->requestType=strtoupper($requestType);
-    if(!in_array($this->requestType,$this->ajaxTypes))  $this->jQueryAjaxError('Wrong type given','$type = '.$this->requestType);
-}
-function setRequestUrl($url){
-  $this->url=$url;
-}
-function setSuccessFunction($script){
-$this->success_function=$script;
-}
-function setDataRaw($data){
-$this->data=$data;
-
-}
-  function setData($data){
-  
-    if(!$this->data=http_build_query($data))  $this->jQueryAjaxError('Wrong data given','$data'.$this->data);
-  }
-  function getJquery(){
-    
-    //$ajaxType='type: "'.$this->requestType .'"';
-  $ajaxCall='$.ajax({';
-  $ajaxCall.=' type: "'.$this->requestType .'"';
-  $ajaxCall.=', url: "'.$this->url.'"';
-  $ajaxCall.=', data: "'.$this->data.'"' ;
-  $ajaxCall.=', dataType: "'.$this->datatype.'"' ;
-  if($this->success_function!=false) $ajaxCall.=',success: function(data) {' .$this->success_function .'}';
-  //' function(msg){ alert&#40; "Data Saved: " + msg &#41;; }'; 
-  $ajaxCall.='});';
-  //$.ajax({ type: "POST", url: "some.php", data: "name=John&location=Boston", success: function(msg){ alert&#40; "Data Saved: " + msg &#41;; } });
-  return $ajaxCall;
-  }
-
-
-}
-
-class JqueryAssign{
-  var $script;
-  var $location='after';
-  var $value='ddddd';
-  var $elementName;
-  var $objectName;
- // var $objectType;
-  
-  function JqueryAssign(){
-  //[o] see if a shorthand sth is possible
-  //,$elementName=false,$value=false,$location=false){
-    //$this->objectName=$objectName;
-   // $this->objectType=$objectType;
-    /* see note above
-    if($elementName!=false) $this->elementName=$elementName;
-    if($location!=false)    $this->location=$location;
-    if($value!=false)       $this->value=$value;*/
-    
-    
-    //$this->elementName=$elementName;
-    //if($getJquery==true) return $this->getJquery();
-  
-  }
-  function assignValueTo($elementName){
-  $this->elementName=$elementName;
-  }
-  function assignValue($value){
-  //$value=addslashes($value);
-  $this->value=$value;
-  }
-  function assignLocation($location){
-  $this->location=$location;
-  }
-  function getJquery(){
-  
-  return '$("'.$this->elementName.'").'.$this->location.'(" '.$this->value.' " );';
-  }
 }
 ?&gt;
 [/code]
-[h2]How it works[/h2]
-Better do this on another page
