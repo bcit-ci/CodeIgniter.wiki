@@ -32,7 +32,7 @@ $data .= $this->table->form_table($form);
         $data .= '&lt;/form&gt;';
         $this->load->view('layout/blank', $data);
 }[/code]
-
+[h3]Source[/h3]
 [b]/system/application/libraries/MY_Table.php[/b]
 [code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -92,7 +92,7 @@ class MY_Table extends CI_Table {
 }
 
 ?&gt;[/code]
-
+[h3]Example[/h3]
 Here is one more sample with hidden fields and radio buttons:
 [code]function Form()
 {
