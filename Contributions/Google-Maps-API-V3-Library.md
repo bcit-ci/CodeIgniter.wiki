@@ -1,7 +1,7 @@
 [[Category:Contributions]] | [[Category:Contributions::Libraries]] |
 [[Category:Contributions::Libraries::Google Maps]]
 
-Once again, the php code beghind the API isn?t actually mine, kudos for that goes to the incredibly talent guys at the php-google-map-api project which can be found here? http://code.google.com/p/php-google-map-api/
+Once again, the php code beghind the API isn't actually mine, kudos for that goes to the incredibly talent guys at the php-google-map-api project which can be found here? http://code.google.com/p/php-google-map-api/
 
 I have modified their code slightly and put it in a nice, pretty CodeIgniter wrapper.
 
