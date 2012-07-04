@@ -37,6 +37,8 @@ The first function named "lookup" is call in the the event onKeyUp from the inpu
 
 The second function named fill, is call when the user select a item from the list shown for the ajax.
 
+You can modify the number the caracters for go to search, adding to the else the first function (inputString.length > 1 or 2 or ....)
+
 
 <b>Html objects.</b>
 This its a example the divs and inputbox.
@@ -76,7 +78,7 @@ A query....
 [code]
 $this->db->select('field');
 $this->db->where('fiedl3',1);
-$this->db->like('titulo',$this->input->post('queryString'));
+$this->db->like('field',$this->input->post('queryString'));
 return $this->db->get('table', 10);    
 [/code]
 
