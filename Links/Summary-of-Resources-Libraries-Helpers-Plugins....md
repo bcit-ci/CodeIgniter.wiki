@@ -79,7 +79,10 @@ For fancy Web 2.0 stuff using [url=http://www.jquery.com/] jQuery [/url]. It’s
 [color=purple][b][i] Forms [/i][/b][/color]
 
 Library: [url=http://codeigniter.com/wiki/Form_Library/] Form Library [/url]
-The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the Xml Library). 
+The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the Xml Library).
+
+Library: [url=http://codeigniter.com/wiki/Generate_a_form_from_a_DB_table/] Generate a form from a DB table  [/url]
+Generate a form from a DB table As is this depends on XAJAX CI library.  If you just want to product forms based on DB tables then just use the “_formBuilder” function.  You only need to comment-out/remove on line of code for it to be independent. [url=http://codeigniter.com/forums/viewthread/50443/] Forum [/url]
 
 Library: [url=http://codeigniter.com/wiki/Form_Generation/] Form Generation [/url]
 Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x.
