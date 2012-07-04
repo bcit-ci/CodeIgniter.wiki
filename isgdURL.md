@@ -93,7 +93,7 @@ function isgdURL($url)
                 break;
 
             default:
-                log_message('error','Response status ' . $http_response . ' contacting is.gd api with url "' . $url . '"');
+                log_message('error','Response status ' . $http_response_int . ' contacting is.gd api with url "' . $url . '"');
                 return $url;
         }
 
