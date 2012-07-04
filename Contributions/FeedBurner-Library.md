@@ -51,7 +51,7 @@ class Test extends Controller {
 [/code]
 
 
-[b]Library's code (system/application/libraries/Feedburner.php:[/b]
+[b]Library's code (system/application/libraries/Feedburner.php):[/b]
 
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed'); 
