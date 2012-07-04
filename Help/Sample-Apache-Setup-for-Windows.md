@@ -1,5 +1,5 @@
 [[Category:Help]]
-[[Category:Help:ApacheConfig]]
+[[Category:Help::ApacheConfig]]
 [h3]My development setup[/h3]
 This is how I've setup up my testing suite of Apache, MySQL and PHP (and yes, I don't like prefabricated bundles with a lot of third party scripts/plugins/apps included).
 I must stress that [strong]this is not something that you would put on a production server![/strong]
