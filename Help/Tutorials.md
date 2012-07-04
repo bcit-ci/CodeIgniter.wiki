@@ -19,6 +19,7 @@
 * [url=http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-3-database/]Capsize Designs: Getting Started With CodeIgniter: Part 3 - Database [/url]
 * [url=http://capsizedesigns.com/blog/2008/06/getting-started-with-codeigniter-part-4-security/]Capsize Designs: Getting Started With CodeIgniter: Part 4 - Security[/url]
 * [url=http://capsizedesigns.com/blog/2008/06/getting-started-with-codeigniter-part-5-loose-ends/]Capsize Designs: Getting Started With CodeIgniter: Part 5 - Loose Ends[/url]
+
 * [url=http://godbit.com/article/introduction-to-code-igniter]Godbit Project - Introduction to Code Igniter: Part 1[/url]
 * [url=http://godbit.com/article/introduction-to-code-igniter-part-2]Godbit Project - Introduction to Code Igniter: Part 2[/url]
 * [url=http://godbit.com/article/introduction-to-code-igniter-part-3]Godbit Project - Introduction to Code Igniter: Part 3[/url]
