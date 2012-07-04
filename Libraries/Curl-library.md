@@ -23,7 +23,3 @@ Please read the posts devoted to Curl library and check for the latest updates o
  * Authorization
  * Caching
  * File uploading
-
-[h3]Files[/h3]
-
- * [[File:curl_library_1_1_1.zip]]
