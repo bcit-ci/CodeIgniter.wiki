@@ -1,5 +1,4 @@
-[[Category:Libraries]]
-[[Category:Libraries::AJAX]]
+[[Category:Library::AJAX]]
 
  [url=http://www.metz.se/tinyajax]TinyAjax[/url] is a small php5 library that allows you to easily add AJAX-functionality to existing pages and create new AJAX-enabled pages with just a few lines of code.
 
