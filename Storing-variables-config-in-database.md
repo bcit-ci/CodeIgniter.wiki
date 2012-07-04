@@ -1,9 +1,9 @@
 [[Category:database]]
 
-This library is for php5 only.
-Simplifies storing variables in database, for example configuration variables.
 
-You must create table first.
+Simplifies storing variables in database, for example configuration variables.
+This library is for php5 only.
+
 [code]
 CREATE TABLE IF NOT EXISTS `config` (
   `key` varchar(255) NOT NULL,
