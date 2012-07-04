@@ -47,3 +47,29 @@ $this->load->library(‘layout’, ‘layout_main’);
 [code]
 $this->layout->view('/shop/view_cart', $data);
 [/code]
+
+[h2]In Your Controller:[/h2]
+
+Your View file must use $content_for_layout. For example:
+
+[code]
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd" >
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;&lt;?=$title_for_layout?&gt;&lt;/title&gt;
+&lt;meta http-equiv="content-type" content="text/html;charset=utf-8" /&gt;
+&lt;link rel="stylesheet" href="/css/main.css" type="text/css" /&gt;
+&lt;/head&gt;
+&lt;body&gt;
+<div id="pagewidth" >
+  <div id="header" ><img src="/images/header.jpg" width="700" height="200"></div>
+  <div id="wrapper" class="clearfix" >
+    <div id="twocols" class="clearfix">
+    &lt;?=$content_for_layout?&gt;
+    </div>
+  </div>
+  <div id="footer" > Footer </div>
+</div>
+&lt;/body&gt;
+&lt;/html&gt;
+[/code]
