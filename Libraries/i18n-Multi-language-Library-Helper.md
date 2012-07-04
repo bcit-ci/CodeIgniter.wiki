@@ -1,3 +1,6 @@
+[[Category:Core]]
+[[Category:Core::Community]]
+[[Category:Core::Language]]
 [[Category:Libraries]]
 [[Category:Libraries::Language]]
 [[Category:Libraries::Internationalization]]
@@ -78,6 +81,11 @@ echo lang('news_items', '', array('123','456'));
 [url=http://maestric.com/doc/php/codeigniter_i18n]Internationalization (i18n) library by Jérôme Jaglale[/url]
 [url=http://codeigniter.com/wiki/URI_Language_Identifier/]URI Language Identifier by Wiredesignz[/url]
 
+Others:
+[url=http://codeigniter.com/wiki/Category:Internationalization::Internationalization_Views_i18n/]Internationalization Views i18n[/url]
+[url=http://codeigniter.com/wiki/LangBuilder/]LangBuilder[/url]
+[url=http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/]Placeholders substitution in language strings[/url]
+[url=http://codeigniter.com/wiki/MY_Language/]MY Language[/url]
 
 [b]application/config/routes.php[/b]
 
