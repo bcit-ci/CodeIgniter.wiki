@@ -183,7 +183,7 @@ class MY_Validation extends CI_Validation
      *
      * @access    public
      * @param    string
-     * @return    bool
+     * @return    void
      */
     function single_space($str)
     {
