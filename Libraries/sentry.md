@@ -2,7 +2,14 @@ A simple security system [work in progress].
 
 [h3] Introduction [/h3]
 
-The sentry system uses a configurable database table, which is configurable and only saves minimal information to the session.  I use the Sentry class in conjunction with the [[Filters_system]].
+The user authorization system that handles login and registration of users.  It uses a a configuration databse table to store user information and stores minimal information in the session. 
+
+[h3] Features [/h3]
+
+Login/logout functionality.
+Registration, with security code image and activation.
+Forgotten password reset.
+Auto-login via cookie.
 
 The Sentry system is made up of the following components:
 
@@ -18,23 +25,118 @@ The Sentry system is made up of the following components:
 
 * View in the system\application\views\sentry
 
-* Database samples for MySQL user and country tables.
+[h3] Requirements [/h3]
 
-[h3] Features [/h3]
+Requires:
 
-Login/logout functionality.
-Registration, with security code image and activation.
-Forgotten password reset.
-Auto-login via cookie.
+* NativeSession (included)
+* Sentry (included)
+* Database (MySQL sample scripts for user and country tables included)
+
+Suggested:
+* [[Filters_system]] - Sentry includes a sample filter and filter configuration scripts.
 
 [h3] Installation [/h3]
 
-I would recommend installing the NativeSession and Sentry libraries to the system\libraries folder so that is is available across applications.  The init script can handle the sentry system being in either the application or system libraries folder.  Both the NativeSession and Sentry libraries should be set as autoloaded core libraries.
+The zip file contains the Sentry and the NativeSession library files. Simple unzip them to your Code Ignitor location.  The zip file contains the correct directory structure for a standard Code Ignitor installations.  In your application\autoload.php config, add the 'sentry' and 'nativesession' libraries to the $autoload['core'] array.
 
-The zip file contains the Sentry and the NativeSession library files.  If you wish to use it with the Filter system, see the [[Filters_system]] wiki.  It also includes a sample filter.
+If you have a non-standard installation, I would recommend installing the NativeSession and Sentry libraries to the system\libraries folder so that is is available across applications.  The init script can handle the sentry system being in either the application or system libraries folder.  
+
+If you wish to use it with the Filter system, see the [[Filters_system]] wiki.
+
+[h3] Configuration [/h3]
+
+Almost all the configuration for the sentry system can be done via the application\sentry.php.  Almost anything from table and field names to views to security can be configured without any code changes to the sentry system.
+
+You will also need to specify a database.php and email.php configuration scripts.  See the Code Ignitor User Guide [url=http://www.codeigniter.com/user_guide/libraries/email.html]Email[/url] chapter, Guide Setting Email Preferences section, for information on email configuration.  See the Code Ignitor User Guide [url=http://www.codeigniter.com/user_guide/libraries/database/]Database[/url] chapter, [url=http://www.codeigniter.com/user_guide/libraries/database/configuration.html]Database Configuration[/url] section, for information on database configuration.  
+
+Lastly, in order to use the security_code feature, you will need to enable the GD/GD2 image manipulation library.  See the Code Ignitor User Guide [url=http://www.codeigniter.com/user_guide/libraries/image_lib.html]Image Manipulation[/url] chapter.
+
+[h3] Login sequence [/h3]
+
+Sentry\index action called.
+-> Displays view specified by the 'sentry_login_view' config property.
+Sentry\login action called by form submittal.
+-> If failure, calls the Sentry\index action and displays flash error messages.
+-> If successful...
+-> -> Updates the Last Visit user information.
+-> -> Creates the sentry session information.
+-> -> Creates a sentry cookie if auto-login was requested.
+-> -> Calls the action specified by the 'sentry_login_success_action' config property.
+
+[h3] Logout sequence [/h3]
+
+Sentry\logut action called.
+-> Calls the action specified by the 'sentry_logout_success_action' config property.
+-> If failure, displays a flash error messages.
+-> If successful...
+-> -> Deletes the sentry session information.
+-> -> Deletes the sentry cookie information.
+
+[h3] Registration sequence [/h3]
+
+Sentry\register_index action called.
+-> Displays view specified by the 'sentry_register_view' config property.
+Sentry\register action called by form submittal.
+-> If failure, calls the Sentry\register_index action and displays form error messages.
+-> If successful...
+-> -> Saves the user data.
+-> -> Sends out an activation email based on the template specified in the 'sentry_activation_email' config property.
+-> -> Displays the view specified by the 'sentry_register_success_view' config property.
+-> -> Note: user will not be able to login until after activation.
+
+[h3] Activation sequence [/h3]
+
+Sentry\activation action called.
+-> If failure, displays the view specified by the 'sentry_register_activation_failed_view' config property.
+-> If successful...
+-> -> Sets the user account as active.
+-> -> Displays the view specified by the 'sentry_register_activation_success_view' config property.
+
+[h3] Forgotten Password sequence [/h3]
+
+Sentry\forgotten_password_index action called.
+-> Displays view specified by the 'sentry_forgotten_password_view' config property.
+Sentry\forgotten_password action called by form submittal.
+-> If failure, calls the Sentry\forgotten_password_index action and displays form error messages.
+-> If successful...
+-> -> Sends out an forgotten password email based on the template specified in the 'sentry_forgotten_password_email' config property.
+-> -> Displays the view specified by the 'sentry_forgotten_password_success_view' config property.
+
+[h3] Forgotten Password Reset sequence [/h3]
+
+Sentry\forgotten_password_reset action called.
+-> If failure, displays the view specified by the 'sentry_forgotten_password_reset_failed_view' config property.
+-> If successful...
+-> -> Resets the user's password to a random password.
+-> -> Sends out an forgotten password reset email based on the template specified in the 'sentry_forgotten_password_reset_email' config property.
+-> -> Displays the view specified by the 'sentry_forgotten_password_reset_success_view' config property.
+
+[h3] Changing password, and user validation [/h3]
+
+In the Sentry controller, there are two methods (password_check and username_check) that use a regular expression to test for only alpha, digits, underscore and dash characters and starting with only an alpha character.  The min/max can be changed through the sentry configuration.
+
+[h3] Adding new registration fields [/h3]
+
+You can add new registration fields to your registration form with changes to the config, controller and the views\sentry\register.php view.
+
+-> Add a new 'sentry_<your field>_field', 'sentry_<your field>_label' and 'sentry_<your field>_validation_register' properties to the sentry config file.
+-> Add the the HTML form elements to the register.view.
+-> In the sentry controller do the following:
+-> -> In the additionalFields method, add the following line:
+$fields[$this->config->item('sentry_<your field>_field')] = $this->config->item('sentry_<your field>_field_label');
+-> -> In the additionalRegistrationRules method, add the following line:
+$rules[$this->config->item('sentry_<your field>_user_field')] = $this->config->item('sentry_<your field>_user_field_validation_register');
+
+Go to the \sentry\register URL and you should see your new field(s) in the registeration form.
 
 [h3] Code [/h3]
 
 [url=http://www.thzero.com/programming/codeignitor/sentry.zip]Sentry[/url]
+
+[h3] Discussion [/h3]
+
+Discussion can be found [url=http://www.codeigniter.com/forums/viewthread/1258/]here[/url].
+
 
 [[Category:Libraries]]
