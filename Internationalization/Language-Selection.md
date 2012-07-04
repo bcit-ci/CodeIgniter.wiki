@@ -1,4 +1,4 @@
-There is a new version of the Language Selection that exhibits a slightly different behavior. Please see [[Language Selection 2]] for details.
+There is the new [[Language Selection 2]] package that exhibits a slightly different behavior and should be preferred for new projects.
 
 [b]Overview[/b]
 This package allows you to select the national language of your web site. The initial language is determined from the browser's language list as available to PHP as the $_SERVER['HTTP_ACCEPT_LANGUAGE'] value. This list should reflect the language preferences of the user.
@@ -21,6 +21,9 @@ The language selection results in a change of the standard Code Igniter language
 
 [b]Download[/b]
 All files necessary for the Language Selection are here:
+
+- [[File:lang_select_20090326.zip]] Release 3, 2009-03-26, 
+      fixed syntax error.
 
 - [[File:lang_select_20090114.zip]] Release 2, 2009-01-14, 
       fixed cookie_prefix bug.
