@@ -53,17 +53,22 @@ class Template {
      */
     function load($template = '', $view = array(), $vars = array(), $return = FALSE)
     {
-        $this->CI =& get_instance();
+    $this->CI =& get_instance();
         
-        // Load views into tpl array
+    // Check for partials to load
+    if (count($view) > 0)
+    {
+        // Load views into var array
         foreach($view as $key => $file)
         {
             $tpl[$key] = $this->CI->load->view($file, $vars, TRUE);
         }
-        // Merge to var output array
-        $output = array_merge($vars, $tpl);
-        // Parse template
-        return $this->CI->parser->parse($template, $output, $return);
+        // Merge into vars array
+        $vars = array_merge($vars, $tpl);
+    }
+    
+    // Parse template
+    return $this->CI->parser->parse($template, $vars, $return);
     }
 }
 ?&gt;
