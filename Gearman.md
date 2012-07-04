@@ -3,7 +3,7 @@ Library to implement gearman http://gearman.org/
 This is a very basic library and can be improved substantially
 
 Name : Gearman_library.php
-
+[code]
 &lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed gearman');
 /**
  * Class to utilize Gearman http://gearman.org/
@@ -118,10 +118,10 @@ class Gearman_library
 
 }
 ?&gt;
-
+[/code]
 Config file for Gearman
 Name : gearman.php
-
+[code]
 
 &lt;?php
 /**
@@ -131,3 +131,4 @@ $config['gearman_server'] = array('127.0.0.1');
 $config['gearman_port'] = array('4730');
 
 ?&gt;
+[/code]
