@@ -1,5 +1,7 @@
 [b]NOTICE:[/b] Most of the following code was grabbed from Phil's website, particularly this page: [url=http://philsturgeon.co.uk/code/codeigniter-template]http://philsturgeon.co.uk/code/codeigniter-template[/url].
 
+
+
 [size=5]What is it?[/size]
 
 CodeIgniter-Template is a Template library that helps your build complex views with CodeIgniter. It has logic to work with themes & modules and helps add your title, meta-data, breadcrumbs and partial views.
