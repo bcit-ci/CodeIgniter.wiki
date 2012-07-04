@@ -43,3 +43,5 @@ This is how libraries like the CI file upload work that is why i called the modi
 
 [b]download[/b]
 [[File:fpdf.zip]]
+
+[[Category:Contributions::Libraries::Files]]
