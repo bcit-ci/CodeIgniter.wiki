@@ -1,5 +1,4 @@
 [[Category:Libraries::Data Presentation]]
-[[Category:Libraries::Data Editing]]
 
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the XML library).
 
