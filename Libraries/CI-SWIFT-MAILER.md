@@ -95,7 +95,8 @@ class Myclasses
     function index()
     {
         //includes the directory application\my_classes\
-        ini_set('include_path', ini_get('include_path').';'.BASEPATH.'application/my_classes/');
+       //for windows tests change the ':' before BASEPATH
+        ini_set('include_path', ini_get('include_path').':'.BASEPATH.'application/my_classes/');
     }
 }
 
