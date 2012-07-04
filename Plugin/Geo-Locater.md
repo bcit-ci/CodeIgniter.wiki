@@ -3,6 +3,8 @@
 [size=4]What is it?[/size]
 - Geo Locater lets you turn IP Address into geographical locations.
 
+[size=1][url=http://www.google.com/search?hl=en&safe=off&q=geolocater]psst, google says that geolocator is the correct spelling. you'd do well to stick with google - it knows how to spell. nice work BTW! thanks![/url][/size]
+
 [size=4]Installation[/size]
 - Database needs to be autoload from CI config.
 - Download this file &#40;[url=http://hostip.ww.com/hostip_current.sql.gz]hostip_current.sql.gz[/url]&#41; from [url=http://www.hostip.info/dl/index.html]here[/url].
