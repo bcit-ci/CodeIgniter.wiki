@@ -88,6 +88,31 @@ Or, load it manually inside any controller method:
 [b]controller[/b]
 
 [code]
+&lt;?php
+
+class Mycontroller extends Controller {
+
+    function __construct()
+    {
+       parent::Controller();
+       $this->load->library('tbswrapper');
+    }
+
+    function index()
+    {
+
+            $this->load->model('my_model');
+
+            $data['appTitle'] = 'My APP';
+
+            $data['userData'] = $this->my_model->getUserData();
+
+            $this->load->view('my_view',$data);
+
+    }
+}
+
+?&gt;
 [/code]
 
 
