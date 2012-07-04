@@ -125,3 +125,7 @@ so you will often have CI functions available everywhere in the external code
 [code]
 &lt;?php $obj =& get_instance();echo $obj->load->view('footer',null,true); ?&gt;)
 [/code]
+
+NOTE: Short tags are not processed by CI here.
+
+----
