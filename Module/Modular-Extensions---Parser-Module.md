@@ -7,33 +7,31 @@ It allows the use of function calls from inside parsed templates.
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * Parser Static Helper Class
- * 
- * Adapted from CodeIgniter Parser Class
- * @copyright    Copyright (c) 2006, EllisLab, Inc.
- * @license        http://codeigniter.com/user_guide/license.html
- * 
- * Allows the use of functions in parsed templates ie: {@site_url("home")}
- * 
- * Place this file in application/helpers as parser_helper.php
- * and load as needed.
- * 
- * Usage:
- * $parsed_view = parser::parse($view, $data);
- * 
- * Version 0.2 (c) Wiredesignz 2008-02-28
+* Parser Module for Modular Extensions - HMVC
+* 
+* Adapted from CodeIgniter Parser Class
+* @copyright   Copyright (c) 2006, EllisLab, Inc.
+* @license     http://codeigniter.com/user_guide/license.html
+* 
+* Allows the use of functions in parsed templates ie: {@site_url("home/{page}"}
+*
+* Version 0.4 (c) Wiredesignz 2008-02-28
 **/
-class Parser
+class Parser extends Module
 {
+    function Parser()
+    {
+        parent::Module();
+    }
+    
     function parse($view, $data = array())
     {
-        if ($template = $this->load->view($view, $data, TRUE)) 
+        if ($template = $this->load->module->view($view, $data, TRUE)) 
         {            
-            $template = parser::_parse($template, $data);
+            $template = $this->_parse($template, $data);
                         
             while(preg_match('/\{\@(\w*)\("(.*)"\)\}/s', $template, $match))
             {
-                print_r($match);
                 $template = str_replace($match[0], $match[1]($match[2]), $template);
             }
                         
@@ -47,11 +45,11 @@ class Parser
         {
             if (is_array($val))
             {                
-                $template = parser::_parse_pair($key, $val, $template);        
+                $template = $this->_parse_pair($key, $val, $template);        
             }
             else
             {
-                $template = parser::_parse_single($key, (string)$val, $template);
+                $template = $this->_parse_single($key, (string)$val, $template);
             }
         }
         return $template;
@@ -64,7 +62,7 @@ class Parser
 
     function _parse_pair($variable, $data, $string)
     {    
-        if (FALSE === ($match = parser::_match_pair($string, $variable)))
+        if (FALSE === ($match = $this->_match_pair($string, $variable)))
         {
             return $string;
         }
@@ -77,11 +75,11 @@ class Parser
             {
                 if ( ! is_array($val))
                 {
-                    $temp = parser::_parse_single($key, $val, $temp);
+                    $temp = $this->_parse_single($key, $val, $temp);
                 }
                 else
                 {
-                    $temp = parser::_parse_pair($key, $val, $temp);
+                    $temp = $this->_parse_pair($key, $val, $temp);
                 }
             }
             
@@ -100,6 +98,5 @@ class Parser
         
         return $match;
     }
-}
-
+} 
 [/code]
