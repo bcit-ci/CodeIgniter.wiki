@@ -151,6 +151,68 @@ This code will create a new NetConnection object and attempt to make a connectio
 
 Finally, call the Zend AMF Server through the NetConnection and access the simple getData method.  If everything is working correctly, Flash will output "1,2,3,4,5" letting you know that the array of integers was transferred from PHP to Flash.
 
+[h3]Part 4: AMF Object Encoding[/h3]
+When configuring the NetConnection in Flash you can set the object encoding as either AMF0 or AMF3.
+
+[code]
+var nc:NetConnection = new NetConnection();
+
+/*
+nc.objectEncoding = ObjectEncoding.AMF0;
+
+OR
+
+nc.objectEncoding = ObjectEncoding.AMF3;
+*/
+[/code]
+
+In most cases you will never need to worry about the encoding, but this does come into play if you want to send a ByteArray from Flash to the Zend AMF Server, and especially if you want to send mixed data types.  You will typically encounter a ByteArray if you try to capture BitmapData from Flash and transmit it through the Zend AMF Server encoded as a JPEG or a PNG to be saved server-side.  In this case a ByteArray must be sent as AMF3 or you will receive the "BadVersion" error in Flash.
+
+So if you are trying to send multiple data types, I have found it best to put all items in an Object, encode the Object as AMF3, then transmit and access the individual items on the server side, like so.
+
+[code]
+
+/////////////////////////////////////////////////
+// FLASH SIDE
+/////////////////////////////////////////////////
+
+import com.adobe.images.*;
+
+//Set the NetConnection encoding
+nc.objectEncoding = ObjectEncoding.AMF3;
+
+//Create a new Object
+var imgObj:Object = new Object();
+
+//Capture the MovieClip image
+var imgCapture:BitmapData = new BitmapData(clip_mc.width,clip_mc.height);
+imgCapture.draw(clip_mc);
+
+//Create a new Jpeg Encoder and encode the image
+var jpgEncoder:JPGEncoder = new JPGEncoder(100);
+var imgData:ByteArray = jpgEncoder.encode(imgCapture);
+
+//Add the data to your Object
+imgObj.name = "test_image.jpg";
+imgObj.data = imgData;
+
+//Transmit the Object to the Zend AMF Server
+nc.call("Remote.saveJpgImage",resp,imgObj); 
+
+
+/////////////////////////////////////////////////
+// PHP SIDE
+/////////////////////////////////////////////////
+
+function saveJpgImage($obj)
+{    
+    $success = file_put_contents(PATH_TO_FOLDER.$obj->name,$obj->data);
+    if($success) return "image saved";
+    else return "error encountered";
+}
+
+[/code]
+
 [h3]Closing Remarks:[/h3]
 This is just a simple example of using AMF and you can get much more complex.  A great resource for learning more is from the original AMFPHP project or through the Community Wiki at Zend [url=http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold](http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold)[/url]
 
