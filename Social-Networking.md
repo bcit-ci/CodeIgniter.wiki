@@ -6,7 +6,7 @@ FEATURES
 * User can search for members using any combination of elements found in the user profile.
 * User can add friends from among members to his friends list.
 
-Profile Features
+<b>Profile Features</b>
 A profile contains elements related to an individual.
 
     * User/screen name
