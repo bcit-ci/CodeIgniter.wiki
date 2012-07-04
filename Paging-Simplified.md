@@ -20,7 +20,7 @@ The segment containing the current page number can vary (there can be additional
 Here's another example:
 
 [code]
-http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
+# http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
 [/code]
 
 [h2]Example Controller Code[/h2]
