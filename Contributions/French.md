@@ -18,6 +18,11 @@ Version 1.7.2 same as Version 1.7.1
 [url=http://codeigniter.nouvelle-aire.net/]Version 1.4.1[/url] translated by mEga
 [/quote]
 
+b]CodeIgniter language repository[/b]
+[quote]
+[url=https://github.com/tomcode/ci-french-language-set]tomcode/ci-french-language-set[/url] 
+[/quote]
+
 [b]User Guide translations[/b]
 [quote]
 [url=http://www.codeigniter.fr/]French community & translation (in progress)[/url]
