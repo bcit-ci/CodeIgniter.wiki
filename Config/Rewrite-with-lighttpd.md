@@ -1,7 +1,6 @@
 [[Category:Lighttpd]]
 
-This is a draft. But should work. I'll test it later.
-
+I use this rewrite rule:
 [code]
 url.rewrite-once = (
  "/(.*)\.(.*)" => "$0",
