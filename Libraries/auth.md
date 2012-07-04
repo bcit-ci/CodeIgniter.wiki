@@ -49,7 +49,8 @@ Almost all the configuration for the auth system can be done via the application
 You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide Email chapter, Guide Setting Email Preferences section, for information on email configuration.  See the Code Igniter User Guide Database chapter, Database Configuration section, for information on database configuration. 
 
 A system account has been provided with the database scripts.  It has a user name of ‘system’ and a password of ‘changeme’.
-Usage
+
+[h3]Usage:[/h3]
 
 Use of the Auth system is as easy as calling the check() method as follows:
 
@@ -57,7 +58,7 @@ Use of the Auth system is as easy as calling the check() method as follows:
 
 The check() method determines if a user is logged on and if not redirects them to a login page.  You can use the check() method either in the controller constructor in order to secure an entire controller such as an admin controller or from individual actions.  The check() method only ever returns a true value.
 
-Other useful methods are:
+[h3]Other useful methods are:[/h3]
 
 * isValid() library or helper methods are places you can check for whether a user has been authenticated.
 
