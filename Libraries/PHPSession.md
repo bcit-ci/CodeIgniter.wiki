@@ -1,10 +1,10 @@
 [[Category:Libraries::Session]]
 
-(Originally discussed at [url=http://www.codeigniter.com/forums/viewthread/412/]http://www.codeigniter.com/forums/viewthread/412/[/url])
+(Originally discussed at [url=http://codeigniter.com/forums/viewthread/44945/]http://codeigniter.com/forums/viewthread/44945/[/url])
 
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). 
 
-This library also supports 'flash' variables, as described in [url=http://www.codeigniter.com/forums/viewthread/529/]this forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL.
+This library also supports 'flash' variables, as described in [url=http://codeigniter.com/forums/viewthread/45062/]this forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL.
 
 [h3]FILES[/h3]
 
@@ -25,11 +25,11 @@ $obj->ci_is_loaded[] = 'phpsession';
 [b]application/libraries/phpsession.php[/b]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
-class phpsession {
+class Phpsession {
 var $_flash = array();
 
     // constructor
-    function PhpSession() {
+    function Phpsession() {
         session_start();
         $this->flashinit();
     }
@@ -118,7 +118,7 @@ For CI 1.4.x
 [code]
 $autoload['core'] = array('phpsession');
 [/code]
-For CI 1.5.x because $autoload['code'] is deprecated in this version
+For CI 1.5.x because $autoload['core'] is deprecated in this version
 [code]$autoload['libraries'] = array('phpsession');[/code]
 
 Or, load it manually inside any controller method:
@@ -161,7 +161,7 @@ When accessing a page that requires a login, redirect to a login page, and then 
 
 At the top of any page that requires a login (or in the constructor of the controller, if the whole thing requires login), I have:
 [code]
-$this->phpsession->flashsave('returnurl', $this->uri->current_uri() );
+$this->phpsession->flashsave('returnurl', $this->uri->uri_string() );
 redirect('user/login');
 [/code]
 
