@@ -103,11 +103,11 @@ C:\xampp\apache\conf\extra\httpd.conf[/quote]
 
 2.) Search for the line
 [code]
-   [color=blue] #LoadModule rewrite_module modules/mod_rewrite.so [/color]
+ #LoadModule rewrite_module modules/mod_rewrite.so
 [/code]
 3.) Uncomment the line, into:
 [code]
-    [color=blue] LoadModule rewrite_module modules/mod_rewrite.so [/color]
+LoadModule rewrite_module modules/mod_rewrite.so
 [/code]
 4.) Save Changes.
 
