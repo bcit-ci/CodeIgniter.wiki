@@ -60,6 +60,7 @@ class action
         return $value;
     }
 }
+?&gt;
 [/code]
 
 5. Create your controllers. It seems that using hooks solved the problem with loading libraries in the controller functions.
@@ -252,7 +253,7 @@ var test:Remote = new Remote(this.onRemoteTest, this.RemoteTestFault);
 // This will send the request to a controller named cont and a function within that controller named func. An optional second parameter may contain an array or other object.
 test.send('cont/func');
 
-// The path my be built instead.
+// The path may be built instead, for easy variable use.
 // test.addPath('user/login');
 // test.addPath('fred');
 // test.addPath('password');
