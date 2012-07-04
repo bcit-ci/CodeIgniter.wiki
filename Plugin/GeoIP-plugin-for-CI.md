@@ -1,3 +1,5 @@
+[[Category:Plugin::Data Conversion]]
+
 Plugin to Geo locate users based on IP
 
 [code]
