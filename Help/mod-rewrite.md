@@ -209,8 +209,8 @@ Second, place an .htaccess file with the following code in it.
 
  # If object does not exist, process through index.php
  RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^(.*)$ index.php/$1 [L] 
+ RewriteCond %{REQUEST_FILENAME} !-d
+ RewriteRule ^(.*)$ index.php/$1 [L] 
 
 </IfModule>
 [/code]
