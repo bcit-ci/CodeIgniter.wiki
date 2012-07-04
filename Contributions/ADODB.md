@@ -1,4 +1,4 @@
-[[Category:Libraries::External]] | [[Category:Libraries::Database]]
+[[Category:Library::External]] | [[Category:Library::Database]]
 
 [h3]Introduction[/h3]
 ([url=http://www.codeigniter.com/forums/viewthread/612/]Originally discussed here[/url])
