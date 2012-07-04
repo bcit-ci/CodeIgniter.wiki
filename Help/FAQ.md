@@ -118,9 +118,10 @@ There are some other [url="/wiki/Oracle:Known_Issues/"]Known Issues with Oracle[
 
 [i]Architecture of your application, what goes where, design patterns, that kind of thing[/i]
 
+
 [h3]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/h3]
 
-This is covered in the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] part of this wiki.
+[i]Short answer[/i] - you probably want to [url="/user_guide/general/core_classes.html"]extend the core Controller[/url], so do a search in the forums for '[b]MY_Controller[/b]', or check out the section covering this on the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]different Approaches Guide[/url] page.
 
 It is also covered by the next section (on nested templates, view partials etc) which in turn contains many links into the forums - this will provide a wealth of alternative approaches.
 
