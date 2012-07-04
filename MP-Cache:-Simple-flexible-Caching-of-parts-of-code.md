@@ -49,6 +49,7 @@ Deletes the full cache if no $dirname is set. Deletes a subdirectory and everyth
 - You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory. For example:[code]$config['mp_cache_dir'] = APPPATH.'mp_cache/';[/code]
 
 [b]THE LIBRARY[/b]
+Credit goes to the CodeIgniter folks, most of the code was copy-pasted from the Output class & the DB Cache files.
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class MP_Cache
