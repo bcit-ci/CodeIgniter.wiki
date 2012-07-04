@@ -20,7 +20,7 @@
 
 Hi, I am Intekhab A Rizvi, i use google language tool to make this language package. pls let me know if you found any error at 
 i dot rizvi at hotmail dot com
-visit : <a target="_blank" href="http://intekhabrizvi.wordpress.com">intekhabrizvi.wordpress.com</a>
+visit : <a href="http://intekhabrizvi.wordpress.com/">intekhabrizvi.wordpress.com</a>
 
 [b]CodeIgniter Arabic language packs[/b]
 [quote]
