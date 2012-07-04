@@ -11,3 +11,5 @@ Libraries
 [/style]
 
 [style=clear" style="display:block" id="]-----[/style]
+
+[style=class1]a[style=class2]b[/style]c[/style]
