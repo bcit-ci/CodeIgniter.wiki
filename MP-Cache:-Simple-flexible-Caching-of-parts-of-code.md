@@ -29,6 +29,25 @@ The downsides are:
 - It’s harder to keep track of your cache: when to delete and when to reuse. But that’s what the library is all about: it doesn’t have a build-in mechanism for managing cache which means more freedom to use it as you please.
 - Of course it's not really caching the code but the ouput, which means that in reusing cache you also have to reuse the code which generates it.
 
+[b]FUNCTION OVERVIEW[/b]
+[i]$this->mp_cache->get($filename)[/i]
+Retrieves the cache from the file set by the $filename variable, the actual files are suffixed by '.cache' which you don't include in the variable. Directories are allowed, so a filename like 'pages/page1' actually links to a file 'page1.cache' in the subdirectory 'pages' of your main cache directory.
+
+[i]$this->mp_cache->write($values, $filename)[/i]
+Writes the cache by serializing the $values array to a file set by the $filename variable. For the $filename variable the same rules apply as with get(). You don't have to create subdirectories in advance, any specified subdirectory will be created if it doesn't exist.
+Note: This isn't tested with PHP4. PHP5 allows for directly creating a subdirectory of a subdirectory, like creating 'example/sub/sub' in an empty directory - PHP4 doesn't allow this and would need to create each subdirectory recursively.
+
+[i]$this->mp_cache->delete($filename)[/i]
+Deletes the cache file specified by $filename.
+
+[i]$this->mp_cache->delete_all($dirname)[/i]
+Deletes the full cache if no $dirname is set. Deletes a subdirectory and everything in it if a directory is set by $dirname.
+
+[b]INSTALLATION REQUIREMENTS[/b]
+- Just put the library code in a file [i]MP_Cache.php[/i] and put it in your [i]application/libraries[/i] directory.
+- You can load the library with [i]$this->load->library('MP_Cache')[/i]
+- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory. For example:[code]$config[‘mp_cache_dir’] = APPPATH.‘mp_cache/’;[/code]
+
 [b]THE LIBRARY[/b]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
