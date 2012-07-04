@@ -34,7 +34,7 @@ echo $this->unzip->display_errors(1);
 This what's all about. The class:
 
 [code]
-&lt;?
+&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 ##############################################################
 # Class Unzip v2.6
