@@ -3,11 +3,11 @@ Do you love the simplicity of the CI view loader but just can't stomach loading 
 I think you might find a happy medium with this library.
 
 Essentially, it’ll let you call a view with a wrapper command and some data like so: 
-
+[code]
 $data[’wrap’] = ‘<span class="bigbox><span class="littlebox></span></span>’; 
 $this->render->wrap(’content’,$data); 
-
-That’ll produce the equivalent of <span class="bigbox"><span class="littlebox"><h1>Your content here...</h1></span></span> 
+[/code]
+That’ll produce the equivalent of [code]<span class="bigbox"><span class="littlebox"><h1>Your content here...</h1></span></span>[/code]
 
 If your ‘wrap’ data doesn’t have a middle, it’ll prefix or post-fix the tags as you might expect.  I was aiming for the jQuery “wrap” function, if you’re familiar with it. 
 
