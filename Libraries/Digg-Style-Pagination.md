@@ -436,7 +436,7 @@ Thirdly, our controller file. To use the pagination, add this to the controller.
         $total_rows = count($this->sql->get_records(NULL, NULL));
         
         $data['pbase_url'] = base_url().'path/to/controller/';
-        init_paginate($cur_page_seg, $total_rows, $per_page, $per_page_seg, $data['pbase_url']); 
+        $data['pagination'] = init_paginate($cur_page_seg, $total_rows, $per_page, $per_page_seg, $data['pbase_url']); 
                 
         $this->load->view('path/to/controller', $data);
 [/code]
@@ -470,7 +470,7 @@ Fifthly, our view file. Wherever you want the pagination to be, add this:
 
 [code]
 <div class="pagination" align="left">
-    &lt;?php echo $this->pagination->create_links();?&gt;    
+    &lt;?php echo $pagination;?&gt;    
 </div>
 &lt;!-- this is the number of records part - an example only --&gt;
 <div align="right"><a href="&lt;?=$pbase_url;?&gt;/10">10</a> | <a href="&lt;?=$pbase_url;?&gt;/20">20</a></div>
