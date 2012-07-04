@@ -1,4 +1,3 @@
-[[Unzip]]
 This class allows programmer to easily unzip files on the fly. The origial class was made by "Alexandre Tedeschi" I modified it to an code codeigniter library.
 
 [h3]Requirements:[/h3]
