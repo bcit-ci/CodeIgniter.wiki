@@ -1,3 +1,4 @@
+[[Category:Library::Community]] | [[Category:Library::Template Engine]]
 The idea of this library is to make all of those display related chunks of code much easier to manage. No more painstaking breadcrumb creation, multiple lines of view segment compilation or annoying sub-page navigation. Now you can get all you milarkery done in one place.
 
 This template lib was originally designed for plain old CodeIgnitor, but now it is been modified to work with [url=http://codeigniter.com/wiki/Modular_Separation]Zack's Modular Seperation[/url]. Im sure with a few small changes (perhaps with none, who knows?!) it can work fine without modules.
