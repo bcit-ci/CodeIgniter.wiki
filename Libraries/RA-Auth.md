@@ -1,7 +1,7 @@
 [[Category:Authorization]]
 
 [[Category:Libraries::Authorization]]
-A session library from systemsos (Version 1.0) working
+An authenication library from systemsos (Version 1.0) working
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
