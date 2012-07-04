@@ -1,7 +1,6 @@
 [[Category:Extensions]] | [[Category:Extensions::HMVC]] | [[Category:Module]]
  
 [h3][url=http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc]Modular Extensions - HMVC has been relocated to BitBucket[/url][/h3]
- 
 [color=red]For the most up to date documentation, read the [url=http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc/wiki/Home]BitBucket Wiki[/url],[/color]
  
 [h3]Support development of Modular Extensions - HMVC[/h3]
