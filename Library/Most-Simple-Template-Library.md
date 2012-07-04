@@ -1,5 +1,5 @@
 [[Category:Libraries]]
-[[Category:Libraries::Template Engines]]
+[[Category:Libraries::TEMPLATE_ENGINES]]
 
 
 [url=http://www.maestric.com/wiki/doku.php?id=php:codeigniter_template]Templates with CodeIgniter[/url]
