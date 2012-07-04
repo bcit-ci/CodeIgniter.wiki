@@ -4,6 +4,7 @@ The purpose of the gravatar helper is to help you quickly and easily implement g
 
 This simple guide will assist you in installing the gravatar helper as well as illustrate its use.
 
+
 [size=4]Source[/size]
 
 [pre][code]
@@ -58,6 +59,7 @@ function gravatar( $email, $rating = 'X', $size = '80', $default = 'http://grava
 
 ?&gt;
 [/code][/pre]
+
 
 [size=4]Usage[/size]
 
