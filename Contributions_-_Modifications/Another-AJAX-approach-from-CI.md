@@ -1,3 +1,4 @@
+[[Category:Contributions - Modifications]]
 I try to explain my lame little solution to handle a complex AJAX site in CI.
 
 [h3]Features:[/h3]
