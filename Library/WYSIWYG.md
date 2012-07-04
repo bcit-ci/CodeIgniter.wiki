@@ -16,10 +16,10 @@ Using it in Code Igniter is very easy, but it is necessary to edit some lines of
 [code]
 htdocs
 |-----CodeIgniter
-         |------xinha
-         |------system
-                   |------- controllers
-                   |-------- etc
+   |------xinha
+   |------system
+       |------- controllers
+       |-------- etc
 [/code]
 
 [b]Second[/b], you need to create the plugin code as
@@ -35,14 +35,14 @@ htdocs
  */
 function javascript_xihna( $textarea )
 {
-    $obj =& get_instance();
-    $base = $obj->config->item('base_url', 1);
-    ob_start();
+ $obj =& get_instance();
+ $base = $obj->config->item('base_url', 1);
+ ob_start();
 ?&gt;
 
 &lt;script type="text/javascript"&gt;
-    _editor_url  = "&lt;?=$base?&gt;xinha/"  // (preferably absolute) URL (including trailing slash) where Xinha is installed
-    _editor_lang = "it";      // And the language we need to use in the editor.
+ _editor_url  = "&lt;?=$base?&gt;xinha/"  // (preferably absolute) URL (including trailing slash) where Xinha is installed
+ _editor_lang = "it";   // And the language we need to use in the editor.
 &lt;/script&gt;
 
 &lt;script type="text/javascript" src="&lt;?=$base?&gt;xinha/htmlarea.js"&gt;&lt;/script&gt;
@@ -50,54 +50,54 @@ function javascript_xihna( $textarea )
 &lt;link rel="StyleSheet" href="&lt;?=$base?&gt;xinha/skins/titan/skin.css" type="text/css"&gt;
 
 &lt;script type="text/javascript"&gt;
-        xinha_editors = null;
-        xinha_init    = null;
-        xinha_config  = null;
-        xinha_plugins = null;
-        // This contains the names of textareas we will make into Xinha editors
-        xinha_init = xinha_init ? xinha_init : function()
-        {
-         
-          xinha_plugins = xinha_plugins ? xinha_plugins :
-          [
-           'CharacterMap',
-           'ContextMenu',
-           'FullScreen',
-           'ListType',
-           'ImageManager',
-           'TableOperations'
-          ];
-         // THIS BIT OF JAVASCRIPT LOADS THE PLUGINS, NO TOUCHING  :)
-         if(!HTMLArea.loadPlugins(xinha_plugins, xinha_init)) return;
-          /** STEP 2 ***************************************************************
-           * Now, what are the names of the textareas you will be turning into
-           * editors?
-           ************************************************************************/
-          xinha_editors = xinha_editors ? xinha_editors :
-          [
-            
-            &lt;?
-            $area='';
-            foreach ($textarea as $item){
-                $area.= "'$item',";
-            }
-            $area=substr($area,0,-1);
-            echo $area;
-            ?&gt;
-          ];
-         
-               xinha_config = xinha_config ? xinha_config() : new HTMLArea.Config();
-            xinha_config.pageStyle = 'body { font-family: verdana,arial,sans-serif; font-size: .9em; }';
-              xinha_editors   = HTMLArea.makeEditors(xinha_editors, xinha_config, xinha_plugins);
-            
-          HTMLArea.startEditors(xinha_editors);
-        }
-        window.onload = xinha_init;
-    &lt;/script&gt;
+  xinha_editors = null;
+  xinha_init = null;
+  xinha_config  = null;
+  xinha_plugins = null;
+  // This contains the names of textareas we will make into Xinha editors
+  xinha_init = xinha_init ? xinha_init : function()
+  {
+   
+    xinha_plugins = xinha_plugins ? xinha_plugins :
+    [
+     'CharacterMap',
+     'ContextMenu',
+     'FullScreen',
+     'ListType',
+     'ImageManager',
+     'TableOperations'
+    ];
+   // THIS BIT OF JAVASCRIPT LOADS THE PLUGINS, NO TOUCHING  :)
+   if(!HTMLArea.loadPlugins(xinha_plugins, xinha_init)) return;
+    /** STEP 2 ***************************************************************
+     * Now, what are the names of the textareas you will be turning into
+     * editors?
+     ************************************************************************/
+    xinha_editors = xinha_editors ? xinha_editors :
+    [
+   
+   &lt;?
+   $area='';
+   foreach ($textarea as $item){
+    $area.= "'$item',";
+   }
+   $area=substr($area,0,-1);
+   echo $area;
+   ?&gt;
+    ];
+   
+      xinha_config = xinha_config ? xinha_config() : new HTMLArea.Config();
+   xinha_config.pageStyle = 'body { font-family: verdana,arial,sans-serif; font-size: .9em; }';
+     xinha_editors   = HTMLArea.makeEditors(xinha_editors, xinha_config, xinha_plugins);
+   
+    HTMLArea.startEditors(xinha_editors);
+  }
+  window.onload = xinha_init;
+ &lt;/script&gt;
 &lt;?
-    $r = ob_get_contents();
-    ob_end_clean(); 
-    return $r;
+ $r = ob_get_contents();
+ ob_end_clean(); 
+ return $r;
 }
 ?&gt;
 [/code]
@@ -108,14 +108,14 @@ And finally, add a controller
 [code]
 &lt;?php
 class  Editor extends Controller{
-    
-    function index()
-    {
-        
-        $this->load->plugin('xinha');
-        $dati['xinha_java']= javascript_xihna(array('txt')); // this line for the xinha
-        $this->load->view('xinha', $dati);
-    }
+ 
+ function index()
+ {
+  
+  $this->load->plugin('xinha');
+  $dati['xinha_java']= javascript_xihna(array('txt')); // this line for the xinha
+  $this->load->view('xinha', $dati);
+ }
 ?&gt;
 [/code]
 
@@ -134,13 +134,13 @@ and the view file
 
 &lt;?
 $data = array(
-              'name'        => 'txt',
-              'id'          => 'txt',
-              'value'       => 'Try',
-              'rows'          => '30',
-              'cols'        => '50',
-              'style'       => 'width:100%',
-            );
+     'name'  => 'txt',
+     'id'    => 'txt',
+     'value'    => 'Try',
+     'rows'    => '30',
+     'cols'  => '50',
+     'style'    => 'width:100%',
+   );
 
 echo form_textarea($data);
 
@@ -150,6 +150,8 @@ echo form_textarea($data);
 &lt;/body&gt;
 &lt;/html&gt;
 [/code]
+
+Note: you need activate CI form_helper to use function form_textarea().
 
 In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] points to txt textarea, but if you need two xinha areas, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
 
@@ -163,9 +165,9 @@ If the path of the image in the textarea is not set to an absolute url (a full p
  * @return  the content of xinha with the absolute path of the image
  */
 function return_xihna( $textarea ){
-    $obj =& get_instance();
-    $baseurl = $obj->config->item('base_url', 1);
-    return str_replace('src=\"','src=\"'.$baseurl,$textarea);
+ $obj =& get_instance();
+ $baseurl = $obj->config->item('base_url', 1);
+ return str_replace('src=\"','src=\"'.$baseurl,$textarea);
 }
 [/code]
 and use it in the function for retrieve the data, in this mode
