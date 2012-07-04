@@ -1,4 +1,4 @@
-Introduction
+[h3]Introduction[/h3]
 
 The user authorization system that handles login and registration of users based on the Sentry-system.(yes it is the modified Sentry. this one is working on CI 1.5.0.1 and higher)  It uses a configuration database table to store user information and stores minimal information in the session.
 Features
@@ -28,7 +28,7 @@ The Auth system is made up of the following components:
 * Sample Welcome controller and welcome_message view that shows simple usage.
 Requirements
 
-Requires:
+[h3]Requires:[/h3]
 
 * DBSession (included)
 * Auth (included)
@@ -53,7 +53,7 @@ Usage
 
 Use of the Auth system is as easy as calling the check() method as follows:
 
-$this->authlib->check();
+[code]$this->authlib->check();[/code]
 
 The check() method determines if a user is logged on and if not redirects them to a login page.  You can use the check() method either in the controller constructor in order to secure an entire controller such as an admin controller or from individual actions.  The check() method only ever returns a true value.
 
@@ -72,7 +72,7 @@ Other useful methods are:
 * getSecurityRoleId returns the id of the security role of the logged in user.
 
 These methods can be called from the auth object, i.e.
-$this->authlib->isValid()
+[code]$this->authlib->isValid()[/code]
 
 , for use in controllers or as a helper method, i.e.
 isValid()
