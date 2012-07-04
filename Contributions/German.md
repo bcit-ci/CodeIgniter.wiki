@@ -6,7 +6,7 @@
 [url=/wiki/File:ci_GermanTranslations_1.5.4.zip/]Version 1.5.4[/url] translated by UnrealMinds (Note: umlauts as html entities)
 [url=http://www.berndmatzner.de/codeigniter/ci_lang_german_1.5.1.zip]Version 1.5.1[/url] translated by bmatzner (Note: including Sentry language file)
 [url=/wiki/File:codeigniter_language_german.zip/]Version 1.5.x[/url] translated by ArtemisX (Note: umlauts as html entities)
-
+[url=http://tomcode.com/inside/codeigniter/zips/ci_german_translations_1.3.3_v1.zip]Version 1.3.3[/url] translated by tomcode
 [/quote]
 
 [b]User Guide translations[/b]
