@@ -17,7 +17,7 @@ class MY_Loader extends CI_Loader
     function model($model, $name = '', $db_conn = false)
     {
         $module = '';
-        $CI = &get_instance();
+        $CI = &get;_instance();
 
         // Is the requested model a module model?
         if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(1))) {
@@ -39,7 +39,7 @@ class MY_Loader extends CI_Loader
     function view($view, $vars = array(), $return = false)
     {
         $module = '';
-        $CI = &get_instance();
+        $CI = &get;_instance();
 
         // Is the requested view a module view?
         if (is_dir(APPPATH . 'modules/' . $CI->uri->segment(1))) {
@@ -68,6 +68,9 @@ if (!defined('BASEPATH')) {
 
 class MY_Router extends CI_Router
 {
+    var $module = '';
+    var $found = false;
+
     function _set_route_mapping()
     {        
         if ($this->config->item('enable_query_strings') === true && isset($_GET[$this->config->item('controller_trigger')])) {
@@ -97,9 +100,8 @@ class MY_Router extends CI_Router
                 show_error("Unable to determine what should be displayed. A default route has not been specified in the routing file.");
             }
 
-            // Is the default_controller a module?
             if (is_dir(APPPATH . 'modules/' . $this->default_controller)) {
-                $this->set_directory('../modules/' . $this->default_controller . '/controllers');
+                $this->set_module($this->default_controller);
             }
 
             $this->set_class($this->default_controller);
@@ -129,38 +131,42 @@ class MY_Router extends CI_Router
 
     function _validate_segments($segments)
     {
-        // Is the requested controller a module but not the default module controller?
-        if (count($segments) > 1 && file_exists(APPPATH . 'modules/' . $segments[0] . '/controllers/' . $segments[1] . EXT)) {
-            $this->set_directory('../modules/' . $segments[0] . '/controllers');
+        if (count($segments) > 1 && $segments[0] !== $segments[1] && file_exists(APPPATH . 'modules/' . $segments[0] . '/controllers/' . $segments[1] . EXT)) {
+            $this->set_module($segments[0]);
+            $this->set_directory('./');
             $segments = array_slice($segments, 1);
 
             return $segments;
         }
 
-        // Is the requested controller a default module controller?
         if (file_exists(APPPATH . 'modules/' . $segments[0] . '/controllers/' . $segments[0] . EXT)) {
-            $this->set_directory('../modules/' . $segments[0] . '/controllers');
+            $this->set_module($segments[0]);
 
             return $segments;
         }
 
-        // Is the requested controller a module but not the default module controller in a sub-folder?
-        if (count($segments) > 2 && file_exists(APPPATH . 'modules/' . $segments[1] . '/controllers/' . $segments[0] . '/' . $segments[2] . EXT)) {
-            $this->set_directory('../modules/' . $segments[1] . '/controllers/' . $segments[0]);
-            $segments = array_slice($segments, 2);
+        parent::_validate_segments($segments);
+    }
 
-            return $segments;
+    function fetch_directory()
+    {
+        if (!$this->found) {
+            $this->found = true;
+
+            return '../' . $this->fetch_module() . 'controllers/' . $this->directory;
         }
 
-        // Is the requested controller a default module controller in a sub-folder?
-        if (count($segments) > 1 && file_exists(APPPATH . 'modules/' . $segments[1] . '/controllers/' . $segments[0] . '/' . $segments[1] . EXT)) {
-            $this->set_directory('../modules/' . $segments[1] . '/controllers/' . $segments[0]);
-            $segments = array_slice($segments, 1);
+        return $this->directory;
+    }
 
-            return $segments;
-        }
+    function set_module($module)
+    {
+        $this->module = 'modules/' . $module . '/';
+    }
 
-        return parent::_validate_segments($segments);
+    function fetch_module()
+    {
+        return $this->module;
     }
 }
 ?&gt;[/code]
