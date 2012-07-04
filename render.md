@@ -96,7 +96,7 @@ class Render
         $xml = new DOMDocument();
         $xml->loadXML($this->output->get_output());
         $xsl = new DOMDocument();
-        $xsl->loadXML($this->load->view('base',null,true));
+        $xsl->loadXML($this->load->view($xslview,null,true));
         $xslt = new XSLTProcessor();
         $xslt->importStylesheet($xsl);
         $html = $xslt->transformToXML($xml);
