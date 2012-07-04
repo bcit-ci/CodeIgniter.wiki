@@ -11,14 +11,14 @@ Here's some features of YATS 1.1:
 - Easy to design for and easy for designers
 
 
-[b]Download [[File:yats11.zip]][/b]
+[b][[Download:yats11.zip]][/b]
 
 
 [h3]Installing[/h3]
 To get YATS up and running is quite easy, just a few steps, and you'll be running Code Igniter with a complete template system. See how you should do it.
 
 [b]Drag and Dropping[/b]
-1. Uncompress the file [[File:yats11.zip]] on your desktop and open the folder
+1. Uncompress the file [[yats11.zip]] on your desktop and open the folder
 2. Copy the folder application to your CI folder (if you're on a mac you'll have to copy the files individually)
 3. Copy the assets folder called layout to your CI folder 
 
