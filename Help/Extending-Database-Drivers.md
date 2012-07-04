@@ -73,7 +73,9 @@ class MY_Loader extends CI_Loader {
 
 [/code]
  
-3) Now you are ready to create your Database driver extension class, that you name depending on which driver (mysql, postgre, ..) you use. You put it also in your applications libraries directory, name it accordingly MY_DB_mysql_driver.php (again substitute the mysql part for whatever is accurate):
+3) Now you are ready to create your Database driver extension class, that you name 
+MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use).
+Put this file also in your applications libraries directory:
  
 [code]
 &lt;?php
