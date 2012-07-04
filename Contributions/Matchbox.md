@@ -25,9 +25,9 @@ Within this folder you place additional folders for each type of resource you ne
 [h4]Controllers in modules[/h4]
 So you've got a module directory with a [b]controllers/[/b] folder, and now you want to make a controller to place there. Luckily, module controllers are no different from regular controllers, so if you want to test Matchbox right away, you can go ahead and copy one of your exsisting controllers to your module (or just create a new one).
 
-To access your controller, you go to [b]http://example.com/index.php/MODULE-NAME/CONTROLLER-NAME/[/b]. Basically the only difference from accessing a regular controller, is that you have to add the module name before the controller name in the uri. If you only type in [b]http://example.com/index.php/MODULE-NAME/[/b] and not the controller name, Matchbox will try to load the controller with the same name as the module (unless [b]strict mode[/b] is enabled, which is explained futher down the page).
+To access your controller, you go to [b]http://example.com/index.php/MODULE-NAME/CONTROLLER-NAME/[/b]. Basically the only difference from accessing a regular controller, is that you have to add the module name before the controller name in the uri. If you only type in [b]http://example.com/index.php/MODULE-NAME/[/b] and not the controller name, Matchbox will try to load the controller with the same name as the module (unless [b]strict mode[/b] is enabled, which is explained futher down the page). This default controller can be customized, though, which is explained a litle further down the page.
 
-[h5]Resources in modules[/h5]
+[h4]Resources in modules[/h4]
 Where things start to get interesting, is when you need to load resources like helpers from your controllers. If the resource is located in the same module or in your application directory, they can be loaded as usual (unless [b]strict mode[/b] is enabled, which is explained futher down the page).
 
 However, if you need to load resource from another module than the one the controller resides in you'll have to tell Matchbox what module to look inside. You do this by either adding the module name as the last argument when using regular load calls.
@@ -35,6 +35,29 @@ However, if you need to load resource from another module than the one the contr
 Or alternatively, you can prefix the load call with 'module_', in which case the module name is the first argument.
 [code]$this->load->module_model('my_other_module', 'blog_model');[/code]
 
-[h4]Caller Detection[/h4]
+[h4]Configuration files in modules[/h4]
+You can also make custom routes.php and autoload.php configuration files for your modules. Simply copy a regular CodeIgniter routes.php or autoload.php into your modules config directory and edit them to your liking.
+
+The [b]default_controller[/b] you set in the module routes.php file will be used instead of the module name when typing only the module name as the uri. So if you go to [b]http://example.com/index.php/MODULE-NAME/[/b] it will attempt to load said default controller.
+
+You can of course also add custom routes like in the regular routes.php.
+
+[h3]Module directories[/h3]
+By default, modules are located only in [b]APPPATH/modules/[/b], however this can be configured using the 'paths' config item in the matchbox configuration file. So if you want modules in both your application and system folders change the config item to the following.
+[code]$config['paths'] = array(APPPATH.'modules', BASEPATH.'modules');[/code]
+
+[h3]Caller Detection[/h3]
+Matchbox is able to determine where a certain load call originates from using backtraces. What this means, is that even your request starts in a regular controller, and that controller loads a library in a module and that library attempts to load a model, Matchbox will now that the calling library is located in a certain module and attempt to find the model accordingly.
+
+[b]However[/b], if you have, say, a custom view library that you call instead of the regular loading of views, and that library is located in your application folder then if a module controller calls said library to load a view in the same module, then Matchbox will think that the view is located in your application directory, because the final view request comes from the custom view library located in the application folder.
+
+To remedy this, you can add your custom view library the the [b]caller[/b] configuration array in the matchbox configuration file.
+[code]$config['callers'] = array(APPPATH.'libraries/Custom_view_lib.php');[/code]
+
+[h3]Strict mode[/h3]
+In the Matchbox configuration file is a [b]strict[/b] config item than can be either TRUE or FALSE.
+
+By default strict mode is disabled. This means that Matchbox will do several additional checks when performing searches for controllers and other resources. For instance, when the uri only contains a module name, Matchbox will attempt to find a controller with the same name as the module, but not with strict mode enabled. More importantly, with strict mode enabled, $this->load->something calls will only search for resources in the current module (and system directory) but not in the application directory. So if a module controller needs to load a helper from the application directory you must specifically do it like so:
+[code]$this->load->module_helper(APPPATH, 'some_helper')[/code]
 
 [[Category:Contributions::Libraries::Miscallenous]]
