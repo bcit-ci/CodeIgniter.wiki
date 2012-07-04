@@ -1,7 +1,4 @@
-[[Category:Internationalization]]
-[[Category:Libraries::Language]]
-[[Category:Templates]]
-[[Category:Views]]
+[[Category:Help]] | [[Category:Help::TipsAndTricks]] | [[Category:Help::Internationalization]]
 
 Internationalization, or I18N as it is often abbreviated, is a rather lengthy word that refers to the task of catering products and/or services to suit the various lingual and cultural needs of its users – a process called localization. And one of several components of localization is the translation of text into various languages.
 
@@ -13,15 +10,14 @@ To begin, lets start with a generic controller:
 [code]&lt;?php
 
 class Example extends Controller {
-
     function Example() {
         parent::Controller();
-        }
+    }
         
     function index() {
-        }
-
     }
+
+}
 
 ?&gt;[/code]
 
@@ -39,12 +35,12 @@ class Example extends Controller {
         
         # Load libraries
         $this->load->library('parser');
-        }
+    }
         
     function index() {
-        }
-
     }
+
+}
 
 ?&gt;[/code]
 
@@ -56,54 +52,30 @@ To automatically load the class each time the application is initialized, we wil
 
 Open [b]autoload.php[/b] and add find this section:
 [code]/*
-
 | -------------------------------------------------------------------
-
 |  Auto-load Libraries
-
 | -------------------------------------------------------------------
-
 | These are the classes located in the system/libraries folder
-
 | or in your system/application/libraries folder.
-
 |
-
 | Prototype:
-
 |
-
 |    $autoload['libraries'] = array('database', 'session', 'xmlrpc');
-
 */
-
-
 
 $autoload['libraries'] = array();[/code]
-
 And, we'll alter it as shown below:
 [code]/*
-
 | -------------------------------------------------------------------
-
 |  Auto-load Libraries
-
 | -------------------------------------------------------------------
-
 | These are the classes located in the system/libraries folder
-
 | or in your system/application/libraries folder.
-
 |
-
 | Prototype:
-
 |
-
 |    $autoload['libraries'] = array('database', 'session', 'xmlrpc');
-
 */
-
 
 $autoload['libraries'] = array('parser');[/code]
 
@@ -123,11 +95,9 @@ I have a tendency to name files based on the views that will make use of them. A
 
 Let's create our language file:
 [code]&lt;?php
-
 $lang['title'] = "Example";
 $lang['description'] = "CodeIgniter makes using multiple languages easy!";
 $lang['homepage'] = "Return to the homepage.";
-
 ?&gt;[/code]
 
 In our language file, we've defined three phrases that we can now use in our view. Before we do this, however, we have to load them into the template parser class.
@@ -145,7 +115,7 @@ class Example extends Controller {
         
         # Load language
         $this->lang->load('example', 'english');
-        }
+    }
         
     function index() {
         # Load variables into the template parser
@@ -155,9 +125,9 @@ class Example extends Controller {
         
         # Display view
         $this->parser->parse('example', $data);
-        }
-
     }
+
+}
 
 ?&gt;[/code]
 
@@ -177,12 +147,9 @@ Create a new file in your views folder named [b]example.php[/b] and insert the f
     &lt;/head&gt;
     
     &lt;body&gt;
-    
         <h1>{title}</h1>
         <p>{description}</p>
         <a href="">{homepage}</a>
-
-    
     &lt;/body&gt;
     
 &lt;/html&gt;[/code]
@@ -206,7 +173,7 @@ class Example extends Controller {
         
         # Load language
         $this->lang->load('example', 'english');
-        }
+    }
         
     function index() {
         # Load variables into the template parser
@@ -214,9 +181,9 @@ class Example extends Controller {
         
         # Display view
         $this->parser->parse('example', $data);
-        }
-
     }
+
+}
 
 ?&gt;[/code]
 
