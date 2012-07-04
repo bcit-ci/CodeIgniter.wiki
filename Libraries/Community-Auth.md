@@ -4,24 +4,24 @@ Community Auth is well commented, and usage can be seen in any of the controller
 
 Community Auth uses php $_SESSIONs. If this will disappoint you, you might not want to download the zip file. I chose to use $_SESSIONs because I am comfortable using them, and CI sessions behave a little differently. No offense to CI sessions intended, because Community Auth does take advantage of the flash sessions of CI's session library.
 
-The current download includes the following functionality:
+[h2]Features[/h2]
 
 1) Multi-level user management
 2) Multi-mode registrations
 3) Password recovery
 4) User creation
 
-I have currently tested Community Auth:
+[h2]Tested Environment[/h2]
 
 1) On CodeIgniter 1.7.1
 2) In versions of php greater than 5.2.0
 
-Please see my website for download:
+[h2]Download Site[/h2]
 
 [url=http://auth.brianswebdesign.com]Community Auth[/url]
 
+[h2]Wiki Categories[/h2]
 
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
-
 [[Category:Contributions::Libraries::Authentication]]
