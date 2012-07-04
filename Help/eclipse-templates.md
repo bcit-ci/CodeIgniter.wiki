@@ -1,3 +1,4 @@
+[[Category:Help::TipsAndTricks]] | [[Category:Help::Eclipse]]
 Three basic templates for those people using eclipse PDT for working with codeigniter
 
 controller
