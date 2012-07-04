@@ -28,3 +28,20 @@ RewriteRule ^(.*)$ /index.php?/$1 [L][/code]
 
     ErrorDocument 404 /index.php
 </IfModule>[/code]
+
+[h3]Solution 3[/h3]
+Create a file called .htaccess, paste the following code into the document and upload to your server at the root web directory.
+
+# Customized error messages.
+ErrorDocument 404 /index.php
+
+# Set the default handler.
+DirectoryIndex index.php
+
+# Various rewrite rules.
+<IfModule mod_rewrite.c>
+  RewriteEngine on
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+</IfModule>
