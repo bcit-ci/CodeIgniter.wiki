@@ -13,4 +13,8 @@ Here's some features of YATS:
 
 [b]Download [url=http://www.mariomariani.net/download/yats13r21.zip]YATS 1.3 r21[/url][/b]
 
+[b][url="http://codeigniter.com/forums/viewthread/47456/"]Support forum[/url][/b]
+
 [b][url="http://svn.mariomariani.net/yats/"]Subversion repository[/url][/b]
+
+[b][url="http://svn.mariomariani.net/yats/trunk/license.txt"]License[/url][/b]
