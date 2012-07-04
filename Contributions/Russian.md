@@ -1,5 +1,8 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[[File:CI_Russian_1.7.0.zip]] by DyaGa
+[/quote]
+[quote]
 [[File:CI_1.6.3_russian_utf8_encoded.zip|Version 1.6.3]] translated by Skuja
 [/quote]
 [quote]
