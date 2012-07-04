@@ -102,11 +102,7 @@ class MY_Language extends CI_Language
         }
         
         /* reset the index_page value */
-        $RTR->config->set_item('index_page', $index_page);
-        
-        /* load the user language file &#40;comment out if not required&#41; */
-        parent::load($user_lang, $user_lang);
-        
+        $RTR->config->set_item('index_page', $index_page);        
         log_message('debug', "MY_Language Class Initialized");
     }
 }
@@ -118,8 +114,7 @@ function t($line) {
 }
 [/code]
 [h3]Notes[/h3]
-[b]Updated URI Language Identifier will try to load a default language file for the selected language.[/b]
-You will need to create the language files yourself. ie: language/english/english_lang.php
+[b]Updated URI Language Identifier will not load a default language file for the selected language.[/b]
  
 Added translation helper t() to the library.
  
