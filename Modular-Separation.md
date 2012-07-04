@@ -48,7 +48,9 @@ system
 
 [h2]Usage[/h2]
 Now, all you have to do in order to load a resource from the current module, is add its name as the last argument of one of the loader methods. But since most of those have additional arguments that are not commonly used, I have also made special module-methods where the name of the module is the first argument (following by all the standard arguments). The following methods have been added:
-
 [h3]$this->load->module_library()
 $this->load->module_model()
-$this->load->module_view()[/h3]
+$this->load->module_view()
+$this->load->module_file&#40;&#41;
+$this->load->module_helper()
+$this->load->module_plugin()[/h3]
