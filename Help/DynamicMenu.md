@@ -64,7 +64,7 @@ Replace 'user is admin' with your auth code
 if(user is admin){
     $this->menu['admin'] = 'anchor('admin', 'Admin')';
 }
-[code]
+[/code]
 
 
 Here is the style code
