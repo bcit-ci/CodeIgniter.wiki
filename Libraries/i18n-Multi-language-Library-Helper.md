@@ -497,8 +497,10 @@ echo site_url(i18n_url('test'));
 // use site_url() and therefore if you want to translate the url parts
 // you have to use these functions like this:
 
-// anchor(i18n_url('test'), 'Link') OR anchor(i18n('url_test'), 'Link')
-// anchor(i18n_url('test/test/test'), 'Link') OR anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link')
+echo anchor(i18n_url('test'), 'Link');
+echo anchor(i18n('url_test'), 'Link');
+echo anchor(i18n_url('test/test/test'), 'Link');
+echo anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link');
 
 [/code]
 
