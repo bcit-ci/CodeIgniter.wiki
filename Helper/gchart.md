@@ -81,7 +81,7 @@ Here's an example of how to use this helper to generate a chart. To begin using 
 Next, add the following bit of code to your view where you would like to display the chart:
 [code]&lt;?php 
 
-$encoded_data = extendedencode(array(0, 1, 2, 3, 4, 5, 6) &maxvalue;); 
+$encoded_data = extendedencode(array(0, 1, 2, 3, 4, 5, 6), &maxvalue;); 
 
 echo <<< EOS
      <img src="
