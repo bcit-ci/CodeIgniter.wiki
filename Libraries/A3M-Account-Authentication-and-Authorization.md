@@ -1,7 +1,7 @@
 [b]Current Version:[/b] 0.6
 [b]Forum Thread:[/b] [url=http://codeigniter.com/forums/viewthread/144755/]http://codeigniter.com/forums/viewthread/144755/[/url]
 [b]Project on Google Code:[/b] [url=http://code.google.com/p/a3m/]http://code.google.com/p/a3m/[/url]
-[b]Author's web:[/b] [url=http://www.sirwan.me/a3m]http://www.sirwan.me/a3m[/url]
+[b]Author's web:[/b] [url=http://www.sirwan.me/]http://www.sirwan.me/[/url]
 
 [h2]Description[/h2]
 A3M is a CodeIgniter Module that leverages on bleeding edge web technologies like OpenID and OAuth to create a user-friendly user experience for Account Authentication & Authorization.
