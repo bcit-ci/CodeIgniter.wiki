@@ -5,7 +5,7 @@
 
 <a href="http://sourceforge.net/donate/index.php?group_id=314447"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>
 
-<h3>Some Features</h3>
+<h3 style="clear:both;">Some Features</h3>
 Email order notice to admin and cutomer
 Admin login, forgot password function
 Admin Event calendar
