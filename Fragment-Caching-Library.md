@@ -10,6 +10,7 @@ Usage: fragment caching is invoked via start/end markers in the view.
 // some more un-cached markup & code
 
 &lt;? if($this->cache_fragment->start(1)){ ?&gt;
+  // the argument in function 'start' is the cache's expiration time in minutes
   // stuff you wish to cache
 &lt;? } $this->cache_fragment->end();?&gt;
 
@@ -86,10 +87,8 @@ Of course, you can either add 'cache_fragment' to the autoload, or do:
 [code]$this->load->library('cache_fragment');[/code]
 
 
-[b]Note[/b]: The number fed to the ->start(x) function is the expiration time of the cache in minutes.
+[b]Note[/b]: The name of the cache is derived from the full URL + the line number that called the cache, that way, multiple caches may exist on the page, each kept in a separate cache-file, with separate expiration times, this is probably the only semi clever bit in this library.
 
-[b]Note2[/b]: The name of the cache is derived from the full URL + the line number that called the cache, that way, multiple caches may exist on the page, each kept in a separate cache-file, with separate expiration times, this is probably the only semi clever bit in this library.
+[b]Note2[/b]: Nested fragment caching is not supported, because I'm lazy, if anyone really, absolutely needs it, I'll sit down and add the feature.
 
-[b]Note3[/b]: Nested fragment caching is not supported, because I'm lazy, if anyone really, absolutely needs it, I'll sit down and add the feature.
-
-[b]Note4[/b]: Contact me with anything, really
+[b]Note3[/b]: Contact me with anything, really
