@@ -1,25 +1,21 @@
-[[Category:Libraries]]
-[[Category:Libraries::Template Engines]]
-[h3]Why[/h3]
-
+[[Category:Library::Template Engines]] | [[Category:Library::Community]]
+[h3]Introduction[/h3]
 On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using code ingniter it is sometimes easier to rip. Than to learn. 
 
 When I started using CI I thought it would be easy to have only one view. But I never realised how many times you include a page into an other one. So it was time to create an solution  which will be help me out. Stop including and use the CI way!
 
-[h3]What does it do[/h3]
-
+[h3]Features[/h3]
 It is not very difficult what this class will do for you but it saves some time when you always want to create multi-view pages. The most important things what this lib will do for you are:
 
 - Get default views from the config file and put them together. 
 - Make it possible to use more themes. 
 
 
-[h3]How to use it[/h3]
+[h3]Usage[/h3]
 It will be very easy to use this class. I will give you some examples to explain it.
 
 first we have to set some defaults in the config file. 
-[code]
-//template config
+[code]//template config
 $config['theme'] = "Default/";
 $config['masterTemplate'] = 'template/master.php';
 $config['pageHeader'] = 'template/header.php';
@@ -41,8 +37,7 @@ application_path/views/$config['theme']/template_admin
 All other templates need to be placed in the $config['theme']  folder in the views folder. 
 now we have done this we can create or first controller:
 
-[code]
-class About extends Controller {
+[code]class About extends Controller {
 
  function About()
  {
@@ -54,12 +49,10 @@ class About extends Controller {
   $data['title'] = "About the Code Igniter Sample Application";
   $this->load->view('content/index', $data);
  }
-}
-[/code]
+}[/code]
 this like you should do it the normal way. using Viewlib will be like this
 
-[code]
-class About extends Controller {
+[code]class About extends Controller {
 
  function About()
  {
@@ -73,18 +66,16 @@ class About extends Controller {
   $this->viewlib->setdata($data);   
     $this->viewlib->view('content/forum/reply');
  }
-}
-[/code]
+}[/code]
  
 Notice we have replaced the load->view for ViewLib. From now our content place in the folder  
 application_path/views/$config['theme']/content will be shown in our theme.
 That's all fox.
 
-ohw I have forgotten something important. THE CODE of the LIB.
+Ooh! I have forgotten something important. THE CODE of the LIB.
 
-[h3]CODE[/h3]
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
+[h3]Source[/h3]
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 class Viewlib{
  var $right_data;
  var $footer_data;
@@ -187,5 +178,4 @@ class Viewlib{
   echo '&lt;meta http-equiv="refresh" content="0;url='.site_url($refresh).'" /&gt;';
  }
 }
-?&gt;
-[/code]
+?&gt;[/code]
