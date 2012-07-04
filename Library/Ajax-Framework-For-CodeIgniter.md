@@ -330,7 +330,7 @@ application/response/test.php
 [url]http://www.youtube.com/watch?v=KCJkcLEK-X4[/url]
 [/quote]
 
-One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging. And will keep counting them with the $adder variable.
+One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging.
 
 <h3>Basic use of OverlayCotent()</h3>
 [code]class controller_test extends CI_Controller {
