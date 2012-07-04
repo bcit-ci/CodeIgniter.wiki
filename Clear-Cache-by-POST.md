@@ -1,6 +1,6 @@
 If you want use form->open() without setting the action while still caching the page, this modification will be sure to clear the page's cache once any form values are submitted.  Useful for global login forms, especially in conjunction with [url=http://codeigniter.com/wiki/Slightly_better_caching/]Slightly Better Caching[/url]
 
-[size=4]Output Modification Without Slightly Better Caching[/size]
+[size=4]Output Modification[/size]
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
