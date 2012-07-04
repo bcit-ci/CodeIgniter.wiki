@@ -29,6 +29,9 @@ htdocs
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+
 /**
  * Print the javascript
  *
@@ -41,14 +44,14 @@ function javascript_xihna( $textarea )
     $base = $obj->config->item('base_url', 1);
     ob_start();
 ?&gt;
-    
+
     _editor_url  = "&lt;?=$base?&gt;xinha/"  // (preferably absolute) URL (including trailing slash) where Xinha is installed
     _editor_lang = "it";      // And the language we need to use in the editor.
-    &lt;/script&gt;
-    &lt;/script&gt;
-    &lt;link rel="StyleSheet" href="&lt;?=$base?&gt;xinha/skins/titan/skin.css" type="text/css"&gt; //change the ref to css for other style
-    
-        xinha_editors = null;
+&lt;/script&gt;
+&lt;/script&gt;
+&lt;link rel="StyleSheet" href="&lt;?=$base?&gt;xinha/skins/titan/skin.css" type="text/css"&gt;
+
+    xinha_editors = null;
         xinha_init    = null;
         xinha_config  = null;
         xinha_plugins = null;
