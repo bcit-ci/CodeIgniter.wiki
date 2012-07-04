@@ -1,4 +1,5 @@
 [[Category:Modifications::DBForge]]
+[[Category:Contributions::Modifications::DBForge]]
 
 Simple modification to allow FULLTEXT Key support in MySQL using DBForge for table creation.
 Forces MySQL engine to MyISAM if FULLTEXT keys are used.
