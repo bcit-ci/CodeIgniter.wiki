@@ -1,7 +1,7 @@
 [b]Advantages[/b]
 
 [code]
-define('PROGRESS', 'less work for me :)');
+define('PROGRESS', 'less work for myself :)');
 [/code]
 
 * [color=red]Get Everything Everywhere[/color]: No more get_instance() for use CI inside model, library, helper, or view
