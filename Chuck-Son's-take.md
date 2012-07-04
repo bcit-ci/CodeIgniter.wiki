@@ -1,4 +1,4 @@
-Using Hooks for headers and footers is much more flexible than using a master template.  A master template requires you to pass all possible rendered view outputs to its "contents" argument, while Hooks will simply sandwiches any and all possible views before appending the footer.  Hooks are particularly helpful when modifying a library such as "Tank Auth" that has 5+ views you'd otherwise have to individually pass as an argument to your master template.
+Using Hooks for headers and footers is much more flexible than using a master template.  A master template requires you to pass all possible rendered view outputs to its "contents" argument, while Hooks will simply sandwiches any and all possible views before appending the footer.  Hooks are particularly helpful when modifying a library such as "Tank Auth" that has 5+ views you'd otherwise have to individually pass as arguments to your master template.
 
 <h3>Example:</h3>
 
