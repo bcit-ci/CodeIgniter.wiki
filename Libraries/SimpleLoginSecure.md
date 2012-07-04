@@ -1,4 +1,5 @@
 Name: SimpleLoginSecure 1.0
+Download: [[File:SimpleLoginSecure-1.0.zip]]
 Released: October 3, 2008
 CI Version: Tested with CodeIgniter 1.6.3
 Author: [url=http://dunae.ca]Alex Dunae[/url]
