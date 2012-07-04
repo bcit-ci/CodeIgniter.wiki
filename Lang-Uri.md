@@ -1,7 +1,7 @@
 [b]Lang_uri Library[/b]
 Supplementary code for URI Language Identifier.
 
-File [[File:Lang_uri.zip]]
+File [[File:Lang_uri.091.zip]]
 
 [b]Installation[/b]
 copy Lang_uri.php to application/libraries
