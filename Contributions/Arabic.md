@@ -4,3 +4,6 @@
 <p align="right">
 ملف قاعدة البيانات : [[File:db_lang_arabic.zip]]
 </p>
+ملف اللغة بالكامل لكن يحتوي على ملفين معربين فقط هما db_lang.php و number_lang.php [[File:arabic_translation_v_1.0.zip]]
+
+ولتصحيح أو إضافة اي ملف جديد المرجو المشاركة في تتمت عملية التعريب
