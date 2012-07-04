@@ -6,11 +6,20 @@
 
 The forum thread mentioned above discusses the established need for a supported authentication and authorization (ACL) set of capabilities within the CodeIgniter Framework.  The official position from EllisLab is that the framework will not include such capabilities, hence there will not be such officially supported capabilities.   The referenced discussion exposes a community held position that community supported A&A capabilities may not adequately support the needs of CI developers.  As an alternative, Plurious developed a commercial product with the intent of providing commercial support to those who would rather drop-in a solution than develop one themselves. 
 
+[h3]The key question[/h3]
+
+[b]Question:[/b] Why a commercial product?
+
+   or as it was asked in the forums...
+
+          Why not just open up the code?
+
+[b]Answer:[/b] [url=http://codeigniter.com/forums/viewreply/465207/]Forum Post[/url]
+
 [h2]Resources[/h2]
 [url=http://plurious.com/ci/welcome/auth_documentation.html]Documentation Home[/url]
 [url=http://plurious.com/ci/welcome/auth_documentation.html#2]Requirements[/url]
 [url=http://plurious.com/ci/welcome/auth_class.html]Class Reference[/url]
-[url=http://www.nusphere.com/kb/phpexpressmanual/part1.htm]NuSphere PhpExpress Manual[/url]
 
 [h2]Where To Get It[/h2]
 [url=http://plurious.com/ci/products]Purchase Plurious Auth[/url]
