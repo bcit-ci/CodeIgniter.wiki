@@ -4,7 +4,60 @@
 
 This is a replacement of the [b]system/database/DB_active_rec.php[/b] file, allowing you to use several CI Active Record threads at the same time without overlapping.
 
-Here is a piece of the code.
+Sample code:
+
+[code]
+$this->db->set_identifier('my_first_query');
+$this->db->from('blabla');
+$this->db->where('blibli');
+
+$this->db->set_identifier('my_second_query');
+$this->db->from('tatata');
+$this->db->where('tititi');
+
+$this->db->set_identifier('my_first_query');
+$first_query = $this->db->get();
+
+$this->db->set_identifier('my_second_query');
+$second_query = $this->db->get();
+[/code]
+
+It's fully backward compatible, and you could use it also this way:
+
+[code]
+$this->db->set_identifier("my unique string that I won't use twice unless it's really clean");
+$query = $this->db->getwhere('a_table', array('id' => $id));
+$result = $query->first_row();
+$this->db->set_identifier('default');
+[/code]
+
+Some apps (like Rapyd in dataset.php around line 253) tweak some AR variables without using the public functions. You'll have to hack them if you want to use the new [b]DB_active_rec.php[/b]. For example in Rapyd, the lines
+[code]
+// ...
+$this->db->ar_limit = FALSE;
+// ...
+$this->db->ar_select = array('COUNT(*) AS totalrows');  
+// ...
+$this->db->ar_orderby = array();
+// ...
+$this->db->ar_order = FALSE;
+// ...
+[/code]
+become
+[code]
+// ...
+$this->db->ar_limit['default'] = FALSE;
+// ...
+$this->db->ar_select['default'] = array('COUNT(*) AS totalrows');  
+// ...
+$this->db->ar_orderby['default'] = array();
+// ...
+$this->db->ar_order['default'] = FALSE;
+// ...
+[/code]
+
+
+Here is a piece of the code of this new file.
 
 [code]
 &lt;?php
@@ -109,36 +162,4 @@ class CI_DB_active_record extends CI_DB_driver {
 
 [/code]
 
-
-It's fully backward compatible, and you could use it also this way:
-[code]
-$this->db->set_identifier("my unique string that I won't use twice unless it's really clean");
-$query = $this->db->getwhere('a_table', array('id' => $id));
-$result = $query->first_row();
-$this->db->set_identifier('default');
-[/code]
-
-Some apps (like Rapyd in dataset.php around line 253) tweak some variables without using the public functions. You'll have to hack them if you want to use the new [b]DB_active_rec.php[/b]. The lines
-[code]
-// ...
-$this->db->ar_limit = FALSE;
-// ...
-$this->db->ar_select = array('COUNT(*) AS totalrows');  
-// ...
-$this->db->ar_orderby = array();
-// ...
-$this->db->ar_order = FALSE;
-// ...
-[/code]
-become
-[code]
-// ...
-$this->db->ar_limit['default'] = FALSE;
-// ...
-$this->db->ar_select['default'] = array('COUNT(*) AS totalrows');  
-// ...
-$this->db->ar_orderby['default'] = array();
-// ...
-$this->db->ar_order['default'] = FALSE;
-// ...
-[/code]
+[[File:DB_active_rec.zip]]
