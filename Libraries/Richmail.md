@@ -13,6 +13,7 @@ This library extends the Email library, adding the following functions:
 * caches base64 encoded attachments for better performance
 
 [b]Installation:[/b]
+
 The directories inside this archive should look familiar enough to you to know
 where to put the files...
 
