@@ -1,6 +1,15 @@
-Hello Guys,
+[strong]Solution 1[/strong]
 
-I don't know whether its the right place to post this, but wanted to share this to those newbies who face problem in hosting CI in dreamhost and can't make the .htaccess work. Here goes the quick steps to follow for solving that:
+Create a file called .htaccess, paste the following code into the document and upload to your server at the root web directory.
+
+[code]
+RewriteEngine on
+RewriteCond $1 !^(index\.php|public|user_guide|robots\.txt)
+RewriteRule ^(.*)$ /index.php?/$1 [L]
+[/code]
+
+
+[strong]Solution 2[/strong]
 
 1. Open system/application/config/config.php
 
@@ -25,11 +34,3 @@ I don't know whether its the right place to post this, but wanted to share this 
 
     ErrorDocument 404 /index.php
 </IfModule>[/code]
-
-5. Thats it! Now enjoy CI in peace.
-
-Regards,
-
-[b]Md Emran Hasan[/b]
-Co-founder & CTO
-Right Brain Solution
