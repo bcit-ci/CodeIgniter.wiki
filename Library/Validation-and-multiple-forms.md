@@ -63,12 +63,12 @@ class Test extends Controller {
 
     $this->load->library('validation');
 
-    if ($this->input->post('form1') {
+    if ($this->input->post('form1')) {
       $rules['username1'] = 'required|alpha_numeric';
       $rules['password1'] = 'required|alpha_numeric';
       $this->validation->set_rules($rules);
     }
-    else if ($this->input->post('form2') {
+    else if ($this->input->post('form2')) {
       $rules['username2'] = 'required|alpha_numeric';
       $rules['password2'] = 'required|matches[password2]';
       $rules['passwordCheck'] = 'required|alpha_numeric';
