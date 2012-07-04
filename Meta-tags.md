@@ -308,7 +308,7 @@ $this->meta_tags->set_tag('author', 'Per Sikker Hansen');
 <h4>unset_tag()</h4>
 <p>Removes a meta tag.</p>
 [code]
-$this->meta_tags->remove_tag('author');
+$this->meta_tags->unset_tag('author');
 [/code]
 
 <h4>add_keyword()</h4>
