@@ -26,6 +26,7 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [style=" style="display:block;float:left;width:33%]
 [url=/wiki/Contributions][color=black;cursor:pointer;font-weight:bold]Contributions »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/Applications]Applications[/url]
+[url=/wiki/Controllers]Controllers[/url]
 [url=/wiki/Helpers]Helpers[/url]
 [url=/wiki/Languages]Languages[/url]
 [url=/wiki/Libraries]Libraries[/url]
