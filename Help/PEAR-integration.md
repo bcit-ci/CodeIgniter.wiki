@@ -56,9 +56,10 @@ class PearLoader{
 Thats it!
 
 [b]Use PearLoader[/b]
-You can use the PearLoader in a codeigniter style. Load the Library and call $this->pearloader->load('Packagename','Classname');
+You can use the PearLoader in a codeigniter style. Load the Library and call 
+$this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
 
-The example performaes a HTTP_REQUEST to yahoo:
+The example performes a HTTP_REQUEST to yahoo:
 [code]function example(){
     $url = 'http://www.yahoo.com';
     $this->load->library('PearLoader');
