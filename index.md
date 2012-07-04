@@ -6,7 +6,6 @@ You may want to start with the [url=http://codeigniter.com/wiki/Summary_of_Resou
 
 To view a list of available articles, visit [url=http://www.codeigniter.com/wiki/Special:Titles]All Pages[/url] or use the navigation on the left.
 
-
 [h3]How to Contribute[/h3]
 
 If you would like to contribute to the wiki, please start by reading the [[Getting Started]] page.  Only registered members can contribute, so if you don't have an account yet, please sign up by using the links at the top of the page.
