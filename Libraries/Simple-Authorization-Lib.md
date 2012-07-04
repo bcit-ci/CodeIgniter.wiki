@@ -1,6 +1,6 @@
 [[Category:Libraries::Authorization]]
 
-[b]See also:[/b] [url=http://www.codeigniter.com/forums/viewthread/1596/P15/]Simple Authorization Library Thread[/url]
+[b]See also:[/b] [url=http://www.codeigniter.com/forums/viewthread/1596/]Simple Authorization Library Thread[/url]
 
 Suppose you have such subpage: http://www.example.com/user/messages
 and you want this subpage to be accessible only to authorized users.
