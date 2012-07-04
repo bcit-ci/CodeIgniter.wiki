@@ -14,7 +14,7 @@ $id=get_uri('news_id');
 would return value of 10 from URI the following URI; /index.php/admin/index/news_id/10
 */
 function get_uri($var,$pos=3){
-        $CI =&get;_instance();
+        $CI =& get;_instance();
         $array=$CI->uri->uri_to_assoc($pos);
         if (isset($array[$var])){
         return $array[$var];
@@ -27,7 +27,7 @@ $str=set_uri("varname1","variable");
 would output varname1/variable to the uri string
 */
 function set_uri($name,$var){
-        $CI =&get;_instance();
+        $CI =& get;_instance();
         $array = array($name => $var);
         $str = $CI->uri->assoc_to_uri($array);
         return $str;
@@ -41,7 +41,7 @@ function set_uri($name,$var){
     redirect('admin/index/'.$str,'location');
 */
 function set_uri_array($user_array){
-        $CI =&get;_instance();
+        $CI =& get_instance();
         $array=array();
         foreach ($user_array as $item => $key ){
          $array[$item]=$key;
