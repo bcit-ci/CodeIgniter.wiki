@@ -68,6 +68,9 @@ class Main extends Controller {
 [/code]
 Now the session data can be set/get like:
 [code]
+    // setter
+    $this->session->set_userdata('user_id', $user_id);
+    // getter
     if (!$this->session->userdata('user_id')) {}
 [/code]
 
@@ -86,7 +89,7 @@ See the codeignitor documentation for more details.
 
 <h2>Example for an integration into an auth system</h2>
 Assumption: 
-$this->table_user: tablename of table that holds the users
+$this->table_user: tablename of table that holds the user / user_id's
 $this->field_user_id: name of the field that holds the user_id
 Note: Uses CI 1.6 activerecord syntax and PHP5 syntax 
 [code]
