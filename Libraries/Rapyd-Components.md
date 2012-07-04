@@ -184,4 +184,4 @@ Online download / Support site:
 
 [h3]P.S.[/h3]
 
-current version : 0.9.7 based on CI 1.5.3
+current version : 0.9.8 based on CI 1.5.4
