@@ -1,4 +1,4 @@
-[[Category:Library::Template Engines]] | [[Category:Library::Community]]
+[[Category:Library::Template Engine]] | [[Category:Library::Community]]
 [h3]Introduction[/h3]
 On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using code ingniter it is sometimes easier to rip. Than to learn. 
 
