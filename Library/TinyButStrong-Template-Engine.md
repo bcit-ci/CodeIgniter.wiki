@@ -1,4 +1,4 @@
-[[Category:Libraries]]
+[[Category:Librarie]]
 [[Category:Libraries::Template Engines]]
 This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
 
