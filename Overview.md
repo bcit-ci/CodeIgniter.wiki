@@ -1,4 +1,4 @@
-[style=codeblock left" style="display:block;width:60%" id="]
+[color=inherited;display:block;width:60%]
 Libraries
 [[Library1]]
 [[Library2]]
@@ -12,4 +12,4 @@ Libraries
 
 [style=clear" style="display:block" id="]-----[/style]
 
-[color=inherited;" style="color:black;"]Featured Article[/color]
+[color=inherited;"]Featured Article[/color]
