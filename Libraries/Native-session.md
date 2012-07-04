@@ -28,6 +28,8 @@ Contents of system/application/libraries/native_session.php:
  * @filesource
  */
  
+// ------------------------------------------------------------------------
+
 /**
  * Session class using native PHP session features and hardened against session fixation.
  * 
@@ -39,6 +41,7 @@ Contents of system/application/libraries/native_session.php:
  */
 class CI_Native_session {
     var $session_id_ttl = 360; // session id time to live (TTL) in seconds
+    var $flash_key = 'flash'; // prefix for "flash" variables (eg. flash:new:message)
     
     function CI_Native_session()
     {
@@ -92,7 +95,7 @@ class CI_Native_session {
     */    
     function userdata($item)
     {
-        return ( ! isset($_SESSION[$item])) ? FALSE : $_SESSION[$item];
+        return ( ! isset($_SESSION[$item])) ? false : $_SESSION[$item];
     }
     
     /**
@@ -132,7 +135,7 @@ class CI_Native_session {
             }
         }        
     }
-
+    
     /**
     * Starts up the session system for current request
     */
@@ -147,6 +150,12 @@ class CI_Native_session {
             // same, but old session storage is destroyed)
             $this->regenerate_id();
         }
+        
+        // delete old flashdata (from last request)
+        $this->_flashdata_sweep();
+        
+        // mark all new flashdata as old (data will be deleted before next request)
+        $this->_flashdata_mark();
     }
     
     /**
@@ -168,7 +177,59 @@ class CI_Native_session {
         }
 
         return false;
-    }    
+    }
+    
+    /**
+    * Sets "flash" data which will be available only in next request (then it will
+    * be deleted from session). You can use it to implement "Save succeeded" messages
+    * after redirect.
+    */
+    function set_flashdata($key, $value)
+    {
+        $flash_key = $this->flash_key.':new:'.$key;
+        $this->set_userdata($flash_key, $value);
+    }
+    
+    /**
+    * Returns "flash" data for the given key.
+    */
+    function flashdata($key)
+    {
+        $flash_key = $this->flash_key.':old:'.$key;
+        return $this->userdata($flash_key);
+    }
+    
+    /**
+    * PRIVATE: Internal method - marks "flash" session attributes as 'old'
+    */
+    function _flashdata_mark()
+    {
+        foreach ($_SESSION as $name => $value)
+        {
+            $parts = explode(':new:', $name);
+            if (is_array($parts) && count($parts) == 2)
+            {
+                $new_name = $this->flash_key.':old:'.$parts[1];
+                $this->set_userdata($new_name, $value);
+                $this->unset_userdata($name);
+            }
+        }
+    }
+
+    /**
+    * PRIVATE: Internal method - removes "flash" session marked as 'old'
+    */
+    function _flashdata_sweep()
+    {
+        foreach ($_SESSION as $name => $value)
+        {
+            $parts = explode(':old:', $name);
+            if (is_array($parts) && count($parts) == 2 && $parts[0] == $this->flash_key)
+            {
+                $this->unset_userdata($name);
+            }
+        }
+    }
 }
 [/code]
 
