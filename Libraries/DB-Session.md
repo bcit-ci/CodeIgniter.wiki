@@ -12,7 +12,7 @@ and get back data like :
 
 [code]$foo = $this->session->userdata('info');[/code]
 
-This class supports so called "flashdata" variables, which are variables that persist only for the next request. More information here.
+This class supports so called "flashdata" variables, which are variables that persist only for the next request. More information at [[Native_session]].
 
 [h3]2/ Configuration[/h3]
 
