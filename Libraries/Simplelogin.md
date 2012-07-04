@@ -1,3 +1,4 @@
+[[Category:Libraries::Authorization]]
 You can download Simplelogin 0.1 here:
 [url]http://www.filepanda.com/get/6bv5rm3b/[/url]
 
