@@ -4,7 +4,7 @@ New calendar libraries make CodeIgniter multi-calendar capable with completely o
 I have converted the whole code ,that is mentioned in PHP help (Calendar ref) from JS to PHP .
 http://www.fourmilab.ch/documents/calendar/
 
-Persian and Gregorian(no change from original calendar class) calendars have been prepared and others in way.
+Persian and Gregorian(no change from original calendar class) calendars have been prepared and others are in the way.
 CI_Calendar has been changed to call Gregorian(default) Persian, Hebrew, Arabic ... calendars.
 So this changes are completely compatible with old version of using Calendar (without any changes), just if anyone want to use other calendars it is possible not just by passing a "base_calendar" config parameter.
 
@@ -54,7 +54,7 @@ $this->load->library('Calendar');
 echo $this->calendar->generate();
 [/code]
 
-Default persian calendar
+Persian calendar
 [code]
 $config=array("base_calendar"=>"persian");
          
