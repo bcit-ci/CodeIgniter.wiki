@@ -100,7 +100,6 @@ class CSVReader {
                 }
             }
         }
-        print_r($content);
         return $content;
     }
 }
