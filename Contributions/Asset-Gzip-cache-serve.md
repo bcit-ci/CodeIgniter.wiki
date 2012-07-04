@@ -49,10 +49,13 @@
         'jpeg'=>'assets/images/',
         'png'=>'assets/images/'
          );
-    // after document root e.g.
-    // IF:   home/www/directory/my_application/cache_folder
-    // THEN:          directory/my_application/cache_folder 
-    // NOTE: home/www will be entered in by _gzip_available()
+[/code]
+[em]assets_folder: folders where assets can be found.[/em]
+[pre]after document root e.g.
+    IF:   home/www/directory/my_application/cache_folder
+    THEN:          directory/my_application/cache_folder 
+    NOTE: home/www will be entered in by _gzip_available()[/pre]
+[code]
     var $cache_folder = array(
         'js'=>'sysFunc/cache/',
         'css'=>'sysFunc/cache/',
