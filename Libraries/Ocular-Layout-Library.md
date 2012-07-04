@@ -1,4 +1,4 @@
-[h1]Ocular Layout Library v0.10[/h1]
+[b]Ocular Layout Library v0.10[/b]
 
 The Ocular Layout Library is a set of functions for the Code Igniter PHP framework. It is heavily inspired by the Rails ActionView functionality (and it’s associated helpers). It was designed with Code Igniter version 1.5.4 and PHP 5. No testing has been done to verify whether it works on PHP 4 or not.
 
@@ -60,7 +60,7 @@ There are two important things to note from this. The first is that we’re usin
 
 [code]&lt;?= render_partial("post") ?&gt;[/code]
 
-This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named [i[views/blog/_post.php[/i].
+This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named [i]views/blog/_post.php[/i].
 
 [h3]Inserting Stylesheets and Scripts[/h3]
 
