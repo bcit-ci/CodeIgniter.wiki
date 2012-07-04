@@ -101,9 +101,24 @@ Code Igniter is a product of EllisLab.  New releases and new features in the fra
 New code is welcome, but not all code can be included.  To maximize the chances of your code making it into CI, test (PHP 4 and 5) and document the code. All decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
 
 
+
+
+
+
+
 [h2]Plain old frequently asked questions[/h2]
 
 [i]Almost a 'misc' category, but categorically [b]not[/b] a dumping ground - these are simply uncategorised questions ... for things that aren't any obvious or particular kind of thing yet[/i]
+
+
+[h3]How do I find the name of the current controller and/or method?[/h3]
+
+There are standard PHP function that's good for this kind of thing, and you're encouraged to consult the PHP User Guide.
+
+[b]get_class()[/b] will return the current class's name.
+
+[b]get_class_methods()[/b] will return the full list of methods for a given class.
+
 
 
 [h3]Can I cache only certain parts of a page? [/h3]
