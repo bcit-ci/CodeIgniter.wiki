@@ -16,9 +16,9 @@ application>controllers>asset_controller.php
 application>libraries>Assets.php
 [/b]
 
-[h3]
+[b]
 And then just add in a simple route in our application>config>routes.php file.
-[/h3]
+[/b]
 
 [code]
 $route["asset/:any"] = "asset_controller/index";
