@@ -43,7 +43,7 @@ And in your view file load the FCKeditor using the following:
 [/code]
 
 
-That's it! Hope this help.
+That's it! Hope this helps.
 
 -Ralph
 The Seventh Letter
