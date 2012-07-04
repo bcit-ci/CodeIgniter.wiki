@@ -227,13 +227,13 @@ class Recaptcha {
 [/code]
 
 view:[code]
-&lt;script type="text/javascript" src="&lt;?= $server ?&gt;/challenge?k=&lt;?= $key . $errorpart?&gt;"&gt;&lt;/script&gt;
 
 &lt;script type="text/javascript"&gt;
   var RecaptchaOptions = { 
     theme:"&lt;?= $theme ?&gt;"
   };
 &lt;/script&gt;
+&lt;script type="text/javascript" src="&lt;?= $server ?&gt;/challenge?k=&lt;?= $key . $errorpart?&gt;"&gt;&lt;/script&gt;
 
 <noscript>
         &lt;iframe src="&lt;?= $server ?&gt;/noscript?k=&lt;?= $key.$errorpart ?&gt;" height="300" width="500" frameborder="0"&gt;&lt;/iframe&gt;<br/>
