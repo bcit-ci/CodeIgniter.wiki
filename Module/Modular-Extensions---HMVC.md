@@ -7,74 +7,6 @@ HMVC stands for Hierarchical Model View Controller.
 
 Module Controllers can be used as normal Controllers or HMVC Controllers and they can be used to help you build view partials.
 
-[h3]Modular Extensions installation[/h3]
- 1) Start with a clean CI install.
-
- 2) Set $config['base_url'] correctly for your installation.
-
- 3) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
-
- 4) Drop Modular Extensions libraries into application/libraries (and in version 4.2 only application/helpers directories)  as specified.
-
- 5) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter 
-
- 6) Create module directory structure application/modules/welcome/controllers.
-
- 7) Move controller application/controllers/welcome.php to application/modules/welcome/controllers/welcome.php.
-
- 8) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
-
- 9) Create directory application/modules/welcome/views.
-
-10) Move view application/views/welcome_message.php to application/modules/welcome/views/welcome_message.php
-
-11) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter 
-
-You now have a running Modular Extensions installation.
-
-[b]Installation Guide Hints:[/b]
--Steps 1-3 tell you how to get a standard CI install working - if you have a clean/tested CI install, skip to step 4.
-
--Steps 4-5 show that normal CI still works after installing ME - it shouldn't interfere with the normal CI setup.
-
--Steps 6-8 show ME working alongside CI - controller moved to the ME "welcome" module, the view file remains in the CI application/views directory - ME can find module resources in several places, including the application directory.
-
--Steps 9-11 show ME working with both controller and view in "welcome" module - there should be no files in the application/controllers or application/views directories.
-
-
-[h3]FAQ[/h3]
-
-[b]Q. What are modules, why should I use them? [/b]
-
-A. [url]http://en.wikipedia.org/wiki/Module[/url] 
-
-[b]Q. What is Modular HMVC, why should I use it? [/b]
-
-A. Modular HMVC = Multiple MVC triads 
-
-
-This is most useful when you need to load a view and its data within a view. Think about adding a shopping cart to a page. The shopping cart needs its own controller which may call a model to get cart data. Then the controller needs to load the data into a view. So instead of the main controller handling the page and the shopping cart, the shopping cart MVC can be loaded directly in the page. The main controller doesn’t need to know about it, and is totally isolated from it. 
-
-
-In CI we can’t call more than 1 controller per request. Therefore, to achieve HMVC, we have to simulate controllers. It can be done with libraries, or with this “Modular Extensions HMVC” contribution. 
-
-
-The differences between using a library and a “Modular HMVC” HMVC class is: 
-1) No need to get and use the CI instance within an HMVC class 
-2) HMVC classes are stored in a modules directory as opposed to the libraries directory. 
-
-
-[b]Q. Is Modular Extensions HMVC the same as Matchbox? [/b]
-
-A. Yes and No. Like Matchbox, ME makes modules "portable" to other installations. For example, if you make a nice self-contained model-controller-view set of files you can bring that MVC into another project by copying just one folder - everything is in one place instead of spread around model, view and controller folders.
-
-
-Modular HMVC means modular MVC triads. Matchbox and Modular Extensions allows related controllers, models, libraries, views, etc. to be grouped together in module directories and used like a mini application. But, ME goes one step further and allows those modules to "talk" to each other. You can get controller output without having to go out through the http interface again.
-
-
-[color=red][b]Note:[/b][/color]
-You can find more FAQ at the wiki page [[Modular Extensions - FAQ]]
-
 [h3]Features:[/h3]
 
 All controllers can contain an $autoload class variable, which holds an array of items to load prior to running the constructor. This can be used together with module/config/autoload.php, however using the $autolaod variable only works for that specific controller. 
@@ -100,9 +32,7 @@ Download new version 5.2: [[File:modular_extensions_5201.zip]] (PHP5 only)
 Download version 4.3: [[File:modular_extensions_4304.zip]] 
  
  
-[h3]Version 5.1[/h3]
-ME 5.1 has undergone some major changes in codebase, since version 4.2
- 
+[h3]Notes[/h3]
  
 modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. 
 ie: modules::run('module/controller/method', $...).
@@ -149,6 +79,68 @@ On your view-file:
 If you want to specify the language of the language-file you are going to use, you can alter the first line in something like:
 [code]$this->load->language('home','english');[/code]
  
+[h3]Modular Extensions installation[/h3]
+ 1) Start with a clean CI install.
+
+ 2) Set $config['base_url'] correctly for your installation.
+
+ 3) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
+
+ 4) Drop Modular Extensions libraries into application/libraries (and in version 4.2 only application/helpers directories)  as specified.
+
+ 5) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter 
+
+ 6) Create module directory structure application/modules/welcome/controllers.
+
+ 7) Move controller application/controllers/welcome.php to application/modules/welcome/controllers/welcome.php.
+
+ 8) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
+
+ 9) Create directory application/modules/welcome/views.
+
+10) Move view application/views/welcome_message.php to application/modules/welcome/views/welcome_message.php
+
+11) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter 
+
+You now have a running Modular Extensions installation.
+
+[b]Installation Guide Hints:[/b]
+-Steps 1-3 tell you how to get a standard CI install working - if you have a clean/tested CI install, skip to step 4.
+
+-Steps 4-5 show that normal CI still works after installing ME - it shouldn't interfere with the normal CI setup.
+
+-Steps 6-8 show ME working alongside CI - controller moved to the ME "welcome" module, the view file remains in the CI application/views directory - ME can find module resources in several places, including the application directory.
+
+-Steps 9-11 show ME working with both controller and view in "welcome" module - there should be no files in the application/controllers or application/views directories.
+
+[h3]FAQ[/h3]
+
+[b]Q. What are modules, why should I use them? [/b]
+
+A. [url]http://en.wikipedia.org/wiki/Module[/url] 
+
+[b]Q. What is Modular HMVC, why should I use it? [/b]
+
+A. Modular HMVC = Multiple MVC triads 
+
+This is most useful when you need to load a view and its data within a view. Think about adding a shopping cart to a page. The shopping cart needs its own controller which may call a model to get cart data. Then the controller needs to load the data into a view. So instead of the main controller handling the page and the shopping cart, the shopping cart MVC can be loaded directly in the page. The main controller doesn’t need to know about it, and is totally isolated from it. 
+
+In CI we can’t call more than 1 controller per request. Therefore, to achieve HMVC, we have to simulate controllers. It can be done with libraries, or with this “Modular Extensions HMVC” contribution. 
+
+The differences between using a library and a “Modular HMVC” HMVC class is: 
+1) No need to get and use the CI instance within an HMVC class 
+2) HMVC classes are stored in a modules directory as opposed to the libraries directory. 
+
+[b]Q. Is Modular Extensions HMVC the same as Matchbox? [/b]
+
+A. Yes and No. Like Matchbox, ME makes modules "portable" to other installations. For example, if you make a nice self-contained model-controller-view set of files you can bring that MVC into another project by copying just one folder - everything is in one place instead of spread around model, view and controller folders.
+
+Modular HMVC means modular MVC triads. Matchbox and Modular Extensions allows related controllers, models, libraries, views, etc. to be grouped together in module directories and used like a mini application. But, ME goes one step further and allows those modules to "talk" to each other. You can get controller output without having to go out through the http interface again.
+
+[color=red][b]Note:[/b][/color]
+You can find more FAQ at the wiki page [[Modular Extensions - FAQ]]
+
+
 [h3]Issues[/h3]
 Do not use the [b]MY_Controller[/b] extension in your application/libraries directory. This will cause CodeIgniter to bypass loading Modular Extensions and modules will not function. If you need to run methods in a base controller define them in another module controller and use the controller autoload functionality.
  
