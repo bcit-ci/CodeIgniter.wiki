@@ -3,10 +3,12 @@
 Download [[File:AU.zip]]
 
 
-[h3]Introduction[/h3]
+### Introduction
+
 The user authorization system that handles login and registration of users. It uses a configuration database table to store user information and stores minimal information in the session. Work correct in CI 1.6.3
 
-[h3]Features[/h3]
+### Features
+
 * Login/logout/change password functionality.
 * Registration, with/without e-mail activation.
 * Check page permission for user, user group or user role.
@@ -19,7 +21,8 @@ The user authorization system that handles login and registration of users. It u
 * Auto-create tables, if it not exist in database. 
 * Non replace you files.
 
-[h3]Requires and installation:[/h3]
+### Requires and installation:
+
 1. Check for line in "system/application/config/autoload.php"
 ```php
 $autoload['libraries'] = array('database', 'session');

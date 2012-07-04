@@ -1,6 +1,7 @@
 [[Category:Libraries::Message]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 This is version 2 of a library I wrote a while back.  The first one supported only success, error, notice and warning messages, as well as message groups, but this new library supports anything you want.  It's a complete rewrite, much more efficient (about a quarter of the original code).
 
 You can set a message to appear on the current page, or on the next page, such as after a redirect.
@@ -12,23 +13,28 @@ You can set an HTML wrapper around the messages, this is useful if you want to u
 [b]v2.1[/b]
 Added the ability to get an array of messages, in case you don't want to echo them.
 
-[h3]Requirements:[/h3]
+### Requirements:
+
 Requires:
 * Sessions - If you set a message to appear on the next page, such as after a redirect, it requires a session.
 
-[h3]Usage:[/h3]
+### Usage:
+
 
 Use of the Message system is quite minimal:
 
-[h4]Load/Autoload Libraries[/h4]
+#### Load/Autoload Libraries
+
 ```php
 
 $this->load->library('message');
 
 ```
 
-[h4]Examples[/h4]
-[h3]Setting a Message[/h3]
+#### Examples
+
+### Setting a Message
+
 ```php
 
 // an error
@@ -42,7 +48,8 @@ $this->message->set('Your subscription has been received.', 'success', TRUE, 'ne
 
 ```
 
-[h3]Retreiving Messages and Outputting as HTML[/h3]
+### Retreiving Messages and Outputting as HTML
+
 In your View:
 ```php
 
@@ -112,7 +119,8 @@ $message = $this->message->get(FALSE, 'newsletter');
 
 ```
 
-[h2]Library 'Message.php'[/h2]
+## Library 'Message.php'
+
 Put this in your /application/libraries/ folder:
 ```php
 

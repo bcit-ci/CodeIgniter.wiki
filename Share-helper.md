@@ -4,7 +4,8 @@ Download with example from [url]http://mrak7.com/download/CI/share-helper.zip[/u
 
 p.s. sorry for wiki parser, [removed] some code ;-)
 
-[h3]Source[/h3]
+### Source
+
 ```php
 
 &lt;?php
@@ -158,7 +159,8 @@ DOT;
 
 ```
 
-[h3]Example[/h3]
+### Example
+
 ```php
 
 &lt;?

@@ -1,4 +1,5 @@
-[h3]1. Download Doctrine into the application/libraries folder.[/h3]
+### 1. Download Doctrine into the application/libraries folder.
+
 
 ```php
 
@@ -16,7 +17,8 @@ system/application/libraries/doctrine/lib/Doctrine/
 
 ```
 
-[h3]2. Add the config file[/h3]
+### 2. Add the config file
+
 
 Create a new file in `system/application/config/` named `doctrine.php`. This file should contain the following:
 
@@ -43,7 +45,8 @@ Doctrine_Manager::getInstance()->setAttribute(Doctrine::ATTR_VALIDATE, Doctrine:
 
 This is pieced together from the sandbox example and uses the default MAMP database settings. You'll probably need to change at least the MySQL settings but possibly the paths as well. Additionally if you plan on using the CLI then you'll want to replace out all instances of `APPPATH` with the full path.
 
-[h3]3. Install the custom loader[/h3]
+### 3. Install the custom loader
+
 
 In `system/application/libraries/` you'll need to edit `MY_Loader.php`. If the file doesn't exist create it with the following shell:
 
@@ -89,7 +92,8 @@ class MY_Loader extends CI_Loader {
 
 ```
 
-[h3]4. Using Doctrine[/h3]
+### 4. Using Doctrine
+
 
 Now that Doctrine is installed you'll have to set up your database tables and models manually. You can read the documentation and use the command line to automatically create things via YML. In effect you'll need something like the following in your models (you should be able to guess the MySQL table based on the hasColumn calls):
 
@@ -131,7 +135,8 @@ class Welcome extends Controller {
 
 ```
 
-[h3]5. Using Migrations[/h3]
+### 5. Using Migrations
+
 
 First you'll need to set up the command line interface of Doctrine by creating a file named `doctrine` in your `system/application/` directory. In it place the following code. ALSO, make sure you replaced out all instances of APPPATH in your `config/doctrine.php` with the full application path as noted above.
 

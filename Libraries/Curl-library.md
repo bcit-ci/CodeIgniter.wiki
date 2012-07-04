@@ -2,7 +2,8 @@
 
 This library was made to make using cURL in CodeIgniter a little easier. It handles the following:
 
-[h3]Features[/h3]
+### Features
+
 * POST/GET/PUT/DELETE requests over HTTP
 * HTTP Authentication
 * Follows redirects
@@ -11,16 +12,19 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 * Proxy support
 * Cookies
 
-[h3]Download[/h3]
+### Download
+
 [url]http://philsturgeon.co.uk/code/codeigniter-curl[/url]
 
-[h3]Examples[/h3]
+### Examples
+
 
 ```php
 $this->load->library('curl');
 ```
 
-[h4]Simple calls[/h4]
+#### Simple calls
+
 These do it all in one line of code to make life easy. They return the body of the page, or FALSE on fail.
 
 ```php
@@ -39,7 +43,8 @@ $this->curl->simple_post('http://example.com', array('foo'=>'bar'), array(CURLOP
 ```
 
 
-[h4]Advanced calls[/h4]
+#### Advanced calls
+
 
 These methods allow you to build a more complex request.
 

@@ -6,7 +6,8 @@ Paging Simplified is an alternative paging class that is easier to use than Code
 * GET query strings not supported
 * PHP5-only
 
-[h2]Link format[/h2]
+## Link format
+
 
 Links are in the format:
 
@@ -18,7 +19,8 @@ Here's another example:
 
 http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
 
-[h2]Example Controller Code[/h2]
+## Example Controller Code
+
 ```php
 
 $this->load->plugin('paging');
@@ -41,11 +43,13 @@ $this->load->view('items_view', $this->data);
 
 ```
 
-[h2]Customizing the links[/h2]
+## Customizing the links
+
 
 Paging Simplified will automatically use the tag configuration in your pagination.php config file if it is present. For more information on the tag configuration options, see the [url=http://codeigniter.com/user_guide/libraries/pagination.html]CodeIgniter User Guide[/url].
 
-[h2]Installation[/h2]
+## Installation
+
 
 Just copy/paste the following code and save it as [b]paging_pi.php[/b] in your [b]application/plugins[/b] folder. (I made this a plugin so I could us it as a static class rather than having it attached to [b]$this[/b].
 

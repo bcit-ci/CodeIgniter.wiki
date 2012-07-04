@@ -17,7 +17,8 @@ You need to perform the following steps to get this working:
 [b]5. Restart apache and test[/b]
 
 
-[h3]1. Create your .htaccess file[/h3]
+### 1. Create your .htaccess file
+
 
 Create a new file named .htaccess and put it in your web directory
 
@@ -84,7 +85,8 @@ Note: When using the above example on some systems it may be necessary to specif
 $config['uri_protocol'] = 'QUERY_STRING';
 ```
 
-[h3]2. Set $config['index_page']  to an empty string[/h3]
+### 2. Set $config['index_page']  to an empty string
+
 Open your ```php
 system/application/config/config.php
 ``` and find the line that assigns $config['index_page'] a value, usually:
@@ -100,7 +102,8 @@ $config['index_page'] = '';
 
 Save the file.
 
-[h3]3. Make sure your apache has mod_rewrite activated[/h3]
+### 3. Make sure your apache has mod_rewrite activated
+
 This means that the apache must be configured to load the mod_rewrite module (or it might have it compiled-in). For module inclusion, usually you have to look for a line like this in httpd.conf or a file loaded by it (hint: use some quick file search utility to grep files with lines containing 'rewrite' string):
 
 ```php
@@ -122,7 +125,8 @@ LoadModule rewrite_module modules/mod_rewrite.so
 
 If it is commented out (# in front), make sure to uncomment it and save the file. Checking if the corresponding module exists may be a good idea as well (but it usually does).
 
-[h3]4. Make sure apache accepts needed .htaccess directives[/h3]
+### 4. Make sure apache accepts needed .htaccess directives
+
 This means that apache is explicitly configured to allow .htaccess files to override those directives that you use in your .htaccess file from step 1. above.
 
 It seems to be sufficient if you add these two lines to your <Directory> section where you configure the document root for your CI application:
@@ -152,13 +156,15 @@ Allow from all
 
 ```
 
-[h3]5. Restart apache and test your application[/h3]
+### 5. Restart apache and test your application
+
 
 [b]Works? Congratulations![/b]
 
 Doesn't work? Ehrrr... well, do not give up; equip yourself with patience, double check all steps above and if it still does not work, post on the forum giving all details of your setup.
 
-[h3]How does URL rewriting work?[/h3]
+### How does URL rewriting work?
+
 ```php
 
 <IfModule mod_rewrite.c>
@@ -198,7 +204,8 @@ RewriteRule ^(.*)$ index.php/$1 [L]
 ```
 If RewriteCond conditions are met, this rule will be applied. It inserts index.php before the requested URI. The $1 represents the part of string enclosed by parentheses in left expression. The [L] means that this rule is the last one if rule is applied (thus stopping rewriting).
 
-[h2]Configuring mod_rewrite in the httpd.conf file[/h2]
+## Configuring mod_rewrite in the httpd.conf file
+
 
 The Apache mod_rewrite docs say [quote]While URL manipulations in per-server context are really fast and efficient, per-directory rewrites are slow and inefficient...[/quote]. If you have access to your httpd.conf file, you'll have better performance if you configure the rewrite rules in there.
 
@@ -212,7 +219,8 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
 </IfModule>
 ```
 
-[h2]Configuring mod_rewrite and virtual hosting with Apache 2.2[/h2]
+## Configuring mod_rewrite and virtual hosting with Apache 2.2
+
 
 ```php
 <VirtualHost *>
@@ -228,7 +236,8 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
 </VirtualHost>
 ```
 
-[h2]Apache 2.2 Shared Host .htaccess to protect application and system folders[/h2]
+## Apache 2.2 Shared Host .htaccess to protect application and system folders
+
 
 First, you will need to remove all .htaccess files from the system and application directories ( back them up just in case your hosting solution doesn't accept this method )
 

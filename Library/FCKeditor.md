@@ -1,6 +1,7 @@
 [[Category:Library::External]] | [[Category:Library::WYSIWYG]]
 
-[h2]Introduction[/h2]
+## Introduction
+
 The following explains how to incorporate FCKeditor using Code Igniter's 1.4x Libraries.
 
 Place your FCKeditor files in your CI base directory (in this example I've put the files under a folder called plugins). 
@@ -53,7 +54,8 @@ That's it! Hope this helps.
 -Slith
 Iron Eye / The Seventh Letter
 
-[h3]Update for CI 1.5[/h3]
+### Update for CI 1.5
+
 
 Since CI 1.5 works a bit different with libraries this is how you would do it in CI 1.5
 
@@ -124,7 +126,8 @@ $wysiwyg= $this->input->post('FCKEDITOR1');
 
 Update by shocki
 
-[h3]Update for CI 1.7[/h3]
+### Update for CI 1.7
+
 
 Few things you may wanna know when you're following the steps described as above:
 (1) Due to the change of CI's loader class, you have to load the fckeditor library this way:
@@ -149,7 +152,8 @@ function __construct( $array )
 
 updated by hSATAC@gmail.com
 
-[h3]Generating the FCKeditor HTML in the controller[/h3]
+### Generating the FCKeditor HTML in the controller
+
 
 An alternative approach is to call the function that generates the HTML for the rich-text editor from within your controller, and simply pass this through to your view file in the $data array:
 
@@ -166,7 +170,8 @@ $this->load->view('mypage', $data);
 
 ```
 
-[h3]TIP: Multiple editor instances on the same page[/h3]
+### TIP: Multiple editor instances on the same page
+
 
 To create multiple instances of the FCKeditor widget on a single page, the InstanceName property of the fckeditor object must be changed:
 
@@ -198,7 +203,8 @@ $second_box = $this->input->post('FCKEDITOR2');
 
 ```
 
-[h3]TIP: Avoiding 404s[/h3]
+### TIP: Avoiding 404s
+
 
 When you get an 404 error by trying to load the fck-editor. change:
 ```php
@@ -210,7 +216,8 @@ $this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';
 
 ```
 
-[h3]TIP: Config initialisation[/h3]
+### TIP: Config initialisation
+
 
 To use a config like the config initalisation for the pagination core Class add the following code to your fckeditor library which you created like above
 ```php
@@ -258,7 +265,8 @@ from now you can initialize your FCK-editor like this:
 
 Note: XSS filtering may result in an empty post being returned.
 
-[h3]TIP: crashing httpd when using .htaccess[/h3]
+### TIP: crashing httpd when using .htaccess
+
 
 I was having problems with a clean install while using a rewrite rule; whenever I tried to browse the uploads directory, the httpd process serving the request for the dir would crash.  There is a recursive call in filemanager/connectors/php/io.php CreateServerFolder() that appears to never exit.  On one occasion it did, so there is something odd going on in there.
 

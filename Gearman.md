@@ -1,4 +1,5 @@
-[h3]Note: Tested only on version 1.7.2[/h3]
+### Note: Tested only on version 1.7.2
+
 Library to implement gearman http://gearman.org/
 
 This is a very basic library and can be improved substantially

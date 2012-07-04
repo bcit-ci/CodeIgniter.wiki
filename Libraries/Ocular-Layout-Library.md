@@ -22,8 +22,10 @@ Here are a few of the features that it provides you, simply by installing the li
 11-28-07
 - Added remapping example
 
-[h2]How to use Ocular[/h2]
-[h3]Getting Started[/h3]
+## How to use Ocular
+
+### Getting Started
+
 
 First, extract and install the files into the proper directories. This should be apparent from the zip file, but a list of files is included at the bottom of these docs for your reference.
 
@@ -59,7 +61,8 @@ A sample application.php view file might look like this:
 ```
 
 
-[h3]The Blog Post view[/h3]
+### The Blog Post view
+
 
 The file [i]views/blog/posts.php[/i] might look something like this:
 
@@ -82,7 +85,8 @@ There are two important things to note from this. The first is that we’re usin
 
 This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named [i]views/blog/_post.php[/i].
 
-[h3]Inserting Stylesheets and Scripts[/h3]
+### Inserting Stylesheets and Scripts
+
 
 The following commands provide easy ways to insert scripts and stylesheets into your view.
 
@@ -92,7 +96,8 @@ The following commands provide easy ways to insert scripts and stylesheets into 
 
 Note: Both of the above functions generate code that helps to optimize your page load times. It does this by creating a link to the [i]assets[/i] controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
 
-[h3]Passing Data to Your Views[/h3]
+### Passing Data to Your Views
+
 
 Passing data into your views is easy. The data is stored in the [i]$this->ocular[/i] object and is automatically passed into the views during render.
 
@@ -100,11 +105,13 @@ Passing data into your views is easy. The data is stored in the [i]$this->ocular
 
 [b]get_view_data($name)[/b] Retrieves the contents of the variable named [i]$name[/i] that you set earlier. This won’t be needed very often, but it is here if you need it.
 
-[h2]Displaying your pages.[/h2]
+## Displaying your pages.
+
 
 In your controllers, instead of using [i]$this->load->view(‘view_name’)[/i] just call [i]$this->ocular->render();[/i] instead. If you want to use a different template for that page, just pass [i]path/to/layout[/i] into the function. For example, you might call [i]$this->ocular->render(‘admin’)[/i] for your admin pages.
 
-[h2]Auto Pages[/h2]
+## Auto Pages
+
 As of version 0.11, creating a number of static pages is a breeze. Let's say you want to create a series of help files for your site. First, build a controller called help.php. It just needs a few lines to automate it all for you:
 
 ```php
@@ -136,7 +143,8 @@ Now, just put the html partials that you want displayed for your help files in t
 
 So, if you had a [i]views/help/formatting.php[/i] file, it could be accessed by going to [i]http://your-site.com/help/formatting[/i]. 
 
-[h2]Remap Example[/h2]
+## Remap Example
+
 In the forums, I've often seen people trying to accomplish some magical routing that swaps the order of the id and function in the url. This might be for a users page where you want the url to look like: http://www.your-site.com/user/username/edit. That's fairly easy to fix with the _remap function, but causes a slight hiccup with Ocular. Using the same technique we used for static pages, we can make the magic work like this:
 
 ```php
@@ -164,7 +172,8 @@ function _remap($method) {
 
 Then, to use your username that you passed into your function, simply use the PHP func_get_args() function.
 
-[h2]Files[/h2]
+## Files
+
 
 The following files are included as a part of the library. The paths shown are where the files should be placed within your project.
 
@@ -188,7 +197,8 @@ The following files are included as a part of the library. The paths shown are w
 
 ```
 
-[h4]ToDo[/h4]
+#### ToDo
+
 
     * Make the render function work with controllers that are in subdirectories.
     * Provide the option to remove comments and whitespace from stylesheets and javascripts.

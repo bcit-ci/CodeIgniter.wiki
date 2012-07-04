@@ -1,6 +1,7 @@
 [[Category:Libraries]]
 
-[h3]Digg Style Pagination Library[/h3]
+### Digg Style Pagination Library
+
 
 The existing pagination class is sufficient, however, I wanted to produce digg-style pagination. 
 

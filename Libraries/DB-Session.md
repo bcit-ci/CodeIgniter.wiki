@@ -1,7 +1,8 @@
 Code Igniter bundles a session class, working with cookies. Unfortunately, this class stores session data directly inside the cookie, thus allowing the client to see and edit those data. Here is a replacement class that stores data in the database. 
 (note: the original Code Igniter Session class can use a database, but only for validation purposes. The actual data is stored in the cookie itself) 
 
-[h3]1/ Using the class[/h3]
+### 1/ Using the class
+
 
 This class works with the new CodeIgniter v1.4 ! (and 1.5)
 
@@ -19,7 +20,8 @@ $foo = $this->db_session->userdata('info');
 
 This class supports so called "flashdata" variables, which are variables that persist only for the next request. More information at [[Native_session]].
 
-[h3]2/ Configuration[/h3]
+### 2/ Configuration
+
 
 This class uses the same configuration directives than the original session class. So don't forget to set inside your 'config.php' :
 
@@ -35,7 +37,8 @@ $config['cookie_domain'] = "";
 $config['cookie_path'] = "/";
 ```
 
-[h3]3/ Database[/h3]
+### 3/ Database
+
 
 Here is the table schema needed by the new session class :
 
@@ -50,7 +53,8 @@ PRIMARY KEY (session_id)
 );
 ```
 
-[h3]4/ Installing the package[/h3]
+### 4/ Installing the package
+
 
 Just get the zip [[File:db_sessions.zip]] .
 
@@ -69,7 +73,8 @@ $autoload['libraries'] = array('database', 'db_session');
 
 For CI 1.5 the init_db_session.php files is not needed.  Simply rename the DB_Session.php file to Session.php and change the class name constructor function to Session. Then of course autoload or load session.
 
-[h3]5/ Inside working[/h3]
+### 5/ Inside working
+
 
 Using this class, the cookie only stores a unique session identifier. Everything else is matched from the database.
 
@@ -77,7 +82,8 @@ Using this class, the cookie only stores a unique session identifier. Everything
 
 [[Category:Contributions::Libraries::PHP]]
 
-[h3]6/ Issues[/h3]
+### 6/ Issues
+
 
 Some people report an issue where error messages are shown when this library is being used the first time. The error messages refer to the Filename: libraries/DB_session.php and include
 

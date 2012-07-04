@@ -1,17 +1,20 @@
 [[Category:Library::Template Engine]] | [[Category:Library::Community]]
-[h3]Introduction[/h3]
+### Introduction
+
 On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using codeigniter it is sometimes easier to rip. Than to learn. 
 
 When I started using CI I thought it would be easy to have only one view. But I never realised how many times you include a page into an other one. So it was time to create an solution  which will be help me out. Stop including and use the CI way!
 
-[h3]Features[/h3]
+### Features
+
 It is not very difficult what this class will do for you but it saves some time when you always want to create multi-view pages. The most important things what this lib will do for you are:
 
 - Get default views from the config file and put them together. 
 - Make it possible to use more themes. 
 
 
-[h3]Usage[/h3]
+### Usage
+
 It will be very easy to use this class. I will give you some examples to explain it.
 
 first we have to set some defaults in the config file. 
@@ -80,7 +83,8 @@ That's all fox.
 
 Ooh! I have forgotten something important. THE CODE of the LIB.
 
-[h3]Source[/h3]
+### Source
+
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 class Viewlib{

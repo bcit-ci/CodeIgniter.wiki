@@ -2,7 +2,8 @@
 
 If you have a standard "CRUD" aspect in your web application, you will probably realise that there is a very fine line between adding and editing. If this is the case, it makes sense to have a single View file that will handle the adding and editing of an item - empty fields when adding and fields populated from the database when editing. This allows you to have a single form which you only need to update once.
 
-[h3]How it works[/h3]
+### How it works
+
 
 When you call the [b]add[/b] or [b]edit/<id>[/b] functions of the controller, the [b]add[/b] view is loaded. If you call [b]edit/<id>[/b] however, the information for the item is retrived from the database and also passed to the view.
 
@@ -14,7 +15,8 @@ When your form is submitted to save the details, the validation runs, and when s
 
 Please take a look at the example controller, model and view code below to get a better idea of how this works.
 
-[h3]Controller[/h3]
+### Controller
+
 
 [b]/controllers/departments.php[/b]
 
@@ -92,7 +94,8 @@ function save(){
 ```
 
 
-[h3]Model[/h3]
+### Model
+
 
 [b]/models/departments_model.php[/b]
 
@@ -151,7 +154,8 @@ function Edit($id, $data){
 ```
 
 
-[h3]View[/h3]
+### View
+
 
 
 ```php
@@ -213,7 +217,8 @@ echo form_open(
 ```
 
 
-[h3]Field() function - Script[/h3]
+### Field() function - Script
+
 
 [b]/scripts/field.php[/b]:
 

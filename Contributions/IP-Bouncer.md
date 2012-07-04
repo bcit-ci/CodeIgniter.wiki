@@ -1,6 +1,7 @@
 [[Categories:Helpers]] | [[Categories:Helpers::Community]]
 
-[h4]IP Bouncer[/h4]
+#### IP Bouncer
+
 
 This helper function, written by [url=http://www.twitter.com/seangates]Sean Gates[/url], allows you to easily restrict a controller, or method, by a visitor's IP address.
 

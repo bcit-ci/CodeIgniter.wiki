@@ -1,10 +1,12 @@
 [[Category:Library::External]] | [[Category:Library::Xajax]]
-[h3]Introduction[/h3]
+### Introduction
+
 How to install Xajax on codeigniter in 9 steps.
 
 After trying to install Xajax newest version in CI and found a view articles here and on other website that described the process and I did find it a little confusing, so I decide to document my step and tried it a few times before posting here. Also note that this is a combination of explanations that I found here and on other websites. So this is what I did.
 
-[h3]Installation[/h3]
+### Installation
+
 [b]1.[/b]Download the latest version on [url=http://www.xajaxproject.org/]Xajax[/url].
 [b]2.[/b]After unzipping the downloaded folder, move all files and sub folders under folder [b]xajax_core/[/b] to [b]/application/libraries[/b]
 [b]3.[/b]Rename the file [b]xajax.inc.php[/b] to [b]xajax.php[/b] to look more like a codeigniter file.
@@ -80,7 +82,8 @@ class Testxajax extends Controller
 ```     
 [b]9.[/b] And you are done you should be able to view a working example of xajax.
 
-[h3]Notes[/h3]
+### Notes
+
 The other folders under the zip folder that you downloaded from the xajax website are optional. If you do decide to use them copy and place them under you root folder and do not forget to add them in your .htaccess rule if you use mod_rewrite.
 
 If anyone has a better method please update this posting, try to keep in simple so replication under different environments can be done without a lot of hassle.

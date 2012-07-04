@@ -1,11 +1,13 @@
 [[Category:Extensions]] | [[Category:Extensions::HMVC]]
-[h3]HierarchicalMVC[/h3]
+### HierarchicalMVC
+
 
 HierarchicalMVC makes CodeIgniter modular. The idea behind an hmvc is that controllers can now be used to help you build view partials. Modules here are groups of independent CI controllers that can be dropped into CodeIgniter applications (be it directly in other controllers or views).
 
 HMVC stands for Hierarchical Model View Controller.
 
-[h3]Background[/h3]
+### Background
+
 
 When developing a web application often comes the need to create individual modules without adding further complexity to the page controller, like menus. I have a set of menus that are created form the database. One approach into solving this problem is to add code on every controller (or into a library method or helper) to create the menu structure and pass it to a view.
 
@@ -16,13 +18,15 @@ One solution would be to use [[Modular_Extensions_-_HMVC]]. The idea of the Hier
 
 Another solution would be to use a dedicated page/controller that just outputs the menu and then use the [[Fragment_Caching]] to load the menu. This method is very clean and simple to use. The problems I found with this approach is that it takes way more time to do an http local request than recreate the menu all the time. Even if it's a slow method it helps a lot at the way you structure the entire web application, and (in my opinion) helping in using a modular approach on MVC pattern.
 
-[h3]HierarchicalMVC Features[/h3]
+### HierarchicalMVC Features
+
 
 * Very simple to set up (only one library class) and to use (as easy as [[Fragment_Caching]])
 * Permits loading of modules/view partials that use controllers
 * Makes use of fast caching when the called controller is set up to use caching
 
-[h3]Installing and Using HierarchicalMVC[/h3]
+### Installing and Using HierarchicalMVC
+
 
 To install HierarchicalMVC, just add the HierarchicalMVC.php file provided below in [b]application/libraries[/b]
 To use the library, just load and call the controller with it's parametters as you would normally do in the browser url:
@@ -170,7 +174,8 @@ class HierarchicalMVC extends CI_Loader
 
 ```
 
-[h3]HierarchicalMVC Speed[/h3]
+### HierarchicalMVC Speed
+
 
 So how fast is it and what are the performance drawbacks?
 To get an idea on the speed improvements that this library could bring over the [[Fragment_Caching]] approach I downloaded CI 1.7.3 and while in the default controller I made some benchmarks using ab command in Ubuntu Linux (ApacheBench) on my laptop:

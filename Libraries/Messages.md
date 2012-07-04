@@ -1,6 +1,7 @@
 [[Category:Libraries::Messages]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 This is a library inspired by (but not derived from) the Horde Notification [url=http://www.horde.org/] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels:
 
 * success - a successful event has take place
@@ -8,15 +9,18 @@ This is a library inspired by (but not derived from) the Horde Notification [url
 * warning - a warning about something
 * error - an error has occurred
 
-[h3]Requirements:[/h3]
+### Requirements:
+
 Requires:
 * Sessions - The messages are stored in the user's session data, so this is needed.
 
-[h3]Usage:[/h3]
+### Usage:
+
 
 Use of the Message system is as easy as calling the [b]add()[/b] method as follows:
 
-[h4]Load/Autoload Libraries[/h4]
+#### Load/Autoload Libraries
+
 ```php
 
 $this->load->library('session');
@@ -24,8 +28,10 @@ $this->load->library('messages');
 
 ```
 
-[h4]Examples[/h4]
-[h3]Adding a Message[/h3]
+#### Examples
+
+### Adding a Message
+
 ```php
 
 // an error
@@ -43,7 +49,8 @@ $this->messages->add('You are not logged in.', 'warning');
 
 ```
 
-[h3]Retrieving Messages and Outputting as HTML[/h3]
+### Retrieving Messages and Outputting as HTML
+
 In your Controller:
 ```php
 
@@ -117,7 +124,8 @@ endif;
 
 ```
 
-[h2]Library 'Messages.php'[/h2]
+## Library 'Messages.php'
+
 Put this in your /application/libraries/ folder:
 ```php
 

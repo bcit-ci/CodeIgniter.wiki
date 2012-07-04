@@ -23,7 +23,8 @@ $obj->tinyajax->setRequestType('post');
 ?&gt;
 ```
 
-[h3]Example of use[/h3]
+### Example of use
+
 A simple multiplication example. Here is the Controller.
 ```php
 &lt;?php
@@ -68,7 +69,8 @@ And here is the ajax_multiply.php views file:
 &lt;/html&gt;
 ```
 
-[h3]Example with Behavior[/h3]
+### Example with Behavior
+
 Add this code to the controller:
 ```php
     

@@ -60,7 +60,8 @@ $this->richmail->send();
 
 * It does not currently appear to support two inline images with the same name correctly - solve this by making sure all images have unique filenames.
 
-[h3]Updated to work with CodeIgniter 1.5.3[/h3]
+### Updated to work with CodeIgniter 1.5.3
+
 This is the same Richmail class but updated to work with Code Igniter 1.5.3
 [[File:MY_Email.zip]]
 

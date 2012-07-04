@@ -14,23 +14,29 @@ Code Igniter v1.5.0
 
 MySQL
 
-[h5]Yahoo! User Interface Library[/h5]
+##### Yahoo! User Interface Library
+
  -  [url]http://developer.yahoo.com/yui/[/url]
  
-[h5]Jack Slocum's yui-ext extenstion for YUI[/h5]
+##### Jack Slocum's yui-ext extenstion for YUI
+
  - [url]http://yui-ext.com[/url]
  
-[h3]1.[/h3]
+### 1.
+
 I use the db_session library to handle my sessions, rather than the default CI sessions implementation. I am running a custom user authentication system that's still in development, and store data in my sessions that I wouldn't want stored client side.
 
-[h3]2.[/h3]
+### 2.
+
 I use the template library to handle my page display. I use two templates, one for full pages, and one for AJAX requests. 
 
-[h3]3.[/h3]
+### 3.
+
 The services_json library is a tool I use to convert php arrays into json for passing data to the front end. This could also be used for decoding json data if you wish to use json to pass back and forth between the front end and back end. So far I haven't gone this route, because using POST is just as functional, and of course gives immediate access to the CI Validation system without any customization.
 
 
-[h3]So, how does all this work?[/h3]
+### So, how does all this work?
+
 
 First, I've stored my css and javascript off the route of the site. webroot/css, webroot/js. I have set up my .htaccess file to allow access to these folders as follows.
 ```php

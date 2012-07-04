@@ -1,11 +1,13 @@
 [[Category:Library::Template Engine]] | [[Category:Library::Community]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 This library provides you with a view object in which to build your page views from partials (blocks). The view object is available to controllers and models in your application to store data and add partials as needed.
 
 Unlike other libraries and the native CI view loader, this view object does not create HTML until you use the render() method.
 
-[h3]Source[/h3]
+### Source
+
 ```php
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -120,9 +122,11 @@ class View
 
 ```
 
-[h3]Usage[/h3]
+### Usage
 
-[h4]Example usage in controller[/h4]
+
+#### Example usage in controller
+
 ```php
 $this->load->library('view');         // or autoload
 
@@ -146,7 +150,8 @@ $this->view->render();               // create the view or
 $example = $this->view->render(TRUE) // assign to a variable
 ```
 
-[h4]Example usage in layout using partials[/h4]
+#### Example usage in layout using partials
+
 ```php
 &lt;?php $header->render(); ?&gt;
 

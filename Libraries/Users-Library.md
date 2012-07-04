@@ -1,13 +1,15 @@
 After pulling my hair out in frustration with the state of some of the User [strike]Authorization[/strike] Authentication libraries available for Code Igniter, I decided to write my own.
 
-[h3]Installation[/h3] 
+### Installation
+ 
 [[File:Users_0.5.zip]]
 
 Place the Users.php file inside of your system/application/library/ folder.
 
 You also need the [[Db_session]] library installed.
 
-[h3]Database[/h3]
+### Database
+
 ```php
 
 CREATE TABLE `users` (
@@ -29,7 +31,8 @@ CREATE TABLE `users` (
 
 ```
 
-[h3]Usage[/h3]
+### Usage
+
 As with all Code Igniter libraries, you must load it before you use it.
 ```php
 $this->load->library('users');
@@ -127,7 +130,8 @@ echo $this->users->user;
 
 
 
-[h3]Sample Controller[/h3]
+### Sample Controller
+
 ```php
 
 &lt;?php

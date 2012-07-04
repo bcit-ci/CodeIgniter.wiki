@@ -58,5 +58,6 @@ write_file&#40;&#41;
 ``` above.
 
 
-[h3]Related[/h3]
+### Related
+
 - [url=http://codeigniter.com/news/codeigniter_community_voice_generating_pdf_files_using_codeigniter/ ]Generating PDF files using CodeIgniter[/url] by Chris Monnat from CodeIgniter Community Voice

@@ -18,7 +18,8 @@ To get PDO and SQLite3 working, I suppose one could copy the SQLite2 driver, ren
 
 So, for now, there is no real CodeIgniter PDO SQLite3 support!  CodeIgniter is often billed as a 'help', when appropriate; for PDO-SQLite one may be better off 'dialing direct'.
 
-[h2] CodeIgniter PDO SQLite3 quick setup [/h2]
+##  CodeIgniter PDO SQLite3 quick setup 
+
 
 Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]. 
 
@@ -45,7 +46,8 @@ Re-start the web server e.g. Apache.
 That's it for the setup.  The rest of this article explains the derivation of the above files and includes some getting started ideas.
 
 
-[h2] PDO SQLite3 driver for CodeIgniter v.1.7.x [/h2]
+##  PDO SQLite3 driver for CodeIgniter v.1.7.x 
+
 
 This driver found on russian CI forum.
 
@@ -79,7 +81,8 @@ $db['default']['dbdriver'] = 'pdo';
 Enjoy.
 
 
-[h3] Introduction [/h3]
+###  Introduction 
+
 
 PHP5 core now includes the SQLite (file-based) database and PDO (PHP Data Objects) database interface layer.
 
@@ -99,7 +102,8 @@ The SQLite.org documentation is sketchy.
 
 [strong]"Learning PHP Data Objects" by Dennis Popel [/strong] is full of PDO examples, including MVC implementation in Chapter 7.  Most examples are rendered for MySQL, SQLite and PostgreSQL.
 
-[h3] When to use (and not use) SQLite [/h3]
+###  When to use (and not use) SQLite 
+
 
 Communicating, directly, with a file or memory locks the entire file or memory location. Since SQLite is file or memory based, it is [strong] not [/strong] suitable for cross-network, client-server architecture; so, SQLite would not be suitable for high-volume, high-contention (e.g. transaction) sites.  However, calling SQLite from server-side code (e.g. from PHP on the [strong] same [/strong] box as the Apache web server i.e. NOT across a network) works Great ... and is [strong] F A S T[/strong].
 
@@ -109,7 +113,8 @@ Because an SQLite in-memory database is bundled with its creation process (the P
 
 SQLite has <strong> No </strong> user access control - other than file system permissions.
 
-[h3]CodeIgniter PDO SQLite Implementation[/h3]
+### CodeIgniter PDO SQLite Implementation
+
 
 SQLite3 [strong]requires[/strong] the PHP5 PDO database interface drivers; ```php
 extension=php_pdo.dll
@@ -118,7 +123,8 @@ extension=php_pdo.dll
 extension=php_pdo_sqlite.dll
 ``` must be un-commmented in PHP.ini.  
 
-[h4] A 'gotcha' to look out for - Windows Only [/h4]
+####  A 'gotcha' to look out for - Windows Only 
+
 
 This code is great, but a thing to look out for for any 'newbs' to PHP/CodeIgniter/Sqlite3/PDO(like myself)...
 

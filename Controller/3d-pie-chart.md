@@ -8,14 +8,17 @@ This library is an implementation of the [url=http://www.peters1.dk/webtools/php
 * Allows TTF fonts in the labels (optional)
 * Handles direct stream output or save to file
 
-[h3]Requirements[/h3]
+### Requirements
+
 * GD 2.0.1 or later
 * PNG Support
 
-[h3]Output[/h3]
+### Output
+
 [[Image:3d-pie-chart.png]]
 
-[h3]Controller[/h3]
+### Controller
+
 ```php
 $this->load->library('piechart');
 
@@ -43,5 +46,6 @@ $layout['body'] .= '<img src="webroot/images/reports/'.$hash.'.png">';
 $this->load->view('layout', $layout);
 ```
 
-[h3]Download[/h3]
+### Download
+
 [[File:Piechart.zip]]

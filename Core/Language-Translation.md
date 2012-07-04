@@ -10,7 +10,8 @@ On other pages:
 * [[/Language_Changes]]
 
 
-[h2]User Guide translations[/h2]
+## User Guide translations
+
 
 (order by country name)
 
@@ -30,7 +31,8 @@ On other pages:
 [strong]Turkish[/strong] (1.7.2) HTML - [url]http://www.codeigniter.gen.tr/user_guide[/url]
 
 
-[h2]Core Language translations[/h2]
+## Core Language translations
+
 
 The location of the language files are: /system/language
 
@@ -40,7 +42,8 @@ You can contribute to your own language. This way everybody can download the lat
 
 
 
-[h4][2.x.x] Live contribution[/h4]
+#### [2.x.x] Live contribution
+
 
 33 / 54 languages are 95% - 100% ready
 
@@ -64,7 +67,8 @@ You can contribute to your own language. This way everybody can download the lat
 
 
 
-[h4][1.x.x] Live contribution[/h4]
+#### [1.x.x] Live contribution
+
 
 20 / 21 languages 95% - 100% ready
 
@@ -74,7 +78,8 @@ You can contribute to your own language. This way everybody can download the lat
 
     When you send a contribute request, send the languages you want to edit.
 
-[h3]Version Language packs[/h3]
+### Version Language packs
+
 
 See also [[Category:Contributions::Languages]] for more language packs.
 
@@ -83,7 +88,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 
 
-[h4][1.7.2][/h4]
+#### [1.7.2]
+
 
 - BASQUE [[File:basque_1.7.2.zip]] (Ander Goñi, Danobat Group)
 
@@ -115,7 +121,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 
 
-[h4][1.7.0 - 1.7.1][/h4]
+#### [1.7.0 - 1.7.1]
+
 
 - CHINESE SIMPLIFIED [[File:chinese_simplified_1.7.0.zip]] (Lucas Lee)
 
@@ -166,7 +173,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 - TURKISH [[File:turkish_171_utf-8.zip]] (Fatih BAZMAN / fatigue (1.7.1)), (Note: UTF8 Encoded)
 
 
-[h4][1.6.0 - 1.6.3][/h4]
+#### [1.6.0 - 1.6.3]
+
 
 - BRAZILIAN / PORTUGUESE  (UTF-8)[url=http://www.iboletim.com.br/download/ci-pt-br-utf-8.zip]Português Brasil[/url] (translation: Matheus Bombonato, utf-8 encoding: Marcelo Oliveira)
 
@@ -220,7 +228,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 
 
-[h4][1.5.1 - 1.5.4][/h4]
+#### [1.5.1 - 1.5.4]
+
 
 - BULGARIAN [url]http://www.derekallard.com/img/post_resources/cilang_bulgarian.zip[/url]
 
@@ -257,7 +266,8 @@ Japanese version user guide is also available at: [url]http://userguide.cilab.in
 
 
 
-[h4][1.4.1][/h4]
+#### [1.4.1]
+
 
 - FRENCH [url]http://codeigniter.nouvelle-aire.net/[/url] (mEga)
 
@@ -265,7 +275,8 @@ Japanese version user guide is also available at: [url]http://userguide.cilab.in
 
 
 
-[h4][1.3.3][/h4]
+#### [1.3.3]
+
 
 - CHINESE [url]http://my.opera.com/yarco/homes/blog/chinese.tar.gz[/url] (by yarco)
 
@@ -277,7 +288,8 @@ Japanese version user guide is also available at: [url]http://userguide.cilab.in
 
 
 
-[h4][1.3][/h4]
+#### [1.3]
+
 
 - ITALIAN [url]http://www.rollcage.it/external/codeigniter/italian_1.3.zip[/url] (gyo)
 

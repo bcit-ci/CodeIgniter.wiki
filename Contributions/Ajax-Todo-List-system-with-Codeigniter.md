@@ -1,9 +1,11 @@
-[h3]Wiki Categories[/h3]
+### Wiki Categories
+
 [[Category:Ajax applications::Todo List]]
 [[Category:Contributions::Applications::Todo List]]
 [[Category:Tutorials::Todo List]]
 
-[h3]Full article[/h3]
+### Full article
+
 <p> <a href="http://www.okadadesign.no/blog/?p=518">Ajax Todo List system with Codeigniter Part 1</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=566">Ajax Todo List system with Codeigniter Part 2</a></p>
 <p><a href="http://www.box.net/shared/6bxtknv65b">Download Files Part 1</a></p>

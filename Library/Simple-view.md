@@ -2,12 +2,14 @@
 
 [color=red][b](abandoned code)[/b][/color]
 
-[h3]Introduction[/h3]
+### Introduction
+
 Looking at the other template libraries and the native CI way of displaying pages i didn't find anything that was easy to use and yet powerful enough to handle complex lay-outs.
 
 I didn't want to restrict developers to use a formatted file structure or a database. the only thing the library needs are the two library files and a config file.
 
-[h3]Updates[/h3]
+### Updates
+
 [em]13-10-2007[/em]
 For the 1.5 version i added controller support for partials and i removed the ci_replace function.
 
@@ -17,8 +19,10 @@ Having controller support there is no need to write placeholder strings in the c
 
 I have also renamed the view function and added another.
 
-[h3]The files[/h3]
-[h4]libraries/Simpleview.php[/h4]
+### The files
+
+#### libraries/Simpleview.php
+
 This is the main library file. The class methods:
 
 - [b]view[/b] (viewpage in 1.5) : which you use in the controllers to display the layout you want.
@@ -31,11 +35,13 @@ f
 -- [b]argumentless[/b] uri functions use : UriFunct-xxx|
 -- [b]session->userdata()[/b] use : SessionItem-xxx|
 
-[h4]libraries/MY_Config[/h4] 
+#### libraries/MY_Config
+ 
 This file contains one method that is used in the main library file:
 - [b]items[/b] : it looks for similar named variables in the config array using a regular expression
 
-[h4]config/simpleview.php[/h4]
+#### config/simpleview.php
+
 This file holds all the configuration variables.The variable names are divided into sections using an underscore. 
 The variables are divided into three sections : page parts, general variables and partial variables
 
@@ -85,10 +91,12 @@ $config['var_layout_'.deepview.'_input1'] = '';
 $config['var_layout_'.deepview.'_input2'] = '';
 ```
 
-[h4]views/layout.php[/h4]
+#### views/layout.php
+
 As this master view file is defined as default in the library. For now the master view file can only be changed in the controllers. 
 
-[h3]Using the library[/h3]
+### Using the library
+
 I explained the use of the config file above so now we are going to explore how to view all that configuring on the website.
 
 In the config/autoload.php file add Simpleview to the libraries array and simpleview to the config array.
@@ -122,15 +130,18 @@ $parts['master'] = 'layout2';
 
 the $vars array is the first argument and the $parts array the second.
 
-[h3]Constraints[/h3]
+### Constraints
+
 - You can't use underscores in folder- and filenames
 
-[h3]To do[/h3]
+### To do
+
 - page caching
 - Add argument to the view method to automatically change the view files if someone has got a different status.
 - better controller support code
 
-[h3]Download[/h3]
+### Download
+
 1.5.0
 [[File:simpleview1.5.0.zip]]
 - controller partials support

@@ -1,6 +1,7 @@
 This page lists known issues with the Oracle Database Driver (and it's solution if possible).
 
-[h3]Connection Parameters[/h3]
+### Connection Parameters
+
 
 Not all of the parameters in [strong]application/config/database.php[/strong] are used as one might expect.  Namely, [strong]$db['default']['database'][/strong] isn't used at all.  The value used for [strong]$db['default']['hostname'][/strong] depends on whether the Oracle client's [strong]tnsnames.ora[/strong] file exists and contains information about the database to be used.  If the file exists and is configured for the intended database, this parameter should be set to the symbolic name.  Otherwise, it should be set to a single string of the connection parameters that [strong]tnsmames.ora[/strong] would normally contain.
 
@@ -18,10 +19,12 @@ $db['default']['dbdriver'] = 'oci8';
 
 In this case, the appropriate values need to be set for the [strong]HOST[/strong], [strong]PORT[/strong], and [strong]SID[/strong] keywords in the [strong]hostname[/strong] parameter.
 
-[h3]Different queries return the same results[/h3]
+### Different queries return the same results
+
 If you run two different queries in the same script you can run into the problem, that both queries return the same result.
 
-[h4]Example[/h4]
+#### Example
+
 ```php
 
 $this->load->database();
@@ -34,7 +37,8 @@ $result2 = $query2->result(); // Also returns Value of table 1
 
 ```
 
-[h4]Solution[/h4]
+#### Solution
+
 In file [strong]codeigniter/database/driver/oci8/oci8_driver.php[/strong] you should change the lines
 
 ```php

@@ -1,4 +1,5 @@
-[h3]useful php funciton helpers.[/h3]
+### useful php funciton helpers.
+
 
 ```php
 

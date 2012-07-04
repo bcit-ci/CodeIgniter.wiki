@@ -2,14 +2,16 @@ Wick is a library for CodeIgniter. It provides a method for loading and renderin
 
 [url=http://incendiary.googlecode.com/files/wick-0.91.zip]Download latest version of Wick[/url]
 
-[h3]Installation[/h3]
+### Installation
+
 Installation is easy as pie: Unzip the package and upload the Wick.php file to your application/libraries folder.
 
 Note: If you are running multiple applications from the same CodeIgniter installation which all use the library you may wish to upload the file to the system/libraries folder instead.
 
 Aaand you're done!
 
-[h3]Initialization[/h3]
+### Initialization
+
 First of all you will have to load the library. You can either load it manually in your controller constructor or choose to auto-load it instead.
 
 To initialize the class manually in your controller constructor, use the $this->load->library function:
@@ -18,7 +20,8 @@ $this->load->library('Wick');
 
 Once loaded, the controller loader will be available using: $this->wick->light
 
-[h3]Usage[/h3]
+### Usage
+
 The first (and only) parameter is the segments that lead to the controller and method you wish to call. Segments can be a string or an array.
 
 $this->wick->light('news/local/123');

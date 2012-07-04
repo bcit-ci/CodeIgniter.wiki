@@ -2,7 +2,8 @@
 
 Well guys, after long... here we go!
 
-[h2]CURRENT RELEASED VERSION: [url=http://www.4webby.com/freakauth/downloads.html]FreakAuth_light_1.1 - 2007-07-17[/url][/h2]
+## CURRENT RELEASED VERSION: [url=http://www.4webby.com/freakauth/downloads.html]FreakAuth_light_1.1 - 2007-07-17[/url]
+
 
 I released [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testing.
 
@@ -20,7 +21,8 @@ This release will be suitable for not extremely complex applications, where you 
 - registered users
 - guests
 
-[h2]FreakAuth_light includes:[/h2]
+## FreakAuth_light includes:
+
 --------------------------------------------
 [b]FRONTEND [/b]
 
@@ -53,7 +55,8 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 
 
 
-[h2]FAQ[/h2]
+## FAQ
+
 
 Q. How do i configure (tweak) freakauth?
 A. For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
@@ -64,7 +67,8 @@ A. For understanding how to customise your views, open the files in system/appli
 Q. After installing my home page redirects to freakauth, how do I change this?
 A. In config/routes.php you can change the default controller
 
-[h2]Some links to forum posts on specific problems[/h2]
+## Some links to forum posts on specific problems
+
 
 - [url=http://codeigniter.com/forums/viewreply/234239/]Allowing users to access their profiles[/url]
 - [url=http://codeigniter.com/forums/viewreply/232091/]Putting login in every sidebar menu[/url]
@@ -81,11 +85,13 @@ A. In config/routes.php you can change the default controller
 - [url=http://codeigniter.com/forums/viewreply/236357/]Creating profiles that can be viewed by users using FreakAuth[/url]
 - [url=http://codeigniter.com/forums/viewreply/245313/]Is there a way to change login to use email instead of username?[/url]
 
-[h2]RELATED PACKAGES[/h2]
+## RELATED PACKAGES
+
 
 [[ FreakAuth-Vanilla integration -an auth lib and a forum engine-]]
 
-[h2]COMMUNITY UPDATES (unstable)[/h2]
+## COMMUNITY UPDATES (unstable)
+
 
 [[Unstable Updates]]
 

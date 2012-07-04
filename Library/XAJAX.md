@@ -33,7 +33,8 @@ You also need to put xajax.js somewhere web-accessable, I used a top-level folde
 
 [b]Note: if you want to put this in your core codeigniter libraries path (ie, system/libraries and system/init), you should change [em]APPPATH[/em] to [em]BASEPATH[/em] in the above code.[/b]
 
-[h3]Example of use[/h3]
+### Example of use
+
 
 Here’s an example controller method showing it working:
 
@@ -63,7 +64,8 @@ class testxajax extends controller {
 
 For this example, you also need view called ‘template’ that echos $xajax_js in the head, and $content in the body. You'll have to modify the path in the getjavascript() call if you put xajax.js somewhere else.
 
-[h3]For those of you who don't want to define the function within the code..[/h3]
+### For those of you who don't want to define the function within the code..
+
 If you tried the example above but didn't like how you have to define the function "test_function" within the
 index() function, you can do that as well by just changing the line:
 ```php

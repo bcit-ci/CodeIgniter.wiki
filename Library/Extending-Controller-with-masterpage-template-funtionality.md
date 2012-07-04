@@ -1,5 +1,6 @@
 [[Category:Library::Controller]] | [[Category:Library::Community]]
-[h3]Introduction[/h3]
+### Introduction
+
 Since i started using the CI, I was searching a way to support master pages or master templates if you like to call it.
 When a view is loading, i would like the output to be displayed at a certain position of the master page.
 So i started building a library to do such a thing, when i realized that i had to write more code than before to load my template and all of its components. When i read about the [[_output method]] made me to think a more efficient way to add the functionality that i wanted.
@@ -7,15 +8,18 @@ I have created a MY_Controller class that extends the common Controller class, s
 My controllers now, that have to use this template system, just extends the MY_Controller class instead of extending the Controller class.
 With this way i was able to add even more common functionality for my controllers without have to write everytime a lot of code in each one of my controllers.
 
-[h3]Requirements[/h3]
+### Requirements
+
 CodeIgniter 1.6.x
 PHP 5
 
-[h3]Installation[/h3]
+### Installation
+
 Create a MY_Controller.php, insert the class that follows and store it in
 [b]APPPATH/libraries/[/b] folder
 
-[h3]Download[/h3]
+### Download
+
 [[File:MY_Controller_2.zip]]
 
 ```php
@@ -446,7 +450,8 @@ Create a file default.php insert the foolowing code and store it in [b]APPPATH/v
 
 ```
 
-[h3]Example[/h3]
+### Example
+
 
 A controller should look like this:
 ```php

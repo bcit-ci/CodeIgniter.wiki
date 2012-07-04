@@ -181,7 +181,8 @@ function t($line) {
 
 ```
 
-[h3]Notes[/h3]
+### Notes
+
 Added translation helper t() to the library.
  
 Use the $config['language'] value or $config['lang_abbr'] to determine the active language when loading your application or module.

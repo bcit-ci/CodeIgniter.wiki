@@ -1,6 +1,7 @@
 [[Category:Libraries::Language]]
 
-[h3]Language Files Builder[/h3]
+### Language Files Builder
+
 
 This utility class eases the process of translation management for CI language files. The goal is to centralize all translated items in one CSV file. This allows to keep a consistent baseline for translated data and to keep track (thanks to OpenOffice) of those who need to be translated (the blank columns) after a huge amount of change/improvement in your multilingual views.
 
@@ -16,7 +17,8 @@ Remove item;Retirer l'article;Remove item
 
 The first column name ([em]line[/em]) must be strictly respected.
 
-[h3]Note[/h3]
+### Note
+
 
 You have probably noticed that I do not prefix item names as recommended in the [url=http://www.codeigniter.com/user_guide/libraries/language.html]language[/url] manual page and that I extensively use spaces. In case of missing definition, it allows to display an [em]understandable[/em] (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
 
@@ -50,12 +52,14 @@ function i18n($p_Item, $p_Param = null) {
 ?&gt;
 ```
 
-[h3]Requirements[/h3]
+### Requirements
+
 
 * CI: tested on 1.5.3
 * PHP: tested on 5.2.1
 
-[h3]The library code[/h3]
+### The library code
+
 
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');

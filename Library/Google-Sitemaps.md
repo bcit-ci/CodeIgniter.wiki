@@ -1,19 +1,24 @@
 [[Category:Library::External]]  | [[Category:Library::Sitemap]]
 
-[h2]Introduction[/h2]
+## Introduction
+
 Hello CI coders,
 this is my first contribution to CI so please bare with me on this one.
 Ok, this is a plugin to help on your website SEO, it helps your create an autocompressed (.gz) sitemap for google or others search engines.
 This plugin is based in a class from [b]Svetoslav Marinov[/b]
 
-[h2]Requirements[/h2]
+## Requirements
+
 Google webmaster tools account
 
-[h2]Download[/h2]
+## Download
+
 [[File:google_sitemap_pi.zip]]
 
-[h2]Source[/h2]
-[h4]google_sitemap_pi.php[/h4]
+## Source
+
+#### google_sitemap_pi.php
+
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /** A class for generating simple google sitemaps
@@ -114,7 +119,8 @@ class google_sitemap_item
 ?&gt;
 ```
 
-[h2]Usage[/h2]
+## Usage
+
 Ok, so now we will create a controller to make the sitemap.xml.gz and ping google to let him know that there's a new sitemap on our website for him to fetch and update googlebot. Of course you can autoload the plugin, but in our example let's justkeep it simple.
  
 ```php

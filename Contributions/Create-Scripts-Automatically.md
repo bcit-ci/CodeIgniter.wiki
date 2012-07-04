@@ -1,5 +1,6 @@
 [[Category:Contributions::Applications::Database]]
-[h3]A Scripts Maker.[/h3]
+### A Scripts Maker.
+
 
 Hereby an application which creates scripts.
 Scripts to update and put new records in a database.

@@ -1,4 +1,5 @@
-[h3]Introduction[/h3]
+### Introduction
+
 
 This library has been provided by Leon Barrett (@leonbarrett) to provide a simple and clean way to interact with the PayPal NVP API. It builds upon concepts from the Code Igniter PayPal Library (v. 0.1) by [url=http://aroussi.com/ci/paypal_lib]http://aroussi.com/ci/paypal_lib[/url].
 
@@ -6,7 +7,8 @@ This library assumes that you have some prior knowledge of the PayPal API. More 
 
 It should be noted that this library isn't the magic answer to your PayPal solution, you will need to be comfortable with PHP, CI and the PayPal API!
 
-[h3]Contents[/h3]
+### Contents
+
 
 This package consists of the following files
 

@@ -1,4 +1,5 @@
-[h3] Introduction [/h3]
+###  Introduction 
+
 
 Filters allow you to execute code before, after or 'around' a controller; modifing a controllers execution path [b] without modifying the controller itself [/b]. Filters permit customization of an application to specific deployment requirements using CI hooks.
 
@@ -23,7 +24,8 @@ Pipe is the filter manager - it does all the rules matching and runs filters spe
 Filter is the base class for user defined filters. You should extend it to implement your own request interception logic.
 
 
-[h3] Naming conventions [/h3]
+###  Naming conventions 
+
 
 [b]Filter name[/b] used in config file should be written in lowercase. Examples: auth, xss_remove, force_login
 
@@ -32,7 +34,8 @@ Filter is the base class for user defined filters. You should extend it to imple
 [b]Filter class file name[/b] - the same like filter name with .php suffix. File should be located in system/application/filters/. Examples: auth.php, xss_remove.php, force_login.php
 
 
-[h3] How it works [/h3]
+###  How it works 
+
 
 Filter system is based on CI hooks. Initialization code is defined in hooks/filters/init.php. It contains factory function get_pipe() which returns Pipe singleton.
 
@@ -45,7 +48,8 @@ Each filter can define one or both filtering methods - before() and after(). The
 Note that if you use redirect() in the controller action or in the before() filter method, the after() method will [b] NOT [/b] be called.
 
 
-[h3] Request execution flow [/h3]
+###  Request execution flow 
+
 
 The diagram below shows the way the request is executed in CI with the filters system.
 
@@ -53,7 +57,8 @@ The diagram below shows the way the request is executed in CI with the filters s
 
 
 
-[h3] Example filters configuration [/h3]
+###  Example filters configuration 
+
 
 ```php
 
@@ -103,7 +108,8 @@ $filter['cache'][] = array('include', array('/news'), array('cache_timeout' => 1
 ```
 
 
-[h3] Filters installation [/h3]
+###  Filters installation 
+
 
 To enable the filter system you have to :
  - enable hooks in system/application/config/config.php (see below)
@@ -120,7 +126,8 @@ To enable the filter system you have to :
 Now, you are ready to go.
 
 
-[h3] Hooks configuration [/h3]
+###  Hooks configuration 
+
 
 You need to change your application config to enable hooks. Change the appropriate line in the system/application/config/config.php to:
 
@@ -164,7 +171,8 @@ $hook['post_controller'][] = array(
 ```
 
 
-[h3] Filter configuration file [/h3]
+###  Filter configuration file 
+
 
 Example filter configuration file &#40;system/application/config/filter.php&#41;:
 
@@ -192,7 +200,8 @@ $filter['auth'] = array('exclude', array('/', 'login/*'), array());
 ```
 
 
-[h3] Example filter [/h3]
+###  Example filter 
+
 
 Example filter (system/application/filters/test.php):
 
@@ -215,14 +224,16 @@ class Test_filter extends Filter {
 
 ```
 
-[h3] BUG [/h3]
+###  BUG 
+
 
 I've found a bug on the way filters are applied, [url=http://codeigniter.com/forums/viewthread/54842/]discussion[/url] is over here.
 
 [b]Temporary fix:[/b] [url]http://codeigniter.com/forums/viewthread/46009/P30/#270877[/url]
 
 
-[h3] Files [/h3]
+###  Files 
+
 
 The source code of Pipe, Filter and hook initialization can be found in the ZIP file below.
 

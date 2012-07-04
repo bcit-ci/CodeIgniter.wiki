@@ -1,6 +1,7 @@
 [[Category:Applications]]
 
-[h3]Projects using CodeIgniter (source code available)[/h3]
+### Projects using CodeIgniter (source code available)
+
 
 [b][url=http://www.pyrocms.com/]PyroCMS[/url][/b]
 PyroCMS is the CMS built for everyone: your clients, your designer and you - the developer. Built by some of the same people who maintain CodeIgniter, PyroCMS is always using the latest and greatest CodeIgniter features - even ones you don't know about yet.
@@ -42,7 +43,8 @@ An easy, flexible, empowering Content Management System for rapid development th
 [b][url=http://codefight.org]CODEFIGHT CMS[/url][/b]
 Simple multiple website manager.
 
-[h3]Projects using Code Igniter[/h3]
+### Projects using Code Igniter
+
 
 [b][url=http://www.thephpcode.com/]PHP Code Generator[/url][/b]
 The PHP Code generator generates PHP code for using with Codeigniter framework. The generator itself powered by Codeigniter.
@@ -119,7 +121,8 @@ Lanka matters is a real estate completely free website offers to deal with prope
 [b][url=http://www.athensmenu.gr/]AthensMenu[/url][/b]
 A website with reviews about restaurants in Athens, Greece.
 
-[h3]Work-in-progress projects using Code Igniter[/h3]
+### Work-in-progress projects using Code Igniter
+
 
 [b][url=http://lumberjackapp.com/]Lumberjack App[/url][/b] - A remote logging server which allows web apps to transmit logs for tracking and analyzing.
 
@@ -153,7 +156,8 @@ A website with reviews about restaurants in Athens, Greece.
 
 [b][url=http://www.buildtracks.com/]Tracks[/url][/b] - An add-on for Highrise CRM (37signals) that allows users to manage and forecast their sales pipeline. Currently in Alpha. Built and styled with JQuery Mobile for primary use on tablets and smart phones. Works on desktops too. CI version 2.1.0.
 
-[h3]Websites using Code Igniter[/h3]
+### Websites using Code Igniter
+
 
 [b][url=http://www.portaimprese.it]Portaimprese[/url][/b]. Directory site for companies in and around Rome based on CodeIgniter 2.0.
 
@@ -263,7 +267,8 @@ A website with reviews about restaurants in Athens, Greece.
 
 [b][url=http://dropatruthbomb.com]Truth Bomb![/url][/b]- Online poll/survey system that protects the anonymity of poll designer as well as respondents.
 
-[h3]Other Helpful Links[/h3]
+### Other Helpful Links
+
 
 [b][url=http://en.wikipedia.org/wiki/Social_media]Social Media[/url][/b] - media designed to be disseminated through social interaction
 

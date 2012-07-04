@@ -1,11 +1,13 @@
 [[Category:Libraries::Community]] | [[Category:Libraries::Forms]]
 [[Form To Table]]
-[h3]Introduction[/h3]
+### Introduction
+
 How about not having to create any tables around forms anymore?
 
 If you need help or even better have improvements let me know, please.
 [url=http://www.codeigniter.com/forums/viewthread/50690/]I watch this forum thread[/url]
-[h3]Usage[/h3]
+### Usage
+
 This will create a row with a single item and the key will be the heading:
 ```php
 $form['Group'] = '&lt;input type="text" name="group" /&gt;';
@@ -40,7 +42,8 @@ $data .= $this->table->form_table($form);
         $this->load->view('layout/blank', $data);
 }
 ```
-[h3]Source[/h3]
+### Source
+
 [b]/system/application/libraries/MY_Table.php[/b]
 ```php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -102,7 +105,8 @@ class MY_Table extends CI_Table {
 
 ?&gt;
 ```
-[h3]Example[/h3]
+### Example
+
 Here is one more sample with hidden fields and radio buttons:
 ```php
 function Form()

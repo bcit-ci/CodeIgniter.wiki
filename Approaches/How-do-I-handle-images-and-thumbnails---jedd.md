@@ -2,7 +2,8 @@
 
 
 
-[h2]Overview:[/h2]
+## Overview:
+
 
 I process all images as they are introduced to the system - that is, generating thumbnails, medium-sized, and perhaps retaining the original (full-size) image.
 
@@ -19,12 +20,14 @@ Notes to self:
 
 
  
-[h2]Approach (brief):[/h2]
+## Approach (brief):
+
 
  
  
-[h2]Approach (in detail):[/h2]
+## Approach (in detail):
 
 
 
-[h2]Discussion points[/h2]
+
+## Discussion points

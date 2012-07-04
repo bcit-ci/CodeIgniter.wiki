@@ -6,19 +6,22 @@ This class is a basic attempt at a permission system for CI. Basically keys are 
 To see this class in action, [url=http://www.haloweb.co.uk/blog/2009/03/the-halogy-screencasts-permissions/]view the screencast here[/url].
 
 
-[h2]How does it work?[/h2]
+## How does it work?
+
 
 Create a file in your libraries file called Permission.php and then copy the code below in to this file.
 
 Then in your controller you can use the example code below to control permissions for a user.
 
 
-[h2]What about the database?[/h2]
+## What about the database?
+
 
 The SQL is at the bottom of the page. You will need this.
 
 
-[h3]Library[/h3]
+### Library
+
 
 ```php
 
@@ -245,7 +248,8 @@ class Permission {
 
 ```
 
-[h3]Example Controller[/h3]
+### Example Controller
+
 
 ```php
 
@@ -300,7 +304,8 @@ class Example extends Controller {
 
 ```
 
-[h3]SQL[/h3]
+### SQL
+
 
 ```php
 

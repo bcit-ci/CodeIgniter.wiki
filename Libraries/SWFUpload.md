@@ -1,6 +1,7 @@
 [[Category:Libraries::External]] | [[Category:Libraries::Tranfsers]]
 
-[h3]SWFUpload with CI 1.5x.[/h3]
+### SWFUpload with CI 1.5x.
+
 SWFUpload is a small JavaScript/Flash library to get the best of both worlds. It features the great upload capabilities of Flash and the accessibility and ease of HTML/CSS. [url=http://swfupload.org/documentation/demonstration]See it in action[/url].
 * Upload multiple files at once by ctrl/shift-selecting in dialog
 * Javascript callbacks on all events
@@ -14,7 +15,8 @@ SWFUpload is a small JavaScript/Flash library to get the best of both worlds. It
 * Only display chosen filetypes in dialog
 * Queue uploads, remove/add files before starting upload
 
-[h3]Usage[/h3]
+### Usage
+
 In your view file, include the SWFUpload javascript file:
 ```php
 &lt;script type="text/javascript" src="jscripts/SWFUpload/mmSWFUpload.js"&gt;&lt;/script&gt;

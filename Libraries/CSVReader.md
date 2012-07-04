@@ -1,19 +1,22 @@
 [[Category:Libraries::CSV]]
 
-[h3]CSV Formatted Data Reader[/h3]
+### CSV Formatted Data Reader
+
 
 This is a utility class built to support my own strategy for multilingual and translation management as explained in the [url=http://www.codeigniter.com/Wiki/LangBuilder]LangBuilder[/url] entry.
 
 But I'm sure you'll find other kind of usage...
 
-[h3]Requirements[/h3]
+### Requirements
+
 
 * CI: tested on 1.6.2
 * PHP: tested on 5.2.9
 
 Updated to use the more reliable fgetcsv() native function in a php4 compatible way (not verified).
 
-[h3]The library code[/h3]
+### The library code
+
 
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');

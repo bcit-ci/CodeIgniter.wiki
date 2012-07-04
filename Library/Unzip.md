@@ -2,17 +2,20 @@
 
 Extract ZIP files in CodeIgniter without installing any PECL extensions for PHP.
 
-[h3]Download[/h3]
+### Download
+
 
 [url=http://bitbucket.org/philsturgeon/codeigniter-unzip/get/tip.zip]ZIP[/url], [url=http://bitbucket.org/philsturgeon/codeigniter-unzip/get/tip.tar.gz]GZ[/url], [url=http://bitbucket.org/philsturgeon/codeigniter-unzip/get/tip.tar.bz2]BZ2[/url] from [url=http://bitbucket.org/philsturgeon/]BitBucket[/url]
 
-[h3]Requirements[/h3]
+### Requirements
+
 
    1. PHP 5.1+
    2. CodeIgniter 1.6.x - 2.0-dev
    3. ZLib extension enabled
 
-[h3]Usage[/h3]
+### Usage
+
 
 ```php
 $this->load->library('unzip');

@@ -1,8 +1,10 @@
 [[Category:Contributions::Libraries::AMF]]
 
-[h3]This is a tutorial on how to implement Flash Remoting in CodeIgniter using the Zend Framework.[/h3]
+### This is a tutorial on how to implement Flash Remoting in CodeIgniter using the Zend Framework.
 
-[h3]Description:[/h3]
+
+### Description:
+
 Action Message Format(AMF) is a binary file format representing a serialized ActionScript object. The AMF file type is used throughout the Flash Player for data storage and data exchange. For example in the Flash Player AMF is used in SharedObjects, RemoteObjects, LocalConnection, ByteArray, RTMP, and all RPC operations. Some of the benefits of AMF include:
 
 [b]*File Size[/b] - AMF objects are very small and are compressed using zlib.
@@ -11,7 +13,8 @@ Action Message Format(AMF) is a binary file format representing a serialized Act
 
 AMF existed in ActionScript 2 and was just called AMF as of ActionScript 3 the AMF protocol has been updated and is referred to as AMF3. For historical reasons the original AMF format is now referred to as AMF0. One of the main upgrades to AMF3 is that the object is now zlib compressed for faster transfer do to the smaller file size and the additional of data types that were released with ActionScript 3.
 
-[h3]Author:[/h3]
+### Author:
+
 Matt Johnson
 Lead Interactive Developer
 Coolfire Media
@@ -19,12 +22,14 @@ St. Louis, MO USA
 E: [url=mailto:mjohnson@coolfiremedia.com]mjohnson@coolfiremedia.com[/url]
 W: [url=http://www.coolfiremedia.com]www.coolfiremedia.com[/url]
 
-[h3]The following components are needed to make this work:[/h3]
+### The following components are needed to make this work:
+
 1: CodeIgniter Installation
 2: The Zend Framework (minimal)
 3: Flash CS3 (Actionscript 3)
 
-[h3]Part 1: Download and integrate the Zend Framework[/h3]
+### Part 1: Download and integrate the Zend Framework
+
 [b](A)[/b] Start by visiting [url=http://framework.zend.com]framework.zend.com[/url] and download the current minimal package, which at the time of authoring is 1.7.2.  This will provide you with all the core components needed to implement AMF into your project.  Once unzipped you should create the following folder and copy over your Zend framework files.  Make sure the Zend package contains the AMF directory.
 
 ```php
@@ -100,7 +105,8 @@ class Apps
 
 ```
 
-[h3]Part 2: Load Zend AMF and create a Remoting Class[/h3]
+### Part 2: Load Zend AMF and create a Remoting Class
+
 
 [b](A)[/b] In your application directory, create a new controller called "remote.php" and implement Zend AMF by loading the server class and creating a new AMF Server object.  In the setClass method, use "$this" so the server knows to find the requested method in the Remote controller itself.  
 
@@ -189,7 +195,8 @@ class AmfModel extends Model
 
 ```
 
-[h3]Part 3: Create a new Flash CS3 application and test the connection[/h3]
+### Part 3: Create a new Flash CS3 application and test the connection
+
 [b](A)[/b] Open Flash CS3 and create a new ActionScript 3 Flash File.  Then open the actions panel and enter the following code.
 
 ```php
@@ -219,7 +226,8 @@ This code will create a new NetConnection object and attempt to make a connectio
 
 Finally, call the Zend AMF Server through the NetConnection and access the simple getData method.  If everything is working correctly, Flash will output "1,2,3,4,5" letting you know that the array of integers was transferred from PHP to Flash.
 
-[h3]Part 4: AMF Object Encoding[/h3]
+### Part 4: AMF Object Encoding
+
 When configuring the NetConnection in Flash you can set the object encoding as either AMF0 or AMF3.
 
 ```php
@@ -285,7 +293,8 @@ function saveJpgImage($obj)
 
 ```
 
-[h3]Closing Remarks:[/h3]
+### Closing Remarks:
+
 This is just a simple example of using AMF and you can get much more complex.  A great resource for learning more is from the original AMFPHP project or through the Community Wiki at Zend [url=http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold](http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold)[/url]
 
 The Zend programming documentation for AMF can be found here

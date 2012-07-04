@@ -1,12 +1,15 @@
 [[Category:Library::External]] | [[Category:Library::WYSIWYG]]
-[h2]Introduction[/h2]
+## Introduction
+
 SPAW is a very powerful and easy to use visual editor that I like to use in my applications.
 
 I wanted to keep it flowing with the rest of my CI app by using the loader class to load it (instead of including it at strange places in my views), so I turned it into a custom library which can be loaded.
-[h2]Dowload[/h2]
+## Dowload
+
 [[File:spaw2.zip]]
 
-[h2]Installation[/h2]
+## Installation
+
 Download the spaw2.zip file and unzip its contents into your libraries directory within your CI app. 
 
 Move the spaw.php file within the spaw2 directory into the libraries directory.
@@ -47,7 +50,8 @@ $this->spaw->show() is what does the magic.
 
 There are many, many other configurable options (width, height, stylehseet to use, toolbar config, etc) and can be set with SPAW's default static methods. Just remember to replace [CODE]$spaw->[/CODE] with [CODE]$this->spaw[/CODE]
 
-[h2]Multi-tabs function call[/h2]
+## Multi-tabs function call
+
 Spaw can manage multiple tabs. To get it to work in your CI application, you must add a line into your controller.
 
 Here is what need to be in your controller for 2 tabs:
@@ -73,7 +77,8 @@ $this->spaw->addPage(new SpawEditorPage("link_content_french","link_content_fren
 
 
 This integration is not exhaustive and I am releasing this under the same license the software came with.
-[h2]Links[/h2]
+## Links
+
 
 Sudoku resources
 [url=http://zolpo.com/auto-insurance] auto insurance quotes[/url]

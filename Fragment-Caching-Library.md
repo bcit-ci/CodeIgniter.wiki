@@ -1,6 +1,7 @@
 [[Contibutors:Libraries::Caching]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 Ok, here goes: this is a library to add page-fragment caching capabilities to codigniter. That is: allow you, the programmer to mark a part of a view to be cached independently of other bits of the page. The idea is pretty simple, but I wanted the syntax to be as lean as possible, and to make usage as transparent as possible.
 
 Usage: fragment caching is invoked via start/end markers in the view.

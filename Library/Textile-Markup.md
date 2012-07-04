@@ -8,7 +8,8 @@ For the most up to date Textile, download the latest [url=http://textpattern.com
 
 Integrating Textile in to CodeIgniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
 
-[h3]Textile as a CI Library[/h3]
+### Textile as a CI Library
+
 
 To use Textile in Code Igniter is very simple - just take the [b]classTextile.php[/b] file, rename it to [b]Textile.php[/b] and drop it in to your [b]application/libraries[/b] folder.
 
@@ -20,7 +21,8 @@ if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 Textile is now ready to load into your controllers and models or in [b]config/autoload.php[/b].
 
-[h3]Using Textile - basic example[/h3]
+### Using Textile - basic example
+
 
 [b]Controller[/b]
 ```php
@@ -70,7 +72,8 @@ The resulting page will contain a Size 3 heading, a red-coloured paragraph of te
 </ul>
 ```
 
-[h3]Using Textile - best practice[/h3]
+### Using Textile - best practice
+
 
 When processing large Textile pages, it may take longer than desired to load a page, as the text has to be processed each and every time it is loaded. Therefore, it is considered best practice to retrieve only the HTML each time for a given page. There are two methods you can do this in Code Igniter.
 

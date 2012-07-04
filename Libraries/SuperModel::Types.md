@@ -4,7 +4,8 @@ The following are the pre-defined types and controls defined. See [[SuperModel::
 
 [em]Any unrecoginized types will be defaulted to text.[/em]
 
-[h3]header[/h3]
+### header
+
 
 Defines a fieldset <legend> tag. Takes only label as a parameter. 
 
@@ -30,7 +31,8 @@ Sample output:
 ```
 
 
-[h3]text[/h3]
+### text
+
 
 A basic text box. 
 
@@ -66,11 +68,13 @@ Outputs:
 
 ```
 
-[h3]password[/h3]
+### password
+
 
 Exactly the same as [b]text[/b], but outputs as an HTML password input (characters are hidden). 
 
-[h3]textarea[/h3]
+### textarea
+
 
 A basic text area. 
 
@@ -81,17 +85,21 @@ Other parameters:
 [b]$rows[/b] and [b]$cols[/b] specify the HTML size of the box.
 
 
-[h3]checkbox[/h3]
+### checkbox
+
 
 not done yet
 
-[h3]radio[/h3]
+### radio
+
 
 not done yet
 
-[h3]select[/h3]
+### select
 
-[h3]submit[/h3]
+
+### submit
+
 
 A submit button to submit the form. By default this value is not stored, but this can be overridden using the [b]$store[/b] boolean option. 
 
@@ -99,17 +107,20 @@ By default, no label will be used unless you specify one.
 
 [b]$value[/b] is the text of the button. 
 
-[h3]static[/h3]
+### static
+
 
 Simply outputs the raw value as loaded from the database.
 
 Parameters: label
 
-[h3]hidden[/h3]
+### hidden
+
 
 A hidden field passed along with the form.
 
-[h3]calculated[/h3]
+### calculated
+
 
 in progress
 
@@ -127,13 +138,15 @@ So far, allows:
 
 This is useful for lists (see [[SuperModel::API::GetList]]). 
 
-[h3]serverside[/h3]
+### serverside
+
 
 A field with a value stored in the database, but never presented on the client side. Good for adding extra fields to a record, such as their user ID. Using 'serverside' allows the value to be added in the controller, and stored into the database, but it is impossible for the user to modify or even see the value from the client side. If done with a hidden field, they could forge a form and submit their own modified value.
 
 See [[SuperModel::API]] for information on how to set this value.
 
-[h3]content[/h3]
+### content
+
 
 Static content. Useful for providing help text in the form, or anything else that should show up along with the form controls.
 

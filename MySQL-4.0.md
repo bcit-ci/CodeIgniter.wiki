@@ -1,6 +1,7 @@
 [[Core:Config::Database]] | [[Core:Help::TipsAndTricks]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 When attempting to connect to or use MySQL 4.0 or below as a database with CodeIgniter 1.6 and above, you'll need to make the following adjustments, as there is a compatibility issue.
 
 First a bit of an explanation: CI 1.6 now uses a feature of MySQL 4.1> called character sets and collation. These are not supported in MySQL 4.0 and below. Well, they are supported, just not in the same fashion as 4.1 and above.
@@ -17,7 +18,8 @@ $db['default']['dbcollat'] = "utf8_general_ci";
 
 These are used to set the character set and collation for the database to which you are connecting.
 
-[h3]Fixing it[/h3]
+### Fixing it
+
 This is the adjustment you'll need to (temporarily) make to achieve a connection:
 Open up system/database/drivers/your_driver/your_driver_driver.php Find the db_set_charset() function, in the MySQL driver this is around line 95.  Change it to say:
 ```php
@@ -43,7 +45,8 @@ With this settings, CI keeps compatibility with any version of MySQL.
 
 Test your connection -- you should be good to go.
 
-[h3]Notes[/h3]
+### Notes
+
 See [url=http://codeigniter.com/forums/viewthread/70698/]this forum post[/url] for more clarification.
 
 One final note: If at all possible, move away or upgrade from mysql 4.0, as it is no longer supported by MySQL (since 2006) and after december 2008, will no longer receive security updates. 

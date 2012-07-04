@@ -1,11 +1,13 @@
 [[Category:Libraries::Form Generation]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 
 Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x. 
 [b]IMPORTANT:[/b] To run this class in UNIX enviroment you must rename /system/application/config/form_generation.php to /system/application/config/[b]F[/b]orm_generation.php
 
-[h3]Included files[/h3]
+### Included files
+
 
 [b]Core[/b]
 
@@ -20,7 +22,8 @@ Form Generation Class integrates the native form helper (with two added function
 /application/forms/form_test.php - Example form sintaxis
 /application/views/form_test.php - Example view
 
-[h3]Class Methods[/h3]
+### Class Methods
+
 
 * initialize: sets the config values
 * clear: reset all the added fields
@@ -29,7 +32,8 @@ Form Generation Class integrates the native form helper (with two added function
 * get_label: recieve the input id and returns the label for that input
 * set_validation: sets the rules and field for the validation class. If the config autovalidation value is true, it will be called interanlly. Otherwise it must be called manually.
 
-[h3]Usage[/h3]
+### Usage
+
 
 Inside a controller you have to add all inputs. the add_input method will receive an associative array with the field attributes. If no ID is setted, it will be copied from Name. The validation position will be passed to the valdiation class. The label will also be the field name for the validation fields.
 
@@ -67,7 +71,8 @@ Inside the view you have to use the open() method for the form and then print ea
 
 ```
 
-[h4]Type: Select[/h4]
+#### Type: Select
+
 
 For the select inputs you need to pass an associative array in the "OPTIONS" position.
 
@@ -90,7 +95,8 @@ $this->form_generation->add_input(array(
 
 ```
 
-[h4]Type: Linked select[/h4]
+#### Type: Linked select
+
 
 For this inputs, it is necesary the OPTIONS position having a two dimensions array. The first level is the parent value and the second is the value for that position.
 
@@ -133,7 +139,8 @@ $this->form_generation->add_input(array(
 
 ```
 
-[h4]Type: Checkbox and Radio[/h4]
+#### Type: Checkbox and Radio
+
 
 For a checked radio/checkbox you can pass an array position called checked with true/false value .
 
@@ -159,10 +166,12 @@ $this->form_generation->add_input(array(
 
 ```
 
-[h4]Loading posted values[/h4]
+#### Loading posted values
+
 The submitted values will overwrite the input value as default, except for the password field types.
 
-[h3]Fixes[/h3]
+### Fixes
+
 I can't re-upload the class, and there are two small things to change.
 Line 379-381 (get_textarea method) should be overwritten with
 ```php

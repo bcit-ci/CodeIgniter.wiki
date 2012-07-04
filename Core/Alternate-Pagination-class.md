@@ -1,9 +1,11 @@
 [[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Pagination]]
 
-[h3]An Alternate CI Pagination Library[/h3]
+### An Alternate CI Pagination Library
+
 This alternate pagination lib (Requires PHP5) uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
 
-[h3]The library init code[/h3]
+### The library init code
+
 This is the library init code
 
 [b]application/init/init_altpage.php[/b]
@@ -21,7 +23,8 @@ $obj-&gt;ci_is_loaded[] = 'altpage';
 ?&gt;
 ```
 
-[h3]The Library[/h3]
+### The Library
+
 This is the lib itself. 
 
 [b]application/libraries/altpage.php[/b]
@@ -104,7 +107,8 @@ class Altpage {
 ?&gt;
 ```
 
-[h3]Example Controller[/h3]
+### Example Controller
+
 Here's the simple controller 
 
 [b]application/controllers/testpagination.php[/b]
@@ -128,7 +132,8 @@ class Testpagination extends Controller {
 ?&gt;
 ```
 
-[h3]Example View[/h3]
+### Example View
+
 
 Here's the example view in [url=http://course-works.com/customized-paper]customized paper[/url], [http://customresearchpapers.co.uk/| academic writing] and [url=http://www.rushessay.com]custom essays[/url]  complete with example CSS, note how the current page is handled in the loop because you'll need to deal with this in your template or view. 
 

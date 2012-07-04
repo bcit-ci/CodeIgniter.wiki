@@ -1,16 +1,19 @@
 Creating new articles, editing existing articles, and organizing articles into categories are the three main tasks you'll do on any wiki website. 
 
-[h3]Create an Article[/h3]
+### Create an Article
+
 
 Creating an article in a wiki is as simple as finding something that doesn't exist. A wiki assumes that whenever someone searches for an article and no results are found or clicks on a link to an article that doesn't exist, that someone will want to create that information for the community.
 
 To add an article you will use the [strong]Create or Find a Page[/strong] search tool in the sidebar to see if an article with the same title exists. If it does not exist you can add it by clicking the [strong]Edit[/strong] link. Once you click edit, the article is instantly created and available for others to view.
 
-[h4]Text Formatting[/h4]
+#### Text Formatting
+
 
 The text in your articles will be formatted automatically.  Any text separated with two line breaks will be wrapped in paragraph tags. To add your own formatting, please see the [[pMCode Reference]].
 
-[h4]Adding Links[/h4]
+#### Adding Links
+
 
 To create a link to an article you'll use double brackets, like this:
 
@@ -27,12 +30,14 @@ When you click the [strong]hot chocolate[/strong] link, the wiki discovers that 
 You can do a lot more with [strong]Wiki Syntax[/strong], please see the [[Wiki Syntax]] section for details.
 
 
-[h3]Edit an Article[/h3]
+### Edit an Article
+
 
 To edit an article click on the [strong]edit link[/strong]. This puts the article in "edit mode" which lets you edit the content right there on the web page. In Edit mode, simple text formatting such as [strong]bold[/strong], [em]italics[/em], and [u]underline[/u] are handled by pMcode, an easy-to-remember method of styling text.  See the [[pMCode Reference]].  When you are done editing just click on [strong]update[/strong] and your edits are instantly published.
 
 
-[h3]Organizing Articles with Categories[/h3]
+### Organizing Articles with Categories
+
 
 Assigning an article to a category is easily accomplished with [strong]wiki syntax[/strong]. For example, to assign an article a category called [strong]sandwiches[/strong] you would click on the [strong]edit link[/strong] to enter the article's edit mode and add the following anywhere in the article:
 

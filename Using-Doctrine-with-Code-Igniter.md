@@ -1,11 +1,13 @@
-[h3]Learning about Doctrine[/h3]
+### Learning about Doctrine
+
 
 The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
 
 [url=http://www.phpdoctrine.org/documentation/manual/0_10]Doctrine 0.10 Manual[/url]
 [url=http://www.phpdoctrine.org/documentation/api/0_10]Doctrine 0.10 API Docs[/url]
 
-[h3]Download Doctrine[/h3]
+### Download Doctrine
+
 
 First we must get the source of Doctrine from svn and place it in the system/database folder.
 
@@ -26,7 +28,8 @@ $ svn propedit svn:externals database
 
 Check [url=http://www.doctrine-project.org/download]Doctrine download page[/url] for the latest version
 
-[h3]Setup Doctrine[/h3]
+### Setup Doctrine
+
 
 Now we must setup the configuration for Doctrine and load it in system/application/config/database.php
 
@@ -87,10 +90,12 @@ require_once BASEPATH.'codeigniter/CodeIgniter'.EXT;
 
 ```
 
-[h3]Another Method to Bootstrap Doctrine[/h3]
+### Another Method to Bootstrap Doctrine
+
 While the above listed technique is effective, it requires editing index.php, which I would like to avoid (to be sure upgrades are seamless I like to avoid all core CI files). CI provides a "hooks" mechanism that can be used in a much cleaner and easier fashion. This technique is described [url="http://blog.medryx.org/2008/10/04/codeigniter-and-doctrine/"]here[/url]
 
-[h3]Setup Command Line Interface[/h3]
+### Setup Command Line Interface
+
 
 Create the following file: system/application/doctrine and chmod the file so it can be executed. Place the code below in to the doctrine file.
 
@@ -187,7 +192,8 @@ On Microsoft Windows, call the script via the PHP binary (because the script won
 > php.exe doctrine
 ```
 
-[h3]Start Using Doctrine[/h3]
+### Start Using Doctrine
+
 
 It is simple to start using Doctrine now. First we must create a yaml schema file.
 

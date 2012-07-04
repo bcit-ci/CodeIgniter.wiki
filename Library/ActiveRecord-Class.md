@@ -19,7 +19,8 @@ foreach ($this->_columns as $column)
 
 ```
 
-[h3]Implementation[/h3]
+### Implementation
+
 
 To begin using the ActiveRecord class, download the most recent version and save it into your [b]/application/libraries[/b] folder. This file replaces the CodeIgniter Model class, and all your models will inherit from it.
 
@@ -33,7 +34,8 @@ $autoload['libraries'] = array('activerecord', 'database');
 
 You are now ready to start using the ActiveRecord class in your application.
 
-[h3]Convention Over Configuration[/h3]
+### Convention Over Configuration
+
 
 Before we get onto actually using the class, let's talk a little about the approach Ruby on Rails takes to models and database design, and in particular its principle of "Convention over configuration".
 
@@ -63,7 +65,8 @@ Some examples to clarify those three requirements:
 
 Hopefully that all makes sense and seems fairly straightforward.
 
-[h3]Creating A Model[/h3]
+### Creating A Model
+
 
 Continuing the example above, let's create our Page model:
 
@@ -113,7 +116,8 @@ class Person extends ActiveRecord {
 
 The only difference is that we need to hardcode the table name instead of extrapolating it from the class name.
 
-[h3]Using an ActiveRecord model in your Controller[/h3]
+### Using an ActiveRecord model in your Controller
+
 
 Now that we have created models to represent our pages and people, let's use them in a controller. Our application will be a simple wiki, where there are multiple pages which have been created by multiple people. Firstly, let's setup our basic controller template:
 
@@ -177,7 +181,8 @@ With both of the above [b]view()[/b] functions, the View file you load would loo
 
 ```
 
-[h3]Retrieving and displaying Relationships[/h3]
+### Retrieving and displaying Relationships
+
 
 Let's modify the above example to include the name of the author(s) of the page. Remembering what we said earlier about relationships between tables, we know that there is a table named [b]pages_people[/b] that contains the relationships between all of the pages and people in the database. But how do we write a complicated MySQL JOIN query to find the right data? With ActiveRecord, we don't need to:
 
@@ -210,7 +215,8 @@ endforeach;
 
 With one additional line, we have retrieved an array of [b]Person[/b] objects representing all the people linked to the current page. (NB: The [b]fetch_related_[i]objecttype[/i]()[/b] method only needs an argument if the singular of the object cannot be divined from the plural.)
 
-[h3]Other ways to find with ActiveRecord[/h3]
+### Other ways to find with ActiveRecord
+
 
 So we can use [b]find()[/b] and pass in an id, or use [b]find_by_[i]fieldname[/i]()[/b] and pass in anything we want - what other ways are there to get a set of objects?
 
@@ -263,7 +269,8 @@ $untitled_pages = $this->Page->find_and_limit_by(10, 10, array(
 
 ```
 
-[h3]What else does ActiveRecord do?[/h3]
+### What else does ActiveRecord do?
+
 
 To add error handling, you can check whether an object [b]exists()[/b] or not:
 
@@ -283,7 +290,8 @@ function view($name)
 
 ```
 
-[h3]I want to do something different - how do I create new functionality?[/h3]
+### I want to do something different - how do I create new functionality?
+
 
 If you want to add a new method to your model, you do it in exactly the same way as you normally would in CodeIgniter - create a new function in the model. Just remember that the [b]$this[/b] variable refers to an instance of the model class.
 
@@ -316,7 +324,8 @@ class Person extends ActiveRecord {
 
 It's that simple! Now there is a [b]$me->fullname();[/b] method that can be used in controllers or views. Add useful extensions to your model and keep data-related manipulation out of your controllers where appropriate.
 
-[h3]Administrative functions - Create, Update, and Delete[/h3]
+### Administrative functions - Create, Update, and Delete
+
 
 So we can view our pages and people in various different ways; what about creating or deleting records?
 
@@ -383,7 +392,8 @@ echo "Hooray! I wrote everything!";
 
 ```
 
-[h3]Keep Active Record from escaping MySQL functions[/h3]
+### Keep Active Record from escaping MySQL functions
+
 By default, [i]Active Record[/i] escapes your select statements in order to protect against malicious attacks, like [i]SQL injections[/i]. However, the select method has a second optional boolean parameter that you can set to [b]FALSE[/b] to keep [i]Active Record[/i] from escaping the statement:
 
 ```php
@@ -392,7 +402,8 @@ $this->db->select("CONCAT(somevalue, anothervalue) AS value", FALSE);
 
 ```
 
-[h3]Summary[/h3]
+### Summary
+
 
 Most functions accept a few other arguments too - the class is fully commented, so have a look at the code to see what else ActiveRecord can do.
 

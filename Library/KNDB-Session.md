@@ -2,7 +2,8 @@
 
 Native Session makes good use of PHP's native session handling abilities, but it does not allow the use of a database for session storage. KNDB Session (which stands for Kirilisa's Native Database session) is a hybrid which is based upon Native Session (with some notable changes) but allows use of databases via PHP's ability to store sessions in a DB.
 
-[h2]Overview[/h2]
+## Overview
+
 - KNDB Session is based on Native Session but has database functionality built in.
 - Should be compatible with Codeignitor version 1.54 and 1.6.
 - Designed as drop-in replacement for CI's bundled session library.
@@ -13,14 +14,16 @@ Native Session makes good use of PHP's native session handling abilities, but it
 - KNDB Session is written for PHP5 but could be slightly altered to work with PHP4 (most notably the regenerate_id() method)
 
 
-[h2]Differences between KNDB Session and Native Session[/h2]
+## Differences between KNDB Session and Native Session
+
 - Allows use of a database for session storage
 - Keeps track of both sess_expiration and sess_time_to_update (in config) and thus distinguishes between session id needing regeneration and the session actually expiring (Native session considered sess_expiration as the time needed to regenerate a session id and never expires the session)
 - Added method all_userdata() to get all session data: this method is in CI's bundled session library but missing from Native Session
 - Allows you to access values from single-dimensional arrays & objects stored in the session
 - Made some changes to regenerate_id() method to shorten code and a fix potential bug there
 
-[h2]Required Database Structure[/h2]
+## Required Database Structure
+
 ```php
 
 CREATE TABLE sessions (                                                                                                                           
@@ -32,7 +35,8 @@ PRIMARY KEY (session_id)
 
 ```
 
-[h2]Example Configuration (/system/application/config/config.php)[/h2]
+## Example Configuration (/system/application/config/config.php)
+
 ```php
 
 $config['sess_cookie_name']            = 'CISESSION';
@@ -46,15 +50,18 @@ $config['sess_time_to_update']        = 300;
 
 ```
 
-[h2]Usage[/h2]
+## Usage
+
 - Place the code in a file named Session.php in your /system/application/libraries/ directory.
 - Use this lib as if you would CI's bundled session library.
 
-[h2]Changelog[/h2]
+## Changelog
+
 [b]March 31, 2008:[/b] Added ability for values to be retrieved from single-dimensional arrays in the session
 [b]April 10, 2008:[/b] Added ability for values to be retrieved from objects in the session
 
-[h2]Code[/h2]
+## Code
+
 ```php
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');

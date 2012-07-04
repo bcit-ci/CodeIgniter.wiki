@@ -1,11 +1,13 @@
 [[Category:Helper::Community]] | [[Category:Helper::Templates]]
-[h3]CONFIGURATION:[/h3]
+### CONFIGURATION:
+
 If you are using Code Igniter, you shouldn't have to do anything. If not, you'll have to define a 'TI_VIEWS_DIR' constant, like```php
 define ('TI_VIEWS_DIR', 'views/');
 ``` which should be a path where PHP can find your view files. You can make it relative to the current PHP working dir or absolute, it shouldn't matter. If you don't do this, you'll have add the path to your files to your extend() calls. 
 Then just include this file somehow. CodeIgniter users can drop it into their 'helpers' directory and make sure that it gets loaded (via autoload or manually).
 
-[h3]Usage[/h3]
+### Usage
+
 Imagine you have a website with the same basic structure in every page. Something like this:```php
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 &lt;html&gt;
@@ -194,7 +196,8 @@ You could also check [url=http://www.djangoproject.com/documentation/templates/#
 
 That's it for now. If you have questions, ideas or problems, please write me at daniel AT dornhardt.com.
 
-[h3]Code[/h3]
+### Code
+
 Complete Helper File
 [b]template_inheritance_helper.php[/b]
 ```php

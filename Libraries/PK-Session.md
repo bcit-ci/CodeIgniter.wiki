@@ -79,7 +79,8 @@ class MY_Session extends CI_Session {
 
 ```
 
-[h3]Example[/h3]
+### Example
+
 
    * In your view, create a input[type="checkbox"]
 

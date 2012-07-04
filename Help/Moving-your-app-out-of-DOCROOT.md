@@ -72,8 +72,10 @@ $system_folder = "../system";
 ```
 
 A two minute job to give you slightly better security for your web application.
-[h3]References[/h3]
+### References
+
 For the user guide page for doing something similar, see here:
 http://codeigniter.com/user_guide/general/managing_apps.html
-[h3]Further notes[/h3]
+### Further notes
+
 Obviously, if you have any static files that need to be served from your web servers docroot (for example, images and stylesheets) then they need to stay inside the public_html folder too - the aim of this page is simply to make all of the system and application scripts directly inaccessible to the web server processes.

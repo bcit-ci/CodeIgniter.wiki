@@ -3,10 +3,12 @@
 [b]Project on Google Code:[/b] [url=http://code.google.com/p/a3m/]http://code.google.com/p/a3m/[/url]
 [b]Author's web:[/b] [url=http://www.sirwan.me/]http://www.sirwan.me/[/url]
 
-[h2]Description[/h2]
+## Description
+
 A3M is a CodeIgniter Module that leverages on bleeding edge web technologies like OpenID and OAuth to create a user-friendly user experience for Account Authentication & Authorization.
 
-[h2]Key Features[/h2]
+## Key Features
+
 [b]1.[/b]  Signin/Signup with Facebook, Twitter and OpenID (Google, Yahoo, AOL, MySpace, Others)
 [b]2.[/b]  Traditional Sign Up, Sign In (with remember me) and Sign Out
 [b]3.[/b]  Manage Account/Profile Details (including Profile Picture)
@@ -17,7 +19,8 @@ A3M is a CodeIgniter Module that leverages on bleeding edge web technologies lik
 [b]8.[/b]  Language file for i18n (plus all the necessary i18n tables, country, language, ip to country, etc)
 [b]9.[/b]  Semantic XHTML views
 
-[h2]Design Goals[/h2]
+## Design Goals
+
 [b]1.[/b]  User Experience ([url=http://it.euphoriatwentythree.com/projects/a3m/]See A3M Demo[/url])
 [b]2.[/b]  Create code that is easily re-purposed - loosely coupled and follows CI PHP Style Guide
 [b]3.[/b]  Adhere to security best practices - salt hash, sql injection, xss
@@ -27,7 +30,8 @@ A3M is a CodeIgniter Module that leverages on bleeding edge web technologies lik
 [b]7.[/b]  Configurable via config file - if it’s not in there it’s was likely a design decision
 [b]8.[/b]  Degrades gracefully - Everything is built layer by layer, CSS and JS are optional and can be stripped away and everything work the same.
 
-[h2]Development Roadmap[/h2]
+## Development Roadmap
+
 [b]1.[/b]  AJAX validation on client side - Will be built using JQuery but since the code is well separated you can throw it away easily if you don’t want this
 [b]2.[/b]  Signin/Signup with Facebook, Twitter and OpenID (google, yahoo, etc) (done)
 [b]3.[/b]  Flexible Authorization access control based on roles and permissions
@@ -46,11 +50,14 @@ Installation Steps
 4. In module config, turn on reCAPTCHA (optional)
 5. In module config, turn on SSL (optional)
 
-[h2]Change Log[/h2]
-[h3]v0.6[/h3]
+## Change Log
+
+### v0.6
+
 [b]1.[/b] Linked Accounts
 [b]2.[/b] OAuth Server (with OAuth Test Client)
-[h3]v0.5[/h3]
+### v0.5
+
 [b]1.[/b] Some minor bug fixes. TBH i forgot to log what i changed but the good news is that as of v0.5. my code is under internal version control (subversion)
 [b]2.[/b]Account pages 
    - Account Settings - change email, fullname, firstname, lastname, dateofbirth, gender, postcode, country, language, timezone
@@ -58,11 +65,13 @@ Installation Steps
    - My Profile - change username, change profile picture
    - Linked Accounts (to do in v0.6)
 [b]3.[/b] Forgot password
-[h3]v0.4[/h3]
+### v0.4
+
 [b]1.[/b] Total ‘refactor’ of codes. Reorganization of codes
 [b]2.[/b] Sign in with Google, Yahoo!, AOL, Twitter, MySpace, Facebook and any OpenID Provider
 [b]3.[/b] Not yet done: forget password, verify email, account management. (to do in v0.5)
-[h3]v0.3[/h3]
+### v0.3
+
 [b]1.[/b] Uses phpass to hash passwords
 [b]2.[/b] Signin with Google, Yahoo, AOL, MySpace and OpenID
    - with support for SREG, AX and PAPE

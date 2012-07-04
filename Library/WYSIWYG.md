@@ -1,6 +1,7 @@
 [[Category:Library::External]] | [[Category:Library::WYSIWYG]]
 
-[h2]WYSIWYG  features[/h2]
+## WYSIWYG  features
+
 [url=http://xinha.python-hosting.com/]Xinha WYSIWYG editor[/url] is a very useful tool to edit and create html; <br>
 [[Image:xinha.jpg]]
 

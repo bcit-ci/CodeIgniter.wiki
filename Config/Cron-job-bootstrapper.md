@@ -2,7 +2,8 @@
 
 This is a simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
 
-[h2]Installation[/h2]
+## Installation
+
 
 1) Copy the code at the bottom of this code and save it in a file called [b]cron.php[/b] anywhere on your server (but not in the document root!).
 
@@ -13,13 +14,15 @@ This is a simple bootstrapper file that you can use to directly run your CodeIgn
 chmod a+x cron.php
 ```
 
-[h2]Usage[/h2]
+## Usage
+
 You can use this file to call any controller function:
 ```php
 ./cron.php --run=/controller/method [--show-output] [--log-file=logfile] [--time-limit=N] [--server=http_server_name]
 ```
 
-[h3]Command options[/h3]
+### Command options
+
 ```php
 --run=/controller/method
 ```
@@ -38,7 +41,8 @@ You can use this file to call any controller function:
 (Optional) Set the $_SERVER['SERVER_NAME'] system variable (useful if your application needs to know what the server name is)
 
 
-[h3]Troubleshooting[/h3]
+### Troubleshooting
+
 
 [b]"I get this error when I try to execute ./cron.php:"[/b]
 ```php
@@ -66,7 +70,8 @@ This would only happen if you don't have the path to your application's main [b]
 Apparently some authentication libraries, such as Michael Wales' Erkana authentication library, cause this sort of behaviour (it's possible that any code that depends on sessions could cause this). Just use some conditional logic testing to see if the CRON constant is defined before auto-loading any authentication libraries.
 
 
-[h2]The script[/h2]
+## The script
+
 
 ```php
 

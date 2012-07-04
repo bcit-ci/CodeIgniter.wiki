@@ -2,7 +2,8 @@
 
 [img]http://media.wiley.com/product_data/coverImage/52/04702824/0470282452.jpg[/img]
 
-[h3]Overview[/h3]
+### Overview
+
 Title: Professional CodeIgniter
 Author: Thomas Myer
 336 pages (paperback)
@@ -13,7 +14,8 @@ ISBN-13: 978-0470282458
 
 [url=http://www.wrox.com/WileyCDA/WroxTitle/Professional-CodeIgniter.productCd-0470282452.html]Description of book and excerpts on Publisher's Website[/url]
 
-[h3]Reviews by CodeIgniter Members[/h3]
+### Reviews by CodeIgniter Members
+
 
 There is good things inside this book, like taking a real life situation building an application or the Agile development part. But for me, it sound not like the author try to show how to make things with CI, but it seems like he try to show how to make things using conventional PHP coding. It looks like he tried to learn newbies how to make an application with PHP instead of really using CodeIgniter.
 
@@ -25,8 +27,10 @@ I will not recommend that book to anyone, even not to beginners. Instead it woul
 
 Christophe.
 
-[h3]Buggy code, Boring book[/h3]
+### Buggy code, Boring book
+
 Even I won't recommend this to anyone. Code has a lot of bugs, and readability sucks.
 
-[h3]Reviews on external Websites[/h3]
+### Reviews on external Websites
+
 [url=http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452]Amazon[/url]

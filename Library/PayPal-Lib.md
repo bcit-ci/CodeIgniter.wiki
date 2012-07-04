@@ -1,14 +1,17 @@
 [[Category:Library::Community]] | [[Category:Library::Paypal]]
-[h3]Introduction[/h3]
+### Introduction
+
 This library provides a neat and simple method to interface with PayPal and the PayPal Instant Payment Notification (IPN) interface. It requires the developer (that should be you) to understand the PayPal process and know the variables you want/need to pass to PayPal to achieve what you want.
 
-[h3]Requirements[/h3]
+### Requirements
+
 PayPal_Lib requires CI 1.5.0.1 and higher and the [em]url[/em] and [em]form[/em] helpers to be loaded.
 
 Distributed under [url=http://www.gnu.org/licenses/lgpl.html]LGPL[/url] by [url=http://aroussi.com/weblog]Ran Aroussi[/url] (based on the Paypal PHP class by [url=http://www.micahcarrick.com]Micah Carrick[/url]).
 
 Extensive documentation is available in the download and [url=http://aroussi.com/ci/paypal_lib/]here[/url].
-[h3]Download[/h3]
+### Download
+
 [[File:paypal_lib.zip]]
 
 Cheers!
@@ -16,7 +19,8 @@ Cheers!
 Ran Aroussi
 [url=http://aroussi.com/weblog]Web Consultant & Entrepreneur[/url]
 
-[h3]EDIT:[/h3]
+### EDIT:
+
 Several people have had some problems getting the IPN function to work with this library. Gunther, Derek, Oscar, Joeles, and a guy from Japan were able to get it working. Here are the fixes:
 
 [b][u]Controller:[/b][/u] paypal.php Around Line 90:

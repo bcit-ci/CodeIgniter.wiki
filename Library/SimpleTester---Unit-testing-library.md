@@ -1,7 +1,8 @@
 [[Category:Library]] | [[Category:Library::Community]] | [[Category:Library::Tests]]
 
 SimpleTester is a testing library for CodeIgniter, wrapping the SimpleTest framework. 
-[h3]Installation instructions[/h3]
+### Installation instructions
+
 [quote][b]1.[/b] Download SimpleTester 1.1 here: [[File:simpletester1.1.zip]]
 [b]2.[/b] Unzip file to the application folder.
 [b]3.[/b] Download the latest SimpleTest framework [url=http://simpletest.org/en/download.html]here[/url].
@@ -12,6 +13,7 @@ SimpleTester is a testing library for CodeIgniter, wrapping the SimpleTest frame
 [b]8.[/b] Put all your test files in “application/tests”. Use the template files for a quicker start.[/quote]
 
 If you haven't heard of the SimpleTest framework before, it's well worth a look: [url=http://simpletest.org/]http://simpletest.org/[/url]
-[h3]Note for machines with IP != 127.0.0.1[/h3]
+### Note for machines with IP != 127.0.0.1
+
 
 If you develop on a machine where PHP doesn’t see the server IP as 127.0.0.1, the tests won't run automatically in the default configuration. You must change the configuration file to allow the IP your development machine has.

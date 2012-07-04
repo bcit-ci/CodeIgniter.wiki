@@ -1,4 +1,5 @@
-[h3]V1 - October 18, 2009[/h3]
+### V1 - October 18, 2009
+
 
 The following library can be used to get shipping rates from UPS (United Parcel Service). You will need an account with UPS to get a developer's account and access key. Put your access key and account username/password into the configuration at the top of the class. The output is an array of services/prices from your zip code to the destination.
 
@@ -180,7 +181,8 @@ $this->united_parcel_service->get_rate(60504,'',1,6,6,6,99);
 
 
 
-[h3]V2 - December 23, 2009[/h3]
+### V2 - December 23, 2009
+
 Added some features like multiple packages, commercial addresses, ship date (to get arrival date), etc.
 Enjoy,
 Dan Frist
@@ -411,7 +413,8 @@ class United_parcel_service
 
 ```
 
-[h3]Wiki Categories[/h3]
+### Wiki Categories
+
 
 [[Category:Libraries::Shipping]]
 [[Category:Contributions::Libraries::Shipping]]

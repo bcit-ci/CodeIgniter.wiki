@@ -1,7 +1,8 @@
 [[Category:Contributions - Modifications]]
 I try to explain my lame little solution to handle a complex AJAX site in CI.
 
-[h3]Features:[/h3]
+### Features:
+
 + Use Jquery javascript framework
 + Working entire site with/without javascript - Search bot friendly
 + Change content of multiple divs - without using specified JSON/XML data
@@ -9,18 +10,22 @@ I try to explain my lame little solution to handle a complex AJAX site in CI.
 + FFOX/Crome history support (IE is difficult).
 + Less work with setting the page render differences when it’s AJAX call or not.
 
-[h3]Concept:[/h3]
+### Concept:
+
 If the page request URL contain an ‘ajax/’, the page render contain only the ajax HTML result.
 like:
-[h4]Not AJAX call:[/h4]
+#### Not AJAX call:
+
 
 http://example.com/index.php/class/function/params
 
-[h4]AJAX call:[/h4]
+#### AJAX call:
+
 
 http://example.com/index.php/ajax/class/function/params
 
-[h3]First step:[/h3]
+### First step:
+
 Modify the Router.php at Library
 
 \system\libraries\Router.php
@@ -60,7 +65,8 @@ To this:
 
 Now if the URL contain the ‘ajax/’ part, the CI object set a param, and all the rest will work like a normal way in CI.
 
-[h3]Second step:[/h3]
+### Second step:
+
 Now we need to set up the javascript.
 After the loading of Jquery, we need 2 functions:
 First: We need to set up all the <a> href param to the AJAX call, and browser URL to handle the browser bookmarking functions:

@@ -1,7 +1,8 @@
 [[Category:Contributions::Libraries::HTML]]
 
 
-[h3]Introduction[/h3]
+### Introduction
+
 HTML Table Extension integrates the original HTML Table Library.  
 
 Although it is a extention it generate very simple tables. If there is a need it can become more flexible i think.
@@ -37,10 +38,12 @@ It generate full HTML-Table like this:
 
 ```
 
-[h3]Version[/h3]
+### Version
+
 [b]0.1[/b] based on CI 1.7.1 Date: May 2009.
 
-[h3]Installation[/h3]
+### Installation
+
 Copy the code below into a file called [b]MY_Table.php[/b] and place it in the [b]/application/libraries[/b] folder. Like every extention you can activate it through the table class
 ```php
 $this->load->library('table');
@@ -48,26 +51,33 @@ $this->load->library('table');
 or via autoload.php.
 
 
-[h3]Methods[/h3]
+### Methods
 
-[h4]generate (overwritten)[/h4]
+
+#### generate (overwritten)
+
 Now it will generate some more:
 - <thead>, <tbody> and <tfoot> tags.
 - a subheading on top of <tbody>
 
-[h4]_compile_template (overwritten)[/h4]
+#### _compile_template (overwritten)
+
 some minor changes
 
-[h4]_default_template (overwritten)[/h4]
+#### _default_template (overwritten)
+
 Some more tags due to the new sections. See end of listing.
 
-[h4]set_footing (new)[/h4]
+#### set_footing (new)
+
 To set the footing. Works exactly like "set_heading".
 
-[h4]- set_subheading (new)[/h4]
+#### - set_subheading (new)
+
 To set the subheading. Works exactly like "set_heading".
 
-[h3]file: MY_Table.php[/h3]
+### file: MY_Table.php
+
 ```php
 &lt;?php
 /**

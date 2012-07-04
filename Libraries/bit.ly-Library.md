@@ -2,17 +2,20 @@
 
 Library to access the bit.ly API from CodeIgniter
 
-[h3]Features[/h3]
+### Features
+
 * Processes all API v3 methods
 * Autoloads config settings and supports config override through the Initialize method
 * Simple, short output for default JSON and TXT requests to the API
 * Full response output for XML requests
 * Flag for full response on any request
 
-[h3]Download[/h3]
+### Download
+
 [url]http://github.com/patrickpopowicz/bit.ly-Library-for-CodeIgniter[/url]
 
-[h3]Usage[/h3]
+### Usage
+
 ```php
 $this->load->library('bitly', [ optional $params ]);
 ```

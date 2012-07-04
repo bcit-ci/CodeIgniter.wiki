@@ -2,7 +2,8 @@
 
 Much complaints about not being able to extend the CI database class. In the docs it says this can't be done, but here is a simple solution that fits it all! [b]Don't believe it?, well read on..[/b]
  
-[h4]The solution comes in 3 simple steps:[/h4]
+#### The solution comes in 3 simple steps:
+
  
 [b]1)[/b] Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
 ```php
@@ -92,7 +93,8 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 Eg. get_first($table), the sample function from above, now fetches the first entry from your table:```php
 $this->db->get_first('sometable');
 ```
-[h4]Other Example Functions[/h4]
+#### Other Example Functions
+
 (put them also in your Extended DB driver class)
 ```php
     /**
@@ -127,7 +129,8 @@ $this->db->get_first('sometable');
       }
 ```
 
-[h4]Extending DB_Cache functionality[/h4]
+#### Extending DB_Cache functionality
+
 You can use the same trick to extend the functionality of the DB_Cache library. Copy the DB_Cache.php file from the system/libraries directory to your APPPATH/libraries directory. Then add this to your MY_Loader library:
 ```php
     /**

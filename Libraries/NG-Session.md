@@ -4,7 +4,8 @@ This is where NGSession steps in. It stores any userdata also in the database, i
 2008/july update: fixed ip address / user agent always checking if using database to only check if set. See this file:
 [[File:Session.php.zip]]
 
-[h2]Overview[/h2]
+## Overview
+
 - Based on a combination of Codeignitors Session.php in version 1.6 and DBSession.
 - Fully compatible with Codeignitors Session.php in version 1.54 and 1.6 and DBSession.
 - Designed as drop-in replacement for CI Session and/or DBSession.
@@ -13,11 +14,13 @@ This is where NGSession steps in. It stores any userdata also in the database, i
 - When using without a database, all data is stored in a cookie.
 - Both modi work fully tansparent.
 
-[h2]Download[/h2]
+## Download
+
 [[File:NGSession.zip]]
 
 
-[h2]Required database structure[/h2]
+## Required database structure
+
 Example Mysql:
 ```php
 

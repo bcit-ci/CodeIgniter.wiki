@@ -2,12 +2,14 @@
 
 Native_session library was written for those who prefer to use native PHP session handling features over the original CI session implementation and require additional security.
 
-[h3] Benefits over CI_Session [/h3]
+###  Benefits over CI_Session 
+
  * hardened against session fixation by cookie id TTL (time to live) - regenerates cookie id automatically every given amount of time (right now configured inside the class) - see Note about making it setable.
  * you can use all available PHP session storage drivers (database, memcache, etc.)
  * "flash" session attributes (see: "Flash" attributes)
 
-[h3] Benefits over PHPsession [/h3]
+###  Benefits over PHPsession 
+
  * compatible with CI_Session
     - the same way of use, just load the library, set_userdata(), userdata()
     - easy to migrate existing apps to Native_session
@@ -16,11 +18,13 @@ Native_session library was written for those who prefer to use native PHP sessio
 
 PHPsession introduces concept of session namespace, which IMHO encourages you to use large number of the the session vars. I prefer to limit the use of sessions as much as possible (because of the potential scalability problems), so the Native_session won't implement session namespaces.
 
-[h3] Usage [/h3]
+###  Usage 
+
  * the same as the original CI session library - just load the library and access the session data via session->userdata() and session->set_userdata() methods
  * allows to regenerate cookie id manually by calling session->regenerate_id()
 
-[h3] Flash attributes [/h3]
+###  Flash attributes 
+
 
 You can set the session attribute that will persist only for the next request. The usage is similar to the  session->set_userdata($key, $value), userdata($key):
  * set_flashdata($key, $value) - sets the flash attribute
@@ -33,7 +37,8 @@ The original concept:
  * [[PHPsession]]
  * [url=http://www.codeigniter.com/forums/viewthread/529/]Discussion thread[/url]
 
-[h3]Variable Session Times[/h3]
+### Variable Session Times
+
 
 * Locate the _sess_run() function.  Add this at the start of the function:
 ```php
@@ -69,7 +74,8 @@ $config['sess_expiration'] = 7200;
 
 - Added by HushPe
 
-[h3] Files [/h3]
+###  Files 
+
 
 Contents of system/application/libraries/native_session.php:
 
@@ -347,7 +353,8 @@ $obj->ci_is_loaded[] = 'session';
 
 ```
 
-[h3]Modifications for Version 1.5 [/h3]
+### Modifications for Version 1.5 
+
 CodeIgniter changes the way libraries are created and used in Version 1.5. To upgrade your Native_session library, do the following:
 * Remove the init/init_native_session.php file. This file is no longer used by CodeIgniter.
 * Rename the libraries/native_session.php file to libraries/Session.php
@@ -376,6 +383,7 @@ class  CI_Session {
 
 ```
 
-[h3]Downloads[/h3]
+### Downloads
+
 
 This it is a file already modified for version 1.5.1 of Code Igniter [[File:CI_1.5.1_with_Session.zip]]

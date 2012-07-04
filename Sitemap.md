@@ -1,18 +1,22 @@
-[h2]Introduction[/h2]
+## Introduction
+
 I have whipped up a very simple and easy-to-use library for automatically building sitemaps for your CodeIgniter web application.
 
-[h2]Features[/h2]
+## Features
+
 * [b]NEW[/b]: generate() method to build a complete site map
 * [b]NEW[/b]: easy filtering in case you want to exclude certain controllers or method names (see the sample controller below)
 * Supports templates
 * Can be used to just show pages in one specific controller via the get_links() method
 
-[h2]Requirements[/h2]
+## Requirements
+
 * CodeIgniter (Built on version 1.53, should work with later versions fine)
 * Extended Parser class -- I created an extension of the parser class, which simply adds a method called sparse() which will allow you to parse a template stored as a string variable instead of a file. You can get the extended library below.
 * PHP5. This library uses PHP5's Reflection class to analyze CodeIgniter controllers.
 
-[h2]Sample controller[/h2]
+## Sample controller
+
 ```php
 
 &lt;?php
@@ -52,10 +56,12 @@ class Sitemap extends Controller {
 
 ```
 
-[h2]Setup[/h2]
+## Setup
+
 Just copy and paste both of the libraries below into your application/libraries folder:
 
-[h3]Sitemap.php[/h3]
+### Sitemap.php
+
 ```php
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -286,7 +292,8 @@ class Sitemap {
 
 ```
 
-[h3]MY_Parser.php[/h3]
+### MY_Parser.php
+
 ```php
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');

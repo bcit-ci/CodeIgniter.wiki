@@ -1,12 +1,14 @@
 [[Category:Approaches::I want to take my site offline for maintenance]]
 
 
-[h2]Overview:[/h2]
+## Overview:
+
 
 This approach relies on a) comfort with the command line, and b) use of [i].htaccess[/i] and Apache's mod_rewrite
 
 
-[h2]Approach[/h2]
+## Approach
+
 
 If you are using the mod_rewrite method to hide the index.php in your url as detailed in the section [b]"Removing the index.php file"[/b] on [[http://codeigniter.com/user_guide/general/urls.html]], you can use the same [i].htaccess[/i] file to specify a file used for site offline maintenance.
 

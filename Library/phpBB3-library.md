@@ -1,17 +1,21 @@
 [[Category:Library::Community]] | [[Category:Library::phpBB]] | [[Category:Library::phpBB]]
 
-[h2]Changelog[/h2]
+## Changelog
+
 Version 1.1 (13.09.2009): Small changes to the library and added a very simple usage example
 Version 1.0 (05.08.2009): Initial release
 
-[h2]Download[/h2]
+## Download
+
 [[File:phpbb_library_1.1.zip]]
 [[File:phpbb_library_1.0.zip]]
 
-[h2]Discussion and support[/h2]
+## Discussion and support
+
 [url=http://codeigniter.com/forums/viewthread/125350/]phpBB3 library at codeigniter.com forums[/url]
 
-[h2]Code[/h2]
+## Code
+
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -326,7 +330,8 @@ class Phpbb_library
 /* Location: ./application/libraries/phpbb_library.php */
 ```
 
-[h2]Usage example[/h2]
+## Usage example
+
 
 This really short and simple example will display the username, user ID and the groups which the currently logged-in user belongs to (I'm sure you get the idea).
 

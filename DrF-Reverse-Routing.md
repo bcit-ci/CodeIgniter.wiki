@@ -2,20 +2,23 @@ DrF Reverse Routing is an extension of the URL Helper that overrides the site_ur
 
 [url=http://codeigniter.com/forums/viewthread/80283/]Discuss this in the Forum[/url]
 
-[h2]Overview[/h2]
+## Overview
+
 - Translates a "standard CodeIgniter URI" into a custom route if possible.  Standard, in this case, means [em]controller/function/param1/param2/.../paramN[/em]
 - Fails gracefully, providing a standard site_url if no route can be found/translated
 - Works automatically with all of URL Helper's functions
 - Concept inspired by CakePHP's reverse routing
 
-[h2]Usage[/h2]
+## Usage
+
 - place MY_url_helper.php in your system/application/helpers folder
 - include the URL helper in your controller ```php
 $this->load->helper( 'url' );
 ```
 - use URL Helper's functions as you normally would
 
-[h2]Example[/h2]
+## Example
+
 - setup a Test Controller
 ```php
 
@@ -52,14 +55,17 @@ $route['foo/(:any)'] = 'test/testFunc/$1';
 - Go to [b]http://www.example.com/index.php/test/redirect[/b]. Replace example.com with your server name
 - You should be redirected to [b]http://www.example.com/index.php/foo/bar[/b]
 
-[h2]Download[/h2]
+## Download
+
 [[File:DrF_Reverse_Routing.20090331.zip]]
 
-[h2]Changelog[/h2]
+## Changelog
+
 [b]2009.03.31[/b]  by AJ Heller <aj@drfloob.com>
   Fixed a bug that did not handle unordered backreferences correctly (when $2 comes before $1, for example.  Bug reported by Johan André [url=http://codeigniter.com/forums/viewthread/80283/#552682]View original report[/url]
 
-[h2]Code[/h2]
+## Code
+
 system/application/helpers/MY_url_helper.php
 ```php
 

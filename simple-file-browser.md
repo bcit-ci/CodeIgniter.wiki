@@ -1,7 +1,8 @@
 Feel free to improve it here, but PLEASE fill the 'notes' field below to explain your contribution.
 
 
-[h3]documentation[/h3]
+### documentation
+
 An url like http://www.your-site.com/index.php/browser/[b]virtual_root[/b]/[b]path[/b] will allow people to browse directories and files that are under [b]path[/b] from [b]absolute_path[/b]. You define an [b]absolute_path[/b] (in the file system of the server) for a [b]virtual_root[/b] with this array 
 ```php
 
@@ -14,7 +15,8 @@ var $roots = array(
 This may allow us to browse files that are outside your web root, forcing the browsing via CI, and allowing us full control on accesses (not provided for the moment).
 
 
-[h3]todo[/h3]
+### todo
+
 * stats for directories and files
 * links for sorting directories and files
 * clever css markup
@@ -23,12 +25,14 @@ This may allow us to browse files that are outside your web root, forcing the br
 * ...
 
 
-[h3]changes[/h3]
+### changes
+
 2009-10-22 - annoted in-code, line 98 of controller, '.$absolute.' changed to $absolute
 
 
 
-[h3]the controller[/h3]
+### the controller
+
 ```php
 
 &lt;?php
@@ -144,7 +148,8 @@ class Browser extends Controller {
 
 ```
 
-[h3]the view[/h3]
+### the view
+
 ```php
 
 <h1>&lt;?=$virtual_root?&gt;</h1>

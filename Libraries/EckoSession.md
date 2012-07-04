@@ -1,7 +1,8 @@
 Code Igniter bundles a session class, working with cookies. Unfortunately, this class stores session data directly inside the cookie, thus allowing the client to see and edit those data. Here is a replacement class that stores data in the database. 
 (note: the original Code Igniter Session class can use a database, but only for validation purposes. The actual data is stored in the cookie itself) 
 
-[h3]1.) Using the class[/h3]
+### 1.) Using the class
+
 
 This class works with CI >= 1.71 (maby also with lower versions)
 
@@ -16,7 +17,8 @@ Features:
    * Supports CI-flashdata-Handling
    * Using a "fingerprint" instead of Browser or IP to identify the user
 
-[h3]2.) Configuration[/h3]
+### 2.) Configuration
+
 
 This class uses the same configuration directives than the original session class. So don't forget to set inside your 'config.php' :
 
@@ -39,7 +41,8 @@ $config['sess_gc_divisor'] = 0;
 ```
 Set to 0 the defaults (php.ini) are used for Garbage Collection.
 
-[h3]3.) Database[/h3]
+### 3.) Database
+
 
 Here is the table schema needed by the new session class :
 
@@ -53,7 +56,8 @@ Here is the table schema needed by the new session class :
     ) ENGINE=MyISAM DEFAULT CHARSET=latin1; 
 ```
 
-[h3]4.) Installing the package[/h3]
+### 4.) Installing the package
+
 
 Just get the zip [[File:EckoSession_1.0.2.zip]].
 
@@ -63,11 +67,13 @@ Move the file [b]Session.php[/b] in your [b]application/libraries[/b] directory.
 $autoload['libraries'] = array('database', 'session');
 ```
 
-[h3]5.) Inside working[/h3]
+### 5.) Inside working
+
 
 Using this class, the cookie only stores a unique session identifier. Everything else is matched from the database.
 
-[h3]6.) Contents of /application/libraries/Session.php:[/h3]
+### 6.) Contents of /application/libraries/Session.php:
+
 
 ```php
 

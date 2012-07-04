@@ -1,6 +1,7 @@
 [[Category:Config::Host]]
 
-[h3]Solution 1[/h3]
+### Solution 1
+
 Create a file called .htaccess, paste the following code into the document and upload to your server at the root web directory.
 
 ```php
@@ -10,7 +11,8 @@ RewriteRule ^(.*)$ /index.php?/$1 [L]
 ```
 
 [b]NOTE: The previous solution also works for ICDSoft hosting.[/b]
-[h3]Solution 2[/h3]
+### Solution 2
+
 1. Open system/application/config/config.php
 2. Set ```php
 $config['index_page'] = ""; 
@@ -37,7 +39,8 @@ $config['uri_protocol']    = "REQUEST_URI";
 </IfModule>
 ```
 
-[h3]Solution 3[/h3]
+### Solution 3
+
 Create a file called .htaccess, paste the following code into the document and upload to your server at the root web directory.
 ```php
 

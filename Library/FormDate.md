@@ -4,13 +4,15 @@
 
 FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [url=http://codeigniter.com/forums/viewthread/45356/]forum thread[/url] where it all started.
 
-[h3]Installation[/h3]
+### Installation
+
 
 • Code Igniter version 1.5 or newer required.
 • [url=http://temp.senhaerens.be/formdate016.zip]Download & unzip formdate[/url].
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
-[h3]Example[/h3]
+### Example
+
 
 Load and instantiate in controller
 ```php
@@ -49,7 +51,8 @@ Display in view
 
 ```
 
-[h3]Date Validation[/h3]
+### Date Validation
+
 
 Date validations are easy to do with php's built in [url=http://be2.php.net/checkdate/]checkdate()[/url]. Put this function in a validation callback, feed it with the month, day and year from your POST array and it will return bool true if valid.
 
@@ -66,7 +69,8 @@ function valid_date()
 
 ```
 
-[h3]More than one FormDate field per page[/h3]
+### More than one FormDate field per page
+
 
 To add more than one date field per page you can use the configuration variable prefix to name them differently.
 
@@ -83,7 +87,8 @@ $enddate->config['prefix']="end_";
 
 Would create date fields as: start_year, start_month, start_day and end_year, end_month, end_day
 
-[h3]Release History[/h3]
+### Release History
+
 
 Version 0.10 (14 June 2006)
 

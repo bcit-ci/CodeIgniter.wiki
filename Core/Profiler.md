@@ -1,7 +1,9 @@
 [[Category:Core::Profiler]]
 
-[h3]Tips and tricks[/h3]
-[h4]The profiler like the scaffolding feature[/h4]
+### Tips and tricks
+
+#### The profiler like the scaffolding feature
+
 
 Using this code would open the profiler whenever 'profiler' is used in the url. Handy for debugging. 
 Adapt for your own purposes. E.g. you might want to change the word 'profiler' into something else like the magic word used for the scaffolding feature.

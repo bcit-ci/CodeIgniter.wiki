@@ -1,8 +1,10 @@
-[h3]Introduction[/h3]
+### Introduction
+
 
 Fire Ignition allows you to see log messages and special messages on the fly, using Mozilla Firefox. Developed using CI 1.6.2. Probably compatible with CI 1.5.x and 1.6.x.
 
-[h3]UPDATE[/h3] 
+### UPDATE
+ 
 
 The following instructions are NOT necessary if you want to run FirePHP with CI. They allow you to quickly turn on/off FirePHP without removing existing FirePHP code in your codebase. 
 
@@ -12,17 +14,20 @@ In your code:
 $this->load->library('firephp');
 $this->firephp->log('ding');
 
-[h3]Requirements[/h3]
+### Requirements
+
 
 [url=http://www.getfirebug.com/]Firebug[/url] (Firefox extension)
 [url=http://www.firephp.org/]FirePHP[/url] (Firebug extension)
 [del]PHP 5 (FirePHP library requires it)[/del] not any [url=http://www.firephp.org/Wiki/Development/Release03]more see here[/url]
 
-[h3]Download[/h3]
+### Download
+
 
 [[File:fireignition_0.1.1.zip]] (Fire Ignition code + example)
 
-[h3]Included files[/h3]
+### Included files
+
 
 [b]Core[/b]
 
@@ -34,11 +39,13 @@ $this->firephp->log('ding');
 
 /system/application/controllers/welcome.php - How to use
 
-[h3]Install[/h3]
+### Install
+
 
 This download does not include CI or FirePHP library. You need to download CI and put this files in the application folder. Then download the firephp library from http://www.firephp.org/ and put it in application/libraries/Firephp.php
 
-[h3]Usage[/h3]
+### Usage
+
 
 It is necesary to have Firebug + FirePHP installed on your browser.
 You have to set fireignition_enabled to true on the config file
@@ -49,7 +56,8 @@ and your controllers needs to extend MY_Controller instead of Controller.
 
 Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [[File:fireignition_screenshot2_0.1.1.gif]]
 
-[h3]Tips[/h3]
+### Tips
+
 
 For live sites, you can enable/disabled Fire Ignition in the config file. Also, you can enable it for your IP Address using
 

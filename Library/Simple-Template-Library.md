@@ -2,14 +2,16 @@
 
 This is a small template class that I am currently using on a university project.
 
-[h3]Setup[/h3]
+### Setup
+
 Open [b]config/autoload.php[/b] and add [[template]] as shown below.
 
 ```php
 $autoload['libraries'] = array('template');
 ```
 
-[h3]Source[/h3]
+### Source
+
 [b]application/libraries/Template.php[/b]
 ```php
 
@@ -85,7 +87,8 @@ class Template {
 
 ```
 
-[h4]application/views/main.php[/h4]
+#### application/views/main.php
+
 ```php
 
 &lt;html&gt;
@@ -146,7 +149,8 @@ class Home extends Controller {
 
 ```
 
-[h3]Usage[/h3]
+### Usage
+
 Calling multiple views is easy:
 
 ```php

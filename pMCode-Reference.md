@@ -1,16 +1,19 @@
 ExpressionEngine supports the use of "pMcode" within your entries.  pMcode is a simplified syntax that you can use to format your entries with bold text, links, and more.  It is very similar (in many cases identical) to the codes used on many popular forum packages.
 
-[h3]Heading[/h3]
+### Heading
+
 
 Headings are specified using &#91;h] tags:
 
 ```php
-[h3]Your Heading[/h3]
+### Your Heading
+
 ```
 
 Note: For Wiki headings please use only &#91;h3].
 
-[h3]Code Examples[/h3]
+### Code Examples
+
 
 When submitting HTML or PHP code examples, please wrap them in  &#91;code] ... &#91;/code] tags:
 
@@ -20,7 +23,8 @@ When submitting HTML or PHP code examples, please wrap them in  &#91;code] ... &
 
 
 
-[h3]URLs and Linking[/h3]
+### URLs and Linking
+
 
 ```php
 &#91;url]http://www.your-site.com/&#91;/url]
@@ -33,7 +37,8 @@ When submitting HTML or PHP code examples, please wrap them in  &#91;code] ... &
 You can easily create links with custom text or simply with the URL itself as the link.
 
 
-[h3]Font Sizes And Colors[/h3]
+### Font Sizes And Colors
+
 
 ```php
 &#91;size=4]Hey look at this!&#91;/size]
@@ -53,7 +58,8 @@ You may also specify a color for the text.  Further, these pMcodes can be nested
 
 
 
-[h3]Bold, Strong, Em And Italic[/h3]
+### Bold, Strong, Em And Italic
+
 
 ```php
 &#91;b]some bold text&#91;/b]
@@ -75,7 +81,8 @@ Bold, strong, em and italic text is simple to add.
 
 
 
-[h3]Strike Text[/h3]
+### Strike Text
+
 
 ```php
 &#91;strike]text stricken out&#91;/strike]
@@ -84,7 +91,8 @@ Bold, strong, em and italic text is simple to add.
 This produces text with a line through the center of it.  Note that the output of this tag is not valid in XHTML 1.0 Strict documents.
 
 
-[h3]Email Links[/h3]
+### Email Links
+
 
 ```php
 &#91;email]you@your-site.com&#91;/email]
@@ -97,7 +105,8 @@ This produces text with a line through the center of it.  Note that the output o
 As with URLs, you can also format email addresses.  These pMcode tags will automatically encode the email address to make it more difficult for "spam bots" to retrieve it.
 
 
-[h3]Images[/h3]
+### Images
+
 
 ```php
 &#91;img]http://www.your-site.com/pic.jpg&#91;/img]
@@ -107,7 +116,8 @@ You can easily display an image.
 
 
 
-[h3]Quoting[/h3]
+### Quoting
+
 
 ```php
 &#91;quote]Some text. blah, blah, blah...&#91;/quote]
@@ -117,7 +127,8 @@ You can surround text written by someone else which you'd like to "quote".  Thes
 
 
 
-[h3]Pre-Formatted Text[/h3]
+### Pre-Formatted Text
+
 
 ```php
 &#91;pre]Some pre-formatted text...&#91;/pre]

@@ -7,9 +7,11 @@ this wasn't handy in anyway so I had to write this contribution.
 read more about this topic into the original forum thread
 http://codeigniter.com/forums/viewthread/51260/ (any comments & bug reports should go there also, please )
 
-[h2]Usage and Installation[/h2]
+## Usage and Installation
 
-[h2]Usage[/h2]
+
+## Usage
+
 
 I've written a small sample controller which illustrates everything for you, just check it out and check the source codes well :)
 
@@ -102,7 +104,8 @@ class test extends controller{
 
 ```
 
-[h2]Attention![/h2]
+## Attention!
+
 
 [b]after applying this contribution you have to note some changes:[/b]
 
@@ -114,7 +117,8 @@ class test extends controller{
 
 
 
-[h2]Installation[/h2]
+## Installation
+
 all you need is to create two files under your "application/libraries" folder,
 and name them:
 

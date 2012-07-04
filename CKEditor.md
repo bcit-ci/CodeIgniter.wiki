@@ -21,7 +21,8 @@ Download and place the ckeditor_helper.php file into the CodeIgniter’s system/
 
 [[File:CKEditor-1.2.zip]]
 
-[h3]The controller[/h3]
+### The controller
+
 ```php
 
 &lt;?php
@@ -90,7 +91,8 @@ class Ckeditor extends Controller {
 
 ```
 
-[h3]The view[/h3]
+### The view
+
 ```php
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -106,10 +108,12 @@ class Ckeditor extends Controller {
 
 ```
 
-[h3]More...[/h3]
+### More...
+
 For more information or for feature request, please see [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
 
-[h3]CKEditor 3.2 [/h3]
+### CKEditor 3.2 
+
 Today March 23th, I changed my FCK to CK with awesomes features in this new version. first of all, I just teach HOW TO Install and load this plugin into CI, no more!! the optional features, I do not need.
 
 Tested in:

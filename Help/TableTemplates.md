@@ -1,7 +1,8 @@
 [[Category:Help]] | [[Category:Help::TipsAndTricks]] | [[Category:Help::Templates]]
 
 Code Igniter supports use of multidimensional arrays as parameters to a table template.
-[h3]Example[/h3]
+### Example
+
 ```php
 <table class="tbl" >
     <thead>

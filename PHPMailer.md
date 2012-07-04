@@ -1,7 +1,8 @@
 Download the distribution. Rename folder, phpmailerv2.3 to phpmailer. Save in Application/plugins directory. Create file and name to phpmailer_pi.php 
 
 
-[h4]CREDITS:[/h4]
+#### CREDITS:
+
 [b]Author: Thorpe Obazee
 
 website: [url=http://pinoytech.org/]pinoytech.org/[/url]

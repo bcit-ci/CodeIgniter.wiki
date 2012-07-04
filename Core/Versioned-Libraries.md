@@ -1,11 +1,14 @@
 [[Category:Core::Libraries]]
-[h3]Introduction[/h3]
+### Introduction
+
 As of Code Igniter v1.4.0, any library can be overridden by a custom one stored within the application/libraries folder. CI uses two different methods for loading libraries.
 
-[h3]System Libraries[/h3]
+### System Libraries
+
 While you can provide your own version of the system-dependent libraries, CI loads the class file directly. This means that versioning (as discussed here) isn't supported. This is in contrast to how it loads all other libraries.
 
-[h3]On-demand Libraries[/h3]
+### On-demand Libraries
+
 Code Igniter comes with various libraries that you can use on-demand. You can also supply your own libraries on a per-application basis. When you request a library, by calling:
 ```
 $this->load->library('samplelib');
@@ -18,7 +21,8 @@ The advantage of both of these techniques is that you can then load a library wi
 
 With a growing community and access to new tools for distributing add-ons for Code Igniter, versioning is going to become really important.
 
-[h3]Adding a Version Number[/h3]
+### Adding a Version Number
+
 Code Igniter has a version number. Why not libraries (and plugins, etc.). They evolve as bugs are fixed and new features are added, and it can be difficult to know which version is currently installed.
 
 One option is to attach the version number to the library file. Here we have two versions of the same library installed, and we can choose to load one or the other.

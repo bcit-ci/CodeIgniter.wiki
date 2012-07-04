@@ -1,6 +1,7 @@
 [[Category:Library]] | [[Category:Library::External]] | [[Category:Library::Charts]] | [[Category:Charts]]
 
-[h3]Introduciton[/h3]
+### Introduciton
+
 TeeChart for PHP can be used as a library for CodeIgniter. It allows you to setup a Chart with with a few lines of 
 
 code the easy way. This library includes many Chart styles, Functions, Tools and lot of features which makes it very 
@@ -14,26 +15,31 @@ our web site.
 You can also download the [url=http://www.steema.com/downloads/dwn_tch_php.html]Eval version[/url].
 
 
-[h3]Requirements[/h3]
+### Requirements
+
 
 GD Library.
 PHP5 or above.
 
-[h3]Features[/h3]
+### Features
+
 
 Please check all the [url=http://www.steema.com/products/teechart/php/specifications.html]Features[/url]
 
 
-[h3]Installation[/h3]
+### Installation
+
 
 [b]1)[/b] Download TeeChart for PHP and copy the contents of the “source” folder to the “system/libraries/teechart” directory.
 If you're using the Eval version you will need to download the PHPExpress loaders, copy them into the webroot folder and set as an extension. You can find detailed instructions in the Install.txt file &#40;included with the zip installer&#41;.
 [b]2)[/b] Create a directory “temp” in your document root (same directory as your index.php) to store the generated charts. Make sure this directory is writable by Apache.
 [b]3)[/b] If you use mod_rewrite, add the “temp” directory to your .htaccess exclusion list.  
 
-[h3]Example of use[/h3]
+### Example of use
 
-[h3]Controller[/h3]
+
+### Controller
+
 
 Create a new Controller called "teechart" which will be used to load the TeeChart library, to setup the Chart and load the view.
 
@@ -99,7 +105,8 @@ class TeeChart extends Controller {
 
 ```
 
-[h3]View[/h3]
+### View
+
 
 Now we just have to create the view called "chart_view" which will output the generated file.
 
@@ -140,14 +147,16 @@ h2 {
 
 ```
 
-[h3]Output[/h3]
+### Output
+
 
 That’s it!  On my configuration, I run the file as http://mysite/chart.
 
 [[Image:teechart.png]]
 
 
-[h3]Download[/h3]
+### Download
+
 
 [[File:TeeChartAndCodeIgniter.zip]] contains the example files.
 

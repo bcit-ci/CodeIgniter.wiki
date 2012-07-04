@@ -1,4 +1,5 @@
-[h3]Wiki Categories[/h3]
+### Wiki Categories
+
 [[Category:Contributions::Applications::Portfolio CMS]]
 <br />
 <img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/05/index.jpg" alt="" title="index" width="400" height="328" />

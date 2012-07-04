@@ -1,11 +1,13 @@
 [[Category:Libraries::Yaml]] | [[Category:Yaml]]
 
-[h3]YAML Ain't Markup Language[/h3]
+### YAML Ain't Markup Language
+
 
 YAML is a human friendly data serialization standard for all programming languages. YAML is a great format for your configuration files. YAML files are as expressive as XML files and as readable as INI files.
 
 
-[h3]Symfony YAML[/h3]
+### Symfony YAML
+
 Symfony YAML is a PHP library that parses YAML strings and converts them to PHP arrays. It can also converts PHP arrays to YAML strings.
 sfYaml is licensed by a Attribution-Share Alike 3.0 Unported License. [url=http://components.symfony-project.org/yaml/trunk/book/A-License]see license[/url]
 
@@ -30,7 +32,8 @@ $this->load->library('yaml');
 ```
 
 
-[h3]Method Summary[/h3]
+### Method Summary
+
 
 [strong]load[/strong]
 Loads YAML into a PHP array.

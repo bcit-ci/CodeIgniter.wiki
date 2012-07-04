@@ -1,8 +1,10 @@
 [[Category:Help::TipsAndTricks]]
-[h2]Purpose[/h2]
+## Purpose
+
 This tutorial will step through what MVC is, why it exists, and how CI supports it.  Once this is all done, I'll have built a very very simple app (an application to show some links) - but more importantly will have explained the MVC model.
 
-[h2]MVC[/h2]
+## MVC
+
 The model-view-controller (MVC) programming method is a way to split up the 3 major functions of a modern database-driven website:
 1.  Database functions (CRUD)
 2.  Application Logic (i.e. passwords must be 8 characters long)
@@ -13,7 +15,8 @@ Each of these elements are represented by the MVC model
 2.  Controller - application logic
 3.  View - HTML pages
 
-[h2]Some Rules[/h2]
+## Some Rules
+
 When it comes to MVC programming, there are some rules that need to be considered.  Here are a few to help get started:
 [b]Don’t[/b] do these:
 Views:
@@ -41,9 +44,11 @@ Models:
 2.  Captures and sends any error to the controller
 3.  Performs minimal data sanity checks
 
-[h2]Creating the application[/h2]
+## Creating the application
 
-[h3]Database[/h3]
+
+### Database
+
 Let's start with the 'links' table in your site database.  It will need the following fields:
 id - autoincrement
 link_title - varchar(50)
@@ -53,7 +58,8 @@ Feel free to add a few sample data into the database.
 
 Create a user for the database.  Try avoiding using the 'root' (sa) account to ensure a level of security is maintained.
 
-[h3]Code Igniter Database Configuration[/h3]
+### Code Igniter Database Configuration
+
 Using a default CI installation, open the system/application/config/database.php file:```php
 
 $db['default']['hostname'] = "localhost";
@@ -65,7 +71,8 @@ $db['default']['dbdriver'] = "mysql"; //there are other drivers available!
 ```
 I will assume you can configure the rest of CI, so I'm not going to discuss that.  I prefer to autoload the database, so go ahead and do that.
 
-[h3]Where do I go now?[/h3]
+### Where do I go now?
+
 The Model expects input from the controller
 the view needs a controller to be displayed
 the controller needs input from the view
@@ -86,7 +93,8 @@ Here's the easiest approach that I've found:
 3. Build your first controller that puts all the pieces back together again
 4. "Get dynamic" with the model, forms, and stuff...
 
-[h4]The view(s)[/h4]
+#### The view(s)
+
 I've gone ahead with an ultra-super-simple view.  It's almost insulting; but bear with me.
 application/views/layout/main.php```php
 
@@ -130,7 +138,8 @@ application/views/content/link_list.php```php
 ```
 Notice the similarity between this view and the database?
 
-[h4]The controller[/h4]
+#### The controller
+
 Let's use the controller to put some of it together:
 application/controllers/welcome.php```php
 
@@ -159,7 +168,8 @@ Loading a view with "true" as the third argument returns a processed string rath
 
 You'll also notice that I left the 'content' blank. (I'll get to that in a minute)  If you were to load your page now, you will see the basic layout with the "Welcome" h1 tag and a "Test Application" web page title.  There's also the navigation unordered list (one of the links won't work)
 
-[h4]The model[/h4]
+#### The model
+
 To get the list of links from the database, we need to build a model:
 application/models/links.php (lowercase 'L' for the file name)```php
 
@@ -202,7 +212,8 @@ Now I've gotten the data from the database and put it into the $links['links'] a
 
 If you reload the page, you should see a list of all the links you entered into your database!
 
-[h2]Conclusion[/h2]
+## Conclusion
+
 Hopefully, this helps demonstrate a means to create a model, view, and controller to display information from your database.
 
 Feel free to add to and edit this Wiki page as you see fit :)

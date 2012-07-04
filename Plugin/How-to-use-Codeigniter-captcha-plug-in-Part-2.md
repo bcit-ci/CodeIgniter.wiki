@@ -1,4 +1,5 @@
-[h3]Wiki Categories[/h3]
+### Wiki Categories
+
 
 [[Category:Plugin::Tutorials::captcha]]
 

@@ -11,7 +11,8 @@
 
 A few examples are available at project page
 
-[h4]Google Code Link[/h4]
+#### Google Code Link
+
 [url=http://code.google.com/p/re-authenticate/]Rauth@GoogleCode[/url]
  
  

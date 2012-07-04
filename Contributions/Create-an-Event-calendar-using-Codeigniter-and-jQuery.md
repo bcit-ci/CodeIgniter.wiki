@@ -1,4 +1,5 @@
-[h3]Wiki Categories[/h3]
+### Wiki Categories
+
 [[Category:Contributions::Applications::Event Calendar]]
 
 <h3><a href="http://www.okadadesign.no/blog/?p=595">Full Article here</a></h3>

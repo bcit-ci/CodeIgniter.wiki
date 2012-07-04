@@ -8,7 +8,8 @@ Zebra tables is a term used to describe tables that have alternating row colours
 
 This effect can be achieved using various methods, both server and client-side using PHP and CSS/Javascript.
 
-[h3]Basic method[/h3]
+### Basic method
+
 
 [b]CSS[/b]
 
@@ -53,7 +54,8 @@ Make sure the string helper is loaded. It contains a function called [i]alternat
 
 ```
 
-[h3]Table Class Method[/h3]
+### Table Class Method
+
 
 This method uses CodeIgniter's built-in table class library. First, build an array with the data for the table:
 

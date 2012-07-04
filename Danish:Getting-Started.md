@@ -1,17 +1,20 @@
 De tre hovedopgaver på en given wiki hjemmeside er at oprette nye artikler, redigere eksisterende artikler, og organisere artikler med kategorier.
 
-[h3]Oprette en artikel[/h3]
+### Oprette en artikel
+
 
 At oprette en artikel i en wiki er så simpelt som at finde noget der ikke eksisterer. En wiki formoder at man vil oprette en artikel om et givent emne når nogen søger efter en artikel og der ikke bliver fundet nogen resultater eller klikker på et link til en artikel der ikke eksisterer.
 
 For at tilføje en artikel skal du bruge [strong]Create or Find a Page[/strong] søgeværktøjet i sidebaren for at se om en artikel med den samme titel eksisterer. Hvis den ikke eksisterer kan du oprette den ved at klikke på [strong]Edit[/strong] linket. Når du klikker edit, oprettes artiklen øjebklikkeligt og gøres tilgængelig for andre.
 
-[h3]Tekst formatering[/h3]
+### Tekst formatering
+
 
 Teksten i dine artikler formateres automatisk. Enhver tekst separeret med to linjeskift vil blive indpakket i paragraf tags. For at tilføje din egen formatering, se venligst [[Danish:pMCode Reference]].
 
 
-[h3]Tilføje links[/h3]
+### Tilføje links
+
 
 For at tilføje et link til en artikel, skal du bruge dobbelte firkantede klammer, som her:
 
@@ -28,12 +31,14 @@ Når du klikker på [strong]hot chocolate[/strong] linket, opdager wikien at art
 Du kan gøre meget mere med [strong]Wiki Syntaks[/strong], se venligst [[Danish:Wiki Syntax]] sektionen for nærmere detaljer.
 
 
-[h3]Redigere en Artikel[/h3]
+### Redigere en Artikel
+
 
 Klik på [strong]edit linket[/strong] for at redigere en artikel. Dette sætter artiklen i "redigerings-mode", hvilket lader dig redigere indholdet direkte her på hjemmesiden. I redigerings-mode er simpel tekst formatering så som [strong]fed[/strong], [em]kursiv[/em], og [u]understreget[/u] håndteret af pMcode, en let-at-huske metode til at stile tekst. Se [[Danish:pMCode Reference]]. Når du er færdig med at redigere, skal du blot klikke [strong]update[/strong] og dine opdateringer publiseres øjeblikkeligt.
 
 
-[h3]Organisere artikler med kategorier[/h3]
+### Organisere artikler med kategorier
+
 
 At tildele en artikel en kategori er let opnået med [strong]wiki syntaks[/strong]. For eksempel, for at tildele en artikel kategorien [strong]sandwiches[/strong] skal du klikke på [strong]edit linket[/strong] for at starte artiklens redigerings-mode og tilføje følgende et vilkårigt sted i artiklen:
 

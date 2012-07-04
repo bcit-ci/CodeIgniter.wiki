@@ -1,7 +1,9 @@
 [[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Libraries::Connectivity]]
 This class enables you to make call to internal and external site with general HTTP request by opening a socket connection to the remote host. No cURL or other fancy stuff dependencies.
-[h4]For recent update, this Library has moved into Github repo, [url=https://github.com/toopay/CI-Proxy-Library]CI-Proxy-Library@Github[/url][/h4]
-[h3]FEATURES[/h3]
+#### For recent update, this Library has moved into Github repo, [url=https://github.com/toopay/CI-Proxy-Library]CI-Proxy-Library@Github[/url]
+
+### FEATURES
+
 1. Support all HTTP method (GET, POST, PUT, DELETE) [NEW].
 2. Support custom HTTP header, and basic HTTP Authorization [NEW].
 3. Get Full HTTP Header.
@@ -18,7 +20,8 @@ This class enables you to make call to internal and external site with general H
 14. Cookie support.
 15. Log and error flag.
 
-[h3]DOWNLOAD[/h3]
+### DOWNLOAD
+
 [[File:ProxyLibrary_v1.0.7.zip]] [LATEST]
 [[File:ProxyLibrary_v1.0.6.zip]]
 [[File:ProxyLibrary_v1.0.5.zip]]
@@ -28,7 +31,8 @@ This class enables you to make call to internal and external site with general H
 [[File:ProxyLibrary_v1.0.1.zip]]
 [[File:ProxyLibrary_v1.zip]]
 
-[h3]VERSION HISTORY AND DESCRIPTION[/h3]
+### VERSION HISTORY AND DESCRIPTION
+
 [i][from pre-beta version][/i]
 When i develop some project, i need to have a simple way to call another controller, or even an external resource (ex. api from google). I create a simple cURL class to do that. This is the (almost) stable version of that, this enough for my needs. I'll take it to higher level, as soon as i had a long holiday from my work. 
 

@@ -1,7 +1,8 @@
 [[Category:Approaches]]
 
 
-[h2]The Goal[/h2]
+## The Goal
+
 
 You have some content - typically a header and footer, perhaps a menu that maybe lives in a div - and you want to present these items on pretty much every page on your site.
 
@@ -9,7 +10,8 @@ The problem is that you don't want to cut-and-paste that code into each of your 
  
  
  
-[h2]Discussion[/h2]
+## Discussion
+
 
 Broadly speaking there are a handful of approaches to this challenge:
 
@@ -19,7 +21,8 @@ Broadly speaking there are a handful of approaches to this challenge:
 
 
 
-[h2]The approaches[/h2]
+## The approaches
+
  [b]o[/b]  [[Header and Footer and Menu on every page - jedd | Jedd's take]] - (summary - a master view, extending with MY_Controller),
  [b]o[/b]  [[Header and Footer and Menu on every page - BrianDHall | BrianDHall's take]] - ([i]summary yet to be provided[/i])
  [b]o[/b]  [url=http://maestric.com/en/doc/php/codeigniter_template] Jérôme Jaglale's take (off-site)[/url]  Summary - most simple template library

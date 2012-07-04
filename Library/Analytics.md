@@ -6,7 +6,8 @@ This data source uses web scraping. This means that Google could easily break it
 
 It is based on [url=http://debuggable.com/posts/new-google-analytics-api:480f4dd6-c59c-445f-8ce0-4202cbdd56cb]Felix[/url]'s class which does the same think but for CakePHP.
 
-[h3]Usage[/h3]
+### Usage
+
 
 [pre]$analytics = new wb_analytics;
 $analytics->config [ 'user' ] = 'analytics username';

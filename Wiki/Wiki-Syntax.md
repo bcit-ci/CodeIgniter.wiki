@@ -1,7 +1,8 @@
 [[Category:Wiki]]
 Wiki users create new pages, categories, links, and perform other actions directly on the wiki using special syntax. Wikis traditionally use double brackets for this syntax.
 
-[h3]Create or Link to a Page[/h3]
+### Create or Link to a Page
+
 
 ```php
 [[Page title]]
@@ -17,7 +18,8 @@ Sandwiches are really great, especially [[Peanut Butter Sandwiches]].
 
 This would link to a page title "Peanut Butter Sandwiches" or it would allow you to create that page when the link is clicked.
 
-[h3]Linking to Image or Uploaded File[/h3]
+### Linking to Image or Uploaded File
+
 
 [strong]NOTE:[/strong] The wiki can automatically give you a file or image's code. On the article Edit page click on <em>View 10 Most Recent File Uploads</em>. If you need an older file click on <em>Uploaded Files</em> in the navigation and then select file. You'll see the appropriate code to use to call that file or image.
 
@@ -33,7 +35,8 @@ Creates a link to a file page for an uploaded file.
 
 This creates an &lt;img> tag for an uploaded image.
 
-[h3]Categories[/h3]
+### Categories
+
 
 Placing the following syntax in a article assigns it to the specified category.  
 
@@ -51,7 +54,8 @@ For example, to assign an article about peanut butter and jelly sandwiches to a 
 
 That will automatically assign the article to the Sandwiches category or create it if it does not exist. It will also automatically create a link that displays all articles in the "Sandwiches" category.
 
-[h3]Nested Category[/h3]
+### Nested Category
+
 
 Placing the following syntax in a article assigns it to the specified categories.  
 
@@ -69,7 +73,8 @@ For example, to assign an article about peanut butter and jelly sandwiches to a 
 
 That will automatically assign the article to the "Sandwiches" parent category and a "Peanut Butter" subcategory. If either category does not exist it will be created.
 
-[h3]Linking to a Category Page[/h3]
+### Linking to a Category Page
+
 
 To create a link to a particular category page, use the following syntax:
 

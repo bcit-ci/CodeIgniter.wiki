@@ -2,19 +2,24 @@ This page describes a heavily modified version of the great [[ActiveRecord_Class
 
 [b]Last updated on 19 Jan 2008.[/b]
 
-[h3]Changelog[/h3]
-[h4]Version 0.5.2[/h4]
+### Changelog
+
+#### Version 0.5.2
+
 * Added: ordering function
-[h4]Version 0.5.1[/h4]
+#### Version 0.5.1
+
 * Fixed: a bug in find() when it did not return a record by id.
 * Changed: Renamed joining_related_*() to joining_*().
 * Cleaned the source making it more readable.
-[h4]Version 0.5[/h4]
+#### Version 0.5
+
 * Added: query modifiers (see below).
 * Changed: the code structure. [b]Warning![/b] Some method name were changed.
 
 
-[h3]Three modifiers to rule all queries[/h3]
+### Three modifiers to rule all queries
+
 
 This library introduces the concept of query modifiers. Basically, a query modifier is a method you can chain to modify the result of any find*() method call. To better explain this we need an example application.
 
@@ -53,7 +58,8 @@ class Genre extends ActiveRecord
 }
 ```
 
-[h4]Joining related[/h4]
+#### Joining related
+
 Let's imaging we need to list all books in the database by specifying their name and genre. There is nothing simpler:
 ```php
 $this->load->model('book');
@@ -65,7 +71,8 @@ echo '</ul>';
 ```
 If you have more than one table your table [b]belongs_to[/b], instead of joining_*() each table you can use joining_related() method.
 
-[h4]Counting related[/h4]
+#### Counting related
+
 OK, you've got your list. You will probably need a list of all genres to navigate it (i.e. filter the list). It's simple:
 ```php
 $this->load->model('genre');
@@ -76,7 +83,8 @@ foreach($genres as $genre)
 echo '</ul>';
 ```
 
-[h4]Concatenating related[/h4]
+#### Concatenating related
+
 Let us enhance the first example. We are going to display all books' authors now. Previously, we needed to call fetch_related_authors() for each foreach iteration, which is not wise performance wise.
 ```php
 $this->load->model('book');
@@ -90,12 +98,15 @@ echo '</ul>';
 [b]Warning![/b] You cannot use counting_*() and concatenating_*() together.
 [b]Warning![/b] concatenating_*() is only available for MySQL version 4.1 and higher
 
-[h3]Other notable changes[/h3]
+### Other notable changes
 
-[h4]No caching for now[/h4]
+
+#### No caching for now
+
 The discover_table_columns() method and all caching logic were ditched. Some hacky benchmarking's shown no difference, but the library got cleaner and there is no more "OMG, I changed my DB structure, but the old one stuck in the cache, and I forgot about that!"
 
-[h4]Find can only find[/h4]
+#### Find can only find
+
 Which in plain English means you cannot add SQL clauses via some find*() method attribute. For this purpose use filtering() and searching() query modifiers. These are simple wrappers for CI's Active record where() and like() methods, respectively:
 ```php
 $this->book->filtering('year >',2006)->find_all();
@@ -104,19 +115,23 @@ $this->book->filtering('year >',2006)->find_all();
 $this->author->searching('name','John')->find_all();
 ```
 
-[h4]Simpler __constructs[/h4]
+#### Simpler __constructs
+
 You no longer need to specify your $this->_class_name and $this->_table, unless their singular to plural conversion is more complex than adding 's'.
 
-[h3]Download[/h3]
+### Download
+
 
 [[File:ActiveRecord_Mod_v0.5.2.zip | Download Version 0.5.2 of this library]].
 [[File:ActiveRecord_Mod_v0.5.1.zip | Download Version 0.5.1 of this library]].
 
-[h3]Development version (January 19, 2008)[/h3]
+### Development version (January 19, 2008)
+
 
 [[File:Activerecord_v0.7_dev.zip | Download the development version now]]. It is under constant development, so visit this page from time to time to see if a new version gets available.
 
-[h4]Things you should keep in mind[/h4]
+#### Things you should keep in mind
+
 
 * API has changed a lot (see the code).
 

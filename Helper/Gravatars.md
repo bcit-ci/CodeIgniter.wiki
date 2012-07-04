@@ -1,15 +1,18 @@
 [[Category: Helper::Community]] | [[Category:Helper::Gravatars]]
-[h3]Introduction[/h3]
+### Introduction
+
 The purpose of the gravatar helper is to help you quickly and easily implement gravatars on your own website by constructing the Uniform Resource Identifier (URI) that is necessary to display the user's gravatar. This simple guide will assist you in installing the gravatar helper as well as illustrate its use.
 
 Original author: David Cassidy - Thanks David!
-[h3]UPDATE[/h3]
+### UPDATE
+
 # Better handling of various e-mail formats (example@example.com vs Example@Example.com).
 # Accounts for an SSL viewed page. 
 # Uses the updated Gravatar URL format.
 # Includes secondary function quickly generate the entire <img> tag with the Gravatar URL.
 
-[h3]Source[/h3]```php
+### Source
+```php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
@@ -70,7 +73,8 @@ function gravatar_img($email, $size = null, $rating = null, $default = 'mm')
 
 ?&gt;
 ```
-[h3]Usage[/h3]
+### Usage
+
 Using the gravatar helper in your applications is very simple and straightforward. To begin using it, add the following code to your controller: ```php
 $this->load->helper( 'gravatar' );
 ``` Next, add the following bit of code to your view where you would like to display the URL for the gravatar:```php
@@ -83,12 +87,16 @@ You can optionally just get the full <img> tag, add the following bit of code to
 
 Optionally, you may want to specify some additional parameters to impose limitations on the gravatar image.
 
-[h4]Size[/h4]Defines the desired height and width of the image in pixels, with acceptable values being between 1 and 80. Specifying a size smaller than 80 will result in the original gravatar image to be downsampled using bicubic resampling before output. [b]Defaults to 80.[/b]
+#### Size
+Defines the desired height and width of the image in pixels, with acceptable values being between 1 and 80. Specifying a size smaller than 80 will result in the original gravatar image to be downsampled using bicubic resampling before output. [b]Defaults to 80.[/b]
 
-[h4]Rating[/h4]Defines a maximum rating for the image's content. If the owner has flagged the image with a rating higher than that specified, the default image will instead be used. Acceptable values are G, PG, R, or X. [b]Defaults to "G".[/b]
+#### Rating
+Defines a maximum rating for the image's content. If the owner has flagged the image with a rating higher than that specified, the default image will instead be used. Acceptable values are G, PG, R, or X. [b]Defaults to "G".[/b]
 
-[h4]Default[/h4]The default parameter allows you to specify the URL to an image that will be used as the default if the query fails to locate a gravatar for the given email address. Additionally, if a user's gravatar exceeds the rating limit defined by the "rating" parameter, this is the image that will instead be shown. [b]Defaults to: "mm" (user silhouette)[/b]
-[h3]Example[/h3]Below is an example illustrating the use of these optional parameters.
+#### Default
+The default parameter allows you to specify the URL to an image that will be used as the default if the query fails to locate a gravatar for the given email address. Additionally, if a user's gravatar exceeds the rating limit defined by the "rating" parameter, this is the image that will instead be shown. [b]Defaults to: "mm" (user silhouette)[/b]
+### Example
+Below is an example illustrating the use of these optional parameters.
 ```php
 &lt;?php echo gravatar( "you@domain.com", "40", "PG", "http://www.domain.com/default.gif" ); ?&gt;
 ```

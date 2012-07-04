@@ -4,8 +4,10 @@ Now I finished it (took me 1 hour, horrible : D) and I'm here to post it to you.
 
 So here is the code:
 
-[h2]Files[/h2]
-[h4]functions.url.php[/h4]
+## Files
+
+#### functions.url.php
+
 ```php
 
 &lt;?php
@@ -58,28 +60,33 @@ function smarty_function_url($params,&$smarty)
 
 ```
 
-[h2]Installion[/h2]
+## Installion
+
 You just need to create this file in smarty's plugin folder, then you're ready to use it.
 
-[h2]Using[/h2]
+## Using
+
 The plugin supports almost all of the functions that are in the URL helper.
 
 
-[h3]base_url()[/h3]
+### base_url()
+
 ```php
 {url}
 ```
 This will return the base URL.
 
 
-[h3]current_url()[/h3]
+### current_url()
+
 ```php
 {url type="current"}
 ```
 This will return the current URL.
 
 
-[h3]site_url()[/h3]
+### site_url()
+
 ```php
 
 {url type="site" url="forum/page/2"}
@@ -92,14 +99,16 @@ This will return the site URL, and optionally you can pass the segments using [b
 
 
 
-[h3]uri_string()[/h3]
+### uri_string()
+
 ```php
 {url type="string"}
 ```
 This will return the URL segments.
 
 
-[h3]prep_url()[/h3]
+### prep_url()
+
 ```php
 
 {url type="prep" url="example.com"}
@@ -111,7 +120,8 @@ http://example.com
 This will return the URL with http:// if it's missing.
 
 
-[h3]url_title()[/h3]
+### url_title()
+
 ```php
 
 {url type="urltitle" title="What's wrong with CSS?" mode="dash" lower=0}
@@ -123,7 +133,8 @@ Whats-wrong-with-CSS
 Create a human-friendly URL string. You can use [b]mode[/b] parameter to determine the word delimiter, it can be [i]dash[/i] or [i]underscore[/i], and you can also pass the [b]lower[/b] parameter to lowercase the string, it can be [i]1[/i] or [i]0[/i]. (If it's 1 then the string will be lowercase)
 
 
-[h3]auto_link()[/h3]
+### auto_link()
+
 ```php
 
 {url type="autolink" url="http://example.com" mode="url" new=0}
@@ -135,7 +146,8 @@ Create a human-friendly URL string. You can use [b]mode[/b] parameter to determi
 Converts URLs and e-mail addresses into links. You can use [b]mode[/b] parameter to determine if only emails or urls are converted, or both, it can be [i]email[/i] and [i]url[/i]. You can also pass the [b]new[/b] parameter which determines if the link is opened in a new window or not. (If it's one then the link will be shown in a new window)
 
 
-[h3]anchor()[/h3]
+### anchor()
+
 ```php
 
 {url type="anchor" url="http://example.com" text="Text of link" attr="title='Title'"}
@@ -147,7 +159,8 @@ Converts URLs and e-mail addresses into links. You can use [b]mode[/b] parameter
 Creates a link. You can pass [b]text[/b] parameter to define the text of the link, and [b]attr[/b] parameter to define the attributes.
 
 
-[h3]mail()[/h3]
+### mail()
+
 ```php
 
 {url type="mail" url="mail@example.com" text="Text of link" attr="title='Title'"}
@@ -159,14 +172,16 @@ Creates a link. You can pass [b]text[/b] parameter to define the text of the lin
 Creates an email link. You can pass [b]text[/b] parameter to define the text of the link, and [b]attr[/b] parameter to define the attributes.
 
 
-[h3]safe_mail()[/h3]
+### safe_mail()
+
 ```php
 
 {url type="safemail" url="mail@example.com" text="Text of link" attr="title='Title'"}
 ```
 It works in the same way es mail, but it creates the link with JavaScript.
 
-[h2]Good to know[/h2]
+## Good to know
+
 If you want to know more about these functions then you can find the User Guide [url=http://codeigniter.com/user_guide/helpers/url_helper.html]here[/url].
 
 If something is not clear, send me an email (or a PM), and I'll help.

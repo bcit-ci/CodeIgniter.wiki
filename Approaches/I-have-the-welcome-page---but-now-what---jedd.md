@@ -2,7 +2,8 @@
 
 
 
-[h2]Approach (brief):[/h2]
+## Approach (brief):
+
 
 These are the things I tend to do / adopt / setup:
  [b]o[/b]  my .htaccess file is pretty stable now, and it's the first thing I setup
@@ -19,10 +20,12 @@ These are the things I tend to do / adopt / setup:
 
 
 
-[h2]Approach (in detail):[/h2]
+## Approach (in detail):
 
 
-[h3]my .htaccess file - to remove the annoying index.php from the URL[/h3]
+
+### my .htaccess file - to remove the annoying index.php from the URL
+
 
 This is documented in the CI user guide already, but there's a fair bit of choice on the format for your .htaccess file.  This is what mine looks like:
 ```php
@@ -46,7 +49,8 @@ $config['index_page'] = "";
 
 
 
-[h3]Nomenclature standards[/h3]
+### Nomenclature standards
+
 
 I [i]really dislike[/i] using a [b]_model[/b] suffix on my Model names, so instead I shop around for synonyms (where applicable) or just rely on the fact that my models (which typically front several database tables) don't really need to clash with my controllers (which present a user perspective of a particular resource).
 
@@ -58,20 +62,24 @@ Controllers tend to be [b]nouns[/b], and their methods tend to be [b]verbs[/b]. 
 
 
 
-[h3]MY_Controller[/h3]
-
-
-
-[h3]MY_Model[/h3]
-
-
-
-[h3]assets directory - for images, javascript and other 'static' stuff [/h3]
+### MY_Controller
 
 
 
 
-[h3]phpdoc - documentation generator[/h3]
+### MY_Model
+
+
+
+
+### assets directory - for images, javascript and other 'static' stuff 
+
+
+
+
+
+### phpdoc - documentation generator
+
 There's two popular PHP documentation utilities out there, and I happen to have discovered [url="http://www.phpdoc.org/"]phpdoc[/url] first.
 
 It is a script, that uses the PHP command line interpreter, that runs through your code and produces a set of web pages that describe all your functions and classes and stuff.
@@ -119,7 +127,8 @@ phpdoc -d /var/www/devel/pdb/app \
 
 
 
-[h3]git - version control[/h3]
+### git - version control
+
 There are lots of resources out on the Intergoogle about setting up and using git - and I recommend this one for starters: [url="http://www.spheredev.org/wiki/Git_for_the_lazy"]Git for the lazy person[/url].
 
 git is insanely easy to set up - pretty much 'git init' - and it's about a half hour to get your head around the basic functions.  Perhaps less if you're already familiar with Subversion or something similar.
@@ -129,9 +138,10 @@ git lets you easily revert to (and come back from just as easily) a 'given point
 Yes, you'll use a smidgen more space, but disk is cheap, and you are likely doing regular backups of your development environment anyway.  This just makes those backups even more useful (note - it doesn't replace the need for backups - oh no).
 
 
-[h3]trac - for project ticketing and documenting[/h3]
+### trac - for project ticketing and documenting
+
 This is yet another tool that people assume works best for multi-people projects, but I find it's handy to have one dedicated to each project, even little ones.  It's inexpensive (it uses sqlite) and easy to set up, and gives me a place to make notes to myself about wishlist items and bugs that I've found but haven't got around to fixing yet.  It's also a great source-code browser, with plugins for git and svn and a few other CVS suites.
 
 
 
-[h3]Various little things ... [/h3]
+### Various little things ... 

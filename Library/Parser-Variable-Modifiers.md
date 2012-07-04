@@ -1,9 +1,12 @@
 [[Category:Library::Community]] | [[Category:Library::Template Engine]]
-[h3]Introduction[/h3]
+### Introduction
+
 CI_Parser extension that implements Smarty variable modifiers.
-[h3]Download[/h3]
+### Download
+
 [[File:VariableModifiers-v0.2.zip]]
-[h3]Usage[/h3]
+### Usage
+
 Used almost exactly the way [url=http://www.smarty.net/manual/en/language.modifiers.php]Smarty variable modifiers[/url] are used.
 
 [b]Exceptions[/b]
@@ -17,7 +20,8 @@ wordwrap
 
 See the comments at the top of the file for more info.
 
-[h3]Example:[/h3]
+### Example:
+
 Controller:
 ```php
 class Test extends Controller {

@@ -2,10 +2,12 @@ So I was checking out some of the assets extensions people have made and though 
 
 I wanted to be able to use the CodeIgniter system in my javascript and css files and I wanted a simple way to incorporate this as well as load images, js, css, swf, flv, etc...  So my system is as follows.
 
-[h2]Download[/h2]
+## Download
+
 [[File:asset_manager.zip]]
 
-[h2]Details[/h2]
+## Details
+
 The files used are:
 - application>config>assets.php
 - application>controllers>asset_controller.php
@@ -32,7 +34,8 @@ assets/shared/js
 assets/shared/css
 assets/shared/flash[/pre]
 
-[h2]The files[/h2]
+## The files
+
 [b]application>config>assets.php[/b]
 ```php
 &lt;?php
@@ -172,7 +175,8 @@ class Assets {
 ?&gt;
 ```
 
-[h2]Onto the fun stuff[/h2]
+## Onto the fun stuff
+
 Now lets take a look at how we would actually go about using this asset manager. You can use the functions below in any controller, view, or model as long as you load the asset library.
 
 ```php

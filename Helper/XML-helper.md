@@ -1,6 +1,7 @@
 [[Category:Helper::Community]] | [[Category:Helper::XML]]
 
-[h3]XML helper for CodeIgniter[/h3]
+### XML helper for CodeIgniter
+
 
 Four methods to easily generate XML
 [url=http://maestric.com/en/doc/php/codeigniter_xml]Download and documentation[/url]

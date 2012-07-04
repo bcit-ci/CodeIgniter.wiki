@@ -7,13 +7,15 @@ It was (in 2006) a Library of CI, now is a stand alone MVC framework.
 However each new release is tested with latest CI release, and when possible a preconfigured version of CI+Rapyd is released on rapyd.com website.
 
 
-[h3]Widgets[/h3]
+### Widgets
+
 
 Rapyd has a widget oriented architecture (grids, forms, tables, etc..) and is focused to keep a concise syntax to build simple (or complex) CRUD interfaces.
 
 
 
-[h4]datafilter[/h4]
+#### datafilter
+
 
 [[Image:datafilter.gif]]
 
@@ -34,7 +36,8 @@ $filter->build();
 ```
 
 
-[h4]datagrid[/h4]
+#### datagrid
+
 
 [[Image:datagrid.gif]]
 
@@ -56,7 +59,8 @@ $grid->build();
 
 
 
-[h4]dataedit[/h4]
+#### dataedit
+
 
 [[Image:dataedit.gif]]
 

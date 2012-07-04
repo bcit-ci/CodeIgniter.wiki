@@ -1,4 +1,5 @@
-[h3]Database Migrations in CodeIgniter[/h3]
+### Database Migrations in CodeIgniter
+
 
 Migrations is a simple utility inspired by its Ruby on Rails counterpart that makes working with database changes a lot easier to development teams.
 
@@ -6,13 +7,15 @@ The concept is really simple: abstract each change to your database schema to a 
 
 [b]Note that Migrations are now available in the core, and this wiki is no longer relevant![/b]
 
-[h3]Common usage[/h3]
+### Common usage
+
 
  * Each individual in a team is suposedly working on their own installation of your system. 
  * Whenever a team member makes a change to their database schema, he extracts that change into a class called a "migration". 
  * When he is done working, he can move those "changes" to any other environment (the "live" environment, for example) and "install" each migration
 
-[h3]Installation[/h3]
+### Installation
+
 
 Download and unzip the package:  [[File:migrations.1.0.zip]]
 
@@ -26,7 +29,8 @@ Edit config/migrations.php file in order to enable migrations and setting your m
 
 [b]Note 2:[/b] Your migrations path should be write-enabled.
 
-[h3]How it works[/h3]
+### How it works
+
 
 Each migration is defined inside a file named in the following way:
 
@@ -44,7 +48,8 @@ Once the file has been created, a new class should be defined inside it. Classna
 
 The new class must implement the methods "up" and "down" which should work in oppossition. Whatever is done by "up" must be undone by "down"
 
-[h3]Going up and down (applying/unapplying migrations)[/h3]
+### Going up and down (applying/unapplying migrations)
+
 
 When you have your migrations files ready, you are ready to start applying your changes.
 
@@ -169,7 +174,8 @@ class Rename_articles {
 
 It becomes obvious that by abstracting schema changes in this way, there is a huge gain in code clarity and portability
 
-[h3]Installing a schema to the last available version[/h3]
+### Installing a schema to the last available version
+
 
 The second available method in the Migrate Controller is install.
 
@@ -177,7 +183,8 @@ Intall will look for al migrations files and sequentially install all available 
 
 Install comes in handy when moving to a new server or when a new member is added to the development team.
 
-[h3]Future releases[/h3]
+### Future releases
+
 
 This my first release intended to introduce migrations to those who never worked with RoR and are unfamiliar with the concept. 
 

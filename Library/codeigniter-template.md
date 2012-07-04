@@ -1,16 +1,19 @@
 [[Category:Library::Community]]
 
-[h3] Overview [/h3]
+###  Overview 
+
 This tutorial is based on Phil Sturgeon's template and themeing library which can be found at: 
 
 [url]http://bitbucket.org/philsturgeon/codeigniter-template/[/url]
 
 
-[h3]Installation[/h3] 
+### Installation
+ 
 After downloading the codeigniter-template package from BitBucket, unpack it to the correct library and config directory locations.
 
 
-[h3] Example1: Basic Templating [/h3]
+###  Example1: Basic Templating 
+
 
 
 0. Open up application/config/autoload.php and add 'template' to the libraries array htat are being autoloaded. For example:
@@ -86,6 +89,7 @@ where index is the view file application/views/index.php or if you are currently
 
 
 
-[h4] Contact [/h4]
+####  Contact 
+
 Liran Tal <liran.tal@gmail.com>
 For any updates, improvements and bugs

@@ -1,18 +1,23 @@
 [[Category:Library::Community]] | [[Category:Library::OpenID]]
 
-[h2]Getting started:[/h2]
-  [h3]Download the following files:[/h3]
+## Getting started:
+
+  ### Download the following files:
+
    All required CI files: [[File:OpenID-Library.zip]]
    PHP OpenID (Auth) package from: [url=http://www.openidenabled.com/php-openid/]http://www.openidenabled.com/php-openid/[/url] 
    [i](extract & add 'Auth' folder to your libraries folder as OpenID-Library.zip is dependent on it.)[/i]
-  [h3]Complete 'How To' get this working:[/h3]
+  ### Complete 'How To' get this working:
+
    [url=http://thinkmoult.com/2009/02/22/use-codeigniter-openid-library-to-integrate-openid/]http://thinkmoult.com/2009/02/22/use-codeigniter-openid-library-to-integrate-openid/[/url]
-  [h3]User information not working from Google?[/h3]
+  ### User information not working from Google?
+
    You will need to augment your code with OpenID AX support:
    [url=http://stackoverflow.com/questions/1183788/example-usage-of-ax-in-php-openid]http://stackoverflow.com/questions/1183788/example-usage-of-ax-in-php-openid[/url]
 
 
-[h2]Source:[/h2] ([i]from [[File:OpenID-Library.zip]][/i])
+## Source:
+ ([i]from [[File:OpenID-Library.zip]][/i])
 
 libraries/Openid.php
 ```php

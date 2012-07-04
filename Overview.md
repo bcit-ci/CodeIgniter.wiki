@@ -6,7 +6,8 @@ The wiki is intended as a source of contribution for the members, and by the mem
 
 We encourage you to post your tutorials, tidbits, examples, and other resources on the wiki and to help expand and clarify existing resources.
 
-[h3]Selected categories & articles[/h3]
+### Selected categories & articles
+
 To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
 
 [style=" style="display:block;float:left;width:33%]
@@ -33,7 +34,8 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 
 [color=inherited;clear:both;display:block][/color]
 
-[h3]Policies and guidelines[/h3]
+### Policies and guidelines
+
 If you would like to contribute to the wiki, please start by reading the [[Getting Started]] page.  Only registered members can contribute, so if you don't have an account yet, please sign up by using the links at the top of the page.
 
 {embed="Legal:copyrights"}

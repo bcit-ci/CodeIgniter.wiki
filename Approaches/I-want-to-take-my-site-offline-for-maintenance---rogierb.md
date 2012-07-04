@@ -1,13 +1,16 @@
 [[Category:Approaches::I want to take my site offline for maintenance]]
 
 
-[h2]Overview[/h2]
+## Overview
+
 
 This approach relies on the build-in hook system.
 
-[h2]Approach[/h2]
+## Approach
 
-[h4]Step one[/h4]
+
+#### Step one
+
 First of all we need to enable hooks. If you have already done so, skip to the next step
 
 You have to edit the config.php file to enable hooks. Set the $config['enable_hooks'] to TRUE like so:
@@ -19,7 +22,8 @@ $config['enable_hooks'] = TRUE;
 You can find the file in the application/config folder
 
 
-[h4]Step two[/h4]
+#### Step two
+
 In the same file a new config item is introduced: $config['is_offline']
 At the bottom ( just before the 'end of config.php') insert the following code:
 ```php
@@ -41,7 +45,8 @@ At the bottom ( just before the 'end of config.php') insert the following code:
 ```
 
 
-[h4]Step three[/h4]
+#### Step three
+
 To let the system know what hook to use we need to edit hooks.php. This is in the application/config folder aswell.
 
 You need to insert the follwing code 
@@ -56,7 +61,8 @@ $hook['pre_system'][] = array(
 
 ```
 
-[h4]Step four[/h4]
+#### Step four
+
 Almost there. We need to create a new hook-file.
 
 Create a new file called site_offline_hook.php in the application/hooks folder.
@@ -103,11 +109,13 @@ class site_offline_hook {
 
 ```
 
-[h4]Step five - the final step[/h4]
+#### Step five - the final step
+
 You can set you site offline by setting $config['is_offline'] = TRUE;
 To put the site online again, change it back to: $config['is_offline'] = FALSE;
 
-[h2]Customize the maintenance message[/h2]
+## Customize the maintenance message
+
 Just edit the echo statement in the function show_site_offline(). This function is located in application/hooks/site_offline_hook.php
 
 [i][color=purple][b]Note to PHP4 users[/b] This is build for PHP5, if you want to use this, then rename the contructor to "site_offline_hook". That should be all, but this is untested![/color][/i]

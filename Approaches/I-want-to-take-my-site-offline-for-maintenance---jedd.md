@@ -1,12 +1,14 @@
 [[Category:Approaches::I want to take my site offline for maintenance]]
 
 
-[h2]Overview:[/h2]
+## Overview:
+
 
 This approach relies on a) comfort with the command and b) CLI access to your web server.
 
 
-[h2]Approach[/h2]
+## Approach
+
 
 ssh into your web host.
 

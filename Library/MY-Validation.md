@@ -1,11 +1,13 @@
 [[Category:Library::Validation]] | [[Category:Library::Community]]
-[h3]Introduction[/h3]
+### Introduction
+
 Instead of using callbacks to add rules you can add rules by extending the validation library.
 
 The error messages must be added to the validation language file.
 
 All additions are welcome
-[h3]Source[/h3]
+### Source
+
 ```php
 &lt;?php
 class MY_Validation extends CI_Validation

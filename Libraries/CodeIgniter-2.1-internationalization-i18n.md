@@ -5,25 +5,30 @@
 
 
 [b]Internationalization (i18n) for CodeIgniter 2.x[/b] is small modification to: [url]http://maestric.com/doc/php/codeigniter_i18n[/url] to work with CodeIgniter 2.1.
-[h2]Credits:[/h2]
+## Credits:
+
 Original Author: [b]Jérôme Jaglale[/b].
 Original Post (and instructions): [url]http://maestric.com/doc/php/codeigniter_i18n[/url].
 Modifications by [b]Yeb Reitsma[/b]
 [i]Placeholders substitution in language strings[/i]: [b][url=http://codeigniter.com/member/40637]alvil[/url][/b] (original wiki page: [url]http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/[/url])
-[h2]What it does:[/h2]
+## What it does:
+
 Use [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class[/url] through the language in the URI:
 [pre]http://example.com/en/welcome
 http://example.com/es/welcome[/pre]
 with the possibility to add placeholders ("%s") inside your language strings, to make it more dinamic.
-[h2]Installation and configuration:[/h2]
-[h3]1. Use pretty URLs (without index.php)[/h3]
+## Installation and configuration:
+
+### 1. Use pretty URLs (without index.php)
+
 a) With Apache it's usually achieved with [b]mod_rewrite[/b] through an .htaccess. (See [url=http://codeigniter.com/user_guide/general/urls.html]CodeIgniter User Guide for URLs[/url] for more information about this)
 
 
 b) In [b].application/config/config.php[/b] set to blank
 [pre]$config['index_page'] = ””[/pre]
 
-[h3]2. Create [b]application/core/MY_Lang.php[/b]:[/h3]
+### 2. Create [b]application/core/MY_Lang.php[/b]:
+
 ```php
 
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
@@ -214,7 +219,8 @@ Add your languages to the "$language" array. [b]The first language will be the d
 
 
 
-[h4]Special URIs:[/h4]
+#### Special URIs:
+
 A special URI is not prefixed by a language. The root URI (/) is by default a special URI.
 
 You might need other special URIs, like for an "admin" section, which would be in just one language.
@@ -223,7 +229,8 @@ Add "admin" to the "$special" array.
 
 Now, links to "admin" won't be prefixed by the current language.
 
-[h3]3. Create [b]application/core/MY_Config.php[/b]:[/h3]
+### 3. Create [b]application/core/MY_Config.php[/b]:
+
 ```php
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
@@ -268,7 +275,8 @@ class MY_Config extends CI_Config {
 
 ```
 
-[h3]4. Replace original Language helper[/h3]
+### 4. Replace original Language helper
+
 In case you are going to use [b]placeholders[/b] (add dynamic variables to your language strings), you'll need to modify the language helper in order to substitute each placeholder ("%s") with its correspondent value.
 ```php
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
@@ -315,7 +323,8 @@ In case you are going to use [b]placeholders[/b] (add dynamic variables to your 
 /* Location: ./application/helpers/MY_language_helper */
 ```
 
-[h3]5. Add routes[/h3]
+### 5. Add routes
+
 Add these lines to [b]./application/config/routes.php[/b]:
 ```php
 // URI like '/en/about' -> use controller 'about'
@@ -326,7 +335,8 @@ $route['^(en|de|fr|nl)$'] = $route['default_controller'];
 ```
 where [b]en|de|fr|nl[/b] are the same languages as in your "MY_Lang"'s "$languages" array.
 
-[h3]6. Creating languages files[/h3]
+### 6. Creating languages files
+
 As explained in [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class user guide[/url]. Read this carefully to learn how to load, store and write language files.
 
 You can add [b]placeholders[/b] inside your strings. For instance, if you like to add the "username" to a string, you can by writing this lang string:
@@ -336,7 +346,8 @@ $lang['welcome'] = "Welcome, %s.";
 
 See [b]8. Create View[/b] for further reference.
 
-[h3]7. Create Controller[/h3]
+### 7. Create Controller
+
 ```php
 &lt;?php
 class About extends Controller {
@@ -359,7 +370,8 @@ class About extends Controller {
 /* Location: ./application/controllers/about.php */
 ```
 
-[h3]8. Create View[/h3]
+### 8. Create View
+
 To fetch a lang line or add an anchor:
 ```php
 <p>&lt;?=lang('about.gender')?&gt;</p>
@@ -384,7 +396,8 @@ Welcome, John Doe.
 
 That's all. Try it, it should work!
 
-[h2]Notes[/h2]
+## Notes
+
 - You might need to [b]translate some of CodeIgniter's language files[/b] in system/language. Example: if you're using the “Form Validation” library for French pages, translate system/language/form_validation_lang.php to system/application/language/french/form_validation_lang.php.
 
 - Links to internal pages are prefixed by the current language, but links to files are not:
@@ -407,8 +420,10 @@ $this->lang->lang();
 anchor($this->lang->switch_uri('fr'),'Display current page in French');
 ```
 
-[h2]Further information and useful modifications[/h2]
+## Further information and useful modifications
+
 - [url=http://codeigniter.com/forums/viewthread/197965/#930928]Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"[/url]
 
-[h2]Disclaimer[/h2]
+## Disclaimer
+
 It works on a scratch installation of CodeIgniter 2.0.3, on MAPM 2.0.3 (localhost) in Mac OS X 10.7.2 (2011-10-23)

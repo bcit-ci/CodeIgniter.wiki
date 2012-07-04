@@ -4,7 +4,8 @@ Inspired by Pat Andrew's [[vBuser_-_vBulletin_based_Auth_Library]] package
 
 Author: [url=http://codeigniter.com/forums/member/155463/]MiklosK[/url]
 
-[h3]Introduction[/h3]
+### Introduction
+
 
 Vb_auth library is useful to create, maintain or utilize user sessions authenticated against pre-installed vBulletin installations in the same domain.
 
@@ -18,24 +19,32 @@ http://example.com/forums  // your vBulletin installation
 
 ```
 
-[h3]Features[/h3]
-[h4]Session cookie authorization[/h4]
+### Features
+
+#### Session cookie authorization
+
 Recognizes valid vBulletin session cookies and picks up their corresponding user data from vBulletin's user table.
-[h4]Permanent cookie authorization[/h4]
+#### Permanent cookie authorization
+
 Recognizes valid vBulletin permanent cookies ('remember me') and creates a valid session for the corresponding user.
-[h4]Session info push[/h4]
+#### Session info push
+
 In case of a logged in user, vb_auth sends user activity messages to vBulletin's session table, allowing it to be visible in vB admin panel
 
-[h3]Download source:[/h3]
+### Download source:
+
 
 [url=http://github.com/MiklosK/Vb_auth]Vb_auth on github[/url]
 
-[h3]Installation:[/h3]
+### Installation:
 
-[h4]Step 1.[/h4]
+
+#### Step 1.
+
 Drop the project files to their respective folders in your CI project
 
-[h4]Step 2.[/h4]
+#### Step 2.
+
 Edit your config/vb_auth.php by adding the proper vBulletin license info and the location of your installed vBulletin forum:
 ```php
 
@@ -44,7 +53,8 @@ $config['vb_auth']['forum_url'] = 'http://example.com/forums/';
 
 ```
 
-[h4]Step 3.[/h4]
+#### Step 3.
+
 Edit your config/database.php by adding a secondary database definition like this:
 ```php
 
@@ -65,22 +75,26 @@ $db['vbulletin']['dbcollat'] = "utf8_general_ci";
 
 [b]Important![/b] Make sure that you reconfigure your default database [b]not to use persistent database connection[/b] otherwise CI will not be able to handle this dual DB solution.
 
-[h4]Step 4.[/h4]
+#### Step 4.
+
 Optional, but recommended to autoload vb_auth in your config/autoload.php like this:
 ```php
 
 $autoload['libraries'] = array('database','vb_auth');
 
 ```
-[h3]How to use[/h3]
+### How to use
+
 Once you installed and properly configured vb_auth, you can simply use it anywhere in your application.
 
 vb_auth->is_logged_in() returns true if a valid vB session is detected
 vb_auth->info contains the data of the current user
 vb_auth->is_admin() returns true if the current user is a vB admin
 
-[h3]Examples[/h3]
-[h4]In a controller[/h4]
+### Examples
+
+#### In a controller
+
 ```php
 
 if( $this->vb_auth->is_logged_in()){
@@ -91,7 +105,8 @@ if( $this->vb_auth->is_logged_in()){
 }        
 
 ```
-[h4]In a view[/h4]
+#### In a view
+
 ```php
 
 &lt;?php

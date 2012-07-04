@@ -10,7 +10,8 @@ Based on : Existing CI Session Class.
 License : See CodeIgniter license.
 Requirements : CodeIgniter 1.5.0 or higher. 
 
-[h3]Updates[/h3]
+### Updates
+
 The session class has been updated: 01 May 2007. (Bugfix)
 Please download the latest version and update Session.php.
 Changes:
@@ -25,19 +26,22 @@ Changes:
 3. Added ability to pass string or array data to set_flashdata()
 4. Added ability to configure garbage collect probability.
 
-[h3] Benefits over CI_Session  and DB_Session[/h3]
+###  Benefits over CI_Session  and DB_Session
+
  * Session User Data can be stored either client-side in the cookie OR server-side in a database table.
  * Highly configurable:
  * Easily configure non-persistent sessions, session timeouts and session auto regeneration. (A non-persistent session ends on browser exit.)
  * Incorporates "Flash data" as implemented in Native_Session and DB_Session.
  * Provides function for manual session id regeneration.
 
-[h3] Usage [/h3]
+###  Usage 
+
  * the same as the original CI session library - just load the library from your /application/libraries directory : $this->load->library('session');
  * access the session data via : $this->session->userdata() and $this->session->set_userdata() methods.
  * Allows  regenerating the session id manually by calling session->regenerate_id()
 
-[h3] Configuration [/h3]
+###  Configuration 
+
   The original config entry for CI session is amended as follows:
 ```php
 
@@ -87,7 +91,8 @@ $config['sess_send_hdr']            = '';
 
 
 ```
-[h3]Modifications of original CI implementation [/h3]
+### Modifications of original CI implementation 
+
 The session variable "last_visit" is removed and replaced with "session_start"
 
 Be aware that some session data is always present in the session cookie.
@@ -99,7 +104,8 @@ Be aware that some session data is always present in the session cookie.
 
 Please enable cookie encryption if you do not want this info to be visible.
 
-[h3]Discussion, Documentation and download[/h3]
+### Discussion, Documentation and download
+
 Please note: My host does not allow a direct download link. You will only be able to download the zip file "obsession.zip" from the home page given below.
 
  * For general usage, please see the CI session documentation [url=http://www.codeigniter.com/user_guide/libraries/sessions.html]user_guide[/url]

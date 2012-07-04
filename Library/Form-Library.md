@@ -2,7 +2,8 @@
 
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the [[Xml_Library]]).
 
-[h3]Updates[/h3]
+### Updates
+
 2006-12-08:
  * New version, some API changes (options in dropdowns are reversed from previous order!)
  * Entire library has been cleaned up and optimized a bit
@@ -17,13 +18,15 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
  * Made validate() set the form values, no need to set them manually
  * Tweaked the valid types and attributes
 
-[h3]Features[/h3]
+### Features
+
 - Built in validation using CI Validation
 - 1 call data retrieval
 - XHTML 1.0 output code
 - written for PHP5 ([b]not[/b] PHP4 compatible)
 
-[h3]Usage[/h3]
+### Usage
+
 ```php
 $this->load->library('form');
 $this->form->load('login'); // Relative to APPPATH/data/forms/, ".xml" appended
@@ -35,7 +38,8 @@ else {
 }
 ```
 
-[h3]Library Code[/h3]
+### Library Code
+
 ```php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 

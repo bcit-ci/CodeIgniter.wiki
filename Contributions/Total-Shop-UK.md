@@ -24,6 +24,7 @@ Total Shop UK is an eCommerce project for developers written in PHP for the Code
     * Content Managed Pages
     * Set Global VAT Rate
 
-[h3]Wiki Categories[/h3]
+### Wiki Categories
+
 [[Category:Applications::E-Commerce]]
 [[Category:Contributions::Applications::E-Commerce]]

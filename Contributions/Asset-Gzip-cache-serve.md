@@ -1,6 +1,7 @@
 [[Categories:Helpers]] | [[Categories:Helpers::Community]] | [[Categories:Helpers::Cache]]
 
-[h4]gzip/cache/serve js,css, jpg, png etc..[/h4]
+#### gzip/cache/serve js,css, jpg, png etc..
+
 
 This helper can be used if you wish
 * to reduce your assets size
@@ -64,7 +65,8 @@ asset_types: asset content [url=http://www.w3.org/Protocols/rfc2616/rfc2616-sec1
 ```
 
 assets_folder: folders where assets can be found.
-[h3]Special Notice[/h3]
+### Special Notice
+
 after document root e.g.
     IF:   home/www/directory/my_application/cache_folder
     THEN:          directory/my_application/cache_folder 
@@ -83,7 +85,8 @@ after document root e.g.
 
 cache_folder: the folders that the assets will be cached
 
-[h2]The rest of the class you don't need to change[/h2]
+## The rest of the class you don't need to change
+
 ```php
 &lt;?php
 

@@ -6,11 +6,13 @@
 
 A simple security system [version 0.8.9].
 
-[h3] Introduction [/h3]
+###  Introduction 
+
 
 The user authorization system that handles login and registration of users.  It uses a configuration database table to store user information and stores minimal information in the session. 
 
-[h3] Features [/h3]
+###  Features 
+
 
 * Login/logout functionality.
 
@@ -38,7 +40,8 @@ The Sentry system is made up of the following components:
 
 * Sample Welcome controller and welcome_message view that shows simple usage.
 
-[h3] Requirements [/h3]
+###  Requirements 
+
 
 Requires:
 
@@ -49,7 +52,8 @@ Requires:
 Suggested:
 * [[Filters_system]] - Sentry includes a sample filter and filter configuration scripts.
 
-[h3] Installation [/h3]
+###  Installation 
+
 
 The zip file contains the Sentry and the NativeSession library files. Simple unzip them to your Code Igniter location.  The zip file contains the correct directory structure for a standard Code Igniter installations.
 
@@ -57,7 +61,8 @@ If you have a non-standard installation, I would recommend installing the Native
 
 If you wish to use it with the Filter system, see the [[Filters_system]] wiki.
 
-[h3] Configuration [/h3]
+###  Configuration 
+
 
 Autoload the following core libraries by editing the $autoload['core'] array in your application\autoload.php config:
 ```php
@@ -77,7 +82,8 @@ Lastly, in order to use the security_code feature, you will need to enable the G
 
 A system account has been provided with the database scripts.  It has a user name of 'system' and a password of 'changeme'.
 
-[h3] Usage [/h3]
+###  Usage 
+
 
 Use of the Sentry system is as easy as calling the check() method as follows:
 
@@ -113,7 +119,8 @@ $this->obj->sentry->isValid()
 isValid()
 ``` in views.
 
-[h3] Login sequence [/h3]
+###  Login sequence 
+
 
 Sentry\index action called.
 -> Displays view specified by the 'sentry_login_view' config property.
@@ -125,7 +132,8 @@ Sentry\login action called by form submittal.
 -> -> Creates a sentry cookie if auto-login was requested.
 -> -> Calls the action specified by the 'sentry_login_success_action' config property.
 
-[h3] Logout sequence [/h3]
+###  Logout sequence 
+
 
 Sentry\logut action called.
 -> Calls the action specified by the 'sentry_logout_success_action' config property.
@@ -134,7 +142,8 @@ Sentry\logut action called.
 -> -> Deletes the sentry session information.
 -> -> Deletes the sentry cookie information.
 
-[h3] Registration sequence [/h3]
+###  Registration sequence 
+
 
 Sentry\register_index action called.
 -> Displays view specified by the 'sentry_register_view' config property.
@@ -146,7 +155,8 @@ Sentry\register action called by form submittal.
 -> -> Displays the view specified by the 'sentry_register_success_view' config property.
 -> -> Note: user will not be able to login until after activation.
 
-[h3] Activation sequence [/h3]
+###  Activation sequence 
+
 
 Sentry\activation action called.
 -> If failure, displays the view specified by the 'sentry_register_activation_failed_view' config property.
@@ -154,7 +164,8 @@ Sentry\activation action called.
 -> -> Sets the user account as active.
 -> -> Displays the view specified by the 'sentry_register_activation_success_view' config property.
 
-[h3] Forgotten Password sequence [/h3]
+###  Forgotten Password sequence 
+
 
 Sentry\forgotten_password_index action called.
 -> Displays view specified by the 'sentry_forgotten_password_view' config property.
@@ -164,7 +175,8 @@ Sentry\forgotten_password action called by form submittal.
 -> -> Sends out an forgotten password email based on the template specified in the 'sentry_forgotten_password_email' config property.
 -> -> Displays the view specified by the 'sentry_forgotten_password_success_view' config property.
 
-[h3] Forgotten Password Reset sequence [/h3]
+###  Forgotten Password Reset sequence 
+
 
 Sentry\forgotten_password_reset action called.
 -> If failure, displays the view specified by the 'sentry_forgotten_password_reset_failed_view' config property.
@@ -173,11 +185,13 @@ Sentry\forgotten_password_reset action called.
 -> -> Sends out an forgotten password reset email based on the template specified in the 'sentry_forgotten_password_reset_email' config property.
 -> -> Displays the view specified by the 'sentry_forgotten_password_reset_success_view' config property.
 
-[h3] Changing password, and user validation [/h3]
+###  Changing password, and user validation 
+
 
 In the Sentry controller, there are two methods (password_check and username_check) that use a regular expression to test for only alpha, digits, underscore and dash characters and starting with only an alpha character.  The min/max can be changed through the sentry configuration.
 
-[h3] Adding new registration fields [/h3]
+###  Adding new registration fields 
+
 
 You can add new registration fields to your registration form with changes to the config, controller and the views\sentry\register.php view.
 
@@ -196,11 +210,13 @@ $values[$this->config->item('sentry_<your field>_field')] = $this->obj->input->p
 
 Go to the \sentry\register URL and you should see your new field(s) in the registeration form.
 
-[h3] Code [/h3]
+###  Code 
+
 
 Code can be found [url=http://www.thzero.com/programming/codeigniter/sentry.zip]here[/url].
 
-[h3] Discussion [/h3]
+###  Discussion 
+
 
 Discussion can be found [url=http://www.codeigniter.com/forums/viewthread/1258/]here[/url].
 

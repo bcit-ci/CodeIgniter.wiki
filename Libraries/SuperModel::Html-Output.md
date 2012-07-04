@@ -23,7 +23,8 @@ In most cases, the CodeIgniter [url=http://codeigniter.com/user_guide/helpers/fo
 
 The [b]form_field_error[/b] div only appears if there is an actual error. [b]form_field_footer[/b] never contains anything, it is simply there for formatting (ie, to use for clearing).
 
-[h3]Margin formatting[/h3]
+### Margin formatting
+
 
 Here is a style that has the label to the left of the control, with all the controls ligned up [b]10em[/b] from the left of the labels. If there is an error, it shows up underneath the label/control line.
 
@@ -55,7 +56,8 @@ Here is a style that has the label to the left of the control, with all the cont
 
 ```
 
-[h3]Text-on-top[/h3]
+### Text-on-top
+
 
 This example puts the text on top of the control, with the error text to the right.
 
@@ -78,7 +80,8 @@ This example puts the text on top of the control, with the error text to the rig
 
 ```
 
-[h3]Add semi-colon after label[/h3]
+### Add semi-colon after label
+
 
 ```php
 

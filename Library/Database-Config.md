@@ -1,5 +1,6 @@
 [[Category:Library::Database]] | [[Category:Library::Community]]
-[h3]Introduction[/h3]
+### Introduction
+
 Since CodeIgniter config class doesn't handles sql based configuration variables, i came up with this simple library.
 ```php
 &lt;?php if(!defined('BASEPATH')) exit('No direct script access allowed');

@@ -1,6 +1,7 @@
 [[Category:Help]]
 [[Category:Help::ApacheConfig]]
-[h3]My development setup[/h3]
+### My development setup
+
 This is how I've setup up my testing suite of Apache, MySQL and PHP (and yes, I don't like prefabricated bundles with a lot of third party scripts/plugins/apps included).
 I must stress that [strong]this is not something that you would put on a production server![/strong]
 You should also consider this as a stub, not a full blow fool-proof setup walk through - but you should get some hints here.
@@ -16,7 +17,8 @@ Development directories:
   d:\www\php\* <- this is where you'd store your CI apps
   d:\www\...
 
-[h3]Download and Install[/h3]
+### Download and Install
+
 First I downloaded [url=http://httpd.apache.org/download.cgi]Apache[/url], [url=http://mysql.com/downloads/mysql/5.0.html]MySQL[/url] (you want the lighter Essentials package) and [url=http://www.php.net/downloads.php]PHP[/url].
 
 There's alot of options that you can make to lower the resources used by the install, but I won't venture into that - there's book about it, thick books...
@@ -50,7 +52,8 @@ This may not make alot of sense on why to use a setup like this, but when you ha
 Below are my configuration settings...
 I hope this is of use :-)
 
-[h3]My httpd.conf[/h3]
+### My httpd.conf
+
 ```php
 
 #----- Base Setup -----------------------------------------------------------
@@ -139,7 +142,8 @@ Include conf/extra/httpd-vhosts.conf
 
 ```
 
-[h3]My httpd-vhosts.conf[/h3]
+### My httpd-vhosts.conf
+
 ```php
 
 NameVirtualHost *:80
@@ -158,7 +162,8 @@ NameVirtualHost *:80
 
 ```
 
-[h3]My hosts file[/h3]
+### My hosts file
+
 ```php
 
 127.0.0.1       stardust
@@ -167,7 +172,8 @@ NameVirtualHost *:80
 
 ```
 
-[h3]My php.ini[/h3]
+### My php.ini
+
 This is the two things I've altered.
 ```php
 

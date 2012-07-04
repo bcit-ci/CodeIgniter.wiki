@@ -1,21 +1,25 @@
 [[Category:Core]] | [[Category:Core::Integration]] | [[Category:Library::Authorization]]
 
-[h3]Summary[/h3]
+### Summary
+
 If you use [[Freakuth light authentication API]] (FAL), you'll be able to integrate the Vanilla forum engine. 
 If you already use Vanilla, you won't find a way here to insert your users in FAL's tables. But we'll be glad if you explain how you managed to do so in a week or two.
-[h3]Requirements[/h3]
+### Requirements
+
 This integration of Vanilla needs to [[dip into CI]], CI 1.5.1 or 1.5.2, [[Freakuth light authentication API]] and [url=http://getvanilla.com]Vanilla[/url]. Check out the relative [url=http://codeigniter.com/forums/viewthread/51174/]forum thread[/url]
 
 The following steps are based on [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress]this article[/url].
 
-[h3]Vanilla Installation[/h3]
+### Vanilla Installation
+
 First, you will run the Vanilla installation and put all of the Vanilla tables into your existing database. In the step 3 of the Vanilla Installation Wizard, you have to set up some administrative stuff. Since we now use FAL, this admin won't be used after integration has succeeded.
 [b]WARNING[/b]: if testing with a weak local mysql account with a blank password,
 you'll have to be sure to have this line in [b]/conf/database.php[/b]```php
 $Configuration['DATABASE_PASSWORD'] = '';
 ```
 
-[h4]Database Mapping[/h4]
+#### Database Mapping
+
 In [b]/conf/database.php[/b], add this line:```php
 include  FAL_integration_database.php';
 ```
@@ -43,7 +47,8 @@ $DatabaseColumns['User']['modified'] = 'modified';
 
 ```
 
-[h4]Other Needed Columns[/h4]
+#### Other Needed Columns
+
 Now you have to add all of the fields from the Vanilla User table, that your [i]fa_user[/i] table doesn't already have.
 VANILLA (LUM_User)
 ```php
@@ -170,7 +175,8 @@ update fa_user set
     where id=1;
 ```
 
-[h4]Auth Class[/h4]
+#### Auth Class
+
 Eventually, you will need to write a new Authenticator class, to make Vanilla use your existing session management code.
 
 In [b]conf/settings.php[/b], please add:
@@ -297,8 +303,10 @@ What I personnaly did:
 - override [b]head.php[/b] (hardcoded the css link because of a bug (the bug consists of the css sytle sheet path being saved in the vanilla database, in PREFIX_style. If you relocate your vanilla installation path, make sure you change this path too!)  change path to favicon.ico)
 - override [b]foot.php[/b] (added my footer with the same trick than for the menu)[/quote]
 
-[h3]What's Next[/h3]
+### What's Next
+
 Merging FAL and Vanilla accounts of existing installations is another story...
 
-[h3]Discussions[/h3]
+### Discussions
+
 [url=http://codeigniter.com/forums/viewthread/63771/]Forum thread[/url]

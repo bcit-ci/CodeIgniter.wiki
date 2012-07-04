@@ -153,7 +153,8 @@ class CI_DB_active_record extends CI_DB_driver {
     }
 ```
 
-[h3]Download[/h3]
+### Download
+
 [[File:DB_active_rec.zip]]
 
 

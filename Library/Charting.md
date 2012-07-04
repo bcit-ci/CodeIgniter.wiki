@@ -1,11 +1,13 @@
 [[Category:Library]] | [[Category:Library::External]] | [[Category:Library::Charts]]
 
-[h3]Panaci: A Charting Library[/h3]
+### Panaci: A Charting Library
+
 Panaci is an application library for CodeIgniter.
 If your application needs to output graphic charts at run-time, such as bar, line
 area, step or impulse charts, then Panaci makes this rather easy.It utilises the [url=http://sourceforge.net/projects/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
 
-[h4]Requirements[/h4]
+#### Requirements
+
 PHP 4 or 5.
 Codeigniter 1.4.0 or higher  No changes to CI code
 The graphics library GD version 2
@@ -20,7 +22,8 @@ There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
 
 Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but it is quite adequate for basic plots and provides the following features:
 
-[h3]Features[/h3]
+### Features
+
 Compact (23k) and efficient code.
 Bandwidth friendly, the average image size for a 450*250 image is around 2K
 Can output to a file or directly to an HTTP stream
@@ -28,10 +31,12 @@ Supports several plot types eg. bars, lines, dots, areas, step, impulse
 Supports multiple series plots on the same image
 Supports automatic scaling of plot area by axis labels size
 
-[h3]An example plot[/h3]
+### An example plot
+
 [[Image:chart.png]]
 
-[h3]Basic usage[/h3]
+### Basic usage
+
 From your controller
 ```php
  $params = array('width' => 450, 'height' => 250, 'margin' => 15, 'backgroundColor' => '#eeeeee');
@@ -65,10 +70,12 @@ function graph()
 }
 ```
 
-[h3]Demo and Documentation[/h3]
+### Demo and Documentation
+
 There is an online demo available at [url=http://bleakview.orgfree.com/]Panaci[/url]
 
-[h3]Download[/h3]
+### Download
+
 A download is available from here [url=http://bleakview.orgfree.com/]Panaci[/url]
 
 The file contains everything you need, including documentation and examples.

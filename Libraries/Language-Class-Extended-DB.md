@@ -1,5 +1,6 @@
 [[Category:Libraries::Extended]]
-[h3]Extending Language Class[/h3]
+### Extending Language Class
+
 This is more or less an example on how to extend the core language class to fetch language lines from a database if the language file doesn't exist. 
 
 Works identically the same as the existing core class with no extra params required. 

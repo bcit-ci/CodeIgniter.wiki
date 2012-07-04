@@ -1,7 +1,9 @@
-[h3]Introduction[/h3]
+### Introduction
+
 The user authorization system that handles login and registration of users based on the Sentry-system.(yes it is the modified Sentry. this one is working on CI 1.5.0.1 and higher)  It uses a configuration database table to store user information and stores minimal information in the session.
 
-[h4]Features[/h4]
+#### Features
+
 * Login/logout functionality.
 * Registration, with activation.
 * Forgotten password reset.
@@ -25,7 +27,8 @@ The user authorization system that handles login and registration of users based
 
 * Sample Welcome controller and welcome_message view that shows simple usage.
 
-[h3]Requirements[/h3]
+### Requirements
+
 Requires:
 * DBSession (included)
 * Auth (included)
@@ -64,14 +67,16 @@ You will also need to specify a database.php and email.php configuration scripts
 
 A system account has been provided with the database scripts.  It has a user name of ‘system’ and a password of ‘changeme’.
 
-[h3]Usage:[/h3]
+### Usage:
+
 Use of the Auth system is as easy as calling the [b]check()[/b] method as follows:
 ```php
 $this->authlib->check();
 ```
 The check() method determines if a user is logged on and if not redirects them to a login page.  You can use the check() method either in the controller constructor in order to secure an entire controller such as an admin controller or from individual actions.  The check() method only ever returns a true value.
 
-[h3]Other useful methods are:[/h3]
+### Other useful methods are:
+
 * [b]isValidUser()[/b] library or helper methods are places you can check for whether a user has been authenticated.
 * [b]isAdmin()[/b] allows you to use a user authorization system to determine if user is an admin.
 * [b]asPermission()[/b] allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
@@ -85,15 +90,18 @@ $this->authlib->isValidUser()
 ```
 for use in controllers or as a helper method, i.e. isValidUser() in views.
 
-[h2]Download[/h2]
+## Download
+
 Library: [[File:auth.zip]]
 SQL: [[File:auth_mysql.txt]]
 SQL(Postgres): [[File:auth_pg.zip]]
-[h2]Links[/h2]
+## Links
+
 The relevant [strike][url=http://www.codeigniter.com/forums/viewthread/2586/]forum thread[/url][/strike] forum threads are [url=http://codeigniter.com/forums/viewthread/45791/P75/#225431]here[/url] and perhaps [url=http://codeigniter.com/forums/viewthread/47119/]here[/url].
 
 
-[h4]Notes[/h4]
+#### Notes
+
 Bugfix for 1.5.2 - 2007-04-06: On system/application/controllers/auth.php on line 159 it must be 
 ```php
 $this->load->vars($data)

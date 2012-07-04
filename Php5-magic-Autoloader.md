@@ -13,5 +13,6 @@ define('PROGRESS', 'less work for myself :)');
 * [color=red]Non-obtrusive[/color]: If you wish, you can switch syntax modes, or even use them both. No refactor needed for "pre-plugin" code 
 * [color=red]No core hacking is required[/color]: Simply download and load it just like any other plugin.
 
-[h3]Download\Userguide:[/h3]
+### Download\Userguide:
+
 Go to [url="http://codeigniter.com/forums/viewthread/134786/"]Forum[/url].

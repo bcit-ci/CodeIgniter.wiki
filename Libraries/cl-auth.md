@@ -1,10 +1,12 @@
-[h3]Introduction[/h3]
+### Introduction
+
 Developed as a lightweight and fully featured authentication system.
 
 [b]Note:[/b] CL Auth implements it's own [i]system/libraries/Session.php[/i].
 
 
-[h3]Project Details[/h3]
+### Project Details
+
 [b]Latest release[/b]
 August 17th, 2008, v0.2.5 BETA
 
@@ -18,7 +20,8 @@ Jason Ashdown
 [b]Forum Thread:[/b] [url]http://codeigniter.com/forums/viewthread/78533/[/url]
 
 
-[h3]Author's Comment:[/h3]
+### Author's Comment:
+
 [size=4]THIS PROJECT IS DEAD[/size]
 
 

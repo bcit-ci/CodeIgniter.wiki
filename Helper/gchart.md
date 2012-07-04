@@ -1,10 +1,12 @@
 [[Category: Helper::Community]] | [[Category:Helper::Charts]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 The purpose of the gchart helper is to provide functions to help with the use of [url=http://code.google.com/apis/chart/]Google's chart api[/url].
 Currently, the only function in the helper is extendedencode(). To use the gChart api, one generates a series of HTTP GET parameters attached to a google url, which returns an image. The most complicated part of generating this url is encoding the data that represents the chart. This helper makes that easy.
 
-[h3]Source[/h3]
+### Source
+
 ```php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -77,7 +79,8 @@ function extendedencode($data, &$maxvalue='notspecified')
 }
 ?&gt;
 ```
-[h3]Usage[/h3]
+### Usage
+
 Here's an example of how to use this helper to generate a chart. To begin using it, add the following code to your controller:
 ```php
 $this->load->helper( 'gchart' );

@@ -1,12 +1,14 @@
 This article describes how to setup a better, more secure CodeIgniter folder structure on the server.
 
-[h2]Explanation of this[/h2]
+## Explanation of this
+
 
 The default "officially documented" folder structure and setup for CodeIgniter is pretty good for most situations, but I wanted to create a more secure, simple, and manageable folder structure where the bulk of code is not shared on the web (similar to Symfony or Zend).
 
 Fortunately, this is easy to do with CI!
 
-[h2]Benefits of doing this[/h2]
+## Benefits of doing this
+
 
   - Separates your application folder from the CodeIgniter core libraries folder
 
@@ -20,7 +22,8 @@ Fortunately, this is easy to do with CI!
 
   - Keeps you from being overly tempted to hack the CI core libraries when you really should be using plugins and hooks instead :)
 
-[h2]How to do it[/h2]
+## How to do it
+
 
 Assuming that your home folder is named "homefolder", the basic CI installation on most web servers gives you this folder structure:
 
@@ -123,7 +126,8 @@ From:
 
 And that's it!
 
-[h2]Bonus[/h2]
+## Bonus
+
 
 Once you have this all setup (and if you are on an Apache Server), I recommend bringing the whole thing home by setting up an .htaccess file.  The one I recommend is documented [[ Dreamhost_.htaccess | on this wiki]] and works well on most all Apache servers.
 

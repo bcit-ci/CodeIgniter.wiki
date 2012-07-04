@@ -1,13 +1,17 @@
 [[Category:Helper::Microformats]] | [[Category:Helper::Community]]
-[h3]Microformats[/h3]
+### Microformats
+
 Designed for humans first and machines second, [url=http://microformats.org/]microformats[/url] are a set of simple, open data formats built upon existing and widely adopted standards. 
 This helper is meant to ease the creation of various well known microformats.  Currently, the most popular [url=http://microformats.org/wiki/hcard]hCard format[/url] is supported.
-[h3]Download[/h3]
+### Download
+
 [url=http://www.derekallard.com/docs/microformats_helper.txt]the helper file[url]
 [em](linked file does not contain minor modifications made to the code below to add support for Title and Photo)[em]
-[h3]hCard()[/h3]
+### hCard()
+
 hCard is a simple, open, distributed format for representing people, companies, organizations, and places, using a 1:1 representation of the properties and values of the vCard standard ([url=http://www.ietf.org/rfc/rfc2426.txt]RFC2426[/url]) in semantic XHTML. hCard is one of several open microformat standards suitable for embedding in (X)HTML, Atom, RSS, and arbitrary XML.
-[h4]Usage[/h4]
+#### Usage
+
 The hCard help will accept data either in distinct variable references (for example hCard ("Firstname", "Middlename", "Lastname", "Organizationname"), or more commonly in an array (see below).
 ```php
 $hCard_data = array (
@@ -55,11 +59,13 @@ The output of the above will be:
     <a class="url" href="ymsgr:sendIM?yimname">YIM</a>
 </div>
 ```
-[h3]license()[/h3]
+### license()
+
 Rel-License is a simple, open, format for indicating content licenses which is embedable in (X)HTML, Atom, RSS, and arbitrary XML.  Currently, the following licenses can be automatically generated: 
 
 Code Igniter License Agreement (of course), every Creative Commons 2.5 license, GNU General Public License (version 2), GNU Lesser General Public License (version 2.1), Mozilla Public License (Version 1.1), Apache License (version 2.0), and W3C SOFTWARE NOTICE AND LICENSE.
-[h4]Usage[/h4]
+#### Usage
+
 license ('license type', 'optional text');
 ```php
 echo license('lgpl');

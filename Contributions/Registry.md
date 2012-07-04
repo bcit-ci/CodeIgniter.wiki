@@ -4,7 +4,8 @@ This class was originally written independent of CodeIgniter but also works nice
 
 [strong]Download:[/strong] [url=https://github.com/alwarren/php.registry/zipball/master]https://github.com/alwarren/php.registry/zipball/master[/url]
 
-[h2]Usage[/h2]
+## Usage
+
 
 Loading the class:
 

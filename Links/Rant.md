@@ -1,5 +1,6 @@
 [[Category:Links::Rant]]
-[h3]A project using CodeIgniter and ajax[/h3]
+### A project using CodeIgniter and ajax
+
 [em](source code available)[/em]
 [url=http://www.Iheartrant.com/]Rant[/url]
 [url=http://codeigniter.com/forums/viewthread/47731/P0/]CodeIgniter forum thread[/url]

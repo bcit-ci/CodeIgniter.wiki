@@ -1,4 +1,5 @@
-[h3]CIEXtended: The Object-relational mapping PHP Framework[/h3]
+### CIEXtended: The Object-relational mapping PHP Framework
+
 
 
 [b]Current Version: [url=http://ciex.levallois.biz/downloads/]0.9.2 beta (download here)[/url][/b]

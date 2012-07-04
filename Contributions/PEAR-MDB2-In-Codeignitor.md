@@ -1,4 +1,5 @@
-[h3]Download[/h3]
+### Download
+
 [[File:MDB2.zip]]
 
 <br>
@@ -80,10 +81,12 @@ Adjust the database table name in above query.
 
 <b>Done :: now check the working status of your controller</b>
 
-[h3]Download[/h3]
+### Download
+
 [[File:MDB2.zip]]
 
-[h3]Category[/h3]
+### Category
+
 [[Category:Contributions::Database]]
 [[Category:Contributions::Applications::Database]]
 [[Category:Contributions::Libraries::Database::MDB2]]

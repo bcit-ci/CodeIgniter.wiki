@@ -1,4 +1,5 @@
-[h3]Introduction[/h3]
+### Introduction
+
 User Authentication is something that many CodeIgniter developers face every single day - there are tons of libraries out there to help in doing this as well. In my opinion though, most of them are to bloated for my use.
 
 My goal with this library was to create a small set of methods and helpers that would prove useful for a variety of user authentication while not hijacking the framework and forcing you to adopt the practices that library dictates.
@@ -11,9 +12,11 @@ $this->load->library('Erkanaauth');
 
 The library only has one requirement - you have a table (users) with an id field. If you would like to use the role system, you’ll need a table (roles) with 2 fields (id and name). 
 
-[h3]The library and its helper functions[/h3]
+### The library and its helper functions
 
-[h4]try_login($condition = array())[/h4]
+
+#### try_login($condition = array())
+
 This method attempts to log the user in using an array of conditions. Upon success it will store the user’s ID in a session variable. A great way to use this method is within the callback of a login form:
 
 ```php
@@ -41,7 +44,8 @@ function _check_login($username) {
 
 ```
 
-[h4]try_session_login()[/h4]
+#### try_session_login()
+
 
 This method will attempt to see if the user is currently logged in by checking if there is a session variable named user_id. If so, it will check to verify that is a valid user ID, and will return TRUE if both cases are met satisfactorily (otherwise, it will return FALSE).
 
@@ -55,7 +59,8 @@ function index() {
 }
 ```
 
-[h4]logout()[/h4]
+#### logout()
+
 
 The simplest of all the methods - it merely logs the user out be setting their user ID session variable to FALSE. This method does not return anything (as the chance for failure is virtually impossible).
 
@@ -68,7 +73,8 @@ function logout() {
 
 ```
 
-[h4]getField($field = ”)[/h4]
+#### getField($field = ”)
+
 
 This method is also a helper (therefore it can be used in either the controller or the view). It simply returns a field from the users table and is great for returning a username, date created, whether the user is active, etc. The example below is from a view file:
 
@@ -78,7 +84,8 @@ Welcome, &lt;?= getField('username'); ?&gt;!
 
 ```
 
-[h4]getRole()[/h4]
+#### getRole()
+
 
 This method is also a helper (therefore it can be used in either the controller or the view). It returns the user’s role. A user’s role is defined as an integer within the role_id field of the users table, and corresponds to a name field (VARCHAR) within the roles table. The example below comes from a view:
 
@@ -102,7 +109,8 @@ CREATE TABLE `roles` (
 );
 ```
 
-[h3]Download[/h3]
+### Download
+
 
 <strike>[url=http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip] download[/url]</strike> [url=http://codeigniter.com/wiki/File:erkanaauth.zip/]download from mirror[/url], extract and copy into your CodeIgniter /system/ directory.
 

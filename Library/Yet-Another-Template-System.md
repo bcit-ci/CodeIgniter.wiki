@@ -1,8 +1,10 @@
 [[Category:Library::Template Engine]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 YATS is a template system designed as a library with helper functions for Code Igniter 1.5. This library was designed after the CI philosophies -- it's lean and straight forward. After installing YATS you'll see how easy is to create and edit templates for your projects!  
-[h3]Features[/h3]
+### Features
+
 - Multiple templates support
 - Configurable items
 - Helper functions
@@ -12,7 +14,8 @@ YATS is a template system designed as a library with helper functions for Code I
 - Complete documentation
 - Permissive license
 - Easy to design for and easy for designers
-[h3]Download and Links[/h3]
+### Download and Links
+
 [b]Download [url=http://codeigniter.com/wiki/File:yats13r21.zip]YATS 1.3 r21[/url][/b]
 
 [b][url="http://codeigniter.com/forums/viewthread/47456/"]Support forum[/url][/b]

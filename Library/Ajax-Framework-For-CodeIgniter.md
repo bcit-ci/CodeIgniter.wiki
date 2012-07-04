@@ -546,7 +546,8 @@ if(typeof CJAX != 'undefined') {
 <h3>Jquery</h3>
 The Ajax Framework is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
 
-[h2]Creating AJAX Framework (4.2+) Plugins[/h2]
+## Creating AJAX Framework (4.2+) Plugins
+
 
 Put bluntly, with the Ajax Framework you can literally execute JavaScript from PHP, and with Cjax Plugins you can execute your own custom JavaScript Code through $ajax object from PHP anywhere in your application. This makes it handy dandy, for you to consolidate solid functionality through your application, and easily execute without having to get your hands dirty with chunks of JavaScript everywhere. You maybe be able to create widgets if you let your imagination fly.
 
@@ -563,10 +564,12 @@ There is available documentation for plugins, you may download plugin samples  h
 
 
 
-[h4]Scope[/h4]
+#### Scope
+
 Plugins can be executed on page load, or within every ajax request.
 
-[h4]Steps for creating a plugin[/h4]
+#### Steps for creating a plugin
+
 
     1. Create a Javascript file under cjax/plugins/YourPlugin.js
         

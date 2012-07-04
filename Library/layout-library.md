@@ -1,8 +1,10 @@
 [[Category:Library::View]] | [[Category:Library::Community]]
 
-[h3]Introduction[/h3]This is a cake-like layout/view system... 
+### Introduction
+This is a cake-like layout/view system... 
 
-[h3]Source[/h3][b]/application/libraries/Layout.php[/b]
+### Source
+[b]/application/libraries/Layout.php[/b]
 ```php
 &lt;?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -42,8 +44,10 @@ class Layout
 }
 ?&gt; 
 ```
-[h3]Usage[/h3]
-[h4]Loading the library[/h4]
+### Usage
+
+#### Loading the library
+
 You can use it in two ways. First and obvious is to place the following line in the controller's constructor function.
 ```php
 $this->load->library('layout', 'layout_main');

@@ -1,7 +1,8 @@
 [[Category:Library::Template Engine]] | [[Category:Library::External]]
 
 This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
-[h3]Source[/h3]
+### Source
+
 [b]application/init/init_tbswrapper.php[/b]
 ```php
 
@@ -117,7 +118,8 @@ class Tbswrapper{
 
 Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in [b]application/libraries/[/b] folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
 
-[h3]Usage[/h3]
+### Usage
+
 
 Like any CI library, you can either autoload it:
 [b]configs/autoload.php[/b]
@@ -131,7 +133,8 @@ $this->load->library('tbswrapper');
 ```
 
 
-[h4]Usage in controller[/h4]
+#### Usage in controller
+
 ```php
 
 &lt;?php
@@ -164,7 +167,8 @@ class Mycontroller extends Controller {
 ```
 
 
-[h4]Usage in view[/h4]
+#### Usage in view
+
 ```php
 &lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -182,7 +186,8 @@ echo  loadMyDefaultView($this, $data);
 ?&gt;
 ```
 
-[h4]Usage in model[/h4]
+#### Usage in model
+
 ```php
 &lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -223,5 +228,6 @@ class My_model extends Model {
 ?&gt;
 ```
 
-[h4]Conclusion[/h4]
+#### Conclusion
+
 Well, that's it for TinyButStrong. This template engine is really fast and unobtrusive. Give it a try ...

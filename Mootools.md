@@ -1,6 +1,7 @@
 This Mootools article was written to make it easy to utilize mootools in CI projects.
 
-[h3]Javascript to accompany your Mootools library[/h3]
+### Javascript to accompany your Mootools library
+
 
 This wraps up mootools to make is easier to use with the helpers.  Hopefully someone finds it useful.
 
@@ -79,7 +80,8 @@ function ajax_remove_item(url, item_id) {
 ```
 
 
-[h3]Mootools Helper[/h3]
+### Mootools Helper
+
 
 You'll notice it's very simple, and basically a drop in for form_open but for Mootools.  In my quick testing this fails gracefully BUT you need to account for it with your controller.
 
@@ -134,7 +136,8 @@ I'm be bad here and assume you've already included the helper and you don't need
 
 ```
 
-[h3]Removing items from a list[/h3]
+### Removing items from a list
+
 
 This is how you remove items from a list (it saves back to the server).  I've use a table (since it's correct for showing lists of data effectively) - I don't want to start WW3 over DIVs vs Tables (there is a forum topic about that already!).
 

@@ -1,4 +1,5 @@
-[h3]Under Active Development[/h3]
+### Under Active Development
+
 [url=http://codeigniter.com/wiki/ActiveRecord_Class/]ActiveRecord[/url]
 [url=http://codeigniter.com/wiki/ActiveRecord_Class_Mod/]ActiveRecord Mod[/url]
 [url=http://codeigniter.com/wiki/DataMapper/]DataMapper[/url]
@@ -8,10 +9,12 @@
 [url=http://codeigniter.com/forums/viewthread/95565/]Outlet[/url]
 [url=http://codeigniter.com/wiki/Using_Propel_as_Model/]Propel[/url]
 
-[h3]Deceased[/h3]
+### Deceased
+
 
 [url=http://codeigniter.com/forums/viewthread/51495/]ORM[/url]
 
-[h3]Categories[/h3]
+### Categories
+
 [[Category:Libraries::Database]]
 [[Category:Database]]

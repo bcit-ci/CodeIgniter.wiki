@@ -1,13 +1,17 @@
-[h2]Overview[/h2]
+## Overview
+
 I was needing something to use for keeping parts of my website away from the general public. So this is what I came up with and decided to give it back to an awesome community. This is a hook to authenticate and authorize people do make use of specific controllers/methods.
 
 Here are the files that need to be changed or created.
 
-[h2]1.) Configs[/h2]
-[h3]/system/application/config/config.php[/h3]
+## 1.) Configs
+
+### /system/application/config/config.php
+
 Set your encryption key & enable session encryption. I also suggest enabling the store sessions in database.
 
-[h3]/system/application/config/hooks.php[/h3]
+### /system/application/config/hooks.php
+
 [pre]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -22,9 +26,11 @@ $hook['post_controller_constructor'] = array(
 /* Location: ./system/application/config/hooks.php */
 [/pre]
 
-[h2]2.) Hooks[/h2]
+## 2.) Hooks
+
 Here is the class that does all the work.
-[h3]/system/application/hooks/Ignitionkeys.php[/h3]
+### /system/application/hooks/Ignitionkeys.php
+
 [pre]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -115,9 +121,11 @@ class Ignitionkeys {
 }
 [/pre]
 
-[h2]3.) Controllers[/h2]
+## 3.) Controllers
+
 As you can see this is the default controller that comes with the framework. In order to create a controller that requires authentication you simply add the class variable $keyLevel and set it inside your construct to the level you wish to have.
-[h3]/system/application/controllers/welcome.php[/h3]
+### /system/application/controllers/welcome.php
+
 [pre]
 &lt;?php
 
@@ -143,9 +151,11 @@ class Welcome extends Controller {
 /* Location: ./system/application/controllers/welcome.php */
 [/pre]
 
-[h2]4.) Languages[/h2]
+## 4.) Languages
+
 The language file has just three entries as I didn't need any more then that. I thought of keeping it in the code... but I just know someone would say something about putting it in a language file... so I beat you to the punch!
-[h3]/system/application/language/english/ignitionkeys_lang.php[/h3]
+### /system/application/language/english/ignitionkeys_lang.php
+
 [pre]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 $lang['error_baduserpass']            = "That Username or Password is incorrect.";
@@ -153,9 +163,11 @@ $lang['error_notauthorized']         = "You are not authorized to perform this a
 $lang['error_loginrequired']         = "Login Required";
 [/pre]
 
-[h2]5.) Models[/h2]
+## 5.) Models
+
 [quote]As I am making use of levels, rather then individual ACLs I simply place them in an array. If you have a need to track what a user is doing, you can make a change to the model class to pull the information from a database, so that you have the username of each user. Along with other information you may wish. This feature just wasn't needed by my requirements.[/quote]
-[h3]/system/application/models/ignitionkeys_users.php[/h3]
+### /system/application/models/ignitionkeys_users.php
+
 [pre]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -179,10 +191,12 @@ class Ignitionkeys_users extends Model {
 }
 [/pre]
 
-[h2]6.) Views[/h2]
+## 6.) Views
+
 This is a VERY simple login form. Take special note of the hidden field. This is how the hook knows that you are trying to submit a login form and not some other form! What is not show here is how to log out. In order to do that you will want to submit a form with just a hidden field that has the name of logout.
 
-[h3]/system/application/views/ignitionkeys_logon.php[/h3]
+### /system/application/views/ignitionkeys_logon.php
+
 [pre]
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">

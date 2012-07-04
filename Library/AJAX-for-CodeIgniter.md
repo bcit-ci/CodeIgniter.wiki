@@ -11,7 +11,8 @@ Below is a quick and simple how-to-use article. For code references and full cla
 Enjoy this release.
 - siric
 
-[h3]How to use AJAX for CodeIgniter?[/h3]
+### How to use AJAX for CodeIgniter?
+
 
 Place the AJAX library in the following directory (default libraries directory):
 ```php

@@ -1,7 +1,8 @@
 [url=http://htmlpurifier.org/download]Download[/url] the distribution. Save in Application/helpers directory. Create file and name to htmlpurifier_helper.php 
 
 
-[h4]CREDITS:[/h4]
+#### CREDITS:
+
 [b]Author: [url=http://pinoytech.org/]Thorpe Obazee[/url]
 Updated for 2.0.x: Coccodrillo
 The original HTML Purifier package [url=http://htmlpurifier.org/]http://htmlpurifier.org/[/url][/b]

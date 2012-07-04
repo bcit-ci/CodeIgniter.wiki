@@ -1,4 +1,5 @@
-[h2]About this program[/h2]
+## About this program
+
 
 Author:  Jonathon Hill (jonathon at compwright dot com)
 Date:    9/11/2008
@@ -9,19 +10,22 @@ This is a very simple and lightweight SQL query browser built on CodeIgniter. It
 I built it because I needed to experiment with some Informix queries, and Informix uses non-standard SQL syntax. This simple browser is fast, intuitive, and FREE.
 
 
-[h2]Download[/h2]
+## Download
+
 
 [url=http://codeigniter.com/wiki/1d6b8570b7f9ebec538089b919098421/]Download Now[/url]
 
 
-[h2]Minimum System Requirements[/h2]
+## Minimum System Requirements
+
 
 * Apache 2
 * MySQL 4
 * PHP 5
 
 
-[h2]Installation[/h2]
+## Installation
+
 
 1. Extract the zipfile into your desired web host directory.
 

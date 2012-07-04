@@ -1,11 +1,13 @@
 [[Category:Help::Views]] | [[Category:Help::TipsAndTricks]]
 [b]NOTE: This article was written before version 1.6. Version 1.6 of CI allows multiple views to be loaded in same controller function.[/b]
-[h3]Introduction[/h3]
+### Introduction
+
 When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a bunch of ways to do this
 
 See also [[Displaying Multiple Templates]]
 
-[h3]Method 1 - Concatenating views[/h3]
+### Method 1 - Concatenating views
+
 This method combines the output of all your views sequentially, so for example, you might have a view that sets up your headers, then your content, then your footers.
 
 Find your function (or functions) where you have more than one view call ($this->load->view('', '', '');), and replace them with:
@@ -58,7 +60,8 @@ $this->output->set_output($output);
 ... your output parsing, caching, etc code here ...
 ```
 
-[h3]Method 2 - Embedding views[/h3]
+### Method 2 - Embedding views
+
 This method embeds a view within another view.
 
 You can have a view that formats a menu, one that displays the contents of an article, and one that contains the overall template.

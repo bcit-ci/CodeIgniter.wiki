@@ -1,6 +1,7 @@
 [[Category:Libraries]]
 
-[h3]DOMLib[/h3]
+### DOMLib
+
 
 This library was built to ease the use of the PHP DOM object. I found it too tedious to always be writing this:
 
@@ -45,11 +46,13 @@ The code is pretty well commented, so with these examples you should be able to 
 
 Familiarity with the PHP DOM object is highly recommended, and this is PHP5 only.
 
-[h3]Installation[/h3]
+### Installation
+
 
 This is easy - put it in your /application/libraries/ folder.
 
-[h3]Documentation[/h3]
+### Documentation
+
 
 The functions are easy to use. First you must create a new DOMDocument:
 
@@ -125,7 +128,8 @@ class Example extends Controller
 }
 [/CODE]
 
-[h3]Download and further information[/h3]
+### Download and further information
+
 
 Download is not available, I am having hosting issues - if there is enough demand for it, or someone is willing to host it, PM me through the forums! (Iksander)
 

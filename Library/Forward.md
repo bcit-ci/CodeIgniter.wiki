@@ -1,17 +1,21 @@
 [[Category:Library::Controller]] | [[Category:Library::Community]]
-[h3]Introduction[/h3]
+### Introduction
+
 
 Forward allows you to jump from one controller to other once the execution of the first is finished.
 
-[h3]Requirements[/h3]
+### Requirements
+
 
 CodeIgniter 1.6.2
 
-[h3]Download[/h3]
+### Download
+
 
 [[File:forward_1.6.2-0.1.zip]]
 
-[h3]Included files[/h3]
+### Included files
+
 
 [b]Core[/b]
 codeigniter/CodeIgniter.php
@@ -22,11 +26,13 @@ libraries/URI.php
 application/controllers/test.php
 application/controllers/welcome.php
 
-[h3]Install[/h3]
+### Install
+
 
 You must overwrite the 3 CI files listed in included files in Core. If you have a local modification of them, back up your files before.
 
-[h3]Usage[/h3]
+### Usage
+
 
 Your controllers will have a method named "forward" which receives an arbitrary number of parameters. Once the controller execution is finished, CodeIgniter will continue executing the forwarded method.
 

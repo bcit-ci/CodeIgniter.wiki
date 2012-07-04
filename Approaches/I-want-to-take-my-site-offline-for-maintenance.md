@@ -1,12 +1,14 @@
 [[Category:Approaches]]
 
 
-[h2]The Goal[/h2]
+## The Goal
+
 
 You want to drop your site down, take it off-line, for maintenance, upgrades, because you have a security concern - whatever.
  
  
-[h2]Discussion[/h2]
+## Discussion
+
 
 The two broad types of approach are:
 
@@ -18,7 +20,8 @@ The pros of the former is that any idiot can do it.  The downside, of course, is
 The pros of the latter is that it's a simple and immediately effective change, and requires no PHP coding.
 
 
-[h2]The approaches[/h2]
+## The approaches
+
 
  [b]o[/b]  [[I want to take my site offline for maintenance - jedd | Jedd's take]] - using CLI and a file/name swap,
  [b]o[/b]  [[I want to take my site offline for maintenance - rogierb | Rogierb's take]] - using a pre-system hook

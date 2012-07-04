@@ -1,11 +1,14 @@
 [[Category:Library]] | [[Category:Library::External]] | [[Category:Library::Charts]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 This is a brief summary of how to integrate the JpGraph charting library with CodeIgniter. JpGraph is a comprehensive charting package with support for over 15 chart types. The [url=http://www.aditus.nu/jpgraph/]source code is available[/url] for download (there are separate versions for PHP4 and PHP5).  Keep in mind that JpGraph has a very large codebase, so be sure to include only the specific libraries you need for each chart.
 
 [i]Note: This example was tested using Windows, Apache 2 w/mod_rewrite, PHP 5.1, CodeIgniter 1.5.2[/i]
-[h3]Installation[/h3]
-[h4]Setup[/h4]
+### Installation
+
+#### Setup
+
 [b]1)[/b] Download JpGraph (I used version 2.14 for PHP5) and copy the contents of the "src" folder to the "system/plugins/jpgraph" directory.
 [b]2)[/b] Create a directory "temp" in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
 [b]3)[/b] If you use mod_rewrite, add the "temp" directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
@@ -15,7 +18,8 @@ RewriteRule ^$ /index.php [L]
 RewriteCond $1 !^(index\.php|img|css|temp|js|video_files|robots\.txt|favicon\.ico)
 RewriteRule ^(.*)$ /index.php/$1 [L]
 ```
-[h4]Create the CI Files[/h4]
+#### Create the CI Files
+
 [b]1)[/b] Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
 
 ```php
@@ -100,7 +104,8 @@ That’s it!  On my configuration, I run the file as http://charting/chart (usin
 
 There are clearly many improvements that can be made to the code (e.g. models, more dynamic plugin structure, etc.).
 
-[h3]Update for Codeigniter 2+[/h3]
+### Update for Codeigniter 2+
+
 This tutorial was useful but some updates had to be made for the changes in codeigniter 2+ with the removal of the plugins folder.
 • copied contents of the src folder to "application/libraries/jpgraph"
 • created a file "application/libraries/Jpgraph.php"

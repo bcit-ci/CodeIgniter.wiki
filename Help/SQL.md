@@ -1,4 +1,5 @@
-[h2]About this SQL FAQ[/h2]
+## About this SQL FAQ
+
 CodeIgniter users [i]tend[/i] to use a SQL database for many of their projects.  While there are a bunch of very good resources on the Intergoogle and in your local book store that describe how to use databases, the CI Forums are sometimes where people come first.  
 
 This page is where we should be able to point those people, and hopefully reduce the SQL noise in the forums.
@@ -31,9 +32,11 @@ This page is where we should be able to point those people, and hopefully reduce
 
 
 
-[h2]Basic trouble-shooting[/h2]
+## Basic trouble-shooting
 
-[h3]Something is going wrong[/h3]
+
+### Something is going wrong
+
 Before posting a message with this level of detail, review the guide on  [url="http://codeigniter.com/wiki/How_to_ask_a_good_question/"]how to ask a good question[/url].
 
 In general, the process is simple:
@@ -46,9 +49,11 @@ In general, the process is simple:
 
 
 
-[h2]Complex trouble-shooting[/h2]
+## Complex trouble-shooting
 
-[h3]How do I limit the memory usage?[/h3]
+
+### How do I limit the memory usage?
+
 You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as [b]INSERTs[/b]) do not return a database object, so you can't free() them.  With [i]very many[/i] INSERTs this can really bite you, as CI defaults to saving all your queries.
 
 An [i]undocumented[/i] CI feature is available to turn this off:
@@ -65,8 +70,10 @@ There may be performance (caching) issues associated with disabling this across 
 
 
 
-[h2]SELECT queries[/h2]
-[h3]How do I see the raw SQL query that AR is generating?[/h3]
+## SELECT queries
+
+### How do I see the raw SQL query that AR is generating?
+
 
 [b]Answer 1[/b]
 Turn on [url="http://codeigniter.com/user_guide/general/profiling.html"]profiling[/url] (part of the benchmarking class) - this will show the full detail of all the SQL queries for the page.
@@ -87,7 +94,8 @@ $this->db->last_query();
 
 
 
-[h3]How do I do a COUNT('foo') using the Active Record functions?[/h3]
+### How do I do a COUNT('foo') using the Active Record functions?
+
 You need to use the SQL [b]AS[/b] feature, where you assign a new name to a piece of data, viz:
 ```php
 
@@ -101,7 +109,8 @@ Refer to the CI User Manual's section on [url="/user_guide/database/active_recor
 
 
 
-[h3]How do I JOIN two tables, using AR, if both tables have a common column, eg. [b]id[/b]?[/h3]
+### How do I JOIN two tables, using AR, if both tables have a common column, eg. [b]id[/b]?
+
 If you JOIN two tables that share an identically named column, your result set will include only one column with that name.
 
 The simple answer is to use the [b]AS[/b] feature, as described for the previous [b]COUNT('foo') AS foo_count[/b] question.  This works best when you are SELECTING specific columns.  For example:
@@ -160,7 +169,8 @@ To clarify:
 
 
 
-[h3]How do I emulate a [b]BETWEEN[/b] clause using AR?[/h3]
+### How do I emulate a [b]BETWEEN[/b] clause using AR?
+
 
 With MySQL you can do a query like this:
 ```php
@@ -191,8 +201,10 @@ $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
 
 
 
-[h2]INSERT queries[/h2]
-[h3]How do I find out the ID of the row I just inserted?[/h3]
+## INSERT queries
+
+### How do I find out the ID of the row I just inserted?
+
 [i][color=grey](Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)[/color][/i]
 
 This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
@@ -206,8 +218,10 @@ $foo = $this->db->insert_id();
 
 
 
-[h2]UPDATE queries[/h2]
-[h3]How can I tell if an UPDATE was successful, or how many rows were updated?[/h3]
+## UPDATE queries
+
+### How can I tell if an UPDATE was successful, or how many rows were updated?
+
 
 The [url="/user_guide/database/helpers.html"]AR Helpers[/url] page suggests this construct will work for you:
 ```php
@@ -226,8 +240,10 @@ Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]
 
 
 
-[h2]DELETE queries[/h2]
-[h3]How can I tell if a DELETE was successful, or how many rows were deleted?[/h3]
+## DELETE queries
+
+### How can I tell if a DELETE was successful, or how many rows were deleted?
+
 
 The [url="/user_guide/database/helpers.html"]AR Helpers[/url] page suggests this construct will work for you:
 ```php

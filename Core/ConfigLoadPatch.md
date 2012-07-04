@@ -1,11 +1,13 @@
 [[Category:Core::Deprecated]]
 
-[h3]Introduction[/h3]
+### Introduction
+
 This is a patch for the config::load() behaviour that applies to 1.3.0 to 1.3.3 of Code Igniter:
 
 Adds a parameter, $fail_gracefully, which controls if a CI error page is displayed if the file cannot be loaded or doesn't contain the config array (if false), or if it just returns true or false depending on if it was successful or not (true). Default is to display a CI error message and halt processing of the rest of the application.
 
-[h3]The Patch[/h3]
+### The Patch
+
 Here is the new load() function, for system/libraries/config.php:
 
 ```php

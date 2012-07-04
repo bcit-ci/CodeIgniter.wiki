@@ -1,13 +1,16 @@
 [[Category:Library::External]] | [[Category:Library::WYSIWYG]]
-[h2]Introduction[/h2]
+## Introduction
+
 TinyMCE is SUPER easy to put in a CI view. You just have to add the TinyMCE to your site, say in ‘scripts/tinymce’ folder. Then add a link to the file in the header of your web page, and set up the TinyMCE init (if you have special wants needs.) You may want to edit TinyMCE's config file as well to your liking. 
 
-[h2]Download[/h2]
+## Download
+
 [url=http://sourceforge.net/projects/tinymce/]Download TinyMCE[/url]
 [url=http://tinymce.moxiecode.com/]TinyMCE homepage[/url]
 [url=http://wiki.moxiecode.com/]TinyMCE Wiki[/url]
 
-[h2]Instructions[/h2]
+## Instructions
+
 Below I’ve put my configuration for TinyMCE. (take the + sign out of the script tags to get it to work… all this stuff goes in the HTML head.
 
 ```php
@@ -41,7 +44,8 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
 
 Your init may vary based on the features you want. I didn’t want my clients to screw anything up by pasting in word html, so I made things like table tags & span tags invalid and removed formatting from p tags, etc. I also use imagemanager & filemanager (which I included in the plugins list at the top.).
 
-[h2]Notice[/h2]
+## Notice
+
 
 Please note that in some cases you will have to add some extra parameters in order to make the emoticons work. For example, if you have 2 pages, one shows all the comments and the other enables users to add a comment, you might need to add the following settings in the tinyMCE.init function:
 

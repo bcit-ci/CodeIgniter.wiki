@@ -2,7 +2,8 @@
 
 [b]Note:[/b] This patch has been removed in favour of using [[ConfigLoadPatch]]
 
-[h3]Migrating[/h3]
+### Migrating
+
 
 Instead of having different sections for one config file, the identical behaviour can be created by changing:
 
