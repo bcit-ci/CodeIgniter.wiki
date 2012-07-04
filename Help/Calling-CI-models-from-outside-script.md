@@ -8,7 +8,7 @@ A potential use for this is making amfphp use your models for services. Especial
 
 I encountered a problem where commands such as $this->db->query() were giving me: "[b]Fatal error: Call to a member function on a non-object[/b]" and through playing around I noticed that this ceased when the library was autoloaded.
 
-Associated Forum Thread:  http://codeigniter.com/forums/viewthread/54430/
+Associated Forum Thread:  [url]http://codeigniter.com/forums/viewthread/54430/[/url]
 
 [b]UPDATE:[/b] It was pointed out in the forum thread that I wasn't using $this->load->database(); inside the constructor of my method.  I haven't tried it, but apparently it works when that is done.  For my use, autoloading works just fine.  There's also a good example of how to integrate CI and AMFPHP in that forum thread, FYI.
 [/QUOTE]
