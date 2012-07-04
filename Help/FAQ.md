@@ -11,6 +11,7 @@
 [b]Design[/b]
 * [i]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/i]
 * [i]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/i]
+* [i]How do I pass parameters to a controller's index() function?[/i]
 
 [b]Errors[/b]
 * [i]Headers already sent[/i]
@@ -160,6 +161,37 @@ A thread where esra lists a few threads on this topic: [url=http://codeigniter.c
 A Rails-Style ActionView library and helper called Ocular has a [url=http://codeigniter.com/wiki/Ocular_Layout_Library/]wiki page here: http://codeigniter.com/wiki/Ocular_Layout_Library/[/url] and a thread here: [url=http://codeigniter.com/forums/viewthread/65050/]http://codeigniter.com/forums/viewthread/65050/[/url]
 
 A thread for a View library (author tested with Matchbox) [url=http://codeigniter.com/forums/viewthread/67028/]http://codeigniter.com/forums/viewthread/67028/[/url]
+
+
+[h3]How do I pass parameters to a controller's index() function?[/h3]
+
+The obvious problem is that a second parameter on the URL will be interpreted as the method name.
+
+[b]Short answer[/b] - use a URL like this: /controller/index/param1/param2
+
+[b]Long answer[/b] - using [b]_remap()[/b] you can work some magic.  This code is supplied courtesy of [url="/forums/viewthread/135187/#668213"]Colin Williams[/url]
+
+[code]
+function  _remap ( $method )  {
+  $param_offset = 2;
+
+  // Default to index
+  if ( ! method_exists($this, $method))
+  {
+    // We need one more param
+    $param_offset = 1;
+    $method = 'index';
+  }
+
+  // Since all we get is $method, load up everything else in the URI
+  $params = array_slice($this->uri->rsegment_array(), $param_offset);
+
+  // Call the determined method with all params
+  call_user_func_array(array($this, $method), $params);
+}
+[/code]
+
+
 
 
 
