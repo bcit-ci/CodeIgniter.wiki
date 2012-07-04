@@ -1,4 +1,4 @@
-a parent/child controller combination to help you migrate html/php sites. supports nested views.
+a parent/child controller combination to help you migrate html/php sites. supports nested views and (when enabled in CI config.php file) GET queries.
 
 Base controller - the parent class
 [code]&lt;?php
