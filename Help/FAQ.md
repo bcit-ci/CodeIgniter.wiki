@@ -207,7 +207,7 @@ function  _remap ( $method )  {
 
 [b]Long answer[/b]: You shouldn't actually be trying to do this.  It implies that your design isn't quite right, but on the upside it's quite easy to re-engineer the relevant bits when you first discover this problem.
 
-It's likely that the method you want to call should simply be relocated - this might mean moving it into a [b]helper[/b], [b]library[/b], [b]model[/b] or your [b]MY_Controller[/b] - where it can be accessed by any number of controllers.  You're encouraged to consult the user guide regarding helpers v. libraries, and elsewhere on this page and wiki for information about MY_Controller.
+It's likely that the method you want to call should simply be relocated - this might mean moving it into a [b]helper[/b], [b]library[/b], [b]model[/b] or your [b]MY_Controller[/b] - where it can be accessed by any number of controllers.  You're encouraged to consult the user guide regarding helpers v. libraries, and elsewhere on this page and wiki for information about [url="/wiki/MY_Controller"]MY_Controller[/url].
 
 
 
