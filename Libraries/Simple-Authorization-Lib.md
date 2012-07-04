@@ -66,10 +66,10 @@ function Authorization($area)
  * If the 'remember me' functionality is used 
  * the lifetimes of the authorization cookies will be extended.
  *
- * @access    public
+ * @access   public
  * @param    string  ID of the user
  * @param    bool    true - use the 'remember me' functionality / 
- *                         false - do not use the 'remember me' functionality
+ *                    false - do not use the 'remember me' functionality
  */        
 function login($auth_id, $remember = false)
 {
@@ -80,7 +80,8 @@ function login($auth_id, $remember = false)
         set_cookie($this->auth_cookie_name, $encoded_auth_cookie, 
             $this->remembered_cookie_lifetime, 
             $this->obj->config->item('cookie_domain'));        
-        set_cookie($this->remember_cookie_name, $this->obj->encrypt->encode($this->control_string), 
+        set_cookie($this->remember_cookie_name, 
+            $this->obj->encrypt->encode($this->control_string), 
             $this->remembered_cookie_lifetime, 
             $this->obj->config->item('cookie_domain'));
         if (false !== ($encoded_userdata = $this->get_encoded_userdata()))
@@ -101,60 +102,63 @@ function login($auth_id, $remember = false)
                 $this->obj->config->item('sess_expiration'), 
                 $this->obj->config->item('cookie_domain'));
         }                
-        delete_cookie($this->remember_cookie_name, $this->obj->config->item('cookie_domain'));    
+        delete_cookie($this->remember_cookie_name, 
+            $this->obj->config->item('cookie_domain'));    
     }
 }
 
 
-    /**
-     * Logout user
-     *
-     * @access    public
-     */        
-    function logout()
-    {
-        delete_cookie($this->auth_cookie_name, $this->obj->config->item('cookie_domain'));
-        delete_cookie($this->remember_cookie_name, $this->obj->config->item('cookie_domain'));
-        delete_cookie($this->userdata_cookie_name, $this->obj->config->item('cookie_domain'));
-    }
+/**
+ * Logout user
+ *
+ * @access    public
+ */        
+function logout()
+{
+    delete_cookie($this->auth_cookie_name, $this->obj->config->item('cookie_domain'));
+    delete_cookie($this->remember_cookie_name, 
+        $this->obj->config->item('cookie_domain'));
+    delete_cookie($this->userdata_cookie_name, 
+        $this->obj->config->item('cookie_domain'));
+}
 
 
-    /**
-     * Check if the user is logged in
-     *
-     * @access    public
-     * @return    bool    true - user is logged in / false - user is not logged in
-     */        
-    function is_logged_in()
-    {        
-        if (!($auth_cookie = get_cookie($this->auth_cookie_name, true)))
-        {
-            return false;
-        }
-        if (!$this->verify_encoded_cookie($auth_cookie))
-        {
-            return false;
-        }
-        return true;
-    }
-    
-    
-    /**
-     * Verify some encoded cookie's content
-     *
-     * @access    public
-     * @param   string  encoded content of the cookie to be verified
-     * @return    bool    true - the content is correct / false - the content is not correct
-     */        
-    function verify_encoded_cookie($encoded_cookie)
+/**
+ * Check if the user is logged in
+ *
+ * @access    public
+ * @return    bool    true - user is logged in / false - user is not logged in
+ */        
+function is_logged_in()
+{        
+    if (!($auth_cookie = get_cookie($this->auth_cookie_name, true)))
     {
-        $decoded_cookie = $this->obj->encrypt->decode($encoded_cookie);
-        if (!preg_match('/^' . $this->control_string . '/', $decoded_cookie))
-        {
-            return false;
-        }
-        return true;        
+        return false;
     }
+    if (!$this->verify_encoded_cookie($auth_cookie))
+    {
+        return false;
+    }
+    return true;
+}
+    
+    
+/**
+ * Verify some encoded cookie's content
+ *
+ * @access    public
+ * @param   string  encoded content of the cookie to be verified
+ * @return    bool    true - the content is correct / false - the content is not correct
+ */        
+function verify_encoded_cookie($encoded_cookie)
+{
+    $decoded_cookie = $this->obj->encrypt->decode($encoded_cookie);
+    if (!preg_match('/^' . $this->control_string . '/', $decoded_cookie))
+    {
+        return false;
+     }
+     return true;        
+}
     
     
     /**
