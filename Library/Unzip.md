@@ -15,19 +15,19 @@ After loading the class it needs to be initialized. Also this is on the standard
 [code]
 $config['fileName']  = './uploads/test.zip';
 $config['targetDir'] = './uploads'; 
-$this->zip->initialize($config);
+$this->unzip->initialize($config);
 [/code]
 
 And finaly we can use it. 
 
 [code]
-$this->zip->unzipAll();
+$this->unzip->unzipAll();
 
 //display's error messages
-echo $this->zip->display_errors(2);
+echo $this->unzip->display_errors(2);
 
 //display's information messages
-echo $this->zip->display_errors(1);
+echo $this->unzip->display_errors(1);
 [/code]
 
 This what's all about. The class:
