@@ -124,7 +124,7 @@ class RSSParser
 
 
       //Parse the document
-      $rawFeed = file_get_contents&#40;$this->feed_uri&#41;
+      $rawFeed = file_get_contents&#40;$this->feed_uri&#41;;
       $xml = new SimpleXmlElement($rawFeed);
 
       //Assign the channel data
