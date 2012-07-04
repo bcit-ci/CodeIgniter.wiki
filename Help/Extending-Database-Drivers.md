@@ -99,11 +99,13 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
 [code]
   $this->db->get_first('sometable');
 [/code]
-
  
-[size=4][b]Other Example Functions[/b][/size]
-
+ 
+ 
+[size=4][b]Other Example Functions[/b][/size] (put them also in your Extended DB driver class)
+ 
 [code]
+ 
       /**
       * easy to use filter function (instead of using a ton of where's)
       */
