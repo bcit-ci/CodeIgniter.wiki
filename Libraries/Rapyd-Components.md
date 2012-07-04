@@ -1,5 +1,5 @@
 [[Category:Libraries]]
-
+[[Category:CRUD]]
 
 Rapyd Components Library is a set of classes that can help you to develop applications in Code Igniter.
 Rapyd provides:
