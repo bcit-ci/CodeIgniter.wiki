@@ -1,3 +1,5 @@
+[[Category:Libraries::Authorization]]
+
 [h3]Introduction[/h3]
 
 The user authorization system that handles login and registration of users based on the Sentry-system.(yes it is the modified Sentry. this one is working on CI 1.5.0.1 and higher)  It uses a configuration database table to store user information and stores minimal information in the session.
