@@ -61,13 +61,15 @@ function valid_date()
 To add more than one date field per page you can use the configuration variable prefix to name them differently.
 
 [code]
+$startdate= new FormDate();
 $startdate->config['prefix']="start_";
 ...
-$enddate->config['prefix']="start_";
+$enddate= new FormDate();
+$enddate->config['prefix']="end_";
 ..
 [/code]
 
-Would return date fields as: start_year, start_month, start_day and end_year, end_month, end_day
+Would create date fields as: start_year, start_month, start_day and end_year, end_month, end_day
 
 [h3]Release History[/h3]
 
