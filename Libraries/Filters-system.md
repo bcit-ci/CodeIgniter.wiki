@@ -47,8 +47,6 @@ Note that if you use redirect() in the controller action or in the before() filt
 
 [h3] Request execution flow [/h3]
 
-[b] OBSOLETE [/b] Sorry, filters use hooks. Diagram needs to be corrected after the major redesign of the filters system.
-
 The diagram below shows the way the request is executed in CI with the filters system.
 
 [[Image:Request_processing_with_filters_v2.png]]
