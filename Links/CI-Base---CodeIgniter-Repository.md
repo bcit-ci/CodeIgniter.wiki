@@ -1,5 +1,5 @@
-[[Category:Links]]
-[[Category:Links::CodeIgniter]]
+[[Category:Links]] | [[Category:Links::CodeIgniter]]
+
 [url=http://www.cibase.info]CI Base[/url] is a CodeIgniter repository launched in March 2008.
 
 CI Base offers a large database of community built libraries, helpers, plugins, applications and core extensions for CodeIgniter known as "code".
