@@ -1,0 +1,25 @@
+Not finished yet!!!
+
+[b]Multi-domain:[/b]
+http://domain.nl (dutch = nl)
+http://domain.com (english = en)
+
+[b]Multi-language:[/b]
+http://domain.nl/en (default dutch = nl, override english = en)
+http://domain.com/nl (default english = en, override dutch = nl)
+
+[b]Multi-segments:[/b]
+http://domain.nl/en/news (default dutch = nl, override english = en, english segments)
+http://domain.com/nl/nieuws (default english = en, override dutch = nl, dutch segments)
+
+In this tutorial I use libraries, helpers, routes, configs, hooks, etc.
+
+HMVC proof to use modules...
+
+[b]Used ideas:[/b]
+
+[url=http://maestric.com/doc/php/codeigniter_i18n]Internationalization (i18n) library by Jérôme Jaglale[/url]
+
+This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files.
+
+application\languages\
