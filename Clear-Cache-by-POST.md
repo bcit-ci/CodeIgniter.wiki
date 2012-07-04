@@ -18,58 +18,6 @@ If you want use form->open() without setting the action while still caching the 
 class MY_Output extends CI_Output {
     
     /**
-     * Get the uri of a given cached page
-     *
-     * @access    public
-     * @return    void
-     */    
-
-    function get_cache_URI(){
-        $CFG =& load_class('Config');
-        $RTR =& load_class('Router');
-    
-        $cache_path = ($CFG->item('cache_path') == '') ? BASEPATH.'cache/' : $CFG->item('cache_path');
-        
-        if ( ! is_dir($cache_path) OR ! is_writable($cache_path))
-        {
-             return FALSE;
-         }
-        
-        $uri =    $CFG->item('base_url').
-                $CFG->item('index_page').
-                $RTR->uri->uri_string;
-        
-        return array($cache_path,$uri);
-    }
-
-
-    // --------------------------------------------------------------------
-    
-    /**
-     * Manually clear a cached file
-     *
-     * @access    public
-     * @return    void
-     */    
-
-    function clear_page_cache(){
-        $cacheuri = $this->get_cache_URI();
-        $uri = $cacheuri[1];
-        $cache_path = $cacheuri[0];
-        $cache_path .= md5($uri);
-        if(file_exists($cache_path))
-        {
-            touch($cache_path);
-            unlink&#40;$cache_path&#41;;
-        } else
-        {
-            return false;
-        }
-    }
-
-    // --------------------------------------------------------------------
-    
-    /**
      * Update/serve a cached file
      *
      * @access    public
