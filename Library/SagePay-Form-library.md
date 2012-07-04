@@ -1,6 +1,8 @@
+[[Category:Contributions::Libraries]]
+
 This CodeIgniter library handles payments via SagePay's Form e-commerce system.
 
-Code can be found at https://github.com/ollierattue/codeigniter-sagepay-form
+Code can be found at [url=https://github.com/ollierattue/codeigniter-sagepay-form]https://github.com/ollierattue/codeigniter-sagepay-form[/url]
 
 
 [b]Setup instructions[/b]
