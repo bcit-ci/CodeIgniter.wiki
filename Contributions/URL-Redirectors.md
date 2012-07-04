@@ -22,8 +22,6 @@ It was actually very easy to create.  The hardest part was generating the short 
 -http://9src.com/ac
 and so on...
 
-Here is th
-
 Here is the code that makes this happen:
 
 [code]
@@ -72,3 +70,7 @@ To use it you simply call it like this:
 [code]$this->increase_string("a");[/code]
 
 It will return "b".  Likewise, if you send it "snfiz", it will return "snfiA".
+
+You may be saying to yourself "Why not just use the 'id' column from the database?"  Consider this:
+
+Say I have 2,785,243 (random number) URLs in the database.  That would make the "short" url look like this: http://9src.com/2785243.  However, using my method, the URL looks like this: http://9src.com/sPbs.  3 characters shorter may not seem like much, but the whole point of the site is to create SHORT urls.
