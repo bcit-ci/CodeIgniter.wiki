@@ -8,3 +8,5 @@ url.rewrite-once = (
  "^/([^.]+)$" => "/index.php/$1"
 )
 [/code]
+
+So http://example.com/index.php/controller/action may be accessed via http://example.com/controller/action
