@@ -118,3 +118,15 @@ Same as above, but we test for directory existence.
 RewriteRule ^(.*)$ index.php/$1 [L]
 [/code]
 If RewriteCond conditions are met, this rule will be applied. It inserts index.php before the requested URI. The $1 represents the part of string enclosed by parentheses in left expression. The [L] means that this rule is the last one if rule is applied (thus stopping rewriting).
+
+[h2]Configuring mod_rewrite in the httpd.conf file[/h2]
+
+The Apache mod_rewrite docs say [quote]While URL manipulations in per-server context are really fast and efficient, per-directory rewrites are slow and inefficient...[/quote]. If you have access to your httpd.conf file, you'll have better performance if you configure the rewrite rules in there.
+
+You can add something like this to your httpd.conf:
+
+[code]<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^(/index\.php|/img|/js|/css|/robots\.txt|/favicon\.ico)
+RewriteRule ^(.*)$ /index.php/$1 [L]
+</IfModule>[/code]
