@@ -82,9 +82,10 @@ function sign_rsa_sha1($method, $baseurl, $certfile, array $parameters)
 function build_auth_string(array $authparams)
 {
     $header = "Authorization: OAuth ";
+    $auth = '';
     foreach($authparams AS $key=>$value)
-        $header .= ",{$key}=\"{$value}\"";
-    return substr($header, 1)."\r\n";
+        $auth .= ",{$key}=\"{$value}\"";
+    return $header.substr($auth, 1)."\r\n";
 }
 
 /**
