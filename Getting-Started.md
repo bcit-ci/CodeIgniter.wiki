@@ -6,11 +6,11 @@ Creating an article in a wiki is as simple as finding something that doesn't exi
 
 To add an article you will use the [strong]Create or Find a Page[/strong] search tool in the sidebar to see if an article with the same title exists. If it does not exist you can add it by clicking the [strong]Edit[/strong] link. Once you click edit, the article is instantly created and available for others to view.
 
-[h3]Text Formatting[/h3]
+[h4]Text Formatting[/h4]
 
 The text in your articles will be formatted automatically.  Any text separated with two line breaks will be wrapped in paragraph tags. To add your own formatting, please see the [[pMCode Reference]].
 
-[h3]Adding Links[/h3]
+[h4]Adding Links[/h4]
 
 To create a link to an article you'll use double brackets, like this:
 
