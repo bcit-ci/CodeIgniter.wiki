@@ -55,7 +55,7 @@ class MY_Output extends CI_Output {
          */
         $uri =    $CFG->item('base_url').
                 $CFG->item('index_page').
-                $URI->uri_string;
+                $set_uri;
         
         return array('path'=>$cache_path, 'uri'=>$uri);
     }
