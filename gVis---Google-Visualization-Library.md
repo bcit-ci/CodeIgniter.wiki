@@ -7,7 +7,7 @@ For more information on Google Visualization: [url]http://code.google.com/apis/v
 
 <b>Usage</b>
 Add the gVis Library to you "libraries" folder
-[link]http://codeigniter.com/wiki/f4c2769439b82eb6d6c285219445362b/[/link]
+[url]http://codeigniter.com/wiki/f4c2769439b82eb6d6c285219445362b/[/url]
 
 Add the Google AJAX Library to the header of your page:
 [code]
