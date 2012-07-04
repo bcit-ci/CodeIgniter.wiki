@@ -1,3 +1,4 @@
+[[Category:Contributions::Libraries::Table]]
 Here is a little extension that I wrote to table library, with the following functions
 
 add_column <- works similarly to add_row, but adds column 
