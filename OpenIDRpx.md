@@ -27,6 +27,6 @@ function openidverify()
 }
 [/code]
 
-[[File:openidrpx-0.9.zip]]
+[[File:openidrpx-0.91.zip]]
 
 [i]NOTE: The library requires CURL to work.[/i]
