@@ -1,12 +1,16 @@
 [[Category:Contributions::Modifications]]
 
+This extension to the Output Class caches headers which were set via $this->output->set_header().
+
+[h3]Why[/h3]
+
 When you set a header via $this->output->set_header(), but also use caching via $this->output->cache(), those headers you sent will not be cached along with your content.
 
 This can be very problematic: if you're caching CSS, for example, you want the cache to return that CSS along with the Content-Type header "text/css" - otherwise most browsers will interpret your CSS as just plain text, and hence not use it for rendering. With this simple extension to the Output class, headers will also be cached and returned.
 
 [h3]Compatibility[/h3]
 
-The following code is compatible with [b]CodeIgniter 1.7.0[/b], if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [url=http://codeigniter.com/forums/member/67455/] Aquillyne[/url] for the idea and the previous version.
+The following code is compatible and tested with [b]CodeIgniter 1.6.3 and 1.7.0[/b], if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [url=http://codeigniter.com/forums/member/67455/] Aquillyne[/url] for the idea and the previous version.
 
 [h3]Instructions[/h3]
 
