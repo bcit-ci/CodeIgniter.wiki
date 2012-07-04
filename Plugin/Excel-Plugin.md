@@ -62,5 +62,4 @@ function to_excel($query, $filename='exceloutput')
           echo "$headers\n$data";  
      }
 }
-?&gt; 
-[/code]
+?&gt;[/code]
