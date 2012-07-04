@@ -273,4 +273,4 @@ $this->assets->load("calendar.css","shared");
 Well, there you have it.  I hope that this helps someone out there as it has saved me tons of time.  Oh, and I didn't forget, here is a download for you:
 [b]
 
-[File:test.zip]
+[[File:asset_manager.zip]]
