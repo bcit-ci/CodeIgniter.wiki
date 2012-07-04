@@ -1,4 +1,5 @@
-[h6]Forum Thread:[/h6] http://codeigniter.com/forums/viewthread/46669/
+[b]Forum Thread:[/b] http://codeigniter.com/forums/viewthread/46669/
+[b]Last update[/b] 29-08-2007
 
 This is a solution for people that are looking for a way to keep associated models, views and controllers in the same directory and thereby making their application more modular.
 
