@@ -91,3 +91,5 @@ A. In config/routes.php you can change the default controller
 
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
+
+[[Category:Contributions::Libraries::Authentication]]
