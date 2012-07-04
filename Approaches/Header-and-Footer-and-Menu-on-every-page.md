@@ -26,4 +26,8 @@ Broadly speaking there are a handful of approaches to this challenge:
  [b]o[/b]  [[Header and Footer and Menu on every page - yournamehere | Your take?]] -description of your approach goes here ...
 
 
+
+[color=purple][b]Note to would-be contributors[/b] - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.[/color]
+
+
 [b][i][color=grey]Need to automatically insert category/subcategory listing here somehow, later - for the moment I'll handcode in the first couple of links[/color][/i][/b]
