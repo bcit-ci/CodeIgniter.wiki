@@ -1,9 +1,11 @@
 [[Category:Library::Community]] | [[Category:Library::phpBB]] | [[Category:Library::phpBB]]
 
 [h2]Changelog[/h2]
+Version 1.1 (13.09.2009): Small changes to the library and added a very simple usage example
 Version 1.0 (05.08.2009): Initial release
 
 [h2]Download[/h2]
+[[File:phpbb_library_1.1.zip]]
 [[File:phpbb_library_1.0.zip]]
 
 [h2]Discussion and support[/h2]
@@ -18,7 +20,7 @@ Version 1.0 (05.08.2009): Initial release
 * CodeIgniter phpBB3 bridge (access phpBB3 user sessions and other functions inside your CodeIgniter applications).
 *
 * @author Tomaž Muraus
-* @version    1.0
+* @version    1.1
 * @link http://www.tomaz-muraus.info
 */
 class Phpbb_library
@@ -98,14 +100,7 @@ class Phpbb_library
      */
     public function isAdministrator()
     {
-        if ($this->isGroupMember('administrators'))
-        {
-            return TRUE;
-        }
-        else
-        {
-            return FALSE;
-        }
+        return $this->isGroupMember('administrators');
     }
 
     /**
@@ -115,14 +110,7 @@ class Phpbb_library
      */
     public function isModerator()
     {
-        if ($this->isGroupMember('moderators'))
-        {
-            return TRUE;
-        }
-        else
-        {
-            return FALSE;
-        }
+        return  $this->isGroupMember('moderators');
     }
 
     /**
@@ -335,3 +323,43 @@ class Phpbb_library
 
 /* End of file phpbb_library.php */
 /* Location: ./application/libraries/phpbb_library.php */[/code]
+
+[h2]Usage example[/h2]
+
+This really short and simple example will display the username, user ID and the groups which the currently logged-in user belongs to (I'm sure you get the idea).
+
+[code]&lt;?php
+
+class Phpbb_library_test extends Controller
+{
+    function __construct()
+    {
+        parent::Controller();
+        
+        $this->load->database();
+        $this->load->library('session');
+        $this->load->library('phpbb_library');
+    }
+    
+    function index()
+    {
+        if ($this->phpbb_library->isLoggedIn() === TRUE)
+        {
+            $userId = $this->phpbb_library->getUserInfo('user_id');
+            $username = $this->phpbb_library->getUserInfo('username');
+
+            echo "Welcome $username (" . ($this->phpbb_library->isAdministrator() === TRUE ? "administrator" : "user") . "), your ID is $userId and you are member of the following groups";
+
+            foreach ($this->phpbb_library->getUserGroupMembership() as $group)
+            {
+                echo "$group <br />";
+            }
+        }
+        else
+        {
+            echo "You are not logged-in.";
+        }
+    }
+}
+
+?&gt;[/code]
