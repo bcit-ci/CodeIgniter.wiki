@@ -7,7 +7,7 @@
 [b]A:[/b] Put the following line in your view file
 
 [code]
-&lt;?php echo modules::run('MODULE', $data, 'METHOD') ?&gt;
+&lt;?php echo modules::run('MODULE/CONTROLLER/METHOD') ?&gt;
 [/code]
 
 Explanation:
