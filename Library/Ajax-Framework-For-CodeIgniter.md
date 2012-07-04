@@ -311,3 +311,27 @@ You may  also format the dialog message within the overlay as follows (you maybe
 }
 [/code]
 
+<h3>Fetching a URL</h3>
+
+The overLay() function fetches a URL and places the response html inside the overlay.
+
+The next example will fire an ajax request and get the html, and set it within the overlay.
+
+<h3>Overlay URL</h3>
+[code]class controller_test extends CI_Controller {
+
+    function test($hello)
+    {
+        $ajax = ajax();
+        
+        
+        $ajax->overlay("ajax.php?test/html");
+    }
+
+    function html()
+    {
+        
+        echo "some html fetched through ajax";
+    }
+}
+[/code]
