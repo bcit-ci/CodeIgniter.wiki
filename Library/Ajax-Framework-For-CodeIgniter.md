@@ -10,7 +10,7 @@ New Download Location:
 [b]Download here[/b]
 [quote]
 [b]Current Version 4.2[/b] AJAXFW4.2_4CI_1.6.zip 
-https://sourceforge.net/projects/cjax/files/CodeIgnater/
+[url]https://sourceforge.net/projects/cjax/files/CodeIgnater/[/url]
 
 Latest Preview: 5.0-Beta3 AJAXFW_4CI_5.0-Beta3.zip
 [/quote]
@@ -19,7 +19,7 @@ Latest Preview: 5.0-Beta3 AJAXFW_4CI_5.0-Beta3.zip
 [quote]
 [b]Current Version 4.2[/b] AJAXFW4.2_4CI_1.6.zip 
 
-http://code.google.com/p/ajax-framework-for-codeigniter/downloads/list
+[url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/list[/url]
 
 [b]Latest Preview: 5.0-Beta3[/b] AJAXFW_4CI_5.0-Beta3.zip
 [/quote]
