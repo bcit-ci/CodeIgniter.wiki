@@ -25,7 +25,11 @@ What’s new on YATS 1.1.3:
 - Included a shared asset folder
 PS: thanks to [url=http://www.codeigniter.com/forums/member/805/]John[/url] for providing the ideas for this release.
 
-[b]Download [url=http://www.codeigniter.com/wiki/File:yats-113.zip/]yats-113.zip[/url][/b]
+What’s new on YATS 1.1.4:
+- License changed to BSD License
+- Other small fixes
+ 
+[b]Download [url=http://www.codeigniter.com/wiki/File:yats-114.zip/]yats-114.zip[/url][/b]
 
 [b][url="http://svn.mariomariani.net/yats/"]Subversion repository[/url][/b]
 
@@ -37,7 +41,7 @@ To get YATS up and running is quite easy, just a few steps, and you'll be runnin
 
 1. Uncompress the downloaded file on your desktop and open the folder
 2. Copy the folder application to your CI folder (if you're on a mac you'll have to copy the files individually)
-3. Copy the assets folder called layout to your CI folder 
+3. Copy the assets folder to your CI folder along with system
 
 [b]Configuring[/b]
 
