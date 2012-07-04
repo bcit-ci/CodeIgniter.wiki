@@ -9,7 +9,7 @@ I have a small fix to make validation class more flexible.
 [/code]
 
 In this case validation class is not really helpful as we can declare as a rule 
-filed for the first level array. What if you want to have n level array ?
+just field in the first level array. What if you want to have n level array ?
 
 [b]TO DO:[/b]
 
@@ -70,5 +70,27 @@ var $_inputdata            = array();
         {
             $this->_rules[$key] = $val;
         }
+    }
+[/code]
+
+[b]Sample : [/b]
+
+[code]
+...
+&lt;form&gt;
+    &lt;input type="text" name="search[query]"&gt;
+&lt;/form&gt;
+...
+[/code]
+
+[code]
+    $rules['search,query']  = "required"; 
+    // You can add n level array i.e. $rules['level1,level2,level3,level4,...']
+    // what will be in fact $_POST['level1']['level2']['level3']['level4'][...]
+    
+    $this->CI->validation->set_rules($rules);
+        
+    if ($this->CI->validation->run() !== FALSE) {
+         echo 'OK';
     }
 [/code]
