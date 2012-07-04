@@ -43,7 +43,7 @@ class View
     
     public function __construct($file = NULL, $data = NULL) /* assign a template & data */
     {
-        $this->layout = (is_array($file)) ? array_shift($file) : $file;
+        $this->layout = (is_array($file)) ? $file['layout'] : $file;
         if (is_array($data)) $this->set($data);
     }
        
