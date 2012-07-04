@@ -140,4 +140,41 @@ function view($name)
 
 That's right - you can use [b]find_by_[i]fieldname[/i]()[/b] to query your data using any field name you want! (Actually there are probably encoding issues, or at the very least you'd want to prevent the use of spaces or special characters in the [b]name[/b] field, but the principle is sound.)
 
+With both of the above [b]view()[/b] functions, the View file you load would look something like this:
+
+[code]
+<h1>&lt;?= $page->title ?&gt;</h1>
+
+&lt;?= auto_typography($page->content) ?&gt;
+[/code]
+
+[h3]Retrieving and displaying Relationships[/h3]
+
+Let's modify the above example to include the name of the author(s) of the page. Remembering what we said earlier about relationships between tables, we know that there is a table named [b]pages_people[/b] that contains the relationships between all of the pages and people in the database. But how do we write a complicated MySQL JOIN query to find the right data? With ActiveRecord, we don't need to:
+
+[code]
+function view($name)
+{
+    $data['page'] = $this->Page->find_by_name($name);
+    $data['page']->fetch_related_people('person');
+    $this->load->view('single_page', $data);
+}
+[/code]
+
+And now in our view file:
+
+[code]
+<h1>&lt;?= $page->title ?&gt;</h1>
+
+&lt;?= auto_typography($page->content) ?&gt;
+
+<p>Authors: &lt;?php
+foreach ($page->people as $person):
+    echo $person->first_name . ' ' . $person->last_name . ', ';
+endforeach;
+?&gt;</p>
+[/code]
+
+With one additional line, we have retrieved an array of [b]Person[/b] objects representing all the people linked to the current page. (NB: The [b]fetch_related_[i]objecttype[/i]()[/b] method only needs an argument if the singular of the object cannot be divined from the plural.)
+
 __PAGE UNDER CONSTRUCTION__
