@@ -6,7 +6,7 @@
 INTRODUCTION/BACKGROUND
 PHP5 core now includes the SQLite (file-based) database and PDO (PHP Data Objects) database interface layer.
 
-SQLite is an open-source, embedded, relational database.  SQLite is written in C and is less than 1/4 Meg in size (the whole SQLite RDBMS 'engine' fits nicely in memory).  SQLite is bullet fast (yes, faster than mySQL or PostgreSQL - until queries grow complex enough to benefit from a query optimizer).  A temporary SQLite database can even be used in memory (and forgotten, afterwards) - very PHP-like.  
+SQLite is an open-source, embedded, relational database.  SQLite is written in C and is less than 1/4 Meg in size (the whole SQLite RDBMS 'engine' fits nicely in memory).  SQLite is bullet fast (yes, faster than mySQL or PostgreSQL - until queries grow complex enough to benefit from a query optimizer).  A temporary SQLite database can even be used in memory and left for garbage collection with the calling script - very PHP-like.  
 
 Embedded means that SQLite is intertwined in the host application process (PHP in our case) that calls it; embedded also means that there's no networking (configuration) required.  SQLite was designed for embedded use (by D Richard Hipp at General Dynamics for Navy guided missile destroyers); therefore, no user names, passwords or groups are involved, either.
 
