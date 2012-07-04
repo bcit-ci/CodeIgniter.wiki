@@ -1,3 +1,5 @@
+[url=http://www.4webby.com/freakauth/][[Image:FreakAuth_logo.jpg]][/url]
+
 Well guys, after long... here we go!
 
 I released an advanced alpha version of [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testing.
