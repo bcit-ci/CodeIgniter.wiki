@@ -123,3 +123,5 @@ if ( ! function_exists('readfile_chunked'))
 /* End of file MY_download_helper.php */
 /* Location: ./application/helpers/MY_download_helper.php */
 [/code]
+
+Use it like: force_download('test.txt', './uploads/test.txt');
