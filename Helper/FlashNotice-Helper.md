@@ -1,7 +1,7 @@
 [[Category:Helpers]]
+[[File:FlashNotice_v1.0.zip]]
 
 [[Image:FlashNoticePreview.png]]
-[[File:FlashNotice_v1.0.zip]]
 
 Time for me to contribute back to the community! So here's my first attempt...
 
@@ -32,3 +32,5 @@ I included an example of javascript code to utilize the close buttons on the box
 Hope some people find it useful.
 
 As is, it's PHP5 only, since I used some things like private and static methods...sorry PHP4'ers!
+
+[[File:FlashNotice_v1.0.zip]]
