@@ -1,5 +1,5 @@
 [[Category::helpers]]
-<h1>YAYparser - Yet Another YAML parser</h1>
+<h2>YAYparser - Yet Another YAML parser</h2>
 
 YAYparser is a regular expression driven YAML parser that is aimed to be small and easy to use.
 
@@ -13,7 +13,7 @@ YAYparser is a regular expression driven YAML parser that is aimed to be small a
 - Supports [short, list, format]
 - Good performance (a bit faster than Spyc)
 
-<h4>Disadvantages</h4>
+<h3>Disadvantages</h3>
 
 - Does not support tags, currently
 - Does not support spaces in keys
