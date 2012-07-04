@@ -7,19 +7,16 @@ The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] we
 
 [h3]Installation[/h3]
 
-Download & unzip [url=http://lab.rotsen.be/php/ci/formdate011.zip]formdate.php[/url] and put it in your apps scripts folder.
-
-[i]Unoffical fix: [url=http://ibex.pl/ci/formdate.phps]formdate.php[/url]
-- fixes bug when selecting '0' hour, minute or second
-- fixes bug when leading is on and selecting hour, minute or second between 1 and 9
-by Maciek Kus - please send comments to forum thread - link above
-[/i]
-
+<ul>
+<li>Download & unzip [url=http://lab.rotsen.be/php/ci/formdate012.zip]formdate.php[/url].</li>
+<li>Put the init_formdate.php in your apps init folder. Create an init folder if it doesn’t exist.</li>
+<li>Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.</li>
+</ul>
 
 [h3]Example[/h3]
 
 Load and instanciate in controller
-[code]$this->load->script('formdate');
+[code]$this->load->library('formdate');
 $formdate = new FormDate();[/code]
 
 Set options
