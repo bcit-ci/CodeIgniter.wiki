@@ -1,4 +1,4 @@
-[[Category:Library::Template Engines]] | [[Category:Library::External]]
+[[Category:Library::Template Engine]] | [[Category:Library::External]]
 
 This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
 [h3]Source[/h3]
