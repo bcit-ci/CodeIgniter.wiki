@@ -246,8 +246,8 @@ There are two ways to create a new record - the first is to instantiate the obje
 
 [code]
 $me = new Person();
-$me->first_name = 'Matthew';
-$me->last_name = 'Pennell';
+$me->first_name = 'Butch';
+$me->last_name = 'Cassidy';
 $me->save();
 [/code]
 
@@ -255,8 +255,8 @@ The second way to create a new record is to pass an array of data to the [b]crea
 
 [code]
 $data = array(
-    'first_name' => 'Matthew',
-    'last_name' => 'Pennell'
+    'first_name' => 'Sundance',
+    'last_name' => 'Kid'
 );
 $this->Person->create($data);
 [code]
@@ -277,10 +277,14 @@ Finally, you may be wondering how to create a relationship between different obj
 
 [code]
 $pages = $this->Page->find(ALL);
-$me = $this->Person->find_by_first_name('Matthew');
+$me = $this->Person->find_by_first_name('Buddy');
 foreach ($pages as $page)
 {
     $me->create_relationship($page);
 }
 echo "Hooray! I wrote everything!";
 [/code]
+
+[h3]Summary[/h3]
+
+Most functions accept a few other arguments too - the class is fully commented, so have a look at the code to see what else ActiveRecord can do.
