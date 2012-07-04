@@ -333,7 +333,7 @@ function set_userdata_item($key, $value, $remember = false)
 [code]
 &lt;?php
 
-$obj &= get_instance();
+$obj =& get_instance();
 
 /*
 |--------------------------------------------------------------------------
