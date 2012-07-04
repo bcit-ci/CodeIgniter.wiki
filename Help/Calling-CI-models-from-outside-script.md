@@ -247,6 +247,7 @@ require_once(APPPATH . "/models/foo_model.php");
 $foo = new Foo_model();
 $foo->_assign_libraries(); /* you need this, it assigns all the "controller" libraries to the model's $this so stuff like $this->db works as expected */
 
+// hmm, just thought of something, instead of the above 3 commands, you can just do $CI->load->model("foo_model"); but it's a bit more restrictive
 // call function
 print "<pre>";
 print_r($foo->getFooDataset(47, 'bobo'));
