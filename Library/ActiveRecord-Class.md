@@ -92,4 +92,40 @@ class Person extends ActiveRecord {
 
 The only difference is that we need to hardcode the table name instead of extrapolating it from the class name.
 
+[h3]Using an ActiveRecord model in your Controller[/h3]
+
+Now that we have created models to represent our pages and people, let's use them in a controller. Our application will be a simple wiki, where there are multiple pages which have been created by multiple people. Firstly, let's setup our basic controller template:
+
+[code]
+&lt;?php
+
+class Wiki extends Controller {
+
+    function __construct()
+    {
+        parent::Controller();
+        $Page =& $this->load->model('Page');
+        $Person =& $this->load->model('Person');
+    }
+    
+    function index()
+    {
+        echo "Welcome to my wiki!";
+    }
+}
+?&gt;
+[/code]
+
+Fairly straightforward so far, but note that we have created instances of our two models as global variables inside our controller. They will now be available within our functions.
+
+The most basic functionality we need is to be able to view a page - we'll assume that the URL structure we want is [b]/wiki/view/123[/b], where "123" is the id of the page we want to see:
+
+[code]
+function view($id)
+{
+    $data['page'] = $this->Page->find($id);
+    $this->load->view('single_page', $data);
+}
+[/code]
+
 __PAGE UNDER CONSTRUCTION__
