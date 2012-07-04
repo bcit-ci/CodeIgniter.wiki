@@ -1,12 +1,12 @@
-[b]Current version:[/b] [[File:Matchbox-RC1.zip | RC1]]
+[b]Current version:[/b] [[File:Matchbox-RC2.zip | RC2]]
 [b]Forum Thread:[/b] [url]http://codeigniter.com/forums/viewthread/128084/[/url]
-[b]Last update:[/b] 2009-09-02
+[b]Last update:[/b] 2009-09-18
 
 Matchbox is a set of extended libraries that lets you organize your application in small components (modules). These modules have several advantages, the main one being portability. Modules are stored in their own folders and so they can be reused in other applications or shared between users by copying just that one folder.
 
 [h2]Installation[/h2]
 If you can run CodeIgniter, you've already met the server requirements, thus all you have to do is download and unzip the latest version of Matchbox right into your application directory.
-[[File:Matchbox-RC1.zip | Download Matchbox RC1]]
+[[File:Matchbox-RC2.zip | Download Matchbox RC2]]
 
 To test your installation, open up your browser and test the uri [b]http://yoursite.com/pathto/index.php/matchbox/[/b].
 
