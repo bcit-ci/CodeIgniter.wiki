@@ -29,6 +29,4 @@ I'd just comment out the existing line, as this is a somewhat temporary fix.
 Test your connection -- you should be good to go.
 
 See this forum post for more clarification:
-http://codeigniter.com/forums/viewthread/70698/
-
-A final note -- If at all possible, get away from archaic MySQL 4.0, as it was be no longer supported my
+[url=http://codeigniter.com/forums/viewthread/70698/]http://codeigniter.com/forums/viewthread/70698[/url]
