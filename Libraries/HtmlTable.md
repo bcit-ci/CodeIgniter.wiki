@@ -294,14 +294,7 @@ class MY_Table extends CI_Table {
        return;
      }
 
-    $this->temp = $this->_default_template();
-    foreach (array_keys($this->temp) as $val)
-    {
-      if ( ! isset($this->template[$val]))
-      {
-        $this->template[$val] = $this->temp[$val];
-      }
-    }
+     $this->template += $this->_default_template();
    }
 
   // --------------------------------------------------------------------
