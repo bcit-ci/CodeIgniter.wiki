@@ -1,6 +1,3 @@
-[[Category:Authorization]]
-
-[[Category:Libraries::Authorization]]
 An authenication library from systemsos (Version 1.0) working
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -58,3 +55,5 @@ class RA_Auth
 }
 ?&gt;
 [/code]
+
+[[Category:Libraries::Authorization]]
