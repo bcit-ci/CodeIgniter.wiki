@@ -11,4 +11,4 @@ url.rewrite-once = (
 
 So http://example.com/index.php/controller/action may be accessed via http://example.com/controller/action
 
-You should place with rule into lighttpd.conf.
+You should place the rule into lighttpd.conf.
