@@ -11,7 +11,7 @@ The XML library is an XML parser. It currently has limited features, and is more
 
 [code]$this->load->library('xml');
 if ($this->xml->load('data/forms/login')) { // Relative to APPPATH, ".xml" appended
-  print_r($this->xml->parse);
+  print_r($this->xml->parse());
 }
 [/code]
 
