@@ -40,6 +40,7 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [color=inherited;clear:both;display:block][/color]
 
 [h3]Policies and guidelines[/h3]
+[http://www.mustuniversity.com/ Online University]
 If you would like to contribute to the wiki, please start by reading the [[Getting Started]] page.  Only registered members can contribute, so if you don't have an account yet, please sign up by using the links at the top of the page.
 
 {embed="Legal:copyrights"}
