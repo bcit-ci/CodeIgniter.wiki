@@ -40,4 +40,4 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 
 I will add download to wiki upload files soon.
 
-<a href="http://www.okadadesign.no/blog/">Shin</a>
+<a href="http://www.okadadesign.no/blog/"> Shin </a>
