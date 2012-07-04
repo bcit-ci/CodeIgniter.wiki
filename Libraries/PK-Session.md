@@ -85,8 +85,8 @@ class MY_Session extends CI_Session {
 &lt;input type="checkbox" name="remember_me" id="remember" value="true" /&gt;
 [/code]
 
-   * In your controller, call create_cookie_monster
+   * In your controller, call cookie_monster
 
 [code]
-    $this->session->create_cookie_monster($this->input->post('remember_me') ? FALSE : TRUE);
+    $this->session->cookie_monster($this->input->post('remember_me') ? FALSE : TRUE);
 [/code]
