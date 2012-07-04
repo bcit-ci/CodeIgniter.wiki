@@ -79,7 +79,7 @@ Class Testajax Extends Controller
     function test_function($number) 
     {
               $objResponse = new xajaxResponse();
-          $objResponse->addAssign("SomeElementId","innerHTML", "Xjax is working. Lets add: ".($number+3));
+          $objResponse->addAssign("SomeElementId","innerHTML", "Xajax is working. Lets add: ".($number+3));
                   return $objResponse->getXML();
     }
     function index() 
