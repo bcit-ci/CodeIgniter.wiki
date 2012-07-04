@@ -1,7 +1,7 @@
 [[Category:Helper::Form]]
 [[Category:Helper::Table]]
-[[Category:Form]]
-[[Category:Table]]
+[[Category::Form]]
+[[Category::Table]]
 
 How about not having to create any tables around forms anymore?
 
