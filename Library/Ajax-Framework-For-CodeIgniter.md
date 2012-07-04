@@ -169,7 +169,7 @@ To initialize the JavaScript library included with Cjax,  have the <b>$ajax</b> 
 
 As of version 5.0-beta, By default the minified version of cjax.js is invoked, but you can change that by passing false in the init function, eg:  $ajax->init(false), then the full version would be used.
 
-OR - a work around for that -
+- OR - a work around for using init() function -
 
 Simply include file in the head of your HTML document:
 [code]cjax/core/js/cjax-[version].min.js[/code]
