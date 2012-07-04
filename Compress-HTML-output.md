@@ -20,8 +20,7 @@ $CI->output->set_output($buffer);
 $CI->output->_display();
 [/code]
 
-Works with CI caching mechanism (the compressed HTML is cached).
-
+Compatible with CI caching mechanism (compressed HTML is cached).
 
 Same thing but with HTML Tidy (PHP 5 only):
 
@@ -43,6 +42,6 @@ $CI->output->set_output($buffer);
 $CI->output->_display();
 [/code]
 
-Source: [url]http://maestric.com/en/doc/php/codeigniter_compress_html[/url]
+Reference: [url]http://maestric.com/en/doc/php/codeigniter_compress_html[/url]
 
 Jérôme Jaglale
