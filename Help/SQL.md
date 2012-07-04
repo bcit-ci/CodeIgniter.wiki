@@ -11,6 +11,9 @@ This page is where we should be able to point those people, and hopefully reduce
 [b]Basic trouble-shooting[/b]
 * [i]Something is going wrong[/i]
 
+[b]Complex trouble-shooting[/b]
+* [i]How do I limit the memory usage?[/i]
+
 [b]SELECT queries[/b]
 * [i]How do I see the raw SQL query that AR is generating?[/i]
 * [i]How do I do a COUNT('foo') using AR?[/i]
@@ -37,6 +40,23 @@ In general, the process is simple:
  [b]1[/b]. Confirm what SQL is actually being passed to your database (see the [url="/wiki/FAQ"]FAQ[/url] for how to do this)
  [b]2[/b]. Replicate the SQL using a native interface (eg. the MySQL CLI) to determine where the problem lies
 
+
+
+
+
+
+
+[h2]Complex trouble-shooting[/h2]
+
+[h3]How do I limit the memory usage?[/h3]
+You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as [b]INSERTs[/b]) do not return a database object, so you can't free() them.  With [i]very many[/i] INSERTs this can really bite you, as CI defaults to saving all your queries.
+
+An [i]undocumented[/i] CI feature is available to turn this off:
+[code]
+$this->db->save_queries = false;
+[/code]
+
+There may be performance (caching) issues associated with disabling this across the board - ie. caution and experimentation is indicated.
 
 
 
