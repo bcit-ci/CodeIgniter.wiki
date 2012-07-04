@@ -1,4 +1,4 @@
-[[Category:Applications]]
+[[Category:Contributions::Applications]]
 
 I have created a URL Redirecting service using CodeIgniter 1.7.1.  If you are interested in the source, let me know and I will post the controllers and models.
 
