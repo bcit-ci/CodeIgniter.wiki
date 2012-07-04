@@ -4,14 +4,14 @@ This is a small template class that I am currently using on a university project
 
 [h2]Setup[/h2]
 
-1. Create [b]Template.php[/b] in [b]application/libraries[/b] and copy the source below.
+Open [b]config/autoload.php[/b] and add [[template]] as shown below.
 
-2. Open [b]config/autoload.php[/b] and add [[template]] as shown below.
+
 [code]$autoload['libraries'] = array('template');[/code]
 
 [h2]Source[/h2]
 
-[h4]Template.php[/h4]
+[h4]application/libraries/Template.php[/h4]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
