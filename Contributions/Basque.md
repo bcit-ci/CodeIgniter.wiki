@@ -8,4 +8,9 @@
 None available.
 [/quote]
 
+[b]Tags[/b]
+Euskera
+Euskara
+ISO 639-1 Code: eu
+
 [[Category:Contributions::Languages]]
