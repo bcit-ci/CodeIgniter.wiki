@@ -61,6 +61,28 @@ And I will generate the routes and language-files automaticaly. Later more on th
 [/code]
 
 
+[b]application/languages/dutch/urls_lang.php[/b]
+
+[code]
+
+$lang['url_forum'] = "prikbord";
+$lang['url_general'] = "algemeen";
+
+[/code]
+
+
+[b]application/languages/dutch/urls_lang.php[/b]
+
+[code]
+
+$lang['url_forum'] = "forum";
+$lang['url_general'] = "general";
+
+[/code]
+
+When you begin coding the line "url_forum" without url_ is the same as text "forum". But later in your project when the line is used everywhere you can still change the text by simply change it in the language-file.
+
+
 [b]application/helper/i18n_helper.php[/b]
 
 [code]
