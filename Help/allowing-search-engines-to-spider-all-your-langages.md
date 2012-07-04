@@ -28,6 +28,6 @@ and
 $config['index_page'] = "index_".$config['language'].".php";[/code]
 in system/application/config/config.php
 
-Now, if you'd like, change your index.php page to have a page that links to any or all of your new files.
+Now, if you'd like, change your index.php page to have a page that links to any or all of your new files. This page can create a cookie for the visitor's next visits. You may also want to add links to other languages in your header file so one can still see other available languages. What you do with this from here on is your's.
 
-Hope this helps someone.
+Hope this helps someone somewhere.
