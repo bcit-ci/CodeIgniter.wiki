@@ -1,3 +1,4 @@
+[[Category:Helper]]
 [[Category:Helpers]]
 [[File:FlashNotice_v1.0.zip]]
 
