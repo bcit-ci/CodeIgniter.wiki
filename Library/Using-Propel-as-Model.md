@@ -32,43 +32,65 @@ As a short overview I'll give a short example as you'd could need for an authent
 
 <database name="auth" defaultIdMethod="native">
     <table name="identity" description="Identity Table">
-        <column name="identity_id" type="integer" primaryKey="true" autoIncrement="true" required="true" description="Identity Id"/>
-        <column name="username" type="varchar" size="255" required="true" description="Username"/>
-        <column name="password" type="varchar" size="255" required="true" description="Password"/>
-        <column name="email" type="varchar" size="255" required="true" description="E-Mail"/>
-        <column name="created" type="timestamp" required="true" description="when the account was created"/>
-        <column name="changed" type="timestamp" required="true" description="when the account was last changed"/>
-        <column name="activated" type="boolean" required="true" description="is the account activated"/>
-        <column name="locked" type="integer" required="true" description="determines whether the account is locked, and why"/>
+        <column name="identity_id" type="integer" primaryKey="true"
+          autoIncrement="true" required="true" description="Identity Id"/>
+        <column name="username" type="varchar" size="255" required="true"
+          description="Username"/>
+        <column name="password" type="varchar" size="255" required="true"
+          description="Password"/>
+        <column name="email" type="varchar" size="255" required="true"
+          description="E-Mail"/>
+        <column name="created" type="timestamp" required="true"
+          description="when the account was created"/>
+        <column name="changed" type="timestamp" required="true"
+          description="when the account was last changed"/>
+        <column name="activated" type="boolean" required="true"
+          description="is the account activated"/>
+        <column name="locked" type="integer" required="true"
+          description="determines whether the account is locked, and why"/>
     </table>
     
     <table name="activations" description="Activation Table">
-        <column name="activation_id" type="integer" required="true" primaryKey="true" description="Activation Id"/>
-        <column name="identity_id" type="integer" required="true" description="associated identity Id"/>
-        <column name="activationcode" type="varchar" size="255" required="true" description="Activation code"/>
-        <column name="created" type="timestamp" required="true" description="when the activation request was generated"/>
+        <column name="activation_id" type="integer" required="true"
+          primaryKey="true" description="Activation Id"/>
+        <column name="identity_id" type="integer" required="true"
+          description="associated identity Id"/>
+        <column name="activationcode" type="varchar" size="255" required="true"
+          description="Activation code"/>
+        <column name="created" type="timestamp" required="true"
+          description="when the activation request was generated"/>
         <foreign-key foreignTable="identity">
             <reference local="identity_id" foreign="identity_id"/>
         </foreign-key>
     </table>
 
     <table name="permissions" description="Permission Table">
-        <column name="permission_id" type="integer" required="true" primaryKey="true" description="Permission Id"/>
-        <column name="parent_id" type="integer" required="true" description="parent permission id"/>
-        <column name="permissionname" type="varchar" size="255" required="true" description="Permissionname"/>
-        <column name="created" type="timestamp" required="true" description="when the permission was created"/>
+        <column name="permission_id" type="integer" required="true"
+          primaryKey="true" description="Permission Id"/>
+        <column name="parent_id" type="integer" required="true"
+          description="parent permission id"/>
+        <column name="permissionname" type="varchar" size="255" required="true"
+          description="Permissionname"/>
+        <column name="created" type="timestamp" required="true"
+          description="when the permission was created"/>
     </table>
 
     <table name="roles" description="Role Table">
-        <column name="role_id" type="integer" required="true" primaryKey="true" description="Role Id"/>
-        <column name="parent_id" type="integer" required="true" description="parent role id"/>
-        <column name="rolename" type="varchar" size="255" required="true" description="Rolename"/>
-        <column name="created" type="timestamp" required="true" description="when the role was created"/>
+        <column name="role_id" type="integer" required="true" primaryKey="true"
+          description="Role Id"/>
+        <column name="parent_id" type="integer" required="true"
+          description="parent role id"/>
+        <column name="rolename" type="varchar" size="255" required="true"
+          description="Rolename"/>
+        <column name="created" type="timestamp" required="true"
+          description="when the role was created"/>
     </table>
 
     <table name="roles_permissions" description="Roles-Permission Mapping Table">
-        <column name="role_id" type="integer" required="true" primaryKey="true" description="Role Id"/>
-        <column name="permission_id" type="integer" required="true" primaryKey="true" description="Permission id"/>
+        <column name="role_id" type="integer" required="true" primaryKey="true"
+          description="Role Id"/>
+        <column name="permission_id" type="integer" required="true"
+          primaryKey="true" description="Permission id"/>
         <foreign-key foreignTable="permissions">
             <reference local="permission_id" foreign="permission_id"/>
         </foreign-key>
