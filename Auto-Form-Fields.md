@@ -4,7 +4,7 @@ As of right now this only supports MySQL, but by no means is it a finished produ
 
 IMPORTANT: The helper currently expects bridge tables (for many-to-many relationships) to end in "_bridge". So, for users_movies, the bridge table should be called users_movies_bridge.  I'm not saying this is the best naming convention, it's just what I happen to use.
 
-Sample database tables (used in example usage below)
+Sample database tables (used in example usage below):
 [code]
 
 CREATE TABLE IF NOT EXISTS `users` (
