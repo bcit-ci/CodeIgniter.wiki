@@ -352,7 +352,7 @@ graphtest.php
  ?&gt;
 [/code]
 
-6) Create the new file placed in view directory, for output purpose with the following contents:
+6) Create the new file named graph_index.php, place in view directory, for output purpose with the following contents:
 
 graph_index.php
 
