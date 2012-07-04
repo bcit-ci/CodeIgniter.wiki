@@ -5,7 +5,7 @@ Create a new file named .htaccess and put it in your web directory
     RewriteBase /
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^(.*)$ /index.php/$1 [L]
+    RewriteRule ^(.*)$ index.php/$1 [L]
 </IfModule>
 
 Notes for Windows User:
@@ -38,6 +38,6 @@ RewriteCond %{REQUEST_FILENAME} !-d
 [/code]
 Same as above, but we test for directory existence.
 [code]
-RewriteRule ^(.*)$ /index.php/$1 [L]
+RewriteRule ^(.*)$ index.php/$1 [L]
 [/code]
 If RewriteCond conditions are met, this rule will be applied. It inserts index.php before the requested URI. The $1 represents the part of string enclosed by parentheses in left expression. The [L] means that this rule is the last one if rule is applied (thus stopping rewriting).
