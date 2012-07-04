@@ -29,4 +29,6 @@ function openidverify()
 
 [[File:openidrpx-0.91.zip]]
 
+Forum thread: [url]http://codeigniter.com/forums/viewthread/126012/[/url]
+
 [i]NOTE: The library requires CURL to work.[/i]
