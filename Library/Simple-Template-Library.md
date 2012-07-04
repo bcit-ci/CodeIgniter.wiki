@@ -55,7 +55,7 @@ class Template {
     {
         $this->CI =& get_instance();
         
-        // Load views into var array
+        // Load views into tpl array
         foreach($view as $key => $file)
         {
             $tpl[$key] = $this->CI->load->view($file, NULL, TRUE);
@@ -152,4 +152,4 @@ $this->template->load('main', $partials, $data);
 [/code]
 [[Main]] in the above code is the Master Template file in which parse tags should be placed.
 [[Partials]] is view array.
-[[Data]] acts like called a view.
+[[Data]] passes array data just like a view call.
