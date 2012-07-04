@@ -41,4 +41,8 @@ Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/4511
 
 
 
-Small Note $this->load->helper('file'); needed if you use write_file&#40;&#41;above.
+Small Note 
+{code]$this->load->helper('file'); [/code]
+
+
+needed if you use [code]write_file&#40;&#41;[/code] above.
