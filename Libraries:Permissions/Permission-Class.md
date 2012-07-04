@@ -24,7 +24,7 @@ The SQL is at the bottom of the page. You will need this.
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 *    Permission Class
-*    COPYRIGHT (C) 2008 2009 Haloweb Ltd
+*    COPYRIGHT (C) 2008-2009 Haloweb Ltd
 *    http://www.haloweb.co.uk/blog/
 *
 *    Version:    0.9.1
