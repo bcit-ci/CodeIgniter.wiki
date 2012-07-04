@@ -21,7 +21,7 @@ class MY_Profiler extends CI_Profiler
         
 // START JQueryLoad        
 // Remove if you load Jquery else where 
-            $output = '[removed][removed]';
+            $output = '&lt;script type="text/javascript" src=""&gt;&lt;/script&gt;';
 // End JQueryLoad
             $i_currentDIV = rand(10,99).substr(md5($_SERVER["REQUEST_URI"]),0,6);
             $output .= "<div id='debugTrace".$i_currentDIV."X' style='position:absolute;top:0px;left:0px;width:20px;height:30px;border:#FFFFEB solid 2px;filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#80000000,endColorstr=#10000000);background: rgba(135, 135, 135, 0.6);color:red;z-index:9999;'>";
