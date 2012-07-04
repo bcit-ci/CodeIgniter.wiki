@@ -1,6 +1,6 @@
 [[Category:Help::TipsAndTricks]]
-[[Category:Helper::Table]]
-[[Category::Table]]
+[[Category:Helper]]
+[[Category:Table]]
 I feel we don't have enough sample code so here is one from me on how to get stuff from the database and feed it in to a table:
 [code]
     function index()
