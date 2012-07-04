@@ -12,11 +12,9 @@ This page is where we should be able to point those people, and hopefully reduce
 * [i]How do I see the raw SQL query that AR is generating?[/i]
 * [i]How do I do a COUNT('foo') using AR?[/i]
 * [i]How do I emulate a [b]BETWEEN[/b] clause using AR?[/i]
-* [i]placeholder[/i]
 
 [b]INSERT queries[/b]
 * [i]How do I find out the ID of the row I just inserted?[/i]
-* [i]placeholder[/i]
 
 [b]UPDATE queries[/b]
 * [i]How can I tell if an UPDATE was successful, or how many rows were updated?[/i]
@@ -104,9 +102,7 @@ $x = $this->db->affected_rows();
 [/code]
 
 Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] provides some cautionary words for MySQL users.  Specifically:
-[quote]
-[i]
-"When using UPDATE, MySQL will not update columns where the new value is the same as the old value. This creates the possibility that mysql_affected_rows() may not actually equal the number of rows matched, only the number of rows that were literally affected by the query."
+[quote][i]"When using UPDATE, MySQL will not update columns where the new value is the same as the old value. This creates the possibility that mysql_affected_rows() may not actually equal the number of rows matched, only the number of rows that were literally affected by the query."
 [/i]
 [/quote]
 
