@@ -1,6 +1,6 @@
 after integrating a few different forums with CI via FAL and CI_Auth, and realizing that there was literally nothing released as far as forum native in CI...i decided to try and start one. it's by no means finished, i've just been writing other code for like a month straight and wanted to release it before i go on hiatus in case anyone wanted to extend to it or critique my coding style. 
 
-a live version can be found [url=http://chris.markup2go.com/devbox/forums]here[/url]
+a live version can be found [url=http://fr.it.am/forums]here[/url]
 
 registration is open if you would like to test it out as some functionality requires you to be logged in. it requires e-mail verification, and the avatar, signature and profile information can be updated if you click a username from any of the links for a thread/post, and use the "update profile info" link.
 
