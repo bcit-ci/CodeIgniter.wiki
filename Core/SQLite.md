@@ -19,10 +19,11 @@ In Linux or Unix operating systems, you must build SQLite as a shared extension,
 
 More information can be found at [url]http://us.php.net/manual/en/sqlite.installation.php[/url].
 
+[h3] Getting Started [/h3]
 Create a /sqlite/ subdirectory, as in: 
 [code] CodeIgniter/system/database/sqlite/ [/code] 
 
-Open your [pre]system/application/config/database.php[/pre] file for editing.
+Open your [strong]system/application/config/database.php[/strong] file for editing.
 
 You only need to define two things here, the database filename and the database driver:
 [pre]
@@ -43,6 +44,7 @@ $db['default']['dbcollat'] = "utf8_general_ci";
 SQLite databases do not require username/password/host.
 And you also do not have to create the file first, but instead it will create it automatically if it doesn't exist.
 
+[h3] File Permissions [/h3]
 You <strong>MUST</strong> ensure that PHP has proper read/write permissions to that directory or else it will cause errors.  
 I recommend using 774 for Linux or g+w and change the group to the correct user.
 In Ubuntu, the group is <strong>www-data</strong> and you would use this:
