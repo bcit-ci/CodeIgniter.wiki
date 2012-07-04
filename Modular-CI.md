@@ -23,7 +23,7 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 The new Module library can be loaded from inside your controller, like any other library:
 [code]$this->load->library('module', array('path' => 'modules') );[/code]
 
-You can pass a config array to the library to define the location of your modules. This path is relative to your application directory. You can also use a configuration file for this purpose.
+You can pass a config array to the library to define the location of your modules. This path is relative to your application document root directory (the directory that holds your index.php file). You can also use a configuration file for this purpose.
 
 You can also load the Module library via the autoload config file. If you do, you have to use a configuration file to inform the library of the location of your modules:
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
