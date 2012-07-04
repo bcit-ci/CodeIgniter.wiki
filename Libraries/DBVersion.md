@@ -31,6 +31,7 @@ DBVersion is a database versioning tool, used to keep track of database changes.
 </dbversion>
 [/code]
 [b]4.[/b] Save the XML file together with the sql dump.
+
 [b]5.[/b] Check out the configuration file for the CIDBVersion library, point it to the XML file and make sure you have a DB user that can ALTER, CREATE and DROP.
 
 [b]6.[/b] Execute a Dry run of the library, testing what the sql output looks like. Here's an example (from a controller) how to run it:
