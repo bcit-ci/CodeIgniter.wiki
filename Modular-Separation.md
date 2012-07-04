@@ -22,20 +22,9 @@ You should be able to take any CodeIgniter application and place it into a modul
 
 [h3]Module Directory Structure[/h3]
 [[Image:hmvc_structure.gif]]
-
-[h3]But that sounds like...[/h3]
-
-[url=/wiki/Modular_Extensions_-_HMVC/]Modular Extensions (HMVC)[/url] or [url=/wiki/Matchbox/]Matchbox[/url]. The two systems offer similar features but are not as up to date as Modular Separation.
-
-Modular Extensions is an older system that maintains support for PHP 4 and allows controllers to be called between each other. This is a feature that is very useful in certain situations but more often than not just confuses new CodeIgniter developers who over-use this memory-hungry feature instead of just placing shared logic into libraries. 
-
-Modular Separation drops PHP 4 support and adds many awesome new features not available in ME such as $route['404'] routing for your errors, multiple module locations and more.
-
-Matchbox is a great system but also maintains support for PHP 4 and uses additional $this->load->module_xxxx() calls which break standard CodeIgniter practices. Modular Separation uses $this->load->xxxx('module/item') instead.
-
 [h3]Download[/h3]
 
-CodeIgniter 1.7.x - 2.0-dev: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v2.3.zip]v2.3[/url]
+The repository is gone, but you can use [url=http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc]Modular Extensions 5.3[/url] to run the exact same codebase.
 
 [h3]Discuss[/h3]
 
