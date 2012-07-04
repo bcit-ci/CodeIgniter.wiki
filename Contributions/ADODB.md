@@ -10,7 +10,7 @@ I really like some of the features in it, [url=http://phplens.com/lens/adodb/doc
 
 1. Grab ADODB from [url=http://sourceforge.net/project/showfiles.php?group_id=42718]http://sourceforge.net/project/showfiles.php?group_id=42718[/url]
 2. Unzip to system/application/libraries/adodb/
-3. Optionally apply [[ConfigSectionsPatch]] (as of CI 1.3.3, this is not included), otherwise you'll have to create a valid config/adodb.php or you'll get a CI error.
+3. Optionally apply [[ConfigLoadPatch]] (as of CI 1.3.3, this is not included), otherwise you'll have to create a valid config/adodb.php or you'll get a CI error (if you apply the patch, ADOdb will be able to detect that config/adodb.php doesn't exist and instead read your config/database.php file).
 4. Add the following to system/application/init/init_adodb.php:
 
 [code]
@@ -22,6 +22,8 @@ if (!function_exists('_init_adodb_library')) {
         $debug = false;
         
         // try to load config/adodb.php
+        // extra parameter comes from patch at http://www.codeigniter.com/wiki/ConfigLoadPatch/
+        // without this patch, if config/adodb.php doesn't exist, CI will display a fatal error.
         if ($ci->config->load('adodb',true)) {
             $cfg = $ci->config->item('adodb');
             if (isset($cfg['dsn'])) {
