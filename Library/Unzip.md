@@ -4,7 +4,7 @@ This class allows programmer to easily unzip files on the fly. The origial class
 [h3]Requirements:[/h3]
 This class requires extension ZLib Enabled. It is default for most site hosts around the world, and for the PHP Win32 dist.
 
-[[usage]]
+[h3]usage[/h3]
 Simply load the class like any other CI library
 
 [code]
