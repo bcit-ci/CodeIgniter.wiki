@@ -9,7 +9,7 @@ this very useful tool is your Image Manager. It is possible to upload, view, edi
 <br>
 [[Image:xinha2.jpg]]
 <br> 
-Useing it in Code Igniter is very easy, but it is necessary to edit some lines of the code of the original tool.
+Using it in Code Igniter is very easy, but it is necessary to edit some lines of the code of the original tool.
 
 [b]First[/b], download the code from [url=http://xinha.python-hosting.com/]Xinha web site[/url] and copy the xinha folder in the root of Code Igniter, as
 
