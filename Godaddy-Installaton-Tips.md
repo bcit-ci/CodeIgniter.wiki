@@ -24,6 +24,3 @@ You should now be able to access everything as such:
 The .htaccess file must be in Unix LF only style. If you use Notepad or Wordpad and upload an .htaccess file in CR/LF style it won't work.
 
 Hope this is helpful.
-
-NOTE: many people have issues getting various 'GoDaddy fixes' to work. This is most likely due to the fact that GoDaddy only processes new htaccess files once every hour. Existing htaccess files are processed immediately:
-[code]Changes made to an existing .htaccess file will be seen immediately. When a new .htaccess file is created or an existing .htaccess file is deleted, however, these changes will not be seen until the htaccess cache is cleared. This occurs every hour.[/code]
