@@ -6,10 +6,10 @@ This is a solution for people that are looking for a way to keep associated mode
 [h2]Installation[/h2]
 First of all you should go ahead and grab yourself a copy of the [b]MY_Loader[/b] and [b]MY_Router[/b] files.
 
-[h3]Current version[/h3]
+[b]Current version[/b]
 [[File:Modular_Separation_2.1.zip | Modular Separation 2.1]]
 
-[h3]Previous versions[/h3]
+[b]Previous versions[/b]
 [[File:Modular_Separation.zip | Modular Separation 2.0]]
 
 When you are done grabbing, you should place both files in your [i]/application/libraries/[/i] folder.
