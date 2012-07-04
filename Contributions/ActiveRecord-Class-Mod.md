@@ -1,50 +1,79 @@
-This page describes a modified version of the great [[ActiveRecord_Class]] library.
+This page describes a heavily modified version of the great [[ActiveRecord_Class]] library. Please note that some of the methods and functionality of the original are deprecated. Also, the original library was trying to replicate Ruby on Rails' look'n'feel. This is no longer the case with this mod.
 
-[b]Updated on 05 Nov 2007.[/b]
+[b]Last updated on 10 Nov 2007.[/b] Warning! Some method names were changed.
 
-[h3]Modifications made[/h3]
+[h3]Three modifiers to rule all queries[/h3]
 
-[h4]No caching[/h4]
-The discover_table_columns() method and all caching logic were ditched. 
+This library introduces the concept of query modifiers. Basically, a query modifier is a method you can chain to modify the result of any find*() method call. To better explain this we need an example application.
 
-Why? First of all, CI has a nice $this->db->list_fields('table_name') method which does the same in a cross-database-implementation way. Secondly, there is a $query->list_fields() method which returns an array of field names from your query object without making any additional queries. 
+Let's pretend we are developing a simple book management system for a library. The system will track books and their authors. Each book title and author are stored as separate records in two tables: [b]books[/b] and [b]authors[/b]. A book can have multiple authors, that is why we've got a [b]authors_books[/b] relationship table. Also, a book belongs to a genre.
 
-All in all, performance-wise you save one file read and lose one "SHOW COLUMNS FROM..." query for each table you [b].save()[/b] or [b].update()[/b], but not [b].create()[/b] or [b]find_*()[/b][/b]. 
-
-Some hacky benchmarking's shown no difference, but the library got cleaner and there is no more "OMG, I changed my DB structure, but the old one stuck in the cache, and I forgot about that!"
-
-[h4]No eval&#40;&#41;'s[/h4]
-All [b]eval&#40;&#41;[/b] statements were removed from the code. They were only slowing things and making the source hard to read.
-
-[h4]New functionality[/h4]
-A new method was added: [b]join_related()[/b] which JOINs all tables this one [i]belongs_to[/i]. 
-
-For instance, let us imaging we have a people and groups tables. Each person belongs to a group. People table has three columns '[i]id[/i]','[i]group_id[/i]' and '[i]name[/i]', while groups table has '[i]id[/i]' and '[i]name[/i]'. You need to make a list of all people in the system and their group names.
-
-You person model will look like this:
-[code]class Person extends ActiveRecord
+We create tree models:
+[code]class Book extends ActiveRecord
 {
     function __construct ()
     {
         parent::ActiveRecord();
-        $this->_class_name = strtolower(get_class($this));
-        $this->_table = 'people';
-        $this->_belongs_to = array('groups');
+        $this->_has_and_blongs_to_many = array('authors');
+        $this->_blongs_to = array('genres');
+    }
+}[/code]
+[code]class Author extends ActiveRecord
+{
+    function __construct ()
+    {
+        parent::ActiveRecord();
+        $this->_has_and_blongs_to_many = array('books');
+    }
+}[/code]
+[code]class Genre extends ActiveRecord
+{
+    function __construct ()
+    {
+        parent::ActiveRecord();
+        $this->_has_many = array('books');
     }
 }[/code]
 
-   Then somewhere in you controller:
-[code]$this->load->model('person');
-$this->join_related();
-$data['people'] = $this->person->find(ALL);[/code]
+[h4]Joining related[/h4]
+Let's imaging we need to list all books in the database by specify their name and genre. There is nothing simpler:
+[code]$this->load->model('book');
+$books = $this->book->joining_genres->find_all();
+echo '<ul>'
+foreach($books as $book)
+    echo '<li>'.$book->name.' ('.$book->genre_name.')</li>';
+echo '</ul>'[/code]
+If you have more than one table you table [b]belongs_to[/b] instead of joining_*() each table you can use joining_related() method.
 
-   And, finally, your view:
-[code]<ul>
-&lt;?php foreach($people as $person): ?&gt;
-  <li>&lt;?= $person->name ?&gt; (&lt;?= $person->group_name ?&gt;)</li>
-&lt;?php endforeach; ?&gt;
-<ul>[/code]
+[h4]Counting related[/h4]
+OK, you've got you list. You will probably need a list of all genres to navigate it (i.e. filter the list). It's simple:
+[code]$this->load->model('genre');
+$genres = $this->book->counting_books->find_all();
+echo '<ul>'
+foreach($genres as $genre)
+    echo '<li>'.$genre->name.' ('.$genre->num_books.')</li>';
+echo '</ul>'[/code]
+
+[h4]Concatenating related[/h4]
+Let us enhance the first example. We are going to display all book's authors now. Previously, we need to call fetch_related_authors() for each foreach iteration, which is not wise performance wise.
+[code]$this->load->model('book');
+$books = $this->book->joining_genres->concatenating_authors('name')->find_all();
+echo '<ul>'
+foreach($books as $book)
+    echo '<li>'.$book->name.' by '.$book->authors. ('.$book->genre_name.')</li>';
+echo '</ul>'[/code]
+
+[h3]Other notable changed[/h3]
+
+[h4]No caching for now[/h4]
+The discover_table_columns() method and all caching logic were ditched. Some hacky benchmarking's shown no difference, but the library got cleaner and there is no more "OMG, I changed my DB structure, but the old one stuck in the cache, and I forgot about that!"
+
+[h4]Find can only find[/h4]
+Which in plain English means you cannot add SQL clauses via some find*() method attribute. For filtering (i.e. where clauses) use filtering() and searching() query modifiers. These are simple wrappers for CI's Active record where() and like() methods:
+[code]$this->book->filtering('year >',2006)->find_all();[/code]
+[code]$this->author->searching('name','John')->find_all();[/code]
+For other stuff use CI's database class methods.
 
 [h3]Download[/h3]
 
-[[File:ActiveRecord_Mod_v3.2.3.zip | Download Version 0.3.2.3 of this library]].
+[[File:ActiveRecord_Mod_v0.5.zip | Download Version 0.5 of this library]].
