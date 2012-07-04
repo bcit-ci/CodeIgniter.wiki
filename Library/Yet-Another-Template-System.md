@@ -173,7 +173,7 @@ Example:
 Instead of writhing the following code...
 [code]&lt;script src="&lt;?=$settings['asset_script']?&gt;init.js" type="text/javascript"&gt;&lt;/script&gt;[/code]
 You'd simply write...
-[code]&lt;?script('init.js)?&gt;[/code] 
+[code]&lt;?script('init.js')?&gt;[/code] 
 
 [b]image()[/b]
 
