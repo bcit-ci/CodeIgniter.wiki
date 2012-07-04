@@ -47,6 +47,22 @@ And, more important, more secure!
 
 Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewthread/47679/]official forum[/url]!
 
+
+[b]FAQ[/b]
+**For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
+**For understanding how to customise your views, open the files in system/application/views/FreakAuth_light/template look at their content and try to understand it. 
+**[[Allowing users to access their profiles|http://codeigniter.com/forums/viewreply/234239/]]
+**[[Putting login in ever sidebar|http://codeigniter.com/forums/viewreply/232091/]]
+**[[Changing appearance|http://codeigniter.com/forums/viewreply/231810/]]
+**[[PHP4 Issues|http://codeigniter.com/forums/viewreply/231966/]]
+**[[Display a menu to only certain user groups|http://codeigniter.com/forums/viewreply/231712/]]
+**[[Untested user profile controller|http://codeigniter.com/forums/viewreply/231419/]]
+**[[Making your own login page|http://codeigniter.com/forums/viewreply/230359/]]
+**[[Session expiry problem (similar to my problem)|http://codeigniter.com/forums/viewreply/230059/]]
+**[[Possible captcha exploit and how to fix|http://codeigniter.com/forums/viewreply/229932/]]
+
+
+
 [b]COMMUNITY UPDATES (unstable)[/b]
 
 [[Unstable Updates]]
