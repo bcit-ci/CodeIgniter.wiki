@@ -4,7 +4,7 @@ Having just struggled with this issue myself, this seems to be the shortest path
 
 In config.php:
 [code]$config['index_page'] = "index.php?";
-$config['uri_protocol']    = "QUERY_STRING";[/code]
+$config['uri_protocol'] = "QUERY_STRING";[/code]
 
 You should now be able to access everything as such:
 [code]http://yourdomain.com/index.php?controller/action/etc[/code]
