@@ -9,7 +9,7 @@ Form Generation Class integrates the native form helper (with two added function
 
 [b]Core[/b]
 
-/application/config/form_generator.php - Config file. Allowed attributes for each input type and autovalidation.
+/application/config/form_generation.php - Config file. Allowed attributes for each input type and autovalidation.
 /application/libraries/Form_generation.php - The library itself.
 /application/libraries/MY_Validation.php - Extension for validation library. Allows Javascript validation and Validation for linked dropdowns.
 /helper/form_helper.php Native helper with two extra methods.
