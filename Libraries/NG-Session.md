@@ -83,12 +83,77 @@ flashdata($key)
 [/code]
 See the codeignitor documentation for more details.
 
+
+<h2>Example for an integration into an auth system</h2>
+Assumption: 
+$this->table_user: tablename of table that holds the users
+$this->field_user_id: name of the field that holds the user_id
+Note: Uses CI 1.6 activerecord syntax and PHP5 syntax 
+[code]
+    /**
+     * Validate login using credentials (typically email/password or username/password)
+     * On succuess it sets the user_id field in the session userdata and returns the user object
+     *
+     * @access    public
+     * @param    associative array example ('email'=>$email, 'password'=>dohash($password))
+     * @return    mixed boolean:false or object with user record
+     */
+    function login($where = array())
+    {
+        DebugBreak();
+        $query = $this->db->get_where($this->table_user, $where, 1, 0);
+
+        if ($query->num_rows != 1) return FALSE;
+
+        $row = $query->row();
+        $this->session->set_userdata('user_id', $row->{$this->field_user_id});
+
+        return $row;
+    }
+
+    /**
+     * Get user information of current logged in user or a specific user by id
+     *
+     * @access    public
+     * @param    int user_id, default = current session user_id
+     * @return    mixed boolean:false or object with user record
+     */
+    function get_user($id = FALSE)
+    {
+        if ($id === FALSE)
+        {
+            if (($id = $this->session->userdata('user_id')) === FALSE)
+            {
+                return FALSE;
+            }
+        }
+
+        $where = array(($this->table_user .'.' .$this->field_user_id) =>$id);
+        $query = $this->db->get_where($this->table_user, $where, 1, 0);
+
+        return ($query->num_rows() == 1) ? $query->row() : FALSE;
+    }
+
+
+    /**
+     * Logout current user
+     *
+     * No parameter. Logout is done by destroying the current user session.
+     *
+     * @access    public
+     * @return    void
+     */
+    function logout()
+    {
+        $this->session->sess_destroy();
+    }
+}
+
+[/code]
+
 <h2>Support</h2>
-Pls visit the codeignitor forum
-
-
-
-
+Pls visit the 
+[url=http://codeigniter.com/forums/viewthread/70541/]codeignitor forum [/url]
 
 
 [[Category:Session]]
