@@ -208,6 +208,9 @@ function generate_list($resource, $options, $template)
     // close the list with the list footer
     if ($options['level'] > 0 or $options['use_top_wrapper']) $output .= $options['template_foot'];
     
+    // remove any double "link"-s  -- IMPROVE THIS FIX, PREVENT FROM HAPPENING, happens at the end of a sublist when its last item is ignored
+    $output = str_replace($options['link'].$options['link'], $options['link'], $output);
+
     // ... and return the output
     return $output;
 }
