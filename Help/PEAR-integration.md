@@ -1,4 +1,4 @@
-[H1]This is a tutorial how to integrate PEAR into Codeigniter[/H1]
+[B]This is a tutorial how to integrate PEAR into Codeigniter[/B]
 author: Fabian Wesner
 
 [H2]What is PEAR?[/H2]
