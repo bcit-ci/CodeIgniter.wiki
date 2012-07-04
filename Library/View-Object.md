@@ -122,12 +122,13 @@ $this->view->set(array(              // set the view data
     'page'       => $page,        
 ));
 
-$this->view->load(array(             // load the page partials
-    'header'     => 'header',    
-    'menu'       => 'menu',
-    'content'    => 'admin/'.$page, 
-    'footer'     => 'footer',
-));
+$this->view->load('header','common/header'); // load the partial
+
+$this->view->menu = 'admin/menu'; // or load the partial like this
+
+$this->view->content = 'admin/'.$page;
+
+$this->view->load('footer', 'common/footer');
 
 $this->view->render();               // create the view or
 $example = $this->view->render(TRUE) // assign to a variable[/code]
