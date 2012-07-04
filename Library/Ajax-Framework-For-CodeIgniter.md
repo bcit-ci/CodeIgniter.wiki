@@ -32,7 +32,6 @@ To this point you are done, successfully installing and using Cjax, if the test 
 
 <h3>Ajax Framework Key Points</h3>
 
-
 * Lightweight > 100kb
 * 100% Ajax
 * Zero Configuration
@@ -48,7 +47,9 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * 5+ Years of Improvements and development growth
 * 50% PHP, 50% JavaScript
 * Docs+Samples+Demos+API Available
+* Clean Code and 100% OOP
 * Extendible (through plugins)
+
 
 <h3>Friendly URLS</h3>
 
