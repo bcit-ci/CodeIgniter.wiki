@@ -41,7 +41,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * Uses a combination of data services objects, xml/json
 * 5+ Years of Improvements and development growth
 
-This framework is an Ajax Framework on its own, integrated into CodeIgnater.
+This framework is one of a kind Ajax Framework, integrated into CodeIgnater.
 
 
 <h3>Friendly URLS</h3>
