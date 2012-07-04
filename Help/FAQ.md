@@ -54,3 +54,5 @@ A. You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://co
 
 A. As of 1.6.0 it does
 <strike>Because it doesn't work.  Use table aliases instead.</strike>
+
+[[Category:Help]]
