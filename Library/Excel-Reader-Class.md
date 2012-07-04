@@ -8,7 +8,8 @@ The library is made for CI 1.5 or newer and currently does not depend on any oth
 // Load the spreadsheet reader library
 $this->load->library('excel_reader');
 
-// Read the spreadsheet
+// Read the spreadsheet via a relative path to the document
+// for example $this->excel_reader->read('./uploads/file.xls');
 $this->excel_reader->read('path/to/file.xls');
 
 // Get the contents of the first worksheet
