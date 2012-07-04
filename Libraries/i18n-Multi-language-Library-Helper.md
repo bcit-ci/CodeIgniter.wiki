@@ -260,6 +260,54 @@ class MY_Language extends CI_Language {
     }
     
     // --------------------------------------------------------------------
+
+    /**
+     * Fetch a single line of text from the language array
+     * 
+     * Note: CI returns nothing (by default) if line for given language is 
+     * not found. Adding this function the default line language is given.
+     * If there is no default line found either then an english line is
+     * given if there is any else the line wrapped in brackets {}.
+     * There is also a new feature "param" introdused. This way you can add 
+     * stuff in the line return as well.
+     * 
+     * @access    public
+     * @param    string    $line     the language line
+     * @param    string
+     * @param    string
+     * @return    string
+     */
+    function line($line = '', $param = '')
+    {
+        if ($line == '') return "";
+        
+        if (isset($this->language[$line]))
+        {
+            $line = $this->language[$line];
+            
+            if ($param != '')
+            {
+                if (is_array($param))
+                {
+                    $line = vsprintf($line, $param);
+                }
+                else
+                {
+                    $line = sprintf($line, $param);
+                }
+            }
+        }
+        else
+        {
+            log_message('error', 'Language: unknown line [' . $line . '] in ' . $_SERVER['REQUEST_URI']);
+            
+            $line = "{" . $line . "}";
+        }
+        
+        return $line;
+    }
+    
+    // --------------------------------------------------------------------
     
     /**
      * Localize URL
