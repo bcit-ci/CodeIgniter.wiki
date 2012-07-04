@@ -1,0 +1,1 @@
+<a href="http://www.cibase.info">CI Base</a> is a CodeIgniter repository.
