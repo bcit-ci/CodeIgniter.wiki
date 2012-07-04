@@ -77,9 +77,8 @@ Of course all module controllers are accessible from the URL via module/controll
 However if you add the _remap() method to your controllers you can prevent unwanted access to them and redirect or flag an error as you like. 
  
 [h3]Download[/h3]
-Download new version 5.1: [[File:modular_extensions_5135.zip]]
+Download new version 5.1: [[File:modular_extensions_5136.zip]] (PHP5 only)
 Download version 4.2: [[File:modular_extensions_4206.zip]]
-[b]Note: Version 4.2 is not backward compatible with version 4.0[/b]
 
 [h3]Version 5.1[/h3]
 ME 5.1 has undergone some major changes in codebase, since version 4.2
