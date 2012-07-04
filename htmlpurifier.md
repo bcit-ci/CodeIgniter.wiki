@@ -4,7 +4,7 @@ Download the distribution. Look for the 'library' folder. Save in Application/pl
 [h4]CREDITS:[/h4]
 [b]Author: [url=http://pinoytech.org/]Thorpe Obazee[/url]
 
-The original PHPMailer package [url=http://htmlpurifier.org/]http://htmlpurifier.org/[/url][/b]
+The original HTML Purifier package [url=http://htmlpurifier.org/]http://htmlpurifier.org/[/url][/b]
 
 htmlpurifier_pi.php
 
