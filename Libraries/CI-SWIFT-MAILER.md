@@ -4,20 +4,20 @@ Anyway, this is my solution for using SWIFT MAILER library with CI.
 
 The attached files use SWIFT MAILER 2.1.17, but soon I'll upgrade the package in order to use version 3.0.1.
 
-The attached  package uses SWIFT MAILER for PHP5, but have a look at the files structure and substitute the files in the pligin, and in the my_classes folder with the version (PHP4 or PHP5) you wanna use.
+[b]The attached  package uses SWIFT MAILER for PHP5[/b], but have a look at the files structure and substitute the files in the pligin, and in the my_classes folder with the version (PHP4 or PHP5) you wanna use.
 
-RESOURCES:
+[b]RESOURCES:[/b]
 
-=> FORUM
+=> [url=http://www.codeigniter.com/forums/viewthread/3049/]FORUM[/url]
 
-=> official SWIFT MAILER WEBSITE
+=> official [url=http://www.swiftmailer.org/]SWIFT MAILER WEBSITE[/url]
 
-=> 4webby.com for tutorials
+=> [url=http://www.4webby.com/freakauth/]4webby.com[/url] for tutorials
 
-Author: Daniel Vecchiato (danfreak)
+
+[b]Author: Daniel Vecchiato (danfreak)
 website: http://www.4webby.com
-
-The original Swift Mailer package has been released by Chris Corbyn http://www.swiftmailer.org/
+The original Swift Mailer package has been released by Chris Corbyn http://www.swiftmailer.org/[/b]
 
 #
 * @license GNU Lesser General Public License
@@ -25,17 +25,17 @@ The original Swift Mailer package has been released by Chris Corbyn http://www.s
 */
 
 
-********************************************************************************
-*-------------------------------------------------------------------------------
-* REQUIREMENTS:
-*-------------------------------------------------------------------------------
+
+[b]-------------------------------------------------------------------------------
+ REQUIREMENTS:
+-------------------------------------------------------------------------------[/b]
 - CodeIgniter 1.5.1/1.5.2 (http://www.codeigniter.com/download.php)
 
 
-********************************************************************************
-*-------------------------------------------------------------------------------
-* INSTALLATION:       check out http://www.4webby.com/freakauth                  
-*-------------------------------------------------------------------------------
+
+[b]-------------------------------------------------------------------------------
+ INSTALLATION:                  
+-------------------------------------------------------------------------------[/b]
 1) unzip CI_SWIFT_MAILER.zip in a local folder
 
 2) copy the files INSIDE the folder CI_SWIFT_MAILER in your CodeIgniter
