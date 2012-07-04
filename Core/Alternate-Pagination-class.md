@@ -126,6 +126,8 @@ class Testpagination extends Controller {
 
 Here's the example view in [url=http://course-works.com/customized-paper]customized paper[/url], [http://customresearchpapers.co.uk/| academic writing] and [url=http://www.rushessay.com]custom essays[/url]  complete with example CSS, note how the current page is handled in the loop because you'll need to deal with this in your template or view. 
 
+[http://www.unitransservice.org | English Translations]
+
 [b]application/views/pgtest.php[/b]
 [code]&lt;html&gt;
  &lt;head&gt;
