@@ -97,7 +97,7 @@ class MY_Output extends CI_Output {
             break;
         }
     }
-
+}
 // END MY_Output Class
 
 /* End of file MY_Output.php */
