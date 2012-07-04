@@ -2,7 +2,7 @@
 
 
 Rapyd Components Library is a set of classes that can help you to develop applications in Code Igniter.
-Rapyd provide:
+Rapyd provides:
 
 
 
@@ -10,7 +10,7 @@ Rapyd provide:
 
     * It has lists, grids, tables
     * It has a theme/views system to standardize components layout
-    * A tag-based function-engine (for easily format field values ... "<substr><#body#>|0|100</substr>.. ")
+    * A tag-based function-engine (to easily format field values ... "<substr><#body#>|0|100</substr>.. ")
     * An easy way to paginate data (with CI helpers / libraries like uri and pagination)
 
 [b]Data Editing Components[/b]
@@ -32,7 +32,7 @@ Rapyd provide:
     * Rapyd auth class provide a simple acl support.
 tables: users, roles, permissions, roles_pemissions, users_permissions.
 It has also helpers (to be used in views) for each method.
-    * Some samples help you to build in 5 minuts password protected areas, or complex permission driven solutions. 
+    * Some samples help you to build password-protected areas in five minutes, or complex permission-driven solutions. 
 
 
 [[Image:components.gif]]
@@ -43,8 +43,8 @@ example of DataSet:
   
   $this->rapyd->load('dataset');
    
-   //salmple query: select * from articles where status = 'public';
-   //but it can work also with associative arrays (by passing a multidim. array as parameter)
+   //sample query: select * from articles where status = 'public';
+   //but it can also work with associative arrays (by passing a multidim. array as parameter)
 
    $dataset = new DataSet("articles");
    $dataset->db->where("status","public"); //db is areference to current CI Active Record
@@ -55,14 +55,14 @@ example of DataSet:
    $data["items"] = $dataset->data;
 
    //this is the navigator
-   //but thught $datagrid->parameter 
+   //but thought $datagrid->parameter (What does this mean?)
 
    $data["navigator"] = $dataset->navigator;
     
    $this->load->view('myview', $data);
 
-   //note: page offset can be autodetected by uri (it assume last segment if is numeric)
-   // or can be setted by uri_segment property (like CI pagination class)
+   // Note: page offset can be autodetected by uri (it assumes last segment if numeric)
+   // or can be set by uri_segment property (like CI pagination class)
 [/code]
 
 
@@ -73,8 +73,8 @@ example of DataGrid:
 
   $this->rapyd->load('datagrid');
 
-  //$mixed can be atable name, or a multidim. array, or null
-  //when it's null  the DataGrid use current AR  DB preset
+  //$mixed can be a table name, or a multidimensional array, or null
+  //When it's null,  the DataGrid uses current ActiveRecord DB preset
 
   $datagrid = new DataGrid('Datagrid Name', $mixed);
 
@@ -109,8 +109,8 @@ example of DataTable:
       This is the body number <substr><#body#>|5|100</substr>
     </div>'; 
 
-    //or you can use a partial view
-    //$datatable->cell_template = $this->load->view('repetable', null, true);
+    //Or you can use a partial view
+    //$datatable->cell_template = $this->load->view('repeatable', null, true);
 
     $datatable->build();
     
@@ -121,7 +121,7 @@ example of DataTable:
 [/code]
 
 
-example of integration of 2 components to build a filtered / sortable data grid
+Example of integrating two components to build a filtered / sortable data grid
 
 [code]
    
@@ -147,8 +147,8 @@ example of integration of 2 components to build a filtered / sortable data grid
     $data["crud"] = $filter->output . $grid->output;
 [/code]
 
-..and this is the main rapid component DataEdit,  that is a complete crud application to manage a record 
-Basically it extend the DataForm component to manage all editing actions/views
+..and this is the main Rapyd component, DataEdit,  that is a complete crud application to manage a record. 
+Basically it extends the DataForm component to manage all editing actions/views.
 
 [code]
     $this->rapyd->load("dataedit");
