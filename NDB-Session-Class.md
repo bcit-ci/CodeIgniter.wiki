@@ -22,6 +22,7 @@ Native Session makes good use of PHP’s native session handling abilities, but 
 - Drop-in replacement for CI’s Session library.
 - Config options and flash data are supported but not ession encryption.
 - When using with a database, only the session_id is stored in a cookie. Any other data is stored in the database (Nativly would be stored to server ).
+- Tested IE6, IE7, IE8, IE9, Firefox 4, Chrome
 - PHP5+
 
 [h2]Usage[/h2]
