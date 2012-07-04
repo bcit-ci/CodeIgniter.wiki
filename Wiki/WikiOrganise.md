@@ -48,7 +48,7 @@ Community
 [/quote]
 [h3]Examples[/h3]
 [h5]Library[/h5]
-Say we have a new Authorization library we categorize it like Library, Library::Community and Library::Community::Authorization
+Say we have a new Authorization library we categorize it like Library::Community::Authorization, which will automatically categories it under its parent categories.
 [h5]Core[/h5]
 [h3]Currently[/h3]
 I need to come back on this. I have already started doing many changes and fixing a few typos, formatting some code, categorizing entries as I go along...
