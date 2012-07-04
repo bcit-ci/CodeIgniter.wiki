@@ -1,4 +1,4 @@
-In the new Code Igniter th older plugin for generate captcha don't exist; i have simply transform this old plugin in a library:
+In the new Code Igniter the older plugin for generate captcha don't exist; i have simply transform this old plugin in a library:
 The code of captcha library
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -210,7 +210,7 @@ function create_captcha($data = '', $img_path = '', $img_url = '', $font_path = 
 
             if (($name + $expiration) < $now)
             {
-                @unlink&#40;$img_path.$filename&#41;;
+                @unlink&#40;$img_path.$filename&#41;
             }
         }
     }
