@@ -32,6 +32,7 @@ spl_autoload_register(array('Doctrine', 'autoload'));
 
 Doctrine_Manager::connection('mysql://root:root@127.0.0.1/test');
 Doctrine_Manager::getInstance()->setAttribute('model_loading', 'conservative');
+Doctrine_Manager::getInstance()->setAttribute(Doctrine::ATTR_VALIDATE, Doctrine::VALIDATE_ALL);
 [/code]
 
 This is pieced together from the sandbox example and uses the default MAMP database settings. You'll probably need to change at least the MySQL settings but possibly the paths as well. Additionally if you plan on using the CLI then you'll want to replace out all instances of `APPPATH` with the full path.
