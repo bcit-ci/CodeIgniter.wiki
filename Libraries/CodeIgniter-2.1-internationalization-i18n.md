@@ -318,6 +318,8 @@ site_url('css/styles.css');
 - Switch to another language:
 [code]anchor($this->lang->switch_uri('fr'),'Display current page in French');[/code]
 
+[h2]Further information and useful modifications[/h2]
+- [url=http://codeigniter.com/forums/viewthread/197965/#930928]Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"[/url]
 
 [[Category:Internationalization]]
 [[Category:Core::Language]]
