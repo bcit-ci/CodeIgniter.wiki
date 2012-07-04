@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+[url=http://tomcode.com/inside/codeigniter/zips/1.7.1_french_tomcode.zip]Version 1.7.0[/url] translated by tomcode
 [url=http://tomcode.com/inside/codeigniter/zips/1.7.0_french_tomcode.zip]Version 1.7.0[/url] translated by tomcode
 [url=metalking.net/CI_1.6.3_french_metalking.zip]Version 1.6.3[/url] translated by metalking (Note: html accents)
 [url=http://tomcode.com/inside/codeigniter/zips/1.6.3_french_tomcode.zip]Version 1.6.3[/url] translated by tomcode
