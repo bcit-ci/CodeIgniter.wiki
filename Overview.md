@@ -1,8 +1,8 @@
-[style=left" style="display:block;width:70%" id="][style=left" style="margin-right:1em" id="]
+[style=left" style="display:block;width:70%" id="]
 Libraries
 [[Library1]]
 [[Library2]]
-[/style][/style]
+[/style]
 
 [style=right" style="display:block;width:30%" id="]
 [[View Object]], this library provides you with a view object in which to build your page views from partials (blocks). The view object is available to controllers and models in your application to store data and add partials as needed.
