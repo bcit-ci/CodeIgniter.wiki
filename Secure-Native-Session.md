@@ -23,7 +23,8 @@ private text default '' not null
 
 [b]Reference[/b]
 [code]
-function system&#40;$item&#41;; // get CI standart session information
+function system&#40;$item&#41; // get CI standart session information
+function _sess_regenerate_allow() // you can override it for your regenerate allow
 function private_data($item) // get your private item
 function public_data($item) // get your public item
 function set_private_data($newdata,$newval) // set your private item with arguments as CI set_userdata
@@ -228,6 +229,14 @@ class CI_Session {
     }
     
     /**
+        class hook for override
+        fetch regenerate allow flag 
+    */
+    function _sess_regenerate_allow() {
+        return true;
+    }
+    
+    /**
         Update an existing sessio
     */
     function sess_update() {
@@ -236,7 +245,7 @@ class CI_Session {
         $update['last_activity'] = $this->now;
         
         // regenerate
-        if ($this->CI->config->item('sess_revalidate_id')) {
+        if ($this->CI->config->item('sess_revalidate_id') && $this->_sess_regenerate_allow()) {
             session_regenerate_id();
             // save new session id
             $this->userdata['session_id'] = $update['session_id'] = $this->session_id = session_id();
