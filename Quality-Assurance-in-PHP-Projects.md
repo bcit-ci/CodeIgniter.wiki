@@ -7,13 +7,3 @@ Situations of hard to maintain test code can have extremely negative outcomes fo
 Bad practices of Unit Testing manifest in so called "Test Smells". These are an early indicator of problems for long-run maintainability and utility of a project test suite. To constantly derive a benefit from Unit Tests, a commitment for high quality tests has to be made.
 
 This case study will discuss Unit Testing bad practices and well as Test Smells and gives hints on how to avoid them. For each test smell, examples are shown from well-known PHP Open Source projects. As a result, the reader should be aware of the possible pitfalls of Unit Testing and that any test code requires the same care that is put into production code.
-
---------------------------------------------------------------------
-
-<b>MORE ARTICLES LIKE THIS</b>
-
-PHP Programming Model - <a href="http:///">Ashresort.com</a>
-Web 2.0, Web Development, PHP Programming - <a href="http:///">Dmmbaldazotes</a>
-Php Programming hnd/hnc courses in North London - <a href="http:///">Superiorpapers.com</a>
-Famous Internet Programmer - <a href="http:///">Famousinternetprogrammer.com</a>
-Web Programming: Custom Site Development and Programming Outsourcing - <a href="http:///">Polepositionmarketing.com</a>
