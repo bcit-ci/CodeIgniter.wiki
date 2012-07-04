@@ -6,6 +6,19 @@ This is a template library that wraps around [url=http://www.tinybutstrong.com]T
 
 [b]application/init/init_tbswrapper.php[/b]
 [code]
+&lt;?php
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+if ( ! class_exists('Tbswrapper'))
+{
+     require_once(APPPATH.'libraries/tbswrapper'.EXT);
+}
+
+$obj =& get_instance();
+$obj->tbswrapper = new Tbswrapper();
+$obj->ci_is_loaded[] = 'tbswrapper';
+
+?&gt;
 [/code]
 
 [b]application/libraries/tbswrapper.php[/b]
