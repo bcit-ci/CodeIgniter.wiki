@@ -67,6 +67,7 @@ Here is the complete library. If you would rather download a copy you can do so 
 [url]http://jimdoescode.blogspot.com/2010/10/codeigniter-and-youtube-api-this-is.html[/url]
 
 [code]
+
 &lt;?php
 /**
  * This library was written exclusively for CodeIgniter, it is meant as an alternative
@@ -607,6 +608,7 @@ class youtube
 }
 // ./system/application/libraries
 ?&gt;
+
 [/code]
 
 EDIT: Updated the library to fix a bug with multi-chunked responses from youtube. Also added an API method to add a comment to a video.
