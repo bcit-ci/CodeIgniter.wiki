@@ -1,8 +1,3 @@
-[[Category:Libraries]]
-[[Category:Helper]]
-[[Category:Form]]
-[[Category:Table]]
-
 How about not having to create any tables around forms anymore?
 
 How to use it:
@@ -120,3 +115,8 @@ table.form {
 If you need help or even better have improvements let me know, please.
 I watch this thread:
 [url=http://codeigniter.com/forums/viewthread/48152/]Forum[/url]
+
+[[Category:Libraries]]
+[[Category:Helper]]
+[[Category:Form]]
+[[Category:Table]]
