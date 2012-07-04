@@ -5,7 +5,7 @@ This page is where we should be able to point those people, and hopefully reduce
 
 
 [b][color=green]SQL FAQ : Table of Contents[/color][/b]
-[color=grey][i](Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.[/color]
+[color=grey][i](Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)[/color]
 
 
 [b]SELECT queries[/b]
@@ -105,7 +105,9 @@ $x = $this->db->affected_rows();
 
 Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] provides some cautionary words for MySQL users.  Specifically:
 [quote]
+[i]
 "When using UPDATE, MySQL will not update columns where the new value is the same as the old value. This creates the possibility that mysql_affected_rows() may not actually equal the number of rows matched, only the number of rows that were literally affected by the query."
+[/i]
 [/quote]
 
 
