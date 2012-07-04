@@ -1,7 +1,7 @@
 [b]CodeIgniter language packs[/b]
 [quote]
-[url=http://www.filepanda.com/get/yldxxzk0/]CodeIgniter 1.5.4[/url] (Zacharias)
-[url=http://mirror.ordo.dk/codeigniter.com/danish_1.5.x.zip]CodeIgniter 1.5.x[/url] (daath)
+[url=http://www.filepanda.com/get/yldxxzk0/]Version 1.5.4[/url] translated by Zacharias
+[url=http://mirror.ordo.dk/codeigniter.com/danish_1.5.x.zip]Version 1.5.x[/url] translated by daath
 [/quote]
 
 [b]User Guide translations[/b]
