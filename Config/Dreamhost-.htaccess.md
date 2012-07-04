@@ -1,26 +1,18 @@
-[strong]Solution 1[/strong]
+[[Category:Config::Host]]
 
+[h3]Solution 1[/h3]
 Create a file called .htaccess, paste the following code into the document and upload to your server at the root web directory.
 
-[code]
-RewriteEngine on
+[code]RewriteEngine on
 RewriteCond $1 !^(index\.php|public|user_guide|robots\.txt)
-RewriteRule ^(.*)$ /index.php?/$1 [L]
-[/code]
+RewriteRule ^(.*)$ /index.php?/$1 [L][/code]
 
-
- NOTE: The previous solution also works for ICDSoft hosting.
-
-[strong]Solution 2[/strong]
-
+[b]NOTE: The previous solution also works for ICDSoft hosting.[/b]
+[h3]Solution 2[/h3]
 1. Open system/application/config/config.php
-
 2. Set [code]$config['index_page'] = ""; [/code]
-
 3. Set [code]$config['uri_protocol']    = "REQUEST_URI";[/code]
-
 4. Add this .htaccess file to your server root (or in the folder where your files are located). Be sure to change the RewriteBase to match your folder location:
-
 [code]<IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /rbs/
