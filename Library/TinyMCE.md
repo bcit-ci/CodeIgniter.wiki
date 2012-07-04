@@ -38,3 +38,4 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
         
     </scri+pt>
 [/code]
+[[Category:WYSIWIG]]
