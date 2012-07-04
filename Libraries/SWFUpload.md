@@ -10,7 +10,7 @@ In your controller, pass "Filedata" as the name value for the do_upload function
 $this->upload->do_upload('Filedata')
 [/code]
 
-In you mimes.php file, add 'application/octet-stream' for all allowed image formats 
+In your mimes.php file, add 'application/octet-stream' for all allowed image formats 
 
 [code]
 'gif'    =>    array('image/gif', 'application/octet-stream'),
