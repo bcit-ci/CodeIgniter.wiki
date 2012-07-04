@@ -2,7 +2,7 @@
 
 After having rewritten the same function for different controllers and only changing minor things within the function itself, I finally got round to creating a helperfunction that does the trick. This helper should be able to generate just about any list you might want, whether it be a UL, OL, <select>/<option>, table or a Script.aculo.us inPlaceCollectionEditor list.
 
-The helper is tested but not yet fully. And I will add more examples...
+The helper is tested but not yet fully. I created a thread in the forums, and added [url=http://codeigniter.com/forums/viewreply/490938/]some examples in the 3rd post[/url].
 
 This helper contains one function:
 [b][i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
@@ -140,6 +140,9 @@ function generate_list($resource, $options, $template)
                     $item_output = preg_replace('/\{SUBS\}/', $sublist, $item_output, 1);
                 }
             }
+            
+            // replace any leftover nonexisting {SUBS}
+            $item_output = preg_replace('/\{SUBS\}/', '', $item_output);
         }
         
         // check if any values were replaced, if not assume sublist, generate and continue
@@ -170,7 +173,7 @@ function generate_list($resource, $options, $template)
                     $replace_value = $ci->$function[1]->$function[0]($options['level'], $options['current_alternate']);
                     $item_output = preg_replace('/\{'.strtoupper($function[0]).'\}/', $replace_value, $item_output);
                 }
-                elseif (function_exists($function[0]))
+                elseif (function_exists($function[1]))
                 {
                     $replace_value = $function[0]($options['level'], $options['current_alternate']);
                     $item_output = preg_replace('/\{'.$function[0].'\}/', $replace_value, $item_output);    
