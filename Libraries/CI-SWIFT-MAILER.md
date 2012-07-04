@@ -23,33 +23,36 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 */
 
 
-
-[b]
--------------------------------------------------------------------------------
+[h2]
  REQUIREMENTS:
--------------------------------------------------------------------------------
-[/b]
+[/h2]
 
-- CodeIgniter 1.5.1/1.5.2 (http://www.codeigniter.com/download.php)
+- CodeIgniter 1.5.1/1.5.2
 
-
-
-[b]
--------------------------------------------------------------------------------
+[h2]
  INSTALLATION:                  
--------------------------------------------------------------------------------
-[/b]
+[/h2]
 
+[h3]
 1) download SWIFT MAILER from [url=http://www.swiftmailer.org/]SWIFT MAILER website[/url] 
     (choose PHP4 or PHP5 version according to your needs)
+[/h3]
 
+[h3]
 2) unzip Swift-X.0.X-phpX.zip in a local folder
+[/h3]
 
+[h3]
 3) create a folder called [b]my_classes[/b] in your [b]system/application[/b] directory
+[/h3]
 
+[h3]
 4) copy the files [b]INSIDE[/b] the folder [b]Swift-X.0.X-phpX/lib/[/b] in your [b]system/application/my_classes/ [/b]directory
+[/h3]
 
+[h3]
 5) enable hooks in your [b]application/config/config.php[/b] file
+[/h3]
 [code]
 /*
 |--------------------------------------------------------------------------
@@ -63,7 +66,9 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 $config['enable_hooks'] = TRUE;
 [/code]
 
+[h3]
 6) add the following lines in [b]application/config/config.php[/b]
+[/h3]
 [code]
 $hook['pre_controller'][] = array(
                                 'class'    => 'MyClasses',
@@ -73,7 +78,9 @@ $hook['pre_controller'][] = array(
                                 );
 [/code]
 
+[h3]
 7) in your [b]system/application/hooks/[/b] create a new file called [b]MyClasses.php[/b] with the following inside
+[/h3]
 
 [code]
 &lt;?php
@@ -88,7 +95,7 @@ class Myclasses
      */
     function index()
     {
-        //includes the directory application\my_classes\Swift\ 
+        //includes the directory application\my_classes\
         ini_set('include_path', ini_get('include_path').';'.BASEPATH.'application/my_classes/');
     }
 }
@@ -96,7 +103,10 @@ class Myclasses
 ?&gt;
 [/code]
 
+[h3]
 8) build a controller to test that every works fine ([url=http://www.swiftmailer.org/wikidocs/v3/basic]example taken here[/url])
+[/h3]
+
 [code]
 &lt;?php
 class Mail extends Controller 
@@ -128,7 +138,9 @@ class Mail extends Controller
 ?&gt;
 [/code]
 
+[h3]
 9) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
+[/h3]
 
 [b]IMPORTANT NOTICE: [/b]
 use the examples in the documentation, but change
@@ -146,7 +158,8 @@ require_once "Swift.php";
 require_once "Swift/Connection/SMTP.php";
 [/code]
 
+[h3]
 10) HAPPY CODING!
+[/h3]
 
 [[Category:Libraries::Email]]
-[[Category:Plugin::Swift Mailer]]
