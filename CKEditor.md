@@ -76,4 +76,5 @@ class CKEditor extends Controller {
 &lt;?php echo display_ckeditor($ckeditor); ?&gt;
 [/code]
 
-[url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]View the full tutorial[/url].
+[h3]More...[/h3]
+For more information or for feature request, please view [url=http://www.kromack.com/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
