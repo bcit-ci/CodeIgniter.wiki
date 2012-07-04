@@ -88,6 +88,7 @@ In your controllers, instead of using [i]$this->load->view(‘view_name’)[/i] 
 
 The following files are included as a part of the library. The paths shown are where the files should be placed within your project.
 
+[code]
 + public
   + images - the default image location
   + javascripts - the default javascript location
@@ -102,10 +103,10 @@ The following files are included as a part of the library. The paths shown are w
       - MY_URI.php: Extends the URI class to allow Ocular access to the default controller name.
       - Ocular.php: The main library. Takes care of rendering the pages in an intelligent way.
   + helpers
-    - ocular_helper.php: Provides functions that can be used within your views to add stylesheets,
-      images,  javascript, render partial views, and more. 
+    - ocular_helper.php: Provides functions that can be used within your views to add stylesheets, images, javascript, render partial views, and more. 
+[/code]
 
-ToDo
+[h4]ToDo[/h4]
 
     * Make the render function work with controllers that are in subdirectories.
     * Provide the option to remove comments and whitespace from stylesheets and javascripts.
