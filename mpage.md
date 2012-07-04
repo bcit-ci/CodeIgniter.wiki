@@ -53,6 +53,12 @@ lorem ipsom dolar is amet bla bla bla
 &lt;/body&gt;
 &lt;/html&gt;[/code]
 
+simple.php
+[code]
+<block=title>Page Title</block>
+<block=content>This is the content</block>
+[/code]
+
 If you don't know master page you can look at to google :P
 Finally sorry for my bad english
 Alpcan AYDIN - alpcanaydin1992@gmail.com
