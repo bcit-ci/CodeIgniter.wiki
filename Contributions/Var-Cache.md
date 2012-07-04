@@ -4,12 +4,12 @@ Here is the Var_cache Library. It is a very simple idea.  If there is some varia
 
 Here is a usage example:
 [code]
-if (!$count = $this->cached_vars->get_var('user_count')) {
+if (!$count = $this->var_cache->get_var('user_count')) {
     $query = $this->db->query("SELECT COUNT(*) AS count FROM my_users_tbl");
         
     $count = $query->row()->count;
             
-    $this->cached_vars->set_var('recipe_count',$count);
+    $this->var_cache->set_var('recipe_count',$count);
 }
 [/code]
 
