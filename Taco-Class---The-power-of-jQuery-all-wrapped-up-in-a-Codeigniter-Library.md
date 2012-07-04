@@ -13,6 +13,133 @@ What does this class do:
 
 This class simply generates an xml file that allows you to take control of your webpage.
 
+
+
+Where the magic happens
+
+[code] &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+/**
+* ----------------------------------------------------------------------------
+*
+* The Software shall be used for Good, not Evil... bad eval&#40;&#41;!
+*
+* THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+* SOFTWARE.
+*
+*/
+DEFINE('TACO_VERSION', 4.05&#41;;
+
+// --------------------------------------------------------------------    
+class Taco{
+
+    var $storage =  array();
+    
+    var $newline = "\r\n";
+    
+    var $xml_encode = 'ISO-8859-1';
+    
+    var $xml_vers = '1.0';
+    
+    var $html = FALSE;
+    
+    var $method = 'xml';
+    
+    var $illegals = array('&'=>'&amp;','&nbsp;' => '&#160;');
+
+// --------------------------------------------------------------------    
+    function taco()
+    {
+        log_message('message','Taco library started');
+    }    
+// --------------------------------------------------------------------            
+    function _san($string)
+    {
+        return strtr($string,$this->illegals);
+    }    
+// --------------------------------------------------------------------            
+    function _camel($string)
+    {    
+        if( strpos($string,'_') === FALSE )    return $string;    
+        $s = split('_', $string );
+        return strtolower( trim( $s[0] ) ). ucwords( strtolower( trim( $s[1] ) ) );
+    }    
+// --------------------------------------------------------------------    
+    function set($name = '', $attributes = NULL, $content = NULL)
+    {
+        if( is_string($attributes) and $attributes != '' )
+        {            
+            /*  */
+            switch(true)
+            {
+                /* self closing + css/class etc. etc. */
+                case( is_array($content) ):
+                
+                    foreach( $content as $arg1 => $arg2 ) 
+                    {
+                        $this->storage[] = '<'.$name.' select="'.$attributes.'" arg1="'.$this->_camel($arg1).'" arg2="'.$this->_camel($arg2).'" />';
+                    }        
+                    break;
+                /* single + show or class */
+                case( $content == 'fast'):
+                case( $content == 'slow' ):
+                case( $name == 'addClass' ):
+                case( $name == 'removeClass' ):
+                case( $name == 'toggleClass' ):                
+                    $this->storage[] = '<'.$name.' select="'.$attributes.'" arg1="'.$content.'" />';
+                    break;
+                /* self closing + special: eval */
+                case( ($name == 'eval' ) ):
+                    
+                    $this->storage[] = '<eval>&lt;![CDATA['.$attributes.']]></eval>';
+                    break;
+                /* content replace etc. etc. */
+                case( is_string($content) ):    
+                    
+                    $this->storage[] = '<'.$name.' select="'.$attributes.'">'.$this->_san($content). $this->newline .'</'.$name.'>';
+                    break;
+                
+                default:
+                    $this->storage[] = '<'.$name.' select="'.$attributes.'" arg1="'.$content.'" />';
+            }    
+        }
+    }
+// --------------------------------------------------------------------            
+    /*  */
+    function output()
+    {
+        $storage = $this->storage;
+        if($storage != '' and is_array($storage) and count($storage) > 0 )
+        {
+            $xmlString = '';
+            
+            foreach( $storage as $string )
+            {
+                $xmlString .= $this->newline . $string;
+            }
+           /* 
+            * Validation of xmldoc is not available in php4 as far as I can tell...
+            * But IE7 & FF3 have xml validating so check your generated docs with them.
+            */
+            if( $this->html == true )
+            {
+                header('Content-type: text/html;');
+            }
+            else
+            {
+                header('Content-type: text/'.$this->method.'; charset='.$this->xml_encode);    
+                echo '&lt;?xml version="'.$this->xml_vers.'" encoding="'.$this->xml_encode.'"?&gt;'.$this->newline;
+            }
+            echo '<taconite>'.$xmlString.$this->newline.'</taconite>';
+        }
+    }
+}/* &lt;!-- Taco --&gt;*/
+?&gt; [/code]
 For this to work you need the [url=http://jquery.com]JQUERY [/url]library and the Taconite library from [url=http://malsup.com/jquery/taconite]malsup.com[/url] added to your [VIEW] file.
 
 [b]The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.[/b]
