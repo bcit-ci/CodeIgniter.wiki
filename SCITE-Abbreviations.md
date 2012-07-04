@@ -23,3 +23,8 @@ radio=form_radio('name', 'value', $checked);
 submit=form_button('name','content');
 arwhere=$this->db->where('name', $name); 
 arget=$query = $this->db->get('table_name');
+
+Put above lines in Abbreviation File Options.
+To test: type 'newc' and Ctrl+B.
+
+Hope this help!
