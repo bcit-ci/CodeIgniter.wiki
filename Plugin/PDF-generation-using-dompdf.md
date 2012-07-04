@@ -3,7 +3,7 @@
 Well... its not so much of a plugin as a "how-to".  I've needed to be able to generate PDFs on the fly for the application I'm building.  I've played with [url=http://www.fpdf.org/]FPDF[/url] but found it the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they'd essentially need to learn a new language).  So then I tried [url=http://html2fpdf.sourceforge.net/]html2fpdf[/url] to create them on the fly from HTML pages.  I was very, very disappointed with its lack of support for simple HTML.  I then found [url=http://xhtml2pdf.mandragor.org/fr/index]xhtml2pdf[/url] and [url=http://user.it.uu.se/~jan/html2ps.html]html2ps[/url]... same thing.  Finally, I hit upon [url=http://www.digitaljunkies.ca/dompdf/]dompdf[/url].  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML.
 
 So here's how to implement it in your own project.
-1) Get a copy from [url=http://www.digitaljunkies.ca/dompdf/ ]http://www.digitaljunkies.ca/dompdf/[/url]
+1) Get a copy from [url=www.dompdf.com]www.dompdf.com[/url]
 
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/plugins/dompdf
 3) Create the plugin.  I've named it "to_pdf_pi.php"[code]
