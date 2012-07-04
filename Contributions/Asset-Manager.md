@@ -220,42 +220,36 @@ $this->load->library("assets");
  *  URL
  *  http://localhost/ci/assets/public/images/header.jpg
  */
-
 echo $this->assets->url("header.jpg");
 
 /*
  *  URL
  *  http://localhost/ci/assets/admin/images/header.gif
  */
-
 echo $this->assets->url("header.gif","admin");
 
 /*
  *  URL
  *  http://localhost/ci/assets/shared/images/header.css
  */
-
 echo $this->assets->url("style.css","shared");
 
 /*
  *  Image
  *  <img src="http://localhost/ci/assets/public/images/header.jpg" />
  */
-
 echo $this->assets->load("header.jpg");
 
 /*
  *  Image
  *  <img src="http://localhost/ci/assets/shared/images/header.png" />
  */
-
 echo $this->assets->load("header.png","shared");
 
 /*
  *  Image
  *  <img src="http://localhost/ci/assets/public/images/header.gif" border="0" class="img_class" />
  */
-
 echo $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_class"));
 
 /*
@@ -264,7 +258,6 @@ echo $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img
  *  &lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/public/style/' /&gt;
  *  &lt;link type='text/css' rel='stylesheet' href='http://localhost/ci/asset/css/shared/calendar/' /&gt;
  */
-
 $this->assets->load("style.css");
 $this->assets->load("calendar.css","shared");
 echo $this->assets->display_header_assets();
