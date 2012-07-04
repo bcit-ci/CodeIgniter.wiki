@@ -6,6 +6,8 @@ In config.php:
 [code]$config['index_page'] = "index.php?";
 $config['uri_protocol'] = "QUERY_STRING";[/code]
 
+[em]I've successfully implemented this on GoDaddy without using "index.php?" as the index page.  This is helpful when using anchor() in the URL helper to create links. Even with htaccess removing the index.php, anchor() will still put in what you have set as an index page.[/em]
+
 You should now be able to access everything as such:
 [code]http://yourdomain.com/index.php?controller/action/etc[/code]
 
