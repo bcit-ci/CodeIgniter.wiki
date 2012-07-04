@@ -34,7 +34,7 @@ echo $output;
 
 Also, the first View call must have [code]$output = [/code] before it. Then the View calls after the first one, have to have [code]$output .=[/code] before them.
 
-You can also, alternatively, pass the $output variable to the Output Class than CodeIgniter has (for caching or things like that), like so:
+You can also, alternatively, pass the $output variable to the Output Class that CodeIgniter has (for caching or things like that), like so:
 
 [code]
 $output  = $this->load->view('your_view', 'your_data');
