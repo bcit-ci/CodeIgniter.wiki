@@ -44,3 +44,40 @@ Example:
 [/code]
 
 Messages than sound more naturally. I believe this helps someone and it would by nice if something like this could be part of language class in standard CI distro.
+
+Other solution is to extend CI_Language class and replace the original line() method:
+[code]
+   /**
+     * Fetch a single line of text from the language array
+     * Replace argument placeholders with values
+     *
+     * Usage:
+     * # this msg is in your language file
+     * $lang['hello_key'] = "Hello %s, you are visitor number %d";
+     * ...
+     * $this->lang->load('hello_language_file_name','english');
+     * $msgvalues = array("Peter",21);
+     * $msg = $this->lang->line('hello_key', $msgvalues);     
+     *
+     * @access    public
+     * @param    string    the language line key
+     * @param    mixed    argument or array of arguments
+     * @return    string
+     */
+
+    function line( $line_key = '', $args = '' ) {
+        if ($line_key == '' OR ! isset($this->language[$line_key])) {
+            return FALSE;
+        }
+        $line_string = $this->language[$line_key];
+        if ($args == '') {
+            return $line_string;
+        }
+        else if (is_array($args)) {
+            return vsprintf($line_string, $args);
+        }
+        else {
+            return sprintf($line_string, $args);     
+        }
+    }
+[/code]
