@@ -120,3 +120,21 @@ function i18n_url ($item, $param = null)
 }
 
 [/code]
+
+1) i18n_url('forum')
+2) i18n_url('forum/general')
+3) i18n_url(array('forum','general'))
+
+In dutch produces same as:
+
+1) site_url('prikbord')
+2) site_url('prikbord/algemeen')
+3) site_url('prikbord/algemeen')
+
+In english produces same as:
+
+1) site_url('forum')
+2) site_url('forum/general')
+3) site_url('forum/general')
+
+If a "segment" does not exist, the name used to call the segment is used.
