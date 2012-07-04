@@ -1,5 +1,7 @@
 [b]Ocular Layout Library v0.10[/b]
 
+[[Category:Libraries:TEMPLATE ENGINES]]
+
 The Ocular Layout Library is a set of functions for the Code Igniter PHP framework. It is heavily inspired by the Rails ActionView functionality (and it’s associated helpers). It was designed with Code Igniter version 1.5.4 and PHP 5. No testing has been done to verify whether it works on PHP 4 or not.
 
 Here are a few of the features that it provides you, simply by installing the library.
