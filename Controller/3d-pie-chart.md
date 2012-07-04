@@ -33,7 +33,14 @@ This library is an implementation of the [url=http://www.peters1.dk/webtools/php
         $this->piechart->setFont('c:/wamp/www/classroombookings/tahoma.ttf', 9);
         $this->piechart->setLegend('round');
         $this->piechart->setData( array(14,5,11,10,20) );
-        $this->piechart->setLabels( array('Room 14', 'ICT Suite', 'Room 13', 'Study Centre', 'Technology Suite' ) );
+        $this->piechart->setLabels( array(
+        'Room 14',
+        'ICT Suite',
+        'Room 13',
+        'Study Centre',
+        'Technology Suite'
+    ) );
+
         // Save to file
         $hash = md5("report-pie-".$this->school_id);
         $this->piechart->Generate("webroot/images/reports/$hash.png");
