@@ -22,15 +22,27 @@ You have probably noticed that I do not prefix item names as recommended in the 
 /**
  * Internationalization helper
  * 
- * $Id: i18n_helper.php 139 2007-05-30 16:37:41Z Pierre-Jean $
+ * $Id: i18n_helper.php 193 2008-01-12 00:37:41Z Pierre-Jean $
  *  
  * @author        Pierre-Jean Turpeau
  * @link        n/a
  */
-function i18n($p_Item) {
+function i18n($p_Item, $p_Param = null) {
     $CI =& get_instance();
     $line = $CI->lang->line($p_Item);
-    return $line ? $line : $p_Item; 
+    if( $line == null ) {
+        log_message('error', 'i18n: unknown item ['.$p_Item.'] in '.$_SERVER['REQUEST_URI']);
+        $line = $p_Item;
+    }
+    if( $p_Param != null ) {
+        if( is_array($p_Param) ) {
+            return vsprintf($line, $p_Param);
+        } else {
+            return sprintf($line, $p_Param);
+        }
+    } else {
+        return $line;
+    }
 }
 ?&gt;[/code]
 
