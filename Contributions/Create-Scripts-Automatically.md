@@ -11,7 +11,7 @@ In the names of the scripts you can find the name of the table you are using.
 The zip file is a complete CodeIgniter project.
 Read the readme.txt for further instructions.
 
-The URL of the application is http://codeigniter.vanwijhecons.nl/downlaods/Formulieren_ci.zip
+The URL of the application is http://codeigniter.vanwijhecons.nl/downloads/Formulieren_ci.zip
 
 Much fun with it.
 
