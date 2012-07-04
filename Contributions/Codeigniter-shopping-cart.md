@@ -35,7 +35,8 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 
 
 <h2>Original code</h2>
-<a href="http://www.wrox.com/WileyCDA/Section/id-105001.html">
+<a href="http://www.wrox.com/WileyCDA/Section/id-105001.html">Wrox.com</a>
+
 <h2>Download</h2>
 
 I will add download to wiki upload files soon.
