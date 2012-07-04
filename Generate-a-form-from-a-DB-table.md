@@ -1,4 +1,4 @@
-As is this depends on [[XAJAX]] CI library.  If you just want to product forms based on DB tables then just use the "_formBuilder" function.  You only need to comment-out/remove on line of code for it to be independent.
+As is, this depends on [[XAJAX]] CI library.  If you just want to produce forms based on your DB tables then just use the "_formBuilder" function.  You only need to comment-out/remove one line of code for it to be independent.
 
 This code is released under the same license under which CI is released.
 
