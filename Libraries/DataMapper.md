@@ -1,6 +1,6 @@
 <p><img src="http://stensi.com/datamapper/images/datamapper.jpg" alt="DataMapper by stensi.com" /></p>
 
-<h2>DataMapper</h2>
+<h2>About</h2>
 
 <p>DataMapper is an <a href="http://en.wikipedia.org/wiki/Object-relational_mapping">Object Relational Mapper</a> written in <a href="http://php.net/">PHP</a> for <a href="http://codeigniter.com/">CodeIgniter</a>.  It is designed to map your Database tables into easy to work with objects, fully aware of the relationships between each other.</p>
 
