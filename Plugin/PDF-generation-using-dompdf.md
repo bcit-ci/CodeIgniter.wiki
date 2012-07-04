@@ -1,17 +1,16 @@
 [[Category:Plugin::Data Conversion]]
 
-Well... its not so much of a plugin as a "how-to".  I've needed to be able to generate PDFs on the fly for the application I'm building.  I've played with [url=http://www.fpdf.org/]FPDF[/url] but found it the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they'd essentially need to learn a new language).  So then I tried [url=http://html2fpdf.sourceforge.net/]html2fpdf[/url] to create them on the fly from HTML pages.  I was very, very disappointed with its lack of support for simple HTML.  I then found [url=http://xhtml2pdf.mandragor.org/fr/index]xhtml2pdf[/url] and [url=http://user.it.uu.se/~jan/html2ps.html]html2ps[/url]... same thing.  Finally, I hit upon [url=http://www.digitaljunkies.ca/dompdf/]dompdf[/url].  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML.
+Well... its not so much of a helper as a "how-to".  I've needed to be able to generate PDFs on the fly for the application I'm building.  I've played with [url=http://www.fpdf.org/]FPDF[/url] but found it the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they'd essentially need to learn a new language).  So then I tried [url=http://html2fpdf.sourceforge.net/]html2fpdf[/url] to create them on the fly from HTML pages.  I was very, very disappointed with its lack of support for simple HTML.  I then found [url=http://xhtml2pdf.mandragor.org/fr/index]xhtml2pdf[/url] and [url=http://user.it.uu.se/~jan/html2ps.html]html2ps[/url]... same thing.  Finally, I hit upon [url=http://www.digitaljunkies.ca/dompdf/]dompdf[/url].  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML.
 
 So here's how to implement it in your own project.
 1) Get a copy from [url=http://code.google.com/p/dompdf/]http://code.google.com/p/dompdf/[/url]
 
-2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/plugins/dompdf
-3) Create the plugin.  I've named it "to_pdf_pi.php"[code]
+2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/helpers/dompdf
+3) Create the plugin.  I've named it "dompdf_helper.php"[code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
-function pdf_create($html, $filename, $stream=TRUE) 
+function pdf_create($html, $filename='', $stream=TRUE) 
 {
     require_once("dompdf/dompdf_config.inc.php");
-    spl_autoload_register('DOMPDF_autoload');
     
     $dompdf = new DOMPDF();
     $dompdf->load_html($html);
@@ -19,9 +18,7 @@ function pdf_create($html, $filename, $stream=TRUE)
     if ($stream) {
         $dompdf->stream($filename.".pdf");
     } else {
-        $CI =& get_instance();
-        $CI->load->helper('file');
-        write_file&#40;"./invoices_temp/invoice_$filename.pdf", $dompdf->output(&#41;);
+        return $dompdf->output();
     }
 }
 ?&gt;
@@ -29,10 +26,14 @@ function pdf_create($html, $filename, $stream=TRUE)
 4) use it in your controllers like this[code]
 function pdf()
 {
-     $this->load->plugin('to_pdf');
+     $this->load->helper(array('dompdf', 'file'));
      // page info here, db calls, etc.     
      $html = $this->load->view('controller/viewfile', $data, true);
      pdf_create($html, 'filename');
+     or
+     $data = pdf_create($html, '', false);
+     write_file&#40;'name', $data&#41;;
+     //if you want to write it to disk and/or send it as an attachment    
 }
 [/code]
 [i]A few notes:[/i]
