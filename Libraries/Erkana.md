@@ -1,0 +1,1 @@
+Go to the Erkana forum post ([url=http://codeigniter.com/forums/viewthread/63423/]http://codeigniter.com/forums/viewthread/63423/[/url]) for now until someone decides to write up a page.
