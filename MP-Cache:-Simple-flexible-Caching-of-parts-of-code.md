@@ -46,7 +46,7 @@ Deletes the full cache if no $dirname is set. Deletes a subdirectory and everyth
 [b]INSTALLATION REQUIREMENTS[/b]
 - Just put the library code in a file [i]MP_Cache.php[/i] and put it in your [i]application/libraries[/i] directory.
 - You can load the library with [i]$this->load->library('MP_Cache')[/i]
-- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory. For example:[code]$config[‘mp_cache_dir’] = APPPATH.‘mp_cache/’;[/code]
+- You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory. For example:[code]$config['mp_cache_dir'] = APPPATH.'mp_cache/';[/code]
 
 [b]THE LIBRARY[/b]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
