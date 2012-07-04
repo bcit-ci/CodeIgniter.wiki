@@ -9,7 +9,7 @@ Check [url=http://codeigniter.com/wiki/Dreamhost_.htaccess/][/url], or [url=http
 [b]Safe mode problem with email[/b]
 Check this [url=http://codeigniter.com/forums/viewthread/47511/]thread[/url].
 
-[b]PHP Fatal error:  Call to undefined function get_instance() in .../system/libraries/Input.php on line 855 [b]
+[b]PHP Fatal error:  Call to undefined function get_instance() in .../system/libraries/Input.php on line 855 [/b]
 The simplest solution is around line 855 in input.php:
 function _html_entity_decode_callback($match)
     {
