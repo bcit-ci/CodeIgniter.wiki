@@ -1,3 +1,5 @@
+[[Category: Helpers]]
+
 [size=6]Introduction[/size]
 
 The purpose of the gravatar helper is to help you quickly and easily implement gravatars on your own website by constructing the Uniform Resource Identifier (URI) that is necessary to display the user's gravatar.
@@ -94,5 +96,3 @@ In turn, the results would be:
 Typically, you should use the examples above to construct an <IMG> element to display a user's gravatar like so:
 
 [code]<img src="&lt;?php echo gravatar( "you@domain.com" ); ?&gt;" alt="Gravatar">[/code]
-
-[[Category: Helpers]]
