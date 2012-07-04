@@ -26,7 +26,7 @@ function reduce_double_slashes($str)
 
 
 
-Just copy and paste the template below to add your own addition.
+[b]Just copy and paste the template below to add your own addition.[/b]
 
 ****************************************************************************************************
 [b][color=red]NOT ADDED[/color][/b] [b]system/REPLACE/REPLACE.php - line ??[/b]
