@@ -1,6 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
-[url=http://dl-web.dropbox.com/get/common/spanish_ci_1.7.2.rar?w=1aa52722]Versuon 1.7.2[/url] translated by ReyPM (aka ReynierPM)
+[url=http://dl-web.dropbox.com/get/common/spanish_ci_1.7.2.rar?w=1aa52722]Version 1.7.2[/url] translated by ReyPM (aka ReynierPM)
 [url=http://www.4shared.com/file/57477180/a1c0f41f/163_spanish.html]Version 1.6.3[/url] translated by Miguel Herrero
 [url=http://www.derekallard.com/img/post_resources/spanish_1_6_1.zip]Version 1.6.1[/url] translated by ReynierPM, fdog
 [url=http://www.derekallard.com/img/post_resources/spanish_1.5.x.zip]Version 1.5.x[/url] translated by ReynierPM
