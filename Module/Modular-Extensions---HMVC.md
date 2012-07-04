@@ -114,9 +114,8 @@ debug_in($any_object) or debug_in($any_array) will do a full dump on the subject
 If you debug_in() the CodeIgniter Core ($CI), you will get a page full of recursive arrays. This is not an issue because most of the recursions are only references back into $CI core objects.
  
 [h3]Issues[/h3]
-Do not place file named [b]MY_Controller[/b] to your application/libraries directory. This will cause CodeIgniter to bypass loading Modular Extensions and modules will not function. If you need to run methods in a base controller define them in another module controller and use the controller autoload functionality.
-Furthermore you are not allowed to call your module 'modules' as this will cause an error.
-
+Do not use the [b]MY_Controller[/b] extension in your application/libraries directory. This will cause CodeIgniter to bypass loading Modular Extensions and modules will not function. If you need to run methods in a base controller define them in another module controller and use the controller autoload functionality.
+ 
 [color=red][b]NOTE:[/b][/color]
 Do you get notices or error-messages? You might want to have a look at the wiki page 
 [[Modular Extensions - Notices and errors]] as well.
