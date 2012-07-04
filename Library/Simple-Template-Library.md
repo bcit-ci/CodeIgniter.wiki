@@ -19,11 +19,11 @@ This is a small template class that I am currently using on a university project
  *
  * Template View Parse Class
  *
- * @package        CodeIgniter
- * @subpackage    Libraries
+ * @package     CodeIgniter
+ * @subpackage  Libraries
  * @category    Templates
- * @author        Koola
- * @link        http://
+ * @author      Koola
+ * @link
  */
 class Template {
     
