@@ -1,3 +1,5 @@
+[[Category:Libraries]]
+
 Carabiner is a library for managing JavaScript and CSS assets.  It's different from others that currently exist (for CodeIgniter, anyway) in that it acts differently depending on whether it is in a [i]production[/i] or [i]development[/i] environment.  In a production environment, it will combine, minify, and cache assets. (As files are changed, new cache files will be generated.) In a development environment, it will simply include references to the original assets.
 
 [size=3][b]Requirements[/b][/size]
