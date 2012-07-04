@@ -2,7 +2,7 @@ When i develop some project, i need to have a simple way to call another control
 
 For now, enjoy!
 
-[[File:ProxyLibrary_v_1.zip]]
+[[File:ProxyLibrary_v1.zip]]
 
 [code]
 // Simple way to use this library
