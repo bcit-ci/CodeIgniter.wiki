@@ -1,6 +1,4 @@
-[[Category:Module]]
-[[Category:Module::Community]]
-[[Category:Module::Spam]]
+[[Category:Module]] | [[Category:Module::Community]] | [[Category:Module::Spam]]
 
 You can use this module to prevent automated spams - especially if you do not want to generate images on your server. It is written in a way that makes it very easy to install in multiple apps.
 
