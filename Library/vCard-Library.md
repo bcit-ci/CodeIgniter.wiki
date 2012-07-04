@@ -1,6 +1,12 @@
 [[Category:Library::Export vCard Data]]
 
-The following function on a new controller will be used to load, construct from a vcard contact data and then download the file&#40;zipped or plain .vcf&#41;:
+A simple href to the controller function:
+
+[code]&lt;?php
+<a >Export vCard</a>
+?&gt;[/code] 
+
+The controller function will be used to load, construct from a getvcard function contact data and then download the file&#40;zipped or plain .vcf&#41;:
 
     [code]function linkvcard($id = false)
     {
