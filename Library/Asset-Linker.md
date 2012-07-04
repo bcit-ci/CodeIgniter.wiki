@@ -1,5 +1,7 @@
 [[Category:Libraries]]
 
+[[File:Asset_Linker_0.1.zip]]
+
 Asset Linker is a library specifically to help with storage of css/js files and the loading of them.
 
 I don't know about you but when I am writing my websites I find I suddenly need a new css file for just this method of a controller. Now having to add it into the view file manually is just a pain and would mean a new view file for just this method. Also I have a selection of js/css files I need all the time.
@@ -47,3 +49,5 @@ PLEASE NOTE I HAVE TESTED THE LIBRARY BUT CANNOT GUARANTEE IT TO WORK PERFECTLY.
 Please also take into consideration if you use this library that this is my first real piece of code I have released for public use, so my documentation and coding standards may be lacking. I hope it can be of use to someone. Please do get back to me in the CI forum ##HERE## about any problems and improvements.
 
 [b][i]Asset Linker library was tested using PHP 4.4.4[/i][/b]
+
+[[File:Asset_Linker_0.1.zip]]
