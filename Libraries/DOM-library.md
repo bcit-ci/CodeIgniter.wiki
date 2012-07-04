@@ -99,7 +99,7 @@ This, so far, is what our document on output would look like if you opened up th
 
 &lt;?xml version="1.0" encoding="ISO-8859-1"?&gt;
 <root>
-  <somelement>This is an element value!</somelement>
+  <somelement id="uniqueId">This is an element value!</somelement>
 </root>
 
 [/CODE]
