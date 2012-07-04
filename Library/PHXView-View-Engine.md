@@ -42,8 +42,8 @@ class Test extends Controller
 {
     function index()
     {
-        $this->load->phxview->RenderView('testphxview');
-        $this->load->phxview->RenderLayout('default');
+        $this->phxview->RenderView('testphxview');
+        $this->phxview->RenderLayout('default');
     }
 }
 
@@ -116,8 +116,8 @@ class Test extends Controller
 {
     function index()
     {
-        $this->load->phxview->RenderView('testphxview');
-        $this->load->phxview->RenderLayout('default');
+        $this->phxview->RenderView('testphxview');
+        $this->phxview->RenderLayout('default');
     }
 }
 
