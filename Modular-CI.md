@@ -16,7 +16,7 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - Supports cross module calls, also to controller methods
 - Uses standard CodeIgniter routing, no Router library modifications
 - Introduces $this->load->module() via a Loader library extension
-- [color=red]Support for both version 1.7.2 and 2.0[/color], [b]PHP5+[/b]
+- [color=red]Support for both version 1.7.2 and 2.0[/color], [b]requires PHP5+[/b]
 - Support for the default index() method and the _remap() method
 
 
