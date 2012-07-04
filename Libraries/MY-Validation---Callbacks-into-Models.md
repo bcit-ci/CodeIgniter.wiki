@@ -40,7 +40,7 @@ application/libraries/MY_Validation.php
  * Pass the caller to the validation class
  * $this->validation->run($this);
  * 
- * Version 0.2 (c) Wiredesignz 2008-04-18
+ * Version 0.3 (c) Wiredesignz 2008-04-24
  */
 
 class MY_Validation extends CI_Validation 
