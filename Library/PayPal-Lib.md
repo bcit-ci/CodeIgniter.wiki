@@ -51,7 +51,7 @@ Several people have had some problems getting the IPN function to work with this
             }
         } [/code]
 
-If you are experiencing problem when testing this library on paypal sandbox with the following error message on log :
+If you are experiencing problem when testing this library on paypal sandbox with the following error log message  :
 IPN Response from Paypal Server:
  HTTP/1.1 307 Temporary Redirect
 Server: NS8.0.45.4
