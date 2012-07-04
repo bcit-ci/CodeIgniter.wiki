@@ -16,12 +16,12 @@ To initialize the class manually in your controller constructor, use the $this->
 
 $this->load->library('Wick');
 
-Once loaded, the controller loader will be available using: $this->load->uri
+Once loaded, the controller loader will be available using: $this->wick->light
 
 [h3]Usage[/h3]
 The first (and only) parameter is the segments that lead to the controller and method you wish to call. Segments can be a string or an array.
 
-$this->load->uri('news/local/123');
+$this->wick->light('news/local/123');
 
 This will call the requested controller and show any output it might give, before continuing execution of your current controller.
 
