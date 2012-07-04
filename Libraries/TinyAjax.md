@@ -111,7 +111,7 @@ no mater the /init/init_tinyajax .php file
 
 instead , edit the TinyAjax.php file and 
 
-1 - add the folowwing line in the class constructor
+1 - add the following lines in the TinyAjax class constructor
 [code]
 $this->setScriptPath('../../js');
 $this->setRequestType('post');
@@ -132,7 +132,13 @@ define('TINYAJAX_PATH', BASEPATH . 'application/libraries/');
 require_once (TINYAJAX_PATH . '/TinyAjaxBehavior.php');
 .....
 [/code]
+
 You also have to change the name of the default action in the controleur because the "index" method is not present and you will get an error
-for that , just replace the name of the "multiply" function by "index" in the controler file
+for that , edit the controler file and replace
+[code]function multiply() {[/code]
+by
+[code]function index() {[/code]
+
+
 
 <b>I Hope it will help</b>
