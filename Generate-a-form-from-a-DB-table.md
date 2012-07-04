@@ -226,7 +226,6 @@ function _formBuilder($table,$values=array(),$valuesAsHidden=FALSE){
               case "mediumint":
               case "int":
               case "bigint":
-              case "year":
                 $formFunction = 'form_input';
                 $numericInfo = explode(' ',$formType[1]);
                 $arrFormField['maxlength'] = str_replace(')','',$numericInfo[0]);
