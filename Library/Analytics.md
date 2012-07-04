@@ -1,6 +1,6 @@
 WB_analytics is a PHP library which will help you fetch analytics reports from your Google account. Google announced an API some months ago but nothing happened ever since so we created this class which will be updated if the API will be published.
 
-WB_analytics was build for one of our modules for [url=http://www.drsoft.com/p/Webber-21.html]Webber[/url]. You can see the results [url=http://www.drsoft.com/p/WB_Analytics-86.html]here[/url].
+WB_analytics was build for one of our modules for [url=http://www.drsoft.com/p/Webber-21.html]Webber[/url]. You can view more informations here [url=http://www.drsoft.com/p/WB_Analytics-86.html]here[/url].
 
 This data source uses web scraping. This means that Google could easily break it by making changes to the infrastructure of Google Analytics.
 
