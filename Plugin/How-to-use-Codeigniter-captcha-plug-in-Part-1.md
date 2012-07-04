@@ -1,3 +1,6 @@
+[h3]Wiki Categories[/h3]
+[[Category:Contributions::Applications::captcha]]
+
 <a href="http://www.okadadesign.no/blog/?p=276">http://www.okadadesign.no/blog/?p=276</a>
 
 I have read a note in Codeigniter captcha_pi.php. You can find this file in system/plugins. 
