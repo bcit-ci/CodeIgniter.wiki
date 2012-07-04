@@ -102,8 +102,8 @@ function current_url()
     global $URI;
     $arr = explode('/',rtrim($URI->config->site_url(),'/'));
     if ($URI->config->item('language_abbr') == array_pop($arr))
-        $site_url = implode('/',$arr);
-    return $site_url.$URI->uri_string();
+        return implode('/',$arr).$URI->uri_string();
+    return $URI->config->site_url($URI->uri_string());    
 }
 [/code]
 
