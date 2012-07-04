@@ -16,9 +16,7 @@ Lines added:
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
- * A better output Class
- *
- * Responsible for sending final output to browser
+ * No Flash Cache
  *
  * @package        CodeIgniter
  * @subpackage    Libraries
