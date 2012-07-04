@@ -12,6 +12,11 @@ More information about the library you can find in the zip file.
 
 [strong]Downloads[/strong]
 
+0.6 : [[File:validate-0.6.zip]]
+Bug fixes
+Added when to validate, individual error method, date rule, string rule. 
+Split up documentation
+
 0.5.1 : [[File:validate-0.5.1.zip]]
 Bug fixes and documentation change (thanks to Zarate)
 
