@@ -100,7 +100,7 @@ If you want to specify the language of the language-file you are going to use, y
 
  3) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
 
- 4) Drop Modular Extensions libraries into application/libraries (and in version 4.2 only application/helpers directories)  as specified.
+ 4) Drop Modular Extensions libraries into application/libraries (and in version 4.2 only application/helpers directories)  as specified. Drop Modular Extensions libraries into the application/core directory for CI 2.0
 
  5) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter 
 
