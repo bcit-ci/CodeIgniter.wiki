@@ -36,7 +36,7 @@ Duplicate the contents of your [color=blue]/application/[/color] folder, and put
 
 You would need one index.php file per application, and you would simply update the [color=blue]$application_folder[/color] variable in each to point to the respective folder.
 
-The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. You can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
+The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. According to the [url=http://www.bestessays.ca/][color=black]term paper[/color][/url] written, you can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
 
 A better way would be to move the applications out of the system folder.
 
