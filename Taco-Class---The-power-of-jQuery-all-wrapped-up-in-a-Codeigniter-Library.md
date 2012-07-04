@@ -16,8 +16,7 @@ This class simply generates an xml file that allows you to take control of your 
 
 
 Where the magic happens
-
-[code] &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+&lt;?php if (!defined('ABSPATH')) exit('No direct script access allowed');
 
 /**
 * ----------------------------------------------------------------------------
@@ -33,7 +32,7 @@ Where the magic happens
 * SOFTWARE.
 *
 */
-DEFINE('TACO_VERSION', 4.05&#41;;
+DEFINE('TACO_VERSION', 4.06);
 
 // --------------------------------------------------------------------    
 class Taco{
@@ -49,18 +48,15 @@ class Taco{
     var $html = FALSE;
     
     var $method = 'xml';
-    
-    var $illegals = array('&'=>'&amp;','&nbsp;' => '&#160;');
 
 // --------------------------------------------------------------------    
     function taco()
     {
-        log_message('message','Taco library started');
+        $this->storage[] = '<eval>&lt;![CDATA['.$this->_decode().']]></eval>';    
     }    
 // --------------------------------------------------------------------            
-    function _san($string)
-    {
-        return strtr($string,$this->illegals);
+    function _encode($string){
+        return preg_replace(array('/</', '/>/','/&raquo;/'), array('&lt;','&gt;','~raquo;'), $string);
     }    
 // --------------------------------------------------------------------            
     function _camel($string)
@@ -99,15 +95,31 @@ class Taco{
                     $this->storage[] = '<eval>&lt;![CDATA['.$attributes.']]></eval>';
                     break;
                 /* content replace etc. etc. */
-                case( is_string($content) ):    
-                    
-                    $this->storage[] = '<'.$name.' select="'.$attributes.'">'.$this->_san($content). $this->newline .'</'.$name.'>';
+                case( is_string($content) ):
+                    $this->storage[] = '<'.$name.' select="'.$attributes.'">'.$this->_encode($content). $this->newline .'</'.$name.'>';
+                    $this->storage[] = '<decode select="'.$attributes.'" />';                    
                     break;
                 
                 default:
                     $this->storage[] = '<'.$name.' select="'.$attributes.'" arg1="'.$content.'" />';
             }    
         }
+    }
+// --------------------------------------------------------------------    
+    function _decode(){
+    /* add decodeing for rss_convert to taco */
+        return  "jQuery.fn.decode=function(){
+                return this.each(
+                  function(){
+                      var element = jQuery(this);
+                      var html = element.html();
+                      element.html(html.replace(/&amp;/g,'&')
+                                        .replace(/&lt;/g,'<')
+                                        .replace(/&gt;/g,'>')
+                                        .replace(/~raquo;/g,'&raquo;')
+                                        ); 
+                    });
+              };";
     }
 // --------------------------------------------------------------------            
     /*  */
@@ -139,7 +151,7 @@ class Taco{
         }
     }
 }/* &lt;!-- Taco --&gt;*/
-?&gt; [/code]
+?&gt;[/code]
 For this to work you need the [url=http://jquery.com]JQUERY [/url]library and the Taconite library from [url=http://malsup.com/jquery/taconite]malsup.com[/url] added to your [VIEW] file.
 
 [b]The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.[/b]
