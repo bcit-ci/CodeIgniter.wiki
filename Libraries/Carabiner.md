@@ -109,6 +109,26 @@ Carabiner is smart enough to recognize URLs and treat them differently:
 [code]// this now works as expected
 $this->carabiner->js('http://ajax.googleapis.com/ajax/libs/jquery/1.3.2/jquery.js');[/code]
 
+Carabiner supports grouping of assets. CSS and JS can be assigned to the same group. To define a group, do this:
+[code]// Define JS
+$js = array(
+    array('prototype.js'),
+    array('scriptaculous.js')
+);
+
+// create group
+$this->carabiner->group('prototaculous', array('js'=>$js) );
+    
+// an IE only group
+$css = array('iefix.css');
+$js = array('iefix.js');
+$this->carabiner->group('iefix', array('js'=>$js, 'css'=>$js) );
+    
+// you can even assign an asset to a group individually 
+// by passing the group name to the last parameter of the css/js functions
+$this->carabiner->css('spec.css', 'screen', 'spec-min.css', TRUE, FALSE, 'spec');[/code]
+
+For the sake of clarity, assets that aren't assigned a group are put in a group called 'main', and using the display function mentioned below (using the first 3 examples) will output this 'main' group only.  New groups must be displayed independently as described below.
 
 To output your assets, including appropriate markup:
 [code]// display css
@@ -118,7 +138,10 @@ $this->carabiner->display('css');
 $this->carabiner->display('js');
 
 // display both
-$this->carabiner->display(); // OR $this->carabiner->display('both');[/code]
+$this->carabiner->display(); // OR $this->carabiner->display('both');
+
+// display a group
+$this->carabiner->display('groupname');[/code]
 
 
 Finally, since Carabiner won't delete old cached files, you'll need to clear them out manually. To do so programatically:
@@ -131,7 +154,11 @@ $this->carabiner->empty_cache('js');
 // clear both
 $this->carabiner->empty_cache();
 // clear both
-$this->carabiner->empty_cache(); // OR $this->carabiner->empty_cache('both');[/code]
+$this->carabiner->empty_cache(); // OR $this->carabiner->empty_cache('both');
+
+// you can also pass a string as the second parameter
+// that defines a time before which cached files will be removed
+$this->carabiner->empty_cache('both', 'yesterday');[/code]
 
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/112158/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.3.zip]].
+Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/117966/]Ignited Code thread[/url] or from the Wiki: [[File:carabiner_1.4.zip]].
