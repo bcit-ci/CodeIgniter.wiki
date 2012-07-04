@@ -1,4 +1,4 @@
-[[Category:Libraries::Validation]]
+[[Category:Libraries::Validation]] | [[Category:Libraries::Model]]
 <br />
 [size=6][color=#F93D00]Description[/color][/size]
 <br />
