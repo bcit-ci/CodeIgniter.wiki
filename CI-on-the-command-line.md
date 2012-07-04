@@ -22,3 +22,5 @@ Or to have it working on web with a specific uri type and command line at the sa
 cd into your CI set-up and run index.php like below.
 
 [quote]php index.php controller method param1 etc[/quote]
+
+For easier interaction with command line input/output/prompts etc try this [url=http://github.com/philsturgeon/codeigniter-cli]CLI library[/url]
