@@ -503,3 +503,7 @@ class CI_Session {
 }
 ?&gt;
 [/code]
+
+
+[h2]Changelog[/h2]
+March 31, 2008: Added ability for values to be retrieved from single-dimensional arrays in the session
