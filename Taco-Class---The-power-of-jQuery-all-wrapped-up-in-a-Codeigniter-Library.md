@@ -3,7 +3,7 @@
 You can see a demonstration of this libaray at http://findmeonthe.net/TACONITE/ 
 It has lots of examples.
 [color=green]&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-[/color]
-[size=3][color=blue]Updated to version:- 4.05[/color][/size]
+[size=3][color=blue]Updated to version:- 4.06[/color][/size]
 
 What does this class do:
 
@@ -16,6 +16,7 @@ This class simply generates an xml file that allows you to take control of your 
 
 
 Where the magic happens
+[code]
 &lt;?php if (!defined('ABSPATH')) exit('No direct script access allowed');
 
 /**
@@ -151,7 +152,8 @@ class Taco{
         }
     }
 }/* &lt;!-- Taco --&gt;*/
-?&gt;[/code]
+?&gt;
+[/code]
 For this to work you need the [url=http://jquery.com]JQUERY [/url]library and the Taconite library from [url=http://malsup.com/jquery/taconite]malsup.com[/url] added to your [VIEW] file.
 
 [b]The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.[/b]
