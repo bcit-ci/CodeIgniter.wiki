@@ -2,7 +2,7 @@ This is a subquery library for CodeIgniter's active record class.  It lets you u
 It supports SELECT, JOIN, FROM (and other statements, I guess).  It also supports subqueries inside subqueries.
 EDIT (2/6/2011): It now supports UNION.
 
-Try it out: [url=http://codeigniter.com/wiki/908d7de0b0dc02a12198044170d40ec8/]Subquery.zip[/url]
+Try it out: [url=http://codeigniter.com/wiki/908d7de0b0dc02a12198044170d40ec8[/url]
 
 Example 1 (SELECT):
 [code]
