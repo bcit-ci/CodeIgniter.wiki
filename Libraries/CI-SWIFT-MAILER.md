@@ -56,3 +56,7 @@ The Swift Mailer package has been released by
 
 3) check out the official SWIFT MAILER website http://www.swiftmailer.org/ 
    for updates, examples etc
+
+-------------------------------------------------------------------------------------------------------------------
+
+[[File:CI_SWIFT_MAILER.zip]]
