@@ -19,8 +19,3 @@ If you are having problems with the script you can reply at the forums that is f
 * Next ones are with jquery and ajax
 [[File:tellafriend_V1.2.zip]] // Deprecated
 [[File:tellafriend_V1.2.1.zip]] // Fixed an Undefined variable: data
-
-[strong]flatfile:[/strong]
-Coming up is one that does not use a database.
-I am still searching in how to it the easiest way.
-If anyone can help me please tell me [url=http://codeigniter.com/forums/viewthread/146324/]HERE[/url].
