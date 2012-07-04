@@ -1,10 +1,10 @@
 [[Category:Books]] 
 
-[h1]CodeIgniter for Rapid PHP Application Development[/h1]
+[h2]CodeIgniter for Rapid PHP Application Development[/h2]
 
-[img]http://images.packtpub.com/images/full/1847191746.jpg[/img]
+[img]http://ecx.images-amazon.com/images/I/41zihepYf2L._SL500_AA240_.jpg[/img]
 
-[h2]Overview[/h2]
+[h3]Overview[/h3]
 Title: CodeIgniter for Rapid PHP Application Development
 Author: David Upton
 220 pages (Paperback)
@@ -15,9 +15,9 @@ ISBN-13: 978-1847191748
 
 [url]http://www.packtpub.com/codeigniter-php-application-development-mvc/book[/url]
 
-[h2]Reviews on other Sites[/h2]
+[h3]Reviews on other Sites[/h3]
 [url="http://www.amazon.de/Codeigniter-Rapid-PHP-Application-Development/dp/1847191746/ref=sr_1_2?ie=UTF8&s=books-intl-de&qid=1220517670&sr=8-2"]Amazon[/url]
-[url="http://www.phpclasses.org/reviews/id/1847191746.html"]PHPClasses[]
+[url="http://www.phpclasses.org/reviews/id/1847191746.html"]PHPClasses[/url]
 
-[h2]Reviews by CodeIgniter Community Memmbers[/h2]
+[h3]Reviews by CodeIgniter Community Memmbers[/h3]
 (Post your review here...)
