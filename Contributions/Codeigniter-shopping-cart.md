@@ -37,8 +37,9 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 <p>Products page shows more details</p>
 <h3>Search function do not pick up inactive products</h3>
 <h3>Added table-sort function (jQuery) to all the backend pages</h3><p>This enables to sort in both ways, including show rows (10, 20, 30, etc) as well.
-
-
+I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for this.
+<h3>And more</h3>
+<p>I changed other small items which I don't remember.</p>
 
 <h2>Original code</h2>
 <a href="http://www.wrox.com/WileyCDA/Section/id-105001.html">Wrox.com</a>
