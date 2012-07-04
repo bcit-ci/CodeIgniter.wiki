@@ -25,4 +25,4 @@ $config['authorize_cim_test_api_path'] = "/xml/v1/request.api";
 ---------------------------------------------------------------------------
 */
 
-As you can see from the variables yo
+As you can see from the authorize_cim_in_test_mode variable, you can easily switch between test and production mode.
