@@ -50,6 +50,7 @@ This helper can actualy :
 function js_insert_bbcode($form_name = '', $form_field = '')
 {
     return <<<EOF
+    &lt;script type="text/javascript"&gt;
     function insert_bbcode(bbopen, bbclose)
     {
         var input = window.document.{$form_name}.{$form_field};
