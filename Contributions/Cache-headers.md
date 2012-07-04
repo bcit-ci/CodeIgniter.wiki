@@ -61,3 +61,6 @@ We can now remove:
 * Note:  If a file is cached, headers will not be sent.  We need to figure out
 * how to permit header data to be saved with the cache data...
 */[/code]
+
+
+[[Category:Contributions::Modifications]]
