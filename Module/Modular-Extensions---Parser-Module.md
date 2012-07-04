@@ -1,6 +1,4 @@
-[[Category:HMVC]]
-[[Category:Modules]]
-[[Category:Parser]]
+[[Category:Library]] | [[Category:Library::Community]] | [[Category:Library::Extensions]] | [[Category:Library::HMVC]]
 
 This parser module is designed for use with the [[Modular_Extensions_-_HMVC]] system.
 It allows the use of function calls from inside parsed templates.
