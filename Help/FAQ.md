@@ -93,9 +93,11 @@ Yes, you can, using the [url="/wiki/Extending_Database_Drivers"]method described
 
 
 [h3]Oracle does weird things[/h3]
-Yes, this seems to be kind of known, though so few CI users are on Oracle that it's hard to pin down the problem.  Have a read of [url="http://codeigniter.com/forums/viewthread/110597"]this thread[/url], especially if you're seeing an off-by-one error on row counts.
+Yes, this seems to be kind of known, though so few CI users are on Oracle that it's hard to pin down the problem.
 
+Have a read of [url="/forums/viewthread/110597"]this thread[/url], especially if you're seeing an off-by-one error on row counts.
 
+[url="/forums/viewthread/103309"]This thread[/url] relates to CI 1.7.0 and Oracle versions 9 & 10 - not being able to connect to the database from within CI.
 
 
 
