@@ -4,6 +4,16 @@
 
 How about not having to create any tables around forms anymore?
 
+How to use it:
+[code]
+This will create a row with a single iten and the key will be the heading:
+$form['Title'] = 'Title input filed goes here';
+[/code]
+This will create a row with two itens and the second keys will be the headings:
+[code]
+$form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
+$form[1]['Group'] = '&lt;input type="text" name="group" /&gt;';
+[/code]
 This will create the form and the table:
 [code]
 function addPage()
@@ -20,6 +30,7 @@ function addPage()
 }
 [/code]
 
+[[Form to Table]]
 Just save this in a helper file:
 [code]
     function form_table($form)
