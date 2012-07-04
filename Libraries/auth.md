@@ -97,3 +97,8 @@ Bugfix: On system/application/libraries/Authlib.php
 Add a hashed password to autologin cookie.
 Replace this file: system/application/libraries/Authlib.php with this:
 download: [[File:authlib_cookie.zip]]
+
+Bugfix - 2008-08-24
+in file \system\application\controllers\auth.php, line 232
+should be: [code]$this->validation->set_message('username_duplicate_check', (omissis...));[/code]
+instead of:  [code]$this->validation->set_message('username_check', (omissis...));[/code]
