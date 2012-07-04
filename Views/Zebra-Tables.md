@@ -50,3 +50,48 @@ $i++;
   ...
 </tr>
 [/code]
+
+[h3]Table Class Method[/h3]
+
+This method uses CodeIgniter's built-in table class library. First, build an array with the data for the table:
+
+[code]
+$table_data=array(
+    array('Number in Stock','Item Name'),
+    array('34','Boxes'),
+    array('23','Pens'),
+    array('98','Sheets of Paper'),
+    array('12','Zebras')
+);[/code]
+
+Then build an array with some table settings:
+
+[code]
+$table_setup=array(
+    'row_start' => '<tr class="rowOdd">',
+    'row_alt_start' => '<tr class="rowEven">'
+);[/code]
+
+This sets an opening class for all your odd rows, and all your even rows.
+
+Build the table into a variable to pass to your View:
+
+[code]
+$this->table->set_template($table_settings); //apply the settings
+$data['table'] = $this->table->generate($this->foo->getFoo()); //build the html output and stick in our data array
+$this->load->view('tableview',$data);
+[/code]
+
+Use the following (or similar!) styles in whichever stylesheet you wish to use:
+
+[code]
+tr {
+    background-color:#FFFFFF;
+}
+.rowEven {
+    background-color:#DDDDDD;
+}[/code]
+
+Of course - this would style all tables like this, so use smart styling techniques.
+
+Good luck, and have fun!
