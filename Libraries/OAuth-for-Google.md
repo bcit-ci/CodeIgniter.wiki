@@ -33,7 +33,7 @@ If you decide to use RSA-SHA1 I suggest making your .pem inaccessible using an h
 I was unable to get HMAC signatures to work with google so I ended up going with RSA (I later realized I was missing some stuff from my HMAC signature and fixed my helper but by then I was already using RSA.) Much of the library defaults to RSA as the signing algorithm so if you want to make things easier on your self I would use that.
 
 
-Here is the first call to load the library:
+Here is the first call to load the library (I put my key and secret into a config file for easy access and changing):
 [code]
 
 $params['key'] = $this->config->item('google_consumer_key');
@@ -43,7 +43,14 @@ $this->load->library('google_oauth', $params);
 [/code]
 
 
-I put my key and secret into a config file for easy access and changing.
+You can change the signing algorithm and http method by setting the following in your params array.
+
+[code]
+$params['method'] = "POST";
+$params['algorithm'] = "HMAC-SHA1";
+[/code]
+
+If you do not define these parameters they default to GET and RSA-SHA1 respectively. 
 
 
 Next we will start by getting a request token 
@@ -52,6 +59,8 @@ $service_url = $this->google_oauth->get_request_token(site_url("/user/youtube_ac
 redirect($service_url);
 [/code]
 You need to specify a url to redirect back to after the user has authorized the request token. This method will return a url to the service you wish to authenticate with all you need to do is redirect to the service url. 
+
+NOTE: If you are using HMAC signing then the get_request_token method will return an array with keys "token_secret" and "redirect". You will want to temporarily store the token secret value as you will use it in the access step. Then redirect to the "redirect" value. 
 
 
 After this things go out of your hands your user is presented with a page to login to the service in question and then they must click a button to approve access of your site to the service. If they deny access you wont be able to make authenticated requests.
@@ -66,6 +75,12 @@ $this->load->library('google_oauth', $params);
 $oauth = $this->google_oauth->get_access_token();
 [/code]
 
+NOTE: If you are using HMAC signing you need to specify the token_secret you got from the request step as the second parameter of this method. So 
+[code]
+$oauth = $this->google_oauth->get_access_token(false, $token_secret);
+[/code]
+
+
 
 The access method will return an array with keys of 'oauth_token', and 'oauth_token_secret' These values are your access token and your access token secret. You should store these in your database.
 
@@ -73,7 +88,7 @@ The access method will return an array with keys of 'oauth_token', and 'oauth_to
 Now you have an access token and can make google service requests on your users behalf. You should know that users can revoke access at any time rendering your token useless. Also if you decide to use RSA as your signing method you do not need the token secret that is only necessary if you are using HMAC.
 
 
-Here are both methods from my controller:
+Here are both methods from my controller (I use RSA signing):
 [code]
 public function youtube_request()
 {
@@ -99,11 +114,50 @@ public function youtube_access()
 }
 [/code]
 
+If you were going to use HMAC signing it would look like this:
 
-And here is the full library:
 [code]
 
-&lt;?php
+public function youtube_request()
+{
+    $params['key'] = $this->config->item('google_consumer_key');
+    $params['secret'] = $this->config->item('google_consumer_secret');
+    $params['algorithm'] = "HMAC-SHA1";
+
+    $this->load->library('google_oauth', $params);
+    $response = $this->google_oauth->get_request_token(site_url("/user/youtube_access"));
+    
+    $this->_store_somewhere($response['token_secret']);
+
+    redirect($response['redirect']);
+}
+
+public function youtube_access()
+{
+    $params['key'] = $this->config->item('google_consumer_key');
+    $params['secret'] = $this->config->item('google_consumer_secret');
+    $params['algorithm'] = "HMAC-SHA1";    
+
+    $this->load->library('google_oauth', $params);
+
+    $token_secret = $this->_get_from_storage('token_secret');
+
+    $oauth = $this->google_oauth->get_access_token(false, $token_secret);
+
+    $this->_store_in_db('youtube_token', $oauth['oauth_token']);
+    $this->_store_in_db('youtube_secret', $oauth['oauth_token_secret']);
+        
+    redirect(site_url());
+}
+
+[/code]
+
+
+And here is the full library:
+If you would rather download the file you can find it at by blog: [url]http://jimdoescode.blogspot.com/2010/09/oauth-and-youtube.html[/url]
+
+[code]
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * This library is meant to get you an oauth access token
  * for a google service. You can define which service by
@@ -147,6 +201,9 @@ class google_oauth
     {
         $this->CI = get_instance();
         $this->CI->load->helper('oauth');
+        //Set defaults for method and algorithm if they are not specified
+        if(!array_key_exists('method', $params))$params['method'] = 'GET';
+        if(!array_key_exists('algorithm', $params))$params['algorithm'] = OAUTH_ALGORITHMS::RSA_SHA1;
 
         $this->_consumer = $params;
     }
@@ -159,7 +216,8 @@ class google_oauth
      *
      * @param string $callback the page on your site you wish to return to
      *                         after the user grants your application access.
-     * @return string the URL to redirect to.
+     * @return mixed either the URL to redirect to, or if they specified HMAC
+     *         signing an array with the token_secret and the redirect url
      */
     public function get_request_token($callback)
     {
@@ -167,8 +225,8 @@ class google_oauth
 
         //Generate an array with the initial oauth values we need
         $auth = build_auth_array($baseurl, $this->_consumer['key'], $this->_consumer['secret'],
-                                 array('oauth_callback'=>urlencode($callback),
-                                       'scope'=>urlencode(self::SCOPE)));
+                                 array('oauth_callback'=>urlencode($callback), 'scope'=>urlencode(self::SCOPE)),
+                                 $this->_consumer['method'], $this->_consumer['algorithm']);
         //Create the "Authorization" portion of the header
         $str = '';
         foreach($auth AS $key=>$value)
@@ -181,7 +239,10 @@ class google_oauth
         //we will add to the redirect url.
         parse_str($response, $resarray);
         //Return the full redirect url and let the user decide what to do from there.
-        return self::SCHEME.'://'.self::HOST.self::AUTHORIZE_URI."?oauth_token={$resarray['oauth_token']}";
+        $redirect = self::SCHEME.'://'.self::HOST.self::AUTHORIZE_URI."?oauth_token={$resarray['oauth_token']}";
+        //If they are using HMAC then we need to return the token secret for them to store.
+        if($this->_consumer['algorithm'] == OAUTH_ALGORITHMS::RSA_SHA1)return $redirect;
+        else return array('token_secret'=>$resarray['oauth_token_secret'], 'redirect'=>$redirect);
     }
 
     /**
@@ -190,10 +251,11 @@ class google_oauth
      * be stored in your database for that particular user.
      *
      * @param string $token this is the oauth_token returned with your callback url
+     * @param string $secret this is the token secret supplied from the request (Only required if using HMAC)
      * @param string $verifier this is the oauth_verifier returned with your callback url
-     * @return string access token
+     * @return array access token and token secret
      */
-    public function get_access_token($token = false, $verifier = false)
+    public function get_access_token($token = false, $secret = false, $verifier = false)
     {
         //If no request token was specified then attempt to get one from the url
         if($token === false && isset($_GET['oauth_token']))$token = $_GET['oauth_token'];
@@ -210,10 +272,13 @@ class google_oauth
             $verifier = $authfields['oauth_verifier'];
         }
 
+        $tokenddata = array('oauth_token'=>urlencode($token), 'oauth_verifier'=>urlencode($verifier));
+        if($secret !== false)$tokenddata['oauth_token_secret'] = urlencode($secret);
+
         $baseurl = self::SCHEME.'://'.self::HOST.self::ACCESS_URI;
         //Include the token and verifier into the header request.
-        $extra_fields = array('oauth_token'=>urlencode($token), 'oauth_verifier'=>urlencode($verifier));
-        $auth = get_auth_header($baseurl, $this->_consumer['key'], $this->_consumer['secret'], $extra_fields);
+        $auth = get_auth_header($baseurl, $this->_consumer['key'], $this->_consumer['secret'],
+                                $tokenddata, $this->_consumer['method'], $this->_consumer['algorithm']);
         $response = $this->_connect($baseurl, $auth);
         //Parse the response into an array it should contain
         //both the access token and the secret key. (You only
@@ -247,8 +312,9 @@ class google_oauth
 }
 // ./system/application/libraries
 ?&gt;
-
 [/code]
 
 
 Let me know if you have any questions in the comments. I will be releasing a YouTube api once I get the code cleaned up a bit that will incorporate the OAuth access token you retrieve. So keep an eye out for that.
+
+-UPDATE: Changed the library a bit to better handle HMAC signing. I did not test it for google though. I'm using similar techniques for a twitter oauth library and things seem to be working fine. Also linked to my blog where the most up-to-date version of the library can be found incase I let this wiki page fall into disrepair.
