@@ -1,4 +1,3 @@
-[[Category:Links::Tutorials]]
 [h4]Official video tutorials[/h4]
 * [url=http://codeigniter.com/tutorials/watch/intro/]Hello World! Introduction to Code Igniter[/url]
 * [url=http://codeigniter.com/tutorials/watch/blog/]Create a Blog in 20 Minutes[/url]
@@ -38,3 +37,5 @@ shows Ajax with Prototype and script.aculo.us, models, sessions
 
 [h3]All CodeIgniter resources in 1 place:[/h3]
 [url=http://www.codeigniterdirectory.com/]www.codeigniterdirectory.com[/url]
+
+[[Category:Help::Tutorials]]
