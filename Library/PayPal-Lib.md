@@ -50,3 +50,22 @@ Several people have had some problems getting the IPN function to work with this
 
             }
         } [/code]
+
+If you are experiencing problem when testing this library on paypal sandbox with the following error message on log :
+IPN Response from Paypal Server:
+ HTTP/1.1 307 Temporary Redirect
+Server: NS8.0.45.4
+Location: https://www.sandbox.paypal.com/cgi-bin/webscr
+Content Type: text/html
+Cache Control: private
+Connection: close
+
+Please change Paypal_Lib.php around line 164 
+[code]
+$fp = fsockopen&#40;$url_parsed['host'],"80",$err_num,$err_str,30&#41;;
+[/code] 
+***to :
+
+[code]
+$fp = fsockopen&#40;'ssl://www.sandbox.paypal.com',443,$err_num,$err_str,30&#41;; 
+[/code]
