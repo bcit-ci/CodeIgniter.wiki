@@ -20,8 +20,8 @@
 <br />
 تمت الترجمة بغستعمال اداة قوقل للترجمة اي مساعدة في التصحيح نكون شاكرين لجميع المساهمين
 
-[quote]
+
 [url=http://codeigniter-arabic-language-pack.googlecode.com/files/arabic_v1.zip]نسخة 1.0.1 عن طريق غوغل للترجمة[/url]
-[/quote]
+
 
 [[Category:Contributions::Languages]]
