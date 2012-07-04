@@ -1,5 +1,5 @@
-[[Category: Language]]
-[[Category: Language: Language Extensions]]
+[[Category:Language]]
+[[Category:Libraries::Language]]
 
 This language class extension allows you to automatically prefix all site urls with a language abbreviation that is pre-defined in your config file or from a link and automatically load the corresponding language translation file, the route will then be corrected by the route regex for everything to work as normal. 
 
