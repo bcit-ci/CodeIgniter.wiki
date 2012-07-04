@@ -1,5 +1,3 @@
-[h3]Welcome to the Code Igniter Wiki![/h3]
-
 This Wiki is maintained by our community of users.  It serves as a repository for tips, tricks, hacks, plugins, and enhancements.
 
 To view a list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
