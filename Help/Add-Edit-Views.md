@@ -1,6 +1,5 @@
 [[Category:Help::TipsAndTricks]]
-
-[b]WORK IN PROGRESS !!!![/b]
+[[Category:Views]]
 
 If you have a standard "CRUD" aspect in your web application, you will probably realise that there is a very fine line between adding and editing. If this is the case, it makes sense to have a single View file that will handle the adding and editing of an item - empty fields when adding and fields populated from the database when editing. This allows you to have a single form which you only need to update once.
 
