@@ -48,6 +48,7 @@ getActivityForUser($user = 'default')
 getFriendActivityForCurrentUser()
 getInboxFeedForCurrentUser()
 getFormUploadToken($metadata)
+addComment($videoId, $comment, $commentId = false)
 [/code]
 
 Methods where you define the user (by the users name) only require authentication if the user is defined as 'default' which indicates the currently logged in user. If a method is named get***ForCurrentUser then it requires authentication. Finally the getFormUploadToken method also requires an authenticated user to work. 
