@@ -11,7 +11,7 @@ usr: admin
 psw: admin
 
 
-The demo can be found at: <a href="http://zimtron.com/myforum/">http://zimtron.com/myforum/</a>
+Sorry, a demo is no longer available.
 
 More information about the application and a download link for the myforum files can be found at <a href="http://zimtron.com/downloads/">http://zimtron.com/downloads/</a>
 
