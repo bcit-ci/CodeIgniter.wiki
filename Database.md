@@ -1,0 +1,29 @@
+<h1>Database</h1>
+
+<h2>Connection</h2>
+
+TODO: please contribute to complete this wiki.
+
+<h2>Active Record</h2>
+
+TODO: please contribute to complete this wiki.
+
+<h2>Error Handling</h2>
+
+The examples in the user guide enable database debugging. In this mode, database errors are handled by CodeIgniter and error are displayed. Generally this is not what you want in a production site. To disable debuggin change the following line in config/database.php file:
+
+ $db['default']['db_debug'] = TRUE;
+
+to
+
+ $db['default']['db_debug'] = FALSE;
+
+After setting this, you can use the return value of database operation methods. Example:
+
+if ($this->USER->insert($id, $name, $password) === FALSE) {
+      $data['result'] = 'failed';
+    } else {
+      $data['result'] = 'successful';
+}
+
+See: http://codeigniter.com/forums/viewthread/49739/#243753
