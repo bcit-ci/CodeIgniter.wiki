@@ -25,14 +25,24 @@ class MY_Output extends CI_Output {
      */    
     function _display_cache(&$CFG, &$RTR)
     {
-        if ($_POST != NULL)
-        {
-            $this->clear_page_cache();
-        }
+    if ($_SERVER['REQUEST_METHOD'] != 'GET') {
+        return FALSE;
+    }
 
-        $cacheuri = $this->get_cache_URI();
-        $uri = $cacheuri[1];
-        $cache_path = $cacheuri[0];
+    $CFG =& load_class('Config');
+    $URI =& load_class('URI');
+        
+    $cache_path = ($CFG->item('cache_path') == '') ? BASEPATH.'cache/' : $CFG->item('cache_path');
+        
+    if ( ! is_dir($cache_path) OR ! is_writable($cache_path))
+    {
+         return FALSE;
+     }
+        
+    $uri =    $CFG->item('base_url').
+        $CFG->item('index_page').
+        $URI->uri_string;
+
         $filepath = $cache_path.md5($uri);
         
         if ( ! @file_exists($filepath))
