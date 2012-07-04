@@ -37,7 +37,23 @@ class Blog extends Controller {
     }
 }
 [/code]
+
+[b]Q: How can I load a model in a controller of a module?[/b]
+[b]A:[/b] Take the following code as an example:
+
+[code]
+// Loading a model
+$this->load->model('mymodelname');
+// Using a model
+$this->mymodelname->function();
+[/code]
+
+mymodelname = The name of the model you want to load.
+function = The function of the model you want to use.
+The model can be stored in the application folder (system/application/models/mymodelname.php) or in the models folder of a module (system/application/modules/mymodule/models/mymodelname.php)
+
 [h3]The following is general information and not related to Modular Extensions[/h3]
+
 [b]Q: How can I make a difference between the front-end and the back-end (admin) of my web application?[/b]
 [b]A:[/b] There are more roads leading to Rome. One of your opportunities is to make two applications. But before you do this, you might want to split the application part and the system part of CodeIgniter as described at the wikipage [[Beter Server Setup for CI]] first. In the coming step-by-step plan I will however reference to CodeIgniter as it comes out of the box.
 
