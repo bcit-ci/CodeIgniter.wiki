@@ -1,5 +1,6 @@
 [[Category:Contributions::Libraries::Database]]
 
+[h3]Overview[/h3]
 This subclass of CodeIgniter's Model class was originally posted by [url=http://codefury.net]Kenny Katzgrau at CodeFury.net[/url].
 
 Inserting multiple records into a database table at once is something that is not currently handled by CodeIgniter's database methods.
@@ -10,8 +11,10 @@ This article will document an extension of the CodeIgniter model with methods th
 
 Although this isn't a terribly difficult task, the focus of this contribution is to provide a tested, optimized solution to a common problem that CodeIgniter developers have. 
 
+[h3]Performance[/h3]
 This solution has successfully prepared a 10,000 row insertion (complete with escaping of 40,000 strings) in under 1 second on a Core 2 Duo WAMP setup with the default PHP memory limits. It relies heavily on speedier built-in PHP functions such as array_walk_recursive to do heavy lifting.
 
+[h3]Example Usage[/h3]
 An example call would look like:
 
 [code]
@@ -33,11 +36,14 @@ VALUES
 ('That\'s', 'All', 'Folks!', 0)
 [/code]
 
+[h3]Implementing[/h3]
 To add this functionality to your models, you will be extending the model class, which you can read more about here: [url=http://codeigniter.com/user_guide/general/core_classes.html]Extending The Core[/url]
 
 This article will assume you haven't already extended the CI model. If you have, feel free to copy and paste what you need. 
 
 Create a new class in application/libraries. Name it MY_Model.php . Insert the following code.
+
+[b]Note:[/b] There is an assumption that you have not changed the configuration value 'subclass_prefix'. If you have, use your custom subclass prefix instead of 'MY_'.
 
 [code]
 
@@ -119,8 +125,10 @@ class Messages extends MY_Model
 ...
 [/code]
 
-[b]Note:[/b] There is an assumption that you have not changed the configuration value 'subclass_prefix'. If you have, use your custom subclass prefix instead of 'MY_'.
+Once you do this, you can now use the method insert_rows(). Documentation of the function is provided in the PHPDoc block.
 
-Once you do this, you can now use the method insert_rows(). Documentation of the function is provided in the PHPDoc block. This method was 
+
+[h3]Last Notes[/h3]
+It is still suggested that if you have to insert a number of rows nearing upwards of 1,000, that you put thought into whether you want to page through the data being inserted (and insert 1,000 at a time). Otherwise, you may run the risk of exceeding MySQL's (or you DB of choice's) maximum packet size.
 
 -- Stub --
