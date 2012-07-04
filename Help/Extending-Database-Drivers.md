@@ -25,7 +25,7 @@ class MY_Loader extends CI_Loader {
 2) Then you add the following function to your MY_Loader class:
  
 [code]
-         /**
+     /**
      * Database Loader
      *
      * @access    public
