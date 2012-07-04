@@ -13,7 +13,7 @@ This (http://codeigniter.com/forums/viewthread/52588/P15/#259228) CI forum threa
 /system/database/drivers/pdo/pdo_driver.php 
 /system/database/drivers/pdo/pdo_result.php 
 
-Contents of those files follow; just copy and paste the following into new files in the above path. For your convenience, I uploaded these two files; I had to use .txt file extensions, as the file upload facility precludes uploading .php files; just rename the .txt extension to .php
+Contents of those files follow; just copy and paste the following into new files in the above path. For your convenience, I uploaded these two files; I had to use .txt file extensions, as the file upload facility precludes uploading .php files; so, search for pdo_driver.txt and pdo_result.txt; just rename the .txt extension to .php
 
 PDO_DRIVER.PHP:
 
