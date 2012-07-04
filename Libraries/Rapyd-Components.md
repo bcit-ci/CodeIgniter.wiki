@@ -22,7 +22,7 @@ Rapyd provide:
 
 [b]Multilanguage Support[/b]
 
-    * language & helper class to enable browser-to-language, ip-to-language, or uri-to-language detaction
+    * language & helper class to enable browser-to-language, ip-to-language, or uri-to-language detection
 
     
 [b]Authorization ACL[/b]
@@ -30,7 +30,7 @@ Rapyd provide:
     * Rapyd auth class provide a simple acl support.
 tables: users, roles, permissions, roles_pemissions, users_permissions.
 It has also helpers (to be used in views) for each method.
-    * Some samples help you to build in 5 minuts password protected aread, 
+    * Some samples help you to build in 5 minuts password protected areas, or complex permission driven solutions. 
 
 
 [[Image:components.gif]]
