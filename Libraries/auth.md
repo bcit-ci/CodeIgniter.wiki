@@ -34,11 +34,12 @@ Requires:
 * Database (MySQL sample scripts for user and country tables included)
 
 [b]Database:[/b]
+
 Create the necessary tables in your database importing the following file:
 
 >[url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
 
-Create the db_session tables:
+Create the db_session table in your DB:
 [code]
 CREATE TABLE IF NOT EXISTS `ci_sessions` (
 session_id varchar(40) DEFAULT '0' NOT NULL,
