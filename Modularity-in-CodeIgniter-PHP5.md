@@ -1,4 +1,4 @@
-[h2]Introduction[/h2]
+[h2]Plugin Introduction[/h2]
 
 I've become sick and tired of CodeIgniter's [b]$this[/b]-centeredness and I want to use static PHP5 classes to access core CodeIgniter objects such as libraries, models, view, and db. So, I have written a very simple set of wrapper classes.
 
@@ -14,7 +14,7 @@ I've become sick and tired of CodeIgniter's [b]$this[/b]-centeredness and I want
 [b]Installation:[/b]
 This is a plugin so no core hacking is required. Simply download [b][url=http://codeigniter.com/wiki/2928466684f73b3cba7a3510995bc94e/]modular_pi.zip[/url][/b] and extract it into your [b]application/plugins[/b] folder. Load it just like any other plugin.
 
-[h2]Examples[/h2]
+[h2]How to use the Modularity Plugin[/h2]
 
 [h3]Views[/h3]
 
