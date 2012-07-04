@@ -1,5 +1,14 @@
 Feel free to improve it here, but PLEASE fill the 'notes' field below to explain your contribution.
 
+[h3]documentation[/h3]
+An url like [code]http://www.your-site.com/index.php/browser/virtual_root/path[/code] will allow people to browse directories and files with a the 'path' from 'absolute_path' where you defined these values with:
+[code]
+var $roots = array(
+        'virtual_root' => 'absolute_path' 
+        );
+   [/code]
+This may allow us to browse files that are outside your web root, protecting them strongly.
+
 [h3]the controller[/h3]
 [code]
 &lt;?php
