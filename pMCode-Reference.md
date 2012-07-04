@@ -12,7 +12,7 @@ Note: For Wiki headings please use only &#91;h3].
 
 When submitting HTML or PHP code examples, please wrap them in  &#91;code] ... &#91;/code] tags:
 
-[code]&#91;code]A code example here&#91;/code][/code]
+[code]&#91;code]A code example here &#91;/code][/code]
 
 
 
