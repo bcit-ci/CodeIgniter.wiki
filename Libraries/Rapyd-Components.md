@@ -1,4 +1,5 @@
-[[Category:Library::Database]]
+[[Category:Libraries::Database]]
+[[Category:Advanced::CRUD]]
 
 Rapyd is a PHP5 minimalistic framework made to build applications based on MVC and CRUD patterns.
 
