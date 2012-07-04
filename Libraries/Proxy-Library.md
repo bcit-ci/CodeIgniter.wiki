@@ -1,3 +1,26 @@
+[[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Libraries::Connectivity]]
+This class enables you to make call to internal and external site with general HTTP request by opening a socket connection to the remote host. No cURL or other fancy stuff dependencies.
+
+[h3]FEATURES[/h3]
+1. Get Full HTTP Header.
+2. Get Full HTTP Response (Content).
+3. Maintained image, anchor tag and form at rendered option.
+4. Set Proxy Call support.
+3. Set Delay HTTP Call support.
+4. Set User Agent (Browser Identity)  support.
+5. Internal cache (using gzip).
+6. Persistent Call (processing redirect, either from header or meta)
+7. NO NEED FANCY CURL STUFF DEPEDENCIES! PURE PHP.
+8. Cookie support.
+9. Log and error flag.
+
+[h3]DOWNLOAD[/h3]
+[[File:ProxyLibrary_v1.0.2.zip]] [LATEST]
+[[File:ProxyLibrary_v1.0.1.zip]]
+[[File:ProxyLibrary_v1.zip]]
+
+[h3]VERSION HISTORY AND DESCRIPTION[/h3]
+[i][from pre-beta version][/i]
 When i develop some project, i need to have a simple way to call another controller, or even an external resource (ex. api from google). I create a simple cURL class to do that. This is the (almost) stable version of that, this enough for my needs. I'll take it to higher level, as soon as i had a long holiday from my work. 
 
 For now, enjoy!
@@ -24,6 +47,7 @@ $this->proxy->controller('your_target_controller_name/target_function/some_id');
 ...
 [/code]
 ============================================================================
+[i][from version 1.0.1][/i]
 [b]MORE FEATURES(All old feature still there):[/b]
 
 1. Get Full HTTP Header.
@@ -49,13 +73,12 @@ $this->proxy->set_useragent($this->session->userdata('user_agent'));
 $this->proxy->site('twitter.com',TRUE);
 [/code]
 ============================================================================
+[i][from version 1.0.2][/i]
 cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
 ============================================================================
-Version History
-[[File:ProxyLibrary_v1.0.2.zip]] [LATEST]
-[[File:ProxyLibrary_v1.0.1.zip]]
-[[File:ProxyLibrary_v1.zip]]
-============================================================================
-Hope you find this object useful.
+
+
+[i]Hope you find this object useful, Cheers![/i]
+Taufan Aditya A.K.A [b]Toopay[/b]
 
 [[Category:Contributions::Libraries::Networking]]
