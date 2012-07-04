@@ -189,3 +189,11 @@ In order to let you call methods from your default controller (the one with the 
 [b]www.example.com/blog/entries/view/[/b]
 
 By first looking for a method called entries in [b]application/modules/blog/controllers/blog.php[/b] and then for a [b]application/modules/blog/controllers/entries.php[/b] and call its [b]view[/b] method.
+
+You can even put controllers in sub-folders. If you do, the same rules apply as above, except the URI will need to have the FOLDERNAME before your MODULENAME:
+
+[b]www.example.com/FOLDERNAME/MODULENAME/METHOD/[/b] (if default controllers has the called METHOD)
+
+or
+
+[b]www.example.com/FOLDERNAME/MODULENAME/CONTROLLER/METHOD/[/b]
