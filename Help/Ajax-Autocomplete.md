@@ -66,8 +66,8 @@ In the controller return the result whit an echo, in this echo you print a tag <
         
         foreach($query->result() as $row):
         
-        echo "<li>id ."\")'>".$row->field."</li>";
-    
+        echo "<li>id ."\")'>".$row->ciudad."</li>";
+
         endforeach;    
     } 
 [/code]
