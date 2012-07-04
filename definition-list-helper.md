@@ -35,9 +35,10 @@ Also, if you would like to make a definition list at the end of a series of regu
  *
  * @author    Bradford Mar
  * @access    public
- * @param    array
- * @param    mixed
+ * @param     array
+ * @param     mixed
  * @return    string
+ * @version   1.1
  */    
 if ( ! function_exists('dlist'))
 {
@@ -116,16 +117,21 @@ if ( ! function_exists('_list'))
             //Definition list loop
             elseif ($dltype) 
             {
-                foreach ($val as $dltag => $dlitem)
+                foreach ($val as $dltag => $dlitems)
                 {
-                    $out .= str_repeat(" ", $depth + 2)."<". $dltag .">".$dlitem."</". $dltag .">\n";
+                     if (is_string($dlitems)) $dlitems = array($dlitems);
+                     foreach($dlitems as $dlitem)
+                     {
+                          $out .= str_repeat(" ", $depth + 2)."<". $dltag .">".$dlitem."</". $dltag .">\n";
+                     }
                 }
             }
             //Return to normal list loop
             
             else
             {
-                $out .= $_last_list_item."\n";
+                // prevents a scalar array from exposing its numbered position as list item text
+                if (is_string($_last_list_item)) $out .= $_last_list_item."\n";
                 $out .= _list($type, $val, '', $depth + 4);
                 $out .= str_repeat(" ", $depth + 2);
             }
