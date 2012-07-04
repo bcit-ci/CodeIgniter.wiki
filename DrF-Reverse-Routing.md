@@ -142,11 +142,12 @@ system/application/helpers/MY_url_helper.php
                     $replacement .= $routeString[$rsEnd];
                     
                     /*
-                             At this point,our variables are defined as:
-                                $uriRegex:        regex to match against user-supplied URI
-                                $replacement:    custom route regex, replacing capture-groups with back-references
+                        At this point,our variables are defined as:
+                            $uriRegex:       regex to match against user-supplied URI
+                            $replacement:    custom route regex, replacing capture-groups 
+                                                with back-references
                                 
-                            All that's left to do is create the custom URI, and return the site_url
+                        All that's left to do is create the custom URI, and return the site_url
                     */
                     $customURI = preg_replace( '#^'.$uriRegex.'$#', $replacement, $uri );
                     
