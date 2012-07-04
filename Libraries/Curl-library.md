@@ -3,7 +3,7 @@
 This library was made to make using cURL in CodeIgniter a little easier. It handles the following:
 
 [h3]Features[/h3]
-* POST/GET requests over HTTP
+* POST/GET/PUT/DELETE requests over HTTP
 * HTTP Authentication
 * Follows redirects
 * Returns error string
