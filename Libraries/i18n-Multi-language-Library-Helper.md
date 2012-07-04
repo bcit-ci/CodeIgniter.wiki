@@ -1,4 +1,4 @@
-Not finished yet!!!
+[size=4][b]Not finished yet !!![/b][/size]
 
 [b]Multi-domain:[/b]
 http://domain.nl (dutch = nl)
@@ -56,7 +56,17 @@ And I will generate the routes and language-files automaticaly. Later more on th
 
 [code]
 
+// default language
 
+$config['language']        = 'dutch';
+
+// available languages (key: language code, value: language name) 
+
+$config['languages']        = array('nl' => 'dutch', 'en' => 'english');
+
+// available countries (key: country code, value: language code)
+
+$config['country_codes']    = array('nl' => 'nl', 'uk' => 'en', 'us' => 'en', 'au' => 'en');
 
 [/code]
 
