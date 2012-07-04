@@ -47,9 +47,11 @@ All that's required on your end is to put in those comment blocks that you've pr
  **/
 [/code]
 
-With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have [i]your[/i] code documentation make sense.
+With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have [i]your[/i] code doco make sense without overloading it with the framework's methods and classes.  In my case I want CI's Controller and Model, but none of the other CI libraries included in my documentation set.
 
-Consequently my phpdoc shell script (for Debian GNU/Linux, but would work on any distro I guess, and probably OSX - but no idea how you'd go about doing this on MS-Windows) lives in my project root directory, and the output is to a peer directory.  In this case my project is in [b]/var/www/devel/pdb[/b] and my phpdoc dumps its output into [b]/var/www/devel/pdbdoc[/b].  I run this manually, but it's an ideal candidate for a cron job - the thing takes about 4 seconds on a 2Ghz box with 2GB.
+My phpdoc shell script (for Debian GNU/Linux, but would work on any distro I guess, and probably OSX - but no idea how you'd go about doing this on MS-Windows) lives in my project root directory, and the output is to a peer directory.  In this case my project is in [b]/var/www/devel/pdb[/b] and my phpdoc dumps its output into [b]/var/www/devel/pdbdoc[/b].
+
+I run this manually, but it's an ideal candidate for a cron job - the thing takes about 4 seconds on a 2Ghz box with 2GB.
 
 [code]
 #!/bin/bash
@@ -62,9 +64,7 @@ phpdoc -d /var/www/devel/pdb/app \
         -ti DOC-pdb
 
 #  stuff I might put back in later ...
-#       -f /var/www/devel/pdb/system/libraries/Controller.php \
 #  --output "HTML:frames:phpedit" \
-
 [/code]
 
 
