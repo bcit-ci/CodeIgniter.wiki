@@ -1,4 +1,4 @@
-This is a cake-like layout/view system...
+<b>This is a cake-like layout/view system...</b>
 
 <b>The Class File: (/application/libraries/Layout.php)</b>
 
@@ -34,12 +34,12 @@ class Layout
 }
 ?&gt; 
 
-In Your Controller:
+<b>In Your Controller:<b>
 
-Place this in the Controllers Parent Constructor:
+<u>Place this in the Controllers Parent Constructor:</u>
 
 $this->load->library(‘layout’, ‘layout_main’);
 
-Place this in the Controllers Methods:
+<u>Place this in the Controllers Methods:</u>
 
 $this->layout->view('/shop/view_cart', $data);
