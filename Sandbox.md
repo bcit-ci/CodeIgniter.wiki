@@ -2,7 +2,7 @@
 [[:Category:One::Two::Three]]
 
 [style=left]blockityblock[/style]
-[style=left]blockityblock[/style]
+[style=right]blockityblock[/style]
 
 [[Page title]]
 
