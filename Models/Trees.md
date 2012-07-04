@@ -1,8 +1,6 @@
 Information about SQL trees:
 http://dev.e-taller.net/dbtree/
 
-TODO: Need create class for CI for work with trees!
-
 => a bit of inspiration... 
  * [url=http://pear.php.net/package/Tree]PEAR Tree Package[/url]
 
@@ -16,9 +14,22 @@ Check the comments in file or the accompanying html manual on how to use the mod
 
 <h3>Download</h3>
 <br />
-[[File:MPTtree_0_1_2.zip]]
+[[File:MPTtree_0_1_4.zip]]
 
 <h3>Change Log</h3>
+
+<h4>Version 0.1.4</h4>
+
+<p>Release Date: February 26, 2008</p>
+
+<ul>
+<li>Added a few methods to be used with Active Record, see <a href="#active">Active Record helpers</a></li>
+<li>Added calls to <dfn>db::protect_identifiers()</dfn> in <dfn>set_opts()</dfn>
+and in <dfn>set_table()</dfn></li>
+<li>Replaced the method <dfn>xpath()</dfn> with a much more efficient xpath variant.</li>
+<li>The old <dfn>xpath()</dfn> method have been renamed to <dfn>xpath2()</dfn>.</li>
+<li>HCG: Replaced use of transactions with locks</li>
+</ul>
 
 <h4>Version 0.1.2</h4>
 Release Date: February 20, 2008
