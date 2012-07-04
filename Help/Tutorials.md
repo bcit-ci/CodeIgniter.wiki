@@ -29,5 +29,5 @@
 * [url=http://www.zenperfect.com/2007/07/27/sample-codeigniter-application/] zenperfect - Sample Application with Source Code[/url]
 shows Ajax with Prototype and script.aculo.us, models, sessions
 
-[h4]All CodeIgniter resources in 1 place:[/h4]
+[h3]All CodeIgniter resources in 1 place:[/h3]
 * [url=http://www.codeigniterdirectory.com/]www.codeigniterdirectory.com[/url]
