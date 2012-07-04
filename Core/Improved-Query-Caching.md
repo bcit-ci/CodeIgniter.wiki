@@ -194,14 +194,14 @@ $this->db->cache_off();
 
 ?&gt;[/code]
  
-[size=4][b]Delete all Cache files:[/b][/size]
+[size=4][b]Delete cache files of a all caching mode:[/b][/size]
 [code]&lt;?php
 
 $this->db->cache_delete_all();
 
 ?&gt;[/code]
  
-[size=4][b]Delete all Cache files of a particular caching mode:[/b][/size]
+[size=4][b]Delete cache files of a particular caching mode:[/b][/size]
 [code]&lt;?php
 
 $this->db->cache_delete_all($mode);
