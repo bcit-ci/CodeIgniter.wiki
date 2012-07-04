@@ -390,10 +390,12 @@ class Process_upload extends MY_Controller{
     
     public function process_method()
     {
-    if(empty($json) || ! $this->valid_token())
+        $json = $this->input->post('filearray',TRUE);
+        if(empty($json) || ! $this->valid_token())
         {
             exit(json_encode('your error type here'));
         }
+        $json = json_decode($json);
      //And continue processing of the image here, as you want .
      //Move your uploaded file from tmp to real folder, etc etc
      }
