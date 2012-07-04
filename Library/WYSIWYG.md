@@ -150,4 +150,24 @@ echo form_textarea($data);
 
 In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] point to txt textarea, but if you need two xinha area, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
 
-That's all!
+If the path of the image is not set to absolute url (it is needed a path as http://www.xxx.com/folderimages/im.jpg), you need to add a simple function in the plugin file. Add this code
+[code]/**
+ * Return the content of xinha with the absolute path of the image
+ *
+ * @param  string  $textarea  Name of textarea to turn in xinha area
+ * @return  the content of xinha with the absolute path of the image
+ */
+function return_xihna( $textarea ){
+    $obj =& get_instance();
+    $baseurl = $obj->config->item('base_url', 1);
+    return str_replace('src=\"','src=\"'.$baseurl,$textarea);
+}
+[/code]
+and use it in the function for retrieve the data, in this mode
+
+[code]$dati['xinha_java']= return_xihna('txt');[/code]
+where the argument is the name of textarea turned in xinha area.
+
+For download the code and xinha, you go at [url=http://www.andreabersi.com/Saibal/AutoIndex/]http://www.andreabersi.com/Saibal/AutoIndex/[/url] 
+
+That's all!Please excuse my english language! Thank you.
