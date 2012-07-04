@@ -50,7 +50,7 @@ Initializes the form helper
 Set locale for localized time and date strings.
 
 [code]Parameters:
-    string $locale Locale name
+    string $locale Locale name (default = 'en_US')
     lookup your server supported values with `locale -a` shell command[/code]
 
 [h4]selectYear()[/h4]
