@@ -144,13 +144,11 @@ class MY_Config extends CI_Config {
         
         $CI =& get_instance();
         
-        $CI->load->lang('url');
-        
         $segments = array();
         
         foreach ($uri as $segment)
         {
-            $line = $CI->lang->line('url_' . $item);
+            $line = $CI->lang->line('url_' . $segment);
             
             $segments[] = ($line == NULL) ? $segment : $line;
         }
