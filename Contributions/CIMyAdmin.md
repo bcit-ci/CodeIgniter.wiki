@@ -1,4 +1,5 @@
-[h3][color=red]Attention: [url=http://cimyadmin.net/wiki/Download/]Critical Security Release 1.0b2.1.5[/url] is out.[/color][/h3]
+[h3][color=red]Attention: [url=http://cimyadmin.net/wiki/Download/] Essential Release 1.0b2.1.8[/url] is out. (Aug 10th, 2008, 12:00AM)[/color][/h3]
+
 [h3]Developmental replacement for PHPMyAdmin built on the Code Igniter Framework.[/h3]
 
 The days of [b]PHPMyAdmin[/b] are numbered, and the count-down just reached 0. I appreciate what [b]PHPMyAdmin[/b] has done for the community, but all good things must come to an end. With death, comes rebirth. [b]CIMyAdmin[/b] is the new child. A cleaner, faster, better, stronger MySQL Administration tool. [b]CIMyAdmin[/b] is built on the light-weight [url= http://codeigniter.com/] Code Igniter Framework[/url]. it is designed with  simplicity, elegance, and power in mind. It isn't tied to stigmas of the past, and in looking to the future, supports the latest and greatest of technologies. For those of you running on legacy systems, you're limited to legacy software.
