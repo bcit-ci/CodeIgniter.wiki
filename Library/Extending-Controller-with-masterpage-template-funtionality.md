@@ -104,9 +104,6 @@ class MY_Controller extends Controller {
      * @return void
      */
     final function _output($output){
-        $this->load->library('pathfinder');
-        //$this->pathfinder->addTrail((string)$this->title, site_url($this->uri->uri_string()));
-
         switch($this->mode){
             //Use the template
             case self::OUTPUT_TEMPLATE:
