@@ -60,7 +60,7 @@ example.php and example_obsession_version.php are simply controller examples of 
 
 If you are using the default CodeIgniter sessions, then check out the example.php controller.
 
-I highly recommend Oscar Bajner's [[OBSession]] library. If you would like to use that library with Simplelogin, just follow the setup information in Oscar's userguide (mainly the config settings and the database info). You can then use the example_obsession_version.php controller which adds extra functionality (since Oscar's library just adds additional features to the original CodeIgniter library, you can also use the example.php controller with OBSession).
+I highly recommend Oscar Bajner's [[OBSession || OB Session]] library. If you would like to use that library with Simplelogin, just follow the setup information in Oscar's userguide (mainly the config settings and the database info). You can then use the example_obsession_version.php controller which adds extra functionality (since Oscar's library just adds additional features to the original CodeIgniter library, you can also use the example.php controller with OBSession).
 
 
 ************************
