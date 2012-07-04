@@ -277,7 +277,7 @@ class Form {
           $idname = sprintf('tabindex="%s" name="%s" id="%s"', $tabindex++, $name, $name);
 
           // Add "*" on required items
-          $label = isset ($def['required']) && $def['required'] == true
+          $label = isset($this->rules[$name]) && in_array('required', explode('|', $this->rules[$name]))
             ? "$label <em>*</em>"
             : $label;
 
