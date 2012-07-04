@@ -249,13 +249,13 @@ Read through the [url="/wiki/site_migrate/"]Site Migration[/url] page for an alt
 
 
 
-[h2]CodeIgniter and Ellis Labs and Expression Engine[/h2]
+[h2]CodeIgniter and EllisLab and ExpressionEngine[/h2]
 
 [i]Release schedules, contributions, that kind of thing[/i]
 
-[h3]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/h3]
+[h3]When is the next version of CodeIgniter coming out?  What can I expect from the next version of CodeIgniter?[/h3]
 
-Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
+CodeIgniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
 [url]http://codeigniter.com/forums/viewthread/53619/P15/#262381[/url]
 
 You can glean some insight from reading the [url="http://codeigniter.com/user_guide/changelog.html"]Changelog[/url], which shows the historical frequency of releases and the types and scale of changes.
