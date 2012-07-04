@@ -1,6 +1,6 @@
 [h3]Wiki Categories[/h3]
-[[Category:Contributions::Applications::captcha]]
-[[Category:Tutorials::captcha]]
+
+[[Category:Plugin::Tutorials::captcha]]
 
 
 <a href="http://www.okadadesign.no/blog/?p=276">In the previous post</a> I wrote a basic method how to use captcha plug-in with Codeigniter.
