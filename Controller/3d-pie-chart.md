@@ -1,7 +1,4 @@
-[[Category:Charting]]
-[[Category:Libraries::Other]]
-
-[h3]3D Pie Chart Library[/h3]
+<h3>3D Pie Chart Library</h3>
 
 This library is an implementation of the [url=http://www.peters1.dk/webtools/php/lagkage.php?sprog=en]Script to 3D pie chart with PHP[/url] by [url=http://www.peters1.dk]Rasmus Petersen[/url] - all credits go to him.
 
@@ -52,3 +49,7 @@ $this->load->view('layout', $layout);
 [h3]Download[/h3]
 
 [[File:Piechart.zip]]
+<hr>
+[[Category:Controller]]
+[[Category:Controller::Charts]]
+[[Category:Controller::Community]]
