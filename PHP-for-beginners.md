@@ -23,6 +23,7 @@ Everything you’re ever likely to need to know about dealing with external file
 
 <a href="http://www.php.net/tut.php">PHP: A simple tutorial - Manual</a>
 <a href="http://whitepapers.techrepublic.com.com/search.aspx?kw=php">PhP white papers</a>
+<a href="http://www.freelancercareers.com/">freelance writers</a>
 Building Your <a href="http://css-tricks.com/php-for-beginners-building-your-first-simple-cms/">First Simple CMS</a>
 <a href="http://www.palepurple.co.uk/training/php/beginners">PHP Training UK</a> - PHP For Beginners Course
 <a href="http://www.phpjunkyard.com/">Download free PhP scripts</a>
