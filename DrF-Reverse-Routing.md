@@ -1,7 +1,7 @@
 DrF Reverse Routing is an extension of the URL Helper that overrides the site_url function to provide a reverse lookup.  If a custom route can be found that matches the given "standard CodeIgniter URI", a custom route URI will be created and returned.  Otherwise, a standard site_url will be returned.
 
 [h2]Overview[/h2]
-- Translates a "standard CodeIgniter URI" into a custom route if possible.  Standard, in this case, means 'controller/function/param1/param2/.../paramN'
+- Translates a "standard CodeIgniter URI" into a custom route if possible.  Standard, in this case, means [em]controller/function/param1/param2/.../paramN[/em]
 - Fails gracefully, providing a standard site_url if no route can be found/translated
 - Works automatically with all of URL Helper's functions
 - Idea inspired by CakePHP's reverse routing
@@ -44,5 +44,5 @@ class Test extends MY_Controller{
 $route['foo/(:any)'] = 'test/test/$1'
 ...
 [/code]
-- Go to http://www.example.com/test/redirect. Replace example.com with your server name
-- You should be redirected to http://www.example.com/foo/from_redirect
+- Go to [b]http://www.example.com/test/redirect[/b]. Replace example.com with your server name
+- You should be redirected to [b]http://www.example.com/foo/from_redirect[/b]
