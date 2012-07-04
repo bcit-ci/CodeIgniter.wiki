@@ -22,8 +22,8 @@
 * [i]After moving from development to production, my site stopped working[/i]
 * [i]How do I migrate my existing 'normal' PHP site to CodeIgniter?[/i]
 
-[b]CodeIgniter and Ellis Labs and Expression Engine[/b]
-* [i]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/i]
+[b]CodeIgniter and EllisLabs and ExpressionEngine[/b]
+* [i]When is the next version of CodeIgniter coming out?  What can I expect from the next version of CodeIgniter?[/i]
 * [i]I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/i]
 
 [b]Plain old frequently asked questions[/b]
