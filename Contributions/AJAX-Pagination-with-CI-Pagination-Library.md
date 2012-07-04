@@ -329,7 +329,7 @@ Controller: my_data_page.php
 
 
 
- }
+ 
 } 
 [/code]
 VIEW: my_data_page.php
