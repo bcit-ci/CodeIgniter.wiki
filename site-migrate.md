@@ -1,5 +1,5 @@
 Would you like to serve up already-existing HTML and PHP pages inside a CI context? 
-Migrate a site to CI perhaps? This is how I did it with a minimum of fuss.
+Migrate a site to CI perhaps? This is how I did it with a minimum of fuss. And no messing around in htaccess files - pure PHP/CI solution.
 
 EDIT: 20110625 updated controller initialization code to work properly with CI 2.
 
