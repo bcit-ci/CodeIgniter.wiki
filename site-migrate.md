@@ -1,7 +1,11 @@
 Would you like to serve up already-existing HTML and PHP pages inside a CI context? 
-Migrate a site to CI perhaps? This is how I did it with a minimum of fuss. And no messing around in htaccess files - pure PHP/CI solution.
+Migrate a site to CI perhaps? 
 
-EDIT: 20110625 updated controller initialization code to work properly with CI 2.
+This is how I did it with a minimum of fuss. And no messing around in htaccess files - pure PHP/CI solution.
+
+Using this technique, you can "embed" your old site INSIDE CI and serve your old pages (HTML and PHP) as CI view files. 
+
+EDIT: 20110625 updated controller initialization code to work properly with CI 2.0.2. 
 
 One brute force way to migrate a site to CI is to write a controller method for every static page. But, if you are using CI already, then you probably like to find efficient ways rather than brute force ways.
 
