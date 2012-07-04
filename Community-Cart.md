@@ -1,4 +1,4 @@
-[b]November 14, 2009[/b]
+[b]V1.01 - November 16, 2009[/b]
 
 I've put together an e-commerce application built on CodeIgniter 1.7.2. This application comes with a couple of examples of libraries to charge shipping, and also comes with a library to process credit card transactions through the authorize.net gateway. Tax can be applied to residents of a particular state or states.
 
