@@ -4,9 +4,9 @@ This is a small template class that I am currently using on a university project
 
 [h2]Setup[/h2]
 
-1. Create [b]Template.php[/b] in [b]system/libraries[/b]
+1. Create [b]Template.php[/b] in [b]system/libraries[/b].
 
-2. Open [b]config/autoload.php[/b] and add 'template' and 'parser' into the autoload lib array:
+2. Open [b]config/autoload.php[/b] and add [[template]] and [[parser]] as shown below.
 [code]$autoload['libraries'] = array('template','parser');[/code]
 
 [h2]Source[/h2]
@@ -44,12 +44,12 @@ class Template {
     /**
      * Load template
      *
-     * @access    public
+     * @access   public
      * @param    String
      * @param    Array
      * @param    Array
      * @param    bool
-     * @return    parsed view
+     * @return   parsed view
      */
     function load($template = '', $view = array(), $vars = array(), $return = FALSE)
     {
@@ -146,10 +146,15 @@ $partials = array('content'=>'article','head'=>'header','footer'=>'footer');
 [[Key]] in the array above is the meta parse code (i.e. {content} ) that resides in your master template file.
 [[Value]] is the filename to call from your views directory.
 
+
+
 To render the template use:
 [code]
 $this->template->load('main', $partials, $data);
 [/code]
+
 [[Main]] in the above code is the Master Template file in which parse tags should be placed.
+
 [[Partials]] is view array.
+
 [[Data]] passes array data just like a view call.
