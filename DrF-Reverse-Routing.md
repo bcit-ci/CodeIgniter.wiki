@@ -41,6 +41,7 @@ class Test extends MY_Controller{
 - create a route for the test function
 [code]
 ...
-$route['test/(:any)'] = 'test/test/$1'
+$route['foo/(:any)'] = 'test/test/$1'
 ...
 [/code]
+- Go to http://www.example.com/test/redirect (replace example.com with your server, of course) and you should be redirected to http://www.example.com/foo/from_redirect
