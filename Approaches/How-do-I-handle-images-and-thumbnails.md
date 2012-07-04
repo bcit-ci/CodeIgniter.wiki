@@ -22,7 +22,7 @@ And there are two ways your app can respond to different image size requests:
 [h2]The approaches[/h2]
 
  [b]o[/b]  [[How do I handle images and thumbnails - jedd | Jedd's take]] - (summary - store images in file system, using UUID's), 
-[b]o[/b]  [[How I do it - dcheslow | Dave's take]] - (summary - I too store images in the file system using UUIDs,  I use UUIDs as primary keys so it's easy to associate images with DB records (and clean up when records are deleted), I wrote an image caching library that creates new sizes on demand and stores them in a cache, it checks timestamps and regenerates when needed.  If there are no changes, then the cached file is returned.  Best of both worlds!
+[b]o[/b]  [[How do I handle images and thumbnails - dcheslow | Dave's take]] - (summary - I too store images in the file system using UUIDs,  I use UUIDs as primary keys so it's easy to associate images with DB records (and clean up when records are deleted), I wrote an image caching library that creates new sizes on demand and stores them in a cache, it checks timestamps and regenerates when needed.  If there are no changes, then the cached file is returned.  Best of both worlds!
  [b]o[/b] [[{Your CI login-name goes here}'s take]] - summary of your approach goes here - [color=grey]COPY-THIS-LINE-WHEN-ADDING-YOURS[/color]
 
 
