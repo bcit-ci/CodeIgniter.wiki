@@ -26,7 +26,7 @@ The SQLite site documentation is sketchy.  [strong]"The Definitive Guide to SQLi
 
 [h3] When to use (and not use) SQLite [/h3]
 
-Communicating, directly, with a file or memory locks the entire file or memory location. Since SQLite is file or memory based, it is not suitable for cross-network, client-server architecture; so, SQLite would not be suitable for high-volume, high-contention (e.g. transaction) sites. However, calling SQLite from server-side code (e.g. from PHP) works great.
+Communicating, directly, with a file or memory locks the entire file or memory location. Since SQLite is file or memory based, it is not suitable for cross-network, client-server architecture; so, SQLite would not be suitable for high-volume, high-contention (e.g. transaction) sites. However, calling SQLite from server-side code (e.g. from PHP) (i.e. NOT across a network) works great.
 
 SQLite excels at SELECTs (file reading, especially small, configuration files). If your INSERTs or UPDATEs are infrequent, compared to SELECTs, SQLite may be several times [strong]faster than a full-blown RDBMS[/strong].
 
