@@ -1,5 +1,8 @@
 [[Category:Microformats]]
+
 [[Category:Helper]]
+
+download the helper file [[File:microformats_helper.txt]]
 
 [h1]Microformats[/h1]
 Designed for humans first and machines second, [url=http://microformats.org/]microformats[/url] are a set of simple, open data formats built upon existing and widely adopted standards.
@@ -37,16 +40,12 @@ The output of the above will be:
 <div class="vcard">
     <a href="http://yoursite.com" class="fn n">
         <span class="given-name">Firstname</span>
-        <span 
-
-class="additional_name">Middlename</span>
+        <span class="additional_name">Middlename</span>
         <span class="family_name">Lastname</span>
     </a>
     <div class="org">OrganizationName</div>
 
-<a class="email" 
-
-href="mailto:email@yoursite.com">email@yoursite.com</a>
+<a class="email" href="mailto:email@yoursite.com">email@yoursite.com</a>
     <div class="adr">
         <div class="street-address">123 Street</div>
         <div class="locality">City</div>
@@ -56,9 +55,7 @@ href="mailto:email@yoursite.com">email@yoursite.com</a>
 
     </div>
     <div id="tel"></div>
-    <a class="url" 
-
-href="aim:goim?screenname=aimname">AIM</a>
+    <a class="url" href="aim:goim?screenname=aimname">AIM</a>
     <a class="url" href="ymsgr:sendIM?yimname">YIM</a>
 </div>
 [/code]
