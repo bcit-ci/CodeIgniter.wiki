@@ -15,6 +15,9 @@ If you are having problems with the script you can reply at the forums that is f
 Database:
 [[File:tellafriend.zip]]
 [[File:tellafriend_-_V1.1.zip]]
-[[File:tellafriend_V1.2.zip]] / Now with jquery and ajax
+
+* Next ones are with jquery and ajax
+[[File:tellafriend_V1.2.zip]] // Now with jquery and ajax
+[[File:tellafriend_V1.2.1.zip]] // Fixed an Undefined variable: data
 
 Coming up is one that does not use a database.
