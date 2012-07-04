@@ -221,3 +221,17 @@ class Inflector
 
 
 ?&gt;[/code]
+
+[b]Example Usage[/b]
+
+[code]
+// LOAD LIBRARY
+$this->load->library('Inflector'); 
+
+// Pluralize keyword
+$plural = $this->inflector->pluralize($keyword);
+        
+// Singularize keyword
+$singular = $this->inflector->singularize($keyword); 
+
+[/code]
