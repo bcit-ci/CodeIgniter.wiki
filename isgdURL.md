@@ -2,7 +2,7 @@ isgdURL creates a shortened url using the is.gd service's API.
 
 is.gd's API documentation is found at http://74.208.111.132/gb/is.gd/api_info.php
 
-TODO: we can varify that the returned shorted url points correctly by getting the headers returned by a curl request to the shortened url. We should get HTTP 301 redirect header with the location parameter set to the original long URL.
+TODO: we can verify that the shorted url points correctly by getting the headers returned by a curl request. When requesting the shortened URL, we should get HTTP 301 redirect header from is.gd, with the location parameter set to the original long URL.  We need only request the headers back from is.gd in our curl request, not the actual page, so verification should be fairly quick and painless.
 
 use :
 [code]
@@ -13,7 +13,7 @@ anchor(isgdURL($longurl));
 
 [code]
 /**
- * @name   isgdURL helper for Codeigniter
+ * @category helpers
  * @author  Nathan Letsinger
  * @copyright  Copyright (c) 2009, Nathan Letsinger
  * @license http://www.gnu.org/copyleft/gpl.html
