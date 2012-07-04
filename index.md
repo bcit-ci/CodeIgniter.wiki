@@ -1,7 +1,3 @@
-[b][i]Quickstart[/i][/b] ::: [url=/wiki/Applications]Applications[/url] :: [url=/wiki/Approaches]Approaches[/url] :: [url=/wiki/Helpers]Helpers[/url] :: [url=/wiki/Languages]Languages[/url] :: [url=/wiki/Libraries]Libraries[/url] :: [url=/wiki/Modifications]Modifications[/url] :: [url=/wiki/Plugins]Plugins[/url]
-
-
-
 [h3]Welcome to the CodeIgniter Wiki[/h3]
 
 Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to
@@ -18,6 +14,7 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [color=inherited;display:block;margin-left:1em][url=/wiki/FAQ]FAQ[/url]
 [url=/wiki/Category:Help::Tutorials]Tutorials[/url]
 [url=/user_guide/]User Guide[/url]
+[url=/wiki/Approaches]Approaches[/url]
 [/color]
 [url=/wiki/Category:Community][color=black;cursor:pointer;font-weight:bold]Community »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/How_to_ask_a_good_question/]How to ask a good question[/url]
@@ -28,7 +25,6 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [style=" style="display:block;float:left;width:33%]
 [url=/wiki/Contributions][color=black;cursor:pointer;font-weight:bold]Contributions »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/Applications]Applications[/url]
-[url=/wiki/Approaches]Approaches[/url]
 [url=/wiki/Helpers]Helpers[/url]
 [url=/wiki/Languages]Languages[/url]
 [url=/wiki/Libraries]Libraries[/url]
