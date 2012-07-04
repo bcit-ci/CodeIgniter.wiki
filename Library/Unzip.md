@@ -1,7 +1,5 @@
 [[Category:Library::Zip]] | [[Category:Library::Community]]
 
-[h2]CodeIgniter-Unzip[/h2]
-
 Extract ZIP files in CodeIgniter without installing any PECL extensions for PHP.
 
 [h3]Download[/h3]
