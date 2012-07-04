@@ -1,3 +1,7 @@
+[h3]Wiki Categories[/h3]
+
+[[Category:Libraries::Image Manipulation::Tutorials]]
+
 CodeIgniter has a class called <a href="http://codeigniter.com/user_guide/libraries/image_lib.html">Image Manipulation Class</a>. This class enables you to manipulate the followings.
     * Image Resizing
     * Thumbnail Creation
