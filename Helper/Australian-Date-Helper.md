@@ -1,4 +1,4 @@
-[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Date]]
+[[Category:Helper::Community]] | [[Category:Helper::Date]]
 
 This is a simple helper module I wrote to make working with Australian formatted dates a little easier.  Provides functions for conversion of Unix date/time stamps to/from Australian style (d/m/y) strings.
 
