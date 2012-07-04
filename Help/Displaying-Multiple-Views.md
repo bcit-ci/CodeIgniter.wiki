@@ -1,7 +1,7 @@
 [[Category:Views]]
-
+-------------
 NOTE: This article was written before version 1.6. Version 1.6 of CI allows multiple views to be loaded in same controller function.
-
+-------------
 When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a bunch of ways to do this
 
 [h3]Method 1 - Concatenating views[/h3]
