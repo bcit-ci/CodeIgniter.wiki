@@ -84,6 +84,7 @@ application/response/test.php
 You can pass unlimited number of parameters, and access them through function parameters in the same order they are passed.  
 
 
+
 <h4>Alphabetic order Parameters</h4>
 A less Organized way to pass parameters that may accept any order within the URL: 
 
