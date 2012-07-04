@@ -34,6 +34,7 @@ function flashdata(...)
 
 P.S.
 not include GMT time parameter, current 'local'
+Discuss - http://codeigniter.com/forums/viewthread/86472/
 
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
