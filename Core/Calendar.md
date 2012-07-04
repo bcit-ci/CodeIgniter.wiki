@@ -1,3 +1,5 @@
+[[Category:Libraries]]
+
 New calendar libraries make CodeIgniter multi-calendar capable with completely old code compatibility.
 
 
