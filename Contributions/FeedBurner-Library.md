@@ -10,6 +10,13 @@ Please note that this class requires PHP 5.1.0 with SimpleXML and libxml and the
 
 [b]For more details, support, feature request or packaged downloads please see[/b] the [url=http://www.kromack.com/feedburner-library-for-php-and-codeigniter/]FeedBurner Library for PHP and CodeIgniter[/url] dedicated page on my blog.
 
+[b]FAQ[/b]
+
+- If a path related error occurs when enabling cache, please ensure to add the final trailing slash to $path (e.g. ./folder/sub-folder/final-folder/).
+
+- Some users on WAMP could experiment a problem with cURL in local. First try your application online to check if your code works on a production server.
+
+
 
 [b]How to use :[/b]
 
