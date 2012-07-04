@@ -1,3 +1,4 @@
+[[Category:Wiki]]
 Wiki users create new pages, categories, links, and perform other actions directly on the wiki using special syntax. Wikis traditionally use double brackets for this syntax.
 
 [h3]Create or Link to a Page[/h3]
