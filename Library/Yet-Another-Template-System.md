@@ -94,7 +94,7 @@ class Layout
 
 [h3]Layout Model[/h3] 
 
-Here we'll set up all common elements on the template which I like to call layout regions. Some examples are the page title, the site menu or a statusbar for bread crumbs and copyright messages. Just remember, for each routine you create here is necessary to add it to the array in the function [b]commomns()[/b].
+Here we'll set up all common elements on the template which I like to call layout regions. Some examples are the page title, the site menu or a statusbar for bread crumbs and copyright messages. Just remember, for each routine you create here is necessary to add it to the array in the function [b]commons()[/b].
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
