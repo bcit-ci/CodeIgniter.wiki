@@ -14,10 +14,10 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 [h3]Download[/h3]
 [[File:curl-library-1-1.zip]]
 
+[h3]Examples[/h3]
+
 [code]$this->load->library('curl');[/code]
 
-
-[h3]Examples[/h3]
 
 [h4]Simple calls[/h4]
 These do it all in one line of code to make life easy. They return the body of the page, or FALSE on fail.
