@@ -8,7 +8,7 @@ Before I proceed I must give thanks to Grahack, one of the contributors to [[Fre
 
 1) [url=http://www.codeigniter.com]Codeigniter[/url] - You will need the Codeigniter Framework of course. I have this working with version 1.6.2 and have not tested 1.6.3 yet.
 2) You will then need to [url=http://codeigniter.com/wiki/dip_into_CI/]dip into CI[/url] - You will need to make use of this technique that has been dubbed "dipping into CI". It will provide you with a means to make use of CI in external applications without too much fuss (Use at your own risk).
-3) [url=http://www.jasonashdown.co.uk/ci/CL_Auth-BETA-v0.1.zip]CL Auth[/url] - You will need the latest copy of CL Auth.
+3) [url=http://www.jasonashdown.co.uk/downloads/CL_Auth_BETA-v0.2.zip]CL Auth[/url] - You will need the latest copy of CL Auth.
 4) [url=http://www.getvanilla.com]Vanilla[/url] - You will need the latest copy of Vanilla
 
 [b]Original Guides Used[/b]
@@ -202,9 +202,9 @@ class Authenticator {
         require($this->Context->Configuration['APPLICATION_PATH'].'../system/cidip/cidip_index.php');
               $obj =& get_instance();
          
-        $Userid = $obj->cl_session->userdata('user_id'); 
-        $Sessid = $obj->cl_session->userdata('session_id');
-        $Username = $obj->cl_session->userdata('username');
+        $Userid = $obj->session->userdata('user_id'); 
+        $Sessid = $obj->session->userdata('session_id');
+        $Username = $obj->session->userdata('username');
         
          if(isset($_COOKIE['ci_session'])) {
         
