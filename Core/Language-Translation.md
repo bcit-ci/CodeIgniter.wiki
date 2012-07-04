@@ -19,7 +19,7 @@ On other pages:
 
 [strong]German[/strong] (1.7.1) HTML - [url]http://codeigniter.ch/user_guide[/url]
 
-[strong]Japanese[/strong] (1.7.2) HTML - [url]http://codeigniter.jp/user_guide_ja/[/url]
+[strong]Japanese[/strong] (2.0.1) HTML - [url]http://codeigniter.jp/user_guide_ja/[/url]
 
 [strong]Korean[/strong] (1.7.2) HTML - [url]http://www.codeigniter-kr.org/user_guide/[/url]
 
