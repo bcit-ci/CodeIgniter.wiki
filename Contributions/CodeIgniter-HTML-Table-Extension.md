@@ -46,6 +46,13 @@ class MY_Table extends CI_Table
         $this->hide_columns = $hide_columns;
     }
     
+    /**
+     * Set the columns to format
+     *
+     * @access public
+     * @param array with keys being the column names and values being the format function names
+     * @return void
+     **/    
     function set_columns_to_format($format_columns)
     {
         if(!is_array($format_columns))return FALSE;
@@ -166,7 +173,7 @@ class MY_Table extends CI_Table
     }
     
     /**
-     * Helper method to format a cell for things like dates etc.
+     * Helper method to format a cell using the specified format_columns array
      *
      * @access private
      * @param string
