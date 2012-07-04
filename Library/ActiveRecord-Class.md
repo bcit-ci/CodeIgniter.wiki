@@ -24,17 +24,25 @@ When creating your database tables, there are certain conventions that the Activ
 
 * Every model maps to a database table
 * The table name will be the lowercase pluralised model name
-* Every table's unique key will be named "id"
+* Every table's unique key will be named [b]id[/b]
 * Relationships between tables will be handled by a separate relationship table, named for the two tables it connects, in alphabetical order, separated by an underscore ("_")
 
 Some examples to clarify those three requirements:
 
-* I have a model named Page... so the table it maps to is named 'pages'
-* I have a model named Person... so the table it maps to is named 'people'
-* The 'pages' table contains fields: id, title, content
-* The 'people' table contains fields: id, first_name, last_name
-* Relationships between people and pages are held in a table named 'pages_people'
-* The 'pages_people' table contains fields: page_id, person_id
+* I have a model named [b]Page[/b], so the table it maps to is named [b]pages[/b]
+* I have a model named [b]Person[/b], so the table it maps to is named [b]people[/b]
+* The [b]pages[/b] table contains fields:
+** id
+** title
+** content
+* The [b]people[/b] table contains fields:
+** id
+** first_name
+** last_name
+* Relationships between people and pages are held in a table named [b]pages_people[/b]
+* The [b]pages_people[/b] table contains fields:
+** page_id
+** person_id
 
 Hopefully that all makes sense and seems fairly straightforward.
 
@@ -50,7 +58,7 @@ class Page extends ActiveRecord {
     function __construct()
     {
         parent::ActiveRecord();
-         $this->_class_name = strtolower(get_class($this));
+        $this->_class_name = strtolower(get_class($this));
         $this->_table = $this->_class_name . 's';
         $this->_columns = $this->discover_table_columns();
     }
@@ -72,7 +80,7 @@ class Person extends ActiveRecord {
     function __construct()
     {
         parent::ActiveRecord();
-         $this->_class_name = strtolower(get_class($this));
+        $this->_class_name = strtolower(get_class($this));
         $this->_table = 'people';
         $this->_columns = $this->discover_table_columns();
     }
