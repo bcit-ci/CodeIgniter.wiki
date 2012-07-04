@@ -16,15 +16,12 @@
 ولتصحيح أو إضافة اي ملف جديد المرجو المشاركة في تتمت عملية التعريب
 
 <br>
-<b>Updated Arabic Language Package (Dated : 31-12-2009)</b>
+<b>اخر تحديث في 31/12/2009 عن طريق الأخ : <a href="http://intekhabrizvi.wordpress.com/">Intekhab A Rizvi </a></b>
+<br />
+تمت الترجمة بغستعمال اداة قوقل للترجمة اي مساعدة في التصحيح نكون شاكرين لجميع المساهمين
 
-Hi, I am Intekhab A Rizvi, i use google language tool to make this language package. pls let me know if you found any error at 
-i dot rizvi at hotmail dot com
-visit : <a href="http://intekhabrizvi.wordpress.com/">intekhabrizvi.wordpress.com</a>
-
-[b]CodeIgniter Arabic language packs[/b]
 [quote]
-[url=http://codeigniter-arabic-language-pack.googlecode.com/files/arabic_v1.zip]Version 1.0.0[/url] translated by Intekhab A Rizvi
+[url=http://codeigniter-arabic-language-pack.googlecode.com/files/arabic_v1.zip]نسخة 1.0.1 عن طريق غوغل للترجمة[/url]
 [/quote]
 
 [[Category:Contributions::Languages]]
