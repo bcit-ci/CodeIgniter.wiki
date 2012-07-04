@@ -5,8 +5,8 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
 [b]Updates:[/b]
 
 2006-11-04: 
- * Made validate() set the form values, no need to set the manually
- * Tweaked the valid types and attributes a bit
+ * Made validate() set the form values, no need to set them manually
+ * Tweaked the valid types and attributes
 
 [b]Features:[/b]
 
