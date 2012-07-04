@@ -7,7 +7,7 @@ TinyMCE is SUPER easy to put in a CI view. You just have to add the TinyMCE to y
 [url=http://tinymce.moxiecode.com/]TinyMCE homepage[/url]
 [url=http://wiki.moxiecode.com/]TinyMCE Wiki[/url]
 
-[h2]Instructions[/h3]
+[h2]Instructions[/h2]
 Below I’ve put my configuration for TinyMCE. (take the + sign out of the script tags to get it to work… all this stuff goes in the HTML head.
 
 [code]<scri+pt src="&lt;?=base_url()?&gt;scripts/tiny_mce/tiny_mce.js" type="text/javascript">
@@ -37,4 +37,27 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
     
 [/code]
 
-Your init may vary based on the features you want. I didn’t want my clients to screw anything up by pasting in word html, so I made things like table tags & span tags invalid and removed formatting from p tags, etc. I also use imagemanager & filemanager (which I included in the plugins list at the top.
+Your init may vary based on the features you want. I didn’t want my clients to screw anything up by pasting in word html, so I made things like table tags & span tags invalid and removed formatting from p tags, etc. I also use imagemanager & filemanager (which I included in the plugins list at the top.).
+
+[h2]Notice[/h2]
+
+Please note that in some cases you will have to add some extra parameters in order to make the emoticons work. For example, if you have 2 pages, one shows all the comments and the other enables users to add a comment, you might need to add the following settings in the tinyMCE.init function:
+
+[code]
+tinyMCE.init({
+        mode : "exact" ,
+        elements: "comment",
+        theme : "advanced",
+        plugins : "emotions",
+        relative_urls : false,
+        remove_script_host : false,
+        urlconvertor_callback: "convLinkVC", 
+});
+
+function convLinkVC(strUrl, node, on_save) {
+        strUrl=strUrl.replace("../","");
+    return strUrl;
+}
+[/code]
+
+What this does is that it removes the "../../" that might appear in the image source instead of the actual address to the emoticons.
