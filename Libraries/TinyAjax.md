@@ -178,3 +178,7 @@ function loading_show()
 [/code]
 
 *Just replace function loading_show with code above.
+
+
+
+More related [url="http://uk.bestessays.com/"]essay[/url] and news on Ajax in [url="http://www.tizag.com/ajaxTutorial/"]AjaxTutorial[/url]
