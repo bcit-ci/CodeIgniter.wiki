@@ -10,7 +10,7 @@ Meanwhile, you might want to check out: [url]http://blog.trevorbramble.com/past/
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 
-Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]
+Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]. Warning! This driver can not work with CI versions 1.7.x.
 
 Create a /pdo/ subdirectory, as in: 
 [code] CodeIgniter/system/database/drivers/pdo/ [/code] 
