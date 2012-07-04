@@ -10,7 +10,7 @@ We encourage you to post your tutorials, tidbits, examples, and other resources 
 To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
 
 [style=" style="display:block;float:left;width:33%]
-[url=/wiki/Category:Help][color=black;cursor:pointer;font-weight:bold]Help »[/color][/url]
+[url=/wiki/Category:Help][color=black;cursor:pointer;font-weight:bold]Help (CodeIgniter, NOT the wiki) »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/wiki/FAQ]FAQ[/url]
 [url=/wiki/Category:Help::Tutorials]Tutorials[/url]
 [url=/user_guide/]User Guide[/url]
