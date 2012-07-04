@@ -100,7 +100,6 @@ Note: Uses CI 1.6 activerecord syntax and PHP5 syntax
      */
     function login($where = array())
     {
-        DebugBreak();
         $query = $this->db->get_where($this->table_user, $where, 1, 0);
 
         if ($query->num_rows != 1) return FALSE;
