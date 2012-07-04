@@ -99,7 +99,7 @@ class View
             
             foreach(self::$partials as $partial) 
             {
-                $partial->render(self::$vars);
+                $partial->render();
             }
                 
             if ($render) return ob_get_clean();
