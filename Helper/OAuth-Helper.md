@@ -105,7 +105,7 @@ function build_auth_array($baseurl, $key, $secret, $extra = array(), $method = '
     $auth['oauth_timestamp'] = time();
     $auth['oauth_nonce'] = md5(uniqid(rand(), true));
     $auth['oauth_version'] = '1.0';
-    array_merge($auth, $extra);
+    $auth = array_merge($auth, $extra);
     if(strtoupper($algo) == 'HMAC-SHA1')$auth['oauth_signature'] = sign_hmac_sha1($method, $baseurl, $secret, $auth);
     else if(strtoupper($algo) == 'RSA-SHA1')$auth['oauth_signature'] = sign_rsa_sha1 ($method, $baseurl, $secret, $auth);
     $auth['oauth_signature'] = urlencode($auth['oauth_signature']);
