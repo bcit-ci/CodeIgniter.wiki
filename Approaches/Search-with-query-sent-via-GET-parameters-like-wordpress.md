@@ -2,17 +2,29 @@
 
 Advantages: you can bookmark your searches, and they show up in your history, etc. (I guess this is why wordpress uses it, or maybe its just convenient, whatever).
 
-After typing in the searchbox the words "search terms" and click the search button you will go to an url like this: http://www.myserver.com/my_controller/my_function/?s=search+terms
+The problem: Codeigniter removes the contents of $_GET for security reasons (I guess).
 
-Codeigniter removes the contents of $_GET for security reasons (I guess).
+In this example the text input box is named "s":
 
-Use $_SERVER['REQUEST_URI'] to get the full text of the url and explode to extract what you need:
+[code]
+&lt;input type='text' name='s' value='$searchStr'&gt;
+[/code]
+
+After typing in the searchbox the words "duffy duck" and click the search button you will go to an url like this: http://www.myserver.com/my_controller/my_function/[color=green][b]?s=duffy+duck[/b][/color]
+
+The browser does this automaticly if you set method="get" in the form. But codeigniter form_open() doesnt support this so you will have to write the form manually:
+
+[code]
+echo '&lt;form method="get" action="'. base_url() . 'my_controller/my_function/"&gt;'
+[/code]
+
+Use $_SERVER['REQUEST_URI'] to get the full text of the url and explode() to extract what you need:
 
 [code]
 $array = explode('?s=',  $_SERVER['REQUEST_URI']);
 [/code]
 
-Then usldecode it and addslashes for security (you can xss_clean it too) 
+Then urldecode it and addslashes for security (you can xss_clean it too) 
 
 [code]
 $searchStr = isset($array[1]) ? addslashes($this->input->xss_clean(urldecode(trim($arr[1])))) : '';
