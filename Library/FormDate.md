@@ -7,7 +7,7 @@ The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] wh
 
 [h3]Installation[/h3]
 
-• Download & unzip [url=http://lab.rotsen.be/php/ci/formdate012.zip]formdate.php[/url].
+• Download & unzip [url=http://lab.rotsen.be/php/ci/formdate013.zip]formdate.php[/url].
 • [only for CI ≤ 1.4.1] Put the init_formdate.php in your apps init folder. Create an init folder if it doesn’t exist.
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
@@ -61,7 +61,10 @@ function valid_date()
 
 [h4]Configuration[/h4]
 
-[code]string $config['prefix'] A prefix that will be added to all select name values[/code]
+[code]
+string $config['prefix'] A prefix that will be added to all select name values
+string $config['blank'] Display blank option elements for day, month and year
+[/code]
 
 [h4]formDate()[/h4]
 
