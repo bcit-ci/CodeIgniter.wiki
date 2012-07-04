@@ -17,14 +17,17 @@ valid_ip     No     Returns FALSE if the supplied IP is not valid.
 no_space     No     Returns FALSE if the supplied post contains spaces.
 [/code]
 [size=4]Code[/size]
+[url=http://codeigniter.com/forums/member/41074/]Author: TaMeR[/url]
 [code]
-    /**
-    * Error if there is a space
-    */    
-    function no_space($str)
-    {
-        return ( ! preg_match("#\s#", $str)) ? FALSE : TRUE;
-    }
+/**
+* Error if there is a space
+* @author        TaMeR / Dennis T. Kaplan
+* @version        1.0
+*/    
+function no_space($str)
+{
+    return ( ! preg_match("#\s#", $str)) ? FALSE : TRUE;
+}
 [/code]
 [size=4]Language[/size]
 [size=3]English[/size]
