@@ -25,9 +25,13 @@ By default, Modular CI expends modules to be installed in the directory 'modules
 [code]// set the location of our modules
 $this->load->module_path( 'modules' );[/code]
 
+If you have modules in multiple locations, all you have to to is you alter the location by calling the module_path() method again, with the new location.
+
 Once the path is set, you can initialize a module by using:
 [code]// Make the "my_module" module available
 $this->load->module('my_module');[/code]
+
+[i]A module remembers to location it is loaded from. After initializing it, you can change the module path without affecting the access to the modules methods.[/i]
 
 This is all you have to do. From this moment on, all files from this module can be accessed in a way similar to the way you would normally load them. Note that you don't have to load a library or a module before using it. It will be autoloaded as soon as you reference it:
 [code]// call a method in a library of our module
