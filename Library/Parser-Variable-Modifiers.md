@@ -1,14 +1,15 @@
-[[Category:Template Parser]]
-
+[[Category:Library::Community]] | [[Category:Library::Template Parser]]
+[h3]Introduction[/h3]
 CI_Parser extension that implements Smarty variable modifiers.
-
-[size=4][b]Usage[/b][/size]
+[h3]Download[/h3]
+[[File:VariableModifiers-v0.2.zip]]
+[h3]Usage[/h3]
 Used almost exactly the way [url=http://www.smarty.net/manual/en/language.modifiers.php]Smarty variable modifiers[/url] are used.
 
-[b]Exceptions:[/b]
+[b]Exceptions[/b]
 Strings do not need quotes.
 
-[b]Not implemented:[/b]
+[b]Not implemented[/b]
 default
 indent
 regex_replace
@@ -16,10 +17,9 @@ wordwrap
 
 See the comments at the top of the file for more info.
 
-[size=3][b]Example:[/b][/size]
+[h3]Example:[/h3]
 Controller:
-[code]
-class Test extends Controller {
+[code]class Test extends Controller {
 
     function Test()
     {
@@ -35,13 +35,10 @@ class Test extends Controller {
         
         $this->parser->parse('test', $data);
     }
-}
-[/code]
+}[/code]
 
 Template(view):
 [quote]Today is {adate|date_format} and this link is no more... {alink|strip_tags|lower}.[/quote]
 
 Will display:
 [quote]Today is Dec 30, 2002 and this link is no more... would've gone to google.[/quote]
-
-Download: [[File:VariableModifiers-v0.2.zip]]
