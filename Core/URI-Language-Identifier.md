@@ -29,7 +29,7 @@ $config['language_abbr'] = "es";
 /* set available language abbreviations */
 $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english", "ja" => "japanese");
 
-/* ignore the language segment */
+/* hide the language segment (use cookie) */
 $config['lang_ignore'] = TRUE;
 
 [/code]
