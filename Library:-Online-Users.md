@@ -42,7 +42,7 @@ Change line #26 and set the number of seconds for the user not being considered 
 
     $this->onlineusers->total_users();
     Returns the number of users that are active
-    Ex: &lt;?=$this->onlineusers->total_users());?&gt;
+    Ex: &lt;?=$this->onlineusers->total_users();?&gt;
 
 <h3>Showing the number of online robots</h3>
 
@@ -113,7 +113,7 @@ Advanced users listing
 
     Simple example on how to list the online members
 
-    $users = &$this->onlineusers->get_info(); //prefer using reference to best memory usage
+    $users = $this->onlineusers->get_info(); //prefer using reference to best memory usage
     foreach($user as $users) 
     {
         if(isset($user['data']['username'])) { print $user['data']['username']; } 
