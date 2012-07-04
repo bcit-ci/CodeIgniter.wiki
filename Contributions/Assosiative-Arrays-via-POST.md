@@ -4,14 +4,16 @@ before this solution, validating a checkbox value inside a checkbox group wasn't
 
 this wasn't handy in anyway so I had to write this contribution.
 
+read more about this topic into the original forum thread
+http://codeigniter.com/forums/viewthread/51260/ (any comments & bug reports should go there also, please )
 
-[b]Usage & Installation[/b]
+[h1]Usage & Installation[/h1]
 
 [h2]Usage[/h2]
 
-I've wrote a small sample script which illustrate everything for you, just check it out and check the source code well.
+I've wrote a small sample script which illustrate everything for you, just check it out and check the source codes well :)
 
-create a new controller file and call it test.php
+Create a new controller file and call it test.php
 fill the following codes:
 
 [code]
@@ -95,6 +97,16 @@ class test extends controller{
 
 ?&gt;
 [/code]
+
+[h2]Attention![/h2]
+
+[b]after applying this contribution you have to note some changes:[/b]
+
+1- due to the fact that we can't use brackets [ ] into a class variable, we can't access $this->validation->mycheckbox[b][[/b]element1[b]][/b]_error anymore to print the field error, so use $this->validation->error('mycheckbox[element1]') instead.
+
+2- same to echo a value, instead of $this->validation->mycheckbox[b][[/b]element1[b]][/b], use $this->validation->value('mycheckbox[element1]')
+
+3- to redefine a variable inside the $_POST, use $this->validation->set_post('mycheckbox[element1]' , 'new value here')
 
 
 
@@ -640,3 +652,6 @@ var $_value = array();
 }
 ?&gt;        
 [/code]
+
+
+[b]Congratulations, now you are able to access and validation and redefine assosiative arrays elements with not limits![/b]
