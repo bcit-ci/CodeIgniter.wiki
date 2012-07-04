@@ -61,14 +61,16 @@ class MY_Validation extends CI_Validation
      * @access    public
      * @return    bool
      */        
-    function run(&$parent)
+    function run(&$parent = NULL)
     {        
         // Do we even have any data to process?  Hmm?
         if (count($_POST) == 0 OR count($this->_rules) == 0)
         {
             return FALSE;
         }
-    
+        
+        isset($parent) OR $parent = $this->CI;
+        
         // Load the language file containing error messages
         $parent->load->language('validation');
                             
