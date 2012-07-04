@@ -13,11 +13,13 @@ In the download you find an sql file, you have to import that in your database u
 If you are having problems with the script you can reply at the forums that is found here: [url=http://codeigniter.com/forums/viewthread/146324/]http://codeigniter.com/forums/viewthread/146324/[/url].
 
 Database:
-[[File:tellafriend.zip]]
-[[File:tellafriend_-_V1.1.zip]]
+[[File:tellafriend.zip]] // Deprecated
+[[File:tellafriend_-_V1.1.zip]] // Deprecated
 
 * Next ones are with jquery and ajax
-[[File:tellafriend_V1.2.zip]] // Now with jquery and ajax
+[[File:tellafriend_V1.2.zip]] // Deprecated
 [[File:tellafriend_V1.2.1.zip]] // Fixed an Undefined variable: data
 
 Coming up is one that does not use a database.
+I am still searching in how to it the easiest way.
+If anyone can help me please tell me [url=http://codeigniter.com/forums/viewthread/146324/]http://codeigniter.com/forums/viewthread/146324/[/url]..
