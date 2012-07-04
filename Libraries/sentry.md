@@ -1,4 +1,8 @@
-[[Category:Libraries::Authorization]]
+[color=red]Sentry is not compatible with CodeIgniter 1.5+.[/color] See [url]http://codeigniter.com/forums/viewthread/45791/P75/[/url] for discussion. This page exists for historical purposes only.
+
+
+
+
 
 A simple security system [version 0.8.9].
 
@@ -189,3 +193,4 @@ Code can be found [url=http://www.thzero.com/programming/codeigniter/sentry.zip]
 Discussion can be found [url=http://www.codeigniter.com/forums/viewthread/1258/]here[/url].
 
 [[Category:Libraries]]
+[[Category:Libraries::Authorization]]
