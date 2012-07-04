@@ -48,10 +48,20 @@ class Layout
 $this->load->library('layout', 'layout_main');
 [/code]
 
+<u>~or~</ul>
+
+<u>Autoloading the library in your (/application/config/autoload.php) file:</u>
+[code]
+$autoload['libraries'] = array('layout');
+[/code]
+
+
 <u>Place this in the Controllers Methods:</u>
 [code]
 $this->layout->view('/shop/view_cart', $data);
 [/code]
+
+
 
 [h2]Master Layout Files: (/application/views/layout_main.php)[/h2]
 
