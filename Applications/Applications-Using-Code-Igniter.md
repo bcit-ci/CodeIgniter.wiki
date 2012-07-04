@@ -153,6 +153,8 @@ A website with reviews about restaurants in Athens, Greece.
 
 [h3]Websites using Code Igniter[/h3]
 
+[b][url=http://www.portaimprese.it]Portaimprese[/url][/b]. Directory site for companies in and around Rome based on CodeIgniter 2.0.
+
 [b][url=http://edgetube.com]EdgeTube Cellular[/url][/b]. Online cell phone store based on CodeIgniter 2.0.
 
 [b][url=http://ratemymechanic.us]Rate My Mechanic[/url][/b]. Rate My Mechanic is a website based on helping people find mechanics they can trust based on user ratings and reviews.
