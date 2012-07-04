@@ -1,21 +1,21 @@
 Setting Up:
 [code]
-        $this->users_validation->set_rules(array(
-            'username'    => 'trim|required|callback_users_validation->is_unique[username]',
+        $this->validation->set_rules(array(
+            'username'    => 'trim|required|callback_users_model->is_unique[username]',
             'password'    => 'trim|required|matches[confirm]',
         ));
 
 [/code]
 
-The callback function
+The callback function in users_model
 [code]
     /**
      * Validation callback
      **/
     function is_unique($value, $field)
     {
-        $this->validation->set_message('users_validation->is_unique', "The %s {$value} is not available. Try a different username");
-        return (bool)(!$this->users->findBy("{$field} = '{$value}'"));
+        $this->validation->set_message('users_model->is_unique', "The %s {$value} is not available. Try a different username");
+        return (bool)(!$this->findBy("{$field} = '{$value}'"));
     }
 
 [/code]
