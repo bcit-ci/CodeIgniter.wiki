@@ -343,6 +343,13 @@ function valid_country($countrycode='') {
 =================[size=4]Code[/size]========================
 
 [size=3]valid_ip[/size]
+
+[size=4]
+NOTE: Why this function ?
+We have in CI $this->input->valid_ip($ip)
+[/size]
+
+
 [url=http://codeigniter.com/forums/member/49849/]Author: Higher Logic[/url]
 [code]
 /**
