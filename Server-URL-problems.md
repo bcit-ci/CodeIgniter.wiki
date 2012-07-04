@@ -1,12 +1,12 @@
-In addition to the troubleshoot section within the user guide [url=http://www.codeigniter.com/user_guide/installation/troubleshooting.html]http://www.codeigniter.com/user_guide/installation/troubleshooting.html[/url] try setting the type ) which suggests appending an '?' to your URLs as a last result try forcing type:
+If you've tried the Troubleshooting section in the User Guide [url=http://www.codeigniter.com/user_guide/installation/troubleshooting.html]http://www.codeigniter.com/user_guide/installation/troubleshooting.html[/url]   and your still not satisfied try setting the AcceptPathInfo directive to 'On' in a htaccess file. Unfortunately some servers have this set to 'default' which will often rejects path info...
 
-# HTACCESS
-
+HTACCESS
+-------------------------------------
+# Allow path info for index.php
 <FilesMatch "^index.php$">
-SetHandler application/x-httpd-php
+SetHandler application/x-httpd-php #always a good idea to confirm type
 AcceptPathInfo On
 </FilesMatch>
+-------------------------------------
 
-Sometimes Apache just needs to be told that 'my.php' is actually a PHP file in order for path info to work correctly I believe it has something to do with security in Apache 2 ;)
-
-For more info have a read of this thread over at DevShed [url=http://forums.devshed.com/apache-development-15/acceptpathinfo-apache2t-34197.html?&highlight=PATH_INFO]http://forums.devshed.com/apache-development-15/acceptpathinfo-apache2t-34197.html?&highlight=PATH_INFO[/url]
+NB: This can be added to the same htaccess file as the mod_rewrite used to remove the index.php file
