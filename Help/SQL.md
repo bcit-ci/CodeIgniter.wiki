@@ -29,13 +29,13 @@ This page is where we should be able to point those people, and hopefully reduce
 
 
 [h2]Basic trouble-shooting[/h2]
+
 [h3]Something is going wrong[/h3]
 Before posting a message with this level of detail, review the guide on  [url="http://codeigniter.com/wiki/How_to_ask_a_good_question/"]how to ask a good question[/url].
 
-In general, the process is simple - you need to confirm what SQL is actually being passed to your database and then you need to replicate that SQL using the database's normal interface.
-
-There are two easy ways of identifying what is being passed, and these are detailed in the [url="/wiki/FAQ"]FAQ[/url].  A hint - you need to turn on profiling.
-
+In general, the process is simple:
+ [b]1[/b]. Confirm what SQL is actually being passed to your database (see the [url="/wiki/FAQ"]FAQ[/url] for how to do this)
+ [b]2[/b]. Replicate the SQL using a native interface (eg. the MySQL CLI) to determine where the problem lies
 
 
 
