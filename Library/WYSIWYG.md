@@ -38,7 +38,7 @@ function javascript_xihna( $textarea )
     _editor_lang = "it";      // And the language we need to use in the editor.
     &lt;/script&gt;
     &lt;/script&gt;
-    &lt;link rel="StyleSheet" href="&lt;?=$base?&gt;xinha/skins/titan/skin.css" type="text/css"&gt;
+    &lt;link rel="StyleSheet" href="&lt;?=$base?&gt;xinha/skins/titan/skin.css" type="text/css"&gt; //change the ref to css for other style
     
         xinha_editors = null;
         xinha_init    = null;
@@ -92,3 +92,55 @@ function javascript_xihna( $textarea )
 ?&gt;
 [/code]
 and save it in the plugins folder as xinha_pi.php. The file use the data in config file of CodeIgniter for link the javascript and css files at the xinha area.
+
+And finaly, add a controller
+
+[code]
+&lt;?php
+class  Editor extends Controller{
+    
+    function index()
+    {
+        
+        $this->load->plugin('xinha');
+        $dati['xinha_java']= javascript_xihna(array('txt')); // this line for the xinha
+        $this->load->view('xinha', $dati);
+    }
+?&gt;
+[/code]
+
+and the view file
+
+[code]
+<!DOCTYPE BHTML PUBLIC "-//BC//DTD BHTML 3.2 Final//EN">
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta http-equiv="Content-Type" content="text/html; charset=utf-8" /&gt;
+&lt;title&gt;Example of Xinha&lt;/title&gt;
+&lt;?=$xinha_java;?&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;form action="editor/test" method="POST"&gt;
+
+&lt;?
+$data = array(
+              'name'        => 'txt',
+              'id'          => 'txt',
+              'value'       => 'Try',
+              'rows'          => '30',
+              'cols'        => '50',
+              'style'       => 'width:100%',
+            );
+
+echo form_textarea($data);
+
+?&gt;
+&lt;input type="Submit"&gt;
+&lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+[/code]
+
+In the controller the [code]$dati['xinha_java']= javascript_xihna(array('txt')); [/code] point to txt textarea, but if you need two xinha area, edit the line as [code]$dati['xinha_java']= javascript_xihna(array('txt1','txt2')); [/code] and modify the view.
+
+That's all!
