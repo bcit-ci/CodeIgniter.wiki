@@ -1,7 +1,7 @@
 [b]This is a asset(js, css, jpg, png etc...) serving gzip compressing caching class.[/b]
-
+[quote]
 [b][size=4][[File:gz_asset_helper.zip]][/size][/b]
-
+[/quote]
 [b]The only area you need to change is the settings area at the beginning of the  class.[/b]
 
 [code]
