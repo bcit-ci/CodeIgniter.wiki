@@ -1,8 +1,5 @@
 [[Category:Library::Template Engine]] | [[Category:Library::Community]]
 
-It takes way too much time to write something on this wiki! Go there:
-[url=http://www.maestric.com/wiki/doku.php?id=php:codeigniter_template]Templates with CodeIgniter[/url]
-Jérôme Jaglale
+[url=http://maestric.com/en/doc/php/codeigniter_template]Most Simple Template Library for CodeIgniter[/url]: tutorial and several examples (several slots, navigation...)
 
-Post any comment/suggestion there:
-[url=http://codeigniter.com/forums/viewthread/60752/]CodeIgniter Forums: A simple Template library[/url]
+Jérôme Jaglale
