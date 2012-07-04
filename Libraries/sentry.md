@@ -1,3 +1,10 @@
+A simple security system.  It pulls the information from the a database table, which is configurable and only saves minimal information to the session.  It makes use of the standard session library, but can be used with the Native_session library.  I use the Sentry class in conjunction with the Filter system.
+
+I would recommend installing the Sentry system to the system\libraries folder so that is is available across applications.  The init script can handle the sentry system being in either the application or system libraries folder.  I would also recommend setting the Sentry system as an autoloaded core library.
+
+If installing the Sentry system to the system\libraries folder and using Native_session library, I'd recommend installing the Native_session library to the system\libaries folder. I would also recommend setting the Native_session system as an autoloaded core library.
+
+The Sentry library class.
 [code]
 &lt;?php if (!defined('SYSTEMPATH')) exit('No direct script access allowed');
 /**
@@ -23,9 +30,8 @@
  * requests.  It also can verify the logged in status of a user and permissions.
  *
  * The class requires the use of the Filter and NativeSession libraries.  It
- * is recommend that the Filter, NativeSession and Sentry libraries be placed
- * in the system\libraries folder and the init files for NativeSession and Sentry
- * be placed in the system\init folder.  The NativeSession and Sentry libraries
+ * It is recommend that the Sentry library be placed in the system\libraries folder 
+ * and the init files be placed in the system\init folder.  The Sentry library
  * should be auto loaded in the core classes section of the autoloader.
  *
  * @package     CodeIgniter
@@ -158,6 +164,7 @@ class Sentry
 ?&gt;
 [/code]
 
+The Sentry installation script.
 [code]
 &lt;?php if (!defined('SYSTEMPATH')) exit('No direct script access allowed');
 /**
@@ -177,15 +184,18 @@ class Sentry
 // ------------------------------------------------------------------------
 
 /**
- * Loads and instantiates sentry class.
+ * Loads and instantiates sentry class and loads the configuration.
  *
  * It is recommend to place the file in the system\init folder and the Sentry
- * class in the system\library folder.
+ * class in the system\library folder.  The file can also reside in the
+ * application\init folder.
+ *
+ * Configuration script should be placed in the application\config folder.
  *
  * @package        CodeIgniter
  * @subpackage    Libraries
- * @category    Sessions
- * @author        Dariusz Debowczyk
+ * @category    Security
+ * @author        Chris Schletter
  * @link        http://www.codeigniter.com/user_guide/libraries/sessions.html
  *
  */
@@ -204,6 +214,7 @@ $obj->ci_is_loaded[] = 'sentry';
 ?&gt;
 [/code]
 
+The Sentry configuration script.
 [code]
 &lt;?php  if (!defined('SYSTEMPATH')) exit('No direct script access allowed');
 
