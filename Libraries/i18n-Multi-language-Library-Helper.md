@@ -1,50 +1,37 @@
 [size=4][b]Not yet finished !!![/b][/size]
 
 
-This tutorial is about three language things:
+[b]This tutorial is about three language things:[/b]
 
-1) Using multi-language websites
+[b]1) Using multi-language websites[/b]
 
 http://domain.com [default language]
 http://domain.com/nl/...
 http://domain.com/de/...
 
-2) Using multi-language segments
+(Default is redirected to root: if default is dutch and the url is http://domain.com/nl/... the page is redirected to http://domain.com/...)
+
+[b]2) Using multi-language segments[/b]
 
 http://domain.com/news
 http://domain.com/nl/nieuws
 http://domain.com/de/
 
-3) Using multi-language domains
+(Default segment is the one of the default language. If a segment for and language is not set/given in the specific language file the default is given. If that one is not present the one given in the code is used.)
 
-...
+[b]3) Using multi-language domains[/b]
 
-[b]Multi-domain:[/b]
-http://domain.nl (dutch = nl)
-http://domain.com (english = en)
-
-[b]Multi-language:[/b]
-http://domain.nl/en/... (default dutch = nl, override english = en)
-http://domain.com/nl/... (default english = en, override dutch = nl)
-
-[b]Multi-segments:[/b]
-http://domain.nl/en/news (default dutch = nl, override english = en, english segments)
-http://domain.com/nl/nieuws (default english = en, override dutch = nl, dutch segments)
+http://domain.nl/nieuws
+http://domain.com/news
 
 
-In this tutorial I use libraries, helpers, routes, configs, hooks, etc.
-
-
-HMVC proof to use modules...
-
-
-[b]Used ideas:[/b]
+[b]Used ideas from:[/b]
 
 [url=http://maestric.com/doc/php/codeigniter_i18n]Internationalization (i18n) library by Jérôme Jaglale[/url]
 [url=http://codeigniter.com/wiki/URI_Language_Identifier/]URI Language Identifier by Wiredesignz[/url]
 
 
-This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files. application/languages/dutch/urls_lang.php
+This library / helper uses the usual way CI stores language-files. Inside the [b]application[/b] folder a folder named [b]languages[/b]. Inside laguages the language folders (dutch english etc.) and inside the language folders the language-files. For ex. application/languages/dutch/url_lang.php
 
 
 [b]application/config/routes.php[/b]
@@ -62,13 +49,7 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 
 [/code]
 
-The part "Urls" is only for the controllers. In my case I have a database with three tables: 
-
-Table "url_languages" > columns: lang_id, lang_ci, lang_cc
-Table "url_segments" > columns: urlseg_id, urlsec_first (bool), urlsec_line, urlsec_text
-Table "url_languages" > columns: urllang_id, urlseg_id, lang_id, urllang_text
-
-And I will generate the routes and language-files automaticaly. Later more on this...
+The part "Urls" is only for the controllers (or modules). Automated at the bottom of this tutorial.
 
 
 [b]application/config/config.php[/b]
@@ -465,3 +446,16 @@ In english produces same as:
 3) site_url('forum/general')
 
 If a "segment" does not exist, the name used to call the segment is used.
+
+
+
+....
+
+
+In my case I have a database with three tables: 
+
+Table "url_languages" > columns: lang_id, lang_ci, lang_cc
+Table "url_segments" > columns: urlseg_id, urlsec_first (bool), urlsec_line, urlsec_text
+Table "url_languages" > columns: urllang_id, urlseg_id, lang_id, urllang_text
+
+And I will generate the routes and language-files automaticaly. Later more on this...
