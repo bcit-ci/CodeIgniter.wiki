@@ -61,6 +61,6 @@ For CI 1.5 the init_db_session.php files is not needed.  Simply rename the DB_Se
 
 Using this class, the cookie only stores a unique session identifier. Everything else is matched from the database.
 
-[[Category:Session]]
+[[Category:Session]][[Category:Libraries::Session]]
 
-[[Category:Libraries::Session]]
+[[Category:Contributions::Libraries::PHP]]
