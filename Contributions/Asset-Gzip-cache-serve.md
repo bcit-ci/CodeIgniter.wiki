@@ -1,5 +1,6 @@
 [b]This is a asset(js, css, jpg, png etc...) serving gzip compressing caching class [/b]
-[i][[File:gz_asset_helper.zip]][/i]
+
+[b][color=tan][[File:gz_asset_helper.zip]][/color][/b]
 
 [code]
 //set variables
