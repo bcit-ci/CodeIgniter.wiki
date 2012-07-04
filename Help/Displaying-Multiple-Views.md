@@ -43,9 +43,9 @@ Also, the first View call must have [code]$output = [/code] before it. Then the 
 You can also, alternatively, pass the $output variable to the Output Class that CodeIgniter has (for caching or things like that), like so:
 
 [code]
-$output  = $this->load->view('your_view', 'your_data');
-$output .= $this->load->view('your_other_view', 'your_other_data');
-$output .= $this->load->view('your_last_view', 'your_last_data');
+$output  = $this->load->view('your_view', 'your_data', true);
+$output .= $this->load->view('your_other_view', 'your_other_data', true);
+$output .= $this->load->view('your_last_view', 'your_last_data', true);
 
 $this->output->set_output($output);
 ... your output parsing, caching, etc code here ...
