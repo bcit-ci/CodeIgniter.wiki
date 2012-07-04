@@ -1,7 +1,5 @@
 [url=http://codeigniter.com/forums/viewthread/54113/]forum thread[/url]
 
-[[File:DB_active_rec.zip]]
-
 This is a replacement of the [b]system/database/DB_active_rec.php[/b] file, allowing you to use several CI Active Record threads at the same time without overlapping.
 
 Sample code:
@@ -32,6 +30,7 @@ $this->db->set_identifier('default');
 [/code]
 
 Some apps (like Rapyd in dataset.php around line 253) tweak some AR variables without using the public functions. You'll have to hack them if you want to use the new [b]DB_active_rec.php[/b]. For example in Rapyd, the lines
+
 [code]
 // ...
 $this->db->ar_limit = FALSE;
@@ -161,7 +160,7 @@ class CI_DB_active_record extends CI_DB_driver {
 // ...
 
 [/code]
-
+[h3]Download[/h3]
 [[File:DB_active_rec.zip]]
 
 <hr>
