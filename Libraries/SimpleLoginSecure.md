@@ -1,5 +1,5 @@
-Name: SimpleLogin-Secure 1.0
-Download: [[File:SimpleLoginSecure-1.0.zip]]
+Name: SimpleLoginSecure 1.0.1
+Download: [[File:SimpleLoginSecure-1.0.1.zip]]
 Released: October 3, 2008
 CI Version: Tested with CodeIgniter 1.6.3
 Author: [url=http://dunae.ca]Alex Dunae[/url]
@@ -59,6 +59,11 @@ $this->simpleloginsecure->delete($user_id);[/code]
 <h3>Credits</h3>
 
 The original Simplelogin library was written by Anthony Graddy.  SimpleLogin-Secure was written by [url=http://dunae.ca]Alex Dunae[/url], 2008.
+
+<h3>Updates</h3>
+
+[em]Version 1.0.1, November 4, 2008[/em]
+Fixed hard-coded user table reference. Thanks, Thomas.
 
 
 [[Category:Contributions::Libraries::Authentication]]
