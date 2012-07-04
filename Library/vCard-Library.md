@@ -3,7 +3,9 @@
 A simple href to the controller function:
 
 [code]&lt;?php
-<a >Export vCard</a>
+foreach($contact as $key => $val){
+ anchor("controller/linkvcard/".$val['id'],'Export vCard');
+}
 ?&gt;[/code] 
 
 The controller function will be used to load, construct from a getvcard function contact data and then download the file&#40;zipped or plain .vcf&#41;:
