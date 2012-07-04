@@ -106,6 +106,15 @@ class Meta_tags {
         if(isset($config['robots']))
             $this->robots = $config['robots'];
     }
+
+    /**
+     * Sets the doctype for which the tags will be generated
+     * @param $doctype string choices are 'xhtml' and 'html'
+     */
+    function set_doctype($doctype)
+    {
+        $this->doctype = $doctype;
+    }
     
     /**
      * Sets a meta tag with name and content
