@@ -144,12 +144,12 @@ class MY_Validation extends CI_Validation {
     function javascript($alert_msg='', $alert_func='null')
     {
         if(!$this->_fields || !$this->_rules)
-            return 'function validation_run(f) {}';
+            return '&lt;script type="text/javascript"&gt;function validation_run(f) {}&lt;/script&gt;';
     
     
         // client-side javascript implementation of CI built-in validation rules.
         $script = '
-
+&lt;script type="text/javascript"&gt;
 String.prototype.trim = function() { return this.replace(/^\s\s*/, "").replace(/\s\s*$/, ""); }
 var Validator = function(f) { this.form = f; }
 Validator.prototype.required = function(str) { return str.search(/\S/) > -1; }
@@ -255,7 +255,7 @@ function display_alert&#40;errors&#41; {
                     .( isset($this->_fields[$field]) ? addslashes($this->_fields[$field]) : $field ).'",msg:"'.join(' ', $messages).'"}';
         }
         
-        $script .= "\nfunction validation_run(f) {\n\tvar rules = [\n\t\t" . join(",\n\t\t", $params) . "\n\t];\n\treturn new Validator(f).validate(rules,". $alert_func .");\n}\n";
+        $script .= "\nfunction validation_run(f) {\n\tvar rules = [\n\t\t" . join(",\n\t\t", $params) . "\n\t];\n\treturn new Validator(f).validate(rules,". $alert_func .");\n}\n&lt;/script&gt;";
 
         return $script;
     }
