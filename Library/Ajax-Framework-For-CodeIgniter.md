@@ -12,7 +12,7 @@ Cjax Framework separates your ajax controllers from your regular controllers. Wh
 
 
 <h2>Test</h2> just go to: 
-http://yoursite.com/ajax.php?controller=test&function=test
+http://yoursite.com/ajax.php?test/test
 
 (replace http://yoursite.com with the base directory where your CodeIgniter installation resides)
 
