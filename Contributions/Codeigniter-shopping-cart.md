@@ -1,7 +1,7 @@
 <h2>Background and Credits</h2>
 I learnt Codeigniter from a book <a href="http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452/ref=sr_1_2?ie=UTF8&s=books&qid=1257891007&sr=8-2">"Professional Codeigniter" by Mr. Thomas Myer.</a>
 
-I started learning PHP in six months ago and read a couple of good books about PHP and I had basic knowledge but not practical experience of PHP.
+I started learning PHP six months ago and read a couple of good books about PHP and I had basic knowledge but not practical experience of PHP.
 
 Professional Codeigniter was delightful to read. I have learnt a lot from the book. I highly recommend the book if you are a beginner like me and want to learn CI in practical ways.
 
