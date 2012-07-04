@@ -85,7 +85,8 @@ class View
     
     public function render($render = FALSE) /* render the view */
     {
-        $ci = get_instance();        
+        $ci = CI_Base::get_instance();    
+    
         $ci->load->vars(self::$partials);
         
         if ($this->layout)
