@@ -1,7 +1,7 @@
 [b]CodeIgniter language packs[/b]
 
 [quote]
-[[File:slovenian.zip|Version 1.7.2 (UTF8)]] translated by Rok
+[[File:slovenian.zip|Version 1.7.2 (UTF8)]] translated by Coccodrillo
 [/quote]
 
 [quote]
