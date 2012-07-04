@@ -169,10 +169,46 @@ It is simple to start using Doctrine now. First we must create a yaml schema fil
 ---
 User:
   columns:
-    username:
-      type: string(255)
-    password:
-      type: string(255)
+    id:
+      primary: true
+      autoincrement: true
+      type: integer(4)
+    username: string(255)
+    password: string(255)
+  relations:
+    Groups:                    # Relation alias or class name
+      class: Group             # Class name. Optional if alias is the class name
+      local: user_id           # Local: User.id = UserGroup.user_id. Optional
+      foreign: group_id        # Foreign: Group.id = UserGroup.group_id. Optional
+      refClass: UserGroup      # xRefClass for relating Users to Groups
+      foreignAlias: Users      # Opposite relationship alias. Group hasMany Users
+
+Group:
+  tableName: groups
+  columns:
+    id:
+      primary: true
+      autoincrement: true
+      type: integer(4)
+    name: string(255)
+
+UserGroup:
+  columns:
+    user_id:
+      type: integer(4)
+      primary: true
+    group_id:
+      type: integer(4)
+      primary: true
+  relations:
+    User:
+      local: user_id        # Local key
+      foreign: id           # Foreign key
+      onDelete: CASCADE     # Database constraint
+    Group:
+      local: group_id
+      foreign: id
+      onDelete: CASCADE
 [/code]
 
 Now if you run the following command it will generate your models in system/application/models
@@ -182,7 +218,7 @@ $ ./doctrine generate-models-yaml
 generate-models-yaml - Generated models successfully from YAML schema
 [/code]
 
-Now check the file system/application/models/generated/BaseUser.php
+Now check the file system/application/models/generated/BaseUser.php. You will see a compclass definition like below.
 
 [code]
 &lt;?php
@@ -192,14 +228,25 @@ Now check the file system/application/models/generated/BaseUser.php
  */
 abstract class BaseUser extends Doctrine_Record
 {
+
   public function setTableDefinition()
   {
     $this->setTableName('user');
-    $this->hasColumn('username', 'string', 255, array (
-));
-    $this->hasColumn('password', 'string', 255, array (
-));
+    $this->hasColumn('id', 'integer', 4, array('primary' => true, 'autoincrement' => true));
+    $this->hasColumn('username', 'string', 255);
+    $this->hasColumn('password', 'string', 255);
   }
+
+  public function setUp()
+  {
+    $this->hasMany('Group as Groups', array('refClass' => 'UserGroup',
+                                            'local' => 'user_id',
+                                            'foreign' => 'group_id'));
+
+    $this->hasMany('UserGroup', array('local' => 'id',
+                                      'foreign' => 'user_id'));
+  }
+
 }
 
 // Add custom methods to system/application/models/User.php
