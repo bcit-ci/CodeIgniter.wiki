@@ -19,6 +19,7 @@ This release will be suitable for not extremely complex applications, where you 
 FreakAuth_light includes:
 --------------------------------------------
 [b]FRONTEND [/b]
+
 --------------------------------------------
 - login/logout
 - user registration
@@ -26,6 +27,7 @@ FreakAuth_light includes:
 - change password
 ---------------------------------------------
 [b]ADMINISTRATION BACKEND[/b]
+
 ---------------------------------------------
 - list/detail/add/edit/del admins
 - list(paginated)/detail/add/edit/del users
@@ -34,6 +36,7 @@ FreakAuth_light includes:
 
 ---------------------------------------------
 [b]EXTRAS[/b]
+
 ---------------------------------------------
 => the applications uses nice [b]dynamic flash messages[/b]!!
 => the application also includes an [b]additional RSS reader[/b] (plugin + helper)
