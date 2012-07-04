@@ -25,6 +25,10 @@ The below code demonstrates how you would use the RSSParser class
   $this->load->library('RSSParser', array('url' => 'http://link.to/rss.xml', 'life' => 2));
   //Get six items from the feed
   $data = $this->rssparser->getFeed(6);
+
+  foreach ($data as $item) :
+    // do stuff with $item['title'], $item['description'], etc.
+  endforeach;
 [/code]
 
 The constructor expects the url of the rss feed, and the lifetime of the cache file in minutes. The getFeed function expects the number of feed items you would like to retrieve.
@@ -322,10 +326,11 @@ class RSSParser
 
 
     /* Return the feeds one at a time: when there are no more feeds return false
-     * @param No of items to return from the feed
+     * @param No of items to return from the feed (optional)
      * @return Associative array of items
     */
-    function getFeed($num) {
+    function getFeed($num = -1) {
+       if ($num == -1) return $this->data;
        $c = 0;
        $return = array();
        foreach($this->data AS $item)
