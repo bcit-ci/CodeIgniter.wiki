@@ -3,6 +3,10 @@
 [url=/wiki/File:greek_v1_1.7.2.zip/]Version 1.7.2[/url] translated by Iraklis Mathiopoulos
 [/quote]
 
+[quote]
+[[File:greek_v2.0.2.1.zip]] [CI Version 2.0.2 - Language Revision 1] translated by osci
+[/quote]
+
 [b]Notes[/b]
 Όλα τα αρχεία έχουν UTF-8 encoding.
 
@@ -12,6 +16,9 @@
 Ο λόγος είναι απλός. Περιέχουν κατά κανόνα error messages προς τον διαχειριστή/coder/designer του συστήματος. πχ 'The cache path you submitted is not valid or writable.'
 Πρώτον ΔΕΝ αφορούν τον τελικό χρήστη του application, και δεύτερον αν μεταφραστούν κάνουν τη δύσκολη τη ζωή του προγραμματιστή χωρίς λόγο. (αναζήτηση στο google σχετικά με τα errors). 
 
+
+Με βάση τα αρχεία της έκδοσης 1.7.2 έγινε και η αναβάθμιση στην έκδοση 2.0.2
+Ισχύουν τα παραπάνω.
 
 [b]User Guide translations[/b]
 [quote]
