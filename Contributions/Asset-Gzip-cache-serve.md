@@ -58,12 +58,13 @@ after document root e.g.
 [/b]
 [code]
     var $cache_folder = array(
-        'js'=>'sysFunc/cache/',
-        'css'=>'sysFunc/cache/',
-        'gif'=>'sysFunc/cache/',
-        'jpg'=>'sysFunc/cache/',
-        'jpeg'=>'sysFunc/cache/',
-        'png'=>'sysFunc/cache/',
-        'swf'=>'sysFunc/cache/'    
+        'js'=>'system/cache/',
+        'css'=>'system/cache/',
+        'gif'=>'system/cache/',
+        'jpg'=>'system/cache/',
+        'jpeg'=>'system/cache/',
+        'png'=>'system/cache/',
+        'swf'=>'system/cache/'    
     );
 [/code]
+[em]cache_folder: the folders that the assets will be cached[/em]
