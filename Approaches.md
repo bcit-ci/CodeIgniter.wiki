@@ -1,11 +1,11 @@
-[b][color=green]Category of approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color][/b]
+[b][color=green]Different approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color][/b]
 
 
 [h2]Explanation[/h2]
 
 This section is in response to the handful of regular forum posts that either cover old ground, or cover subjects for which there is no agreed Right Way of doing something.
 
-What you'll find here is a bunch of [i]very subjective[/i] descriptions of [i]different[/i] ways of doing things.  It's unlikely that you'll find complete solutions to things, but rather extracts from existing projects that demonstrate a particular approach.
+What you'll find here is a bunch of [i]very subjective[/i] descriptions of different ways of doing things.  It's unlikely that you'll find complete solutions to things, but rather extracts from existing projects that demonstrate a particular approach.
 
 Under each '[b]How can you do this[/b]?' sub-category, each page belongs to one person, and consequently describes exactly one way of approaching a task or problem.
 
