@@ -58,6 +58,73 @@ class Menu
     }
 }
 [/code]
+Here is the style code
+[code]
+#HeaderNav {
+border: 1px solid #000000;
+background: #333333;
+color: #ffffff;
+}
+
+#HeaderNav a {
+border: 1px solid #000000;
+background: #333333;
+color: #ffffff;
+}
+
+#HeaderNav a:hover {
+border: 1px solid #000000;
+background: #333333;
+color: #ffffff;
+}
+
+#Navbar {
+
+}
+
+#Navbar ul.menu {
+/* font-family: Verdana, Arial, Helvetica, sans-serif; */
+font-size: .8em;
+font-style: normal;
+line-height: 1.3em;
+font-weight: normal;
+font-variant: normal;
+text-transform: none;
+color: #00CC33;
+text-decoration: none;
+background-color: #CCCCCC;
+text-indent: 0em;
+/* list-style-position: inside; */
+list-style-position: outside;
+list-style-type: none;
+padding: 0 0 0 0;
+margin: 0 0 0 0;
+}
+
+#Navbar li {
+margin: 0 0 0 0;
+list-style-type: none;
+}
+#Navbar a {
+display: block;
+padding: 2px 2px 2px 1em;
+border: 1px solid #000000;
+background: #dcdcdc;
+text-decoration: none; /*remove the link underlines*/
+}
+
+#Navbar a:link, 
+#list-menu a:active, 
+#list-menu a:visited {
+color: #000000;
+}
+
+#Navbar a:hover {
+border: 1px solid #000000;
+background: #333333;
+color: #ffffff;
+}
+[/code]
 
 If you make an improvement or have questions post them here:
 
