@@ -1,131 +1,41 @@
 [[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Library::Database]]
 A lighweight and easy-to-use ORM for CodeIgniter. Gas was built specifically for CodeIgniter app. It uses standard CI DB packages, also take anvantages of its validator class. Gas provide methods that will map your database table and its relation, into accesible object.
-[h3]For download or recent update, look at [url=https://github.com/toopay/CI-GasORM-Library]CI-GasORM-Library[/url][/h3]
-[h3]Feature[/h3]
-1. Finder, including aggregates, join, etc.
-2. Validation mechanism (rely on CI Form validation).
-3. Write operation (INSERT, UPDATE, DELETE).
-4. Relationship (one-to-one, one-to-many, many-to-many).
+[h4]For download or recent update, look at [url=http://goo.gl/T5gmI]GasORM @ GitHub[/url]. This library also [url=http://getsparks.org/packages/Gas-ORM/versions/HEAD/show]available at Sparks[/url].[/h4]
 
-[h3]Convention[/h3]
-An example of user model :
+[h3]Requirements[/h3]
+1. PHP v.5.2.x
+2. CodeIgniter v.2.x.x
+
+[h3]Features[/h3]
+1. Supported databases : cubrid, mssql, mysql, oci8, odbc, postgre, sqlite, sqlsrv.
+2. Support multiple database connection.
+3. Multiple relationship (has_one, has_many, belongs_to, has_and_belongs_to) with custom relationship setting (through, foreign_key, foreign_table)
+4. Various finder method (can chained with most of CI AR) and aggregates.
+5. Validation and auto-mapping input collection, with minimal setup.
+6. Hooks points, to control over your model.
+7. Transaction, cache, and other CI AR goodness.
+
+[h3]Planned Features[/h3]
+1. Auto-create and auto-synchronize tables (utilize Migration)
+2. Support for hierarchical data (tree traversal)
+3. More useful features, but keep both size and performance for a good use.
+
+[h3]Example Usage[/h3]
 [code]
-class User extends Gas {
-    
-    public $relations = array(
-                            'has_one' => array('wife' => array()),
-                            'has_many' => array('kid' => array()),
-                            'has_and_belong_to' => array('job' => array()),
-                        );
+// FINDER
+$all = Gas::factory('user')->all());
+$some_user = Gas::factory('user')->find_by_username('foo');
 
-    function _init()
-    {
-        $this->_fields = array(
-          'id'       => Gas::field('auto'),
-          'name'     => Gas::field('char[40]'),
-          'email'    => Gas::field('email'),
-          'username' => Gas::field('char', array('callback_username_check')),
-          'active'   => Gas::field('int[1]'),
-        );
-    }
+// WRITE (INSERT, UPDATE, DELETE) AND VALIDATION
+$new_user = new User;
+$new_user->fill($_POST)->save(TRUE);
 
-}
+// RELATIONSHIP & EAGER LOADING
+$some_user = Gas::factory('user')->with('wife', 'kid', 'job')->find(1));
+$some_user_wife = $some_user->wife;
 [/code]
-[h3]Usage Examples[/h3]
-[code]
-$user = new User;
 
-// Fetch record
-$users = $user->all();
-if($user->has_result())
-{
-    foreach($users as $single_user)
-    {
-        var_dump($single_user->to_array());
-    }
-}
-
-$someuser = $user->find_by_email('foo@bar.com', 1);
-
-$join_user = $user->left_join_phone()->find(35);
-
-// Write Operations (Insert, Update, Delete)
-$user = new User;
-
-$user->id = $_POST['id'];
-$user->name = $_POST['name'];
-$user->email = $_POST['email'];
-$user->username = $_POST['username'];
-
-if( ! $user->save(TRUE))
-{
-    var_dump($user->errors());
-}
-else 
-{
-    $created_id = $user->last_id();
-}
-
-$user_update = $user->find($created_id);
-
-if($user->has_result())
-{
-    $user_update->email = 'changed@world.com';
-    $user->save();
-    var_dump($user_update->errors());
-}
-
-var_dump($user->delete(1, 2, 3));
-
-// Relationship (one-to-one, one-to-many, many-to-many)
-$user1 = $user->find(1);
-
-if($user->has_result())
-{
-    var_dump($user1->wife->to_array());
-    var_dump($user1->wife->delete());
-}
-
-$user1 = $user->find(1);
-
-if($user->has_result())
-{
-    foreach($user1->kid as $kid)
-    {
-        var_dump($kid->to_array());
-    }
-}
-
-// Eager Loading
-$user = new User;
-
-$all_users = $user->with('wife', 'kid', 'job')->all(); 
-
-if($user->has_result())
-{
-    foreach($all_users as $single_user)
-    {
-        echo $single_user->name.' has these details :';
-
-        echo $single_user->name.' has one wife :';
-        var_dump($single_user->wife->to_array()); 
-
-        echo $single_user->name.' has many kids :';
-        foreach($single_user->kid as $kid) 
-        {
-            var_dump($kid->to_array()); 
-        }
-
-        echo $single_user->name.' has several jobs :';
-        foreach($single_user->job as $job) 
-        {
-            var_dump($job->to_array()); 
-        }
-    }
-}
-[/code]
-============================================================================
-Comments on those libraries should self explanatory, but if you need to go more depth about Gas, read the full post about its functionality available methods and convention at [url=http://taufanaditya.com/gas-orm]my blog post[/url].
+Comments on those libraries should self explanatory. I write a specific [url=http://taufanaditya.com/gas-orm]post at my blog[/url], for further information regarding this library, in-depth usage, convention and available methods.
 
 [i]Cheers.[/i]
 Taufan Aditya A.K.A [b]Toopay[/b]
