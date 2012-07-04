@@ -1,4 +1,5 @@
-Code Igniter bundles a session class, working with cookies and limited database support in version 1.6. Unfortunately, this class stores session userdata directly inside the cookie, even when using the database.
+Code Igniter bundles a session class, working with cookies and limited database support in version 1.6. Unfortunately, this class stores session userdata directly inside the cookie, even when using the database. 
+This is where NGSession steps in. It stores any userdata also in the database, if a database is being used.
 
 [h2]Overview[/h2]
 - Based on a combination of Codeignitors Session.php in version 1.6 and DBSession.
