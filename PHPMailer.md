@@ -1,5 +1,11 @@
 Download the distribution. Rename folder, phpmailerv2.3 to phpmailer. Save in Application/plugins directory. Create file and name to phpmailer_pi.php 
 
+
+[h4]CREDITS:[/h4]
+[b]Author: Thorpe Obazee (danfreak)
+website: [url=http://pinoysmartlife.com/phpmailer-plugin-for-codeigniter/112/]http://pinoysmartlife.com[/url]
+The original PHPMailer package[url=http://phpmailer.codeworxtech.com/]http://phpmailer.codeworxtech.com/[/url][/b]
+
 phpmailer_pi.php
 
 [code]
