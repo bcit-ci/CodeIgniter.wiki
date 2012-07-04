@@ -2,27 +2,8 @@
 
 [h3]Excel CSV helper for CodeIgniter[/h3]
 
-[url=http://maestric.com/en/doc/php/codeigniter_csv]http://maestric.com/en/doc/php/codeigniter_csv[/url]
+[url=http://maestric.com/en/doc/php/codeigniter_csv]Usage examples[/url]
 
-[code]$array = array(
-    array('Last Name', 'First Name', 'Gender'),
-    array('Furtado', 'Nelly', 'female'),
-    array('Twain', 'Shania', 'female'),
-    array('Farmer', 'Mylene', 'female')
-);
- 
-$this->load->helper('csv');
-echo array_to_csv($array);[/code]
-
-[code]
-"Last Name","First Name",Gender
-Furtado,Nelly,female
-Twain,Shania,female
-Farmer,Mylene,female
-[/code]
-
-Possible to directly download:
-[code]array_to_csv($array, TRUE)[/code]
 
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
