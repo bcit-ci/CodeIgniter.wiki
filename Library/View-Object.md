@@ -139,7 +139,7 @@ $example = $this->view->render(TRUE) // assign to a variable[/code]
 &lt;body&gt;
    &lt;? $menu->render(); ?&gt;
    <div id="mainContent">
-      &lt;? $content->render(); ?&gt;
+      &lt;? echo $content; ?&gt;
    </div>
 &lt;/body&gt;
 
