@@ -50,14 +50,14 @@ Its usage:
 
 Default gregorian calendar ( The calendar that is common in most countries)
 [code]
-         $this->load->library('Calendar');
-         echo $this->calendar->generate();
+$this->load->library('Calendar');
+echo $this->calendar->generate();
 [/code]
 
 Default persian calendar
 [code]
-         $config=array("base_calendar"=>"persian");
+$config=array("base_calendar"=>"persian");
          
-         $this->load->library('Calendar',$config);
-         echo $this->calendar->generate();
+$this->load->library('Calendar',$config);
+echo $this->calendar->generate();
 [/code]
