@@ -43,5 +43,3 @@ $this->load->view('layout', $layout);[/code]
 
 [h3]Download[/h3]
 [[File:Piechart.zip]]
-
-[url=http://www.besttermpaper.com]research papers[/url]: Piechart samples
