@@ -44,11 +44,10 @@ Controllers may also be loaded from module/controllers subdirectories.
 Resources may be cross loaded between modules. ie: $this->load->model('module/model');
  
  
-Use application/libraries/MX_Controller.php to contain controller base classes
-instead of using MY_Controller.
+Use application/libraries/MX_Controller.php to contain Controller class extensions instead of using MY_Controller.
  
  
-The MX_Loader feature is deprecated as of version 5.2.05
+Use application/libraries/MX_Loader.php to contain Loader class extensions instead of using MY_Controller.
  
  
 modules::run() is now dedicated to returning view partials only, and it will return buffered output (a view) from a controller. The syntax for using modules::run is a URI style segmented string and unlimited variables. 
