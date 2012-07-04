@@ -9,10 +9,12 @@
 Original Author: [b]Jérôme Jaglale[/b].
 Original Post (and instructions): [url]http://maestric.com/doc/php/codeigniter_i18n[/url].
 Modifications by [b]Yeb Reitsma[/b]
+[i]Placeholders substitution in language strings[/i]: [b][url=http://codeigniter.com/member/40637]alvil[/url][/b]
 [h2]What it does:[/h2]
 Use [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class[/url] through the language in the URI:
 [pre]http://example.com/en/welcome
 http://example.com/es/welcome[/pre]
+with the possibility to add placeholders ("%s") inside your language strings, to make it more dinamic.
 [h2]Installation and configuration:[/h2]
 [h3]1. Use pretty URLs (without index.php)[/h3]
 a) With Apache it's usually achieved with [b]mod_rewrite[/b] through an .htaccess. (See [url=http://codeigniter.com/user_guide/general/urls.html]CodeIgniter User Guide for URLs[/url] for more information about this)
@@ -274,6 +276,11 @@ where [b]en|de|fr|nl[/b] are the same languages as in your "MY_Lang"'s "$languag
 [h3]5. Creating languages files[/h3]
 As explained in [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class user guide[/url]. Read this carefully to learn how to load, store and write language files.
 
+You can add [b]placeholders[/b] inside your strings. For instance, if you like to add the "username" to a string, you can by writing this lang string:
+[code]$lang['welcome'] = "Welcome, %s.";[/code]
+
+See [b]7. Create View[/b] for further reference.
+
 [h3]6. Create Controller[/h3]
 [code]&lt;?php
 class About extends Controller {
@@ -295,13 +302,20 @@ class About extends Controller {
 /* End of file about.php */
 /* Location: ./application/controllers/about.php */[/code]
 
-[h3]Create View[/h3]
+[h3]7. Create View[/h3]
 To fetch a lang line or add an anchor:
 [code]<p>&lt;?=lang('about.gender')?&gt;</p>
  
 <p>&lt;?=anchor('music','Shania Twain')?&gt;</p>[/code]
 
 Read [url=http://codeigniter.com/user_guide/helpers/language_helper.html]CodeIgniter's Language Helper user guide[/url] to learn more on how to fetch language lines.
+
+
+In case you use placeholders inside your language strings, you can use them like this:
+[code]<p>&lt;?php $username = "John Doe";
+echo lang('welcome', $username)?&gt;</p>[/code]
+
+This should appear like: [code]Welcome, John Doe.[/code] (Using the language string of step 5)
 
 
 
@@ -326,3 +340,6 @@ site_url('css/styles.css');
 
 [h2]Further information and useful modifications[/h2]
 - [url=http://codeigniter.com/forums/viewthread/197965/#930928]Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"[/url]
+
+[h2]Disclaimer[/h2]
+It works on a scratch installation of CodeIgniter 2.0.3, on MAPM 2.0.3 (localhost) in Mac OS X 10.7.2 (2011-10-23)
