@@ -14,7 +14,7 @@ The following code is compatible and tested with [b]CodeIgniter 1.6.3 and 1.7.0[
 
 [h3]Advantages over built-in cache[/h3]
 
-This extension is 3 times more memory efficient as the current (1.7.0) caching system, so even if you don't need the header caching, this extension is worth installing. Thanks to [url=http://codeigniter.com/forums/member/74166/] narkaT[/url] for the pass-by-reference optimization. For benchmarks, please visit the [url=http://codeigniter.com/forums/viewthread/84852/P75/] Header caching thread[/url]
+This extension is more memory efficient as the current (1.7.0) caching system, so even if you don't need the header caching, this extension is worth installing. Thanks to [url=http://codeigniter.com/forums/member/74166/] narkaT[/url] for the pass-by-reference optimization. For benchmarks, please visit the [url=http://codeigniter.com/forums/viewthread/84852/P75/] Header caching thread[/url]
 
 [h3]Instructions[/h3]
 
@@ -155,7 +155,7 @@ class MY_Output extends CI_Output {
         $this->headers = $cache['headers'];
                 
         // Display the cache
-        $this->_display(&$cache['output']);
+        $this->_display($cache['output']);
         log_message('debug', "Cache file is current. Sending it to browser.");        
         return TRUE;
         
