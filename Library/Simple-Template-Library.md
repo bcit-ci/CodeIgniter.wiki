@@ -7,7 +7,7 @@ This is a small template class that I am currently using on a university project
 1. Create [b]Template.php[/b] in [b]system/libraries[/b]
 
 2. Open [b]config/autoload.php[/b] and add 'template' and 'parser' into the autoload lib array:
-[code]$autoload['libraries'] = array('template'.'parser');[/code]
+[code]$autoload['libraries'] = array('template','parser');[/code]
 
 [h2]Source[/h2]
 
