@@ -100,7 +100,7 @@ class MY_Language extends CI_Language
 function current_url()
 {
     global $URI;
-    return $URI->config->site_url(str_replace($URI->config->item('language_abbr'),'',$URI->uri_string()));
+    return rtrim($URI->config->site_url(), $URI->config->item('language_abbr').'/').$URI->uri_string();
 }
 [/code]
 
