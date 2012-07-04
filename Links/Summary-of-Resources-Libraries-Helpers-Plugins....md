@@ -5,7 +5,7 @@ This is a compilation of community contributed resources. Most of the text is st
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
 
-LIBRARIES
+[b] LIBRARIES [/b]
 
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
@@ -26,7 +26,7 @@ Simplelogin is designed to give you a quick and simple login library that will g
 Library: [url=http://codeigniter.com/wiki/Simple_Authorization_Lib/] Simple Authorization Lib [/url]
 
 
-Session Libraries
+[i] Session Libraries [/i]
 Sessions form the backbone of nearly every web application you can build. Tracking logins, userinformation, preferences, etc. Code Igniter does come with its own very handy session class, but there are community contributions that make working with sessions even more secure and powerful. There are at least 3 excellent contributions in the session management realm.
 
 Library: [url=http://www.codeigniter.com/wiki/Native_session/] Native Session [/url] 
@@ -71,10 +71,8 @@ Demonstrates using a combination of tools to build a website. Addresses some que
 Library: [url=http://codeigniter.com/wiki/jQuery/] jQuery [/url]
 For fancy Web 2.0 stuff using (www.jquery.com] jQuery [/url]. It’s lean, it’s easy, it’s fast and it’s fun. To speed up production uses a jquery class. It’s far from complete, probably has bugs, error handling broke but posted anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using http://www.visualjquery.com/index.xml is very much recommended, the jquery API is on it. 
 
-
 Library: [url=http://codeigniter.com/wiki/Form_Generation/] Form Generation [/url]
 Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x.
-
 
 Library: [url=http://codeigniter.com/wiki/FormDate/] Formdate [/url]
 FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The forum thread were it all started.
@@ -147,8 +145,7 @@ Library: [url=http://codeigniter.com/wiki/captcha/] captcha [/url]
 An older CI plugin for generating captcha is converted to a library.
 
 
-
-PLUGINS
+[b] PLUGINS [/b]
 
 Plugin: [url=http://www.codeigniter.com/wiki/PDF_generation_using_dompdf/] PDF generation using dompdf plugin [/url].
 I needed to be able to generate PDFs on the fly for Bambooinvoice's invoice export. There are a few choices out there, and I played with most of them. FPDF was nice, but I found the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they’d essentially need to learn a new language).  After much searching, I hit upon dompdf.  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML. Please note, that it is PHP 5 only. 
@@ -164,7 +161,7 @@ This library reads an Excel formatted spreadsheet document.  Currently it only w
 
 
 
-HELPERS
+[b] HELPERS [/b]
 
 Helper: (FAF) [url=http://www.ciforge.com/projects/formautofill] Form Auto Fill [/url]
 Form Auto Fill is a helper will populate HTML form elements with values taken from hashed array or object
@@ -189,13 +186,13 @@ Designed for humans first and machines second, microformats are a set of simple,
 
 
 
-CORE
+[b] CORE [/b]
 
 Core: Filters system &#40;http://www.ciforge.com/projects/filters-system&#41;
 Filters allow you to execute code before, after or &#39;around&#39; a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 
-MINI-APPLICATIONS
+[b] MINI-APPLICATIONS[/b]
 
 Mini-Application: [url=http://www.ciforge.com/projects/codecrafter] CodeCrafter [/url]
 CodeCrafter is a code generator for the Code Igniter framework. One might say, it is a CRUD utility. It will convert your database into ready-to-run CodeIgniter source code.
