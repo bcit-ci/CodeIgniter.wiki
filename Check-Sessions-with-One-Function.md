@@ -5,15 +5,46 @@ Today I played around with creating a helper function that will do just that.
 Helper File &#40;session_helper.php&#41;
 [code]
 &lt;?php
-    function check_sessions() {
-        $ci=& get_instance();
-        if($ci->session->userdata('username')) {
-            return true;
-        } else {
-            redirect('/');
+    //Function returns the CI instance
+    //================================
+    //Usage:
+    //================================
+    //instance()->uri->segment(3);
+    //================================
+    //Replaces:
+    //================================
+    //$ci =& get_instance();
+    //================================
+    if(!function_exists('ci_instance')) {
+        function ci_instance() {
+            return get_instance();
         }
     }
-?&gt;
+
+    if(!function_exists('check_sessions')) {
+        function check_sessions($session_name) {
+            if(is_array($session_name)) {
+                foreach($session_name as $s) {
+                    a($s);
+                }
+            } else {
+                a($session_name);
+            }
+        }
+    }
+    
+    if(!function_exists('a')) {
+        function a($session_name) {
+            if(ci_instance()->session->userdata($session_name)) {
+                return true;
+            } else {
+                redirect('/');
+            }
+        }
+    }
+
+/* End of file session_helper.php */
+/* Location: /application/helpers/session_helper.php */
 [/code]
 
 Controller (admin_panel.php)
@@ -22,8 +53,11 @@ Controller (admin_panel.php)
     Class Admin_panel extends Controller {
         function Admin_panel() {
             parent::Controller();
-            //check to make sure username is set in session
-            check_sessions();
+            //check one session data
+            check_sessions('username');
+            
+            //check multiple session data
+            check_sessions(array('username', 'id'));
         }
         
         function index() {
@@ -31,7 +65,8 @@ Controller (admin_panel.php)
         }
     }
 
-?&gt;
+/* End of file admin_panel.php */
+/* Location: /application/controllers/admin_panel.php */
 [/code]
 
 Take note that I am auto loading my helper file in autoload.php
