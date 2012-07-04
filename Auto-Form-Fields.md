@@ -55,6 +55,7 @@ Example usage:
 [code]
 // Controller
 
+$this->load->helper('form');
 $data['user'] = $this->db->where('id',1)->get('users');
 $this->load->view('form_view',$data);
 
