@@ -1,5 +1,5 @@
-[[Category:Category:Contributions::Helpers]] 
-[[Category:Category:Contributions::Helpers::Form]]
+[[Category:Contributions::Helpers]] 
+[[Category:Contributions::Helpers::Form]]
 This is my first item of contribution, so I might need a bit of guidance. This is a replacement for the default set_value() form helper that supports indexes in form elements. The index must be predefined, so my_field[] will not work, however my_field[2] will.
 
 [code]
