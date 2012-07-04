@@ -10,5 +10,5 @@ $this->load->library('nusoap');
 
 Note: 
 This requires that you've downloaded the standard nusoap files located here: 
-http://dietrich.ganx4.com/nusoap
+http://sourceforge.net/projects/nusoap/
 And have installed them relative to this file &#40;in your library folder&#41;
