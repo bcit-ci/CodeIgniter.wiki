@@ -7,7 +7,7 @@ When you are done grabbing, you should place both files in your [i]application/l
 
 And that is it!
 
-[h4]Unless you are running PHP 4[/h4]
+[h3]Unless you are running PHP 4...[/h3]
 
 [h2]Usage[/h2]
 A module consists of at least one controller and might include a number of models and/or views. These must be placed in the [b]application/modules/MODULENAME/[/b] folder (with [b]MODULENAME[/b] being the name of your module, ie. blog, forum, etc).
