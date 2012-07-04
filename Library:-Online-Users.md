@@ -10,7 +10,6 @@
     Auto-clean expired hits
     Easy-way to display how many users are online
     Database server NOT needed (it uses text file instead)
->
 
 <h2>Class advanced features</h2>
 
@@ -26,9 +25,11 @@ Change line #16 with your custom database file &#40;requires read/write permissi
 
 Change line #26 and set the number of seconds for the user not being considered online anymore. (timeout)
 
+<strong>Not tested on PHP 4</strong>
+
 <h2>Using the class</h2>
 
-<h3>Loading the class
+<h3>Loading the class</h3>
 
     You can load this class as the same way you do to load another CI's classe
     $this->load->library('OnlineUsers');
