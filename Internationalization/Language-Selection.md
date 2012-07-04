@@ -1,4 +1,4 @@
-There is a new version of the Language Selection that exhibits a slightly different behavior. Please see [[Language Selection 2]] for deteils.
+There is a new version of the Language Selection that exhibits a slightly different behavior. Please see [[Language Selection 2]] for details.
 
 [b]Overview[/b]
 This package allows you to select the national language of your web site. The initial language is determined from the browser's language list as available to PHP as the $_SERVER['HTTP_ACCEPT_LANGUAGE'] value. This list should reflect the language preferences of the user.
