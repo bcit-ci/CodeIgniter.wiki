@@ -14,6 +14,19 @@ This way codeigniter may be the first framework to support multiple calendars (n
 
 The base JS codes are Public domain and our own works license will be GPL and  we can change it for CI, to fit in codeigniter license.
 
+Here there is a libs and a sample controller to use them
+[[File:multi_calendar.zip]]
+
+This file contains:
+Multi_Calendar.php: A new Multi_Calendar class to do calendar based calculations for many calendars like Gregorian, Persian, Hebrew, Arabic, French, ...
+
+Calendar:Old calendar of CI which has been changed to use new multi-calendar architecture.
+
+Calendar_Persian, Calendar_Gregorian: Two calendar implementation based on new form.
+
+Blog:A sample controller.
+
+
 [quote]
 /home/kaveh/calendar_kmz/:
 total 8
