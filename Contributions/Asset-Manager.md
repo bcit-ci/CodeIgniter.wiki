@@ -221,42 +221,42 @@ $this->load->library("assets");
  *  http://localhost/ci/assets/public/images/header.jpg
  */
 
-$this->assets->url("header.jpg");
+echo $this->assets->url("header.jpg");
 
 /*
  *  URL
  *  http://localhost/ci/assets/admin/images/header.gif
  */
 
-$this->assets->url("header.gif","admin");
+echo $this->assets->url("header.gif","admin");
 
 /*
  *  URL
  *  http://localhost/ci/assets/shared/images/header.css
  */
 
-$this->assets->url("style.css","shared");
+echo $this->assets->url("style.css","shared");
 
 /*
  *  Image
  *  <img src="http://localhost/ci/assets/public/images/header.jpg" />
  */
 
-$this->assets->load("header.jpg");
+echo $this->assets->load("header.jpg");
 
 /*
  *  Image
  *  <img src="http://localhost/ci/assets/shared/images/header.png" />
  */
 
-$this->assets->load("header.png","shared");
+echo $this->assets->load("header.png","shared");
 
 /*
  *  Image
  *  <img src="http://localhost/ci/assets/public/images/header.gif" border="0" class="img_class" />
  */
 
-$this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_class"));
+echo $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_class"));
 
 /*
  *  Put this in between the &lt;head&gt;&lt;/head&gt; tag to load up some php enabled
@@ -267,6 +267,7 @@ $this->assets->load("header.gif","public",array("border"=>"0","class"=>"img_clas
 
 $this->assets->load("style.css");
 $this->assets->load("calendar.css","shared");
+echo $this->assets->display_header_assets();
 // Javascript will work too but won't render in this wiki
 ?&gt;
 [/code]
