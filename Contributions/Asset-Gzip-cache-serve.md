@@ -1,3 +1,4 @@
+[b]This is a asset(js,css,jpg,png etc...) serving gzip compressing caching class [/b]
 [code]
 /**
 * ----------------------------------------------------------------------------
