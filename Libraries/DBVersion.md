@@ -7,7 +7,7 @@ DBVersion is a database versioning tool, used to synchronize and keep track of d
 &lt;?xml version="1.0" encoding="UTF-8"?&gt;
 <dbversion>
     <version id="1">
-        <createColumn name="customer.personalnr" type="varchar(20)" />
+        <createColumn name="customer.personalnr" type="varchar(20)" after="column" />
         <createIndex name="table.indexname" columns="column1,column2" primary="true" unique="true" />
         <dropColumn name="table.column" />
         <dropIndex name="table.indexname" />
