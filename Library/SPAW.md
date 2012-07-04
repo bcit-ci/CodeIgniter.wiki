@@ -51,4 +51,5 @@ This integration is not exhaustive and I am releasing this under the same licens
 [h2]Links[/h2]
 Wiki resource
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
+[url=http://www.allweekwalls.com/]Temporary walls[/url]
 [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
