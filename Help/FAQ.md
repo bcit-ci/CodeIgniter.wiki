@@ -65,7 +65,7 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
 
 
 
-[h2]Platform differences[/h2]
+[h2]Site moves and platform differences[/h2]
 
 [i]Relocating from GNU/Linux to Windows, changing databases engines, that kind of thing[/i]
 
@@ -73,9 +73,10 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
 
 There are several sub-categories to this problem, depending what you mean by 'doesn't work'[/h4]
 
-We assume that you have done the following steps:
+[color=green]We [b]assume[/b] that you have done [b]ALL[/b]the following easy steps:[/color]
  [b]o[/b]  used [b]phpinfo.php[/b] to determine if [b]mod_rewrite[/b] is actually running
  [b]o[/b]  checked the contents of your [b].htaccess[/b] for a specific reference to your dev box
+ [b]o[/b]  changed the [b]$config['uri_protocol'][/b] - trying ALL of the FIVE choices there
 
 
 [h4]Subcategory - my index.php isn't being hidden anymore[/h4]
