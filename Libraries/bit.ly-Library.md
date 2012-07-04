@@ -28,12 +28,12 @@ echo $this->bitly->expand(array('http://bit.ly/bldm16'));[/code]
 If there is only a single target, it will return the longUrl for that, otherwise it returns the entire response.
 
 [code]// Make a call and force the entire reponse to be returned
-echo $this-bitly->shorten('http://www.example.com/', TRUE);[/code]
+echo $this->bitly->shorten('http://www.example.com/', TRUE);[/code]
 
 Returns full response in an array assuming the format is JSON, otherwise just a string for XML or TXT formats.
 
 [code]// Get the full response after a simple call is made
-echo $this-bitly->shorten('http://www.example.com/', TRUE); // shortURL
+echo $this->bitly->shorten('http://www.example.com/', TRUE); // shortURL
 $response = ($this->bitly->response());[/code]
 
 Returns full response in an array assuming the format is JSON, otherwise just a string for XML or TXT formats.
