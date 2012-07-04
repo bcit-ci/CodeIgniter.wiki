@@ -5,7 +5,9 @@
 How about not having to create any tables around forms anymore?
 
 This will create the form and the table:
-[code]g
+[code]
+function addPage()
+{
         $data =  form_open('admin/addPage', $attributes);
         $form['Title'] = '&lt;input type="text" name="Title" value="" maxlength="200" size="50" /&gt;';
         $form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
@@ -15,6 +17,7 @@ This will create the form and the table:
         $data .= form_table($form);
         $data .= '&lt;/form&gt;';
         $this->load->view('layout/blank', $data);
+}
 [/code]
 
 Just save this in a helper file:
