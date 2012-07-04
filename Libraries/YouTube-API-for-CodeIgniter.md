@@ -1,3 +1,6 @@
+[[Category:Libraries::YouTube API]] 
+[[Category:Library::YouTube API]]
+
 I have finished up work on the YouTube API library. This will let you make YouTube api calls without having to include all of the Zend Gdata libraries. This library has a single dependency which is on an OAuth signing helper I wrote which can be found at
 
 [url]http://codeigniter.com/wiki/OAuth_Helper/[/url]
