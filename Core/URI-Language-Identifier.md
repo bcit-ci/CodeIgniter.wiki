@@ -37,10 +37,6 @@ $config['lang_ignore'] = TRUE;
 [b]application/core/MY_Lang.php[/b]
 [code]
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
-
-/* load the MX core lang class */
-require dirname(__FILE__).'/Lang.php';
-
 /**
 * Language Identifier
 * 
@@ -67,7 +63,7 @@ require dirname(__FILE__).'/Lang.php';
 * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 * THE SOFTWARE.
 */
-class MX_Language_Identifier extends MX_Lang
+class MY_Lang extends CI_Lang
 {
     function __construct() {
         
