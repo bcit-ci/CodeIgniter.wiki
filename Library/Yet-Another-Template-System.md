@@ -29,6 +29,7 @@ What’s new on YATS 1.1.4:
 - License changed to BSD License
 - Other small fixes
  
+
 [b]Download [url=http://www.codeigniter.com/wiki/File:yats-114.zip/]yats-114.zip[/url][/b]
 
 [b][url="http://svn.mariomariani.net/yats/"]Subversion repository[/url][/b]
