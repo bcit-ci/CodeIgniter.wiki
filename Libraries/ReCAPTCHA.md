@@ -1,285 +1,55 @@
 [[Category:Libraries]]
 [[Category:Libraries::reCAPTCHA]]
-
-This is a CI implementation of the ReCAPTCHA server (http://www.recaptcha.net)
-
-There are three files needed:
-
-1.  /application/config/recaptcha.php
-2.  /application/libraries/Recaptcha.php
-3.  /application/views/recaptcha.php
-
-config:
-[code]
-$config['recaptcha'] = array(
-  'public'=>'your_key_here',
-  'private'=>'your_key_here',
+<h3>Description</h3>
+This a CI 1.7.x implementation of the ReCAPTCHA API (http://www.recaptcha.net)
+Forum Discussion:[url=http://codeigniter.com/forums/viewthread/67250/]Here[/url]
+<h3>Features:</h3>
+ * Uses config file for saving your reCaptcha keys and theme
+ * Uses an editable view for the reCaptcha form that can be inserted anywhere in your code
+ * Logs errors and messages to your log files rather than to the user's screen
+ * Multilingual support.  Check [url]http://recaptcha.net/apidocs/captcha/client.html[/url] for supported languages and codes.  English is the only language included (other language contributions welcome)
+ * Uploaded needed files as a zip rather than copy/paste from the wiki
+ * Download includes a sample that only requires you to include your API Keys from recaptcha.net
+<h3>Download:</h3>
+[[File:recaptcha_1.7.x.a.zip]]
+<h3>Files Included</h3>
+(These all go under your system/application folder)
+ * [b]config/form_validation[/b] - enables you to add/edit any rules you may need to include if the reCaptcha is part of a larger form
+ * [b]config/recaptcha[/b] - configuration of the reCaptcha parameters
+ * [b]controllers/recaptchademo[/b] - a quick demonstration page you can use for testing
+ * [b]views/recaptcha_demo[/b] - a view to help in testing
+ * [b]views/recaptcha[/b] - the form snippet used to generate the reCaptcha to the user
+ * [b]libraries/recaptcha[/b] - The reCaptcha library
+ * [b]language/english/recaptcha_lang[/b] - language entries
+<h3>Configuration</h3>
+<h4>config/recaptcha</h4>
+[code]$config['recaptcha'] = array(
+  'public'=>'YOUR PUBLIC KEY',
+  'private'=>'YOUR PRIVATE KEY',
   'RECAPTCHA_API_SERVER' =>'http://api.recaptcha.net',
   'RECAPTCHA_API_SECURE_SERVER'=>'https://api-secure.recaptcha.net',
   'RECAPTCHA_VERIFY_SERVER' =>'api-verify.recaptcha.net',
-  'theme' => 'red'
-);
-[/code]
-
-library:
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
-/*
- * This is a PHP library that handles calling reCAPTCHA.
- *    - Documentation and latest version
- *          http://recaptcha.net/plugins/php/
- *    - Get a reCAPTCHA API Key
- *          http://recaptcha.net/api/getkey
- *    - Discussion group
- *          http://groups.google.com/group/recaptcha
- *
- * Copyright (c) 2007 reCAPTCHA -- http://recaptcha.net
- * AUTHORS:
- *   Mike Crawford
- *   Ben Maurer
- *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to deal
- * in the Software without restriction, including without limitation the rights
- * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- * copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
- * THE SOFTWARE.
- */
-
-/**
-* Recaptcha modified to integrate easily with Code Igniter
-*
-* @package     CodeIgniter
-* @subpackage  Libraries
-* @category    Captcha
-* @author      Jon Trelfa <jtrelfa@gmail.com>
-* @link        none yet
-*/
-class Recaptcha {
-  
-  //private
-  var $_rConfig;
-  var $_ci;
-  
-  //public
-  var $is_valid;
-  var $error;
-  
-  //set the default URLs for using Recaptcha
-  function Recaptcha() {
-    log_message('debug', 'Recaptcha class Initialized');
-    $this->_ci =& get_instance();
-    $this->_ci->config->load('recaptcha');
-    $this->_rConfig = $this->_ci->config->item('recaptcha');
-    $this->is_valid = false;
-    $this->error = '';
-  }
+  'theme' => 'white'
+);[/code]
+<h4>controller</h4>
+[code]  function index()
+  {
+    $this->load->library('recaptcha');
+    $this->load->library('form_validation');
+    $this->lang->load('recaptcha');
+    $this->load->helper('form');
     
-    /**
-   * Encodes the given data into a query string format
-   * @param $data - array of string elements to be encoded
-   * @return string - encoded request
-   */
-  function _recaptcha_qsencode($data) {
-    return http_build_query($data);
-  }
-
-  /**
-   * Submits an HTTP POST to a reCAPTCHA server
-   * @param string $host
-   * @param string $path
-   * @param array $data
-   * @param int port
-   * @return array response
-   */
-  function _recaptcha_http_post($host, $path, $data, $port = 80) {
-    
-    $req = $this->_recaptcha_qsencode($data);
-    $http_request = implode('',array(
-      "POST $path HTTP/1.0\r\n",
-      "Host: $host\r\n",
-      "Content-Type: application/x-www-form-urlencoded;\r\n",
-      "Content-Length:".strlen($req)."\r\n",
-      "User-Agent: reCAPTCHA/PHP\r\n",
-      "\r\n",
-      $req));
-    $response = '';
-    if( false == ( $fs = @fsockopen&#40;$host, $port, $errno, $errstr, 10&#41; ) ) {
-      show_error('Could not open socket');
+    if ($this->form_validation->run()) 
+    {
+      $this->load->view('recaptcha_demo',array('recaptcha'=>'Yay! You got it right!'));
     }
-    
-    fwrite($fs, $http_request);
-    while (!feof($fs)) {
-      $response .= fgets($fs, 1160); // One TCP-IP packet
+    else
+    {
+      //the desired language code string can be passed to the get_html() method
+      //"en" is the default if you don't pass the parameter
+      //valid codes can be found here:http://recaptcha.net/apidocs/captcha/client.html
+      $this->load->view('recaptcha_demo',array('recaptcha'=>$this->recaptcha->get_html()));
     }
-    fclose($fs);
-    $response = explode("\r\n\r\n", $response, 2);
-    
-    return $response;
-  }
+  }[/code]
 
-  /**
-   * Gets the challenge HTML (javascript and non-javascript version).
-   * This is called from the browser, and the resulting reCAPTCHA HTML widget
-   * is embedded within the HTML form it was called from.
-   * @param string $pubkey A public key for reCAPTCHA
-   * @param string $error The error given by reCAPTCHA (optional, default is null)
-   * @param boolean $use_ssl Should the request be made over ssl? (optional, default is false)
-  
-   * @return string - The HTML to be embedded in the user's form.
-   */
-  function recaptcha_get_html ($error = null, $use_ssl = false) {
-      if ($this->_rConfig['public'] == '') {
-      show_error("To use reCAPTCHA you must get an API key from <a href='http://recaptcha.net/api/getkey'>http://recaptcha.net/api/getkey</a>");
-      }
-      
-      if ($use_ssl) {
-        $server = $this->_rConfig['RECAPTCHA_API_SECURE_SERVER'];
-      } else {
-        $server = $this->_rConfig['RECAPTCHA_API_SERVER'];
-      }
-
-    $errorpart = "";
-    if ($error) {
-       $errorpart = "&amp;error=" . $error;
-    }
-    $data = array(
-      'server'=>$server,
-      'key'=>$this->_rConfig['public'],
-      'theme'=>$this->_rConfig['theme'],
-      'errorpart'=>$errorpart
-    );
-    return $this->_ci->load->view('recaptcha',$data,true);
-  }
-
-  /**
-   * gets a URL where the user can sign up for reCAPTCHA. If your application
-   * has a configuration page where you enter a key, you should provide a link
-   * using this function.
-   * @param string $domain The domain where the page is hosted
-   * @param string $appname The name of your application
-   */
-  function recaptcha_get_signup_url ($domain = null, $appname = null) {
-      return "http://recaptcha.net/api/getkey?".$this->_recaptcha_qsencode(array ('domain' => $domain, 'app' => $appname));
-  }
-
-  /**
-    * Calls an HTTP POST function to verify if the user's guess was correct
-    * @param string $privkey
-    * @param string $remoteip
-    * @param string $challenge
-    * @param string $response
-    * @param array $extra_params an array of extra variables to post to the server
-    * @return ReCaptchaResponse
-    */
-  function recaptcha_check_answer ($remoteip, $challenge, $response, $extra_params = array()) {
-      if ($this->_rConfig['private'] == '') {
-          die ("To use reCAPTCHA you must get an API key from <a href='http://recaptcha.net/api/getkey'>http://recaptcha.net/api/getkey</a>");
-      }
-  
-      if ($remoteip == null || $remoteip == '') {
-          show_error("For security reasons, you must pass the remote ip to reCAPTCHA");
-      }
-
-    //discard spam submissions
-    if ($challenge == null || strlen($challenge) == 0 || $response == null || strlen($response) == 0) {
-      $this->is_valid = false;
-      $this->error = 'incorrect-captcha-sol';
-      return;
-    }
-
-    $response = $this->_recaptcha_http_post(
-      $this->_rConfig['RECAPTCHA_VERIFY_SERVER'],
-      "/verify",
-      array (
-        'privatekey' => $this->_rConfig['private'],
-        'remoteip' => $remoteip,
-        'challenge' => $challenge,
-        'response' => $response
-      ) + $extra_params
-    );
-    //show_error($response);
-
-    $answers = explode ("\n", $response [1]);
-
-    if (trim ($answers [0]) == 'true') {
-      $this->is_valid = true;
-    } else {
-      $this->is_valid = false;
-      $this->error = $answers [1];
-    }
-    return;
-  }
-
-}
-?&gt;
-[/code]
-
-view:[code]
-
-&lt;script type="text/javascript"&gt;
-  var RecaptchaOptions = { 
-    theme:"&lt;?= $theme ?&gt;"
-  };
-&lt;/script&gt;
-&lt;script type="text/javascript" src="&lt;?= $server ?&gt;/challenge?k=&lt;?= $key . $errorpart?&gt;"&gt;&lt;/script&gt;
-
-<noscript>
-        &lt;iframe src="&lt;?= $server ?&gt;/noscript?k=&lt;?= $key.$errorpart ?&gt;" height="300" width="500" frameborder="0"&gt;&lt;/iframe&gt;<br/>
-        &lt;textarea name="recaptcha_challenge_field" rows="3" cols="40"&gt;&lt;/textarea&gt;
-        &lt;input type="hidden" name="recaptcha_response_field" value="manual_challenge"/&gt;
-</noscript>
-[/code]
-Usage:
-
-In your controller, you do the following:
-[code]
-$this->load->library('recaptcha');
-$data = array(
-  'captcha' => $this->recaptcha->recaptcha_get_html()
-);
-
-
-// Add the following to regular form validation Rules 
-$rules = array(
-  'recaptcha_response_field'=>'required|callback_check_captcha'
-);
-
-$this->validation->set_rules($rules);
-
-
-// Function to check to see if captcha is correctly submitted
-
-function check_captcha($val) {
-  $this->recaptcha->recaptcha_check_answer($_SERVER["REMOTE_ADDR"],$this->input->post('recaptcha_challenge_field'),$val);
-  if ($this->recaptcha->is_valid) {
-    return true;
-  } else {
-    $this->validation->set_message('check_captcha','Incorrect Security Image Response');
-    return false;
-  }
-}
-
-
-
-// Load the view and $data as per normal
-$this->load->view('view_name',$data);
-[/code]
-
-In your view:
-[code]
-&lt;?PHP echo $captcha ?&gt;
-[/code]
-
-That's it :)
+That's it!
