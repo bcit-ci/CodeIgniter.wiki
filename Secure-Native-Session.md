@@ -5,6 +5,7 @@ What's new?
 
 [b]Config[/b]
 [u]sess_expiration[/u] - 0 -> never expire (2 years), -1 -> browser session, greater 0 -> your special expire
+[u]sess_revalidate_id[/u] - TRUE or FALSE
 [i]Warning![/i]
 [u]public data[/u] has never expire setting
 It's works with database store enabled only!
@@ -231,17 +232,22 @@ class CI_Session {
     */
     function sess_update() {
         $oldssid = $this->session_id;
+        
+        $update['last_activity'] = $this->now;
+        
         // regenerate
-        session_regenerate_id();
-        $this->session_id = session_id();
+        if ($this->CI->config->item('sess_revalidate_id')) {
+            session_regenerate_id();
+            // save new session id
+            $this->userdata['session_id'] = $update['session_id'] = $this->session_id = session_id();
+        }
         
         // update DB
-        $this->CI->db->query($this->CI->db->update_string($this->session_table, array('last_activity' => $this->now, 'session_id' => $this->session_id), array('session_id' => $oldssid)));
+        $this->CI->db->query($this->CI->db->update_string($this->session_table, $update, array('session_id' => $oldssid)));
         
         // update data
-        $this->userdata['session_id'] = $this->session_id;
         $this->userdata['last_activity'] = $this->now;
-        
+                
         // session write
         $this->sess_write();
     }
