@@ -21,7 +21,6 @@ class MY_Session extends CI_Session {
      * create session cookies that expire when the browser closes
      *
      * @access    public
-     * @param    bool
      * @return    void
      */
     function create_cookie_monster()
@@ -37,6 +36,7 @@ class MY_Session extends CI_Session {
      * Write the session cookie
      *
      * @access    public
+     * @param    string
      * @return    void
      */
     function _set_cookie($cookie_data = NULL)
