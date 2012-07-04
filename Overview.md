@@ -5,7 +5,7 @@
 [/style]
 
 [style=right" style="display:block;width:30%" id="]
-  [h3]Featured Article[/h3]
+  [style=" style="color:orange" id="]Featured Article[/style]
   [[View Object]], This library provides you with a view object in which to build your page views from partials (blocks). The view object is available to controllers and models in your application to store data and add partials as needed.
 [/style]
 
