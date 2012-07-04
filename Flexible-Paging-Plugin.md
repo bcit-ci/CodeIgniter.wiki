@@ -175,6 +175,11 @@ $this->load->library('components');
 
 Including it into a view:
 [code]
+$paging_current_page = ...;
+$paging_results_per_page = 10;
+$paging_total = ...;
+$paging_limit = 6;
+
 $data['pagination_links'] = $this->components->pagination("categories/view/page", paging($paging_current_page, $paging_results_per_page, $paging_total, $paging_limit));
 
 $this->load->view('views/categories', $data);
