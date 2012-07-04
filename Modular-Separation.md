@@ -1,6 +1,6 @@
 This is a solution for people that are looking for a way to keep associated models, views and controllers in the same directory and thereby making their application more modular.
 
-[h1]Installaion[/h1]
+[h2]Installaion[/h2]
 
 It uses two extended core classes; [b]MY_Loader[/b] and [b]MY_Router[/b], both of which should be placed in your [b]application/libraries/[/b] folder.
 
