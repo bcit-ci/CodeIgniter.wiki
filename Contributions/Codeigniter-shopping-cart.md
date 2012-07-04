@@ -39,6 +39,7 @@ Strongly recommended <a href="http://www.okadadesign.no/blog/?p=1701#addpw">to a
 <h3>Related articles</h3>
 <p><a href="http://www.okadadesign.no/blog/?p=1572">Shopping cart v1.1 Part 17: Newsletter</a></p>
 ...
+(many articles about this)
 ...
 <p><a href="http://www.okadadesign.no/blog/?p=1090">Shopping cart v1.1 Part 8: customers  module</a></p>
 <p><a href="http://www.okadadesign.no/blog/?p=1057">Shopping cart v1.1 Part 7: orders  module</a></p>
