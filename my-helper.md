@@ -11,10 +11,10 @@ if (! function_exists('load_js')) {
         $content = '';
         if (is_array($js)) {
             foreach ($js as $i) {
-                $content .= '[removed]config->site_url('/scripts/'.$i).'">[removed]'."\n";
+                $content .= '&lt;script type="text/javascript" src="'.$CI->config->site_url('/scripts/'.$i).'"&gt;&lt;/script&gt;'."\n";
             }
         } else {
-            $content = '[removed]config->site_url('/scripts/'.$js).'">[removed]'."\n";
+            $content = '&lt;script type="text/javascript" src="'.$CI->config->site_url('/scripts/'.$js).'"&gt;&lt;/script&gt;'."\n";
         }
         unset($CI);
         return $content;
