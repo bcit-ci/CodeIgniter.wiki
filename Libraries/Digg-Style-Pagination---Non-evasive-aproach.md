@@ -230,7 +230,7 @@ class MY_Pagination extends CI_Pagination
 This will replace the create_links() function that the Pagination library uses to generate the page links.
 You're done! You now have Digg like functionality in the pagination. It will work exactly the same as the default lib so you don't have to change anything.
 
-If you want to add the look, you can create a css file with the code that vbnullchar kindly provided:
+If you want to add the look, you can create a css file with the code that woopsicle kindly provided:
 
 [code]
 div.pagination
