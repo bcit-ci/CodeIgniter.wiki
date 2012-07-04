@@ -45,7 +45,7 @@ Browser cache: using headers to control cache, JS and CSS architecture to optimi
 
 [b]Q. How do I call methods in one controller via another controller?[/b]
 
-A. You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url] for more discussion.
+A. Modular Extensions (ME) aka the HMVC library allows you to do this. [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]ME/HMVC[/url]<strike>You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url]</strike> for more discussion.
 
 [b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
 
