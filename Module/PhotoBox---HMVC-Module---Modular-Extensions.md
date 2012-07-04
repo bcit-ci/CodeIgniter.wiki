@@ -1,4 +1,4 @@
-[[Category:Module]] | [[Category:Module::Images]]
+[[Category:Module]] | [[Category:Module::Images]] | [[Category:Module::Photo Gallery]]
 
 A very basic photo gallery module. This is primarily for demonstration purposes to show how to build a simple gallery module with very little code. NOTE: it only works with JPGs out-of-the-box. 
 
@@ -146,7 +146,7 @@ You should have:
 [code]/* 
 modules/photobox/controllers/photobox.php
 modules/photobox/views/index.php
-modules/photobox/photobox
+modules/photobox/photobox/a_bunch_of_jpgs_here
 */[/code]
 
 [h3]Usage[/h3]
@@ -156,4 +156,4 @@ modules/photobox/photobox
 
 3. Put some jpg photos in the photobox sub-directory.
 
-4. Navigate to the URL for the module: something like: yourdomain.com/photobox
+4. Navigate to the URL for the module: something like: example.com/photobox
