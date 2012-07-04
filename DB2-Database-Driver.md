@@ -18,3 +18,16 @@ $db['default']['username'] = "username";
 $db['default']['password'] = "password";
 $db['default']['database'] = "DBNAME";
 $db['default']['dbdriver'] = "db2u";
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+DB2 Cataloged Connections
+Filename: db2c.zip
+
+Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file. All 5 elements are required to successfully connect, and use, especially the database name element.
+
+$db['default']['hostname'] = "HOSTNAME";
+$db['default']['username'] = "username";
+$db['default']['password'] = "password";
+$db['default']['database'] = "DBNAME";
+$db['default']['dbdriver'] = "db2c";
