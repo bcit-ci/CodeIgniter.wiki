@@ -39,6 +39,28 @@ v1.1 Additionally copy the included view file into your views folder
 
 There is also an example of javascript code (jQuery) to utilize the close buttons on the default box design, which will make the FlashNotice disappear from the page. You could also turn it into a modal box with a few tweaks if you wanted.
 
+v1.1 - FlashNotice View design code
+To display the messages in your custom design use the following code
+[code]
+$CI = get_instance();
+$FlashNotice = $CI->session->userdata('FlashNotice');
+foreach(FlashNotice::getTypes() as $type):
+    if( isset($FlashNotice[$type])
+        && count($FlashNotice[$type]) > 0):
+        
+        echo $type
+        
+        // Format each message of the current message-type
+        // into <li> elements inside the current <ul>
+        foreach($FlashNotice[$type] as $message):
+            
+            echo $message
+            
+        endforeach;
+    endif;
+endforeach;
+[/code]
+
 Hope some people find it useful.
 
 As is, it's PHP5 only, since I used some things like private and static methods...sorry PHP4'ers!
