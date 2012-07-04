@@ -51,17 +51,17 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 [b]FAQ (some links to forum posts on specific problems)[/b]
 
 ---------------------------------------------
-* For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
-*For understanding how to customise your views, open the files in system/application/views/FreakAuth_light/template look at their content and try to understand it. 
-*[url=http://codeigniter.com/forums/viewreply/234239/]Allowing users to access their profiles[/url]
-*[url=http://codeigniter.com/forums/viewreply/232091/]Putting login in ever sidebar[/url]
-*[url=http://codeigniter.com/forums/viewreply/231810/]Changing appearance[/url]
-*[url=http://codeigniter.com/forums/viewreply/231966/]PHP4 Issues[/url]
-*[url=http://codeigniter.com/forums/viewreply/231712/]Display a menu to only certain user groups[/url]
-*[url=http://codeigniter.com/forums/viewreply/231419/]Untested user profile controller[/url]
-*[url=http://codeigniter.com/forums/viewreply/230359/]Making your own login page[/url]
-*[url=http://codeigniter.com/forums/viewreply/230059/]Session expiry problem[/url]
-*[url=http://codeigniter.com/forums/viewreply/229932/]Possible captcha exploit and how to fix[/url]
+- For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
+- For understanding how to customise your views, open the files in system/application/views/FreakAuth_light/template look at their content and try to understand it. 
+- [url=http://codeigniter.com/forums/viewreply/234239/]Allowing users to access their profiles[/url]
+- [url=http://codeigniter.com/forums/viewreply/232091/]Putting login in ever sidebar[/url]
+- [url=http://codeigniter.com/forums/viewreply/231810/]Changing appearance[/url]
+- [url=http://codeigniter.com/forums/viewreply/231966/]PHP4 Issues[/url]
+- [url=http://codeigniter.com/forums/viewreply/231712/]Display a menu to only certain user groups[/url]
+- [url=http://codeigniter.com/forums/viewreply/231419/]Untested user profile controller[/url]
+- [url=http://codeigniter.com/forums/viewreply/230359/]Making your own login page[/url]
+- [url=http://codeigniter.com/forums/viewreply/230059/]Session expiry problem[/url]
+- [url=http://codeigniter.com/forums/viewreply/229932/]Possible captcha exploit and how to fix[/url]
 
 
 
