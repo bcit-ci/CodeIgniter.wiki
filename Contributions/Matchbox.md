@@ -62,4 +62,13 @@ By default strict mode is disabled. This means that Matchbox will do several add
 
 The simple reason why you'd want to have strict mode enabled is that it speeds up your application. So you might wanna have strict mode enabled during development, and then go through your code and enable it for production.
 
+[h2]Donations[/h2]
+<a href='http://www.pledgie.com/campaigns/5871'><img alt='Click here to lend your support to: Incendiary (Wick and Matchbox) and make a donation at www.pledgie.com !' src='http://www.pledgie.com/campaigns/5871.png?skin_name=chrome' border='0' /></a>
+
+If you use and enjoy Matchbox, please consider making a donation.
+
+Many thanks for your continued support.
+
+Zacharias.
+
 [[Category:Contributions::Libraries::Miscallenous]]
