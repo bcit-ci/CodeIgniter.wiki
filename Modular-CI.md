@@ -1,6 +1,12 @@
 [color=red][b]Current version: 1.6, 2010-08-25, by WanWizard[/b][/color]
 
 
+[b]Requirements:[/b]
+- CodeIgniter version 1.7.2
+- CodeIgniter version 2.0
+- requires PHP5+
+
+
 [b]Introduction:[/b]
 
 Modular extensions for CodeIgniter have been around for quite some time: Modular Extensions, HMVC, Matchbox and Modular Separation.
@@ -24,7 +30,6 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - Supports module controller return values for true HMVC (as suggested by [url=http://codeigniter.com/forums/member/87583/]n0xie[/url])
 - Allow loading of modules from alternate locations (p.e if you have a modules and a themes directory with a module structure)
 - Allows loading your application folder as a module, so you can call these controllers too
-- [color=red]Supports both version 1.7.2 and 2.0[/color], [b]and requires PHP5+[/b]
 
 
 [b]Solution:[/b]
