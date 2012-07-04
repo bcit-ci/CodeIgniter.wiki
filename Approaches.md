@@ -1,7 +1,7 @@
 [b][color=green]Category of approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color][/b]
 
 
-[h2]Explanation:[/h2]
+[h2]Explanation[/h2]
 
 This section is in response to the handful of regular forum posts that either cover old ground, or cover subjects for which there is no agreed Right Way of doing something.
 
@@ -14,7 +14,7 @@ For the [b]novice[/b] this provides an excellent learning resource - they can ex
 For the more [b]experienced forum user[/b] it means they can point newbies at a more easily locatable and maintainable description of their preferred approach.
 
 
-[h2]Topics:[/h2]
+[h2]Topics[/h2]
 
 Here's the current list of approaches:
 
