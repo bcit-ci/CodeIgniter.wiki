@@ -103,7 +103,7 @@ function javascript_xihna( $textarea )
 [/code]
 and save it in the plugins folder as xinha_pi.php. The file uses the data in config file of CodeIgniter to link the javascript and css files at the xinha area.
 
-And finaly, add a controller
+And finally, add a controller
 
 [code]
 &lt;?php
