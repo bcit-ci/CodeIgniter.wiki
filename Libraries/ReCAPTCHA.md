@@ -160,7 +160,7 @@ class Recaptcha {
       'theme'=>$this->_rConfig['theme'],
       'errorpart'=>$errorpart
     );
-    return $this->object->load->view('recaptcha',$data,true);
+    return $this->_ci->load->view('recaptcha',$data,true);
   }
 
   /**
@@ -227,6 +227,8 @@ class Recaptcha {
 [/code]
 
 view:[code]
+&lt;script type="text/javascript" src="&lt;?= $server ?&gt;/challenge?k=&lt;?= $key . $errorpart?&gt;"&gt;&lt;/script&gt;
+
 &lt;script type="text/javascript"&gt;
   var RecaptchaOptions = { 
     theme:"&lt;?= $theme ?&gt;"
