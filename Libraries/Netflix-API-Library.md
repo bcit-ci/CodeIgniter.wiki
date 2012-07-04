@@ -6,7 +6,7 @@
 [strong]Please checkout the github repository for the latest version[/strong] 
 
 
-[url]https://github.com/jimdoescode/CodeIgniter-Dropbox-API-Library[/url]
+[url]https://github.com/jimdoescode/CodeIgniter-Netflix-API-Library[/url]
 
 
 This documentation expects that you have a reasonable understanding of OAuth and have gotten and API Key and API Secret from Netflix.
