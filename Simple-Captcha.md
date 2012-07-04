@@ -170,12 +170,12 @@ function _image_captcha_generate_image($code) {
         // distortion parameters
         $wavelength_xr = (2+3*lcg_value())*$font_size;
         $wavelength_yr = (2+3*lcg_value())*$font_size;
-        $freq_xr = 2 * 3.141592 / $wavelength_xr;
-        $freq_yr = 2 * 3.141592 / $wavelength_yr;
+        $freq_xr = 2 * M_PI / $wavelength_xr;
+        $freq_yr = 2 * M_PI / $wavelength_yr;
         $wavelength_xt = (2+3*lcg_value())*$font_size;
         $wavelength_yt = (2+3*lcg_value())*$font_size;
-        $freq_xt = 2 * 3.141592 / $wavelength_xt;
-        $freq_yt = 2 * 3.141592 / $wavelength_yt;
+        $freq_xt = 2 * M_PI / $wavelength_xt;
+        $freq_yt = 2 * M_PI / $wavelength_yt;
 
         $distorted_image = imagecreatetruecolor($width, $height);
         if (!$distorted_image) {
