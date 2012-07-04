@@ -6,6 +6,7 @@ TODO: Need create class for CI for work with trees!
 => a bit of inspiration... 
  * [url=http://pear.php.net/package/Tree]PEAR Tree Package[/url]
 
+[[Category:Models::3rd Party]]
 <h2>Modified Preorder Tree Traversal (or Nested Sets) tree model</h2>
 
 Place the MPTtree.php file in your models directory.<br />
