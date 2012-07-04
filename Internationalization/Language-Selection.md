@@ -17,7 +17,7 @@ The language selection results in a change of the standard Code Igniter language
 [b]Requirements[/b]
   * CodeIgniter - I have tested it on 1.5.x.
   * [[DB Session]], [[OB Session]], etc.
-  * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.4[/url], and [url=http://php5ci.blochberger.us/]5.2.1[/url].
+  * PHP of course - I have tested it on PHP 4.4.4, and 5.2.1.
 
 [b]Download[/b]
 All files necessary for the Language Selection are here:
