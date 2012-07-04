@@ -105,6 +105,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - POLISH [url]http://www.sinsoft.pl/files/codeigniter-1.7.2-polish-utf8.zip[/url] (sinsoft)
 
+- SINHALA [[File:sinhala.zip]] (Chamila De Alwis)
+
 - SLOVAK [url]http://www.codeigniter.sk/files/CI-1.7.2-slovak-utf8.zip[/url] (patie)
 
 - SPANISH [[File:spanish_1.7.2.zip]] (Miguel Herrero, Ivan Argulo)
