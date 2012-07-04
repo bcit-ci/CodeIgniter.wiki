@@ -1,6 +1,7 @@
 [[Category:databases]]
 [[Category:databases:SQLite]]
 [[Category:databases:PDO]]
+[[Category:Database Drivers]]
 
 INTRODUCTION/BACKGROUND
 PHP5 core now includes the SQLite (file) database and PDO (PHP Data Objects) database abstraction layer.
@@ -74,9 +75,9 @@ class CI_DB_pdo_driver extends CI_DB {
    log_message('debug','merde');
    log_message('error', $e->getMessage());
    if ($this->db_debug)
-     {
-    $this->display_error($e->getMessage(), '', TRUE);
-     }
+  {
+ $this->display_error($e->getMessage(), '', TRUE);
+  }
   }
   log_message('debug',print_r($conn_id,true));
   if ( $conn_id ) {
@@ -100,9 +101,9 @@ class CI_DB_pdo_driver extends CI_DB {
   } catch (PDOException $e) {
    log_message('error', $e->getMessage());
    if ($this->db_debug)
-     {
-    $this->display_error($e->getMessage(), '', TRUE);
-     }
+  {
+ $this->display_error($e->getMessage(), '', TRUE);
+  }
   }
   return $conn_id;
  }
@@ -168,11 +169,11 @@ class CI_DB_pdo_driver extends CI_DB {
   switch (gettype($str))
   {
    case 'string' : $str = $this->escape_str($str);
-    break;
+ break;
    case 'boolean' : $str = ($str === FALSE) ? 0 : 1;
-    break;
+ break;
    default   : $str = ($str === NULL) ? 'NULL' : $str;
-    break;
+ break;
   }
 
   return $str;
@@ -536,7 +537,7 @@ class CI_DB_pdo_result extends CI_DB_result {
   $retval = array();
   for ($i = 0; $i < $this->num_fields(); $i++)
   {
-   $F     = new CI_DB_field();
+   $F  = new CI_DB_field();
    $F->name   = sqlite_field_name($this->result_id, $i);
    $F->type   = 'varchar';
    $F->max_length = 0;
@@ -565,7 +566,7 @@ class CI_DB_pdo_result extends CI_DB_result {
    $i = $this->pdo_index;
    $this->pdo_index++;
    if ( isset($this->pdo_results[$i]))
-    return $this->pdo_results[$i];
+ return $this->pdo_results[$i];
    return null;
   }
   return $this->result_id->fetch(PDO::FETCH_ASSOC);
@@ -587,11 +588,11 @@ class CI_DB_pdo_result extends CI_DB_result {
    $i = $this->pdo_index;
    $this->pdo_index++;
    if ( isset($this->pdo_results[$i])) {
-    $back = '';
-    foreach ( $this->pdo_results[$i] as $key => $val ) {
-     $back->$key = $val;
-    }
-    return $back;
+ $back = '';
+ foreach ( $this->pdo_results[$i] as $key => $val ) {
+  $back->$key = $val;
+ }
+ return $back;
    }
    return null;
   }
@@ -624,12 +625,12 @@ class fileLister extends DirectoryIterator
 
  function __construct($path)
  {
-    parent::__construct($path);
+ parent::__construct($path);
  }
 
  function current()
  {
-    return parent::getFileName();
+ return parent::getFileName();
  }
 
  function valid()
@@ -638,10 +639,10 @@ class fileLister extends DirectoryIterator
    {
    // If parent is NOT a file &#40;i.e. a directory&#41;, RETURN True
    if (!parent::isFile&#40;&#41;)
-    {
-     parent::next();
-     return $this->valid();
-    }
+ {
+  parent::next();
+  return $this->valid();
+ }
    return TRUE;
    }
   return FALSE;
@@ -651,7 +652,7 @@ class fileLister extends DirectoryIterator
  {
    parent::rewind();
  }
-}              // end class parenthesis
+}     // end class parenthesis
 
 // create articles database and Insert directory files list
 
@@ -696,17 +697,17 @@ try
 
    // Loop through the directory files
    foreach( $fileList as $directoryFile )
-    {
+ {
    $articleFileName_val = $directoryFile;
    $preparedStatement->execute();
-      // echo $directoryFile.'<br />';
+   // echo $directoryFile.'<br />';
   }
- }              // end try parenthesis
+ }     // end try parenthesis
 
 catch(Exception $e)
  {
   echo 'No files Found! <br />';
- }             // end catch parenthesis
+ }    // end catch parenthesis
 
 
 
