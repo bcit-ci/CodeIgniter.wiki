@@ -17,7 +17,7 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * Allows a plugin or module object to render a partial.
  * 
  * @copyright    Copyright (c) Wiredesignz 2010-11-01
- * @version     0.3
+ * @version     0.4
  * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -38,9 +38,9 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * THE SOFTWARE.
  **/
 class View
-{
-    public static $vars = array();
-    public $layout, $partials = array();
+{ 
+    public $layout;
+    private $partials = array(), $vars = array();
     
     public function __construct($config = NULL) /* uses application/config/view.php */
     {
@@ -66,9 +66,9 @@ class View
         return $this->load($partial, $config);
     }
     
-    public function set($var, $value = NULL) /* store static data for views */
+    public function set($var, $value = NULL) /* store data for partials */
     {
-        ($var) ? (is_array($var)) ? self::$vars = self::$vars + $var : self::$vars[$var] = $value : NULL;
+        ($var) ? (is_array($var)) ? $this->vars = $var + $this->vars : $this->vars[$var] = $value : NULL;
     }
 
     public function __get($partial)
@@ -78,7 +78,7 @@ class View
         
     public function get($var = NULL) /* returns data value(s) */
     {
-        return ($var) ? (isset(self::$vars[$var])) ? self::$vars[$var] : NULL : self::$vars;
+        return ($var) ? (isset($this->vars[$var])) ? $this->vars[$var] : NULL : $this->vars;
     }
         
     public function __toString()
@@ -94,7 +94,7 @@ class View
         
         if ($this->layout)
         {
-            return $ci->load->view($this->layout, self::$vars, $render);
+            return $ci->load->view($this->layout, $this->vars, $render);
         }
         else 
         {
