@@ -45,7 +45,7 @@ class PearLoader{
  function load($package, $class){
       $classname = $package."_".$class;
       if(array_key_exists($classname,$this->pear_objects)){
-          return $this->pear_objects[$$classname];
+          return $this->pear_objects[$classname];
       }
       require_once("$package/$class".".php");
       $this->pear_objects[$classname] = &new $classname();
