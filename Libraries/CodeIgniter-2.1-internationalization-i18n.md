@@ -264,7 +264,52 @@ class MY_Config extends CI_Config {
 /* Location: ./application/core/MY_Config.php */ 
 [/code]
 
-[h3]4. Add routes[/h3]
+[h3]4. Replace original Language helper[/h3]
+In case you are going to use [b]placeholders[/b] (add dynamic variables to your language strings), you'll need to modify the language helper in order to substitute each placeholder ("%s") with its correspondent value.
+[code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+ function lang($line, $id = '')
+ {
+  $CI =& get_instance();
+  $line = $CI->lang->line($line);
+  
+  $args = func_get_args();
+  
+  if(is_array($args)) array_shift($args);
+  
+  if(is_array($args) && count($args))
+  {
+      foreach($args as $arg)
+      {
+          $line = str_replace_first('%s', $arg, $line);
+      }
+  }
+
+  if ($id != '')
+  {
+   $line = '<label for="'.$id.'">'.$line."</label>";
+  }
+  
+  return $line;
+ }
+
+ function str_replace_first($search_for, $replace_with, $in)
+ {
+     $pos = strpos($in, $search_for);
+     if($pos === false)
+     {
+         return $in;
+     }
+     else
+     {
+         return substr($in, 0, $pos) . $replace_with . substr($in, $pos + strlen($search_for), strlen($in));
+     }
+ }
+
+/* End of file MY_language_helper.php */
+/* Location: ./application/helpers/MY_language_helper */[/code]
+
+[h3]5. Add routes[/h3]
 Add these lines to [b]./application/config/routes.php[/b]:
 [code]// URI like '/en/about' -> use controller 'about'
 $route['^(en|de|fr|nl)/(.+)$'] = "$2";
@@ -273,15 +318,15 @@ $route['^(en|de|fr|nl)/(.+)$'] = "$2";
 $route['^(en|de|fr|nl)$'] = $route['default_controller'];[/code]
 where [b]en|de|fr|nl[/b] are the same languages as in your "MY_Lang"'s "$languages" array.
 
-[h3]5. Creating languages files[/h3]
+[h3]6. Creating languages files[/h3]
 As explained in [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class user guide[/url]. Read this carefully to learn how to load, store and write language files.
 
 You can add [b]placeholders[/b] inside your strings. For instance, if you like to add the "username" to a string, you can by writing this lang string:
 [code]$lang['welcome'] = "Welcome, %s.";[/code]
 
-See [b]7. Create View[/b] for further reference.
+See [b]8. Create View[/b] for further reference.
 
-[h3]6. Create Controller[/h3]
+[h3]7. Create Controller[/h3]
 [code]&lt;?php
 class About extends Controller {
  
@@ -302,7 +347,7 @@ class About extends Controller {
 /* End of file about.php */
 /* Location: ./application/controllers/about.php */[/code]
 
-[h3]7. Create View[/h3]
+[h3]8. Create View[/h3]
 To fetch a lang line or add an anchor:
 [code]<p>&lt;?=lang('about.gender')?&gt;</p>
  
@@ -315,7 +360,7 @@ In case you use placeholders inside your language strings, you can use them like
 [code]<p>&lt;?php $username = "John Doe";
 echo lang('welcome', $username)?&gt;</p>[/code]
 
-This should appear like: [code]Welcome, John Doe.[/code] (Using the language string of step 5)
+This should appear like: [code]Welcome, John Doe.[/code] (Using the language string of step 6)
 
 
 
