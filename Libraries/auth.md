@@ -80,3 +80,4 @@ isValid()
 in views.
 
 download: [[File:auth.zip]]
+sql: [[File:auth_mysql.txt]]
