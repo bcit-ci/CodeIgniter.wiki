@@ -11,7 +11,7 @@ This is a small template class that I am currently using on a university project
 
 [h3]Source[/h3]
 
-[h4]Template[/h4]
+[h4]Template.php[/h4]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -71,7 +71,8 @@ class Template {
 
 [h3]Views[/h3]
 
-[h4]about[/h4]
+
+[h4]about.php[/h4]
 [code]
 <h1>Small Template Library</h1>
 
@@ -80,7 +81,7 @@ class Template {
 <p><br />Page rendered in {elapsed_time} seconds</p>
 [/code]
 
-[h4]main[/h4]
+[h4]main.php[/h4]
 [code]
 <h1>Small Template Library</h1>
 
