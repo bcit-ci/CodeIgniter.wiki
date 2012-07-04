@@ -120,7 +120,11 @@ class Native_session {
     */    
     function userdata($item)
     {
-        return ( ! isset($_SESSION[$item])) ? false : $_SESSION[$item];
+        if($item == 'session_id'){ //added for backward-compatibility
+            return session_id();
+        }else{
+            return ( ! isset($_SESSION[$item])) ? false : $_SESSION[$item];
+        }
     }
     
     /**
