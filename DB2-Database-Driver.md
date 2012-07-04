@@ -6,8 +6,6 @@ I've created some IBM DB2 drivers for CodeIgniter 1.5.4 (I'm sure you can adapt 
 
 When those are up and running, feel free to use the DB2 drivers provided below. If you wish to improve, or make changes please let me know. Just find my CI profile, and email me.
 
-<b>***These are functional, but not quite complete. You can run queries, and do what you need to do, but some of the more obscure methods haven't been coded to work with db2 yet. They will be completed over the next 24-48 hours, and then this message will be removed.*** Posted: 01/24/2008</b>
-
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>DB2 Uncataloged or Remote Connections</b>
