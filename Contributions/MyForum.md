@@ -17,3 +17,6 @@ More information about the application and a download link for the myforum files
 
 [[Category:Contributions::Applications::Forums]]
 [[Category:Contributions::Applications::Forums::MyForum]]
+
+
+[[Image:HomePage.gif]]
