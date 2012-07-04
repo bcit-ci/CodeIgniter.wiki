@@ -1,7 +1,7 @@
 [[Category:Libraries]]
 
 [h3][url=http://www.digg.com]Digg[/url] Style Pagination, Based on [url=http://codeigniter.com/wiki/Digg_Style_Pagination/]vbnullchar's[/url] article [/h3]
-First of all thanks to [url=http://codeigniter.com/member/46637/]vbnullchar[/url] for making the first article. If you didnt read his article please do, it may suit your needs better than this one.
+First of all thanks to [url=http://codeigniter.com/member/46637/]vbnullchar[/url] for making the [url=http://codeigniter.com/wiki/Digg_Style_Pagination/]first article[/url]. If you didnt read his article please do, it may suit your needs better than this one.
 I personally liked it very much and helped a lot, but i wanted a different approach that didn't change the way the default CodeIgniter lib works, and I didn't have to replace any files which is a pain when updating CI core. Furthermore i optimized the code a bit.
 
 The only thing needed is to create a file named MY_Pagination.php and place it under the application/libaries folder so it gets loaded automatically when the Pagination library is loaded. Open that file and copy/past the following code:
