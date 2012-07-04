@@ -341,4 +341,11 @@ print $this->ajax_pagination->create_links();
 print $this->table->generate($makeColumns);
 ?&gt; 
 [/code]
-Notes: URI_SEGMENT params can't be used.
+my_data_page Ajax autoloader:
+[code]
+<div id="content">your my_data_page will be displayed here</div>
+
+<div id="response" style="display:none">ajax response</div>
+
+<sc\ript type="text/javascrpt>">new Ajax.Updater('content','index.php/my_data_page',{onLoading:function(request){Element.show('response')}, onComplete:function(request){Element.hide('response')}, method: 'post', parameters:{nothing:'todo'}, evalScripts:true});</sc\ript 
+[/code]
