@@ -28,7 +28,7 @@ if (FALSE === ($this->result_id = $this->simple_query($sql,$buffered)))
 
 
 
-Then about line 443, in the _simple_query($sql) method, change...
+Then about line 443, in the simple_query($sql) method title, change...
 [code]
 function simple_query($sql)
 [/code]
@@ -38,7 +38,7 @@ to:
 function simple_query($sql,$buffered=TRUE)
 [/code]
 
-Next, in the Code Igniter system/database/drivers/mysql/mysql_driver.php file, make the following changes:
+Next, in the Code Igniter system/database/drivers/mysql/mysql_driver.php file, make the following change:
 
 About line 165, after the definition of the _execute($sql) method, add a new method, _execute_unbuffered($sql), looking like this:
 Add this code after the definition of the _execute($sql) method:
@@ -55,7 +55,7 @@ Then, to utilize an unbuffered query, rather than the standard buffered query, c
 $query = $this->db->query($sql);
 [/code]
 
-To this, which will perform the query, not use binds (second parameter), returns an object (third parameter), and sets the query to be unbuffered (fourth parameter). The second parameter defaults to FALSE, and the third parameter defaults to TRUE.
+To this, which will perform the query, not use binds (second parameter), returns an object (third parameter), and sets the query to be unbuffered (new fourth parameter). The second parameter defaults to FALSE, and the third parameter defaults to TRUE.
 
 [code]
 $query = $this->db->query($sql,FALSE,TRUE,TRUE);
