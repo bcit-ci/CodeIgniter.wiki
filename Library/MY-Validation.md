@@ -235,3 +235,159 @@ function dns_email($str){
 
 }
 [/code]
+
+Here's an addition again. :)
+[code]
+/**
+ * Array Rules, apply rauls to array values
+ *
+ * array_rules[integer], array_rules[max_length{255}]
+ *
+ * @access    public
+ * @param    mixed
+ * @param    string. this class methods or php functions,
+ * @return    bool
+ */
+function array_rules($mixed, $rule='') {
+    $mixed = is_array($mixed) ? $mixed : array($mixed);
+
+    if ($rule == '') {
+        return TRUE;
+    }
+
+    $result = TRUE;
+
+    $param = FALSE;
+    if (preg_match("/(.*?)\{(.*?)\}/", $rule, $match)) {
+        $rule    = $match[1];
+        $param    = $match[2];
+    }
+
+    foreach ($mixed as $field) {
+        if ( ! method_exists($this, $rule)) {
+            if (function_exists($rule)) {
+                if (! $rule($field, $param)) {
+                    $result = FALSE;
+                    break;
+                }
+            }
+            continue;
+        }
+        if (! $this->$rule($field, $param)) {
+            $result = FALSE;
+            break;
+        }
+    }
+    return $result;
+}
+
+// --------------------------------------------------------------------
+
+/**
+ * Color Hex
+ *
+ * #ffffff
+ *
+ * @access    public
+ * @param    string
+ * @return    bool
+ */
+function color_hex($hex) {
+    return (bool)preg_match("/#[a-fA-F0-9]{6}/", $hex);
+}
+
+// --------------------------------------------------------------------
+
+/**
+ * Color RGB
+ *
+ * RGB(255, 255, 255)
+ *
+ * @access    public
+ * @param    string
+ * @return    bool
+ */
+function color_rgb($rgb) {
+    return (bool)preg_match("/rgb\([0-255]{1,3},\s?[0-255]{1,3},\s?[0-255]{1,3}\)/i", $rgb);
+}
+
+// --------------------------------------------------------------------
+
+/**
+ * ENUM
+ *
+ * enum[asc, desc]
+ *
+ * @access    public
+ * @param    string, splict by comma
+ * @return    bool
+ */
+ function enum($str, $val='') {
+    if (empty($val))
+        return FALSE;
+
+    $arr = explode(',', $val);
+    $array = array();
+    foreach($arr as $value) {
+        $array[] = trim($value);
+    }
+    unset($arr);
+    return (in_array(trim($str), $array)) ? TRUE : FALSE;
+ }
+
+ /**
+ * ENUMi Not case-sensitive
+ *
+ * enum[ASC, desc]
+ *
+ * @access    public
+ * @param    string, splict by comma
+ * @return    bool
+ */
+ function enumi($str, $val='') {
+    if (empty($val))
+        return FALSE;
+
+    $arr = explode(',', $val);
+    $array = array();
+    foreach($arr as $value) {
+        $array[] = strtolower(trim($value));
+    }
+    unset($arr);
+    return (in_array(strtolower(trim($str)), $array)) ? TRUE : FALSE;
+ }
+
+// --------------------------------------------------------------------
+
+/**
+ * date_range
+ *
+ * enum[asc, desc]
+ *
+ * @access    public
+ * @param    string, date range format is like as 20010101 - 20011231, date('Ymd');
+ * @return    bool
+ */
+function date_range( $date_range ) {
+    if ( preg_match( "/^\d{8}\s*-\s*\d{8}$/", $date_range ) ) {
+        $dateArray = explode( '-', $date_range );
+        return ( $this->_check_series_date( trim( $dateArray[0] ) ) && $this->_check_series_date( trim( $dateArray[1] ) ) );
+    }
+    return FALSE;
+}
+
+// --------------------------------------------------------------------
+
+/**
+ * _check_series_date
+ *
+ * @usage    enum[asc, desc]
+ *
+ * @access    private
+ * @param    number
+ * @return    bool
+ */
+private function _check_series_date( $series_date ) { // series date is like as 20080101, date('Ymd');
+    return checkdate( intval( substr( $series_date, 4, 2 ) ), intval( substr( $series_date, 6, 2 ) ), intval( substr( $series_date, 0, 4 ) ) );
+}
+[/code]
