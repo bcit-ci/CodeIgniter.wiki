@@ -29,6 +29,7 @@ if ( ! function_exists('bbcode'))
 }
 [/code]
 
+[code]
 Features
 
 [b][/b] Bold
@@ -36,7 +37,7 @@ Features
 http://url/ Url
 <img src="" alt="" /> Image
 \n <br> New lines!
-
+[/code]
 
 Improve :)
 
