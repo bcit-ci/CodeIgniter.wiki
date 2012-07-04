@@ -15,6 +15,6 @@ Repository and Download at Bitbucket:
 
 Categories:
 [[Category:Libraries::Community]]
-[[Category:Contributions::Libraries::Community]]
 [[Category:Libraries::Authentication]]
+[[Category:Contributions::Libraries::Community]]
 [[Category:Contributions::Libraries::Authentication]]
