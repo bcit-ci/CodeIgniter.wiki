@@ -2,8 +2,8 @@
 [[Category:Libraries::Session]]
 [[Category:Contributions::Libraries::PHP]]
 
-[h2] NDB Session Class for CodeIgniter - Version 1.3[/h2]
-[h2](Last update 27.07.2011)[/h2]
+[h2] NDB Session Class for CodeIgniter - Version 1.4[/h2]
+[h2](Last update 03.09.2011)[/h2]
 
 Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. Saving user session data into database is more secure on any type of hosting (Shared ... ). This library overwrites normal native sassion functions too save user data directly into database and gives us some extra functions over CI Session.
 
@@ -15,6 +15,13 @@ Native Session makes good use of PHP’s native session handling abilities, but 
 
 [b]Download on BitBucket: [/b] 
  <a href='https://bitbucket.org/Molchy/ndb-session-class-for-codeigniter/downloads'>LINK</a>.
+
+&lt;form action="https://www.paypal.com/cgi-bin/webscr" method="post"&gt;
+&lt;input type="hidden" name="cmd" value="_s-xclick"&gt;
+&lt;input type="hidden" name="hosted_button_id" value="AETGN3YLCJRZC"&gt;
+&lt;input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!"&gt;
+<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+&lt;/form&gt;
 
 [h2]Overview[/h2]
 
