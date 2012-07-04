@@ -1,5 +1,5 @@
 [b]This is a tutorial how to integrate PEAR into Codeigniter[/b]
-(Fabian Wesner)
+[i]Fabian Wesner[/i] 
 
 
 
