@@ -1,6 +1,16 @@
 This page describes a heavily modified version of the great [[ActiveRecord_Class]] library. Please note that some of the methods and functionality of the original are deprecated. Also, the original library was trying to replicate Ruby on Rails' look'n'feel. This is no longer the case with this mod.
 
-[b]Last updated on 10 Nov 2007.[/b] Warning! Some method names were changed.
+[b]Last updated on 15 Nov 2007.[/b]
+
+[h3]Changelog[/h3]
+[h4]Version 0.5.1[/h4]
+* Fixed: a bug in find() when it did not return a record by id.
+* Changed: Renamed joining_related_*() to joining_*().
+* Cleaned the source making it more readable.
+[h4]Version 0.5[/h4]
+* Added: query modifiers (see below).
+* Changed: the code structure. [b]Warning![/b] Some method name were changed.
+
 
 [h3]Three modifiers to rule all queries[/h3]
 
@@ -81,4 +91,4 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 
 [h3]Download[/h3]
 
-[[File:ActiveRecord_Mod_v0.5.zip | Download Version 0.5 of this library]].
+[[File:ActiveRecord_Mod_v0.5.1.zip | Download Version 0.5.1 of this library]].
