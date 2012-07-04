@@ -19,7 +19,7 @@ class Cache_fragment{
     private $newly_cached = false;
     private $CI;
 
-    function Fragment(){
+    function Cache_fragment(){
         $this->CI =& get_instance();
     }
     
