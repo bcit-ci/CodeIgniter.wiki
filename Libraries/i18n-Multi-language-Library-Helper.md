@@ -162,7 +162,7 @@ class MY_Config extends CI_Config {
             return parent::site_url($uri);
         }
         
-        $uri = explode('/', $segments);
+        $uri = explode('/', $uri);
         
         $segments = array();
         
