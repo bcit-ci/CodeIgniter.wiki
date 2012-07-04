@@ -11,7 +11,7 @@ Don't forget to check the [url=http://www.steema.com/products/teechart/php/demos
 
 our web site.
 
-You can also download the [url=http://www.steema.com/downloads/dwn_tch_php.html//]Eval version[/url].
+You can also download the [url=http://www.steema.com/downloads/dwn_tch_php.html]Eval version[/url].
 
 
 [h3]Requirements[/h3]
