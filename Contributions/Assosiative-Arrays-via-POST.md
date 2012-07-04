@@ -656,4 +656,4 @@ var $_value = array();
 [/code]
 
 
-[b]Congratulations, now you are able to access and validation and redefine assosiative arrays elements with no limits![/b]
+[b]Congratulations, now you are able to access, validate and redefine assosiative arrays elements with no limits![/b]
