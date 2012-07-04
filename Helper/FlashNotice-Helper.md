@@ -39,7 +39,7 @@ v1.1 Additionally copy the included view file into your views folder
 
 [code]
 // v1.1 - FlashNotice View design code
-// To display the messages in your custom design use the following code
+// To get the messages in your custom design use the following code
 $CI = get_instance();
 $FlashNotice = $CI->session->userdata('FlashNotice');
 foreach(FlashNotice::getTypes() as $type):
