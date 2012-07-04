@@ -62,4 +62,3 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 -------------------------------------------------------------------------------------------------------------------
 [[Category:Libraries::Email]]
 [[Category:Plugin::Swift Mailer]]
-[[Title:Swift Mailer]]
