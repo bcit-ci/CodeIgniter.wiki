@@ -47,3 +47,4 @@ A modified version of this class with support for plaintext file attachments (i.
 [[File:imap_pop_text.zip]]
 
 [[Category:Libraries::Email]]
+[[Category:Libraries::E-Mail]]
