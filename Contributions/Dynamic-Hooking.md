@@ -1,6 +1,21 @@
 [b]Intro[/b]
 I was writing a Session class and looking thought CI's default Session class and noticed it would set a new cookie every time you set/unset and userdata or flashdata and i started to think about the hooking feature and thought why not make it dynamic so any class can insert a hook on the fly. With this ability the session class could add a hook 'post_controller' so it would be able to send only one cookie. The best part is you don't have to enable hooking for this to work. Just drop the file in to your application's library directory. It works as an extension of CI's hooks class.
 
+
+[b]The bad news[/b]
+You can only hook the hooks that haven't happened yet.
+
+Hooks that can be hooked..
+1: scaffolding_override, post_controller_constructor, post_controller, display_override, and post_system
+2: pre_controller
+3: hook cache_override
+
+Most of the places you can hook list 1.
+If hooking from an extended CI class you can hook others.
+If you extended Input, or Language you can hook lists 1 and 2.
+If you extended Config, URI, Router, or Output you can hook lists 1, 2, and 3.
+
+
 [b]Example[/b]
 [code]
 $hook['classref'] = &$this;
