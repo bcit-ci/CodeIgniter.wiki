@@ -61,7 +61,7 @@ Here are the following things need to be done in order to integrate PHPlot with 
       require_once('graph/phplot.php');
       // Fonts
       $default_font_path = BASEPATH. 'fonts/sazanami-gothic.ttf';
-    if(isset($params['font_path']) && realpath($params['font_path']) && is_file&#40;realpath($params['font_path']&#41;)) {
+      if(isset($params['font_path']) && realpath($params['font_path']) && is_file&#40;realpath($params['font_path']&#41;)) {
         $this->font_path = $params['font_path'];
       }else {
         if(isset($default_font_path) && realpath($default_font_path) && is_file&#40;realpath($default_font_path&#41;)) {
@@ -101,7 +101,7 @@ Here are the following things need to be done in order to integrate PHPlot with 
         $this->input_file_path = $params['input'];
       }else {
         $this->input_file_path = NULL;
-     }
+      }
       $this->obj = new PHPlot($this->width, $this->height, $this->file_path, $this->input_file_path);
     }
     // Data and a set of parameters
@@ -240,7 +240,6 @@ Here are the following things need to be done in order to integrate PHPlot with 
     }
   } 
 ?&gt;  
-
 [/code]
 
 5) Create the controller file named graphtest.php , as follows :
@@ -348,7 +347,7 @@ graphtest.php
       
     }
   }
- ?&gt;
+?&gt;
 [/code]
 
 6) Create the new file named graph_index.php, place in view directory, for output purpose with the following contents:
