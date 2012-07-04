@@ -110,14 +110,60 @@ $wysiwyg= $this->input->post('FCKEDITOR1');
 
 Update by shocki
 
-[h3]TIP:[/h3]
-when you get an 404 error by trying to load the fck-editor. change:
+[h3]Generating the FCKeditor HTML in the controller[/h3]
+
+An alternative approach is to call the function that generates the HTML for the rich-text editor from within your controller, and simply pass this through to your view file in the $data array:
+
+[code]
+$this->load->library('fckeditor', 'FCKEDITOR1');
+
+$this->fckeditor->BasePath = 'system/plugins/fckeditor/';
+$this->fckeditor->ToolbarSet = 'Basic';
+        
+$data['fck1'] = $this->fckeditor->CreateHtml();
+        
+$this->load->view('mypage', $data);
+[/code]
+
+[h3]TIP: Multiple editor instances on the same page[/h3]
+
+To create multiple instances of the FCKeditor widget on a single page, the InstanceName property of the fckeditor object must be changed:
+
+[code]
+$this->load->library('fckeditor', 'FCKEDITOR1');
+
+$this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
+$this->fckeditor->ToolbarSet = 'Basic';
+
+$data['fck1'] = $this->fckeditor->CreateHtml();
+        
+$this->fckeditor->InstanceName = 'FCKEDITOR2';
+        
+$data['fck2'] = $this->fckeditor->CreateHtml();
+
+$this->load->view('mypage', $data);
+[/code]
+
+Here we have instantiated the object with an InstanceName of 'FCKEDITOR1', set some config options, and generated the HTML. Then we simply change the InstanceName to 'FCKEDITOR2' and re-generate the HTML - all other settings remain the same.
+
+You can then retrieve the contents of the editors on submission from the $_POST array as normal:
+
+[code]
+$first_box = $this->input->post('FCKEDITOR1');
+$second_box = $this->input->post('FCKEDITOR2');
+[/code]
+
+[h3]TIP: Avoiding 404s[/h3]
+
+When you get an 404 error by trying to load the fck-editor. change:
 [code]
 &lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
 //to
 $this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';
 ?&gt;
 [/code]
+
+[h3]TIP: Config initialisation[/h3]
 
 To use a config like the config initalisation for the pagination core Class add the following code to your fckeditor library which you created like above
 [code]
