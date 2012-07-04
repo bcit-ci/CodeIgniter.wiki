@@ -154,9 +154,9 @@ class Layout_model extends Model
         $settings = array();
         $settings['theme_name'] = $this->layout->config->item('spm_default_theme');
         $settings['theme_path'] = $this->layout->config->site_url()."/application/views/". $settings['theme_name'] ."/";
-        $settings['theme_styles_path'] = base_url()."/layout/". $settings['theme_name'] ."/css/";
-        $settings['theme_images_path'] = base_url()."/layout/". $settings['theme_name'] ."/images/";
-        $settings['theme_script_path'] = base_url()."/layout/". $settings['theme_name'] ."/script/";
+        $settings['theme_styles_path'] = base_url()."layout/". $settings['theme_name'] ."/css/";
+        $settings['theme_images_path'] = base_url()."layout/". $settings['theme_name'] ."/images/";
+        $settings['theme_script_path'] = base_url()."layout/". $settings['theme_name'] ."/script/";
         $settings['app_title'] = $this->layout->config->item('spm_app_title');
         $settings['meta_keywords'] = $this->layout->config->item('spm_meta_keywords');
         $settings['meta_description'] = $this->layout->config->item('spm_meta_description');
@@ -370,4 +370,4 @@ $config['meta_copyright']    = "(c) 2006 Mario  Mariani All Rights Reserved.";
 
 Here's all the code: [[File:yats.zip]]
 
-I hope that's useful for you guys. Happy coding!  :coolsmile:
+I hope that's useful for you guys. Happy coding!  :-)
