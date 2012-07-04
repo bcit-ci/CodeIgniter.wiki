@@ -1,4 +1,3 @@
-[[Category:Helper]]
 <h2>YAYparser - Yet Another YAML parser</h2>
 
 YAYparser is a regular expression driven YAML parser that is aimed to be small and easy to use.
@@ -207,3 +206,5 @@ if(!function_exists('YAYPARSER_trim')){
     }
 }
 ?&gt;[/code]
+[[Category:Contributions:Helpers]]
+[[Category:Helper]]
