@@ -1,6 +1,9 @@
+[h3]Download[/h3]
+[[File:MDB2.zip]]
+
 <p>i use codeigniter frequently for my project, but what i always need to do is use Pear MDB2 insist of codeigniter ADR, so below is some simple step by which you can use PEAR MDB2 in your codeigniter framework.</p>
 
-<br>
+[h3]Steps[/h3]
 
 <b>Step 1</b> : Install Pear and add pear folder in your php.ini files require option.
 
