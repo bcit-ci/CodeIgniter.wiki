@@ -30,6 +30,10 @@ This doesn't mean that Community Auth won't work for other versions of CI or PHP
 
 [h3]Wiki Categories[/h3]
 
+[h3]Other Helpful links[/h3] 
+<a href="http://en.wikipedia.org/wiki/Web_development">Website Development</a>
+<a href="http://www.seop.com/web-development/">Web Development</a>
+
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
 [[Category:Contributions::Libraries::Authentication]]
