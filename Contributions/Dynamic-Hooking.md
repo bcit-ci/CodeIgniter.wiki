@@ -127,7 +127,7 @@ class MY_Hooks extends CI_Hooks {
         // Call the requested class and/or function
         // -----------------------------------
         $class->$method($params);
-        $this->in_progress = FALSE;
+        $this->my_in_progress = FALSE;
         return TRUE;
     }
 }
