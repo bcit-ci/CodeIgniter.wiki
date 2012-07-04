@@ -1,7 +1,7 @@
 [[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Libraries::Database]]
 This class is intend to help you crafting an SQL statement with funky way.
 
-FEATURES :
+[h3]FEATURES[/h3]
 1. Support SELECT, INSERT, UPDATE, DELETE Statement
 2. Support WHERE OR.
 3. Support WHERE AND.
