@@ -13,6 +13,16 @@ Base controller - the parent class
 // you can drop an entire existing website in views/site_migrate
 // and the files will be served through the CI view mechanism
 
+// OPTIONAL: support for GET queries
+// you need to change these config items to 
+// allow GET query strings to reach your files
+// added =&? to support queries in the URI
+// $config['permitted_uri_chars'] = '=&?a-z 0-9~%.:_\-';
+// must enable query strings
+// $config['enable_query_strings'] = TRUE;
+// may have to change the uri_protocol (see config.php for options)
+// $config['uri_protocol']    = 'REQUEST_URI';
+
 class Site_migrate_base extends Controller {
 
     var $default_view_and_method = 'index';
@@ -34,8 +44,12 @@ class Site_migrate_base extends Controller {
         }
         else
         {
+            // the ruri string has a trailing slash we don't need
             $local_view_path = rtrim($this->uri->ruri_string(),'/');
-            $view_file = (is_dir(APPPATH.'views/'.$local_view_path)) ? $local_view_path.'/'.$this->default_view_and_method : $local_view_path;
+            // if there is a question mark, pull out the filename for passing to view
+            $view_file = strtok($local_view_path, '?');
+            // append the default_view string if ruri targets a directory
+            $view_file = (is_dir(APPPATH.'views/'.$view_file)) ? $view_file.'/'.$this->default_view_and_method : $view_file;
             $this->load->view($view_file);
         }
     }
@@ -45,7 +59,6 @@ class Site_migrate_base extends Controller {
     {
         echo $in . ' uri sent into class: ' . __CLASS__;
     }
-    
 }
 
 /* End of file site_migrate_base.php */
