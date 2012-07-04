@@ -1,4 +1,4 @@
-[[Category:Library]] | [[Category:Library::Community]] | [[Category:Library::Charts]]
+[[Category:Library]] | [[Category:Library::External]] | [[Category:Library::Charts]]
 
 [h3]Panaci: A Charting Library[/h3]
 Panaci is an application library for CodeIgniter.
