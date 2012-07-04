@@ -53,7 +53,7 @@ function js_insert_bbcode($form_name = '', $form_field = '')
     &lt;script type="text/javascript"&gt;
     function insert_bbcode(bbopen, bbclose)
     {
-        var input = window.document.{$form_name}.{$form_field};
+        var input = window.document.&lt;?=$form_name.'.'.$form_field; ?&gt;;
         input.focus();
         
         /* for Internet Explorer )*/
