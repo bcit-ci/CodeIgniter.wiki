@@ -79,3 +79,5 @@ $this->appvar->get('<variable_name>');
 * Variable value can be a number, a string or any object you may need to persist over pages.
 
 Hope you find this object useful.
+
+[[Category:Contributions::Libraries::Miscallenous]]
