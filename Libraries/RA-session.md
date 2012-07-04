@@ -1,8 +1,10 @@
 [[Category:Session]]
 
 [[Category:Libraries::Session]]
-A session library from systemsos
+A session library from systemsos (Version 1.0) working
 [code]
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+
 class RA_Session {
     var $CI;
     var $now;
@@ -31,21 +33,16 @@ class RA_Session {
         //End my little changes to the encryption bit
         $this->sess_run();
     }
-
-   function sess_id()
-   {
-        return session_id();
-   } 
     
     function sess_run()
     {
         //Let's work out what our expire time shall be for the cookies :-)
         if (strtolower($this->CI->config->item('time_reference')) == 'gmt') {
             $now = time();
-            $this-now = mktime(gmdate("H", $now), gmdate("i", $now), gmdate("s", $now), gmdate("m", $now), gmdate("d", $now), gmdate("Y", $now));
+            $this->now = mktime(gmdate("H", $now), gmdate("i", $now), gmdate("s", $now), gmdate("m", $now), gmdate("d", $now), gmdate("Y", $now));
             
-            if (strlen($this->now < 10) {
-                $this-now = time();
+            if (strlen($this->now) < 10) {
+                $this->now = time();
                 log_message('error', 'The RA session class could not set a proper GMT timestampt. local time() used instead');
             }
         } else {
@@ -55,7 +52,7 @@ class RA_Session {
         $expiration = $this->CI->config->item('sess_expiration');
         
         if (is_numeric($expiration)) {
-            if ($expiCItion > 0) {
+            if ($expiration > 0) {
                 $this->sess_length = $this->CI->config->item('sess_expiration');
             } else {
                 $this->sess_length = (60*60*24*365);  //default cookie length if config was incorrectly setup
@@ -94,16 +91,15 @@ class RA_Session {
             $this->sess_match_ip = $this->CI->config->item('sess_match_ip');
         }
         if ($this->sess_match_ip == TRUE) {
-            if (!isset($_SESSION['ip_address']) {
+            if (!isset($_SESSION['ip_address'])) {
                 //If the session doesn't contain the IP address, this is their first visit, lets GRAB IT!
-                $this->_ra_encode($_SESSION['ip_address']) = $this->CI->input->ip_address();
+                $_SESSION['ip_address'] = $this->_ra_encode($this->CI->input->ip_address());
             } else {
                 //There is no need to check is 1=1 right? We'll stick this part in the else statement to speed things up
                 if ($this->_ra_decode($_SESSION['ip_address']) != $this->CI->input->ip_address()) {
                         //Uoh - We're  matching IPs here and they don't match to your session... That's not good....
-                        $this->sess_destory();
+                        $this->sess_destroy();
                         return FALSE;
-                    }
                 }
             }
         }
@@ -113,21 +109,20 @@ class RA_Session {
             $this->sess_match_useragent = $this->CI->config->item('sess_match_useragent');
         }
         if ($this->sess_match_useragent == TRUE) {
-            if (!isset($_SESSION['user_agent']) {
+            if (!isset($_SESSION['user_agent'])) {
                 //If the session doesn't contain the user_agent yet - this is their first visit, lets GRAB IT!
-                $this->_ra_encode($_SESSION['user_agent']) = trim(substr($this->CI->input->user_agent(), 0, 50));
+                $_SESSION['user_agent'] = $this->_ra_encode(trim(substr($this->CI->input->user_agent(), 0, 50)));
             } else {
                 //There is no need to check is 1=1 right? We'll stick this part in the else statement to speed things up
-                if ($this->_ra_decode($_SESSION['user_agent']) != trim(substr($this->CI->input->user_agent()), 0, 50)) {
+                if ($this->_ra_decode($_SESSION['user_agent']) != trim(substr($this->CI->input->user_agent(), 0, 50))) {
                         //Uoh - We're  matching IPs here and they don't match to your session... That's not good....
                         $this->sess_destory();
                         return FALSE;
-                    }
                 }
             }
         }
         //So we've made it past the validation stuff
-        if ($this->encryption) {
+        if ($this->sess_encryption) {
             $this->userdata = $this->_ra_decode($_SESSION);
         } else {
             $this->userdata = $_SESSION;
@@ -176,12 +171,12 @@ class RA_Session {
     {
         if (is_string($newdata)) {
             $newdata = array($newdata => '');
-        )
+        }
         
         if (count($newdata) > 0) {
             foreach ($newdata as $key => $val) {
                 unset($this->userdata[$key]);
-                unset $_SESSION[$key];
+                unset($_SESSION[$key]);
             }
         }
     }
@@ -218,12 +213,17 @@ class RA_Session {
         setcookie($cookie_name, '', time()-42000);
     }
     
+    function sess_id()
+    {
+        return session_id();
+    }
+    
     function _ra_encode ($value)
     {
         if (is_array($value)) {
             $temp_array = array();
             foreach ($value as $key => $val) {
-                if ($this->encryption) {
+                if ($this->sess_encryption) {
                     $temp_array[$key] = $this->_ra_encode($val);
                 } else {
                     $temp_array[$key] = $val;
@@ -231,7 +231,7 @@ class RA_Session {
             }
             return $temp_array;
         } else {
-            if ($this->encryption) {
+            if ($this->sess_encryption) {
                 $value = $this->CI->encrypt->encode($value);
                 return $value;
             }
@@ -241,10 +241,10 @@ class RA_Session {
     
     function _ra_decode ($value)
     {
-        if (is_array($value) {
+        if (is_array($value)) {
             $temp_array = array();
             foreach ($value as $key => $val) {
-                if ($this->encryption) {
+                if ($this->sess_encryption) {
                     $temp_array[$key] = $this->_ra_decode($val);
                 } else {
                     $temp_array[$key] = $val;
@@ -252,7 +252,7 @@ class RA_Session {
             }
             return $temp_array;
         }
-        if ($this->encryption) {
+        if ($this->sess_encryption) {
             $value = $this->CI->encrypt->decode($value);
             return $value;
         }
