@@ -1,5 +1,3 @@
-[[Category:Contributions:Libraries:Authentication]]
-
 Fresh Powered are a series of CodeIgniter libraries that provide extra or refined functionality for CodeIgniter.
 
 The Auth Library adds extra functionality to CodeIgniter. It has the following features:-
@@ -18,3 +16,10 @@ The Fresh Powered Auth Library is possibly the easiest to use authentication lib
 
 
 Full documentation and download link is available from the [url=http://www.freshpowered.com/docs/]Fresh Powered Documentation[/url].
+
+[[Category:Libraries::Community]]
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
+[[Category:Libraries::Authorization]]
+[[Category:Libraries::Authentication]]
+[[Category:Contributions::Libraries::Authentication]]
