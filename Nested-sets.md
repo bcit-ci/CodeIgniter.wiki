@@ -36,6 +36,12 @@ Also included in the package are files to provide a demo, using the notion of ca
 [h3]Download the package[/h3]
 [[File:CI_nested_sets.zip]]
 
+[h3]Discussion[/h3]
+
+I've started a forum topic for this package to help with providing feedback, criticism, bug reports etc. The thread can be found here:
+
+[url=http://www.codeigniter.com/forums/viewthread/3138/]http://www.codeigniter.com/forums/viewthread/3138/[/url]
+
 [h3][strong]Errata[/strong][/h3]
 PHP4.x users will need to modify the private function declarations at the bottom of Nested_sets_model.php by removing the "private" keyword. 
 
