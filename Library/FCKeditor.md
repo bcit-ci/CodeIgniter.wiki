@@ -1,19 +1,17 @@
-[[Category:WYSIWYG ]]
+[[Category:Library::External]] | [[Category:Library::WYSIWYG]]
 
+[h2]Introduction[/h2]
 The following explains how to incorporate FCKeditor using Code Igniter's 1.4x Libraries.
 
 Place your FCKeditor files in your CI base directory (in this example I've put the files under a folder called plugins). 
 
 Copy FCKeditor's PHP connector class &#40;/FCKeditor/fckeditor.php&#41; to your application's libraries folder (/system/application/libraries), edit 'fckeditor.php' and add the following line to the top:
 
-[code]
-if (!defined('BASEPATH')) exit('No direct script access allowed');
-[/code]
+[code]if (!defined('BASEPATH')) exit('No direct script access allowed');[/code]
 
 Now create an initialization file that corresponds to your FCKeditor PHP connector class.  In your 'application/init' folder create a file called 'init_fckeditor.php' and add the following code:
 
-[code]
-&lt;?php
+[code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 if ( ! class_exists('FCKeditor'))
