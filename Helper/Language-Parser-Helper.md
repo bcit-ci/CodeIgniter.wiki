@@ -1,7 +1,7 @@
 [[Category:Helpers]]
 [[Category:Language]]
   
-This helper class will allow language variables to be parsed in views thus removing the need to repeatedly type $this->lang->line('variable').
+This helper class will allow language variables to be parsed in views thus removing the need to type $this->lang->line('variable').
  
 [code]
 
