@@ -1,26 +1,19 @@
-[[Category:Core Extensions::Language]]
-[[Category:Libraries::Language]]
+[[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Language]]
  
 This language class extension allows you to automatically prefix all site urls with a language abbreviation that is pre-defined in your config file or from a link and automatically load the corresponding language translation file, the route will then be corrected by the route regex for everything to work as normal. 
  
 Somewhere in the site you can provide the user with links allowing them to change their desired language name. 
-[color=red]http://[/color][color=red]domain.tld/en/controller/method[/color]
-[color=red]http://[/color][color=red]domain.tld/es/controller/method[/color]
-[color=red]http://[/color][color=red]domain.tld/de/controller/method[/color]
+[color=red]http://domain.tld/en/controller/method[/color]
+[color=red]http://domain.tld/es/controller/method[/color]
+[color=red]http://domain.tld/de/controller/method[/color]
  
 application/config/routes.php
-[code]
-
-//route example: http://domain.tld/en/controller => http://domain.tld/controller
+[code]//route example: http://domain.tld/en/controller => http://domain.tld/controller
 $route['(\w{2})/(.*)'] = '$2';
-$route['(\w{2})'] = $route['default_controller'];
-
-[/code]
+$route['(\w{2})'] = $route['default_controller'];[/code]
 
 application/config/config.php
-[code]
-
-$config['language'] = "english";
+[code]$config['language'] = "english";
 
 //default language abbreviation
 $config['language_abbr'] = "en";
@@ -29,13 +22,10 @@ $config['language_abbr'] = "en";
 $config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
 
 //ignore this language abbreviation
-$config['lang_ignore'] = "en";
-
-[/code]
+$config['lang_ignore'] = "en";[/code]
 
 application/libraries/MY_Language.php
-[code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * URI Language Identifier
 * 
@@ -127,8 +117,7 @@ $config['lang_desc']=array("es"=>"Versión en español",
 
 Place this file in your application
 MY_url_helper.php
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Alternative languages helper
 *
@@ -198,14 +187,12 @@ Now suppose that your default language is english and you are visiting, by examp
 <div id="alternative_languages">
 <a href="http://example.com/mycontroller/myfunction/">English version</a><br />
 <a href="http://example.com/gl/mycontroller/myfunction/">Versión en galego</a><br />
-</div>
-[/code]
+</div>[/code]
 
 
 if u want to display images or text u can add to the config file
 
-[code]
-//language use images
+[code]//language use images
 $config['lang_useimg'] = true; //or false to use only text
 [/code]
 
@@ -280,5 +267,4 @@ function alt_site_url($uri = '')
     $alt_url.='<ul>';
     return $alt_url;
 }
-?&gt; 
-[/code]
+?&gt;[/code]
