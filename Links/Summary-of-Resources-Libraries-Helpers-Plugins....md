@@ -1,4 +1,4 @@
-I found the wiki (http://www.codeigniter.com/wiki/)
+I found the [[wiki]] (http://www.codeigniter.com/wiki/)
 and CIForge (http://www.ciforge.com/)
 to be difficult to navigate.  I thought I'd offer a list that might help people drudging 
 
