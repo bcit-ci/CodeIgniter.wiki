@@ -29,8 +29,8 @@ $config['lang_ignore'] = "xx";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* @copyright     Copyright (c) Wiredesignz 2009-10-09
-* @version         0.22
+* @copyright     Copyright (c) Wiredesignz 2009-12-20
+* @version         0.23
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -97,7 +97,7 @@ class MY_Language extends CI_Language
                 
                 /* reset uri segments and uri string */
                 $RTR->uri->_reindex_segments(array_shift($RTR->uri->segments));
-                $RTR->uri->uri_string = str_replace("/$lang_abbr", '', $RTR->uri->uri_string);
+                $RTR->uri->uri_string = str_replace("/$lang_abbr/", '/', $RTR->uri->uri_string);
             }
         }
         
