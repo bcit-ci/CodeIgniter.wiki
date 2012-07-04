@@ -7,7 +7,6 @@
 
 http://domain.com [default language]
 http://domain.com/nl/...
-http://domain.com/de/...
 
 (Default is redirected to root: if default is dutch and the url is http://domain.com/nl/... the page is redirected to http://domain.com/...)
 
@@ -15,7 +14,6 @@ http://domain.com/de/...
 
 http://domain.com/news
 http://domain.com/nl/nieuws
-http://domain.com/de/
 
 (Default segment is the one of the default language. If a segment for and language is not set/given in the specific language file the default is given. If that one is not present the one given in the code is used.)
 
