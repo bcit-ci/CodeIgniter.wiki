@@ -31,4 +31,3 @@ The repository is gone, but you can use [url=http://bitbucket.org/wiredesignz/co
 [url=http://codeigniter.com/forums/viewthread/121820]Forum thread[/url]
 
 Developed by: wiredesignz
-Modified by: Phil Sturgeon
