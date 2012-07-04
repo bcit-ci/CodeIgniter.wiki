@@ -18,7 +18,6 @@ SimpleTester is a testing library for CodeIgniter, that wraps the Simpletest fra
 [b]8.[/b] Put all your test files in “application/tests”. Use the template files for a quicker start.
 
 If you haven't heard of the SimpleTest framework before, it's well worth a look: [url=http://simpletest.org/]http://simpletest.org/[/url]
-
 [h3]Note for machines with IP != 127.0.0.1[/h3]
 
 If you develop on a machine where PHP doesn’t see the server IP as 127.0.0.1, the tests won't run automatically in the default configuration. You must change the configuration file to allow the IP your development machine has.
