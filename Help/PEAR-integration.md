@@ -103,3 +103,5 @@ The example performes a HTTP_REQUEST to yahoo:
 [/code]
 
 Thanks to [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com[/url]
+
+[[Category:Help::Tutorials]]
