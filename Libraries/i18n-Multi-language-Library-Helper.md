@@ -499,8 +499,14 @@ echo site_url(i18n_url('test'));
 
 echo anchor(i18n_url('test'), 'Link');
 echo anchor(i18n('url_test'), 'Link');
+
+// prints: <a href="test123">Link</a>
+
 echo anchor(i18n_url('test/test/test'), 'Link');
+echo anchor(i18n_url(array('test','test','test')), 'Link');
 echo anchor(i18n('url_test').'/'.i18n('url_test').'/'.i18n('url_test'), 'Link');
+
+// prints: <a href="test123/test123/test123">Link</a>
 
 [/code]
 
