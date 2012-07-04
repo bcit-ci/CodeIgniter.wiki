@@ -1,4 +1,4 @@
-Ocular Layout Library v0.10
+[h1]Ocular Layout Library v0.10[/h1]
 
 The Ocular Layout Library is a set of functions for the Code Igniter PHP framework. It is heavily inspired by the Rails ActionView functionality (and it’s associated helpers). It was designed with Code Igniter version 1.5.4 and PHP 5. No testing has been done to verify whether it works on PHP 4 or not.
 
@@ -10,8 +10,8 @@ Here are a few of the features that it provides you, simply by installing the li
     * Simple mechanic for passing data to views and partials.
     * Automatically combines multiple stylesheets and javascript files to speed up page display for the user.
 
-How to use Ocular
-Getting Started
+[h2]How to use Ocular[/h2]
+[h3]Getting Started[/h3]
 
 First, extract and install the files into the proper directories. This should be apparent from the zip file, but a list of files is included at the bottom of these docs for your reference.
 
@@ -19,12 +19,13 @@ In your autoload.php file, you need to autoload the ‘Ocular’ library, and th
 
 Once the files are installed, you should create the basic template for your site. This could include things like the header and footer that are common throughout the site. Wherever you want your content to be inserted, just add the following line:
 
-&lt;?= ocular::yield() ?&gt;
+[code]&lt;?= ocular::yield() ?&gt;[/code]
 
-The yield() function will automatically insert a view based on the controller and function listed in the uri. If you’re writing a blog, you might have a uri that looks like: http://www.my-app.com/blog/post/id. Ocular will look in the views directory for a directory named blog and a view named post.php. This view will be automatically inserted.
+The yield() function will automatically insert a view based on the controller and function listed in the uri. If you’re writing a blog, you might have a uri that looks like: [i]http://www.my-app.com/blog/post/id[/i]. Ocular will look in the views directory for a directory named [i]blog[/i] and a view named [i]post.php[/i]. This view will be automatically inserted.
 
 A sample application.php view file might look like this:
 
+[code]
 &lt;html&gt;
 &lt;head&gt;
   &lt;title&gt;My Great App&lt;/title&gt;
@@ -39,44 +40,51 @@ A sample application.php view file might look like this:
   </div>
 &lt;/body&gt;
 &lt;/html&gt;
+[/code]
 
 
-The Blog Post view
+[h3]The Blog Post view[/h3]
 
-The file views/blog/posts.php might look something like this:
+The file [i]views/blog/posts.php[/i] might look something like this:
 
+[code]
 <div class="posts">
   {blog_entries}
     &lt;?= render_partial("post") ?&gt;
   {/blog_entries}
 </div>
+[/code]
 
 
-There are two important things to note from this. The first is that we’re using Code Igniter’s built-in Template Parser class to render our individual posts. The second, is the action that is called for each blog entry in the loop:
+There are two important things to note from this. The first is that we’re using Code Igniter’s built-in Template Parser class to render our individual posts. The second is the action that is called for each blog entry in the loop:
 
-&lt;?= render_partial("post") ?&gt;
+[code]&lt;?= render_partial("post") ?&gt;[/code]
 
-This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named views/blog/_post.php.
-Inserting Stylesheets, Scripts, and Images
+This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named [i[views/blog/_post.php[/i].
+
+[h3]Inserting Stylesheets and Scripts[/h3]
 
 The following commands provide easy ways to insert scripts and stylesheets into your view.
 
-stylesheet_link_tag(“file1”, “file2”) This inserts two external stylesheet links, one for “file1.css” and another for “file2.css”. The ”.css” extension is optional for files passed in. If no arguments are passed with the file, it insert a link for a stylesheet named “application.css”. This allows for as much separation (and code reuse) in your stylesheets as you want, without slowing down page display time. Since most browsers only allow 2 simultaneous connections to a server, this helps to speed up the display of your page.
+[b]stylesheet_link_tag(“file1”, “file2”)[/b] This inserts two external stylesheet links, one for “file1.css” and another for “file2.css”. The ”.css” extension is optional for files passed in. If no arguments are passed with the file, it inserts a link for a stylesheet named “application.css”. This allows for as much separation (and code reuse) in your stylesheets as you want, without slowing down page display time. Since most browsers only allow 2 simultaneous connections to a server, this helps to speed up the display of your page.
 
-javascript_include_tag(“file1”, “file2”) This inserts to external javascript links. The ”.js” extension is optional for filenames. If no arguments are passed in, it inserts a link for a javascript name “application.js”. One of the benefits of this tag is that you can place it toward the bottom of your template page, and then set_view_data (see below) with a variable that holds your javascript files. This will increase page display time, since the browser pauses it’s display while downloading scripts.
+[b]javascript_include_tag(“file1”, “file2”)[/b] This inserts the external javascript links. The ”.js” extension is optional for filenames. If no arguments are passed in, it inserts a link for a javascript named “application.js”. One of the benefits of this tag is that you can place it toward the bottom of your template page, and then [i]set_view_data[/i] (see below) with a variable that holds your javascript files. This will increase page display time, since the browser pauses it’s display while downloading scripts.
 
-Note: Both the above functions generate code that helps to optimize your page load times. It does this by creating a link to the assets controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
-Passing Data to Your Views
+Note: Both of the above functions generate code that helps to optimize your page load times. It does this by creating a link to the [i]assets[/i] controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
 
-Passing data into your views is easy. The data is stored in the $this->ocular object and is automatically passed into the views during render.
+[h3]Passing Data to Your Views[h3]
 
-set_view_data($name, $data) You can pass an array of data, just like you would for any standard Code Igniter Views, into this function. $name is the index in the $vars array. Inside your views, this will be the variable to access to display or work with this data. $data is a string or an array that you want made available within your views.
+Passing data into your views is easy. The data is stored in the [i]$this->ocular[/i] object and is automatically passed into the views during render.
 
-get_view_data($name) Retrieves the contents of the variable named $name that you set earlier. This won’t be needed very often, but it is here if you need it.
-Displaying your pages.
+[b]set_view_data($name, $data)[/b] You can pass an array of data, just like you would for any standard Code Igniter Views, into this function. [i]$name[/i] is the index in the $vars array. Inside your views, this will be the variable to access to display or work with this data. [i]$data[/i] is a string or an array that you want made available within your views.
 
-In your controllers, instead of using $this->load->view(‘view_name’) just call $this->ocular->render(); instead. If you want to use a different template for that page, just pass path/to/layout into the function. For example, you might call $this->ocular->render(‘admin’) for your admin pages.
-Files
+[b]get_view_data($name)[/b] Retrieves the contents of the variable named [i]$name[/i] that you set earlier. This won’t be needed very often, but it is here if you need it.
+
+[h2]Displaying your pages.[/h2]
+
+In your controllers, instead of using [i]$this->load->view(‘view_name’)[/i] just call [i]$this->ocular->render();[/i] instead. If you want to use a different template for that page, just pass [i]path/to/layout[/i] into the function. For example, you might call [i]$this->ocular->render(‘admin’)[/i] for your admin pages.
+
+[h2]Files[/h2]
 
 The following files are included as a part of the library. The paths shown are where the files should be placed within your project.
 
