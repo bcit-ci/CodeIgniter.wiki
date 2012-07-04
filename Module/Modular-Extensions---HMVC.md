@@ -11,7 +11,7 @@ Module Controllers can be used as normal Controllers or HMVC Controllers and the
  4) Drop Modular Extensions libraries into application/libraries and application/helpers directories as specified.
  5) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter 
  6) Create module directory structure application/modules/welcome/controllers.
- 7) Move controller application/welcome.php to application/modules/welcome/controllers/welcome.php.
+ 7) Move controller application/controllers/welcome.php to application/modules/welcome/controllers/welcome.php.
  8) Access the URL domain/subdir/index.php/welcome => shows Welcome to CodeIgniter
  9) Create directory application/modules/welcome/views.
 10) Move view application/views/welcome_message.php to application/modules/welcome/views/welcome_message.php
