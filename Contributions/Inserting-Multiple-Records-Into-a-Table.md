@@ -8,7 +8,9 @@ In the event that many records need to be inserted into a table, a significant p
 
 This article will document an extension of the CodeIgniter model with methods that allow for efficient insertion of data upwards of 1,000 rows. The provided code handles escaping of SQL, and the appropriate formatting.
 
-Although this isn't a terribly difficult task, the focus of this contribution is to provide a tested, optimized solution to a common problem that CodeIgniter developers have. This solution has successfully prepared a 10,000 row insertion (complete with escaping of 40,000 strings) in under a second on a Core 2 Duo WAMP setup with the default PHP memory limits. It relies heavily on speedier built-in PHP functions such as array_walk_recursive to do heavy lifting.
+Although this isn't a terribly difficult task, the focus of this contribution is to provide a tested, optimized solution to a common problem that CodeIgniter developers have. 
+
+This solution has successfully prepared a 10,000 row insertion (complete with escaping of 40,000 strings) in under 1 second on a Core 2 Duo WAMP setup with the default PHP memory limits. It relies heavily on speedier built-in PHP functions such as array_walk_recursive to do heavy lifting.
 
 An example call would look like:
 
