@@ -1,7 +1,7 @@
 Here's a basic example:
 
 
-try this out in a controller after dropping the file named imap_pop3.php into the libraries dir:
+try this out in a controller after dropping the file named imap_pop.php into the libraries dir:
 [code]
 $this->load->library('imap_pop');
 // settings for gmail, you must have 
