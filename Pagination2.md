@@ -20,7 +20,7 @@ This version works with 1.5.3 - 1.5.4
 
 Hopefully something like this can be merge with the released CI, so I don't have to worry about updates. :)
 
-
+<strong>Pagination2.php</strong>
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
