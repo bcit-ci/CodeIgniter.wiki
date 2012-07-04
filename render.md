@@ -58,7 +58,7 @@ class Render
             } else
             {
                 $bookends = explode('&gt;&lt;/',$vars['wrap'],2);
-                $this->bypass_view($bookends[0].'&amp;gt;');
+                $this->bypass_view($bookends[0].'&gt;');
                 $this->load->view($view, $vars, $return);
                 $this->bypass_view('&lt;/'.$bookends[1]);
             }
