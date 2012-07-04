@@ -1,4 +1,6 @@
-[b]This is a asset(js,css,jpg,png etc...) serving gzip compressing caching class [/b]
+[b]This is a asset(js, css, jpg, png etc...) serving gzip compressing caching class [/b]
+[[File:gz_asset_helper.zip]]
+
 [code]
 //set variables
     var $debug = FALSE;
