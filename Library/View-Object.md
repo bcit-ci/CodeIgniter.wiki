@@ -134,7 +134,7 @@ $this->view->render();               // create the view or
 $example = $this->view->render(TRUE) // assign to a variable[/code]
 
 [h4]Example usage in layout using partials[/h4]
-[code]&lt;? $header->render(); ?&gt;
+[code]&lt;?php $header->render(); ?&gt;
 
 &lt;body&gt;
    &lt;?php $menu->render(); ?&gt;
