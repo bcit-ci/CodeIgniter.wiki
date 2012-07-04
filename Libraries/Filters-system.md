@@ -203,6 +203,9 @@ class Test_filter extends Filter {
 ?&gt; 
 [/code]
 
+[h3] BUG [/h3]
+
+I've found a bug on the way filters are applied, [url=http://codeigniter.com/forums/viewthread/54842/]discussion[/url] is over here.
 
 [h3] Files [/h3]
 
