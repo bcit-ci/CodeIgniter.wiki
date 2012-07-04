@@ -110,11 +110,51 @@ $wysiwyg= $this->input->post('FCKEDITOR1');
 
 Update by shocki
 
-TIP:
+[h3]TIP:[/h3]
 when you get an 404 error by trying to load the fck-editor. change:
 [code]
 &lt;?php $this->fckeditor->BasePath = 'system/plugins/FCKeditor/';
 //to
 $this->fckeditor->BasePath = base_url() . '/plugins/fckeditor/';
 ?&gt;
+[/code]
+
+To use a config like the config initalisation for the pagination core Class add the following code to your fckeditor library which you created like above
+[code]
+    // --------------------------------------------------------------------
+    
+    /**
+     * Initialize Preferences
+     *
+     * @access    public
+     * @param    array    initialization parameters
+     * @return    void
+     */
+    function initialize($params = array())
+    {
+        if (count($params) > 0)
+        {
+            foreach ($params as $key => $val)
+            {
+                if (isset($this->$key))
+                {
+                    $this->$key = $val;
+                }
+            }        
+        }
+    }
+[/code]
+
+from now you can initialize your FCK-editor like this:
+[code]
+       $this->load->library('fckeditor','article_content'); 
+        
+         
+        $FCK_config['BasePath'] = base_url().'system/plugins/FCKeditor/';
+        $FCK_config['ToolbarSet'] = 'Default';
+        $FCK_config['Width'] = 600;
+        $FCK_config['Height'] = 400;
+        $FCK_config['Value'] = "";
+        $this->fckeditor->initialize($FCK_config);
+
 [/code]
