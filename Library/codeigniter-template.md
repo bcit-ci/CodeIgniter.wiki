@@ -10,7 +10,7 @@ After downloading the codeigniter-template package from github, unpack it to the
 
 [h3] Example1: Basic Templating [/h3]
 
-[li]
+
 1. Create the directory applications/views/base/ and add a layout.php file
 including a basic html layout such as:
 [code]
@@ -25,19 +25,19 @@ including a basic html layout such as:
     &lt;/body&gt;
 &lt;/html&gt;
 [/code]
-[/li]
 
-[li]
+
+
 2. Create the directory applications/views/basic/partials and add a header.php file
 in there including your css and metadata stuff, for example:
 [code]
 &lt;title&gt; Example Site &lt;/title&gt;
 &lt;meta http-equiv="content-type" content="text/html; charset=utf-8" /&gt;
 [/code]
-[/li]
 
 
-[li]
+
+
 3. in MY_Controller add to the constructor the template configuration, for example:
 [code]
     function __construct()
@@ -51,15 +51,14 @@ in there including your css and metadata stuff, for example:
         
     }
 [/code]
-[/li]
 
 
 
-[li]
+
+
 4. in your controller, whatever it may be, you should extend MY_Controller obviously
 and for the index function you should use:
 [code]
         $this->template->build('base/index', $data);
 [/code]
 where base/index is the view file in the module's views/base/ directory
-[/li]
