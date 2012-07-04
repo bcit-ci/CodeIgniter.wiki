@@ -87,11 +87,11 @@ class MY_Validation extends CI_Validation
        $explode = explode(',',$params);
        $month = $this->CI->input->post($explode[0]);
        $day = $this->CI->input->post($explode[1]);
-       if(!day) // year and month don't need to be validated
+       if(!$day) // year and month don't need to be validated
        {
           return true;
        }
-       if(check_date($month,$day,$str))
+       if(checkdate($month,$day,$str))
        {
            return true;
        }
