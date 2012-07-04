@@ -66,8 +66,8 @@ Please enable cookie encryption if you do not want this info to be visible.
 
 [h3]Discussion, Documentation and download[/h3]
 
- * For general usage, please see the CI session documentation [url=http://www.codeigniter.com/user_guide/libraries/sessions.html[/url]
+ * For general usage, please see the CI session documentation [url]=http://www.codeigniter.com/user_guide/libraries/sessions.html[/url]
  * For specific usages, please see the OB Session documentation online [url=http://bleakview.orgfree.com/obsession/]OB Session[/url]
  * To discuss, post questions or bug reports please see thread
 [url=http://codeigniter.com/forums/viewthread/49253/]Discussion thread[/url]
- * You can download the library, documentation and demo / test code here [url=http://bleakview.orgfree.com/dl/obsession.zip/]obsession.zip[/url]
+ * You can download the library, documentation and demo / test code here [url=http://bleakview.orgfree.com/dl/obsession.zip]obsession.zip[/url]
