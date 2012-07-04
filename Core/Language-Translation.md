@@ -101,6 +101,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - KOREAN [[File:korean.1.7.2.zip]] (corean)
 
+- NORWEGIAN [[File:CodeIgniter_1.7.2_-_norwegian.zip]]
+
 - POLISH [url]http://www.sinsoft.pl/files/codeigniter-1.7.2-polish-utf8.zip[/url] (sinsoft)
 
 - SLOVAK [url]http://www.codeigniter.sk/files/CI-1.7.2-slovak-utf8.zip[/url] (patie)
