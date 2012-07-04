@@ -106,3 +106,5 @@ An example of the display_isset function
 [b]Updates[/b]
 29-08-2008 : added replacement parameter to display function. Usage ;
 [code]display($row['start_date'],DEFAULT_DATE,date('Y-m-d'))[/code]
+
+[[Category:Contributions::Helpers::Miscallenous]]
