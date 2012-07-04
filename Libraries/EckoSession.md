@@ -57,7 +57,7 @@ Move the file [b]CI_Session.php[/b] in your [b]application/libraries[/b] directo
 
 Using this class, the cookie only stores a unique session identifier. Everything else is matched from the database.
 
-[h3]6.) Contents of /application/libraries/CI_Session.php:
+[h3]6.) Contents of /application/libraries/CI_Session.php:[/h3]
 
 [code]
 &lt;?php
