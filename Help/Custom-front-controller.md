@@ -1,4 +1,4 @@
-[[Category:Help::TipsAndTricks]]
+[[Category:Help::TipsAndTricks]] | [[Category:Help::Controller]]
 
 [b]Introduction[/b]
 Almost everything from the framework is extendable but only a few people dare to touch the front controller. This tutorial shows you how to do this without having to touch the out-of-the-box font controller and has an example of what is possible.
