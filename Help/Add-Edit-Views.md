@@ -215,3 +215,9 @@ echo form_open(
   $value = (isset($validation)) ? $validation : ( (isset($database)) ? $database : $last);
   return $value;
 }[/code]
+
+Please note that the application/scripts directory functionality has been deprecated. Rather, put the function here:
+[b]/application/helpers/field_helper.php[/b]
+
+then, in your controller do:
+[code]$this->load->helper('field');[/code]
