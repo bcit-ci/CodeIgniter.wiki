@@ -1,15 +1,14 @@
-WARNING: THIS PAGE IS OUT OF DATE. The example provided doesn't work because the author's site no longer contains all of the content. The library may work, but you'll have to spend some time to test it yourself. 
+[[Category:Library::External]] | [[Category:Library::jQuery]]
 
-For all my fancy Web 2.0 stuff I use jQuery (www.jquery.com). It's lean, it's easy, it's fast and it's fun. Anyway, to speed up production I put some stuff into a jquery class. It's far from complete, probably has bugs, error handling broke but I'll post it anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using [url]http://www.visualjquery.com/index.xml[/url] is very much recommended, the jquery API is on it.
+[color=red][b]WARNING[/b]: THIS PAGE IS OUT OF DATE. The example provided doesn't work because the author's site no longer contains all of the content. The library may work, but you'll have to spend some time to test it yourself.[/color] 
+[h3]Introduction[/h3]
+For all my fancy Web 2.0 stuff I use [url=http://www.jquery.com]jQuery[/url]. It's lean, it's easy, it's fast and it's fun. Anyway, to speed up production I put some stuff into a jQuery class. It's far from complete, probably has bugs, error handling broke but I'll post it anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using [url=http://www.visualjquery.com/index.xml]VisualjQuery[/url] is very much recommended, the jquery API is on it.
 
-Name the code below; jquery.php and put in the libraries folder. $this->load->library('jquery'); loads it.
-
-[url]http://www.creatieve-cursussen.nl/jquery.phps[/url] This is the class
+Name the code below; jquery.php and put in the libraries folder. [url=http://www.creatieve-cursussen.nl/jquery.phps]This is the class[/url]. Load it by calling [code]$this->load->library('jquery');[/code]
 
 [h2]How it works[/h2]
-Example is here: [url]http://www.creatieve-cursussen.nl/test[/url]
-The view file
-[code]
+[url=http://www.creatieve-cursussen.nl/test]Example is here[/url]
+The view file[code]
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 &lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
 &lt;head&gt;
@@ -50,11 +49,9 @@ The view file
 &lt;/html&gt;
 [/code]
 
-The CI stuff
+[h3]The CI stuff[/h3]
 I think it should be clear. Some jQuery stuff is loaded in the beginning. The stuff in red on the test page for example. Then we put an AJAX function into a variable before tying it up with a click on a link with class 'wronglink'. clicking will ajax load test/output_ajax with some POST variables. The ajax page consists of more script, executed when loaded. This scripts alters the wrong link, adds the POST variables and changes some texts.
-The Test.php file [url]http://www.creatieve-cursussen.nl/testscript.phps[/url] It's a bit more updated than the one below
-[code]
-&lt;?PHP
+The [url=http://www.creatieve-cursussen.nl/testscript.phps]Test.php file[/url] is a bit more updated than the one below[code]&lt;?php
 class Test extends Controller {
 
     function Test()
@@ -122,8 +119,6 @@ class Test extends Controller {
     }
 }
 
-?&gt;
-
-[/code]
+?&gt;[/code]
 
 This class is suited for my purposes, jQuery is simple enough to do everything by hand but some of this stuff speeds my production up. Again, it is far from complete, if you have any simple adjustments mail them.
