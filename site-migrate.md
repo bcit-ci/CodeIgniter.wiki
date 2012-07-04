@@ -1,6 +1,8 @@
 Would you like to serve up already-existing HTML and PHP pages inside a CI context? 
 Migrate a site to CI perhaps? This is how I did it with a minimum of fuss.
 
+EDIT: updated controller initialization code to work properly with CI 2.
+
 One brute force way to migrate a site to CI is to write a controller method for every static page. But, if you are using CI already, then you probably like to find efficient ways rather than brute force ways.
 
 Instead of mapping pages to controllers by hand, this code uses _remap() to handle incoming URIs. It uses a base controller that you extend. The base controller first checks if there is a controller method anywhere in the child or parent class. If there is not a controller method, it checks the filesystem for a matching view file. If there is a matching view file, then it loads it through the normal CI load->view() method. If there is no view file, you get the normal CI 404 error.
@@ -36,13 +38,13 @@ Base controller - the parent class
 // may have to change the uri_protocol (see config.php for options)
 // $config['uri_protocol']    = 'REQUEST_URI';
 
-class Site_migrate_base extends Controller {
+class Site_migrate_base extends CI_Controller {
 
     var $default_view_and_method = 'index';
     
     function Site_migrate_base()
     {
-        parent::Controller();
+        parent::__construct();
     }
     
     function _remap()
