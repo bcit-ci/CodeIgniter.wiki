@@ -28,7 +28,7 @@ function login() {
 function _check_login($username) {
   $this->load->helper('security');
   $password = dohash($this->input->post('password'));
-  if ($this->erkanaauth->try_login('username'=>$username, 'password'=>$password)) {
+  if ($this->erkanaauth->try_login(array('username'=>$username, 'password'=>$password))) {
     return TRUE;
   } else {
     $this->validation->set_message('_check_login', 'Incorrect login info.');
