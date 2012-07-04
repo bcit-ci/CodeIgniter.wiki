@@ -2,10 +2,10 @@
 
 New calendar libraries make CodeIgniter multi-calendar capable with completely old code compatibility.
 
-[Why]
+[b]Why[/b]
 For developing international projects using CodeIgniter framework, beside language string support there is need of other calendars that is used on those countries specially in Asia.
 
-[Architecture]
+[b]Architecture[/b]
 There is a Multi_Calendar library in the heart of new calendar library. This class is a collection of functions and constants converted to PHP syntax from an already JS code mentions in PHP documentation, Calendar reference.
 http://www.fourmilab.ch/documents/calendar/
 
@@ -15,7 +15,7 @@ The old calendar library has been changed too. Now there will be Calendar_gregor
 
 It can make Codeigniter it richer without any much complexity or overhead in size,
 
-[Implementation]
+[b]Implementation[/b]
 Persian and Gregorian(no change from original calendar class) calendars have been prepared and others are in the way.
 CI_Calendar has been changed to call Gregorian(default) Persian, Hebrew, Arabic ... calendars.
 So this changes are completely compatible with old version of using Calendar (without any changes), just if anyone want to use other calendars it is possible not just by passing a "base_calendar" config parameter.
