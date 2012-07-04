@@ -23,7 +23,7 @@ With a growing community and access to new tools for distributing add-ons for Co
 
 [h3]Adding a Version Number[/h3]
 
-Code Igniter has a version number. Why not libraries (and plugins, etc.). They are even-changing, and it can be difficult to know which version is currently installed.
+Code Igniter has a version number. Why not libraries (and plugins, etc.). They evolve as bugs are fixed and new features are added, and it can be difficult to know which version is currently installed.
 
 One option is attach the version number to the library file. Here we have two versions of the same library installed, and we can choose to load one or the other.
 
