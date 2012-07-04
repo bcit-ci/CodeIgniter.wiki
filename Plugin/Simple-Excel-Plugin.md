@@ -1,4 +1,5 @@
 [[Category:Plugin::Data Conversion]]
+[[Category:Contributions::Plugins::Files]]
 
 This is a simple plugin to create excel output.
 
@@ -47,5 +48,3 @@ function _writeRow($row, $h, $isHeader=false) {
 Example usage
 
 [code]to_excel($this->model->getUsersAsArray());[/code]
-
-[[Category:Contributions::Plugins::Files]]
