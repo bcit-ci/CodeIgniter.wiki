@@ -17,7 +17,7 @@ But I'm sure you'll find other kind of usage...
 /**
  * CSVReader Class
  * 
- * $Id: csvreader.php 136 2007-05-30 15:36:00Z Pierre-Jean $
+ * $Id: csvreader.php 147 2007-07-09 23:12:45Z Pierre-Jean $
  * 
  * Allows to retrieve a CSV file content as a two dimensional array.
  * The first text line shall contains the column names.
@@ -48,7 +48,7 @@ But I'm sure you'll find other kind of usage...
  */
 class CSVReader {
     
-    var $fields;            /** columns names retrieved after parsing */ 
+    var $fields;        /** columns names retrieved after parsing */ 
     var $separator = ';';    /** separator used to explode each line */
     
     /**
@@ -58,9 +58,9 @@ class CSVReader {
      * @param    string
      * @return    array
      */
-    function parseText($p_Text) {
+    function parse_text($p_Text) {
         $lines = explode("\n", $p_Text);
-        return $this->parseLines($lines);
+        return $this->parse_lines($lines);
     }
     
     /**
@@ -70,9 +70,9 @@ class CSVReader {
      * @param    string
      * @return    array
      */
-    function parseFile&#40;$p_Filepath&#41; {
-        $lines = file&#40;$p_Filepath&#41;
-        return $this->parseLines($lines);
+    function parse_file&#40;$p_Filepath&#41; {
+        $lines = file&#40;$p_Filepath&#41;;
+        return $this->parse_lines($lines);
     }
     
     /**
@@ -82,19 +82,21 @@ class CSVReader {
      * @param    array
      * @return    array
      */
-    function parseLines($p_CSVLines) {    
+    function parse_lines($p_CSVLines) {    
         $content = FALSE;
         foreach( $p_CSVLines as $line_num => $line ) {
             if( $line != '' ) { // skip empty lines
                 $elements = split($this->separator, $line);
-                
+
                 if( !is_array($content) ) { // the first line contains fields names
-                    $this->_fields = $elements;
+                    $this->fields = $elements;
                     $content = array();
                 } else {
                     $item = array();
-                    foreach( $this->_fields as $id => $field ) {
-                        $item[$field] = $elements[$id];
+                    foreach( $this->fields as $id => $field ) {
+                        if( isset($elements[$id]) ) {
+                            $item[$field] = $elements[$id];
+                        }
                     }
                     $content[] = $item;
                 }
@@ -103,5 +105,6 @@ class CSVReader {
         return $content;
     }
 }
+
 ?&gt;
 [/code]
