@@ -141,7 +141,8 @@ class Month_model extends Model {
         foreach($arr as $k => $v) 
         {    
             $o = new stdClass;
-            list($year,$month,$day) = sscanf($k, "%");
+            // remove the spaces in the sscanf() format string
+            list($year,$month,$day) = sscanf($k, "% 4d% 2d% 2d");
             // store the timestamp to enable
             // access to any date formatting 
             // via date() function in view
