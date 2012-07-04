@@ -142,7 +142,7 @@ C) Ajax autocomplete input:
         This is just for a learning example.  Also, some web hosts don't allow URL fetching with file_get_contents.
 
 
-You can download the file here: [[File:jquery-helper.zip]]
+You can download the files here: [[File:jquery-helper.zip]]
 
 I welcome your comments.
 
