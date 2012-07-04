@@ -9,6 +9,9 @@
 * [i]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/i]
 * [i]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/i]
 
+[b]Images[/b]
+* [i]When I load an image in my code, it doesn't appear on the rendered page?[/i]
+
 [b]Site moves and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
 
@@ -119,7 +122,7 @@ This is a hugely common problem, and 99 times out of ten it's because you are co
 
 [b]First[/b] - look at the page source in your browser - this is the [b][i]most important and most useful thing[/i][/b] you can examine.  It'll give you very strong hints immediately as to what's going wrong.  You can cut-n-paste the img src component into another browser, and then start modifying it until you find a path that works.
 
-[b]Second[/b] - utilise the CI helpers, if you're not already.  For example, if you keep your images at [b]/assets/images[/b] then you can pull [b]foo.jpg[/b] in with this code (modify to taste) in your view:
+[b]Second[/b] - utilise the CI helpers, if you're not already.  For example, if you keep your images at [b][i]/assets/images[/i][/b] then you can pull [b][i]foo.jpg[/i][/b] in with this code (modify to taste) in your view:
 [code]
 &lt;?php
     $foovar = "foo.jpg";
