@@ -1,5 +1,6 @@
 [b]CodeIgniter language packs[/b]
 [quote]
+Version 1.7.2 same as Version 1.7.1
 [url=http://tomcode.com/inside/codeigniter/zips/1.7.1_german_tomcode.zip]Version 1.7.1[/url] translated by tomcode
 [url=http://tomcode.com/inside/codeigniter/zips/1.7.0_german_tomcode.zip]Version 1.7.0[/url] translated by tomcode
 [url=http://tomcode.com/inside/codeigniter/zips/1.6.3_german_tomcode.zip]Version 1.6.3[/url] translated by tomcode
