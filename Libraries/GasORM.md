@@ -99,7 +99,7 @@ if($user->has_result())
 // Eager Loading
 $user = new User;
 
-$all_users = $user->with('wife, 'kid', 'job')->all(); 
+$all_users = $user->with('wife', 'kid', 'job')->all(); 
 
 if($user->has_result())
 {
