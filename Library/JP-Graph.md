@@ -1,0 +1,94 @@
+[[Category:Charting]]
+
+JpGraph Integration (using PHP5 with mod_rewrite)
+
+<b>Step 1: Setup</b>
+
+1) Download JpGraph (I used version 2.14 for PHP5) and copy the contents of the “src” folder to the “system/plugins/jpgraph” directory.
+
+2) Create a directory “temp” in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
+
+3) If you use mod_rewrite, add the “temp” directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
+RewriteEngine on
+RewriteRule ^$ /index.php [L]
+RewriteCond $1 !^(index\.php|img|css|temp|js|video_files|robots\.txt|favicon\.ico)
+RewriteRule ^(.*)$ /index.php/$1 [L]
+
+Step 2: Create the CI Files
+
+1) Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
+&lt;?php
+function linechart($ydata, $title='Line Chart')
+{
+    require_once("jpgraph/jpgraph.php");
+    require_once("jpgraph/jpgraph_line.php");    
+    
+    // Create the graph. These two calls are always required
+    $graph = new Graph(350,250,"auto",60);
+    $graph->SetScale("textlin");
+    
+    // Setup title
+    $graph->title->Set($title);
+    
+    // Create the linear plot
+    $lineplot=new LinePlot($ydata);
+    $lineplot->SetColor("blue");
+    
+    // Add the plot to the graph
+    $graph->Add($lineplot);
+    
+    return $graph; // does PHP5 return a reference automatically?
+}
+?&gt;
+
+2) Create the Controller (system/application/controllers/chart.php):
+&lt;?php
+
+class Chart extends Controller {
+
+    function Chart()
+    {
+        parent::Controller();
+        $this->load->helper('url');
+        $this->load->plugin('jpgraph');    
+    }
+    
+    function index()
+    {
+        $data['title'] = "Using JpGraph from CodeIgniter 1.5";        
+        $data['heading'] = "Example 0 in JpGraph 2.1.4";        
+            
+        // Setup Chart
+        $ydata = array(11,3,8,12,5,1,9,13,5,7); // this should come from the model        
+        $graph = linechart($ydata, 'This is a Line Chart');  // add more parameters to plugin function as required
+        
+        // File locations
+        // Could possibly add to config file if necessary
+        $graph_temp_directory = 'temp';  // in the webroot (add directory to .htaccess exclude)
+        $graph_file_name = 'test.png';    
+        
+        $graph_file_location = $graph_temp_directory . '/' . $graph_file_name;
+                
+        $graph->Stroke('./'.$graph_file_location);  // create the graph and write to file
+        
+        $data['graph'] = $graph_file_location;
+        
+        $this->load->view('chart_view', $data);
+    }
+}
+?&gt;
+
+3) Create the View (system/application/views/chart_view.php):
+&lt;html&gt;
+&lt;body&gt;
+&lt;head&gt;
+&lt;title&gt;&lt;?=$title?&gt;&lt;/title&gt;
+&lt;/head&gt;
+<h1>&lt;?=$heading?&gt;</h1>
+<img src="&lt;?= base_url(). "$graph"?&gt;"/>
+&lt;/body&gt;
+&lt;/html&gt;
+
+That’s it!  On my configuration, I run the file as http://charting/chart (using an apache virtual host, mod_rewrite, and $config[’base_url’] = “http://charting”; and $config[’index_page’] = “”;
+
+There are clearly many improvements that can be made to the code (e.g. models, more dynamic plugin structure, etc.).
