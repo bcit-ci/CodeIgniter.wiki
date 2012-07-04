@@ -1,9 +1,9 @@
-[h1]This is a cake-like layout/view system... [/h1]
+[[Category:Library::View]] | [[Category:Library::Community]]
 
-[h2]The Class File: (/application/libraries/Layout.php)[/h2]
+[h3]Introduction[/h3]This is a cake-like layout/view system... 
 
-[code]
-&lt;?php  
+[h3]Source[/h3][b]/application/libraries/Layout.php[/b]
+[code]&lt;?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Layout
@@ -38,35 +38,15 @@ class Layout
         }
     }
 }
-?&gt; 
-[/code]
-
-[h2]In Your Controller:[/h2]
-
-<u>Place this in the Controllers Constructor:</u>
-[code]
-$this->load->library('layout', 'layout_main');
-[/code]
-
-<u>...or by autoloading the library in your (/application/config/autoload.php) file:</u>
-[code]
-$autoload['libraries'] = array('layout');
-[/code]
-
-
-<u>Place this in the Controllers Methods:</u>
-[code]
-$this->layout->view('/shop/view_cart', $data);
-[/code]
-
-
-
-[h2]Master Layout Files: (/application/views/layout_main.php)[/h2]
-
-Your View file must use $content_for_layout. For example:
-
-[code]
-&lt;html&gt;
+?&gt; [/code]
+[h3]Usage[/h3]
+[h4]Loading the library[/h4]
+You can use it in two ways. First and obvious is to place the following line in the controller's constructor function.
+[code]$this->load->library('layout', 'layout_main');[/code]
+The second is by enabling codeIgniter to autoload the library by editing [b]/application/config/autoload.php[/b][code]$autoload['libraries'] = array('layout');[/code]After you do either of the above, and the library is loaded, in your controller you may do this: [code]$this->layout->view('/shop/view_cart', $data);[/code]
+[h4]Master layout[/h2]
+[b]/application/views/layout_main.php[/b]
+Your view file must use $content_for_layout. For example:[code]&lt;html&gt;
 &lt;head&gt;
 &lt;title&gt;&lt;?=$title_for_layout?&gt;&lt;/title&gt;
 &lt;meta http-equiv="content-type" content="text/html;charset=utf-8" /&gt;
@@ -77,11 +57,10 @@ Your View file must use $content_for_layout. For example:
   <div id="header" ><img src="/images/header.jpg" width="700" height="200"></div>
   <div id="wrapper" class="clearfix" >
     <div id="twocols" class="clearfix">
-    &lt;?=$content_for_layout?&gt;
+      &lt;?=$content_for_layout?&gt;
     </div>
   </div>
   <div id="footer" > Footer </div>
 </div>
 &lt;/body&gt;
-&lt;/html&gt;
-[/code]
+&lt;/html&gt;[/code]
