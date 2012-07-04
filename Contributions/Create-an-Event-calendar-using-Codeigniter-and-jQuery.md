@@ -1,7 +1,7 @@
 [h3]Wiki Categories[/h3]
 [[Category:Contributions::Applications::Event Calendar]]
 
-<p><a href="http://www.okadadesign.no/blog/?p=595">Full Article here</a></p>
+<h3><a href="http://www.okadadesign.no/blog/?p=595">Full Article here</a></h3>
 <p><a href="http://www.box.net/shared/1dxsp7m7al">Download Files</a></p>
 
 
