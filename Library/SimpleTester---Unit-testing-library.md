@@ -6,7 +6,7 @@ SimpleTester is a testing library for CodeIgniter, that wraps the Simpletest fra
 
 2. Unzip file to the application folder.
 
-3. Download the SimpleTest framework [url=http://simpletest.org/en/download.html]here[/url]
+3. Download the latest SimpleTest framework [url=http://simpletest.org/en/download.html]here[/url].
 
 4. Gunzip that file to application/libraries (a folder called “simpletest” should be created in application/libraries) 
 
@@ -21,4 +21,5 @@ SimpleTester is a testing library for CodeIgniter, that wraps the Simpletest fra
 If you haven't heard of the SimpleTest framework before, it's well worth a look: [url=http://simpletest.org/]http://simpletest.org/[/url]
 
 [b]Note for machines with IP != 127.0.0.1[/b]
+
 If you develop on a machine where PHP doesn’t see the server IP as 127.0.0.1, you must change the configuration file to allow the IP your development machine has.
