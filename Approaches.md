@@ -24,6 +24,7 @@ Here's the current list of approaches:
 
 Suggestions:
  [b]o[/b]  [color=grey]Roll-your-own basic user authentication system - perhaps using thody's user-library as base[/color]
+ [b]o[/b]  [color=grey]Setting up a debugging suite - firebug, dump() helper function, others[/color]
 
 
 [color=purple][b]Note to would-be contributors[/b] - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what [b]you[/b] do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?[/color]
