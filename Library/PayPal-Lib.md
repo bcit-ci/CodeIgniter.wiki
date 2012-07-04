@@ -7,3 +7,5 @@ PayPal_Lib requires CI 1.5.0.1 and higher and the <em>url</em> and <em>form</em>
 Distributed under <a href="http://www.gnu.org/licenses/lgpl.html">LGPL</a> by <a href="http://aroussi.com/weblog">Ran Aroussi</a> (based on the Paypal PHP class by <a href="http://www.micahcarrick.com">Micah Carrick</a>).
 
 Extensive documentation is available in the download and <a href="http://aroussi.com/ci/paypal_lib/">here</a>.
+
+Download: [[File:paypal_lib.zip]]
