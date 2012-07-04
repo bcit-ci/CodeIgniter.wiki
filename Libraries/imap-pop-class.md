@@ -42,7 +42,7 @@ print_r($em);
 
 A version of this class with support for plaintext file attachments (i.e. .html, .php, .txt).
 Also, contains license terms (X11, the "MIT" license)
-[[File:imap_pop_text.zip]]
+[[File:imap_pop_text.php.zip]]
 
 [[Category:Contributions::Libraries::E-Mail]]
 [[Category:Libraries::Email]]
