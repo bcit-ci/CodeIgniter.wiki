@@ -377,19 +377,7 @@ This is optional, only if you want to use the "param" feature you have to insert
 function lang($line, $id = '', $param = '')
 {
     $CI =& get_instance();
-    $line = $CI->lang->line($line);
-
-    if ($param != '')
-    {
-        if (is_array($param))
-        {
-            $line = vsprintf($line, $param);
-        }
-        else
-        {
-            $line = sprintf($line, $param);
-        }
-    }
+    $line = $CI->lang->line($line, $param);
     
     if ($id != '')
     {
@@ -398,7 +386,6 @@ function lang($line, $id = '', $param = '')
 
     return $line;
 }
-
 
 /* End of file MY_language_helper.php */
 /* Location: ./system/application/helpers/MY_language_helper.php */
