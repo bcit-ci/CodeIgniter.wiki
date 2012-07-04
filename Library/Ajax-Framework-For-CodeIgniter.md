@@ -33,27 +33,6 @@ To this point you are done, successfully installing and using Cjax, if the test 
 
 [i]Usage of demos: [/i]just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
-[b]ChangeLog:[/b]
-[quote][url]http://code.google.com/p/ajax-framework-for-codeigniter/source/browse/trunk/CHANGELOG.txt[/url][/quote]
-
-<h3>Ajax Framework Key Points</h3>
-
-<h3>Some Videos Featuring the demos Included</h3>
-    [url]http://www.youtube.com/watch?v=aX-jDynEuf8[/url]
-
-    [url]http://www.youtube.com/watch?v=UF9YvRdYZuI[/url]
-
-    [url]http://www.youtube.com/watch?v=WjFNG6-9kDE[/url]
-
-    [url]http://www.youtube.com/watch?v=PNJaSp8KUkQ[/url]
-
-    [url]http://www.youtube.com/watch?v=KCJkcLEK-X4[/url]
-
-    [url]http://www.youtube.com/watch?v=zEi8nd_XwfA[/url]
-
-    [url]http://www.youtube.com/watch?v=FPBgR-ZNN-Q[/url]
-
-
 <h3>Friendly URLS</h3>
 
 Full support for friendly URLS.
