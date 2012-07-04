@@ -63,6 +63,8 @@ if(file_exists(APPPATH.'views/'.$RTR->fetch_directory().$class.'/'.$method.EXT))
     $CI->load->view($RTR->fetch_directory().$class.'/'.$method.EXT);
 }
 [/code]
+
+For people who don't understand what the code actually does there is a response in the thread that inspired this tutorial by sophistry that does [url=http://codeigniter.com/forums/viewthread/80439/P15/#416482]a run down of all the changes and the usage[/url].
 I've added the changed [url=http://codeigniter.com/wiki/d88426124937d7e6d32ce4cc7d8cd9f7/]file[/url] to the wiki for the lazy typers.
 
 If you save the file in the application directory you can change the front controller path in the index.php file to
