@@ -1,5 +1,5 @@
-Code Igniter Richmail Library version 0.1
-=========================================
+[b]Code Igniter Richmail Library version 0.1[/b]
+
 By Jan Willem Penterman <jw@shapers.nl> (Genoil on codeigniter.com)
 September 29, 2006
 
