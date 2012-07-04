@@ -1,4 +1,5 @@
-This Mod has been inspired by the original [[DB Session]] by Dready.
+This Mod was inspired by the original [[DB Session]] by Dready.
+[b]Last updated on 2 April 2008.[/b]
 
 Created in March 2008, it takes the new version of CodeIgniter's 1.6.1 Session class and combines DB Session with some newly revised functions.
 
