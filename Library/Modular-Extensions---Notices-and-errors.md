@@ -1,7 +1,5 @@
 [[Category:Library::HMVC]] 
 
-[h2]Modular Extensions - Notices and errors[/h2]
-
 If you are new to the Modular Extensions HMVC library you might get some error-messages or notices that you don't understand. This page is may provide some clues.
 
 [b]Modules output stops working after upgrade from 4.0[/b]
