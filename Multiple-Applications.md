@@ -91,3 +91,7 @@ Another step that I take is keeping the CodeIgniter_x.x.x folder as part of my l
 [/code]
 
 This lets you download and drop in a new CodeIgniter_x.x.x without disturbing any of your files. Then, just update index.php to point to the new one, follow any other Upgrade steps you need to take, and you're done. Simply remove the old CodeIgniter version.
+
+One last step:
+You have to edit ../your_application/config/config.php and change $config['index_page'] = "your_application_index.php"
+If you do not do it, links will be wrong on your scaffolded pages.
