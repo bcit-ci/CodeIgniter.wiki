@@ -106,7 +106,7 @@ class Welcome extends Controller {
 
 [h3]5. Using Migrations[/h3]
 
-First you'll need to set up the command line interface of Doctrine by creating a file named `doctrine` in your system/application directory. In it place the following code. ALSO, make sure you replaced out all instances of APPPATH in your config with the full application path as noted above.
+First you'll need to set up the command line interface of Doctrine by creating a file named `doctrine` in your system/application directory. In it place the following code. ALSO, make sure you replaced out all instances of APPPATH in your config/doctrine.php with the full application path as noted above.
 
 [code]
 #!/usr/bin/env php
