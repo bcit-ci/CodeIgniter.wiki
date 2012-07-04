@@ -43,7 +43,11 @@ That's it for the setup.  The rest of this article explains the derivation of th
 
 This driver found on russian CI forum.
 
-Download file [[File:sqlite3_pdo_driver_0_01_by_xi.zip]]
+[strike]Download file [[File:sqlite3_pdo_driver_0_01_by_xi.zip]][/strike]
+
+UPD: In april 2010 this driver update to version 0.02. In this version fix problem, nascend as a result of cache database structure and data in PDO persistent connection mode (this mode is possible use only for Client-Server technology, but must not in File-Based technology).
+
+Download file [[File:sqlite3_pdo_driver_0_02_by_xi.zip]]
 
 For connect to SQLite3 database, use next steps.
 
