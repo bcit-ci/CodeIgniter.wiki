@@ -1,5 +1,3 @@
-[h2]a simple File Browser[/h2]
-
 Feel free to improve it here, but PLEASE fill the 'notes' field below to explain your contribution.
 
 [h3]the controller[/h3]
