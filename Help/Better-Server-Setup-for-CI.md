@@ -108,3 +108,6 @@ And that's it!
 [h2]Bonus[/h2]
 
 Once you have this all setup (and if you are on an Apache Server), I recommend bringing the whole thing home by setting up an .htaccess file.  The one I recommend is documented [[ Dreamhost_.htaccess | on this wiki]] and works well on most all Apache servers.
+
+
+[[Category:Help::Tutorials]]
