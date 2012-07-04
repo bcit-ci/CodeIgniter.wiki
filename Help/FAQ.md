@@ -336,7 +336,6 @@ There are several [b]sub-categories[/b] to this problem, depending what you mean
 
 [color=red][i]Please note that you should have done [b]ALL[/b] of the following easy steps before posting to the forums:[/i][/color]
  [b]o[/b]  use [b]phpinfo.php[/b] and confirm [b]mod_rewrite[/b] is available
- [b]o[/b]  confirm your [b].htaccess[/b] has a specific reference to your new hostname
  [b]o[/b]  cycled through the [b]$config['uri_protocol'][/b] options - trying ALL of the FIVE choices there
  [b]o[/b]  checked / changed your [b].htaccess[/b] for host-specific paths
 
