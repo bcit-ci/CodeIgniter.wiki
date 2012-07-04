@@ -7,11 +7,9 @@ The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] we
 
 [h3]Installation[/h3]
 
-<ul>
-<li>Download & unzip [url=http://lab.rotsen.be/php/ci/formdate012.zip]formdate.php[/url].</li>
-<li>Put the init_formdate.php in your apps init folder. Create an init folder if it doesn’t exist.</li>
-<li>Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.</li>
-</ul>
+• Download & unzip [url=http://lab.rotsen.be/php/ci/formdate012.zip]formdate.php[/url].
+• Put the init_formdate.php in your apps init folder. Create an init folder if it doesn’t exist.
+• Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
 [h3]Example[/h3]
 
