@@ -4,7 +4,7 @@
 
 [h3]CONFIGURATION:[/h3]
 
-If you are using Code Igniter, you shouldn't have to do anything.[br][br]
+If you are using Code Igniter, you shouldn't have to do anything.[BR][BR]
 
 If not, you'll have to define a 'TI_VIEWS_DIR' constant, like
 
