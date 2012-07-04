@@ -71,9 +71,19 @@ Since the Modulerouter is a normal controller, you can name it whatever you want
 How does routing work? Very simple, just like any other route your would use. If your application is fully modular, and you like the straitforward way of the other solutions by starting your URI with the module name, you can use:
 [code]// you can choose to route all your standard application controllers first
 // and everything else to the module router
-$route['(welcome|test)(.*)'] = '$1$2';    // welcome.php and test.php are application controllers
+$route['(welcome|test)(.*)'] = '$1$2'; // welcome.php and test.php are application controllers
 $route['(.*)'] = 'modulerouter/$1';    // everything is assumed to be a module[/code]
 
+You can route on a per-module basis, using:
+[code]// only do module routing for this module
+$route['example/(.*)'] = 'modulerouter/example/$1';[/code]
+
+Or do something more complicated, like:
+[code]// your URI doesn't have to start with a module name
+$route['site/(:any)/(.*)'] = 'modulerouter/$1/$2';        // only do module routing for this module
+
+// your module URI can be constructed from different URI parts
+$route['(:any)/controller/(.*)'] = 'modulerouter/$1/$2';    // use different segments to route to the module[/code]
 
 [b]Download:[/b]
 
