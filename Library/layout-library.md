@@ -1,6 +1,6 @@
 This is a cake-like layout/view system...
 
-The Class File: (/application/libraries/Layout.php)
+<b>The Class File: (/application/libraries/Layout.php)</b>
 
 &lt;?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
