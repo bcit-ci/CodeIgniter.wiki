@@ -227,18 +227,18 @@ class Recaptcha {
 [/code]
 
 view:[code]
-
+&lt;script type="text/javascript"&gt;
   var RecaptchaOptions = { 
     theme:"&lt;?= $theme ?&gt;"
   };
-
+&lt;/script&gt;
 
 <noscript>
         &lt;iframe src="&lt;?= $server ?&gt;/noscript?k=&lt;?= $key.$errorpart ?&gt;" height="300" width="500" frameborder="0"&gt;&lt;/iframe&gt;<br/>
         &lt;textarea name="recaptcha_challenge_field" rows="3" cols="40"&gt;&lt;/textarea&gt;
         &lt;input type="hidden" name="recaptcha_response_field" value="manual_challenge"/&gt;
 </noscript>
-[/view]
+[/code]
 Usage:
 
 In your controller, you do the following:
