@@ -1,4 +1,5 @@
-[[Category:Libraries::OAuth] [Category:Library::OAuth]]
+[[Category:Libraries::OAuth]] 
+[[Category:Library::OAuth]]
 
 I wrote this library to work with the youtube api. It will let you get an OAuth Request token, authorize the request token, then retrieve an access token. It should be noted that you have to have OAuth setup with google before this will work. 
 
