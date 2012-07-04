@@ -21,7 +21,10 @@ You can find a demo site [url=http://lang_select.blochberger.us/]here[/url].
 
 [b]Download[/b]
 All files necessary for the Language Selection are here:
-[url=http://roland.blochberger.us/dl/lang_select_20070401.zip]lang_select_20070401.zip Release 1, 2007-04-01[/url].
+- [[File:lang_select_20090114.zip]] Release 2, 2009-01-14, 
+    fixed cookie_prefix bug.
+- [url=http://roland.blochberger.us/dl/lang_select_20070401.zip]lang_select_20070401.zip[/url] Release 1, 2007-04-01,
+    original release.
 
 [b]Installation and Configuration[/b]
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
