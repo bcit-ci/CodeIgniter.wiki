@@ -24,7 +24,7 @@ $obj->ci_is_loaded[] = 'tinyajax';
 
 [h3]Example of use[/h3]
 A simple multiplication example. Here is the Controller.
-[code}&lt;?php
+[code]&lt;?php
 class Ajax extends Controller {
     
     function Ajax()
@@ -41,7 +41,7 @@ class Ajax extends Controller {
     function multiply()
     {    
         $this->tinyajax->showLoading();
-       $this->tinyajax->exportFunction("ajax_multiply", array("first_id", "second_id"), "#third_id", $this);
+        $this->tinyajax->exportFunction("ajax_multiply", array("first_id", "second_id"), "#third_id", $this);
         
         $this->tinyajax->process();
         $this->load->view('ajax_multiply');
@@ -67,22 +67,24 @@ And here is the ajax_multiply.php views file:
 Add this code to the controller:
 [code]    function ajax_multiplyb($x, $y) 
     {
-        $res = $x * $y;
+      $res = $x * $y;
       $res_text = "Multiplying $x and $y results in $res";
     
       $tab = new TinyAjaxBehavior();
       $tab->add(TabSetValue::getBehavior("third_id", $res));
-       $tab->add(TabInnerHtml::getBehavior("result_div", $res_text));
+      $tab->add(TabInnerHtml::getBehavior("result_div", $res_text));
       return $tab->getString(); 
    }
+
     function multiplyb()
     {    
         $this->tinyajax->showLoading();
-       $this->tinyajax->exportFunction("ajax_multiplyb", array("first_id", "second_id"), null, $this);
+        $this->tinyajax->exportFunction("ajax_multiplyb", array("first_id", "second_id"), null, $this);
         
         $this->tinyajax->process();
         $this->load->view('ajax_multiplyb');
-    }[/code]
+    }
+[/code]
 
 And the views file ajax_multiplyb.php look  like this:
 [code]&lt;html&gt;
