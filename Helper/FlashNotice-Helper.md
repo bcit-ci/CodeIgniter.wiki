@@ -1,4 +1,4 @@
-[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::FlashNotice]]
+[[Category:Helper::Community]] | [[Category:Helper::FlashNotice]]
 
 2007-10-27 [[File:FlashNotice_v1.0.zip]] - Uses PHP Sessions
 2008-01-27 [[File:FlashNotice_v1.1_.zip]] - Uses CI sessions and view file for display
