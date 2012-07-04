@@ -20,7 +20,7 @@
 <p>DataMapper is fully documented with instructions on how to get your CodeIgniter installation setup with DataMapper and how you can actually use it.</p>
 <p>&nbsp;</p>
 <p>- <a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
-<p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a> (Latest Version is 1.2)</p>
+<p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
 
 <p>&nbsp;</p>
 
