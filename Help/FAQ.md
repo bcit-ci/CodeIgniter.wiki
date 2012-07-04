@@ -18,6 +18,7 @@ Another place to get advice if you don't want to add a new library is Rick Ellis
 Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses CI's hooks system:
 [url=http://codeigniter.com/forums/viewthread/57902/]Yield using hooks - http://codeigniter.com/forums/viewthread/57902/[/url]
 Another similar approach using a basic class rather than a class as a hook: [url=http://codeigniter.com/wiki/layout_library/]http://codeigniter.com/wiki/layout_library/[/url]
+A thread where esra lists a few threads on this topic: [url=http://codeigniter.com/forums/viewthread/57965/]http://codeigniter.com/forums/viewthread/57965/[/url]
 
 [b]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/b]
 
