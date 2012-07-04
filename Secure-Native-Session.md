@@ -1,14 +1,13 @@
 What's new?
 
-[b]Warning![/b]
-It's works with database store enabled only!
-
-2 way for store your session information: private & public zone.
+- 2 way for store your session information: private & public zone.
+- native php session used
 
 [b]Config[/b]
 [u]sess_expiration[/u] - 0 -> never expire (2 years), -1 -> browser session, greater 0 -> your special expire
 [i]Warning![/i]
 [u]public data[/u] has never expire setting
+It's works with database store enabled only!
 
 [b]SQL[/b]
 [code]
