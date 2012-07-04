@@ -49,12 +49,3 @@ You can even put controllers in sub-folders. If you do, the same rules apply as 
 or
 
 [b]www.example.com/FOLDERNAME/MODULENAME/CONTROLLER/METHOD/[/b]
-
-[h3]Important note for PHP4 users[/h3]
-Because of a bug, if you are using PHP4, CI does not extend the loader class. Until Rick fixes this, you can do it yourself by editing the [b]Base4.php[/b] file like this:
-
-[b]system/codeigniter/Base4.php[/b]
-[code]...
-class CI_Base extends MY_Loader {
-...[/code]
-That is, replacing CI_Loader with MY_Loader.
