@@ -3,7 +3,7 @@
 As of Code Igniter v1.4.0, any library can be overridden by a custom one stored within the application/libraries folder. CI uses two different methods for loading libraries.
 
 [h3]System Libraries[/h3]
-While you can provide your own version of the system-dependent libraries, CI loads the class file directly. This is in contrast to how it loads all other libraries.
+While you can provide your own version of the system-dependent libraries, CI loads the class file directly. This means that versioning (as discussed here) isn't supported. This is in contrast to how it loads all other libraries.
 
 [h3]On-demand Libraries[/h3]
 
@@ -17,7 +17,7 @@ CI first checks to see if a [b]method[/b] is defined for loading that library. I
 
 If it doesn't find that, it will search for a [b]file[/b] within application/init called "init_samplelib" (with EXT as the extension).
 
-The advantage of both of these techniques is that you can then load a libraries with [i]any name that you desire[/i]. Why is this cool? Because it lets you support [b]versioning[/b].
+The advantage of both of these techniques is that you can then load a library with [i]any name that you desire[/i]. Why is this cool? Because it simplifies [b]version management[/b].
 
 With a growing community and access to new tools for distributing add-ons for Code Igniter, versioning is going to become really important.
 
@@ -34,4 +34,12 @@ application/libraries/SampleLib-1.3.php
 
 Since you [i]need[/i] to use an init method or file to load a library in the first place, this is where you'll specify the version number you want.
 
-The version number can be hard-coded, or pulled from a configuration parameter.
+Hard-coding the version number in the init method or file:
+[code]
+include_once(APPPATH.'libraries/SampleLib-1.0'.EXT);
+[/code]
+... or loading from a configuration parameter:
+[code]
+$vers = $this->config->item('samplelib_version');
+include_once(APPPATH."libraries/SampleLib-$vers".EXT);
+[/code]
