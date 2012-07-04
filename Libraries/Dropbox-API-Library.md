@@ -77,7 +77,7 @@ $this->dropbox->move($from, $to, $root='dropbox');
 For further documentation or if you have any questions you can reach me at my blog 
 
 
-[url]http://jimdoescode.blogspot.com/[/url]
+[url]http://jimdoescode.blogspot.com/2011/07/codeigniter-dropbox-api.html[/url]
 
 
 I hope you enjoy this library.
