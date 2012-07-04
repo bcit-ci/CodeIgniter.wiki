@@ -292,7 +292,7 @@ class CI_Session {
 
   /**
    * Reads given session attribute value: single variable, element of single dimensional array, or property of object
-   * I was kind of of two minds about whetehr the object bit should be implemented
+   * I was kind of of two minds about whether the object bit should be implemented
    * so you can take out that logic if you wish
    */    
   function userdata($item, $subitem=null)
