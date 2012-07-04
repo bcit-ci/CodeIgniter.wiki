@@ -7,13 +7,15 @@ this wasn't handy in anyway so I had to write this contribution.
 read more about this topic into the original forum thread
 http://codeigniter.com/forums/viewthread/51260/ (any comments & bug reports should go there also, please )
 
-[h1]Usage & Installation[/h1]
+[h1]Usage and Installation[/h1]
 
 [h2]Usage[/h2]
 
-I've wrote a small sample script which illustrate everything for you, just check it out and check the source codes well :)
+I've wrote a small sample controller which illustrates everything for you, just check it out and check the source codes well :)
 
-Create a new controller file and call it test.php
+Don't be silly and try the sample controller before installing the modified libraries as it won't work :P
+
+Create a new controller file and call it [b]test.php[/b]
 fill the following codes:
 
 [code]
