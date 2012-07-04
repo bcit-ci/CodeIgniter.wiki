@@ -1,6 +1,4 @@
-[[Category:Microformats]]
-
-[[Category:Helper]]
+[[Category:Microformats]] | [[Category:Helper]]
 
 download the helper file [[File:microformats_helper.txt]]
 
@@ -44,7 +42,6 @@ The output of the above will be:
         <span class="family_name">Lastname</span>
     </a>
     <div class="org">OrganizationName</div>
-
 <a class="email" href="mailto:email@yoursite.com">email@yoursite.com</a>
     <div class="adr">
         <div class="street-address">123 Street</div>
@@ -52,7 +49,6 @@ The output of the above will be:
         <div class="region">Province/State</div>
         <div class="postal-code">Postal/Zip</div>
         <div class="country-name">Country</div>
-
     </div>
     <div id="tel"></div>
     <a class="url" href="aim:goim?screenname=aimname">AIM</a>
