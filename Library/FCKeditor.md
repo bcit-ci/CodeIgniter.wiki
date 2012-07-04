@@ -109,4 +109,4 @@ You can edit the appearance and many other things in fckconfig.js
 $wysiwyg= $this->input->post('FCKEDITOR1');
 [/code]
 
-Update by Jens Wolters
+Update by shocki
