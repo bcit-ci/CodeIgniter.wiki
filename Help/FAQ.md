@@ -1,3 +1,18 @@
+[h2]I've moved my code from my development server site to my production server and now it doesn't work[/h2]
+
+There are several sub-categories to this problem, depending what you mean by 'doesn't work'[/h3]
+
+We assume that you have done the following steps:
+ [b]o[/b]  used [b]phpinfo.php[/b] to determine if [b]mod_rewrite[/b] is actually running
+ [b]o[/b]  checked the contents of your [b].htaccess[/b] for a specific reference to your dev box
+
+
+[h3]My index.php isn't being hidden anymore[/h3]
+If your .htaccess mod_rewrite is no longer working -- check that you have [b]AllowOverride All[/b] in your [b]host's[/b] config file for the public web directory of your website.
+
+
+
+
 [h2]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/h2]
 
 Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
@@ -5,14 +20,14 @@ Code Igniter is a product of EllisLab.  New releases and new features in the fra
 
 
 
-[h2]Q. I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/h2]
+[h2]I've got cool new code for CI. What is the process for getting it included in the official CI distribution?[/h2]
 
 New code is welcome, but not all code can be included.  To maximize the chances of your code making it into CI, test (PHP 4 and 5) and document the code. All decisions about incorporating it fall to EllisLab. Basically, if you want to satisfy your lust for abiding fame you have to make an effort to promulgate your code to as many CI developers as possible who put it through an informal 'vetting' process. As part of this process you should create a 'manual page' to help people learn.
 
 
 
 
-[h2]Q. How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/h2]
+[h2]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/h2]
 
 Check out the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] to this problem.
 
@@ -42,7 +57,7 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
 
 
 
-[h2]Q. Can I cache only certain parts of a page? [/h2]
+[h2]Can I cache only certain parts of a page? [/h2]
 
 A. This is related to the question above about nested templates and partials. Basically, CI cache library (1.5.4) only supports full page caching - it's all or nothing. There are several contributions that can help.
 
@@ -62,13 +77,13 @@ Browser cache: using headers to control cache, JS and CSS architecture to optimi
 
 
 
-[h2]Q. How do I call methods in one controller via another controller?[/h2]
+[h2]How do I call methods in one controller via another controller?[/h2]
 
 Modular Extensions (ME) aka the HMVC library allows you to do this. [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]ME/HMVC[/url]<strike>You don't. See [url=http://codeigniter.com/forums/viewthread/55212/]http://codeigniter.com/forums/viewthread/55212/[/url]</strike> for more discussion.
 
 
 
-[h2]Q. Why doesn't Code Igniter support table prefixes in JOIN statements?[/h2]
+[h2]Why doesn't Code Igniter support table prefixes in JOIN statements?[/h2]
 
 As of 1.6.0 it does
 <strike>Because it doesn't work.  Use table aliases instead.</strike>
