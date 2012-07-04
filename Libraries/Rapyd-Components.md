@@ -36,22 +36,25 @@ example of DataSet:
   $this->rapyd->load('dataset');
    
    //salmple query: select * from articles where status = 'public';
-   //but it can work also with associative arrays.
+   //but it can work also with associative arrays (by passing a multidim. array as parameter)
 
    $dataset = new DataSet("articles");
-   $dataset->db->where("status","public");
+   $dataset->db->where("status","public"); //db is areference to current CI Active Record
    $dataset->per_page = 5;
    $dataset->build();
   
    // in the view you need to iterate this array (that is the page "subset" of data)
    $data["items"] = $dataset->data;
 
-   //this is the navigator.. (you can optimize layout like in CI pagination class
+   //this is the navigator
    //but thught $datagrid->parameter 
 
    $data["navigator"] = $dataset->navigator;
     
    $this->load->view('myview', $data);
+
+   //note: page offset can be autodetected by uri (it assume last segment if is numeric)
+   // or can be setted by uri_segment property (like CI pagination class)
 [/code]
 
 
