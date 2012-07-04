@@ -14,9 +14,9 @@ This Wiki is maintained by our community of users.  It serves as a repository fo
 [url]Views[/url]
 [/color]
 [url=/wiki/Category:Help][color=black;cursor:pointer;font-weight:bold]Help »[/color][/url]
-[color=inherited;display:block;margin-left:1em][url=/wiki/Category:Help::FAQ]FAQ[/url]
-[url=/wiki/Category:Help::Screencasts]Screencasts[/url]
-[url=/wiki/Category:Help::Tutorials]Tutorials[/url]
+[color=inherited;display:block;margin-left:1em][url=/wiki/FAQ]FAQ[/url]
+[url=/Screencasts]Screencasts[/url]
+[url=/Tutorials]Tutorials[/url]
 [/color][/style]
 
 [style=" style="display:block;float:left;width:33%]
