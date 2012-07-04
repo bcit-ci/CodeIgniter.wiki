@@ -12,3 +12,9 @@
 [color=red]NEW: Here is a PDF for CI 1.7.[/color]
 (The topics are alphabeticaly ordered.)
 [url=http://juliendesrosiers.ca/share/CodeIgniter_1_7_manual.pdf]http://juliendesrosiers.ca/share/CodeIgniter_1_7_manual.pdf[/url]
+
+[color=red]NEW: Alternative PDF manual for CI 1.7[/color]
+Differences between this and the version above:
+- Less pages because it doesn't have white pages and the context menu is not expanded on every page (252 versus 285)
+- PDF bookmarks
+[url=http://ameya.ro/files/CodeIgniter_User_Guide_1.7.pdf]http://ameya.ro/files/CodeIgniter_User_Guide_1.7.pdf[/url]
