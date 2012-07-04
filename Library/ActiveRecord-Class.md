@@ -340,3 +340,5 @@ echo "Hooray! I wrote everything!";
 [h3]Summary[/h3]
 
 Most functions accept a few other arguments too - the class is fully commented, so have a look at the code to see what else ActiveRecord can do.
+
+[[Category:Contributions::Libraries::Database]]
