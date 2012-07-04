@@ -13,7 +13,6 @@ Rapyd is a set of components/classes that can help to develop CI applications "r
 
 [color=purple][b][i] User Management [/i][/b][/color]
 
-
 Library: [url=http://www.tomcode.com/inside/code-igniter/userauth/userauth_0.9.2t52]UserAuth Mini-App[/url]
 Simple useage, User Management System. Access Control List (ACL) Groups. Role based system, definable in config file “Remember Me” with db backed cookies. User/Group Administration Management. UI, Tables and Forms are multi-lingual. Configurable, Inactive Login Expiration. Auto-install of required db tables. Supports table prefixes for db. [url=http://www.codeigniter.com/forums/viewreply/232047]Forum[/url]
 
@@ -30,9 +29,7 @@ Library: [url=http://codeigniter.com/wiki/Simplelogin/] Simplelogin [/url]
 Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help. Feel free to edit it in any way to suit your needs. It is designed to help if you need it; otherwise, it stays out of your way.
 [url=http://codeigniter.com/forums/viewthread/51095/] Forum[/url]
 
-
 Library: [url=http://codeigniter.com/wiki/Simple_Authorization_Lib/] Simple Authorization Lib [/url]
-
 
 [color=purple][b][i] Session Libraries [/i][/b][/color]
 
@@ -52,7 +49,6 @@ This is a session library that uses native PHP sessions. It stores data server-s
 
 Library: [url=http://www.codeigniter.com/wiki/PHPSession/] Yet another session library [/url]
 [url=http://codeigniter.com/forums/viewthread/52747/] Forum [/url]
-
 
 [color=purple][b][i] Filters [/i][/b][/color]
 
@@ -102,7 +98,6 @@ Form Generation Class integrates the native form helper (with two added function
 Library: [url=http://codeigniter.com/wiki/FormDate/] Formdate [/url]
 FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [url=http://codeigniter.com/forums/viewthread/45356/]forum [/url] thread were it all started.
 
-
 [color=purple][b][i] Paypal [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/phppaypalpro] phppaypalpro integration library [/url]
@@ -148,7 +143,6 @@ An extension to the CI Model class that provides some functionality similar to w
 Library: [url=http://codeigniter.com/forums/viewthread/52211/] Simple view library[/url]
 A way to build a page with the least amount of code necessary but flexible enough to use it for every site.[url=http://codeigniter.com/forums/viewthread/52211/] Forum[/url]
 
-
 [color=purple][b][i] Database [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/adodb] ADODB [/url]
@@ -159,7 +153,6 @@ In short, it maps your database tables and fields with their relationships to pr
 
 Library: [url=http://codeigniter.com/wiki/FilemakerPro_Database_Integration/] Filemaker [/url]
 A CodeIgniter interface to the Filemaker FX.php library
-
 
 [color=purple][b][i] Email [/i][/b][/color]
 
@@ -200,6 +193,16 @@ This is a library inpsired by (but not derived from) the [url=http://www.horde.o
 ------------------------------------------------------------
 
 [size=6][b] PLUGINS [/b][/size]
+
+[color=purple][b][i] Editor WYSWYG [/i][/b][/color]
+
+Plugin: [url=http://codeigniter.com/wiki/FCKeditor/] FCKeditor [/url]
+Incorporate the FCKeditor using Code Igniter’s 1.4x Libraries.
+
+Plugin: [url=http://codeigniter.com/wiki/SPAW/] SPAW [/url]
+SPAW is a very powerful and easy to use visual editor that I like to use in my applications. I wanted to keep it flowing with the rest of my CI app by using the loader class to load it (instead of including it at strange places in my views), so I turned it into a custom library which can be loaded.
+
+[url=http://codeigniter.com/forums/viewthread/53053/]Forum[/url]
 
 [color=purple][b][i] PDF [/i][/b][/color]
 
