@@ -1,3 +1,5 @@
+[size=large][color=red]This has been rolled into CodeIgniter Reactor 2.0.1 so is no longer necessary[/color][/size]
+
 I have been working on a few random things in spare time at work, one of them is getting CI to work on the command line. Getting it to accept parameters was much easier than I expected, all it requires is a simple extension to the URI class.
 
 [h3]Download[/h3]
