@@ -57,6 +57,8 @@ $this->load->module_file&#40;&#41;
 $this->load->module_helper()
 $this->load->module_plugin()
 $this->load->module_language()
-$this->load->module_config()
-$this->lang->module_load()
+$this->load->module_config()[/h3]
+
+Now, two of the above is just aliases, so I've also added these two:
+[h3]$this->lang->module_load()
 $this->config->module_load()[/h3]
