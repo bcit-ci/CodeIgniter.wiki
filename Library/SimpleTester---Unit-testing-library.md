@@ -1,6 +1,6 @@
 SimpleTester is a testing library for CodeIgniter, that wraps the Simpletest framework. 
 
-[b]Installation instructions[b]
+[b]Installation instructions[/b]
 
 1. Download SimpleTester 1.0 here: 
 2. Unzip file to the application folder.
