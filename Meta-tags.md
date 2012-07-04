@@ -211,14 +211,10 @@ class Meta_tags {
         }
         
         if(!empty($this->keywords))
-        {
             $output .= '&lt;meta name="keywords" content="'.implode(',', $this-&gt;keywords).'" />'."\n";
-        }
         
         if(!empty($this->robots))
-        {
             $output .= '&lt;meta name="robots" content="'.implode(',', $this-&gt;robots).'" />'."\n";
-        }
         
         return $output;
     }
