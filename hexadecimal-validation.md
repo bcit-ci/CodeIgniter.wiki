@@ -1,5 +1,6 @@
 Part of my project I needed hexadecimal validation so I write these function. You guys may need this too enjoy!  Suggestion are welcome.
 
+[code]
 &lt;?php
 // ------------------------------------------------------------------------
 /**
@@ -37,3 +38,4 @@ function charAt($str, $pos)
       return (substr($str, $pos, 1));
    }
 ?&gt;
+[/code]
