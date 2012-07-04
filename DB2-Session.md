@@ -1,8 +1,8 @@
-This Mod has been inspired by the original [[DB Session]] by Dready.
+This Mod has been inspired by the original [[DB Session]] by Dready.//
 
-Created in March 2008, it takes the new version of CodeIgniter's 1.6.1 Session class and combines DB Session with some newly revised functions.
+Created in March 2008, it takes the new version of CodeIgniter's 1.6.1 Session class and combines DB Session with some newly revised functions.//
 
-The improvements include:
+The improvements include://
 - Flashdata was not optimised for database storing. The number of queries when using the "flashdata" commands have been reduced significantly.
 
 - Whenever new data has been stored, a new session_id is assigned to improve security.
@@ -234,7 +234,7 @@ class CI_Session {
         // Does the User Agent Match?
         if ($this->CI->config->item('sess_match_useragent') == TRUE)
         {
-            $this->CI->db->where('user_agent', substr(htmlspecialchars((string) $this->CI->input->user_agent()), 0, 149));
+            $this->CI->db->where('user_agent', substr(htmlspecialchars((string) $this->CI->input->user_agent()), 0, 50));
         }
 
         $query = $this->CI->db->get($this->session_table);
@@ -311,7 +311,7 @@ class CI_Session {
         $this->userdata = array(
                             'session_id'     => md5(uniqid($sessid, TRUE)),
                             'ip_address'     => $this->CI->input->ip_address(),
-                            'user_agent'     => substr($this->CI->input->user_agent(), 0, 149),
+                            'user_agent'     => substr($this->CI->input->user_agent(), 0, 50),
                             'last_activity'    => $this->now
                             );
 
