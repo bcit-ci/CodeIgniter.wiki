@@ -18,4 +18,4 @@ I have currently tested Community Auth:
 
 Please see my website for download:
 
-http://auth.brianswebdesign.com
+[url=http://auth.brianswebdesign.com]Community Auth[/url]
