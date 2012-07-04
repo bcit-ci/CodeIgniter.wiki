@@ -1,4 +1,4 @@
-[[Category:Template Parser]]
+[[Category:Library::External]] | [[Category:Library::Template Engine]]
 
 [h3]Using Smarty[/h3]
 
