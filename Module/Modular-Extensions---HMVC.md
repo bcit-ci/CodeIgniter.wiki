@@ -29,7 +29,7 @@ You now have a running Modular Extensions installation.
 
 [b]Q. What are modules, why should I use them? [/b]
 
-A. http://en.wikipedia.org/wiki/Module 
+A. [url]http://en.wikipedia.org/wiki/Module[/url] 
 
 [b]Q. What is Modular HMVC, why should I use it? [/b]
 
