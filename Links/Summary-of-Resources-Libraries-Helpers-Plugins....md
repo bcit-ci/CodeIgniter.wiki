@@ -11,7 +11,8 @@ Current list only includes the wiki and CIForge.  Might be good to post links to
 Library: [url=http://www.rapyd.com/]Rapyd Library[/url]
 Rapyd is a set of components/classes that can help to develop CI applications "rapidly". It has data presentation components (grids, tables) and data editing components (forms, filters, cruds). Rapyd is thought to build CMS, and to build a CRUD is easy, you need to join two or three components. Felix built this contribution up so much that it grew from its humble wiki entry, into its own website! 
 
-[b][i] User Management [/i][/b]
+[color=purple][b][i] User Management [/i][/b][/color]
+
 
 Library: [url=http://www.ciforge.com/projects/freakauth]FreakAuth[/url]
 FreakAuth is a library to secure your application. It performs: - user login/logout - user registration - reset password - change password - website reserved areas locking. Along with these basic functionnalities, Freakauth is a backend administration application to manage users (roles, profiles...). 
@@ -28,7 +29,7 @@ Simplelogin is designed to give you a quick and simple login library that will g
 Library: [url=http://codeigniter.com/wiki/Simple_Authorization_Lib/] Simple Authorization Lib [/url]
 
 
-[b][i] Session Libraries [/i][/b]
+[color=purple][b][i] Session Libraries [/i][/b][/color]
 
 Sessions form the backbone of nearly every web application you can build. Tracking logins, userinformation, preferences, etc. Code Igniter does come with its own very handy session class, but there are community contributions that make working with sessions even more secure and powerful. There are at least 3 excellent contributions in the session management realm.
 
@@ -44,12 +45,12 @@ An attempt to provide the best of all possible session worlds. By Oscar Bajner. 
 Library: [url=http://www.codeigniter.com/wiki/PHPSession/] PHPsession [/url]
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). This library also supports ‘flash’ variables, as described in this [url=http://codeigniter.com/forums/viewthread/45062/]forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL. 
 
-[b][i] Filters [/i][/b]
+[color=purple][b][i] Filters [/i][/b][/color]
 
 Library: [url=http://www.codeigniter.com/wiki/Filters_system//] Filters System [/url]
 Filters allow you to execute code before, after or around a controller; modifying a controllers execution path without modifying the controller itself. Filters permit customization of an application to specific deployment requirements using CI hooks. Useful for for authentication, data cleanup, and other assorted and sundry uses. It also seems to be one of those features that other frameworks use and is a commonly requested feature. 
 
-[b][i] XML, DOM, AJAX[/i][/b]
+[color=purple][b][i] XML, DOM, AJAX[/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/libxtm] XML Topic Maps [/url]
 A flexible set of libraries, one abstracting the native PHP dom functions (for ease of use), and another abstracting that class utilizing hard-coded node naming conventions standardized in the www.topicmaps.org XTM DTD - with higher level attribute and value control given to the user. Use of these libraries is near to impossible unless you know what Topic Maps are, and also how the XTM specification is used/structured. This is PHP5 ONLY at the moment.
@@ -75,7 +76,7 @@ Demonstrates using a combination of tools to build a website. Addresses some que
 Library: [url=http://codeigniter.com/wiki/jQuery/] jQuery [/url]
 For fancy Web 2.0 stuff using (www.jquery.com] jQuery [/url]. It’s lean, it’s easy, it’s fast and it’s fun. To speed up production uses a jquery class. It’s far from complete, probably has bugs, error handling broke but posted anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using http://www.visualjquery.com/index.xml is very much recommended, the jquery API is on it. 
 
-[b][i] Forms [/i][/b]
+[color=purple][b][i] Forms [/i][/b][/color]
 
 Library: [url=http://codeigniter.com/wiki/Form_Library/] Form Library [/url]
 The Form library is a complete replacement for the Form helper. It reads an XML document and converts it to an array (via the Xml Library). 
@@ -86,7 +87,7 @@ Form Generation Class integrates the native form helper (with two added function
 Library: [url=http://codeigniter.com/wiki/FormDate/] Formdate [/url]
 FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The forum thread were it all started.
 
-[b][i] Paypal [/i][/b]
+[color=purple][b][i] Paypal [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/phppaypalpro] phppaypalpro integration library [/url]
 very light wrapper implemented as library around phppaypalpro, also at [url=http://phppaypalpro.sourceforge.net/] sourceforge [/url] 
@@ -97,7 +98,7 @@ This library provides a neat and simple method to interface with paypal and the 
 Library: [url=http://www.ciforge.com/projects/paypal-ipn-library] Paypal IPN Library [/url]
 A complete Paypal IPN library. The library is complete, I am just getting it ready for public consumption. More details to follow...
 
-[b][i] Graphing [/i][/b]
+[color=purple][b][i] Graphing [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/graphing] Graphing [/url]
 Simple graphing library for code igniter
@@ -119,7 +120,7 @@ Reference for how to implement a google maps api library into CI.
 Library: [url=http://codeigniter.com/wiki/layout_library/] layout library [/url]
 A cake-like layout/view system.
 
-[b][i] Templates [/i][/b]
+[color=purple][b][i] Templates [/i][/b][/color]
 
 Library: (Yet Another Template System) [url=http://codeigniter.com/wiki/Yet_Another_Template_System/] YATS [/url]
 YATS is a template system designed as a library with helper functions for Code Igniter 1.5. This library was designed after the CI philosophies—it’s lean and straight forward. After installing YATS you’ll see how easy is to create and edit templates for your projects! 
@@ -130,12 +131,12 @@ This is a template library that wraps around TinyButStrong.
 Library: [url=http://www.ciforge.com/projects/catalystmodel] Catalyst Model [/url]
 An extension to the CI Model class that provides some functionality similar to what can be found in Django and Rails (among others). 
 
-[b][i] Database [/i][/b]
+[color=purple][b][i] Database [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/adodb] ADODB [/url]
 A CodeIgniter interface to the ADODB library
 
-[b][i] Email [/i][/b]
+[color=purple][b][i] Email [/i][/b][/color]
 
 Library: [url=http://www.codeigniter.com/wiki/Richmail/] Richmail [/url]
 This library extends the Email library, adds the ability to take images and add them as inline attachments. It also made some performance improvements. If you build an email application, you can see how these are sorely needed. The richmail project has so much potential. Unfortunately it hasn't evolved much since its inception, and won't work without some heavy hacking.
@@ -143,7 +144,7 @@ This library extends the Email library, adds the ability to take images and add 
 Library: [url=http://codeigniter.com/wiki/CI_SWIFT_MAILER/] CI SWIFT MAILER [/url]
 A solution for using SWIFT MAILER library with CI.
 
-[b][i] Pagination [/i][/b]
+[color=purple][b][i] Pagination [/i][/b][/color]
 
 Library: [url=http://codeigniter.com/wiki/Alternate_Pagination_class/] Alternate Pagination Library [/url]
 An Alternate CI Pagination Library. This alternate pagination lib (Requires PHP5) uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
@@ -151,7 +152,7 @@ An Alternate CI Pagination Library. This alternate pagination lib (Requires PHP5
 Library: [url=http://codeigniter.com/wiki/Digg_Style_Pagination/] Digg Style Pagination Library [/url]
 Library to produce digg-style pagination.
 
-[b][i] Miscellaneous [/i][/b]
+[color=purple][b][i] Miscellaneous [/i][/b][/color]
 
 Library: [url=http://codeigniter.com/wiki/Language_Selection/] Language Selection [/url]
 This package allows you to select the national language of your web site. The initial language is determined from the browser’s language list as available to PHP as the $_SERVER[’HTTP_ACCEPT_LANGUAGE’] value. This list should reflect the language preferences of the user. The entries of the browser’s list usually are predefined by the language variant of the browser, but the user can modify this list if he or she likes to read web content in various languages. 
@@ -169,7 +170,7 @@ An older CI plugin for generating captcha is converted to a library.
 
 [size=6][b] PLUGINS [/b][/size]
 
-[b][i] PDF [/i][/b]
+[color=purple][b][i] PDF [/i][/b][/color]
 
 Plugin: [url=http://www.codeigniter.com/wiki/PDF_generation_using_dompdf/] PDF generation using dompdf plugin [/url]
 I needed to be able to generate PDFs on the fly for Bambooinvoice's invoice export. There are a few choices out there, and I played with most of them. FPDF was nice, but I found the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they’d essentially need to learn a new language).  After much searching, I hit upon dompdf.  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML. Please note, that it is PHP 5 only. 
@@ -177,12 +178,12 @@ I needed to be able to generate PDFs on the fly for Bambooinvoice's invoice expo
 Plugin: [url=http://codeigniter.com/forums/viewthread/51979/] htmldoc [/url]
 Snags on dompdf? Use a plugin for mediawiki by Thomas Hempel that relies on htmldoc… 
 
-[b][i] Forms [/i][/b]
+[color=purple][b][i] Forms [/i][/b][/color]
 
 Plugin: [url=http://www.ciforge.com/projects/quickmodel] QuickModel [/url]
 A model class that uses PEAR's HTML_Quickform to generate forms and the associated CRUD (create, update, delete) operations to connect them to a database (either CI database, or ADODB). Think of it as scaffolding on steroids. 
 
-[b][i] Excel [/i][/b]
+[color=purple][b][i] Excel [/i][/b][/color]
 
 Plugin: [url=http://www.codeigniter.com/wiki/Excel_Plugin/] Excel [/url]
 If you work with information long enough, you're going to find a need to move it into the format of popular desktop applications. Ability to take arbitrary database results and push them out into CSV format that would get read by Excel.
@@ -194,7 +195,7 @@ This library reads an Excel formatted spreadsheet document.  Currently it only w
 
 [size=6][b] HELPERS [/b][/size]
 
-[b][i] Forms [/i][/b]
+[color=purple][b][i] Forms [/i][/b][/color]
 
 Helper: (FAF) [url=http://www.ciforge.com/projects/formautofill] Form Auto Fill [/url]
 Form Auto Fill is a helper will populate HTML form elements with values taken from hashed array or object
@@ -202,7 +203,7 @@ Form Auto Fill is a helper will populate HTML form elements with values taken fr
 Helper: [url=http://codeigniter.com/wiki/ObjectForm/] ObjectForm [/url]
 The form helper provided with CodeIgniter is a good idea to help view creators in managing forms ; for example, the form_dropdown() function is really time and code length improving, but some function prototypes don’t suit me. 
 
-[b][i] AJAX [/i][/b]
+[color=purple][b][i] AJAX [/i][/b][/color]
 
 Helper: [url=http://codeigniter.com/wiki/JSON_Helper/] JSON Helper [/url]
 The JSON helper is a simple interface to the Pear Services_JSON class created by Michal Migurski, Matt Knapp, and Brett Stimmerman. Only two functions exist, json_encode and json_decode.  Both functions take one parameter, the data to be encoded/decoded. Once data is encoded, it is decoded in Javascript as so (javascript brackets should be parentheses): 
@@ -210,12 +211,12 @@ The JSON helper is a simple interface to the Pear Services_JSON class created by
 Helper: [url=http://codeigniter.com/wiki/Mootools/] Mootools [/url]
 A reference article to make it easy to utilize mootools in CI projects. 
 
-[b][i] Validation [/i][/b]
+[color=purple][b][i] Validation [/i][/b][/color]
 
 Helper: [url=http://codeigniter.com/wiki/Useful_helper_function/] hexadecimal validation [/url]
 Useful for validating hexadecimal value 
 
-[b][i] Miscellaneous [/i][/b]
+[color=purple][b][i] Miscellaneous [/i][/b][/color]
 
 Helper: [url=http://codeigniter.com/wiki/MySQL_DATETIME_Helper/] MySQL DATETIME [/url]
 A reference describing how to enhance CI’s date helper with MySQL DATETIME / DATE functionality.
@@ -225,14 +226,14 @@ Designed for humans first and machines second, microformats are a set of simple,
 
 ------------------------------------------------------------
 
-[size=6][b] CORE [/b][/size]
+[size=6][b] CORE [/b][/size][/color]
 
 Core: [url=http://www.ciforge.com/projects/filters-system/] Filters system  [/url]
 Filters allow you to execute code before, after or around a controller modifying a controllers execution path without modifying the controller itself . Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 ------------------------------------------------------------
 
-[size=6][b] MINI-APPLICATIONS[/b][/size]
+[size=6][b] MINI-APPLICATIONS[/b][/size][/color]
 
 Mini-Application: [url=http://www.ciforge.com/projects/codecrafter] CodeCrafter [/url]
 CodeCrafter is a code generator for the Code Igniter framework. One might say, it is a CRUD utility. It will convert your database into ready-to-run CodeIgniter source code.
