@@ -159,9 +159,10 @@ You would make a token request call like this:
 [code]
 echo get_auth_header('https://www.google.com/accounts/OAuthGetRequestToken', 'example.com', './path/to/private/cert', array('oauth_callback'=>urlencode('http://googlecodesamples.com/oauth_playground/index.php')));
 [/code]
-It should be noted though that google requires an addtional "scope" parameter which does not go in with the authorization parameters but does get signed with them. The best way to understand how to put that in the header is to check out the oauth playground. So this example will not work in real life if authenticating with google. I use CUrl to connect to google and send my data across.
+It should be noted though that google requires an addtional "scope" parameter which does not go in with the authorization parameters but does get signed with them. The best way to understand how to put that in the header is to check out the oauth playground. So this example will not work in real life if authenticating with google.
 
-To build a full request header for the google youtube api do this:
+
+To build a full (working) request header for the google youtube api and connect using cURL do this:
 
 [code]
 $baseurl = 'https://www.google.com/accounts/OAuthGetRequestToken';
@@ -187,4 +188,4 @@ return $response;
 
 Play around with this helper and let me know what you think.
 
--UPDATE: Fixed issue where oauth_token_secret was not getting hashed with consumer_secret for HMAC signatures.
+-UPDATE: Fixed issue where oauth_token_secret was not getting hashed with consumer_secret for HMAC signatures. Also changed some wording that could be confusing.
