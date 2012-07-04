@@ -170,3 +170,41 @@ class Month_model extends Model {
 }
 // EOF
 [/CODE]
+
+and the view:
+[CODE]<table id="calendar" cellspacing="0" cellpadding="0" summary="This month's calendar">
+<caption>
+&lt;?php echo anchor('example/cal/'.$year_in_month_prev.'/'.$month_prev, '&laquo;', array('title'=>"previous month", 'class'=>"nav")); ?&gt;
+ &lt;?php echo $month_name_long; ?&gt; &lt;?php echo $year; ?&gt; 
+&lt;?php echo anchor('example/cal/'.$year_in_month_next.'/'.$month_next, '&raquo;', array('title'=>"next month", 'class'=>"nav")); ?&gt;
+</caption>
+    <tr>
+    &lt;?php foreach($month_array[0] as $head): ?&gt;
+        <th scope="col">&lt;?php echo $head->day_name_initial; ?&gt;</th>
+    &lt;?php endforeach; ?&gt;
+    </tr>
+    &lt;?php foreach($month_array as $week): ?&gt;
+        <tr>
+        &lt;?php foreach($week as $day): ?&gt;
+            <td class=
+                &lt;?php if($day->today){echo '"today"';}
+                elseif($day->not_in_month){echo '"not_in_month"';}
+                else{echo '"day"';} ?&gt;
+            >
+                                    
+                &lt;?php echo ($day->has_event) ? anchor('example/cal/'.$year.'/'.$month.'/'.$day->day_of_month, $day->day_of_month) : $day->day_of_month; ?&gt;
+            
+                &lt;!--
+                <ul> 
+                &lt;?php foreach($day->data as $event): ?&gt;
+                        <li>&lt;?php echo $event->id; ?&gt;: &lt;?php echo $event->event_name; ?&gt;</li>
+                &lt;?php endforeach; ?&gt;
+                </ul>
+                --&gt;
+            
+            </td>
+        &lt;?php endforeach; ?&gt;
+        </tr>
+    &lt;?php endforeach; ?&gt;
+    
+</table>[/CODE]
