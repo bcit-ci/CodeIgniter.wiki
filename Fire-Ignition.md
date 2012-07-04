@@ -2,9 +2,11 @@
 
 Fire Ignition allows you to see log messages and special messages on the fly, using Mozilla Firefox. Developed using CI 1.6.2. Probably compatible with CI 1.5.x and 1.6.x.
 
-UPDATE: The following instructions are NOT necessary if you want to run FirePHP with CI. They allow you to quickly turn on/off FirePHP without removing existing FirePHP code in your codebase.
+[h3]UPDATE[/h3] 
 
-If you want a taste of FirePHP with CI, download the FirePHP core. Rename FirePHP.class.php to Firephp.php. Throw it in your /libraries folder in CodeIgniter. 
+The following instructions are NOT necessary if you want to run FirePHP with CI. They allow you to quickly turn on/off FirePHP without removing existing FirePHP code in your codebase.
+
+If you want a taste of FirePHP with CI, download the FirePHP core. Rename firePHP.class.php to Firephp.php. (CI is picky about naming.) Throw it in your /libraries folder in CodeIgniter. 
 
 In your code:
 $this->load->library('firephp');
