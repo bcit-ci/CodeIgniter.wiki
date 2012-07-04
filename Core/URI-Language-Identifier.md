@@ -45,7 +45,7 @@ $config['lang_ignore'] = TRUE;
 * Adds a language identifier prefix to all site_url links
 * 
 * @copyright     Copyright (c) 2011 Wiredesignz
-* @version         0.27
+* @version         0.28
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -86,13 +86,22 @@ class MY_Lang extends CI_Lang
         
         if ($lang_ignore) {
             
-            /* get the language_abbreviation from cookie */
-            $lang_abbr = $IN->cookie($config['cookie_prefix'].'user_lang');
+            if (isset($lang_uri_abbr[$uri_abbr])) {
+            
+                /* set the language_abbreviation cookie */
+                $IN->set_cookie('user_lang', $uri_abbr, -1);
+                
+            } else {
+                
+                /* get the language_abbreviation from cookie */
+                $lang_abbr = $IN->cookie($config['cookie_prefix'].'user_lang');
+            
+            }
             
             if (strlen($uri_abbr) == 2) {
                 
                 /* reset the uri identifier */
-                   $index_page .= empty($index_page) ? '' : '/';
+                $index_page .= empty($index_page) ? '' : '/';
                 
                 /* remove the invalid abbreviation */
                 $URI->uri_string = preg_replace("|^\/?$uri_abbr\/?|", '', $URI->uri_string);
@@ -127,7 +136,8 @@ class MY_Lang extends CI_Lang
                 /* reset the index_page value */
                 $config['index_page'] = $index_page;
            }
-               
+
+           /* set the language_abbreviation cookie */               
            $IN->set_cookie('user_lang', $lang_abbr, -1);
            
         } else {
@@ -148,8 +158,9 @@ class MY_Lang extends CI_Lang
                 header('Location: '.$config['base_url'].$index_page.$URI->uri_string);
             
             }
-                
-               $IN->set_cookie('user_lang', $default_abbr, -1);
+
+            /* set the language_abbreviation cookie */                
+            $IN->set_cookie('user_lang', $default_abbr, -1);
         }
         
         log_message('debug', "Language_Identifier Class Initialized");
