@@ -51,7 +51,7 @@ class Dbvars {
     
     function __construct()
     {
-        $this->ci = &amp;get_instance();
+        $this->ci = &get;_instance();
     
         $q = $this->ci->db->get(self::TABLE);
         foreach ($q->result() as $row)
