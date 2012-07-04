@@ -25,6 +25,7 @@ FreakAuth_light includes:
 - user registration
 - forgotten password
 - change password
+- simple ACL with custom roles/permissions
 ---------------------------------------------
 [b]ADMINISTRATION BACKEND[/b]
 
@@ -39,12 +40,9 @@ FreakAuth_light includes:
 
 ---------------------------------------------
 => the applications uses nice [b]dynamic flash messages[/b]!!
-=> the application also includes an [b]additional RSS reader[/b] (plugin + helper)
 ---------------------------------------------
 
 Let’s say that FreakAuth_light is much better in terms of performance than Auth that just for a login runs 9 queries!
 And, more important, more secure!
-
-I also started implementing the evolution to FreakAuth, that will hopefully have ACL!
 
 Test it and post your feedbacks on the [url=http://www.codeigniter.com/forums/viewthread/3146/]official forum[/url]!
