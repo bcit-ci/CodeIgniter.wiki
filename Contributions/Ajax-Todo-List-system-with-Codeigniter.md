@@ -1,5 +1,5 @@
-<h3><a href="http://www.okadadesign.no/blog/?p=518">You can find full entry here. Part 1</a></h3>
-<h3>Part 2 (to come)</h3>
+<h3>You can find full entry here. <a href="http://www.okadadesign.no/blog/?p=518">Ajax Todo List system with Codeigniter Part 1</a></h3>
+<h3><a href="http://www.okadadesign.no/blog/?p=566">Ajax Todo List system with Codeigniter Part 2</a></h3>
 <h3><a href="http://www.box.net/shared/6bxtknv65b">Download</a></h3>
 I am going to write how to create an ajax message/todo system with Codeigniter. All the following features will be done with Ajax. And the message will be stored in a database.
 
