@@ -22,4 +22,4 @@ Database:
 
 Coming up is one that does not use a database.
 I am still searching in how to it the easiest way.
-If anyone can help me please tell me [url=http://codeigniter.com/forums/viewthread/146324/]http://codeigniter.com/forums/viewthread/146324/[/url]..
+If anyone can help me please tell me [url=http://codeigniter.com/forums/viewthread/146324/]HERE[/url].
