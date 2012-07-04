@@ -43,12 +43,14 @@ You can create these types of nodes with the library:
 
 The functions are easy to use. First you must create a new DOMDocument:
 [CODE]
-$doc = $this->domlib->domNew(false); //Assigning to a var makes it easier for appending elements
+// Assigning to a var makes it easier for appending elements
+$doc = $this->domlib->domNew(false); 
 [/CODE]
 The parameter sets the boolean value for the 'preserveWhitespace' function when Document output occurs.
 
 For root elements (to be valid XML you must have a root element!):
 [CODE]
+// Assigning to a var makes it easier for appending elements
 $root = $this->domlib->domRoot('root', $doc);
 [/CODE]
 
@@ -56,10 +58,19 @@ The first parameter sets the name of the element, and the second parameter appen
 
 For regular elements you would do this:
 [CODE]
-$this->domlib->domElement('somelement', $root, 'This is an element value');
+// Assigning to a var makes it easier for appending elements
+$somelement = $this->domlib->domElement('somelement', $root, 'This is an element value');
 [/CODE]
 
-The first parameter sets the name of your element, second parameter appends it to any parent elements you choose (at the moment, the only one we have is the root element) and so far the document on output would look like this:
+The first parameter sets the name of your element, second parameter appends it to any parent elements you choose (at the moment, the only one we have is the root element)
+
+Now say you wanted an attribute on your element, you would do this:
+[CODE]
+// No need to assign to a variable, as we won't be appending elements to an attribute
+$this->domlib->domAttribute('id', $somelement, 'uniqueId');
+[/CODE]
+
+This, so far, is what our document on output would look like this:
 [CODE]
 &lt;?xml version="1.0" encoding="ISO-8859-1"?&gt;
 <root>
