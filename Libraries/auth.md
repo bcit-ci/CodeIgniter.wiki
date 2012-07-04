@@ -13,7 +13,7 @@ Features
 
 * Auto-login via cookie.
 
-* Support for multiple languages.[/li]
+* Support for multiple languages.
 [/b]
 The Auth system is made up of the following components:
 
