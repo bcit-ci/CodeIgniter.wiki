@@ -10,9 +10,7 @@ URL to the Propel-Framework: [url]http://propel.phpdb.org/trac/[/url]
 
 Please follow the steps below to setup Propel in your system:
 
-[b]1. Installation of Propel 1.3[/b]
 [url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/Installation[/url]
-[b]2. Propel Quick Start Guide[/b]
 [url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/QuickStart[/url]
 
 Now you have Propel in your system and let's try to integrate it with CI
@@ -72,5 +70,6 @@ class Home extends Controller {
 }
 
 ?&gt;
+[/code]
 
 Pretty simple, no? Enjoy!!
