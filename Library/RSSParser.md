@@ -1,15 +1,32 @@
 I have created this page to document the RSSParser library I have put together. I wanted to add RSS items and couldn't find anything to achieve this and so have put this together for anyone else that would like it.
 
 The RSS parsing was adapted closely from [url=http://www.techbytes.co.in/blogs/2006/01/15/consuming-rss-with-php-the-sim
-ple-way/]this [/url] link
+ple-way/]this [/url] link.
 
-Because the class is loading an externally hosted file performance van very wildly so I have added some simple caching into the class
+Because the class is loading an externally hosted file performance van very wildly so I have added some simple caching into the class.
+
+The class is only on its first revision so there may well be bugs within it, if you find any please let me know and I will be happy to look into them.
 
 If anyone has any suggestions or comments I'd be happy to hear them
 
 Cheers
 
 /Matt
+
+[h3]Instructions[/h3]
+In order to make use of this library simply copy and paste this class into a php file called RSSParser.php and save it into your libraries file &#40;system/application/libraries/&#41;. You can then load this library as you would any other library within your application.
+
+[h3]Example Usage[/h3]
+The below code demonstrates how you would use the RSSParser class
+
+[code]
+  //Load the shiny new rssparse
+  $this->load->library('RSSParser', array('url' => 'http://link.to/rss.xml', 'life' => 2));
+  //Get six items from the feed
+  $data = $this->rssparser->getFeed(6);
+[/code]
+
+The constructor expects the url of the rss feed, and the lifetime of the cache file in minutes. The getFeed function expects the number of feed items you would like to retrieve.
 
 [h3]RSSParser class[/h3]
 
