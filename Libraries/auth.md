@@ -84,7 +84,7 @@ Library: [[File:auth.zip]]
 SQL: [[File:auth_mysql.txt]]
 
 [h2]Links[/h2]
-The relevant [url=http://www.codeigniter.com/forums/viewthread/2586/]forum thread[/url]
+The relevant [strike][url=http://www.codeigniter.com/forums/viewthread/2586/]forum thread[/url][/strike] forum threads are [url=http://codeigniter.com/forums/viewthread/45791/P75/#225431]here[/url] and perhaps [url=http://codeigniter.com/forums/viewthread/47119/]here[/url].
 
 
 [h4]Notes[/h4]
