@@ -229,22 +229,4 @@ function js_asset_url($asset_name, $module_name = NULL)
 }
 
 
-// ------------------------------------------------------------------------
-
-/**
-  * JavaScript Asset HTML Helper
-  *
-  * Helps generate JavaScript asset locations.
-  *
-  * @access        public
-  * @param        string    the name of the file or asset
-  * @param        string    optional, module name
-  * @return        string    HTML code for JavaScript asset
-  */
-
-function js_asset($asset_name, $module_name = NULL)
-{
-    return '';
-}
-
-?&gt;[/code]
+%
