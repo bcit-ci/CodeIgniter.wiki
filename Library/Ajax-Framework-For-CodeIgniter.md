@@ -161,17 +161,16 @@ Bellow are some more advanced ways to use this ajax framework. The level of expe
 So far you have experienced the basic power of this framework through a php environment, but this framework also offers a taste of JavaScript.
 
 
-To initialize the JavaScript library included with Cjax, include file in the head of your HTML document:
-[code]cjax/core/js/cjax.min.js[/code]
-
-OR
-
-You can have the [code]$ajax[/code] object do it for you, simply in the <b>HEAD</b> of the HTML page do:
+To initialize the JavaScript library included with Cjax,  have the <b>$ajax</b> Object do it for you, simply in the <b>HEAD</b> of the HTML page do:
 
 [code]echo $ajax->init();[/code]
 
+OR - a work around for that -
 
+Simply include file in the head of your HTML document:
+[code]cjax/core/js/cjax-[version].min.js[/code]
 
+Replace [version] with the current  version of the framework you are using.
 
 
 <h3>Event Request</h3>
