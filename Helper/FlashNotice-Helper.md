@@ -1,11 +1,11 @@
 [[Category:Helper]]
 [[Category:Helpers]]
-[[File:FlashNotice_v1.0.zip]]
-[[File:FlashNotice_v1.1.zip]]
+[[File:FlashNotice_v1.0.zip]] - Uses PHP Sessions
+[[File:FlashNotice_v1.1.zip]] - Uses CI sessions and view file for display
 
 [[Image:FlashNoticePreview.png]]
 
-For those that use or would like to use those one-time informational messages that display after an action of some type (like success, error, warning, info), I've made a helper for them.
+For those that use or would like to use those one-time informational messages that display after an action (like success, error, warning, info), I've made a helper for them.
 
 Autoload the helper and now anywhere in your app you can add messages with this syntax:
 [code]
