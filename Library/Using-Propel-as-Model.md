@@ -103,6 +103,11 @@ As a short overview I'll give a short example as you'd could need for an authent
 
 [b]Generating the model[/b]
 
+just run the following commands
+[code]
+> propel-gen
+[/code]
+
 [b]Runtime settings[/b]
 
 [b]Using the generated model with CodeIgniter[/b]
