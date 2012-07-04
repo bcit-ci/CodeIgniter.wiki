@@ -76,17 +76,9 @@ This integration is not exhaustive and I am releasing this under the same licens
 [h2]Links[/h2]
 
 Sudoku resources
-[url=http://solvesudoku.net/sudoku-techniques.html]sudoku techniques[/url]
-[url=http://solvesudoku.net/tipsandtricks.html]sudoku tips and tricks[/url]
-[url=http://suduko.sudukos.com]suduko[/url]
-[url=http://www.growtaller4idiotsweb.co.cc/]grow taller[/url]
-[url=http://www.jumpmanualweb.co.cc/]jump higher[/url]
-[url=http://gas4freeweb.co.cc/]fuel saving devices[/url]
-[url=http://earth4energyweb.co.cc/]earth4energy[/url]
+[url=http://zolpo.com/auto-insurance] auto insurance quotes[/url]
+[url=http://cheapautoinsurancequotes.biz/]cheap auto insurance quotes[/url]
 
 
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.puredissertation.com/]Custom Dissertation[/url] | [url=http://www.professays.com/]Custom Essay[/url] | 
-[url=http://www.cheappoolproducts.com/Jandy~digital~Colors~Pool~Light_34_6771~product.html]Jandy[/url]
-[url=http://www.pureresearchpapers.com/]Custom Research Paper[/url] | [url=http://www.puretermpapers.com/]Custom Term Paper[/url] | [url=http://www.hqessays.com/]Buy Essay[/url]
 [url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
