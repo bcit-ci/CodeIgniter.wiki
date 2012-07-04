@@ -67,7 +67,11 @@ class MY_Loader extends CI_Loader {
             return $ci->{$table};
         }
         
-        return FALSE;
+        if (!isset($this->doctrine_manager)) {
+            $this->doctrine_manager = Doctrine_Manager::getInstance();
+        }
+        
+        return $this->doctrine_manager;
     }
 }
 [/code]
