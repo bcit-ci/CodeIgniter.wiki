@@ -6,13 +6,13 @@ When the article is done, it the markup should look somewhat like this
 [b]CodeIgniter language packs[/b]
 [quote]
 [url=http://example.com/file.zip]Version x.x.x[/url] translated by author
-[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[File:file.zip|Version x.x.x] translated by author
 [/quote]
 
 [b]User Guide translations[/b]
 [quote]
 [url=http://example.com/file.zip]Version x.x.x[/url] translated by author
-[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[File:file.zip|Version x.x.x] translated by author
 [/quote]
 
 [[Category:Contributions::Languages]]
