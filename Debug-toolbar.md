@@ -16,6 +16,10 @@ Actually, it was done purely for personal use. Yes, and I work with CI less than
 
 If you have xdebug, Tabs «vars & config» will be displayed beautifully painted dump.
 
+Download link  [[File:CI_Debug_v0.1.zip]]
+
+
+
 
 Installation : 
 
