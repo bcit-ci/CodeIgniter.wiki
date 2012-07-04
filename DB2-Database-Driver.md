@@ -24,11 +24,10 @@ $db['default']['dbdriver'] = "db2u";
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>DB2 Cataloged Connections</b>
-<b>Download</b>: db2c.zip
+<b>Download</b>: [[File:db2c_v2.zip]]
 
-Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file. All 5 elements are required to successfully connect, and use, especially the database name element.
+Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 4 elements are defined properly in your database config file. All 4 elements are required to successfully connect, and use, especially the database name element. You'll notice that hostname is not really required, seeing as your database has been cataloged, simply enter a dummy value or 'localhost' to remind yourself of this.
 
-$db['default']['hostname'] = "HOSTNAME";
 $db['default']['username'] = "username";
 $db['default']['password'] = "password";
 $db['default']['database'] = "DBNAME";
@@ -37,3 +36,4 @@ $db['default']['dbdriver'] = "db2c";
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>Download [[File:db2u_v2.zip]] (DB2 Uncataloged or Remote Driver)</b>
+<b>Download [[File:db2c_v2.zip]] (DB2 Cataloged Driver)</b>
