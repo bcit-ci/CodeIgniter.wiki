@@ -40,6 +40,10 @@ Library home:
 [url]http://konyukhov.com/soft/tank_auth/[/url]
 
 
+Download link:
+[url]http://konyukhov.com/soft/tank_auth/tank_auth.zip[/url]
+
+
 Original forum thread:
 [url]http://codeigniter.com/forums/viewthread/110993/[/url]
 
