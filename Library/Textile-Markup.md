@@ -6,7 +6,7 @@ Previously, the use of [url=http://jimandlissa.com/project/textilephp]TextilePHP
 
 For the most up to date Textile, download the latest [url=http://textpattern.com/download]Textpattern[/url], extract the files and grab the classTextile.php file. Even though this file is also designated as version 2.0 it is in fact newer than the one that you get from the Textile homepage and works better.
 
-Integrating Textile it in to Code Igniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
+Integrating Textile in to CodeIgniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
 
 [h3]Textile as a CI Library[/h3]
 
