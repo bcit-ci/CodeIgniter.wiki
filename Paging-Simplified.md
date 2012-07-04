@@ -4,6 +4,7 @@ Paging Simplified is an alternative paging class that is easier to use than Code
 [h2]Features & Limitations[/h2]
 * Extremely lightweight
 * Very easy to configure and use
+* Won't tear up your URI string
 * GET query strings not supported
 * PHP5-only
 
