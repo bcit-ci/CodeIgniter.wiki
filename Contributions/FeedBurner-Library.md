@@ -6,7 +6,9 @@ The library is also available as a PHP5 class for non CodeIgniter applications.
 
 Licensed under [url=http://www.gnu.org/licenses/lgpl.html/]GNU Lesser General Public License[/url]. 
 
-[b]For more details, support, feature request or packaged downloads please see:[/b] [url=http://www.kromack.com/feedburner-library-for-php-and-codeigniter/]FeedBurner Library for PHP and CodeIgniter[/url] dedicated page on my blog.
+Please note that this class requires PHP 5.1.0 with SimpleXML and libxml and the cURL extension.
+
+[b]For more details, support, feature request or packaged downloads please see[/b] the [url=http://www.kromack.com/feedburner-library-for-php-and-codeigniter/]FeedBurner Library for PHP and CodeIgniter[/url] dedicated page on my blog.
 
 
 [b]How to use :[/b]
