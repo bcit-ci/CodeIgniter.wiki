@@ -136,11 +136,11 @@ Save the following as  system/helpers/microformats_helper.php
  
 
  
-function hCard($given_name = '', $middle_name = '', $family_name = '', $organization = '', $street = '', $city = '', $province = '', $postal_code = '', $country = '', $phone = '', $email = '', $url = '', $aim_screenname = '', $yim_screenname = '')
+function hCard($given_name = '', $middle_name = '', $family_name = '', $organization = '', $street = '', $city = '', $province = '', $postal_code = '', $country = '', $phone = '', $email = '', $url = '', $aim_screenname = '', $yim_screenname = '', $avatar = '', $title = '' )
 {
 
     if (is_array($given_name)) {        
-        foreach (array('middle_name', 'family_name', 'organization', 'street', 'city', 'province', 'postal_code', 'country', 'phone', 'email', 'url', 'aim_screenname', 'yim_screenname', 'given_name') as $item) {
+        foreach (array('middle_name', 'family_name', 'organization', 'street', 'city', 'province', 'postal_code', 'country', 'phone', 'email', 'url', 'aim_screenname', 'yim_screenname', 'avatar','title','given_name') as $item) {
             if (isset($given_name[$item])) {
                 $$item = $given_name[$item];
             }
@@ -158,6 +158,10 @@ function hCard($given_name = '', $middle_name = '', $family_name = '', $organiza
 
     $hCard = "<div class=\"vcard\">\n";
     $hCard .= "\t$name_wrapper_start\n";
+    if ($avatar != '') {
+        $hCard .="\t\t<img src=\"$avatar\" alt=\"avatar\" class=\"photo\" />\n";
+    }
+
     if ($given_name != '') {
         $hCard .= "\t\t<span class=\"given-name\">$given_name</span>\n";    
     }
@@ -170,6 +174,9 @@ function hCard($given_name = '', $middle_name = '', $family_name = '', $organiza
     $hCard .= "\t$name_wrapper_end\n";
     if ($organization != '') {
         $hCard .= "\t<div class=\"org\">$organization</div>\n";    
+    }
+    if ($title !=''){
+        $hCard .= "\t<div class=\"title\">$title</div>\n";    
     }
     if ($email != '') {
         $hCard .= "<a class=\"email\" href=\"mailto:$email\">$email</a>\n";
