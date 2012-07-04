@@ -48,7 +48,7 @@ then read the <a href="general/index.html">Getting Started</a> page.</p>
 
 The CI stuff
 I think it should be clear. Some jQuery stuff is loaded in the beginning. The stuff in red on the test page for example. Then we put an AJAX function into a variable before tying it up with a click on a link with class 'wronglink'. clicking will ajax load test/output_ajax with some POST variables. The ajax page consists of more script, executed when loaded. This scripts alters the wrong link, adds the POST variables and changes some texts.
-The Test.php file [url]http://www.creatieve-cursussen.nl/testscript.phps[/url]
+The Test.php file [url]http://www.creatieve-cursussen.nl/testscript.phps[/url] It's a bit more updated than the one below
 [code]
 &lt;?PHP
 class Test extends Controller {
