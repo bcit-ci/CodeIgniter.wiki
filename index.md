@@ -1,8 +1,3 @@
-&lt;!-- Please leave in English
-Vennligst skriv på engelsk
-Por favor, escriba en Inglés
-Bitte geben Sie in englischer Sprache --&gt;
-
 [h3]Welcome to the CodeIgniter Wiki[/h3]
 
 Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to
