@@ -25,7 +25,7 @@ the post reply link use jquery to slide down for fast reply.
 and...thats about it so far =\
 
 
-to install make sure you map the fm_stats userId foreign key to your actual usertable, and any calls for the "users" table and "userId, username" need to match for your live user account table.
+to install make sure you map the fm_stats userId foreign key to your actual usertable, and any calls for the "users" table and "userId, username" need to match for your live user account table, and update accordingly to the user table calls in the model/controller.
 
 
 
