@@ -83,3 +83,18 @@ This method is also a helper (therefore it can be used in either the controller 
   &lt;? } ?&gt;
 </ul>
 [/code]
+
+Once again, this library requires a table named users with an ID field - any other information is yours to define (may I recommend a username, email, password, and created_on field)? If you would like to use the getRole() method/helper, you will need a table named roles with id and name fields (you can use the following SQL query):
+
+[code]
+CREATE TABLE `roles` (
+  `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT,
+  `name` varchar(10) collate latin1_general_ci NOT NULL,
+  PRIMARY KEY  (`id`),
+  UNIQUE KEY `name` (`name`)
+);
+[/code]
+
+[b]Download[/b]
+
+The library can be downloaded [url href="http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip"]Here[] and should be extracted into your \system\ directory within CodeIgniter. This archive contains the following:
