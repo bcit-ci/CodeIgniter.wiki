@@ -13,7 +13,7 @@ Example:
 
 <b>Usage</b>
 Add the gVis Library to you "libraries" folder
-[url]http://codeigniter.com/wiki/f4c2769439b82eb6d6c285219445362b/[/url]
+[[File:Gvis_0.6.zip]]
 
 Add the Google AJAX Library to the header of your page:
 [code]
