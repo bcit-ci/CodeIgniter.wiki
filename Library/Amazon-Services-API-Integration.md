@@ -9,3 +9,10 @@ The code used in this example was modified from the PHP example given on the Ama
 http://developer.amazonwebservices.com/connect/entry.jspa?externalID=498&categoryID=14
 
 Please refer to this example to extend the files here.
+
+
+Download the Model, View, and Control
+[[File:Amazon-Services-Files.zip]]
+
+
+<em>Note: This is the first contribution I have made to CI so please help me out with ways that it can be improved!</em>
