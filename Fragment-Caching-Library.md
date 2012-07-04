@@ -3,7 +3,7 @@
 [h3]Introduction[/h3]
 Ok, here goes: this is a library to add page-fragment caching capabilities to codigniter. That is: allow you, the programmer to mark a part of a view to be cached independently of other bits of the page. The idea is pretty simple, but I wanted the syntax to be as lean as possible, and to make usage as transparent as possible.
 
-First, the code, place it in the libraries folder and name the file Fragment.php:
+First, the code, place it in the libraries folder and name the file Cache_fragment.php:
 
 [code]
 &lt;?php
@@ -13,7 +13,7 @@ First, the code, place it in the libraries folder and name the file Fragment.php
 // nirg@tantalum.co.il
 // http://www.webweb.co.il/
 // =============================================================================
-class Fragment{
+class Cache_fragment{
     private $fragment_path = './cache/fragment/'; // make sure this is a valid dir
     private $fragment_name;
     private $newly_cached = false;
@@ -77,9 +77,9 @@ now for usage, this happens inside the view:
 // some un-cached code
 // some more un-cached code
 
-&lt;? if($this->fragment->start(1)){ ?&gt;
+&lt;? if($this->cache_fragment->start(1)){ ?&gt;
   // stuff you wish to cache
-&lt;? } $this->fragment->end();?&gt;
+&lt;? } $this->cache_fragment->end();?&gt;
 
 // even more un-cached code
 [/code]
