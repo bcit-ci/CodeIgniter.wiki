@@ -1,4 +1,5 @@
-[[Category:Libraries::Other]]
+[[Category:Helpers]]
+[[Category:Helpers::XML]]
 
 The XML library is an XML parser. It currently has limited features, and is more of a helper library.
 
