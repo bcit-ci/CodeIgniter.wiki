@@ -1,8 +1,8 @@
-[color=inherited;display:block;width:60%]
+[color=inherited;display:block;float:left;width:60%]
 Libraries
 [[Library1]]
 [[Library2]]
-[/style]
+[/color]
 
 
 [style=codeblock" style="padding-top:0;margin-top:0;display:block;width:30%" id="]
