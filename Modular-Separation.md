@@ -1,6 +1,6 @@
 [b]Current version:[/b] [[File:Modular_Separation_2.3.zip | 2.3]]
 [b]Forum Thread:[/b] [url]http://codeigniter.com/forums/viewthread/46669/[/url]
-[b]Last update:[/b] 07-09-2007
+[b]Last update:[/b] 08-09-2007
 
 This is a solution for people that are looking for a way to keep associated models, views, controllers and other resources in the same directory and thereby making their application more modular.
 
