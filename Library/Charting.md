@@ -1,12 +1,9 @@
-[[Category:Charting]]
+[[Category:Library]] | [[Category:Library::Community]] | [[Category:Library::Charts]]
+
 [h3]Panaci: A Charting Library[/h3]
-
 Panaci is an application library for CodeIgniter.
-
 If your application needs to output graphic charts at run-time, such as bar, line
-area, step or impulse charts, then Panaci makes this rather easy.
-
-It utilises the [url=http://sourceforge.net/projects/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
+area, step or impulse charts, then Panaci makes this rather easy.It utilises the [url=http://sourceforge.net/projects/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
 
 [h4]Requirements[/h4]
 PHP 4 or 5.
@@ -23,7 +20,7 @@ There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
 
 Please note, this is NOT a commercial grade library such as jpgraph or chartdirector, but it is quite adequate for basic plots and provides the following features:
 
-[h4]Features[/h4]
+[h3]Features[/h3]
 Compact (23k) and efficient code.
 Bandwidth friendly, the average image size for a 450*250 image is around 2K
 Can output to a file or directly to an HTTP stream
@@ -31,10 +28,10 @@ Supports several plot types eg. bars, lines, dots, areas, step, impulse
 Supports multiple series plots on the same image
 Supports automatic scaling of plot area by axis labels size
 
-[h4]An example plot[/h4]
+[h3]An example plot[/h3]
 [[Image:chart.png]]
 
-[h4]Basic usage[/h4]
+[h3]Basic usage[/h3]
 From your controller
 [code] $params = array('width' => 450, 'height' => 250, 'margin' => 15, 'backgroundColor' => '#eeeeee');
 $this->load->library('chart', $params);[/code]
@@ -64,10 +61,10 @@ From your Controller function
   $this->load->view('graph');
 }[/code]
 
-[h4]Demo and Documentation[/h4]
+[h3]Demo and Documentation[/h3]
 There is an online demo available at [url=http://bleakview.orgfree.com/]Panaci[/url]
 
-[h4]Download[/h4]
+[h3]Download[/h3]
 A download is available from here [url=http://bleakview.orgfree.com/]Panaci[/url]
 
 The file contains everything you need, including documentation and examples.
