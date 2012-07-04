@@ -423,7 +423,7 @@ if(typeof CJAX != 'undefined') {
 <h3>Jquery</h3>
 The Ajax Framework is  already configured to automatically detect any Jquery request through the complete() function callback in Jquery Ajax. So you do not need to do any extra steps if your request originated from the framework or from Jquery.
 
-[h3]Creating AJAX Framework (4.2+) Plugins[/h3]
+[h2]Creating AJAX Framework (4.2+) Plugins[/h2]
 
 A whole plugin API section would be nice, but in the mean time here are some insights on how to create plugin. 
 
