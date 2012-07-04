@@ -9,3 +9,5 @@ Currently, it will display the [b]userdata[/b], and [b]session data[/b] separate
 Again, this was just for my purposes, just found it useful so I thought I'd upload it. Just drop the 'Profiler.php' file into your [b]application/libraries[/b] folder and add the language-file lines to language/english/profiler_lang.php
 
 I hope it works ok :-S
+
+[[File:session_profiler.zip]]
