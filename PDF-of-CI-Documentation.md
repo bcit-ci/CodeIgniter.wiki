@@ -5,3 +5,5 @@
 [url=http://www.pixelsandcode.net/ci/CI_161_PDF_Docs.zip]http://www.pixelsandcode.net/ci/CI_161_PDF_Docs.zip[/url]
   
 [color=red]NOTE: This PDF is strictly for CI 1.6.1.[/color]
+
+[color=red][b]The link above does not seem to be valid anymore, as of 2008-04-28 07:50 AM EST[/b][/color]
