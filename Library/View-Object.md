@@ -92,19 +92,19 @@ class View
 Example using the View Object in a Controller:
 [code]
 
-$this->load->library('view');    // or autoload
+$this->load->library('view');       // or autoload
 
 $this->view->layout = 'admin/layout';
 
 $this->view->data(array(            // set the view data
     'privileges' => $privileges,
-    'catcode'    => -1,                // default value no category menu
-    'page'    => $page,        
+    'catcode'    => -1,             // default value no category menu
+    'page'       => $page,        
 ));
 
 $this->view->load(array(            // load the page partials
     'header'     => 'header',    
-    'menu'          => 'menu',
+    'menu'       => 'menu',
     'content'    => 'admin/'.$page, 
     'footer'     => 'footer',
 ));
