@@ -1,7 +1,7 @@
 With this modification on DMZ class you will be able to use Modular Separation with DMZ
 
 Topic for discusion:
-http://codeigniter.com/forums/viewthread/154339/
+http://codeigniter.com/forums/viewthread/154350/
 
 Tested on:
 [Modular Extensions - HMVC] 5.2.31 (http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/)
