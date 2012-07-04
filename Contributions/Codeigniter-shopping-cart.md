@@ -1,10 +1,10 @@
 [h3]Wiki Categories[/h3]
 [[Category:Contributions::Applications::E-Commerce]]
-<img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" class="alignleft size-full wp-image-1796" />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.
+<img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left;" />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.
 
 <a href="http://sourceforge.net/donate/index.php?group_id=314447"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>
-<div class="clearboth"></div>
-<h5>How to install</h5>
+
+<h3>How to install</h3>
 
 
 If you are installing Kaimono Kago on your laptop/desktop, you need XAMPP,  WAMP or PHP/Apache installed on your computer. 
