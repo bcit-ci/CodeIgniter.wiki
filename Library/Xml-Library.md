@@ -2,10 +2,17 @@
 
 The XML library is an XML parser. It currently has limited features, and is more of a helper library.
 
+[b]Updates:[/b]
+
+2006-11-06:
+ * Allow better recursion, at the cost of increasing depth of all elements
+ * Add attributes for all non-bottom depth tags
+
 [b]Features:[/b]
 
 - XML file loading
 - XML -> array parsing
+- Attribute parsing of all non-bottom tags
 - written for PHP5 ([b]not[/b] PHP4 compatible)
 
 [b]Example Usage:[/b]
