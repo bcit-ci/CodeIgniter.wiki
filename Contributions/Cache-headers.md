@@ -57,6 +57,7 @@ We can now remove:
 
 [b]Lines 103 and 104[/b]
 
-[code]* Note:  If a file is cached, headers will not be sent.  We need to figure out
+[code]/*
+* Note:  If a file is cached, headers will not be sent.  We need to figure out
 * how to permit header data to be saved with the cache data...
-[/code]
+*/[/code]
