@@ -190,9 +190,18 @@ class MY_Lang extends CI_Lang {
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
-// CodeIgniter i18n library by Jérôme Jaglale
+// Originaly CodeIgniter i18n library by Jérôme Jaglale
 // http://maestric.com/en/doc/php/codeigniter_i18n
-// version 6 - April 20, 2009
+//modification by Yeb Reitsma
+
+/* 
+in case you use it with the HMVC modular extention
+uncomment this and remove the other lines
+load the MX_Loader class */
+//require APPPATH."third_party/MX/Config.php";
+
+//class MY_Config extends MX_Config {
+ 
 
 class MY_Config extends CI_Config {
 
@@ -206,18 +215,18 @@ class MY_Config extends CI_Config {
         if (function_exists('get_instance'))        
         {
             $CI =& get_instance();
-            $uri = $CI->lang->localized($uri);
-            $uri = substr($uri, 2);            
+            $uri = $CI->lang->localized($uri);            
         }
 
         return parent::site_url($uri);
     }
         
 }
+
 // END MY_Config Class
 
 /* End of file MY_Config.php */
-/* Location: ./application/libraries/MY_Config.php */
+/* Location: ./application/core/MY_Config.php */ 
 [/code]
 
 
