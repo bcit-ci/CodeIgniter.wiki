@@ -1,3 +1,7 @@
+[b]Quickstart[/b] - [url=/wiki/Applications]Applications[/url] > [url=/wiki/Helpers]Helpers[/url] > [url=/wiki/Languages]Languages[/url] > [url=/wiki/Libraries]Libraries[/url] > [url=/wiki/Modifications]Modifications[/url] > [url=/wiki/Plugins]Plugins[/url] > [url=/wiki/Miscellaneous]Miscellaneous[/url]
+
+
+[h3]Welcome![/h3]
 Welcome to the CodeIgniter Wiki!
 
 Search, browse, add, subscribe to the feeds; the wiki is yours to use to add to your own knowledge and share your knowledge with others!
