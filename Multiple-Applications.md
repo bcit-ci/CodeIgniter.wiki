@@ -113,3 +113,5 @@ This lets you download and drop in a new CodeIgniter_x.x.x without disturbing an
 One last step:
 You have to edit ../your_application/config/config.php and change $config['index_page'] = "your_application_index.php"
 If you do not do it, links will be wrong on your scaffolded pages.
+
+[url=http://www.ukulc.com]Translater[/url]
