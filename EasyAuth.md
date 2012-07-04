@@ -1,0 +1,1 @@
+Here is a very simple authentication library for the framework Code Igniter. It uses a MySQL database table 'users' to authenticate against. You can find some basic <a href='http://joedesigns.com/labs/EasyAuth/' target='new'>documentation</a> on this library here.
