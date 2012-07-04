@@ -35,7 +35,7 @@ You must have a view [b]'welcome/index.php'[/b], or setup in the controller the 
 
 In the first case you must have. Basicly, your view can contain everything, even load other templates.
 
-The TTemplate library must be placed in the config/autoload.php, $autoload['libraries'] array.
+The TTemplate library must be placed in the [b]config/autoload.php[/b], [b]$autoload['libraries'][/b] array.
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
