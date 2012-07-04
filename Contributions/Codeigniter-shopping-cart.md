@@ -49,7 +49,7 @@ I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for t
 
 <h2>Download</h2>
 
-I will add download to wiki upload files soon.
+http://www.box.net/shared/8svdaaay28
 
 <h2>Back-end</h2>
 <p>http://127.0.0.1/codeigniter_shopping/index.php/welcome/verify</p>
