@@ -285,7 +285,7 @@ $ajax->warning($hello);
 
 You cannot use more than one message API at the same time because the next message will remove the previous, and you will not be able to see them, except the last one.
 
-Cjax has a handy function that allows you to by pass this behavior, tha wait() function. You may call wait() each time one of them is fired as follow:
+Cjax has a handy function that allows you to by pass this behavior, the wait() function. You may call wait() each time one of them is fired as follow:
 [code]
 $ajax->success($hello);
 
@@ -304,6 +304,29 @@ $ajax->warning($hello);
 
 You will be able to see each one of the message for three seconds. There is no real world use for this, but it is a demonstration of the usage of timeouts. You may use timeouts for most API functions within the framework.
 
+<h2>Submt Ajax Form</h2>
+
+To Submit Ajax form is quite simple and straight forward.
+
+First have your HTML form ready.
+
+In your view or controller, then you do this:
+
+[code]
+//(5.0-RC1+)
+$ajax->button_id = $ajax->form('ajax.php?form/submit'); 
+[/code]
+
+"button_id", is the DOM HTML id of your submit button inside your HTML form. You may use an image or a link or a submit button to submit.
+
+As per the example above, indicates you would need to create a controller file application/response/form.php, and a class 'form', then a function submit.
+
+You may access the values of the form through $_REQUEST, or $_POST, you may also access your form values in the controllers parameters if you use a,b,c,d,e,f etc in your form fields ids. 
+
+Before 5.0-RC1, this is how you would accomplish this:
+[code]
+$ajax->Exec&#40;'button_id', $ajax->form('ajax.php?form/submit','form_id'&#41;); 
+[/code]
 
 
 <h2>Recursive Ajax Requests</h2>
