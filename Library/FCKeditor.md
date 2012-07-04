@@ -101,7 +101,7 @@ class Fckeditor
 [/code]
 
 This is BaseBath that worked for my setup. You can choose a "Basic" or "Default" for different toolbars.
-You can edit the apperance and many other things in fckconfig.js
+You can edit the appearance and many other things in fckconfig.js
 
 5)  This is how you can retreive the POST var after submitting
 
