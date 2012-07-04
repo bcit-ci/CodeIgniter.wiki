@@ -1,5 +1,5 @@
 [[Category:Contributions::Applications::Database]]
-[h3][color=red]Attention: [url=http://cimyadmin.net/wiki/Download/] Essential Release 1.0b2.1.8[/url] is out. (Aug 10th, 2008, 12:00AM)[/color][/h3]
+[h3][color=green]Attention: [url=http://cimyadmin.net/wiki/Download/] Essential Release 1.0b2.2.0[/url] is out. (Apr 9th, 2009, 5:25PM)[/color][/h3]
 
 [h3]Developmental replacement for PHPMyAdmin built on the Code Igniter Framework.[/h3]
 
