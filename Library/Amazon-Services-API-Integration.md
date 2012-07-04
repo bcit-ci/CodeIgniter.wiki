@@ -1,3 +1,5 @@
+[[Category:Library::External]
+
 <h3>Introduction</h3>
 This article is intended to help those looking to integrate their applications with Amazon's API.  Specifically, you could use this to search books, videos, and other products from Amazon's database and display them within your application.  It is also possible to integrate the items with an Amazon store attached to your account, however, this feature is not currently included in the code below.
 
