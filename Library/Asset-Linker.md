@@ -1,4 +1,5 @@
-<b>STILL UNDER DEVELOPMENT, TESTING FINAL SOLUTION</b>
+[[Category:Libraries]]
+[b]STILL UNDER DEVELOPMENT, TESTING FINAL SOLUTION[/b]
 
 Asset Linker is a library specifically to help with storage of css/js files and the loading of them.
 
