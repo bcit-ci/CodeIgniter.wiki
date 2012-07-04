@@ -72,6 +72,8 @@ In the controller return the result whit an echo, in this echo you print a tag <
     } 
 [/code]
 
+ echo "<li>id ."\")'>".$row->ciudad."</li>"; this the echo complete.. for any reason in the [code] dont appear fine
+
 Necessary use (\"" and "\") if the return is a string, for handled the white spaces in javascript.. example "house here"
 
 
