@@ -14,12 +14,12 @@ Check the comments in file or the accompanying html manual on how to use the mod
 
 <h3>Download</h3>
 <br />
-[[File:MPTtree_0_1_5.zip]]
+[[File:MPTtree_0_1_6.zip]]
 
 <b>Thread:</b> http://codeigniter.com/forums/viewthread/72706/
 
 <h3>Author</h3>
-Martin Wernstahl <m4rw3r at gmail dot com>
+Martin Wernstahl &lt;m4rw3r at gmail dot com&gt;
 
 <h3>License</h3>
 
@@ -27,8 +27,18 @@ MPTtree is licensed under LGPL
 
 <h3>Change Log</h3>
 
+<h4>Version 0.1.6</h4>
+Release Date: March 22, 2008
+
+Added <dfn>tree2array()</dfn></li>
+Added <dfn>get_descendants_wlevel()</dfn></li>
+Added <dfn>has_children()</dfn></li>
+Added <dfn>has_children()</dfn> to ORM object</li>
+Added command swith to get_descendants() to make it call get_descendants_wlevel() instead, thus returning a level column
+get_ORM() can now also accept a path (string or array doesn't matter) to the node which to load.
+
 <h4>Version 0.1.5</h4>
-Release Date: March 13, 2008</p>
+Release Date: March 13, 2008
 
 Introducing an ORM wrapper for MPTtree
 Added a MPTtreeIterator, to iterate over descendants in the tree
