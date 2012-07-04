@@ -182,3 +182,5 @@ Plugin to Geo locate users based on IP
     
 ?&gt;
 [/code]
+
+[[Category:Contributions::Plugins::Miscallenous]]
