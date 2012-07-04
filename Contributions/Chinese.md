@@ -7,7 +7,7 @@
 
 [b]User Guide translations[/b]
 [quote]
-None available.
+[url=http://codeigniter.org.cn/user_guide]http://codeigniter.org.cn/user_guide[/url] CodeIgniter Chinese User Guide
 [/quote]
 
 [[Category:Contributions::Languages]]
