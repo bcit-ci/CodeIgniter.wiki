@@ -26,6 +26,13 @@ CREATE TABLE IF NOT EXISTS `users_roles` (
   PRIMARY KEY (`id`)
 ) ENGINE=MyISAM  DEFAULT CHARSET=latin1 AUTO_INCREMENT=6 ;
 
+INSERT INTO `users_roles` (`id`, `name`) VALUES
+(1, 'Board of Directors'),
+(2, 'President'),
+(3, 'Vice President'),
+(4, 'Director'),
+(5, 'Manager');
+
 CREATE TABLE IF NOT EXISTS `users_tv_shows` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(128) DEFAULT NULL,
