@@ -6,7 +6,7 @@ This library assumes that you have some prior knowledge of the PayPal API. More 
 
 It should be noted that this library isn't the magic answer to your PayPal solution, you will need to be comfortable with PHP, CI and the PayPal API!
 
-[h3]Contents[h3]
+[h3]Contents[/h3]
 
 This package consists of the following files
 
