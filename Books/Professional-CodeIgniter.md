@@ -25,5 +25,8 @@ I will not recommend that book to anyone, even not to beginners. Instead it woul
 
 Christophe.
 
+[h3]Buggy code, Boring book[/h3]
+Even I won't recommend this to anyone. Code has a lot of bugs, and readability sucks.
+
 [h3]Reviews on external Websites[/h3]
 [url=http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452]Amazon[/url]
