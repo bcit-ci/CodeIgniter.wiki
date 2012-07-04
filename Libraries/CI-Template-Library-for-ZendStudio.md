@@ -26,3 +26,4 @@ I'm expect for your suggestions.
 
 Ideas:
 - include the most common helper functions (probably su for site_url(), bu for base_url(), anc for anchor(), ...)
+- shorten some of the names (ciconfig could be ciconf, cicontroller could be cicont, etc.) since programmers are lazy (especially framework users ;-))
