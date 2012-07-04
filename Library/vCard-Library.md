@@ -1,5 +1,7 @@
 [[Category:Library::Export vCard Data]]
 
+[link]http://codeigniter.com/wiki/File:vcard1.0.zip/[/link]
+
 The PHP vCard Class Library (applications/libraries/Vcard.php):
 
 [code]
