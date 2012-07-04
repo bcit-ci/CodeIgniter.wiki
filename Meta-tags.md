@@ -147,7 +147,6 @@ class Meta_tags {
      */
     function set_meta_tag($name, $content)
     {
-        $this->unset_meta_tag($name);
         $this->tags->$name = $content;
     }
     
