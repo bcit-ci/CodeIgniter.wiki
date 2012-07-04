@@ -1,4 +1,4 @@
-[[Category:Helpers]]
+[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Forms]]
 
 The form helper provided with CodeIgniter is a good idea to help view creators in managing forms ; for example, the form_dropdown() function is really time and code length improving, but some function prototypes don't suit me. I hope this new helper will be useful to you as it was for me. I first created it with PHP5 notations, but I revised my jugement to make it PHP4 compatible and share it.
 
@@ -116,19 +116,16 @@ To avoid id conflicts, you may want to distinguish ids from form names, but it's
 [code]Form($prefix = '')[/code]
 
 For example, this:
-[code]
-$form = new Form('create_');
+[code]$form = new Form('create_');
 ...
 $form->open('user/create', true, 'form', true);
 [/code]
 will generate
 [code]
-&lt;form method="post" action="http://your.site-url.com/user/create" name="form" id="create_form"&gt;
-[/code]
+&lt;form method="post" action="http://your.site-url.com/user/create" name="form" id="create_form"&gt;[/code]
 
 [h3]The complete class[/h3]
-[code]
-&lt;?php
+[code]&lt;?php
 
 /**
  * The Form class is an alternative to the CI provided form helper, in an
@@ -596,27 +593,18 @@ class Form {
     }
 
 }
-?&gt;
-[/code]
-
-
-[h3] A little modification for supporting multiple selection in listbox() [/h3]
-
-[i][b]riri[/b]: this section could be removed as I integrated your modification ;-)[/i]
-
-[code]
-// After modification ...
+?&gt;[/code]
+[h3]A little modification for supporting multiple selection in listbox()[/h3]
+[b]riri[/b]:[em]this section could be removed as I integrated your modification ;-)[/em]
+[code]// After modification ...
 // $default_selected_array will make option A and C to be selected as default.
 $options = array ( 1=> "option A", 2 => "option B", 3 => "option C");
 $default_selected_array = array (1, 3);  // maybe comes from some db querying results
 
-$form->listbox('example', $options, -1, $default_selected);
-[/code]
+$form->listbox('example', $options, -1, $default_selected);[/code]
 
 [h4] _input_set() [/h4]
-[code]
-
-    function _input_set($should, $have, $put) {     
+[code]    function _input_set($should, $have, $put) {     
         //------------------
         if (is_array($have)) {
             $have = in_array($should, $have);   // exam if value exists in array $should
@@ -626,14 +614,10 @@ $form->listbox('example', $options, -1, $default_selected);
             $have = ($have === $should);
         }
         return ($have) ? ' ' . $put . '="' . $put . '"' : '';
-    }
+    }[/code]
 
-[/code]
-
-[h4] function listbox() [/h4]
-[code]
-
-    function listbox($name = '', $options = array(), $size = -1, $selected = '', $attributes = null, $id = false, $append = true) {
+[h4]listbox()[/h4]
+[code]    function listbox($name = '', $options = array(), $size = -1, $selected = '', $attributes = null, $id = false, $append = true) {
         if (!(is_array($attributes))) {
             $attributes = array();
         }
@@ -649,6 +633,4 @@ $form->listbox('example', $options, -1, $default_selected);
         }
         //------------------
         return $this->dropdown($name, $options, $selected, $attributes, $id, $append);
-    }
-
-[/code]
+    }[/code]
