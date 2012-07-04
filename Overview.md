@@ -1,5 +1,4 @@
-<span>Hm</span>
-[style=codeblock left" style="display:block;width:60%" id=""></span> <a href="#">hm</a> <span class="]
+[style=codeblock left" style="display:block;width:60%" id="]
 Libraries
 [[Library1]]
 [[Library2]]
