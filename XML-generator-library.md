@@ -1,4 +1,5 @@
 By [url=http://codeigniter.com/forums/member/57801/]JoostV[/url]
+Forum thread [url=http://codeigniter.com/forums/viewthread/108264/]http://codeigniter.com/forums/viewthread/108264/[/url]
 
 This is a very easy to use XML writer library I developed to write XLM for communication with a Flash app. But it can be used to generate any well-formed XML document. Thought I’d share. Any comments welcome, of course smile
 
