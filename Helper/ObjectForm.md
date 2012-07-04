@@ -17,6 +17,10 @@ Then you can use the public methods, which are for most of them equivalents to t
 
 The second big difference is that its methods don't have the double [i]list of parameters/one array[/i] syntax. The second one isn't useful for me (it may be for you of course :-)).
 
+[h3]Changelog[/h3]
+Dates are in iso format so no ambiguity ;-) (I'm french, my natural format is dd/mm/yyyy)
+20070227 - integrated [b]foxzgerald[/b]'s update for multiple selection on listbox
+
 [h3]Methods list[/h3]
 
 [h4]open()[/h4]
@@ -122,7 +126,7 @@ will generate
 &lt;form method="post" action="http://your.site-url.com/user/create" name="form" id="create_form"&gt;
 [/code]
 
-[h3]The complte class[/h3]
+[h3]The complete class[/h3]
 [code]
 &lt;?php
 
@@ -388,7 +392,7 @@ class Form {
      * @param string name input name attribute
      * @param array options array of defined options
      * @param integer size number of displayed items (defaults to all)
-     * @param string selected the value that should be selected
+     * @param string selected the value that should be selected, or an array of for multiple selections
      * @param mixed id input id attribute (see _make_id())
      * @param array attributes additional attributes in an associative array
      * @param mixed append things to append after the element (see _make_append())
@@ -405,6 +409,9 @@ class Form {
         if (!array_key_exists('size', $attributes)) {
             $attributes['size'] = $size;
         }
+    if (is_array($selected) && !array_key_exists('multiple', $attributes)) {
+        $attributes['multiple'] = 'multiple';
+    }
         return $this->dropdown($name, $options, $selected, $id, $attributes, $append);
     }
 
@@ -546,6 +553,9 @@ class Form {
      */
     function _input_set($should, $have, $put) {
 
+    if (is_array($have)) {
+        $have = in_array($should, $have);
+    }
         if (!is_bool($have)) {
             $have = ($have === $should);
         }
@@ -591,6 +601,8 @@ class Form {
 
 
 [h3] A little modification for supporting multiple selection in listbox() [/h3]
+
+[i][b]riri[/b]: this section could be removed as I integrated your modification ;-)[/i]
 
 [code]
 // After modification ...
