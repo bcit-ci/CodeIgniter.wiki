@@ -9,7 +9,7 @@ Tested on:
 
 
 
-[b]HMVC for DMZ Modular Separation 0.2[/b]
+[b]HMVC for DMZ Modular Separation 0.3[/b]
 
 By now I only change the way DMZ load the classes with native php 5 autoloader
 1. Replace this:
@@ -147,6 +147,21 @@ By now I only change the way DMZ load the classes with native php 5 autoloader
         }
     }
 [/code]
+
+
+For HTMLForm extesion find the default form template on view:
+Add this: (application\datamapper\htmlform.php)
+[code]
+        $this->form_template = ($object->using_module) ? '../../../views/' . substr($this->form_template, 3) : $this->form_template;
+        $this->row_template = ($object->using_module) ? '../../../views/' . substr($this->row_template, 3) : $this->row_template;
+[/code]
+
+After:
+[code]
+    function render_form($object, $fields, $url = '', $options = array(), $template = NULL, $row_template = NULL)
+    {
+[/code]
+
 
 
 text: [[Category:DMZ Extensions]]
