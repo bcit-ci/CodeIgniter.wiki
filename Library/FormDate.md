@@ -5,7 +5,7 @@ FormDate is a class that creates select and option tags for date and time elemen
 
 [h3]Installation[/h3]
 
-Download & unzip [url=http://lab.rotsen.be/php/ci/formdate010.php.zip]formdate.php[/url] and put it in your apps scripts folder.
+Download & unzip [url=http://lab.rotsen.be/php/ci/formdate010.zip]formdate.php[/url] and put it in your apps scripts folder.
 
 [h3]Example[/h3]
 
