@@ -162,6 +162,6 @@ require_once "Swift/Connection/SMTP.php";
 10) HAPPY CODING!
 [/h3]
 
-[[Category:Libraries::Email]]
+[[Category:Libraries::E-mail]]
 
-[[Category:Contributions::Libraries::Mail]]
+[[Category:Contributions::Libraries::E-Mail]]
