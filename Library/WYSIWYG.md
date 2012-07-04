@@ -9,7 +9,7 @@
 [code]
 htdocs
 |-----CodeIgniter
-         |------[b]xinha[/b]
+         |------xinha
          |------system
                    |------- controllers
                    |-------- etc
