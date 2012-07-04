@@ -8,7 +8,7 @@ TODO: please contribute to complete this wiki.
 
 <h2>Error Handling</h2>
 
-The examples in the user guide enable database debugging. In this mode, database errors are handled by CodeIgniter and error are displayed. Generally this is not what you want in a production site. To disable debuggin change the following line in config/database.php file:
+The examples in the user guide enable database debugging. In this mode, database errors are handled by CodeIgniter, so you cannot control the output (errors generate messages). Generally this is not what you want in a production site. To disable debuggin change the following line in config/database.php file:
 
 [code] $db['default']['db_debug'] = TRUE;[/code]
 
@@ -27,3 +27,5 @@ if ($this->USER->insert($id, $name, $password) === FALSE) {
 [/pre]
 
 See: http://codeigniter.com/forums/viewthread/49739/#243753
+
+[[Category:Databases]]
