@@ -36,7 +36,6 @@ class Blog extends Controller {
         return $some_data;    //return CAN be used if needed.
     }
 }
-?&gt;
 [/code]
 [h3]The following is general information and not related to Modular Extensions[/h3]
 [b]Q: How can I make a difference between the front-end and the back-end (admin) of my web application?[/b]
