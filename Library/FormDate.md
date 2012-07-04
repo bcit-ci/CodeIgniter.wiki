@@ -7,7 +7,7 @@ FormDate is a class that creates select and option tags for date and time elemen
 [h3]Installation[/h3]
 
 • Code Igniter version 1.5 or newer required.
-• [url=http://lab.rotsen.be/php/ci/formdate015.zip]Download & unzip formdate[/url].
+• [url=http://lab.rotsen.be/php/ci/formdate016.zip]Download & unzip formdate[/url].
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
 [h3]Example[/h3]
@@ -58,28 +58,32 @@ function valid_date()
 
 [h3]Release History[/h3]
 
-Version 0.10 (14/06/2006)
+Version 0.10 (14 June 2006)
 
 • Initial test release
 
-Version 0.11 (17/06/2006)
+Version 0.11 (17 June 2006)
 
 • Added config prefix
 
-Version 0.12 (26/10/2006)
+Version 0.12 (26 October 2006)
 
 • Fixed hour, minute and second selection bugs (reported by Maciej Kus)
 • Converted to a library since scripts are deprecated since CI 1.4.
 
-Version 0.13 (03/04/2007)
+Version 0.13 (3 April 2007)
 
 • Added day argument value of 1 to mktime() function in selectMonth() method. This fixes wrong double month option elements.
 • Added config option to display blank value for day, month and year select elements.
 
-Version 0.15 (04/04/2007)
+Version 0.15 (4 April 2007)
 
 • Blank value is always first element in dropdown list.
 • Auto select blank element instead of current date when blank option setted.
 • Added blank value for hour, minute, second and meridian
 • phpDocumentor style comments
 • Deprecated init file.
+
+Version 0.16 (4 May 2007)
+
+• Removed default values for referenced arguments because they are not supported under PHP4.
