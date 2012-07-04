@@ -10,9 +10,9 @@ Original Code Author : hatena Japan,
 Here are the following things need to be done in order to integrating PHPlot with CI:
 
 1) Download PHPlot source packages from official site,extract the downloaded file
-2) Create new folder for example named graph, place under libraries folder of CI Installation.
-3) put the extracted files on the new directory(graph). The files are phplot.php, phplot_data.php, rgb.inc.php
-4) Create the new file named graph.php , with the following contents :
+2) Create new folder for example named graph, place in under libraries folder of CI Installation.
+3) put the extracted files in the new directory(graph). The files are phplot.php, phplot_data.php, rgb.inc.php
+4) Create the new file named graph.php place in libraries directory , with the following contents :
 
 <b>graph.php</b>
 [code]
