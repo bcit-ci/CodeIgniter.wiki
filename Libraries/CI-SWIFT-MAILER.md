@@ -2,14 +2,7 @@ Well I wanted to call this library/plugin Freak_Swift_Mailer, but then... somebo
 
 Anyway, this is my solution for using SWIFT MAILER library with CI.
 
-The attached files use SWIFT MAILER 2.1.17, but soon I'll upgrade the package in order to use version 3.0.1.
-
-[b]The attached  package uses SWIFT MAILER for PHP5[/b], but have a look at the files structure and substitute the files in the plugin, and in the my_classes folder with the version (PHP4 or PHP5) you wanna use.
--------------------------------------------------------------------------------------------------------------------
-
-[[File:CI_SWIFT_MAILER_1.0.zip]]
-
--------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------
 
 [b]RESOURCES:[/b]
 
@@ -47,18 +40,91 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 -------------------------------------------------------------------------------
 [/b]
 
-1) unzip CI_SWIFT_MAILER.zip in a local folder
+1) download SWIFT MAILER from [url=http://www.swiftmailer.org/]SWIFT MAILER website[/url] 
+    (choose PHP4 or PHP5 version according to your needs)
 
-2) copy the files INSIDE the folder CI_SWIFT_MAILER in your CodeIgniter
+2) unzip Swift-X.0.X-phpX.zip in a local folder
+
+3) create a folder called [b]my_classe[/b] in your [b]system/application[/b] directory
+
+4) copy the files [b]INSIDE[/b] the folder [b]Swift-X.0.X-phpX/lib/[/b] in your CodeIgniter
  installation directory
 
-3) check out the official [url=http://www.swiftmailer.org/]SWIFT MAILER website[/url] 
-   for updates, examples etc
+5) enable hooks in your [b]application/config/config.php[/b] file
+[code]
+/*
+|--------------------------------------------------------------------------
+| Enable/Disable System Hooks
+|--------------------------------------------------------------------------
+|
+| If you would like to use the "hooks" feature you must enable it by
+| setting this variable to TRUE (boolean).  See the user guide for details.
+|
+*/
+$config['enable_hooks'] = TRUE;
+[/code]
 
--------------------------------------------------------------------------------------------------------------------
+6) add the following lines in [b]application/config/config.php[/b]
+[code]
+$hook['pre_controller'][] = array(
+                                'class'    => 'MyClasses',
+                                'function' => 'index',
+                                'filename' => 'MyClasses.php',
+                                'filepath' => 'hooks'
+                                );
+[/code]
 
-[[File:CI_SWIFT_MAILER_1.0.zip]]
+7) build a controller to test that every works fine ([url=http://www.swiftmailer.org/wikidocs/v3/basic]example taken here[/url])
+[code]
+&lt;?php
+class Mail extends Controller 
+{
+    function Mail()
+    {
+        parent::Controller();
+        
+    }
+    
+    function index()
+    {
+        //Load in the files we'll need
+        require_once "Swift.php";
+        require_once "Swift/Connection/SMTP.php";
+         
+        //Start Swift
+        $swift =& new Swift(new Swift_Connection_SMTP("your.smtp.com"));
+         
+        //Create the message
+        $message =& new Swift_Message("My subject", "My body");
+         
+        //Now check if Swift actually sends it
+        if ($swift->send($message, "recipient@email.com", "sender@email.com")) echo "Sent";
+        else echo "Failed";
+    }
+}
 
--------------------------------------------------------------------------------------------------------------------
+?&gt;
+[code]
+
+8) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
+
+[b]IMPORTANT NOTICE: [/b]
+use the examples in the documentation, but change
+[code]
+//Load in the files we'll need
+require_once "lib/Swift.php";
+require_once "lib/Swift/Connection/SMTP.php";
+[/code]
+
+to 
+
+[code]
+//Load in the files we'll need
+require_once "Swift.php";
+require_once "Swift/Connection/SMTP.php";
+[/code]
+
+9) HAPPY CODING!
+
 [[Category:Libraries::Email]]
 [[Category:Plugin::Swift Mailer]]
