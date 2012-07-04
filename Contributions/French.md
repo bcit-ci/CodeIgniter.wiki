@@ -15,7 +15,7 @@ Version 1.7.2 same as Version 1.7.1
 
 [b]User Guide translations[/b]
 [quote]
-None available.
+[url=http://www.codeigniter.fr/]French community & translation (in progress)[/url]
 [/quote]
 
 [[Category:Contributions::Languages]]
