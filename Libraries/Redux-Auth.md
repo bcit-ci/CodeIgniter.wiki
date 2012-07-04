@@ -13,3 +13,5 @@ Redux Authentication is a great CodeIgniter Auth library. It's light, easy to us
 
 [h3]Link[/h3]
 [url=http://code.google.com/p/reduxauth/]Redux@GoogleCode[/url]
+
+[[Category:Contributions::Libraries::Authentication]]
