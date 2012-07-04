@@ -1,7 +1,7 @@
 [[:Category:One::Two]]
 [[:Category:One::Two::Three]]
 
-[[Danish:Getting Started]]
+[style=codeblock]STrng[/style]
 
 [[Page title]]
 
