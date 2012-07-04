@@ -178,7 +178,7 @@ if (isset($pagination)):
         if ($page==$link){
           echo '   &lt;span class="currentpage"&gt;'.$page.'&lt;/span&gt; ';
         } else {
-          echo '   &lt;a href="'.$link.'"&gt;',$page,'&lt;/a&gt; ';
+          echo '   &lt;a href="'.$link.'"&gt;'.$page.'&lt;/a&gt; ';
         }
       }
       if ($pagination['next']!=''){
