@@ -123,8 +123,7 @@ This library extends the Email library, adds the ability to take images and add 
 Library: [url=http://codeigniter.com/wiki/CI_SWIFT_MAILER/] CI SWIFT MAILER [/url]
 A solution for using SWIFT MAILER library with CI.
 
-Library: 
-[url=http://codeigniter.com/wiki/Alternate_Pagination_class/] Alternate Pagination Library [/url]
+Library: [url=http://codeigniter.com/wiki/Alternate_Pagination_class/] Alternate Pagination Library [/url]
 An Alternate CI Pagination Library. This alternate pagination lib (Requires PHP5) uses page numbers in the URI as opposed to the offsets used by the stock class. Where the default CI class returns a html string, this class returns an array to be formatted by your own templates or views. 
 
 Library: [url=http://codeigniter.com/wiki/Digg_Style_Pagination/] Digg Style Pagination Library [/url]
