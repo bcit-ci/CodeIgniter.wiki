@@ -1,8 +1,10 @@
 [[Category:Single CI for Multiple sites]]
+
 Okey you want one CI system and multiple sites with it or multiple subdomains and thats also with different/same applications .. heres how to do that...
 take this naming convention:
+[code]
 [root]=http://www.yoursite.com or http://localhost or http://localhost/trysite
-
+[/code]
 
 make some folders as follows
 1- [root]/CommonCI : here you copy all system folder's content here. can remove application folder from here
