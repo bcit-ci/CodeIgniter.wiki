@@ -14,16 +14,17 @@
 - One to One, One to Many, and Many to Many relations fully supported.<br />
 </p>
 
-
 <h2>Downloading, Installing and Using DataMapper</h2>
 
 <p>DataMapper is fully documented with instructions on how to get your CodeIgniter installation setup with DataMapper and how you can actually use it.</p>
-<br />
-<p><a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
-<p><a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
+<p>&nbsp;</p>
+<p>- <a href="http://stensi.com/datamapper">DataMapper User Guide</a></p>
+<p>- <a href="http://stensi.com/datamapper/pages/download.html">DataMapper Source Files</a></p>
 
-<br />
+<p>&nbsp;</p>
 
 <p>Created by <a href="http://codeigniter.com/forums/member/66997/">stensi</a> of <a href="http://stensi.com">stensi.com</a></p>
+
+<p>&nbsp;</p>
 
 [[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]]
