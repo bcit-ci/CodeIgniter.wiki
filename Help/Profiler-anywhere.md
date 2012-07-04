@@ -23,10 +23,7 @@ $this->load->view('blank');
 
 #anywhere you like in your view file:
 // view/blank.php
-if(isset($this->profiler)){
-    $p = $this->profiler->run();
-    print($p);
-}
+if(isset($this->profiler)){print($this->profiler->run());}
 [/code]
 Contact me: http://codeigniter.com/forums/member/41074/
 Forum: http://codeigniter.com/forums/viewthread/50997/
