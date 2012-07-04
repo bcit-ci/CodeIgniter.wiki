@@ -1,5 +1,5 @@
-Add a header and footer on every page
-
+Really simple: Add a header and footer on every page
+[code]
 //controller
 $this->load->helper('url');
 include('header.inc');
@@ -15,3 +15,4 @@ include('footer.inc');
 
 //footer.inc
 <div><span>Copyright Me 2009 -</span><span>Page rendered in {elapsed_time} seconds</span></div>
+[/code]
