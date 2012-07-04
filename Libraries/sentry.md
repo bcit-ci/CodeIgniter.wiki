@@ -35,4 +35,26 @@ The zip file contains the Sentry and the NativeSession library files.  If you wi
 
 [[File:sentry.zip]]
 
+[h3] Database [/h3]
+
+This is a sample MySQL database table for use with the Sentry system.
+
+[code]
+DROP TABLE IF EXISTS `user`;
+CREATE TABLE `user`
+(
+  `id` INTEGER NOT NULL AUTO_INCREMENT,
+  `user_name` VARCHAR(45) NOT NULL,
+  `password` VARCHAR(50) NOT NULL,
+  `email` VARCHAR(120) NOT NULL,
+  `activated` BOOLEAN NOT NULL DEFAULT false,
+  `activation_code` VARCHAR(50) NULL,
+  `forgotten_password_code` VARCHAR(50) NULL,
+  `last_visit` DATETIME NULL DEFAULT NULL,
+  `created` TIMESTAMP NOT NULL,
+  `modified` TIMESTAMP NOT NULL,
+  PRIMARY KEY (`id`)
+)Type=InnoDB;
+[/code]
+
 [[Category:Libraries]]
