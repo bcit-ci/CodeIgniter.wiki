@@ -1,9 +1,9 @@
-Porting Freetag to CI. This is a work in progress, so use at own risk. Please feel free to make any suggestions or bug fixes as needed, please also make notes at the bottom of the changes you've made (if you do, indeed make any).
+Porting Freetag to CI. This is a work in progress, so use at own risk. Please feel free to make any suggestions or bug fixes as needed. Please also make notes at the bottom of the changes you've made (if any).
 
 [code]
-&lt;?php
+&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
-/* This is a port of Freetag for use in CI. Original license into below... */
+/* This is a port of Freetag for use with CodeIgniter. Original license info below. */
 
 /**
 *  Gordon Luk's Freetag - Generalized Open Source Tagging and Folksonomy.
@@ -77,12 +77,6 @@ class Freetag {
     var $_MAX_TAG_LENGTH = 30;
 
     /**
-    * @access private
-    * @var string The file path to the installation of ADOdb used.
-    */
-    // var $_ADODB_DIR = 'adodb/';
-
-    /**
     * freetag
     *
     * Constructor for the freetag class.
@@ -98,21 +92,16 @@ class Freetag {
     * - MAX_TAG_LENGTH: maximum length of normalized tags in chars. [default: 30]
     *
     */
-    function Freetag() {
+    function Freetag($params = NULL) {
 
         $this->object =& get_instance();
         log_message('debug', "Freetag Class Initialized");
 
-        //$this->obj->load->library('database');
-
-    }
-
-    //added function for initialization options (originally part of the freetag() function) -- probably won't be needed
-    function freetag_options($options = NULL) {
+        //$this->object->load->library('database');
 
         $available_options = array('debug', 'table_prefix', 'normalize_tags', 'normalized_valid_chars', 'block_multiuser_tag_on_object', 'append_to_integer', 'MAX_TAG_LENGTH');
-        if (is_array($options)) {
-            foreach ($options as $key => $value) {
+        if (is_array($params)) {
+            foreach ($params as $key => $value) {
                 $this->debug_text("Option: $key");
 
                 if (in_array($key, $available_options) ) {
@@ -150,7 +139,7 @@ class Freetag {
             return false;
         }
         
-        $tag = $this->db->escape($tag);
+        $tag = $this->object->db->escape($tag);
 
         if(isset($tagger_id) && ($tagger_id > 0)) {
             $tagger_sql = "AND tagger_id = $tagger_id";
@@ -167,7 +156,7 @@ class Freetag {
         ORDER BY object_id ASC
         LIMIT $offset, $limit
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $retarr = array();
 
         foreach ($rs->result_array() as $row) {
@@ -197,7 +186,7 @@ class Freetag {
             return false;
         }
         
-        $tag = $this->db->escape($tag);
+        $tag = $this->object->db->escape($tag);
 
         if(isset($tagger_id) && ($tagger_id > 0)) {
             $tagger_sql = "AND tagger_id = $tagger_id";
@@ -213,7 +202,7 @@ class Freetag {
         $tagger_sql
         ORDER BY object_id ASC
         ";
-        $rs = $this->db->query($sql) or die("Error: $sql");
+        $rs = $this->object->db->query($sql);
         $retarr = array();
         foreach ($rs->result_array() as $row) {
             $retarr[] = $row['object_id'];
@@ -238,7 +227,7 @@ class Freetag {
         if (!isset($tagArray) || !is_array($tagArray)) {
             return false;
         }
-        //$db = &$this->db;
+        //$db = &$this->object->db;
         $retarr = array();
         if (count($tagArray) == 0) {
             return $retarr;
@@ -251,7 +240,7 @@ class Freetag {
         }
 
         foreach ($tagArray as $key => $value) {
-            $tagArray[$key] = $this->db->escape($value);
+            $tagArray[$key] = $this->object->db->escape($value);
         }
 
         $tagArray = array_unique($tagArray);
@@ -272,7 +261,7 @@ class Freetag {
         LIMIT $offset, $limit
         ";
         $this->debug_text("Tag combo: " . join("+", $tagArray) . " SQL: $sql");
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         foreach ($rs->result_array() as $row) {
             $retarr[] = $row['object_id'];
         }
@@ -316,7 +305,7 @@ class Freetag {
         ORDER BY object_id ASC
         LIMIT $offset, $limit
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $retarr = array();
         foreach ($rs->result_array() as $row) {
             $retarr[] = $row['object_id'];
@@ -371,7 +360,7 @@ class Freetag {
         ORDER BY id ASC
         $limit_sql
         ";
-        $rs = $this->db->query($sql) or die("Error: $sql");
+        $rs = $this->object->db->query($sql);
         $retarr = array();
         foreach ($rs->result_array() as $row) {
             $retarr[] = array(
@@ -401,7 +390,8 @@ class Freetag {
 
     function safe_tag($tagger_id, $object_id, $tag) {
         if(!isset($tagger_id)||!isset($object_id)||!isset($tag)) {
-            die("safe_tag argument missing");
+            show_error("Freetag: safe_tag argument missing");
+            // die("safe_tag argument missing");
             return false;
         }
         
@@ -413,8 +403,8 @@ class Freetag {
             $tag = preg_replace('/^([0-9]+)$/', "$1".$this->_append_to_integer, $tag);
         }
 
-        $normalized_tag = $this->db->escape($this->normalize_tag($tag));
-        $tag = $this->db->escape($tag);
+        $normalized_tag = $this->object->db->escape($this->normalize_tag($tag));
+        $tag = $this->object->db->escape($tag);
 
         $prefix = $this->_table_prefix;
 
@@ -436,8 +426,8 @@ class Freetag {
         AND object_id = $object_id
         AND tag = $normalized_tag
         ";
-        $rs = $this->db->query($sql);
-        $rs = $rs->result_array();
+        $rs = $this->object->db->query($sql);
+        $rs = $rs->row_array();
         if($rs['count'] > 0) {
             return true;
         }
@@ -446,7 +436,7 @@ class Freetag {
         FROM ".$prefix."freetags
         WHERE raw_tag = $tag
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         if($rs->num_rows() > 0) {
             $row = $rs->row_array();
             $tag_id = $row['id'];
@@ -454,8 +444,8 @@ class Freetag {
         else {
             // Add new tag!
             $sql = "INSERT INTO ".$prefix."freetags (tag, raw_tag) VALUES ($normalized_tag, $tag)";
-            $rs = $this->db->query($sql);
-            $tag_id = $this->db->insert_id();
+            $rs = $this->object->db->query($sql);
+            $tag_id = $this->object->db->insert_id();
         }
         if(!($tag_id > 0)) {
             return false;
@@ -464,7 +454,7 @@ class Freetag {
         (tag_id, tagger_id, object_id, tagged_on)
         VALUES ($tag_id, $tagger_id, $object_id, NOW())
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
 
         return true;
     }
@@ -517,7 +507,8 @@ class Freetag {
     */
     function delete_object_tag($tagger_id, $object_id, $tag) {
         if(!isset($tagger_id)||!isset($object_id)||!isset($tag)) {
-            die("delete_object_tag argument missing");
+            show_error("Freetag: delete_object_tag argument mising");
+            //die("delete_object_tag argument missing");
             return false;
         }
         
@@ -532,7 +523,7 @@ class Freetag {
             AND tag_id = $tag_id
             LIMIT 1
             ";
-            $rs = $this->db->query($sql);
+            $rs = $this->object->db->query($sql);
             return true;
         }
         else {
@@ -561,7 +552,7 @@ class Freetag {
             WHERE
             object_id = $object_id
             ";
-            $rs = $this->db->query($sql);
+            $rs = $this->object->db->query($sql);
             return true;
         }
         else {
@@ -587,7 +578,8 @@ class Freetag {
 
     function delete_all_object_tags_for_user($tagger_id, $object_id) {
         if(!isset($tagger_id)||!isset($object_id)) {
-            die("delete_all_object_tags_for_user argument missing");
+            show_error("Freetag: delete_all_object_tags_for_user argument mising");
+            //die("delete_all_object_tags_for_user argument missing");
             return false;
         }
         
@@ -599,7 +591,7 @@ class Freetag {
             WHERE tagger_id = $tagger_id
             AND object_id = $object_id
             ";
-            $rs = $this->db->query($sql);
+            $rs = $this->object->db->query($sql);
             return true;
         }
         else {
@@ -621,20 +613,21 @@ class Freetag {
     */
     function get_tag_id($tag) {
         if(!isset($tag)) {
-            die("get_tag_id argument missing");
+            show_error("Freetag: get_tag_id argument missing");
+            //die("get_tag_id argument missing");
             return false;
         }
         
         $prefix = $this->_table_prefix;
 
-        $tag = $this->db->escape($tag);
+        $tag = $this->object->db->escape($tag);
 
         $sql = "SELECT id FROM ".$prefix."freetags
         WHERE
         tag = $tag
         LIMIT 1
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $row = $rs->row_array();
         return $row['id'];
 
@@ -654,20 +647,21 @@ class Freetag {
 
     function get_raw_tag_id($tag) {
         if(!isset($tag)) {
-            die("get_tag_id argument missing");
+            show_error("Freetag: get_tag_id argument mising");
+            //die("get_tag_id argument missing");
             return false;
         }
         
         $prefix = $this->_table_prefix;
 
-        $tag = $this->db->escape($tag);
+        $tag = $this->object->db->escape($tag);
 
         $sql = "SELECT id FROM ".$prefix."freetags
         WHERE
         raw_tag = $tag
         LIMIT 1
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $row = $rs->row_array();
         return $row['id'];
 
@@ -858,7 +852,7 @@ class Freetag {
         LIMIT $offset, $limit
         ";
 
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $retarr = array();
         foreach($rs->result_array() as $row) {
             $retarr[] = array(
@@ -921,7 +915,7 @@ class Freetag {
             LIMIT $offset, $limit ";
         }
 
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $retarr = array();
         foreach($rs->result_array() as $row) {
             $retarr[] = array(
@@ -968,7 +962,7 @@ class Freetag {
         $tagger_sql
         ";
 
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         if($rs->num_rows() > 0) {
             $row = $rs->row_array();
             return $row['count'];
@@ -1088,7 +1082,7 @@ class Freetag {
         ORDER BY quantity DESC
         $limit_sql
         ";
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         $retarr = array();
         foreach($rs->result_array() as $row) {
             $retarr[$row['tag']] = $row['quantity'];
@@ -1172,7 +1166,7 @@ class Freetag {
             return $retarr;
         }
         
-        $tag = $this->db->escape($tag);
+        $tag = $this->object->db->escape($tag);
         $where_sql = "";
         if (isset($tagger_id) && intval($tagger_id) > 0) {
             $tagger_id = intval($tagger_id);
@@ -1196,7 +1190,7 @@ class Freetag {
         LIMIT 0, $max
         ";
 
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         foreach($rs->result_array() as $row) {
             $retarr[$row['tag']] = $row['quantity'];
         }
@@ -1275,7 +1269,7 @@ class Freetag {
         LIMIT 0, $max_objects
         ";
 
-        $rs = $this->db->query($sql);
+        $rs = $this->object->db->query($sql);
         foreach($rs->result_array() as $row) {
             $retarr[] = array (
             'object_id' => $row['object_id'],
