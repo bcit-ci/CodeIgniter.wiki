@@ -240,12 +240,12 @@ And the following is a sample usage inside a script (although it's kind of raw):
 $system_folder = "CodeIgniter/system";
 require_once('ci_model_remote_open.php');
 
-// load my report model
+// load my foo model (note you have access to ci constants)
 require_once(APPPATH . "/models/foo_model.php");
 
 // instantiate model
 $foo = new Foo_model();
-$foo->_assign_libraries(); // database stuff won't work without this
+$foo->_assign_libraries(); /* you need this, it assigns all the "controller" libraries to the model's $this so stuff like $this->db works as expected */
 
 // call function
 print "<pre>";
