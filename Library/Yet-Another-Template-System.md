@@ -10,14 +10,17 @@ Here's some features of YATS:
 - Permissive license
 - Easy to design for and easy for designers
 
-What’s new on YATS 1.1.1: 
+What’s new on YATS 1.1: 
 - Now we have documentation 
 - Helper functions 
 - Improved config file 
 - Improved speed and reliability
 - Easier installation
 
-[b] Download [url=http://www.codeigniter.com/wiki/File:yats-111.zip/]yats11.zip[/url][/b]
+What’s new on YATS 1.1.2: 
+- Improved helper
+
+[b] Download [url=http://www.codeigniter.com/wiki/File:yats-112.zip/]yats-112.zip[/url][/b]
 
 
 [h3]Installing[/h3]
