@@ -13,7 +13,7 @@ Please follow the steps below to setup Propel in your system:
 [url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/Installation[/url]
 [url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/QuickStart[/url]
 
-Now you have Propel in your system and let's try to integrate it with CI
+Now you have Propel in your system so let's try to integrate it with CI!
 
 [b]1. Setup include_path for Propel core and class files[/b]
 The directory where propel class files are generated needs to be included in include_path environment variable. Also directory for Propel core files can be included if you want to use relative path in the Propel library file for CI.
@@ -40,14 +40,14 @@ Propel::init("conf/yourdb-conf.php");
 
 yourdb-conf.php should be altered to whichever database name you have decided to use.
 
-[b]3. (optional)Include Propel in autoload.php[/b]
+[b]3. (optional) Include Propel in autoload.php[/b]
 If you don't want to include the Propel library for every Controller you will be creating you can include that in system/application/config/autoload.php
 
 [code]
 $autoload['libraries'] = array('propel');
 [/code]
 
-[b]4. Include Propel files in controller[/b]
+[b]4. Include Propel class file in controller[/b]
 You are ready to use Propel now so let's try to include it in your controller.
 
 For example, Home Controller in system/application/controller/home.php that loads Propel class "Message.php" looks like this:
