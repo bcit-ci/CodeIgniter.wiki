@@ -104,7 +104,7 @@ class Mail extends Controller
 }
 
 ?&gt;
-[code]
+[/code]
 
 8) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
 
