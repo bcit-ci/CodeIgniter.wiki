@@ -15,6 +15,7 @@ Both the original and my code is released under Creative Commons Attribution 3.0
 
  * The plugin is loading using hooks so it can be initialized before most of the CI system. You could autoload it instead, but you'd miss out on a lot of the CI loading process.
  * It's not php4 compatible. If you use php4 still, think of this as a fantastic perk you get once you finally upgrade. Oh and upgrade from IE6 while you're at it too please ;)
+ * Originally developed by [url=https://github.com/danmorin/php-quick-profiler-for-codeigniter]Dan Morin[/url]
 
 [h3]Changes[/h3]
 
