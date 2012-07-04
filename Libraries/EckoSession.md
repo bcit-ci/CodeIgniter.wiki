@@ -1,4 +1,3 @@
-[h2]!!!! Please don't use this class, i am working on it !!!![/h2]
 Code Igniter bundles a session class, working with cookies. Unfortunately, this class stores session data directly inside the cookie, thus allowing the client to see and edit those data. Here is a replacement class that stores data in the database. 
 (note: the original Code Igniter Session class can use a database, but only for validation purposes. The actual data is stored in the cookie itself) 
 
@@ -50,7 +49,7 @@ Here is the table schema needed by the new session class :
 
 Just get the zip [[File:EckoSession.zip]] .
 
-Move the file [b]CI_Session.php[/b] in your [b]application/libraries[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
+Move the file [b]Session.php[/b] in your [b]application/libraries[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "session" in the core autoload array :
 
 [code]$autoload['libraries'] = array('database', 'session');[/code]
 
@@ -58,7 +57,7 @@ Move the file [b]CI_Session.php[/b] in your [b]application/libraries[/b] directo
 
 Using this class, the cookie only stores a unique session identifier. Everything else is matched from the database.
 
-[h3]6.) Contents of /application/libraries/CI_Session.php:[/h3]
+[h3]6.) Contents of /application/libraries/Session.php:[/h3]
 
 [code]
 &lt;?php
@@ -104,7 +103,7 @@ error_reporting(E_ALL);
 
 class CI_Session
 {
-
+    
   /**
    *  Constructor of class
    *
@@ -152,13 +151,13 @@ class CI_Session
   function CI_Session(    $security_code="LeouOeEkKpvSnD-YCHd5ogt3y",$table_name="ci_sessions" )
   {
            //-- CI Config
-           $this->CI                 = & get_instance();
-        $this->flash_key     = 'flash'; // prefix for "flash" variables (eg. flash:new:message)           
-           $table_name             = $this->CI->config->item('sess_table_name');
-            $gc_maxlifetime        = $this->CI->config->item('sess_expiration');
-            $gc_probability     = $this->CI->config->item('sess_gc_probability');
-            $gc_divisor                = $this->CI->config->item('sess_gc_divisor');
-            $sess_name                = $this->CI->config->item('sess_cookie_name');
+           $this->CI                         = & get_instance();
+        $this->flashdata_key     = 'flash'; // prefix for "flash" variables (eg. flash:new:message)           
+           $table_name                     = $this->CI->config->item('sess_table_name');
+            $gc_maxlifetime                = $this->CI->config->item('sess_expiration');
+            $gc_probability             = $this->CI->config->item('sess_gc_probability');
+            $gc_divisor                        = $this->CI->config->item('sess_gc_divisor');
+            $sess_name                        = $this->CI->config->item('sess_cookie_name');
             
       // if $gc_maxlifetime is specified and is an integer number
       (!empty($gc_maxlifetime) && is_integer($gc_maxlifetime))
@@ -226,6 +225,16 @@ class CI_Session
 
             return(false);
     }  
+    /**
+     * Fetch all session data
+     *
+     * @access    public
+     * @return    mixed
+     */
+    function all_userdata()
+    {
+        return ( ! isset($_SESSION)) ? FALSE : $_SESSION;
+    }
 
     /**
     * Sets session attributes to the given values
@@ -396,14 +405,13 @@ class CI_Session
     function _flashdata_sweep()
     {
         $userdata = $this->all_userdata();
-        foreach ($userdata as $key => $value)
-        {
-            if (strpos($key, ':old:'))
+        foreach($userdata as $key => $value)
             {
+            if (strpos($key, ':old:'))
+                {
                 $this->unset_userdata($key);
+                }
             }
-        }
-
     }
   /**
    *  Get the number of online users
@@ -517,7 +525,7 @@ class CI_Session
                                                           "ON DUPLICATE KEY UPDATE ".
                                                                   "session_data = ".$this->CI->db->escape($session_data).",".
                                                               "session_expire = ".$this->CI->db->escape(time() + $this->sessionLifetime));
-
+                                                        
             // note that after this type of queries, mysql_affected_rows() returns
             // - 1 if the row was inserted
             // - 2 if the row was updated
@@ -573,6 +581,7 @@ function _gc($maxlifetime)
 
 }
 ?&gt;
+
 
 [/code]
 [[Category:Session]][[Category:Libraries::Session]]
