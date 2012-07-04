@@ -374,7 +374,8 @@ And here is the config/bbcode.php file :
 | -------------------------------------------------------------------
 | BBCODE
 | -------------------------------------------------------------------
-| This file contains an array of bbcode for use with the bbcode helper.
+| This file contains two arrays of bbcode for use with the bbcode helper.
+| The first array is for buttons and the second is for parsing.
 |
 */
 
