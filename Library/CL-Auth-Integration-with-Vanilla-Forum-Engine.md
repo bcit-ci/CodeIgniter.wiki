@@ -1,4 +1,6 @@
-After 2 weeks of picking through code upon code, and even more time wasted on debugging errors, I finally managed to come up with a viable solution for using CL Auth (A New Codeigniter authentication system) in conjunction with the Vanilla Forum Engine. This is huge for so many reasons but mainly, it gives CI users another authentication/open source forum solution.
+[[Category:Core]] | [[Category:Core::Integration]] | [[Category:Library::Authorization]]
+
+After a week of picking through code upon code, and even more time wasted on debugging errors, I finally managed to come up with a viable solution for using CL Auth (A New Codeigniter authentication system) in conjunction with the Vanilla Forum Engine. This is huge for so many reasons but mainly, it gives CI users another authentication/open source forum solution.
 
 Before I proceed I must give thanks to George Petsagourakis (Grahack - One of the creators of FAL). I used his integration AND Dip method/Vanilla integration doc as a foundation for this write up and the eventual code that lead to it's completion.
 
@@ -348,6 +350,6 @@ Replace it all with the following:
 &lt;?php  echo '</div>'; ?&gt; 
 [/code]
 
-If you've installed CL Auth and Codeigniter properly, then you should now be able to log into CL Auth using [b]Your Website URL/auth/login[/b]and have your session/cookie carry over to Vanilla.
+If you've installed CL Auth and Codeigniter properly, then you should now be able to log into CL Auth using [b]Your Website URL/auth/login[/b] and have your session/cookie carry over to Vanilla.
 
 Go have fun, play around, test it, break it, and let me know if I've missed anything.
