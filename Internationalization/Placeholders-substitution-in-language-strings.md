@@ -2,6 +2,7 @@
 
 From time to time is useful to have an ability to modify language string from language file dynamically. I'm using the following functions:
 
+[code]
 &lt;?
 $lang['user_logged_out'] = "User %s has been logged out";
 
@@ -35,6 +36,8 @@ function str_replace_first($search_for, $replace_with, $in)
     }
 }
 ?&gt;
+[/code]
+
 Example: 
 &lt;?=lang($lang['user_logged_out'], $username);?&gt;
 
