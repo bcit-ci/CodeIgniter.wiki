@@ -116,9 +116,9 @@ I'm using the URL helper in that view to make my links
 
 Finally, some content:
 application/views/content/link_list.php[code]
-&lt;? foreach($links as $link): ?&gt;
+&lt;?php foreach($links as $link): ?&gt;
 <p>&lt;?= anchor($link->link_url,$link->link_title) ?&gt;&lt;?= anchor('edit/'.$link->id,"Edit") ?&gt;</p>
-&lt;? endforeach; ?&gt;
+&lt;?php endforeach; ?&gt;
 [/code]
 Notice the similarity between this view and the database?
 
