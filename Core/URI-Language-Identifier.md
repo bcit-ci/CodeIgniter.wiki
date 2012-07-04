@@ -130,6 +130,7 @@ function current_url() {
 [/code]
 
 [b]Note: Updated URI Language Identifier will try to load a default language file for the selected language.[/b]
+You will need to create the language files yourself. ie: language/english/english_lang.php
  
 Added translation helper t() to the library.
  
