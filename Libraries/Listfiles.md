@@ -1,3 +1,4 @@
+[[Category:Libraries]]
 List all files in given directory that match a given extension(s).
 
 application/libraries/Listfiles.php
