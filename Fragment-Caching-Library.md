@@ -11,7 +11,7 @@ First, the code, place it in the libraries folder and name the file Cache_fragme
 // =============================================================================
 // written by nir gavish 2010
 // nirg@tantalum.co.il
-// http://www.webweb.co.il/
+// http://www.webweb.co.il/ (be warned - hebrew)
 // =============================================================================
 class Cache_fragment{
     private $fragment_path = './cache/fragment/'; // make sure this is a valid dir
