@@ -1,11 +1,8 @@
-[[Category:Helpers]]
-[[Category:Language]]
+[[Category:Helpers]] | [[Category:Helpers::Community]] | [[Category:Helpers::Language]]
   
 This helper class will allow language variables to be parsed in views thus removing the need to type $this->lang->line('variable').
  
-[code]
-
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Language Parser Helper Class
  * 
@@ -46,5 +43,4 @@ class Language
         }
     }
  }
-
-[/code]
+?&rt;[/code]
