@@ -47,20 +47,20 @@ class Render
     {
         if (isset($vars['wrap']))
         {
-            if (substr($vars['wrap'],0,5) == '&amp;lt;/')
+            if (substr($vars['wrap'],0,5) == '&lt;/')
             {
                 $this->load->view($view, $vars, $return);
                 $this->bypass_view($vars['wrap']);
-            } elseif (strstr($vars['wrap'],'&amp;gt;&amp;lt;/') == FALSE)
+            } elseif (strstr($vars['wrap'],'&gt;&lt;/') == FALSE)
             {
                 $this->bypass_view($vars['wrap']);
                 $this->load->view($view, $vars, $return);
             } else
             {
-                $bookends = explode('&amp;gt;&amp;lt;/',$vars['wrap'],2);
+                $bookends = explode('&gt;&lt;/',$vars['wrap'],2);
                 $this->bypass_view($bookends[0].'&amp;gt;');
                 $this->load->view($view, $vars, $return);
-                $this->bypass_view('&amp;lt;/'.$bookends[1]);
+                $this->bypass_view('&lt;/'.$bookends[1]);
             }
         } else
         {
