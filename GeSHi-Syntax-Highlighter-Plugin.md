@@ -18,4 +18,4 @@ If you're not familiar with GeSHi, you can read more about it at the GeSHi Websi
 
 [h3]More Information[/h3]
 
-I have a more detailed explanation of this plugin at the Google Code site: [url]https://github.com/caseyamcl/geshiforci[/url]
+I have a more detailed explanation of this plugin at the Github site: [url]https://github.com/caseyamcl/geshiforci[/url]
