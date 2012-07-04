@@ -1,7 +1,8 @@
 <p>TableEditor for CodeIgniger provides a convenient way to edit your tables in your database. You will provide in a declarative manner through a configuration file which of your tables (and its columns) shall be editable. TableEditor combines it with CodeIgniter's powerful form-validation class.
 Here is a given scenario: You have a table containing countries and you would like to make it editable. No need to write any further CRUD-operation with Controllers and Models. This small framework will handle that for you! You might even want to include it into your existing CMS.</p>
 
-<p>Features:
+
+<p><b>Features:</b>
 
 - Provides an easy way to edit your database-table
 - Define which table shall be editable
@@ -16,6 +17,8 @@ Here is a given scenario: You have a table containing countries and you would li
 - Hooks: Provide custom behavour</p>
 
 <p>You can find the project <a href="http://www.bird.li/TableEditor/">here</a></p>
+
+<p>&nbsp;</p>
 
 <p>[[Category:Library::Database]]
 [[Category:Libraries::Database]]
