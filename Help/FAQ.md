@@ -12,8 +12,11 @@
 * [i]I keep repeating lumps of code - things like login-dialogs, stylesheets, headers, footers, or menus - is there some place I can define them just once?[/i]
 * [i]How do I embed views within views? Nested templates? Header, Main, Footer (Blocks) design? Partials? Page Fragments? Ruby on Rails style Yield functionality?[/i]
 
-[b]Images[/b]
-* [i]When I load an image in my code, it doesn't appear on the rendered page?[/i]
+[b]Errors[/b]
+* [i]Frequently Seen Error messages, that kind of thing[/i]
+
+[b]Forms and Input and POST data[/b]
+* [i]Is there a way to cycle $this->input->post() items?[/i]
 
 [b]Site migrations, relocations and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
@@ -156,6 +159,7 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
 
 
 
+
 [h2]Errors[/h2]
 
 [i]Frequently Seen Error messages, that kind of thing[/i]
@@ -168,6 +172,24 @@ A thread for a View library (author tested with Matchbox) [url=http://codeignite
  * residual debugging echo (print_r, var_dump, etc) in your non-view files
 
 The solution(s) are easy - do not use closing ?&gt; tags anywhere, ever, in your libraries, models, controllers and helpers.  Check those files for any whitespace at the start of the file.  Check for echo/print_r/var_dump/etc functions - usually you'll see the output of those on-screen before the error message, in any case.
+
+
+
+
+
+[b]Forms and Input and POST data[/b]
+[i]Handling incoming form data, ->input->post .v. $_POST, that kind of thing[/i]
+
+[h3]Is there a way to cycle $this->input->post() items?[/h3]
+There are no CodeIgniter functions to do this, but you can accomplish this easily with a construct such as this one.  Note that [b]$foo[/b] is never used, its presence just allows us get to [b]$key[/b].  The result of this function is a [b]$safe_post_array[/b] that contains all posted data that has passed your own [url="/user_guide/libraries/input.html"]Input Class[/url] rules.
+[code]
+foreach ($_POST as $key=>$foo)  {    // $foo is never actually used
+   $safe_post_array[$key] = $this->input->post($key);
+   }
+[/code]
+
+
+
 
 
 
