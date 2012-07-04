@@ -11,6 +11,7 @@ This package includes ReadMe and with Quick Start guide.
 [b]Author:[/b] [url=http://codeigniter.com/forums/member/78099/]Blazeme[/url]
 [b]Version:[/b] 1.0
 [b]CI version:[/b] 1.7
+[b]Topic:[/b] [url=http://codeigniter.com/forums/viewthread/96365/]Here[/url]
 
 [size=4][u][b]Changelog[/b][/u][/size]
 [code]
@@ -18,5 +19,5 @@ Version 1.0:
       Script is released.
 [/code]
 
+
 [size=6][b][[File:recaptcha.zip|DOWNLOAD]][/b][/size]
-[size=4][b][url=http://codeigniter.com/forums/viewthread/96365/]Topic[/url][/size]
