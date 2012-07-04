@@ -34,7 +34,10 @@ SQLite has no user access control - other than file system permissions.
 
 [h3]CodeIgniter PDO SQLite Implementation[/h3]
 
-The above notwithstanding, the CodeIgniter authors don't use SQLite much and do not support the SQLite /pdo/ drivers.  To use SQLite you will have to do the quick setup at the beginning of this article.
+The above notwithstanding, the CodeIgniter authors don't use SQLite much and do not support the SQLite /pdo/ drivers.  Therefore, to use SQLite, you will have to do the "quick setup" at the beginning of this article.  
+
+SQLite3 [strong]requires[/strong] the PHP5 PDO database interface drivers; [code]extension=php_pdo.dll[/code] and 
+[code]extension=php_pdo_sqlite.dll[/code] must be un-commmented in PHP.ini.  
 
 This (http://codeigniter.com/forums/viewthread/52588/P15/#259228) CI forum thread chronicles how I got to the PDO SQLite implementation, that follows.  CodeIgniter PDO SQLite capability boils down to adding the following two files to the CI file tree.  Note: You will have to create the /pdo/ directory.
 
