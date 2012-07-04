@@ -198,7 +198,7 @@ class Curl
     $this->_set_opt(CURLOPT_RETURNTRANSFER, TRUE);
     $this->_set_opt(CURLOPT_USERAGENT, $this->user_agent);
     $this->_set_opt(CURLOPT_TIMEOUT, $this->timeout);
-    $this->_set_opt(CURLOPT_HTTPPOST, TRUE);
+    $this->_set_opt(CURLOPT_POST, TRUE);
     $this->_set_opt(CURLOPT_POSTFIELDS, $fields);
     if ($headers_only)
     {
