@@ -1,6 +1,9 @@
 [[Category:Charting]]
 
-JpGraph Integration (using PHP5 with mod_rewrite)
+This is a brief summary of how to integrate the JpGraph charting library with CodeIgniter.  JpGraph is a comprehensive charting package with support for over 15 chart types.  The source code is available for download at: http://www.aditus.nu/jpgraph/ (there are separate versions for PHP4 and PHP5).  Keep in mind that JpGraph has a very large codebase, so be sure to include only the specific libraries you need for each chart.
+
+<i>Note: This example was tested using Windows, Apache 2 w/mod_rewrite, PHP 5.1, CodeIgniter 1.5.2</i>   
+ 
 
 <b>Step 1: Setup</b>
 
