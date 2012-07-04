@@ -26,10 +26,10 @@ $config['language'] = "english";
 $config['language_abbr'] = "en";
 
 //set available language abbreviations
-$config['lang_uri_abbr'] = array("admin" => "english", "en" => "english");
+$config['lang_uri_abbr'] = array("es" => "spanish", "en" => "english");
 
 //ignore this language abbreviation
-$config['lang_ignore'] = "admin";
+$config['lang_ignore'] = "en";
 
 [/code]
 
