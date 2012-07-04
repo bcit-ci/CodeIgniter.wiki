@@ -1,14 +1,9 @@
-[[Category:Tips]]
+[[Category:Help]] | [[Category:Help::TipsAndTricks]]
 
-Okey you want one CI system and multiple sites with it or multiple subdomains and thats also with different/same applications .. heres how to do that...
-take this naming convention:
-[code]
-[root]=http://www.yoursite.com or http://localhost or http://localhost/trysite
-[/code]
-
+Okey you want one CI system and multiple sites with it or multiple subdomains and that is also with different or same applications, here is how to do that. Take this naming convention:
+[code][root]=http://www.yoursite.com or http://localhost or http://localhost/trysite[/code]
 make some folders as follows
-[code]
-1- [root] / CommonCI : here you copy all system folder's content here. can remove application folder from here
+[code]1- [root] / CommonCI : here you copy all system folder's content here. can remove application folder from here
 
 2- [root] / Application_1 : Application you want for any domain or for root.contains controllers, models, views etc. 
 
@@ -18,30 +13,22 @@ make some folders as follows
 
 5- [root] / subdomain_folder(s) : this is what you want as multiple subdomains sharing one CI.
 
-6- [root] / subdomain_folder / index.php : the same index.php from system folder to be here.
-[/code]
+6- [root] / subdomain_folder / index.php : the same index.php from system folder to be here.[/code]
 
 Changes in index.php file
-
 for [root]/index.php
-[code]
-    1- change value of $systemfolder="CommonCI"
-    2- change value of $application="./Application_1"
-[/code]
+[code]    1- change value of $systemfolder="CommonCI"
+    2- change value of $application="./Application_1"[/code]
 
 for [root]/subdomain_folder/index.php
-[code]
-    1- change value of $systemfolder="../CommonCI"
+[code]    1- change value of $systemfolder="../CommonCI"
     2- change value of $application="../Application_2"
                or
-       $application ="./" if you want every subdomains to have their application not common or if your subdomains contains the data of the application folder in itself.
-[/code]
+       $application ="./" if you want every subdomains to have their application not common or if your subdomains contains the data of the application folder in itself.[/code]
 by this relative path (from the index.php) you can use any application being common in all or in certain while different for any other.
 
-bythis method you even can have site address as
-[code]
-http://www.yoursite.com/yourclientsubdomains/index.php/controller/function
-[/code]
+with this method you even can have site address as
+[code]http://www.yoursite.com/yourclientsubdomains/index.php/controller/function[/code]
 
 Enjoy
 
