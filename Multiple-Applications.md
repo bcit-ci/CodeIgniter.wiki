@@ -1,4 +1,4 @@
-[size=200][color=red]Managing Multiple Applications[/color][/size]
+[size=5][color=red]Managing Multiple Applications[/color][/size]
 
 CodeIgniter is distributed with one application in mind, but is ready to accommodate multiple applications on a given site. However, because the /application/ folder is inside of the /system/ folder, this leads some to think you need to have multiple installations of the system files.
 
