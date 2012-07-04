@@ -1,14 +1,10 @@
-[[Category:Help::TipsAndTricks]]
-[[Category:Helper::text]]
+[[Category:Helper]] | [[Category:Helper::Community]] | [[Category:Helper::Text]]
 
 Suppose you want to make a page that shows the first 500 words of your text, and your text contains tags that change the layout (e.g. <b>, <i>,...). If the word_limiter function cuts off your text before the closing tags, the rest of your page will be affected, e.g. by being printed bold.
 
-So an auto-tag-closing word_limiter() function would be helpful. Here's how to do it:
+So an auto-tag-closing word_limiter() function would be helpful. Here's how to do it. In the text_helper file, enter this function:
 
-In the text_helper file, enter this function:
-
-[code]
-function closeTags($string)
+[code]function closeTags($string)
 {
     // coded by Constantin Gross <connum at googlemail dot com> / 3rd of June, 2006
     // (Tiny little change by Sarre a.k.a. Thijsvdv)
@@ -44,11 +40,9 @@ function closeTags($string)
 
 //and finally
 return $string . $tagstoclose;
-}
-[/code]
+}[/code]
 Then change the word_limiter() function to this:
-[code]
-function word_limiter($str, $n = 100, $end_char = '…')
+[code]function word_limiter($str, $n = 100, $end_char = '…')
 {
     if (strlen($str) < $n)
     {
@@ -71,5 +65,4 @@ function word_limiter($str, $n = 100, $end_char = '…')
     $str = closeTags($str);
     return trim($str).$end_char;
 }
-[/code]
-And that closes the tags in the correct order! :)
+[/code]And that closes the tags in the correct order! :)
