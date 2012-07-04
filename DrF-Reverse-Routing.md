@@ -26,7 +26,7 @@ class Test extends MY_Controller{
     }
     
     function test( $param1 ){
-        echo '$param1';
+        echo 'You passed in: ' $param1;
     }
 
     function redirect()
@@ -37,4 +37,10 @@ class Test extends MY_Controller{
 
 }
 ?&gt;
+[/code]
+- create a route for the test function
+[code]
+...
+$route['test/(:any)'] = 'test/test/$1'
+...
 [/code]
