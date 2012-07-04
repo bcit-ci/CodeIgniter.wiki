@@ -138,7 +138,7 @@ Eg. get_first($table), the sample function from above, now fetches the first ent
 
       /**
       * a limit function that takes an array or an integer,
-      * so you always only need one argument
+      * so you only need one argument ever
       */
       function ulimit($limit){
        if($limit){
