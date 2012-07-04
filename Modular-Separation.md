@@ -24,9 +24,9 @@ Modular Separation works the same way as Zach’s Matchbox, But is much faster i
 
 [h3]Download[/h3]
 
-[url=http://codeigniter.com/?ACT=51&fid=58&aid=10003_6avIWaB8yxJCM37u2pnH&board_id=2]Download v1.11[/url]
+CodeIgniter 1.7.x: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v1.12.zip]v1.12[/url]
 
-[i]Phil Sturgeon has patched v1.11 to work with CodeIgniter 2.0 and called it [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation]Modular Separation 2.0[/url] for naming consistency.[/i]
+CodeIgniter 2.x-dev: [url=http://bitbucket.org/philsturgeon/codeigniter-modular-separation/get/v2.0.1.zip]2.0.1[/url]
 
 [h3]Discuss[/h3]
 
