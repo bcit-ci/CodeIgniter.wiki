@@ -9,7 +9,7 @@
 Μερικά λήμματα έχουν μείνει αμετάφραστα για λόγους κοινής λογικής: Η μετάφραση πρέπει να μας βοηθάει και όχι να προσπαθούμε να καταλάβουμε τη εννοεί ο ποιητής. Παραδείγματα είναι τα λήμματα IP,HTML,URL. Λήμματα στα οποία υπάρχει ελληνική μετάφραση η οποία δεν είναι δημοφιλής έχω προσθέσει και τον αγγλικός όρο σε παρένθεση. Πχ. Επιφόρτωση(upload) Διακομιστής(server) Μεταφόρτωση(Download).
 
 Επίσης τα ακόλουθα αρχεία δεν έχουν μεταφραστεί: db_lang.php, email_lang.php, number_lang.php, imglib_lang.php, profiler_lang.php, unit_test_lang.php.
-Ο λόγος είναι απλός. Περιέχουν κατά κανόνα error messages προς τον διαχειριστή/coder/desinger του συστήματος. πχ 'The cache path you submitted is not valid or writable.'
+Ο λόγος είναι απλός. Περιέχουν κατά κανόνα error messages προς τον διαχειριστή/coder/designer του συστήματος. πχ 'The cache path you submitted is not valid or writable.'
 Πρώτον ΔΕΝ αφορούν τον τελικό χρήστη του application, και δεύτερον αν μεταφραστούν κάνουν τη δύσκολη τη ζωή του προγραμματιστή χωρίς λόγο. (εύρεσή στο google σχετικά με τα errors). 
 
 [b]User Guide translations[/b]
