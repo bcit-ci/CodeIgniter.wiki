@@ -34,6 +34,9 @@ Also included in the package are files to provide a demo, using the notion of ca
 
 
 [h3]Download the package[/h3]
+
+You can download a ZIP file containing the Nested_sets_model.php model class file, the Categories_demo files, a sample .sql file with demo data, a README and an INSTALL file here:
+
 [[File:CI_nested_sets.zip]]
 
 [h3]Discussion[/h3]
