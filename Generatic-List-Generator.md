@@ -170,7 +170,7 @@ function generate_list($resource, $options, $template)
                     $replace_value = $ci->$function[1]->$function[0]($options['level'], $options['current_alternate']);
                     $item_output = preg_replace('/\{'.strtoupper($function[0]).'\}/', $replace_value, $item_output);
                 }
-                elseif (function_exists($function[1]))
+                elseif (function_exists($function[0]))
                 {
                     $replace_value = $function[0]($options['level'], $options['current_alternate']);
                     $item_output = preg_replace('/\{'.$function[0].'\}/', $replace_value, $item_output);    
