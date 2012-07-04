@@ -50,12 +50,11 @@ class View
         }
     }
        
-    public function load($view, $template = NULL, $data = NULL) /* add a partial & data */
+    public function load($view, $config = NULL) /* add a partial & data */
     {
         if ( ! isset(self::$partials[$view]))
         {
-            self::$partials[$view] = (is_object($template)) ? $template : new self($template);
-            if (is_array($data)) self::$partials[$view]->set($data);
+            self::$partials[$view] = (is_object($config)) ? $config : new self($config);
         }
         
         return self::$partials[$view];
