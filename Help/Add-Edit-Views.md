@@ -221,3 +221,11 @@ Please note that the application/scripts directory functionality has been deprec
 
 then, in your controller do:
 [code]$this->load->helper('field');[/code]
+
+
+===Other Resources about "CRUD"====
+
+   * [url=http://en.wikipedia.org/wiki/Create,_read,_update_and_delete]Wikipedia[/url]
+   * [url=http://www.adobe.com/education/instruction/teach/workshop/3ccrud/3ccrud.html]Adobe CRUD[/url]
+   * [url=http://www.superiorpapers.com/]term paper[/url] - can make a term paper about CRUD.
+   * [url=http://casperfabricius.com/site/2006/06/25/railsconf-dhh/]RailsConf[/url]
