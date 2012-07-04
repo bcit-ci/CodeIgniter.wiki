@@ -1,3 +1,5 @@
+[[Category:Libraries::External]]
+
 Download the following file:
 [[File:My_payment.php.zip]]
 
