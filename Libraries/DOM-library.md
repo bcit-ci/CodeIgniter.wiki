@@ -66,6 +66,8 @@ The first parameter sets the name of your element, second parameter appends it t
   <somelement>This is an element value!</somelement>
 </root>
 [/CODE]
+
+[h3]Download and further information[/h3]
 You can download it here: [url=http://www.orchadea.com/dl/domlib.php.zip]domlib.php.zip[/url]
 [i]Note: you should save it by right-clicking and selecting 'Save link as'[/i]
 
