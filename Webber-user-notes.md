@@ -13,10 +13,9 @@ Notes can be easily organized and quickly accessed by using folders.
 
 
 [h2]Further reading[/h2]
-
-[url=http://www.drsoft.com/p/User_notes-57.html]Project url[/url]
-[url=http://www.drsoft.com/p/User_notes-57.html#features]Features page[/url]
-[url=http://www.drsoft.com/forum/project.php?projectid=2]Support page[/url]
+[b][url=http://www.drsoft.com/p/User_notes-57.html]Project url[/url][/b]
+[b][url=http://www.drsoft.com/p/User_notes-57.html#features]Features page[/url][/b]
+[b][url=http://www.drsoft.com/forum/project.php?projectid=2]Support page[/url][/b]
 
 
 [[Category:Contributions::Applications::Notes]]
