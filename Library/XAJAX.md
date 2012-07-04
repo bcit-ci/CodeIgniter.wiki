@@ -52,6 +52,51 @@ Here’s an example controller method showing it working:
 
 For this example, you also need view called ‘template’ that echos $xajax_js in the head, and $content in the body. You'll have to modify the path in the getjavascript() call if you put xajax.js somewhere else.
 
+[h3]For those of you who don't want to define the function within the code..[/h3]
+If you tried the example above but didn't like how you have to define the function "test_function" within the
+index() function, you can do that as well by just changing the line:
+[code]
+    $this->xajax->registerFunction("test_function");
+[/code]
+to:
+[code]
+$this->xajax->registerFunction(array('test_function',&$this,'test_function'));
+[/code]
+
+Here's the example above, with slightly altered (and cleaner) code:
+
+[code]
+
+Class Testajax Extends Controller 
+{
+    function Testajax()
+    {
+      parent::controller();
+          $this->xajax->registerFunction(array('test_function',&$this,'test_function'));
+          $this->xajax->processRequests();
+    }
+    
+    function test_function($number) 
+    {
+              $objResponse = new xajaxResponse();
+          $objResponse->addAssign("SomeElementId","innerHTML", "Xjax is working. Lets add: ".($number+3));
+                  return $objResponse->getXML();
+    }
+    function index() 
+    {
+        $template['xajax_js'] = $this->xajax->getjavascript(null, '/js/xajax.js');
+
+        $template['content'] = '&lt;div id="SomeElementId"></div>&lt;input type="button" value="test" onclick="xajax_test_function(2);"&gt;';
+
+        $this-&gt;load->view('template', $template);
+    
+    }
+   
+
+}
+
+[/code]
+
 [b]Couple of caveats:[/b]
 
 You have to define the function before you call xajax->registerFunction(), and you have to register all the functions before calling xajax->processRequests(). I was hoping to build processRequests into the init file, but unfortunately it wasn’t possible.
