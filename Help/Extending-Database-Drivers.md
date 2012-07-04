@@ -72,7 +72,7 @@ class MY_Loader extends CI_Loader {
 
 [/code]
  
-[size=4][b]3)[/b][/size] Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use).
+[size=4][b]3)[/b][/size] Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!).
 Put this file also in your applications libraries directory:
  
 [code]
