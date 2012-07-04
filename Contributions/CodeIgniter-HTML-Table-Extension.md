@@ -1,3 +1,5 @@
+[[Category:Contributions::Libraries::Table]]
+
 UPDATED:
 0.2 Added the ability to hide a column and the ability to selectively format a column.
 
