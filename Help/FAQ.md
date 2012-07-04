@@ -420,8 +420,8 @@ Alternatively, consult the [url="http://codeigniter.com/user_guide/libraries/uri
 
 Alternatively, you can query the CI Routing class directly, using these functions:
 [code]
-$this->Router->class;
-$this->Router->method;
+$this->router->class;
+$this->router->method;
 [/code]
 
 
