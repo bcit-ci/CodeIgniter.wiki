@@ -12,30 +12,21 @@ NB: make sure there are no spaces before or after the code in your templates oth
 
 1: controller
 [code]
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
-
-
+&lt;?php 
 class ${Foo} extends Controller {
     
-
     function ${Foo}()
     {
-        parent::MY_Application();    
+        parent::Controller();
     }
-/**
-* 
-* @param
-* @param
-* @return void
-* @access public
-*/    
+    
     function ${index}()
     {
         ${cursor}
     }
-    
 }
-?&gt;
+/* End of file foo.php */ 
+/* Location: ./system/application/controllers/foo.php */
 [/code]
 
 2: Model
@@ -46,7 +37,7 @@ class ${Foo_model} extends Model
     
     function ${Foo_model}()
     {
-        parent::model;
+        parent::Model;
     }
     
     function ${get_xxx}()
@@ -69,7 +60,8 @@ class ${Foo_model} extends Model
         
     }
 }
-?&gt;
+/* End of file foo_model.php */ 
+/* Location: ./system/application/models/foo_model.php */
 [/code]
 
 3. Library
@@ -77,14 +69,15 @@ class ${Foo_model} extends Model
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
-class ${Classname} 
+class ${Classname}
 {
 
-    function ${Classname}() 
+    function ${Classname}()
     {
-        $$this->obj =& get_instance();
+        $$this->CI =& get_instance();
         ${cursor}
     }
 }
-?&gt;
+/* End of file class.php */ 
+/* Location: ./system/application/libraries/class.php */
 [/code]
