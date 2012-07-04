@@ -1,4 +1,4 @@
-New version of PhotoBox - Built to work outside of HMVC module setup - It's standalone.
+New version of PhotoBox - Built to work outside of HMVC module setup - It's standalone. Here's the link to the old version, [url=http://codeigniter.com/wiki/PhotoBox_-_HMVC_Module_-_Modular_Extensions/]PhotoBox1[/url], built as an HMVC module demo.
 
 Features: 
 reads multiple folders of jpegs representing them as albums
