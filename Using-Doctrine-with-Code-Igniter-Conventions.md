@@ -48,19 +48,28 @@ Then, once you have a `MY_Loader.php` add the `doctrine()` method to the `MY_Loa
 [code]
 class MY_Loader extends CI_Loader {
     function doctrine($table=FALSE) {
+        $ci =&get;_instance();
+        
         if (!defined('DOCTRINE_PATH')) {
             require APPPATH.'config/doctrine.php';
         }
         
         if ($table !== FALSE) {
-            $ci =&get;_instance();
+            if ($ci->{$table}) {
+                return $ci->{$table};
+            }
+            
             Doctrine::loadModels(MODELS_PATH);
             
             $ci->{$table} = Doctrine::getTable($table);
             return $ci->{$table};
         }
         
-        return new Doctrine_Migration(MIGRATIONS_PATH);
+        if (!isset($this->doctrine_migration)) {
+            $this->doctrine_migration = new Doctrine_Migration(MIGRATIONS_PATH);
+        }
+        
+        return $this->doctrine_migration;
     }
 }
 [/code]
