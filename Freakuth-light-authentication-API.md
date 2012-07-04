@@ -51,7 +51,7 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 [b]FAQ[/b]
 **For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
 **For understanding how to customise your views, open the files in system/application/views/FreakAuth_light/template look at their content and try to understand it. 
-**[[Allowing users to access their profiles|http://codeigniter.com/forums/viewreply/234239/]]
+**[[http://codeigniter.com/forums/viewreply/234239/|Allowing users to access their profiles]]
 **[[Putting login in ever sidebar|http://codeigniter.com/forums/viewreply/232091/]]
 **[[Changing appearance|http://codeigniter.com/forums/viewreply/231810/]]
 **[[PHP4 Issues|http://codeigniter.com/forums/viewreply/231966/]]
