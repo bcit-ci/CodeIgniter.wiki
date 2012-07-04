@@ -104,15 +104,13 @@ This library provides a neat and simple method to interface with paypal and the 
 Library: [url=http://www.ciforge.com/projects/paypal-ipn-library] Paypal IPN Library [/url]
 A complete Paypal IPN library. The library is complete, I am just getting it ready for public consumption. More details to follow...
 
-[color=purple][b][i] Graphing [/i][/b][/color]
+[color=purple][b][i] Charting / Graphing [/i][/b][/color]
 
 Library: [url=http://www.ciforge.com/projects/graphing] Graphing [/url]
 Simple graphing library for code igniter
 
-Library: charting library [url=http://www.codeigniter.com/wiki/Charting/] Panachart [/url]
-PanaChart is a PHP class for online charts creation using PHP scripting language and the 
-
-GD image manipulation library. It makes it easy to plot several types of charts with less then 10 lines of code. PanaChart is suited for any scientific or business web application. I needed a graphing library in my most recent project, and Panachart library worked out beautifully. Thanks go to Oscar Bajner for doing this up and making it available. 
+Library: [url=http://codeigniter.com/wiki/Charting/] Panaci: A Charting Library [/url]
+If your application needs to output graphic charts at run-time, such as bar, line area, step or impulse charts, then Panaci makes this rather easy. It utilises the Panachart charting class released under the GPL by Eugen Fernea. PanaChart is a PHP class for online charts creation using PHP scripting language and the GD image manipulation library. It makes it easy to plot several types of charts with less then 10 lines of code. PanaChart is suited for any scientific or business web application. I needed a graphing library in my most recent project, and Panachart library worked out beautifully. Thanks go to Oscar Bajner for doing this up and making it available. 
 
 Library: [url=http://www.codeigniter.com/wiki/3d-pie-chart/]3D Pie chart library [/url]. 
 Craig's adaptation of an excellent and elegant 3D Pie chart library.
