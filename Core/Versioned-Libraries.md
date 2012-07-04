@@ -1,6 +1,4 @@
-[[Category:Libraries]]
-
-[[Category:Versioning]]
+[[Category:Libraries::Community]]
 
 As of Code Igniter v1.4.0, any library can be overridden by a custom one stored within the application/libraries folder. CI uses two different methods for loading libraries.
 
