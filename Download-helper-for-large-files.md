@@ -124,4 +124,4 @@ if ( ! function_exists('readfile_chunked'))
 /* Location: ./application/helpers/MY_download_helper.php */
 [/code]
 
-Use it like: force_download('test.txt', './uploads/test.txt');
+Use it like: [b]force_download('test.txt', './uploads/test.txt');[/b]
