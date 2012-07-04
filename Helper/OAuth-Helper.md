@@ -25,7 +25,7 @@ http://googlecodesamples.com/oauth_playground/
  * @param string $method either GET or POST
  * @param string $baseurl the baseurl we are authenticating againts
  * @param string $secret the consumer secret key
- * @param array $parameters all parameters that need to be signed
+ * @param array $parameters all parameters that need to be signed (NOTE: the token secret key should be added here)
  * @return string the signature
  */
 function sign_hmac_sha1($method, $baseurl, $secret, array $parameters)
@@ -34,11 +34,18 @@ function sign_hmac_sha1($method, $baseurl, $secret, array $parameters)
     $data .= urlencode($baseurl).'&';
     $oauth = '';
     ksort($parameters);
+    //Put the token secret in if it does not exist. It
+    //will be empty if it does not exist as per the spec.
+    if(!array_key_exists('oauth_token_secret', $parameters))$parameters['oauth_token_secret'] = '';
     foreach($parameters as $key => $value)
-        $oauth .= "&{$key}={$value}";
+    {
+        //Don't include the token secret into the base string
+        if(strtolower($key) != 'oauth_token_secret')$oauth .= "&{$key}={$value}";
+    }    
     $data .= urlencode(substr($oauth, 1));
-
-    return base64_encode(hash_hmac('sha1', $data, $secret));
+    $secret .= '&'.$parameters['oauth_token_secret'];
+    
+    return hash_hmac('sha1', $data, $secret);
 }
 
 /**
@@ -61,6 +68,7 @@ function sign_rsa_sha1($method, $baseurl, $certfile, array $parameters)
     $data .= urlencode($baseurl).'&';
     $oauth = '';
     ksort($parameters);
+
     foreach($parameters as $key => $value)
         $oauth .= "&{$key}={$value}";
     $data .= urlencode(substr($oauth, 1));
@@ -84,7 +92,10 @@ function build_auth_string(array $authparams)
     $header = "Authorization: OAuth ";
     $auth = '';
     foreach($authparams AS $key=>$value)
-        $auth .= ",{$key}=\"{$value}\"";
+    {
+        //Don't include token secret
+        if($key != 'oauth_token_secret')$auth .= ",{$key}=\"{$value}\"";
+    }
     return $header.substr($auth, 1)."\r\n";
 }
 
@@ -106,22 +117,24 @@ function build_auth_array($baseurl, $key, $secret, $extra = array(), $method = '
     $auth['oauth_timestamp'] = time();
     $auth['oauth_nonce'] = md5(uniqid(rand(), true));
     $auth['oauth_version'] = '1.0';
+
     $auth = array_merge($auth, $extra);
     if(strtoupper($algo) == 'HMAC-SHA1')$auth['oauth_signature'] = sign_hmac_sha1($method, $baseurl, $secret, $auth);
     else if(strtoupper($algo) == 'RSA-SHA1')$auth['oauth_signature'] = sign_rsa_sha1 ($method, $baseurl, $secret, $auth);
+  
     $auth['oauth_signature'] = urlencode($auth['oauth_signature']);
     return $auth;
 }
 
 /**
- * Creates the authorization portion of a header NOTE: This does not 
+ * Creates the authorization portion of a header NOTE: This does not
  * create a complete http header. Also NOTE: the oauth_token parameter
  * should be passed in using the $extra array.
  *
  * @param string $baseurl the base url we are authenticating against.
  * @param string $key your consumer key
  * @param string $secret either your consumer secret key or the file location of your rsa private key.
- * @param array $extra additional oauth parameters that should be included (you must urlencode, if appropriate, before calling this function)
+ * @param array $extra additional oauth parameters that should be included (you must urlencode a parameter, if appropriate, before calling this function)
  * @param string $method either GET or POST
  * @param string $algo either HMAC-SHA1 or RSA-SHA1 (NOTE: this affects what you put in for the secret parameter)
  * @return string the header authorization portion with trailing \r\n
@@ -134,6 +147,7 @@ function get_auth_header($baseurl, $key, $secret, $extra = array(), $method = 'G
 
 /* ./system/application/helpers/oauth_helper.php */
 ?&gt;
+
 [/code]
 
 To generate the authorization header portion, something like this:
@@ -172,3 +186,5 @@ return $response;
 
 
 Play around with this helper and let me know what you think.
+
+-UPDATE: Fixed issue where oauth_token_secret was not getting hashed with consumer_secret for HMAC signatures.
