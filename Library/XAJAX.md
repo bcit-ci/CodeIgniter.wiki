@@ -2,9 +2,10 @@
 [[Category:Libraries::AJAX]]
 
 
-Nov 6, 2007.  For updated references:
+[b]Nov 6, 2007.  For updated references:[/b]
 See forum topic: [url=http://codeigniter.com/forums/viewthread/59808/]Xajax 0.5.3 in Code Igniter 1.5.4[/url]
 Wiki Entry: [[Xajax perfect setup]]
+
 
 Note: This doc is obsolete
 
