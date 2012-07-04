@@ -1,9 +1,9 @@
-Cjax is a very basic but powerful Ajax Framework that complements Codeigniter.
+A very basic but powerful implementation of Ajax Framework that complements Codeigniter.
 
 <h3>Download here:</h3>
 [url=http://code.google.com/p/ajax-framework-for-codeigniter/downloads/list]Download From Google Code[/url]
 
-Cjax separates your ajax controllers from your regular controllers. While your normal controllers reside in application/controllers, your ajax controllers will reside in application/response.
+Cjax Framework separates your ajax controllers from your regular controllers. While your normal controllers reside in application/controllers, your ajax controllers will reside in application/response.
 
 
 <h2>Install</h2>Download and unzip the Ajax Framework package, then just overwrite everything  from the zip into your CodeIgniter base installation (will not replace any of your files)
