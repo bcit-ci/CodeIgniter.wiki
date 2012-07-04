@@ -92,7 +92,7 @@ function timestamp_to_date($timestamp = "", $format = "d/m/Y H:i:s")
 *
 * Returns the timestamp equivalent of a given HUMAN DATE/DATETIME
 *
-* @author    Cleiton Francisco V. Gomes <http://www.cleiton.net/>
+* @author    Cleiton Francisco V. Gomes <http://www.cleitonfco.com.br/>
 * @access    public
 * @param     string
 * @return    integer
