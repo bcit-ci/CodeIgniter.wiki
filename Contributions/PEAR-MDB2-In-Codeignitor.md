@@ -74,3 +74,6 @@ Adjust the database table name in above query.
 
 [h3]Download[/h3]
 [[File:MDB2.zip]]
+
+[h3]Category[/h3]
+[[Category:Database]]
