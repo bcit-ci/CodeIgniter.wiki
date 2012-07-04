@@ -8,12 +8,12 @@ To use the library, after installation, include the following in your controller
 
 [code]$this->load->library('Erkanaauth');[/code]
 
-The library only has one requirement - you have a table (users) with an id field. If you would like to use the role system, you’ll need a table (roles) with 2 fields (id and name). So, here’s a quick rundown of the library and it’s helper functions:
+The library only has one requirement - you have a table (users) with an id field. If you would like to use the role system, you’ll need a table (roles) with 2 fields (id and name). 
+
+[h3]The library and its helper functions[/h3]
 
 [h4]try_login($condition = array())[/h4]
-This method attempts to log the user in, using an array of conditions. Upon success it will store the user’s ID in a session variable.
-
-I have found, a great way to use this method is within the callback of a login form. Here’s an example of that right here:
+This method attempts to log the user in using an array of conditions. Upon success it will store the user’s ID in a session variable. A great way to use this method is within the callback of a login form:
 
 [code]
 function login() {
