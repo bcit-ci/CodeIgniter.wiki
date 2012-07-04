@@ -1,4 +1,4 @@
-Go back to: [[Language_Translation]]
+Go (back) to: [[Language_Translation]]
 
 
 1.7.x -> 2.0.0 :: removed: scaffolding
