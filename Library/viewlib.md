@@ -1,19 +1,19 @@
 [h3]Why[/h3]
 
-On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using code ingnter it is sometimes easier to rip. Than to learn. 
+On the forums where many questions about embedded views. There is an article written about this topic. But if you just have started using code ingniter it is sometimes easier to rip. Than to learn. 
 
-When I started using CI I thought it would be easy to have only one view. But I never realised how many times you include a page into an other one. So it was time to create an sulution  which will be help me out. Stop including and use the CI way!
+When I started using CI I thought it would be easy to have only one view. But I never realised how many times you include a page into an other one. So it was time to create an solution  which will be help me out. Stop including and use the CI way!
 
 [h3]What does it do[/h3]
 
-It is nog very difficult what this class will do for you but it saves some time when you always want to create multiview pages. The most important things what this lib will do for you are:
+It is not very difficult what this class will do for you but it saves some time when you always want to create multi-view pages. The most important things what this lib will do for you are:
 
 - Get default views from the config file and put them together. 
 - Make it possible to use more themes. 
 
 
 [h3]How to use it[/h3]
-It will be very easy to use this class. I will give you some examples to explane it.
+It will be very easy to use this class. I will give you some examples to explain it.
 
 first we have to set some defaults in the config file. 
 [code]
