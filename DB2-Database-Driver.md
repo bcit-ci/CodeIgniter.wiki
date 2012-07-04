@@ -4,4 +4,4 @@ I've created some IBM DB2 drivers for CodeIgniter, and figured I'd let others wh
 
 2. You must have a DB2 database or client utility installed on your local machine for the ibm_db2 PECL extension to work properly.
 
-When those are up and running, feel free to use the DB2 drivers provided below.
+When those are up and running, feel free to use the DB2 drivers provided below. If you wish to improve, or make changes please feel free to, just upload the changes back to this page.
