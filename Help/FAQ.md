@@ -36,8 +36,11 @@ $foo = $this->db->insert_id();
 
 This is covered in the [url="http://codeigniter.com/wiki/Header_and_footer_and_menu_on_every_page/"]Different Approaches Guide[/url] part of this wiki.
 
-It is also covered a bit below (many references into the forums) in the 'Nested Templates / Views within views (etc) question.
+It is also covered by the next section (on nested templates, view partials etc) which in turn contains many links into the forums - this will provide a wealth of alternative approaches.
 
+It is also asked frequently (hence its presence here - duh!) on the forums -- about once every 36 hours on average, usually prefaced with the lie [i]'I couldn't find anything about how to do this...'[/i].  You're advised (read strongly encouraged) to use the forum search feature and [b]Search in Titles Only[/b] for the words 'header' and 'footer'.
+
+Asking this question anew within the forums is likely to imbue a certain degree of chagrin.
 
 
 
