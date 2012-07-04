@@ -105,5 +105,6 @@ class Site_migrate extends Site_migrate_base {
 /* End of file site_migrate.php */
 /* Location: ./system/application/controllers/site_migrate.php */[/code]
 
-Routes: you can use this "catchall" route to send all URIs to the site_migrate controller. Other routing techniques are discussed in the forum thread attached to this wiki page.
+Routes: 
+This is not required, but if you want to remove the site_migrate string from the URI, you can use routes. You can use the following "catchall" route to send all URIs to the site_migrate controller. Other routing techniques are discussed in the forum thread attached to this wiki page.
 [code]$route['(:any)'] = 'site_migrate/$1';[/code]
