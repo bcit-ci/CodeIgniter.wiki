@@ -1,3 +1,6 @@
+[[Category:Libraries::External]]
+
+
 Authorize.net provides multiple services and APIs to integrate with your systems. One of those is CIM ( Customer Information Manager ). This service allows a system to store ID's related to a customer and charge credit cards related to those ID's without having to store sensitive data on their own systems. 
 
 Using this CI library you can begin to integrate CIM into your site.
