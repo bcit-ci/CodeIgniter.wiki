@@ -163,6 +163,7 @@ $this->proxy->set_http(array(
 // Now you have a simple and short line
 echo $this->proxy->http('DELETE','api.yourdomain.com/api/users');
 /* Code End */
+[/code]
 ============================================================================
 [i]Hope you find this object useful, Cheers![/i]
 Taufan Aditya A.K.A [b]Toopay[/b]
