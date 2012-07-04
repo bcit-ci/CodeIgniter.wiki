@@ -2,6 +2,12 @@
 [[Category:Library::OAuth]]
 
 
+
+[strong]NOTE: I have moved the code for this project to GitHub the url is:
+[url]https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library[/url]
+Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.[/strong]
+
+
 I wrote this library to work with the youtube api. It will let you get an OAuth Request token, authorize the request token, then retrieve an access token. It should be noted that you have to have OAuth setup with google before this will work. 
 
 
