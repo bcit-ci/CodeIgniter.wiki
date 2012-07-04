@@ -19,7 +19,13 @@ tr -d '\15\32' < cron.old > cron.php
 rm cron.old
 [/code]
 
+[b]cron.php bombs around line 82:[/b]
+[code]require(CRON_CI_INDEX);           // Main CI index.php file[/cron]
+This would only happen if you don't have the path to your application's main [b]index.php[/b] defined correctly at line 24:
+[code]define('CRON_CI_INDEX', '/var/www/vhosts/intranet/index.php');   // Your CodeIgniter main index.php file[/code]
 
+[b]"I don't get any errors or output and the script doesn't seem to run. What would cause this?"[/b]
+Apparently some authentication libraries, such as Michael Wales' Erkana authentication library, cause this sort of behaviour (it's possible that any code that depends on sessions could cause this). Just use some conditional logic testing to see if the CRON constant is defined before auto-loading any authentication libraries.
 
 
 [code]
