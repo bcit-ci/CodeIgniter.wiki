@@ -337,6 +337,13 @@ foreach ($pages as $page)
 echo "Hooray! I wrote everything!";
 [/code]
 
+[h3]Keep Active Record from escaping MySQL functions[/h3]
+By default, [i]Active Record[/i] escapes your select statements in order to protect against malicious attacks, like [i]SQL injections[/i]. However, the select method has a second optional boolean parameter that you can set to [b]FALSE[/b] to keep [i]Active Record[/i] from escaping the statement:
+
+[code]
+$this->db->select("CONCAT(somevalue, anothervalue) AS value", FALSE);
+[/code]
+
 [h3]Summary[/h3]
 
 Most functions accept a few other arguments too - the class is fully commented, so have a look at the code to see what else ActiveRecord can do.
