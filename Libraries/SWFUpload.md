@@ -1,4 +1,4 @@
-[[Category:AJAX,Form ]]
+[[Category:AJAX Form]]
 
 Here is how to implement SWFUpload with CI 1.5x
 
