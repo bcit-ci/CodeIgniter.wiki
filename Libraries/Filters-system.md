@@ -21,6 +21,12 @@ with CI) and system/application/filters (application specific filters).
 The filter system is implemented by 2 classes (system/library/CI_Pipe and Filter). CI_Pipe is
 filter manager - it does all the rules matching and runs filters specified in the configuration file.
 
+[h3] Request execution flow [/h3]
+
+The diagram below shows the way the request is executed in CI with the filters system.
+
+[[Image:Request_processing_with_filters.png]]
+
 [h3] Required changes in CodeIgniter.php [/h3]
 
 To enable the filter system system/base/CodeIgniter.php had to be changed:
