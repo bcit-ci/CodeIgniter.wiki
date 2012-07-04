@@ -12,6 +12,7 @@ This class is intend to help you crafting an SQL statement with funky way.
 7. Log and error flag.
 
 [h3]DOWNLOAD[/h3]
+[[File:DbhelperLibrary_v1.0.2.zip]] [LATEST]
 [[File:DbhelperLibrary_v1.0.1.zip]]
 
 [h3]VERSION HISTORY AND DESCRIPTION[/h3]
@@ -72,6 +73,37 @@ $res = $this->dbhelper->delete_from_sometable_where_or(array('id' => 1, 'name' =
 var_dump($res);
 $res = $this->dbhelper->delete_from_sometable_where_and(array('group_id' => 1, 'active' => 1))->execute();
 var_dump($res);
+[/code]
+============================================================================
+[i][from version 1.0.2][/i]
+[b]MORE FEATURES(All old feature still there):[/b]
+
+1. More available chaining method (SELECT, FROM, WHERE, ORDER BY).
+2. Some shorthand for SELECT, for now : CONCAT and DISTINCT.
+3. Support chaining and nested WHERE.
+
+[code]
+$this->load->library('dbhelper');
+// Simple chain method
+$res = $this->dbhelper->select_all()
+                      ->_from('sometable')
+                      ->_where_open()
+                      ->_where(array('foo','=','bar'))
+                      ->_where_close()
+                      ->query();
+var_dump($res); // Will generates "SELECT * FROM sometable WHERE ( foo = 'bar' )"
+// Another chain method, but with nested WHERE and using some concat shorthand
+$res = $this->dbhelper->select_concat('name,(,email,)')
+                      ->_fields('username, active')
+                      ->_from('sometable')
+                      ->_where_open()
+                      ->_where(array('foo','=','bar'))
+                      ->_and()
+                      ->_where_or(array('active' => 1, 'confirmed' => 1))
+                      ->_where_close()
+                      ->_order_by('last_login')
+                      ->query();
+var_dump($res); // Will generates  "SELECT CONCAT(name,'(',email,')'), username, active FROM sometable WHERE ( foo = 'bar' AND (active = '1' OR confirmed = '1' ) )"
 [/code]
 ============================================================================
 [i]Hope you find this object useful, Cheers![/i]
