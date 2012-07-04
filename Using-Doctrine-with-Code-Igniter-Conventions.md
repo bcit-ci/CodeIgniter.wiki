@@ -134,3 +134,30 @@ CREATE TABLE `migration_version` (
   `version` int(11) default NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 [/code]
+
+Finally, create the actual migration in a file named `001_create_songs.class.php` inside system/application/migrations/ and add the following:
+
+[code]
+&lt;?php
+
+class CreateSongs extends Doctrine_Migration_Base {
+    public function up() {
+        $this->createTable('songs', array('title' => array('type' => 'string')));
+    }
+
+    public function postUp() {
+        $migrationTest = new MigrationTest();
+        $migrationTest->title = 'We Built This City';
+        $migrationTest->save();
+    }
+
+    public function down() {
+        $this->dropTable('songs');
+    }
+
+    public function postDown() {
+        $migrationTest = Doctrine::getTable('songs')->findOneByTitle('We Built This City');
+        $migrationTest->delete();
+    }
+}
+[/code]
