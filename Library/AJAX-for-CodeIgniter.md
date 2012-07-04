@@ -4,7 +4,7 @@ Download: [[File:AJAX-for-CodeIgniter.zip]]
 
 
 
-Below is a quick how-to-use article. For code references and full class documentation, please read the user guide that comes with the zip file. Enjoy.
+Below is a quick and simple how-to-use article. For code references and full class documentation, please read the full user guide that comes with the zip file. Enjoy the release.
 
 - siric
 
