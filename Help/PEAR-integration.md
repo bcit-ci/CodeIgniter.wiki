@@ -39,10 +39,10 @@ You need to enable hooks inside the config.php:
 
 Open hooks.php and add a hook:
 [code]$hook['pre_controller'][] = array(
-'class' => 'Pear_hook',
-'function' => 'index',
-'filename' => 'pear_hook.php',
-'filepath' => 'hooks'
+  'class' => 'Pear_hook',
+  'function' => 'index',
+  'filename' => 'pear_hook.php',
+  'filepath' => 'hooks'
 );[/code]
 
 Then create a new file called pear_hook.php:
@@ -50,14 +50,12 @@ Then create a new file called pear_hook.php:
 [code]&lt;?php
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
-class Pear_hook
-{
-function index()
-{
-// on Apache
-// ini_set('include_path',ini_get('include_path').':'.BASEPATH.'application/pear/');
-ini_set('include_path',ini_get('include_path').';'.BASEPATH.'application/pear/');
-}
+class Pear_hook{
+  function index(){
+  // on Apache
+  // ini_set('include_path',ini_get('include_path').':'.BASEPATH.'application/pear/');
+  ini_set('include_path',ini_get('include_path').';'.BASEPATH.'application/pear/');
+  }
 }
 
 ?&gt;[/code]
@@ -75,9 +73,9 @@ class PearLoader{
    require_once($package.'/'.$class.'.php');
    $classname = $package."_".$class;
    if(is_null($options)){
- return new $classname();
+  return new $classname();
    }else{
- return new $classname($options);
+  return new $classname($options);
    }
   }
 }
