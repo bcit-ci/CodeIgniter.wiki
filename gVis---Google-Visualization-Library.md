@@ -6,6 +6,9 @@ By no means is this  library complete, but it does provide a good framework of q
 For more information on Google Visualization: [url]http://code.google.com/apis/visualization/documentation/index.html[/url]
 
 <b>Usage</b>
+Add the gVis Library to you "libraries" folder
+[link]http://codeigniter.com/wiki/f4c2769439b82eb6d6c285219445362b/[/link]
+
 Add the Google AJAX Library to the header of your page:
 [code]
 &lt;head&gt;
