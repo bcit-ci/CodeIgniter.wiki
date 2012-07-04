@@ -58,8 +58,8 @@ $this->richmail->send();
 * It does not currently appear to support two inline images with the same name correctly - solve this by making sure all images have unique filenames.
 
 [h3]Updated to work with CodeIgniter 1.5.3[/h3]
-This is the same class updated to work with Code Igniter 1.5.3
-[http://in.solit.us/archives/show/36964 MY_Email.php]
+This is the same Richmail class but updated to work with Code Igniter 1.5.3
+[url=http://in.solit.us/archives/show/36964]MY_Email.php[/url]
 
 Just drop it into the /application/libraries directory and use as you would use the email class.
 
