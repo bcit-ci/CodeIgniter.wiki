@@ -50,4 +50,4 @@ Please also take into consideration if you use this library that this is my firs
 
 [b][i]Asset Linker library was tested using PHP 4.4.4[/i][/b]
 
-[[File:Asset_Linker_0.1.zip]]
+[[File:Asset_Linker_0.1.1.zip]]
