@@ -42,9 +42,9 @@ The display_helper.php file contains the functions used in the view file
 | show value if it's not the same as the default value
 | ----------------------------
 */
-function display($value,$default)
+function display($value,$default,$replacement = NULL)
 {
-    return ($value == $default)?'':$value;
+    return ($value == $default)?(( ! is_null($replacement))?$replacement:''):$value;
 }
 /* 
 | ----------------------------
@@ -102,3 +102,7 @@ An example of the display_isset function
 // with helper
 <p&lt;?php echo display_isset($class,' class="%s"') ?&gt;>hello world</p>
 [/code]
+
+[b]Updates[/b]
+29-08-2008 : added replacement parameter to display function. Usage ;
+[code]display($row['start_date'],DEFAULT_DATE,date('Y-m-d'))[/code]
