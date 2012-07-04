@@ -57,6 +57,8 @@ Test it and post your feedbacks on the [url=http://codeigniter.com/forums/viewth
 
 - For configuring the system have a look at the file system/application/config/freakauth_light.php (is pretty commented)
 - For understanding how to customise your views, open the files in system/application/views/FreakAuth_light/template look at their content and try to understand it.
+- After installing my home page redirects to freakauth, how do I change this?
+-- In config/routes.php you can change the default controller
 
 [h2]Some links to forum posts on specific problems[/h2]
 
