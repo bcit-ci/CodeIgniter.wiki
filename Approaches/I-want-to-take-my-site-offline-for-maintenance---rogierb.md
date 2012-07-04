@@ -35,9 +35,9 @@ At the bottom ( just before the 'end of config.php') insert the following code:
 
 
 [h4]Step three[/h4]
-To let the system know what hook to use we need to edit hooks.php. This is in the application/config folder aswell
+To let the system know what hook to use we need to edit hooks.php. This is in the application/config folder aswell.
 
-you need to insert the follwing code 
+You need to insert the follwing code 
 [code]
 $hook['pre_system'][] = array(
      'class'    => 'site_offline_hook',
