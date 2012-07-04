@@ -42,7 +42,7 @@ application/libraries/MY_Language.php
 * Adds a language identifier prefix to all site_url links
 * Loads the default language file
 * 
-* version 0.10 (c) Wiredesignz 2008-04-21
+* version 0.11 (c) Wiredesignz 2008-04-21
 */
 class MY_Language extends CI_Language
 {
@@ -94,7 +94,7 @@ class MY_Language extends CI_Language
             if ($lang_abbr != $RTR->config->item('lang_ignore'))
             {
                 //check and set the language identifier
-                $index_page .= ($index_page) ? '/'.$lang_abbr : $lang_abbr;
+                $index_page .= ($index_page) ? '/'.$lang_abbr.'/' : $lang_abbr.'/';
                 
                 //reset the config index_page value
                 $RTR->config->set_item('index_page', $index_page);
