@@ -15,6 +15,13 @@ Co-Author:    Pat Andrew  ( [url]http://patandrew.com[/url] )
     If you are the original Author and would like to take credit, please contact Pat Andrew.
 [/b]
 
+[b]
+----------------------------------------------------------------------
+--
+--  [color=red]UPDATE![/color]
+--  Cookie user authentication has been fixed.   5/2/2009
+--
+----------------------------------------------------------------------[/b]
 
 
 
@@ -85,7 +92,7 @@ $this->vbuser->getAvatar($this->vbuser->info['userid']);
 
 
 
-[size=3][b][url=http://codeigniter.com/wiki/f2797a5ebc21a57d5d674a510e0de939/]Download this package![/url][/b][/size]
+[size=3][b][url=http://codeigniter.com/wiki/552550cf455f7f2247c226b35a010b30/]Download this package![/url][/b][/size]
 
 
 [[Category:Contributions::Libraries::Authentication]]
