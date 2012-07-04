@@ -36,6 +36,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * 100% Ajax
 * Zero Configuration
 * No page footprint
+* Insanely Fast
 * No inline codes
 * No Snippets or JavaScript needed
 * No front-end JavaScript.
