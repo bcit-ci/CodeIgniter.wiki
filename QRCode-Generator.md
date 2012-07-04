@@ -114,7 +114,7 @@ Version 1.0: 03 December 2008
 
 
 [b]TECHNICAL SUPPORT[/b]
-Bear in mind that I did not write the QRCode generator itself, I merely ported it to CI, and can only support it to that extent. In other words, if you have problems with the generator itself, please contact the original author. If you have problems setting up or using this helper within your CI project, I can probably help with that. For any questions or problems with this helper file, [url=http://www.pixelsandcode.net/contact]please contact me[/url] and I'll do my best to assist.
+Bear in mind that I did not write the QRCode generator itself, I merely ported it to CI, and can only support it to that extent. In other words, if you have problems with the generator itself, please contact the original author. If you have problems setting up or using this helper within your CI project, I can probably help with that. For any questions or problems with this helper file, visit the [url=http://codeigniter.com/forums/viewthread/98807/]official support forum thread[/url] and I'll do my best to assist.
 
 Cheers,
 
