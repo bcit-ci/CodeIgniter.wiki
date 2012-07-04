@@ -31,7 +31,7 @@ RewriteRule ^(.*)$ /index.php?/$1 [L][/code]
 
 [h3]Solution 3[/h3]
 Create a file called .htaccess, paste the following code into the document and upload to your server at the root web directory.
-
+[code]
 # Customized error messages.
 ErrorDocument 404 /index.php
 
@@ -45,3 +45,4 @@ DirectoryIndex index.php
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.*)$ index.php/$1 [L,QSA]
 </IfModule>
+[/code]
