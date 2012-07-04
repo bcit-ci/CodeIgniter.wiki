@@ -41,6 +41,10 @@ You can create these types of nodes with the library:
 -- Output DOMDocument tree as a file
 -- Load an XML document for processing
 
+The code is pretty well commented, so with these examples you should be able to figure out how to use the rest of the functions.
+
+Familiarity with the PHP DOM object is highly recommended, and this is PHP5 only.
+
 [h3]Installation[/h3]
 
 This is easy - put it in your /application/libraries/ folder.
