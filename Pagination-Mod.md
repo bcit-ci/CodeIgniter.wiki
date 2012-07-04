@@ -3,6 +3,7 @@ I modified the Pagination class because I needed it to use page number in the li
 Here is the code:
 
 [code]
+&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
@@ -143,7 +144,7 @@ class CI_Pagination {
         
         $uri_page_number = $this->cur_page;
         //$this->cur_page = floor(($this->cur_page/$this->per_page) + 1);
-        $this->cur_page = floor(($this->cur_page) + 1);
+        $this->cur_page = floor($this->cur_page);
 
         // Calculate the start and end numbers. These determine
         // which number to start and end the digit links with
@@ -213,4 +214,5 @@ class CI_Pagination {
     }
 }
 // END Pagination Class
+?&gt;
 [/code]
