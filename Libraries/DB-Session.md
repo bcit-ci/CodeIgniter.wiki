@@ -6,7 +6,7 @@ This class works with the new CodeIgniter v1.4 ! (and 1.5)
 
 The usage is the same as the bundled Code Igniter session class. So you use it like :
 
-[code]$this->db_session->set_userdata('info' => 'some thing interresting');[/code]
+[code]$this->db_session->set_userdata('info', 'some thing interresting');[/code]
 
 and get back data like :
 
