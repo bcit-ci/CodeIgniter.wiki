@@ -11,7 +11,7 @@ Meanwhile, you might want to check out:
 
 [h2] CodeIgniter PDO SQLite3 quick setup [/h2]
 
-Download the CodeIgniter Wiki file: [code] pdo_sqlite_driver.zip [/code]
+Download the CodeIgniter Wiki file: [[File:pdo_sqlite_driver.zip]]
 Create a /pdo/ subdirectory, as in: [code] CodeIgniter/system/database/drivers/pdo/ [/code] 
 Unzip pdo_sqlite_driver.zip into the new [code] /pdo/ [/code] directory.
 Un-comment the PHP5 PDO database interface drivers; [code]extension=php_pdo.dll[/code] and [code]extension=php_pdo_sqlite.dll[/code] in PHP.ini
