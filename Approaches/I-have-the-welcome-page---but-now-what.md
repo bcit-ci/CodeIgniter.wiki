@@ -20,11 +20,11 @@ Basically you want to know what other people do, so you can pinch all the ideas 
 [b]Discussion:[/b]
 
 Things you can expect to learn in here:
- [b]o[/b]  Wow -- nearly everyone uses MY_Controller!
+ [b]o[/b]  Wow -- nearly everyone uses MY_Controller - why doesn't CI just ship with an empty one?
  [b]o[/b]  Oh, you can do the same thing to MY_Model?
- [b]o[/b]  Documentation tools - aren't they for Big Projects with Lots Of People only?
- [b]o[/b]  Code versioning systems - aren't they for Big Projects with Lots Of People only?
- [b]o[/b]  I never knew that NetBeans could give me auto-complete on CI's helpers and library methods!
+ [b]o[/b]  Documentation tools - aren't they for Big Projects with Lots Of Forgetful People only?
+ [b]o[/b]  Code versioning systems - aren't they for Big Projects with Lots Of Clumsy People only?
+ [b]o[/b]  Gosh - NetBeans can do auto-complete on CI's helpers and library methods?
 
 
 
