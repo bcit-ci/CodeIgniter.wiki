@@ -58,7 +58,23 @@ And I will generate the routes and language-files automaticaly. Later more on th
 
 // default language
 
-$config['language']        = 'dutch';
+#$config['language']    = 'dutch';
+
+$domains = array(
+    'domain.nl'     => 'dutch',
+    'domain.com'     => 'english'
+);
+
+$host = implode('.', array_slice(explode('.', $_SERVER['HTTP_HOST']), -2));
+
+if (key_exists($host, $domains))
+{
+    $config['language']    = $domains[$host];
+} 
+else
+{
+    $config['language']    = 'dutch';
+}
 
 // available languages (key: language code, value: language name) 
 
