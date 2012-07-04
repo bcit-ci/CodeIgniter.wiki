@@ -1,30 +1,23 @@
+[[Category:Library]] | [[Category:Library::Community]] | [[Category:Library::Cache]]
+
 Delete the cache for the current page or for the page at the URI supplied by the first parameter.
 
-[code]
-// Deletes the current page's cache;
-$this->output->clear_page_cache();
-[/code]
+[code]// Deletes the current page's cache;
+$this->output->clear_page_cache();[/code]
 
-[code]
-// Deletes the cache for "/welcome/index";
-$this->output->clear_page_cache('welcome/index')
-[/code]
+[code]// Deletes the cache for "/welcome/index";
+$this->output->clear_page_cache('welcome/index')[/code]
 
-[code]
-// Deletes the exact cache file 67d8b8110269ea53756e4d7090152bfc;
+[code]// Deletes the exact cache file 67d8b8110269ea53756e4d7090152bfc;
 $filepath = $this->config->item('cache_path').'67d8b8110269ea53756e4d7090152bfc';
-$this->output->clear_page_cache(null, $filepath);
-[/code]
+$this->output->clear_page_cache(null, $filepath);[/code]
 
 For flashdata, call it before you redirect:
-[code]
-$this->clear_page_cache($newURI);
+[code]$this->clear_page_cache($newURI);
 $this->session->flashdata('logout','Laters!');
-redirect($newURI);
-[/code]
+redirect($newURI);[/code]
 
-[code]
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+[code]&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
  * Cache file naming routine factored out to allow for manual deletion.
@@ -101,5 +94,4 @@ class MY_Output extends CI_Output {
 // END MY_Output Class
 
 /* End of file MY_Output.php */
-/* Location: ./system/application/libraries/MY_Output.php */
-[/code]
+/* Location: ./system/application/libraries/MY_Output.php */[/code]
