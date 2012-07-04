@@ -27,7 +27,7 @@ class Menu
            '5' => anchor('test', 'Test'),
     );
 
-        if($uid > 0){
+        if($this->uid > 0){
             $this->['3'] = anchor('contact/person', 'Profile');
             $this->sub['contact'] = array(
                 anchor('contact/person','User'),
@@ -49,6 +49,7 @@ class Menu
     function mkMenu()
     {
         $CI =& get_instance();
+        $this->uid = $CI->db_session->userdata('uid');
         $this->setVars();
         ksort($this->menu);
         $segment = $CI->uri->segment(1);
