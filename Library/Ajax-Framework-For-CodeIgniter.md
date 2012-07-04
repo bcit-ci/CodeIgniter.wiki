@@ -425,18 +425,7 @@ The Ajax Framework is  already configured to automatically detect any Jquery req
 
 [h2]Creating AJAX Framework (4.2+) Plugins[/h2]
 
-A whole plugin API section would be nice, but in the mean time here are some insights on how to create custom plugins. 
-
-Put bluntly, with the Ajax Framework you can literally execute Javascript from PHP, and with Cjax Plugins you can execute your own custom Javascript Code through $ajax object from PHP anywhere in your application. This makes it handy dandy, for you to consolidate solid functionality through your application, and easily execute without having to get your hands dirty with chunks of javascript everywhere.
-
-
-[h4]Why[/h4]
-Easily access your code
-Helps avoid redundancy
-Hide your JavaScript Code
-Ajax Oriented - if you are working on a web 2.0 application you might as well
-Resource Efficient and fast
-You can integrate any other library or JavaScript Framework to be  Executed From PHP
+Put bluntly, with the Ajax Framework you can literally execute JavaScript from PHP, and with Cjax Plugins you can execute your own custom JavaScript Code through $ajax object from PHP anywhere in your application. This makes it handy dandy, for you to consolidate solid functionality through your application, and easily execute without having to get your hands dirty with chunks of JavaScript everywhere.
 
 
 [h4]Scope[/h4]
