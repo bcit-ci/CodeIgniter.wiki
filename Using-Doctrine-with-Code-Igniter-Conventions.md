@@ -88,11 +88,6 @@ With that set up you can use Song in your controller as so:
 
 [code]
 class Welcome extends Controller {
-    
-    function Welcome() {
-        parent::Controller();    
-    }
-    
     function index() {
         $this->load->doctrine('song');
         $this->song->findAll();
