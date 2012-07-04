@@ -43,3 +43,5 @@ A simple PHP storage registry.
         // do something
     }
 [/code]
+
+[[Category:Contributions::Libraries::Miscallenous]]
