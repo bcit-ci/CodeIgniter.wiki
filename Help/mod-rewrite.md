@@ -1,5 +1,20 @@
 [[Category:Help::ApacheConfig]]
 
+You need to perform the following steps to get this working:
+
+[b]1. Create a .htaccess file to configure the rewrite engine[/b]
+
+[b]2. Set $config['index_page'] to an empty string[/b]
+
+[b]3. Make sure your apache uses the mod_rewrite module[/b]
+
+[b]4. Make sure apache is configured to accept needed .htaccess directives[/b]
+
+[b]5. Restart apache and test[/b]
+
+
+[h3]1. Create your .htaccess file[/h3]
+
 Create a new file named .htaccess and put it in your web directory
 
 <IfModule mod_rewrite.c>
@@ -16,7 +31,50 @@ copy con .htaccess [Enter]
 [Press CTRL + Z]
 The blank file .htaccess will be created. Now you can edit it using Notepad or something and copy the script above.
 
-[h3]How does it work ?[/h3]
+[h3]2. Set $config['index_page']  to an empty string[/h3]
+Open your [code]system/application/config/config.php[/code] and find the line that assigns $config['index_page'] a value, usually:
+[code]$config['index_page'] = "index.php";[/code]
+
+and change it to:
+
+[code]$config['index_page'] = '';[/code]
+
+Save the file.
+
+[h3]3. Make sure your apache has mod_rewrite activated[/h3]
+This means that the apache must be configured to load the mod_rewrite module (or it might have it compiled-in). For module inclusion, usually you have to look for a line like this in httpd.conf or a file loaded by it (hint: use some quick file search utility to grep files with lines containing 'rewrite' string):
+
+[code]LoadModule rewrite_module /usr/lib/apache2/modules/mod_rewrite.so[/code]
+
+On a Windows machine this line might look this way:
+
+[code]LoadModule rewrite_module modules/mod_rewrite.so[/code]
+
+If it is commented out (# in front), make sure to uncomment it and save the file. Checking if the corresponding module exists may be a good idea as well (but it usually does).
+
+[h3]4. Make sure apache accepts needed .htaccess directives[/h3]
+This means that apache is explicitly configured to allow .htaccess files to override those directives that you use in your .htaccess file from step 1. above.
+
+It seems to be sufficient if you add these two lines to your <Directory> section where you configure the document root for your CI application:
+
+[code]
+<Directory "/some/absolute/path/htdocs">
+...
+Options FollowSymLinks
+AllowOverride FileInfo
+...  
+</Directory>
+[/code]
+
+There might be other Options listed, just make sure you have [b]FollowSymLinks[/b] as well.
+
+[h3]5. Restart apache and test your application[/h3]
+
+[b]Works? Congratulations![/b]
+
+Doesn't work? Ehrrr... well, do not give up; equip yourself with patience, double check all steps above and if it still does not work, post on the forum giving all details of your setup.
+
+[h3]How does URL rewriting work?[/h3]
 [code]
 <IfModule mod_rewrite.c>
 ...
