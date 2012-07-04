@@ -1,14 +1,11 @@
-[[Category:databases]]
+[[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Database]]
 
-[h3]INTRODUCTION/BACKGROUND[/h3]
+[h3]Introduction[/h3]
 PHP5 core now includes the SQLite (file-based) database and PDO (PHP Data Objects) database interface layer.
-
 
 SQLite is an open-source, embedded, relational database.  SQLite is written in C and is less than 1/4 Meg in size (the whole SQLite RDBMS 'engine' fits nicely in memory).  SQLite is bullet fast (yes, faster than mySQL or PostgreSQL - until queries grow complex enough to benefit from a query optimizer).  A temporary SQLite database can even be used in memory and left for garbage collection with the calling script - very PHP-like.  
 
-
 Embedded means that SQLite is intertwined in the host application process (PHP in our case) that calls it; embedded also means that there's no networking (configuration) required.  SQLite was designed for embedded use (by D Richard Hipp at General Dynamics for Navy guided missile destroyers); therefore, no user names, passwords or groups are involved, either.
-
 
 SQLite has been used for fairly large applications (the Apple OS X, Sun Solaris, Mozilla, Linux Palm OS, KDE Amarok audio player, YUM package manager, smart phones, D-Link etc.); there are many forums, blogs and wikis, based on SQLite.  So, don't dismiss SQLite - just because it's not mySQL or PostgreSQL.  Like any tool, there's a proper time and place for it e.g. for occasions when "squirrel hunting with an elephant gun" is not called for, such as a configuration repository, simple small volume uses etc.  Remember, mySQL or PostgreSQL are not ALWAYS called for (or fastest), either.
 
@@ -18,21 +15,17 @@ SQLite3 (the PHP default) requires PDO access, rather than PHP calls, as was the
 
 Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from each database vendor - to implement the specific features of that vendor's database offering.
 
-
 The SQLite site documentation is sketchy.  "The Definitive Guide to SQLite" by Michael Owens is a 5-star Apress (hardcover) book ... MORE than worthwhile.
 
-[h3]CodeIgniter IMPLEMENTATION[/h3]
+[h3]CodeIgniter Implementation[/h3]
 This (http://codeigniter.com/forums/viewthread/52588/P15/#259228) CI forum thread chronicles how I got to the implementation, that follows.  CI PDO/SQLite capability boils down to adding the following two files to the CI file tree.
 
-[code]
-/system/database/drivers/pdo/pdo_driver.php 
-/system/database/drivers/pdo/pdo_result.php 
-[/code]
+[code]/system/database/drivers/pdo/pdo_driver.php 
+/system/database/drivers/pdo/pdo_result.php[/code]
 
 Contents of those files follow; just copy and paste the following into new files in the above path. For your convenience, I uploaded these two files; I had to use .txt file extensions, as the file upload facility precludes uploading .php files; so, search for pdo_driver.txt and pdo_result.txt; just rename the .txt extension to .php
 
-[h3]PDO_DRIVER.PHP:[/h3]
-
+[h4]pdo_driver.php[/h4]
 [code]&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
@@ -447,9 +440,7 @@ class CI_DB_pdo_driver extends CI_DB
 }
 
 ?&gt;[/code]
-
-[h3]PDO_RESULT.PHP:[/h3]
-
+[h3]pdo_result.php:[/h3]
 [code]&lt;?php
 /**
 * PDO Result Class
@@ -698,8 +689,7 @@ For completeness, these are the functions:
 (jtiai)
 To be able to use SQLite3 with CI 1.6.2 (and PHP 5.2.0) two additional Functions from sqlite_driver.php have to be copied into pdo_driver.php:
 
-[code]
-    // --------------------------------------------------------------------
+[code]    // --------------------------------------------------------------------
 
     /**
      * Set client character set
@@ -727,18 +717,13 @@ To be able to use SQLite3 with CI 1.6.2 (and PHP 5.2.0) two additional Functions
     function _close($conn_id)
     {
         // Do nothing since PDO don't have close
-    }    
-    
-
-
-[/code]
+    }[/code]
 
 [h3]Ok; you're ready to 'rock & roll'.[/h3]
 
-SQLite use is beyond the intent of this WIKI posting; but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in 0.02 seconds (per CI benchmarking) ... not TOO pokey!  <G>
+SQLite use is beyond the intent of this wikiposting; but, the following might give you an idea to get started.  It loads directory file names (say, some .html web pages) into an SQLite database ... and, then, prints them to the browser for verification.  For straightforward simplicity, it's procedural.  I've, also, done it, using CI MVC classes, and it calculates my sidebar links in 0.02 seconds (per CI benchmarking) ... not TOO pokey!  <G>
 
-[code]
-&lt;?php
+[code]&lt;?php
 /**
  * articleLoader.php loads a directory file listing into an SQLite table.
  * Place this script in the directory, containing files to be "loaded";
@@ -834,9 +819,7 @@ foreach ($dbConn->query('SELECT * FROM articles', PDO::FETCH_ASSOC) as $row)
 
 print "</pre>";
 
-?&gt;
-[/code]
+?&gt;[/code]
 
 Enjoy ...
-
 /Mike
