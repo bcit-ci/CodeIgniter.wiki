@@ -6,9 +6,8 @@ I've fixed them and adjusted the constructor to enable it, reading a params arra
 You can download it here:
 [[File:Spreadsheet_Excel_Reader.zip]]
 
-[b]1. Save the Spreadsheet_Excel_Reader.php from downloaded archive to 
+[b]1. Save the Spreadsheet_Excel_Reader.php from downloaded archive to[/b]
 ./system/application/libraries/
-[/b]
 
 [b]2. change error_reporting in your index.php to[/b]
 error_reporting(E_ALL ^ E_NOTICE);
