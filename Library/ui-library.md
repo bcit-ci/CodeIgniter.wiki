@@ -13,7 +13,7 @@ With few php lines you can create very nice ui components. This library will be 
 Thank you for your feedback,
 
 
-[http://www.mindware.ro/2007/10/simple-interface-library-for-code.html]Here are the details for implementation[/url]
+[url=http://www.mindware.ro/2007/10/simple-interface-library-for-code.html]Here are the details for implementation[/url]
 
 [b]Implemented[/b]
 
