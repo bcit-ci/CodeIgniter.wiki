@@ -2,6 +2,7 @@ Well... its not so much of a plugin as a "how-to".  I've needed to be able to ge
 
 So here's how to implement it in your own project.
 1) Get a copy from [url=http://www.digitaljunkies.ca/dompdf/ ]http://www.digitaljunkies.ca/dompdf/[/url]
+
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/plugins/dompdf
 3) Create the plugin.  I've named it "to_pdf_pi.php"[code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
