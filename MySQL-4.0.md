@@ -21,14 +21,14 @@ Open up system/database/drivers/your_driver/your_driver_driver.php Find the db_s
 [code]
 function db_set_charset($charset, $collation)
     {
-    if($charset == false || $collation == false)
-    {
-        return true;
-    }
-    else
-    {
-        return @mysql_query("SET NAMES '".$this->escape_str($charset)."' COLLATE '".$this->escape_str($collation)."'", $this->conn_id);
-    }
+        if($charset == false || $collation == false)
+        {
+            return true;
+        }
+        else
+        {
+            return @mysql_query("SET NAMES '".$this->escape_str($charset)."' COLLATE '".$this->escape_str($collation)."'", $this->conn_id);
+        }
     }
 [/code]
 Then, in your database.php:
