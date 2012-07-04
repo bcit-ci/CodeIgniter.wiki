@@ -50,6 +50,5 @@ There are many, many other configurable options (width, height, stylehseet to us
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.professays.com/]Essay Help[/url]- essay writing help [url=http://www.hqessays.com/]Buy Essay[/url] - help with writing essay papers
-[url=http://seoappraisal.com/seo-services/]seo services[/url] - seo services
-[url=http://seoappraisal.com/learn/]learn seo[/url] - seo services
+[url=http://www.puredissertation.com/]Custom Dissertation[/url] | [url=http://www.professays.com/]Custom Essay[/url] | [url=http://www.pureresearchpapers.com/]Custom Research Paper[/url] | [url=http://www.puretermpapers.com/]Custom Term Paper[/url] | [url=http://www.hqessays.com/]Buy Essay[/url]
+[url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
