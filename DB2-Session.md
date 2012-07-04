@@ -17,7 +17,9 @@ Created in March 2008, it takes the new version of CodeIgniter's 1.6.1 Session c
 
 [h3]Final Note[/h3]
 
-There may be some final improvements but they will be logged on this wiki page. Any criticism to help improve this mod is welcome.
+There may be some final improvements and they will be logged on this wiki page. Any criticism to help improve this mod is welcome.
+
+[url=http://codeigniter.com/forums/viewthread/75687/]Discussion thread[/url]
 
 [h3]Now for the code... Enjoy.[/h3]
 
