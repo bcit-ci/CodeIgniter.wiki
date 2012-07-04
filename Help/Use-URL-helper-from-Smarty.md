@@ -1,4 +1,4 @@
-[[Category:Help:TipsAndTricks]]
+[[Category:Help::TipsAndTricks]]
 Some time ago I wrote some very small plugins for Smarty, which allow me to use CI’s URL helper functions (base_url() and site_url()) directly from my Smarty templates. 
 
 So I decided to share them: 
