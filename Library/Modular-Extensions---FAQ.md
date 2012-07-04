@@ -37,7 +37,7 @@ class Blog extends Controller {
 }
 ?&gt;
 [/code]
-
+[h3]The following is general information and not related to Modular Extensions[/h3]
 [b]Q: How can I make a difference between the front-end and the back-end (admin) of my web application?[/b]
 [b]A:[/b] There are more roads leading to Rome. One of your opportunities is to make two applications. But before you do this, you might want to split the application part and the system part of CodeIgniter as described at the wikipage [[Beter Server Setup for CI]] first. In the coming step-by-step plan I will however reference to CodeIgniter as it comes out of the box.
 
