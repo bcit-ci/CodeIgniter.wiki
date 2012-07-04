@@ -145,6 +145,10 @@ A way to build a page with the least amount of code necessary but flexible enoug
 Library: [url=http://ocular.googlecode.com/]Ocular Layout Library[/url]
 A Rails-inspired templating system making it easy to do views-in-views (partials) and much more.
 
+Library: [url=http://codeigniter.com/wiki/p12_Templates/]Page12 Templates[/url]
+URL based template system that separates designers from the application
+
+
 [h4]Database[/h4]
 Library: [url=http://www.ciforge.com/projects/adodb] ADODB [/url]
 A CodeIgniter interface to the ADODB library
