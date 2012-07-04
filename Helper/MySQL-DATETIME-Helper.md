@@ -59,7 +59,7 @@ function mysqldatetime_to_date($datetime = "", $format = "d.m.Y, H:i:s")
 *
 * @author Clemens Kofler <clemens.kofler@chello.at>
 * @access    public
-* @return    integer
+* @return    string
 */
 function timestamp_to_mysqldatetime($timestamp = "", $datetime = true)
 {
