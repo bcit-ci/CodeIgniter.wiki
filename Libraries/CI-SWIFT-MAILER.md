@@ -74,7 +74,30 @@ $hook['pre_controller'][] = array(
                                 );
 [/code]
 
-7) build a controller to test that every works fine ([url=http://www.swiftmailer.org/wikidocs/v3/basic]example taken here[/url])
+7) in your system/application/hooks/ create a new file called MyClasses.php with the following inside
+
+[code]
+&lt;?php
+
+if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+class Myclasses
+{    
+    /**
+     * includes the directory application\my_classes\ in your includes directory
+     *
+     */
+    function index()
+    {
+        //includes the directory application\my_classes\Swift\ 
+        ini_set('include_path', ini_get('include_path').';'.BASEPATH.'application/my_classes/');
+    }
+}
+
+?&gt;
+[/code]
+
+8) build a controller to test that every works fine ([url=http://www.swiftmailer.org/wikidocs/v3/basic]example taken here[/url])
 [code]
 &lt;?php
 class Mail extends Controller 
@@ -106,7 +129,7 @@ class Mail extends Controller
 ?&gt;
 [/code]
 
-8) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
+9) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
 
 [b]IMPORTANT NOTICE: [/b]
 use the examples in the documentation, but change
@@ -124,7 +147,7 @@ require_once "Swift.php";
 require_once "Swift/Connection/SMTP.php";
 [/code]
 
-9) HAPPY CODING!
+10) HAPPY CODING!
 
 [[Category:Libraries::Email]]
 [[Category:Plugin::Swift Mailer]]
