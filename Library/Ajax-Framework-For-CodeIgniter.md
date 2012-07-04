@@ -174,6 +174,17 @@ Now lets make some anchors fire an ajax request, and handle the hello request wi
 
 [code]$ajax->Exec&#40;'achor1',$ajax->call('ajax.php?test/test/Hello'&#41;);[/code]
 
+
+Same result using Jquery:
+[code]
+$(document).ready(function(){
+   $('#achor1').load('ajax.php?test/test/Hello', function() {
+
+   })
+});
+[/code]
+
+
 The above line will create an event listener ajax request attached to  click event to a DOM element with id 'anchor1'.
 
 In your view file.. lets add that anchor:
