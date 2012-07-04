@@ -73,7 +73,7 @@ Please keep in mind that you are using this library at your own risk. Please dir
 - Anthony Graddy
 
 
-Here's the code if you want to see it without downloading:
+[i]Here's the code if you want to see it without downloading:[/i]
 [code]
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
