@@ -39,11 +39,9 @@ $em = $this->imap_pop->grab_email_as_array(1);
 $this->imap_pop->close();
 print_r($em);
 [/code]
-A zip file with the class:
-[[File:imap_pop.php.zip]]
 
-
-A modified version of this class with support for plaintext file attachments (i.e. .html, .php, .txt).
+A version of this class with support for plaintext file attachments (i.e. .html, .php, .txt).
+Also, contains license terms (X11, the "MIT" license)
 [[File:imap_pop_text.zip]]
 
 [[Category:Contributions::Libraries::E-Mail]]
