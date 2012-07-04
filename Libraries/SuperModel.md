@@ -3,7 +3,7 @@
 
 The SuperModel Library is an extension to [[models]] to automate most of the mundane form-generation and validation tasks. Think of it as [[scaffolding]] on steroids. 
 
-The model definition contains a list of fields and configuration attributes (such as label, type, and rules). There is a form generation function that creates an XHTML form using divs, which allows for various layout options using css. SuperModel also takes care of loading, validation, saving (updating or inserting), and joins. 
+The model definition contains a list of fields and configuration attributes (such as label, type, and rules). There is a form generation function that creates an XHTML form using divs, which allows for various layout options using css ([[Supermodel::Html Output]]). SuperModel also takes care of loading, validation, saving (updating or inserting), and joins. 
 
 [b]Please note this library is a work-in-progress. [/b] I am currently making many changes, including API changes that will break applications. As I write this (May 30/2006) I am working on implementing one<>many and many<>many joins. 
 
