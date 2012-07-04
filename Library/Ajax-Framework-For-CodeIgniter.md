@@ -37,6 +37,10 @@ To this point you are done, successfully installing and using Cjax, if the test 
 * No front-end JavaScript.
 * 100% server side
 * Lives in harmony, not in competition with other frameworks
+* Uses a combination of data services objects, xml/json
+* 5+ Years of Improvements and development growth
+
+This framework is an Ajax Framework on its own, integrated into CodeIgnater.
 
 
 <h3>Friendly URLS</h3>
