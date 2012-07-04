@@ -4,4 +4,4 @@ Cast-128 implementation by Devin Doucette
 
 Download the files and extract them to your application/libraries folder.
 
-[[File:Encryption_Class_Cast-128.zip]]
+[[File:Encryption_Class_Cast128.zip]]
