@@ -34,5 +34,5 @@ Hope this helps someone somewhere.
 
 Marc Arbour
 marbour at ci2 dot ca
-[url=http://www.ci2.ca]Ci².ca[/url]
-[url=http://www.ci3.ca]Ci³.ca[/url]
+[url=http://www.ci2.ca]Ci2.ca[/url]
+[url=http://www.ci3.ca]Ci3.ca[/url]
