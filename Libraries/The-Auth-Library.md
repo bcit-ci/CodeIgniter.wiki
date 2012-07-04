@@ -1,4 +1,4 @@
-[color=red][b]The site for this library has died, but the code and installation guide can be found on Adam's personal site [url=http://adamgriffiths.co.uk/user_guide/auth/installation.html]here[/url][/b][/color]
+You can find the code for AG Auth [url=http://github.com/adamgriffiths/ag-auth/]here[/url] and the user guide is available from [url=http://adamgriffiths.co.uk/user_guide/auth/installation.html]here[/url]
 
 The Auth Library is a small but powerful authentication library for CodeIgniter.
 
