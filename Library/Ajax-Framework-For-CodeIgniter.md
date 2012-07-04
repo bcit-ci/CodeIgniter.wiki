@@ -22,7 +22,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 Full support for friendly URLS.
 
 Friendly URLS are supported, but not required to use Cjax. 
-You may access your controllers in any of the following ways:
+You may access your controllers in any of the following ways; these examples make use of controller file application/response/test.php.
 
 [code]
 //ajax.php?controller=$controller&function;=$function
@@ -92,6 +92,9 @@ URL:
 [code]ajax.php?controller=test&function=test&a=Hello&b=World&c=Hello World[/code]
 
 The previous URL, makes use of common URL, and passes three parameters to the controller.
+
+This methods accepts any alphabetic letter in respective order to pass parameters. You may pass: a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z, which will be accessible through function parameter.
+
 
 <h3>Example</h3>
 application/response/test.php
