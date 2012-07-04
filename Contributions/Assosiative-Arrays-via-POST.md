@@ -11,7 +11,7 @@ http://codeigniter.com/forums/viewthread/51260/ (any comments & bug reports shou
 
 [h2]Usage[/h2]
 
-I've wrote a small sample controller which illustrates everything for you, just check it out and check the source codes well :)
+I've written a small sample controller which illustrates everything for you, just check it out and check the source codes well :)
 
 Don't be silly and try the sample controller before installing the modified libraries as it won't work :P
 
