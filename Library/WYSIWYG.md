@@ -6,9 +6,11 @@
 
 [b]First[/b], download the code from [url=http://xinha.python-hosting.com/]Xinha wed site[/url] and copy the xinha folder in the root of Code Igniter, as
 
+[code]
 htdocs
 |-----CodeIgniter
          |------[b]xinha[/b]
          |------system
                    |------- controllers
                    |-------- etc
+[/code]
