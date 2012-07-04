@@ -152,8 +152,12 @@ echo $this->view
 
 [/code]
 
-Inside your master template 
+Rendering your partials inside your master template 
 [code]
+
+&lt;?php $header->render(); ?&gt;
+
+// using __toString()
 
 &lt;?php echo $header; ?&gt;
 
