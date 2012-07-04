@@ -1,6 +1,5 @@
 [[Category:Books]] 
 
-[h2]CodeIgniter for Rapid PHP Application Development[/h2]
 
 [img]http://ecx.images-amazon.com/images/I/41zihepYf2L._SL500_AA240_.jpg[/img]
 
