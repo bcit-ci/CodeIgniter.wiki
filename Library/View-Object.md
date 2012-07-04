@@ -16,8 +16,8 @@ Unlike other libraries and the native CI view loader, this view object does not 
  * Renders partials only (header, content, footer. etc).
  * Allows a plugin or module object to render a partial.
  * 
- * @copyright    Copyright (c) Wiredesignz 2010-11-01
- * @version     0.4
+ * @copyright    Copyright (c) Wiredesignz 2010-11-08
+ * @version     0.5
  * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -46,16 +46,21 @@ class View
     {
         if (is_array($config)) 
         {
-            $this->layout =  $config['layout'];
+            $this->layout = $config['layout'];
             $this->set($config);
         }
     }
+    
+    public static function factory($layout = NULL, $data = array())
+    {
+        return new View(array('layout' => $layout) + $data);
+    }
        
-    public function load($view, $config = NULL) /* add a partial & config */
+    public function load($view, $layout, $data = array()) /* add a partial & config */
     {
         if ( ! isset($this->partials[$view]))
         {
-            $this->partials[$view] = (is_object($config)) ? $config : new self($config);
+            $this->partials[$view] = (is_object($layout)) ? $layout : self::factory($layout, $data);
         }
         
         return $this->partials[$view];
