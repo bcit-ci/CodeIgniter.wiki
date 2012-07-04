@@ -36,7 +36,7 @@ This Wiki is maintained by our community of users.  It serves as a repository fo
 
 [color=inherited;clear:both;display:block][/color]
 
-[h3]Help, policies and guidelines[/h3]
+[h3]Policies and guidelines[/h3]
 If you would like to contribute to the wiki, please start by reading the [[Getting Started]] page.  Only registered members can contribute, so if you don't have an account yet, please sign up by using the links at the top of the page.
 
 {embed="Legal:copyrights"}
