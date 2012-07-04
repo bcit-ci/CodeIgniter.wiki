@@ -5,8 +5,7 @@ CodeIgniter is distributed with one application in mind, but is ready to accommo
 Support for multiple applications is simply a matter of:
 [b]
 * having multiple application folders
-* having one front controller (index.php) per application,
-    or some other crafty way of mimicking this.
+* having one front controller (index.php) per application, or some other crafty way of mimicking this.
 [/b]
 
 Let's start by reviewing CodeIgniter's default file layout (currently v1.5.3). When you download the distribution and extract the archive, you end up with this layout:
