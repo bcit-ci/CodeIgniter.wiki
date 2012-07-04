@@ -3,7 +3,7 @@
 Native_session library was written for those who prefer to use native PHP session handling features over the original CI session implementation and require additional security.
 
 [h3] Benefits over CI_Session [/h3]
- * hardened against session fixation by cookie id TTL (time to live) - regenerates cookie id automatically every given amount of time (right now configured inside the class)
+ * hardened against session fixation by cookie id TTL (time to live) - regenerates cookie id automatically every given amount of time (right now configured inside the class) - see Note about making it setable.
  * you can use all available PHP session storage drivers (database, memcache, etc.)
  * "flash" session attributes (see: "Flash" attributes)
 
@@ -32,6 +32,33 @@ The implementation of flash attributes is based on the Native_session session im
 The original concept:
  * [[PHPsession]]
  * [url=http://www.codeigniter.com/forums/viewthread/529/]Discussion thread[/url]
+
+[h3]Variable Session Times[/h3]
+
+* Locate the [code]_sess_run()[/code] function.  Add this at the start of the function:
+[code]
+$session_id_ttl = $this->object->config->item('sess_expiration');
+        
+        if (is_numeric($session_id_ttl))
+        {
+            if ($session_id_ttl > 0)
+            {
+                $this->session_id_ttl = $this->object->config->item('sess_expiration');
+            }
+            else
+            {
+                $this->session_id_ttl = (60*60*24*365*2);
+            }
+        }
+[/code]
+
+* Remove the number set at the top of the class implementation: [code]var $session_id_ttl;[/code]
+
+* Add [code]$this->object =& get_instance();[/code] to the top of the [code]Native_session()[/code] function
+
+* It should now pick up the [code]$config['sess_expiration'] = 7200;[/code] line in your config.php file.
+
+- Added by HushPe
 
 [h3] Files [/h3]
 
