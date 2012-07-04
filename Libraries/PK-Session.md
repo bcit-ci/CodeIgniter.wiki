@@ -14,10 +14,30 @@ A MY_Session that includes a method to remove session cookie when browse closes.
 */
 class MY_Session extends CI_Session {
     
-    var $close;
+      /**
+     * Cookie Monster eats up the session cookie just before browser closes!
+     *
+     * Okay, fine! It works by creating a cookie that tells CI_Session to
+     * create session cookies that expire when the browser closes
+     *
+     * @access    public
+     * @param    bool
+     * @return    void
+     */
+    function create_cookie_monster()
+    {
+        setcookie($this->sess_cookie_name.'_cm', '*munch*', 0, $this->cookie_path, $this->cookie_domain, 0);
+        $this->sess_time_to_update = -1;
+        $this->sess_update();
+    }
+    
+    // ------------------------------------------------------------------------
 
     /**
-     * Overwrites the core CI_Session _set_cookie function
+     * Write the session cookie
+     *
+     * @access    public
+     * @return    void
      */
     function _set_cookie($cookie_data = NULL)
     {
@@ -38,39 +58,21 @@ class MY_Session extends CI_Session {
             // if encryption is not used, we provide an md5 hash to prevent userside tampering
             $cookie_data = $cookie_data.md5($cookie_data.$this->encryption_key);
         }
-
+        
         // Set the cookie
         setcookie(
                     $this->sess_cookie_name,
                     $cookie_data,
                     // determine if session cookie expires on browser close
-                    $this->close ? 0 : $this->sess_expiration + time(),
+                    isset($_COOKIE[$this->sess_cookie_name.'_cm']) ? 0 : $this->sess_expiration + time(),
                     $this->cookie_path,
                     $this->cookie_domain,
                     0
                 );
     }
     
-    
-    /**
-     * New function to toggle between a session cookie that
-     * expires on browser close and one that doesn't
-     */
-    function expire_cookie($bool)
-    {
-        $this->close = $bool;
-        $this->sess_time_to_update = -1;
-        $this->sess_update();
-    }
-    
 } 
 [/code]
-
-[h3]How to use[/h3]
-
-   * Put MY_Session.php in your system\application\libraries folder
-   * Call $this->session->expire_cookie(true); when cookie should be removed when browser close
-   * Call $this->session->expire_cookie(false); when cookie should last as long as $this->config->item('sess_expiration')
 
 [h3]Example[/h3]
 
@@ -80,20 +82,11 @@ class MY_Session extends CI_Session {
 &lt;input type="checkbox" name="remember_me" id="remember" value="true" /&gt;
 [/code]
 
-   * In your controller, call expire_cookie
+   * In your controller, call create_cookie_monster
 
 [code]
-if ($this->input->post('remember_me')) 
+if ( ! $this->input->post('remember_me')) 
 {
-    $this->session->expire_cookie(false);
-}
-else 
-{
-    $this->session->expire_cookie(true);
+    $this->session->create_cookie_monster();
 }
 [/code]
-
-[h3]How it works[/h3]
-The session cookie which CI_Session creates last between 1-63072000 sec depending on your config.php $config['sess_expiration'] setting.
-
-If the user checks "remember_me" the session cookie should last 'forever' (for 2 years). If the user doesn't check "remember_me" call "expire_cookie(true)" to make the cookie last only till the end of the browser session.
