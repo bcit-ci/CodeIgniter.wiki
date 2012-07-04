@@ -5,7 +5,7 @@ It supports most of the FirePHP protocol except for types = table and group.
 Usage:
 [code]
 $this->load->library('console');
-$this->console->log('woot'); // prints: woot
+$this->console->log('woot'); // prints 'woot' to the firebug console
 $this->console->log(array('foo'=>'bar'), 'warn'); // prints array contents as a warning
 $this->console->log('woot', 'error', true); // prints 'woot' as an error and also writes it to the CI log file
 [/code]
