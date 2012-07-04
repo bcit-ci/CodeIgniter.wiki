@@ -162,7 +162,7 @@ class Excel_reader
             return false;
         }
         
-        if (!($this->_document = file_get_contents &#40;$file&#41;))
+        if (!$this->_document = file_get_contents&#40;$file&#41;)
         {
             return false;
         }
