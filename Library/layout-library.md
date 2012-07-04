@@ -1,6 +1,6 @@
-<b>This is a cake-like layout/view system...</b>
+[h1]This is a cake-like layout/view system...[/h1]
 
-<b>The Class File: (/application/libraries/Layout.php)</b>
+[h2]The Class File: (/application/libraries/Layout.php)[/h2]
 
 &lt;?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -34,7 +34,7 @@ class Layout
 }
 ?&gt; 
 
-<b>In Your Controller:</b>
+[h2]In Your Controller:[/h2]
 
 <u>Place this in the Controllers Parent Constructor:</u>
 
