@@ -279,27 +279,79 @@ class Ajax_pagination {
 =============
 USAGE EXAMPLE
 =============
-----------------------------------------------
-In your CONTROLLER, load this library by adding:
-$this->load->library('Ajax_pagination');
--------------------------
-----------------------------------------
-In your VIEW, put  code lines below:
------------------------------------------
-
+Controller: my_data_page.php
 [code]
-&lt;?
-$config['first_link'] = 'First'; //optional. (i want to replace first page link with 'first'
-$config['div'] = 'content'; //ID of your element to display the result
-$config['base_url'] = 'index.php/my_data_page'; //URL of your data contained page. dont use backslash at the end!
-$config['total_rows'] = $total; //The total data/records (e.g from your database)
-$config['per_page'] = $perPage; //Number of records to show each page.
-$config['postVar'] = 'page'; //the post variable to send (this class uses Post!)
+&lt;? class My_data_page extends controller{
+ function My_data_page(){
+   parent::Controller();
+   $this->load->library('table');
+   $this->load->helper('html');
+   $this->load->library('Ajax_pagination');
+ }
+ function index(){
+    $data['getTotalData'] = $this->getTotaData();
+    $data['perPage'] = $this->perPage();
+    $this->load->view('my_data_page', $data);
+ }
+//Pull 'name' field records from table 'contact'
+ function getData(){
+    
+    $page = $this->input->post('page');
+    if(!$page):
+    $offset = 0;
+    else:
+    $offset = $page;
+    endif;
+        }
+    $sql = "SELECT name FROM contact LIMIT ".$offset.", ".$this->perPage().;
+    $q = $this->db->query($sql);
+    return $q->result();
+ }
+ function getTotalData(){
+  $sql = "SELECT * FROM people";
+  $q = $this->db->query($sql);
+  return $q->num_rows();
+ }
 
+ function perPage(){
+     return 10; //define total records per page
+  }
+
+//Generate table from array
+ function makeColumns(){
+     $peoples = $this->getData();
+     foreach($peoples as $pep):
+     $data[] = $pep->name
+     endforeach;
+     //Make table with 6 columns
+     return  $this->table->make_columns($data, 6);
+)
+
+
+
+ }
+} 
+[/code]
+VIEW: my_data_page.php
+[code]
+&lt;? 
+$config['first_link'] = 'First';
+$config['div'] = 'content'; //Div tag id
+$config['base_url'] = 'index.php/my_data_page';
+$config['total_rows'] = $getTotalData;
+$config['per_page'] = $perPage;
+$config['postVar'] = 'page';
+
+//$config['uri_segment'] = 3;
 $this->ajax_pagination->initialize($config);
 print $this->ajax_pagination->create_links();
-?&gt;;
+//PRINT TABLE
+print $this->table->generate($makeColumns);
+?&gt;
+
 [/code]
+
+
 --------------------------------------------
 NOTES: URI_SEGMENT parameter can't be used.
 --------------------------------------------
