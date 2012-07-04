@@ -23,6 +23,8 @@ I feel we don't have enough sample code so here is one from me on how to get stu
             $this->table->clear();
 
         }
+
+[[Image:Screenshot.gif]]
         $this->load->view('layout/blank', $this->tpl);
     }
 [/code]
