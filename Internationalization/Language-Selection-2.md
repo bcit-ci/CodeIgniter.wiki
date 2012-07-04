@@ -7,14 +7,14 @@ In general your web site will not support all languages of the world. So you con
 
 Additionally you can insert a view element for language selection at some position of your web page that allows to override the initial setting. 
 
-[b]NOTE:[/b] This version does not need a redirect to change the language.
+[b]NOTE:[/b] This version does not need a redirect to change the language. There are no more dependencies on the Session class.
 
 To persist this overridden language selection both a [b]cookie[/b] and an [b]additional URI segment[/b] are used. The additional URI segment contains the string 'l_' and the ISO language code, for example 'l_en-uk' or 'l_de-at'. This URI segment is appended to all link or form URLS via the modified url_helper and the extended Config class.
 
 The language selection results in a change of the standard Code Igniter language configuration ($config['language']), so no further modifications of your web application is necessary.
 
 [b]Requirements[/b]
-  * CodeIgniter  - I have tested it on 1.7.0 but other versions should be fine too.
+  * CodeIgniter  - I have tested it on 1.7.0 but other versions should work fine too.
   * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.7[/url], and [url=http://php5ci.blochberger.us/]5.2.1[/url].
 
 [b]See It Run[/b]
@@ -22,7 +22,9 @@ The language selection results in a change of the standard Code Igniter language
 
 [b]Download[/b]
 All files necessary for the Language Selection are here:
-[[File:lang_select_20090113.zip]] Release 2, 2009-01-13.
+
+- [[File:lang_select_2_20090113.zip]] Release 1, 2009-01-13,
+     original release.
 
 [b]Installation and Configuration[/b]
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
