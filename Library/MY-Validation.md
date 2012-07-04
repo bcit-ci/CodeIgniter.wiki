@@ -81,8 +81,10 @@ class MY_Validation extends CI_Validation
     /*
     * validate date from 3 selects
     *
+    * example : $rule['year'] = 'valid_selectsdate[month,day]';
+    *
     */
-    function valid_date($str,$params)
+    function valid_selectsdate($str,$params)
     {
        $explode = explode(',',$params);
        $month = $this->CI->input->post($explode[0]);
@@ -91,6 +93,44 @@ class MY_Validation extends CI_Validation
        {
           return true;
        }
+       if(check_date($month,$day,$str))
+       {
+           return true;
+       }
+       return false;
+    }
+    /*
+    * validate date from text input
+    *
+    *
+    * example : $rule['date'] = 'valid_textdate[-,2,1,0]';
+    */
+    function valid_textdate($str,$params= '')
+    {
+       if($params == '')
+       {
+           // default setting
+           $divider = '-';
+           $yearpart = 0;
+           $monthpart = 1;
+           $daypart = 2;
+       }
+       else
+       {
+           $explode = explode(',',$params);
+           $divider = $explode[0];
+           $yearpart = $explode[1];
+           $monthpart = $explode[2];
+           $daypart = $explode[3];
+       }
+       $explode2 = explode($divider,$str);
+       if(count($explode2) != 3)
+       {
+               return false;
+       }
+       $year = $explode2[$yearpart];
+       $month = $explode2[$monthpart];
+       $day = $explode2[$daypart];
        if(check_date($month,$day,$str))
        {
            return true;
