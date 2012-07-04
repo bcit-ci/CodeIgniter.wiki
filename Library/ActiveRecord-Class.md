@@ -10,9 +10,9 @@ This page details an implementation of Active Record for CodeIgniter that more a
 [code]
 foreach ($this->_columns as $column)
         {
-            if (($column->Field != 'id') && (property_exists($this,$column->Field))) 
+            if ($column->Field != 'id' && property_exists($this,$column->Field)) 
                         {
-                            eval&#40;'$data["' . $column->Field . '"] = $this->' . $column->Field . ';'&#41;;
+                            $data[$column->Field] = $this->{$column->Field};
                         }
         }
 [/code]
