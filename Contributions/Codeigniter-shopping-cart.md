@@ -26,12 +26,18 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 <h3>Added a contact page with captcha.</h3>
 
 <h3>Updated to CI 1.7.2</h3>
+<p>It seems the original code was developed with 1.6 or so. I updated to 1.7.2.</p>
 <h3>Changed to jQuery</h3>
+<p>Original code had Prototype for javascript. I migraged to jQuery.</p>
 <h3>Added a nudge menu to the front-end</h3>
+<p>Once I added jQuery, there are many menus I could add. However I just chose <a href="http://davidwalsh.name/dw-content/jquery-link-nudging.php">David Walsh's nudge menu for the front sub-menu.</a></p>
 <h3>Random feature products images have a link to product page</h3>
+<p>There are random feature products on the right column. I added links to individual product pages.</p> 
 <h3>Changed admin/products to show more details including categor names</h3>
+<p>Products page shows more details</p>
 <h3>Search function do not pick up inactive products</h3>
-<h3>Added table-sort function (jQuery) to all the backend pages</h3> This enables to sort in both ways, including show rows (10, 20, 30, etc) as well.
+<h3>Added table-sort function (jQuery) to all the backend pages</h3><p>This enables to sort in both ways, including show rows (10, 20, 30, etc) as well.
+
 
 
 <h2>Original code</h2>
