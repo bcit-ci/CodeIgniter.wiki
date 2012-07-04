@@ -1,7 +1,7 @@
 This is a solution for people that are looking for a way to keep associated models, views and controllers in the same directory and thereby making their application more modular.
 
 [h2]Installaion[/h2]
-First of all you should go ahead and grab yourself a copy of the files [[[b]MY_Loader[/b] and [b]MY_Router[/b] | Right]].
+First of all you should go ahead and grab yourself a copy of the files [[File:Modular_Separation.zip | [b]MY_Loader[/b] and [b]MY_Router[/b]]].
 
 It uses two extended core classes; [b]MY_Loader[/b] and [b]MY_Router[/b], both of which should be placed in your [b]application/libraries/[/b] folder.
 You will also need to create the [b]application/modules/[/b] folder.
