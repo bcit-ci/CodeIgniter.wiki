@@ -14,7 +14,7 @@ anchor(isgdURL($longurl));
 [code]
 /**
  * @name   isgdURL helper for Codeigniter
- * @author  Nathan Letsinger <nathan.letsinger@gmail.com>
+ * @author  Nathan Letsinger
  * @copyright  Copyright (c) 2009, Nathan Letsinger
  * @license http://www.gnu.org/copyleft/gpl.html
  *
