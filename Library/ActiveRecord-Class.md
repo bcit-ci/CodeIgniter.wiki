@@ -1,3 +1,5 @@
+[[Category:Library::Database]]
+
 This page details an implementation of Active Record for CodeIgniter that more accurately mimics the way Ruby on Rails works with models. It allows you to abstract large amounts of the querying and creation code out of your models, and can help with streamlining your controller code as well.
 
 [[File:Activerecord.0.3.2.php.zip | Download Version 0.3.2 of the ActiveRecord class ]]
@@ -338,5 +340,3 @@ echo "Hooray! I wrote everything!";
 [h3]Summary[/h3]
 
 Most functions accept a few other arguments too - the class is fully commented, so have a look at the code to see what else ActiveRecord can do.
-
-[[Category:Libraries::Database]]
