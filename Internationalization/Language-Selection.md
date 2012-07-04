@@ -16,9 +16,6 @@ The language selection results in a change of the standard Code Igniter language
   * [[DB Session]], [[OB Session]], etc.
   * PHP of course - I have tested it on PHP [url=http://roland.blochberger.us/]4.4.4[/url], and [url=http://php5ci.blochberger.us/]5.2.1[/url].
 
-[b]See It Run[/b]
-[url=http://lang_select.blochberger.us/]Here you can find a demo site[/url].
-
 [b]Download[/b]
 All files necessary for the Language Selection are here:
 
@@ -27,6 +24,7 @@ All files necessary for the Language Selection are here:
 
 - [[File:lang_select_20070401.zip]] Release 1, 2007-04-01,
       original release.
+
 
 [b]Installation and Configuration[/b]
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
@@ -69,10 +67,6 @@ $this->output->set_header('Content-Type: text/html; charset=UTF-8');
 [b]Inspired by[/b]
   * CakePHP Locale Package, by Andy Dawson
   * Code Igniter Mini-App, Language Detect Library by George Dunlop
-
-
-[b]Further Documentation[/b]
-Please find more documentation [url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select]on my web site[/url].
 
 
 [[Category:Internationalization]]
