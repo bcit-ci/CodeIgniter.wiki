@@ -8,9 +8,10 @@ You need to deal with images - perhaps uploaded by users, or pulled in from anot
  
 [h2]Discussion[/h2]
 
-There are two places you can store your images:
- 1. within the database (the 'blob'), or
- 2. within the file system.
+There are three places you can store your images:
+ 1. within the database (the 'blob'),
+ 2. within the file system, or
+ 3. hosted on another site and included in your pages.
 
 And there are two ways your app can respond to different image size requests:
  1. prepare all images up front and store them in the file system, or
