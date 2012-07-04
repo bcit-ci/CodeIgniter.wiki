@@ -57,7 +57,7 @@ class Pear_hook{
   // on Apache
   // ini_set('include_path',ini_get('include_path').':'.BASEPATH.'application/pear/');
   // on Windows
-  ini_set('include_path',ini_get('include_path').';'.BASEPATH.'application/pear/');
+  // ini_set('include_path',ini_get('include_path').';'.BASEPATH.'application/pear/');
   }
 }
 
