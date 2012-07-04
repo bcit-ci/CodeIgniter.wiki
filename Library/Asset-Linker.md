@@ -1,6 +1,6 @@
 [[Category:Libraries]]
 
-[[File:Asset_Linker_0.1.zip]]
+[[File:Asset_Linker_0.1.1.zip]]
 
 Asset Linker is a library specifically to help with storage of css/js files and the loading of them.
 
