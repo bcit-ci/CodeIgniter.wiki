@@ -29,8 +29,7 @@ MPTtree is licensed under LGPL
 Release Date: February 26, 2008
 
 Added a few methods to be used with Active Record, see Active Record helpers
-Added calls to db::protect_identifiers() in set_opts()
-and in set_table()
+Added calls to db::protect_identifiers() in set_opts() and in set_table()
 Replaced the method xpath() with a much more efficient xpath variant.
 The old xpath() method have been renamed to path2().
 HCG: Replaced use of transactions with locks
