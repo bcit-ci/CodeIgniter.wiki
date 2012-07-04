@@ -102,7 +102,38 @@ class MY_Table extends CI_Table {
 ?&gt;
 [/code]
 
-
+Here is one more sample with hidden fields and radio buttons:
+[code]
+   function Form()
+   {
+       $action = $this->uri->segment(3);
+       $checkYes = $checkNo = FALSE;
+       $this->dbdata = $this->set_form();
+       extract($this->dbdata);
+       if($Showroom == 1 || $Showroom == 'Yes' ){ $checkYes = TRUE; }
+       if($Showroom == 0 || $Showroom == 'No' ){ $checkNo = TRUE; }
+       
+       $attributes = array('name' => 'vehicle');
+       $this->tpl['body'] =  form_open("billboard/bb_vehicle/$action", $attributes);
+       $data = array(
+              'name'        => 'Title',
+              'id'          => 'Title',
+              'value'       => $Title,
+              'maxlength'   => '30',
+              'size'        => '10',
+              'style'       => '',
+            );
+       $form['Title'] = form_input($data);
+       $form[1]['Showroom'] = form_radio('Showroom', 'Yes', $checkYes) . 'Yes';
+       $form[1][''] = form_radio('Showroom', 'No', $checkNo) . 'No';
+       $this->load->library('table');
+       $this->tpl['body'] .= $this->table->form_table($form);
+       $form['id'] = form_hidden('id', $id);
+       $this->tpl['body'] .= '<div style="text-align: right;">&lt;input type="submit" name="submit_vehicle" value="Submit" /&gt;</div>';
+       $this->tpl['body'] .= '&lt;/form&gt;';
+       $this->load->view('layout/blank', $this->tpl);
+   } 
+[/code]
 
 
 If you need help or even better have improvements let me know, please.
