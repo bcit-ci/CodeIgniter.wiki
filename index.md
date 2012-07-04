@@ -1,4 +1,4 @@
-[b]Quickstart[/b] - [url=/wiki/Applications]Applications[/url] | [url=/wiki/Helpers]Helpers[/url] | [url=/wiki/Languages]Languages[/url] | [url=/wiki/Libraries]Libraries[/url] | [url=/wiki/Modifications]Modifications[/url] | [url=/wiki/Plugins]Plugins[/url] | [url=/wiki/Miscellaneous]Miscellaneous[/url]
+[b]Quickstart[/b] - [url=/wiki/Applications]Applications[/url] | [url=/wiki/Helpers]Helpers[/url] | [url=/wiki/Languages]Languages[/url] | [url=/wiki/Libraries]Libraries[/url] | [url=/wiki/Modifications]Modifications[/url] | [url=/wiki/Plugins]Plugins[/url] | [url=/wiki/Approaches]Approaches[/url]
 
 
 [h3]Welcome![/h3]
