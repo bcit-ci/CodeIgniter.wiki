@@ -22,4 +22,4 @@ Version 1.0:
 
 [size=6][b][[File:recaptcha.zip|DOWNLOAD]][/b][/size]
 
-[[Category:Contributions]][[Category:Contributions::Libraries]][[Category:Contributions::Libraries::Miscallenous]]
+[[Category:Contributions::Libraries::Miscallenous]]
