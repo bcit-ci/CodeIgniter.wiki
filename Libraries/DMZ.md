@@ -11,7 +11,7 @@
 - Add Fields from a Related Model into One Query
 - Update, View, and Query Extra Columns on Join Tables
 - The ability to generate and use subqueries
-- A shareable extension mechanism</p>
+- A shareable extension mechanism: [[Category:DMZ Extensions]]</p>
 
 <p>DMZ has updated documentation based on the original DataMapper docs.</p>
 
@@ -30,5 +30,4 @@
 <p>[[Category:Library::Database]]
 [[Category:Libraries::Database]]
 [[Category:Contributions::Libraries::Database]]
-[[Category:Models]]
-[[Category:DMZ]]</p>
+[[Category:Models]]</p>
