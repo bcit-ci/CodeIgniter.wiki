@@ -29,3 +29,5 @@ echo $request['request1'];
 echo $request['request2'];[/code]
 
 This function simply loops through the uri segements and picks up only elements with the nation request:value and returns the request array
+
+[[Category:Contributions::Helpers::PHP]]
