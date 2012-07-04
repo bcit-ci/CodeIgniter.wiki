@@ -23,8 +23,6 @@ The view file
         color: #4F5155;
         background: #fff url(images/background.jpg) repeat-x left top;
     }
-
-
     &lt;/style&gt;
 
     &lt;base href="http://www.creatieve-cursussen.nl" /&gt;
