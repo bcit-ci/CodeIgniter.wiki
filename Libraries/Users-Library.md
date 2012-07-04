@@ -1,6 +1,4 @@
-[[Category:Library::Authorization]]
-
-After pulling my hair out in frustration with the state of some of the User Authorization libraries available for Code Igniter, I decided to write my own.
+After pulling my hair out in frustration with the state of some of the User [strike]Authorization[/strike] Authentication libraries available for Code Igniter, I decided to write my own.
 
 [h3]Installation[/h3] 
 [[File:Users_0.5.zip]]
@@ -261,3 +259,5 @@ class User extends Controller {
 }
 ?&gt;
 [/code]
+
+[[Category:Libraries::Authentication]]
