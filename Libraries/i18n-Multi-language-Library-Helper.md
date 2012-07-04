@@ -123,6 +123,8 @@ class MY_Config extends CI_Config {
      */
     function MY_Config()
     {
+    parent::CI_Config();
+        
         log_message('debug', "MY Config Class Initialized");
     }
 
