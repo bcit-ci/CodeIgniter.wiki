@@ -1,9 +1,6 @@
 [[Category:Approaches]]
 [[Category:Search]]
 
-Update: Use  $this->uri->uri_string() instead of $_SERVER, since it [i]"can be unreliable in some environments"[/i] according to CI developers.
-(end of update)
-
 
 Advantages: you can bookmark your searches, and they show up in your history, etc. (I guess this is why wordpress uses it, or maybe its just convenient, whatever).
 
