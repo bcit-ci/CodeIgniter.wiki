@@ -22,7 +22,7 @@ Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses
 [url=http://codeigniter.com/forums/viewthread/57902/]Yield using hooks - http://codeigniter.com/forums/viewthread/57902/[/url]
 Another similar approach using a basic class rather than a class as a hook: [url=http://codeigniter.com/wiki/layout_library/]http://codeigniter.com/wiki/layout_library/[/url]
 A thread where esra lists a few threads on this topic: [url=http://codeigniter.com/forums/viewthread/57965/]http://codeigniter.com/forums/viewthread/57965/[/url]
-Another [url=http://codeigniter.com/forums/viewthread/62366]view library that is similar to coolfactor's ( http://codeigniter.com/forums/viewthread/62366 )[/url] with the differences spelled out in the thread.
+Another view library that is similar to coolfactor's [url=http://codeigniter.com/forums/viewthread/62366]( http://codeigniter.com/forums/viewthread/62366 )[/url] with the differences spelled out in the thread.
 
 [b]Q. Can I cache only certain parts of a page? [/b]
 
