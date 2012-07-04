@@ -44,6 +44,10 @@ Download link:
 [url]http://konyukhov.com/soft/tank_auth/tank_auth.zip[/url]
 
 
+Project repository:
+[url]https://sourceforge.net/projects/tankauth/[/url]
+
+
 Original forum thread:
 [url]http://codeigniter.com/forums/viewthread/110993/[/url]
 
