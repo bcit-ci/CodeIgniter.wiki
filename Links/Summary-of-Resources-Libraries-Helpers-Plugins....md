@@ -1,8 +1,6 @@
 The [url=http://www.codeigniter.com/wiki/]wiki[/url] and [url=http://www.ciforge.com/]CIForge[/url] were a little difficult to navigate.
 
-This is a compilation of community contributed resources. Most of the text is stolen from other contributors [url=http://www.codeigniter.com/wiki/]wiki[/url]/[url=http://www.ciforge.com/]CIForge[/url]/
-
-[url=http://www.derekallard.com/blog/category/codeigniter/P10/]Derek Allard Blog[/url]/etc).
+This is a compilation of community contributed resources. Most of the text is stolen from other contributors [url=http://www.codeigniter.com/wiki/]wiki[/url]/[url=http://www.ciforge.com/]CIForge[/url]/[url=http://www.derekallard.com/blog/category/codeigniter/P10/]Derek Allard Blog[/url]/etc).
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
