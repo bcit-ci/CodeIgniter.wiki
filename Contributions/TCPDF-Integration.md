@@ -40,5 +40,5 @@ $pdf->SetAuthor('Author');
 $pdf->SetDisplayMode('real', 'default');
 
 $pdf->Write(5, 'Some sample text));
-$pdf->Output('My-File-Name.pdf, 'I');
+$pdf->Output('My-File-Name.pdf', 'I');
 [/code]
