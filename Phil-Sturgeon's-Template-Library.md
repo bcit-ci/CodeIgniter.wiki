@@ -1,18 +1,18 @@
-[b]NOTICE:[/b] Most of the following code was grabbed from Phil's website, particularly this page: [url=http://philsturgeon.co.uk/code/codeigniter-template]http://philsturgeon.co.uk/code/codeigniter-template[/url].
+[color=red][b]NOTICE:[/b] This information is pretty out of date. More up-to-date documentation can be found here: [url]http://philsturgeon.co.uk/demos/codeigniter-template/user_guide/[/url].[/color]
 
 
 
-[size=5]What is it?[/size]
+[size=4]What is it?[/size]
 
 CodeIgniter-Template is a Template library that helps your build complex views with CodeIgniter. It has logic to work with themes & modules and helps add your title, meta-data, breadcrumbs and partial views.
 
 
-[size=5]What is required?[/size]
+[size=4]What is required?[/size]
 
 [url=http://bitbucket.org/philsturgeon/codeigniter-template/get/tip.zip]Download CodeIgniter-Template[/url]. The latest version of CodeIgniter and PHP5. It's also assumed you have the [b]HTML helper[/b] auto-loaded.
 
 
-[size=5]Where do I begin?[/size]
+[size=4]Where do I begin?[/size]
 
 [size=3]1. Create MY_Controller[/size]
 As referenced in Phil's [url=http://philsturgeon.co.uk/news/2010/02/CodeIgniter-Base-Classes-Keeping-it-DRY]Keep it DRY[/url] article, we will extend the Controller class to create custom base controllers. We do this so we can bring common functionality to the entire application. This would allow you to load different themes based on user_agent. For example, you could have a desktop layout and a mobile layout.
