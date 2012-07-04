@@ -68,11 +68,12 @@ Then build an array with some table settings:
 
 [code]
 $table_setup=array(
+    'table_open' => '<table class="zebraTable">',
     'row_start' => '<tr class="rowOdd">',
     'row_alt_start' => '<tr class="rowEven">'
 );[/code]
 
-This sets an opening class for all your odd rows, and all your even rows.
+This sets an opening class for all your odd rows, and all your even rows, and cleans up the table opening tag. Only a class is really needed, if you're going for XHTML.
 
 Build the table into a variable to pass to your View:
 
@@ -85,13 +86,28 @@ $this->load->view('tableview',$data);
 Use the following (or similar!) styles in whichever stylesheet you wish to use:
 
 [code]
-tr {
+.zebraTable tr {
     background-color:#FFFFFF;
 }
-.rowEven {
+.zebraTable .rowEven {
     background-color:#DDDDDD;
 }[/code]
 
-Of course - this would style all tables like this, so use smart styling techniques.
+The resulting table html code is something similar to:
+
+[code]<table class="zebraTable">
+<tr>
+<th>Number in Stock</th><th>Item Name</th></tr>
+<tr class="rowOdd">
+<td>34</td><td>Boxes</td></tr>
+<tr class="rowEven">
+<td>23</td><td>Pens</td></tr>
+
+<tr class="rowOdd">
+<td>98</td><td>Sheets of Paper</td></tr>
+<tr class="rowEven">
+<td>12</td><td>Zebras</td></tr>
+</table>[/code]
+
 
 Good luck, and have fun!
