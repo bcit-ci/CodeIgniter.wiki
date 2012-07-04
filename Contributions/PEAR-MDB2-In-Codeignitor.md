@@ -69,4 +69,4 @@ Adjust the database table name in above query.
 <b>Done :: now check the working status of your controller</b>
 
 <h1><b>Download</b></h1>
-<a href="[[File:MDB2.zip]]">MBD2 Database Driver</a>
+<a href="http://codeigniter.com/wiki/File:MDB2.zip">MBD2 Database Driver</a>
