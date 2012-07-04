@@ -76,6 +76,29 @@ class MY_Validation extends CI_Validation
           return count($str) == $eq;
        }
     }
+    /*
+    * validate date from 3 selects
+    *
+    */
+    function valid_date($str,$params)
+    {
+       $explode = explode(',',$params);
+       $month = $this->CI->input->post($explode[0]);
+       $day = $this->CI->input->post($explode[1]);
+       if(!day) // year and month don't need to be validated
+       {
+          return true;
+       }
+       if(is_numeric($str) && is_numeric($month) && is_numeric($day))
+       {
+           $max_days = date('t',mktime(0,0,0,$month,1,$str));
+           if($day <= $may_days)
+           {
+              return true;
+           }
+       }
+       return false;
+    }
     
     /*
     *  set fields alternative
