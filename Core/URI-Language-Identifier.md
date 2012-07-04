@@ -29,42 +29,59 @@ $config['lang_ignore'] = "en";[/code]
 * 
 * Adds a language identifier prefix to all site_url links
 * 
-* version 0.16 (c) Wiredesignz 2009-08-05
+* @copyright     Copyright (c) Wiredesignz 2009-09-05
+* @version         0.18
+* 
+* Permission is hereby granted, free of charge, to any person obtaining a copy
+* of this software and associated documentation files (the "Software"), to deal
+* in the Software without restriction, including without limitation the rights
+* to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+* copies of the Software, and to permit persons to whom the Software is
+* furnished to do so, subject to the following conditions:
+* 
+* The above copyright notice and this permission notice shall be included in
+* all copies or substantial portions of the Software.
+* 
+* THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+* THE SOFTWARE.
 */
 class MY_Language extends CI_Language
 {
-    function MY_Language()
-    {
-        parent::CI_Language();
+    function MY_Language() {
         
         global $RTR;
         
         $index_page    = $RTR->config->item('index_page');
         $lang_uri_abbr = $RTR->config->item('lang_uri_abbr');
         
-        /* get the language from uri segment */
-        $lang_abbr = array_shift($RTR->uri->segments);
+        /* remove the lang_abbr from uri segments preserving keys */
+        $lang_abbr = array_shift_left($RTR->uri->segments);
 
         /* check for invalid abbreviation */
-        if( ! isset($lang_uri_abbr[$lang_abbr]))
-        {            
+        if( ! isset($lang_uri_abbr[$lang_abbr])) {            
+            
             $deft_abbr = $RTR->config->item('language_abbr');
             
             /* check for abbreviation to be ignored */
-            if ($deft_abbr != $RTR->config->item('lang_ignore'))
-            {
-                /* check and set the default uri identifier */
-                $index_page .= ($index_page == '') ? "{$deft_abbr}" : "/{$deft_abbr}";
+            if ($deft_abbr != $RTR->config->item('lang_ignore')) {
                 
+                /* check and set the default uri identifier */
+                $index_page .= empty($index_page) ? $deft_abbr : '/'.$deft_abbr;
+            
                 /* redirect after inserting language id */
-                header("Location:".$RTR->config->item('base_url').$index_page.$RTR->uri->uri_string);
+                header('Location: '.$RTR->config->item('base_url').$index_page.$RTR->uri->uri_string);
             }
             
             /* get the language name */
             $user_lang = $lang_uri_abbr[$deft_abbr];
-        }
-        else
-        {
+        
+        } else {
+        
             /* get the language name */
             $user_lang = $lang_uri_abbr[$lang_abbr];
             
@@ -73,28 +90,42 @@ class MY_Language extends CI_Language
             $RTR->config->set_item('language_abbr', $lang_abbr);
         
             /* check for abbreviation to be ignored */
-            if ($lang_abbr != $RTR->config->item('lang_ignore'))
-            {
+            if ($lang_abbr != $RTR->config->item('lang_ignore')) {
+               
                 /* check and set the user uri identifier */
-                $index_page .= ($index_page == '') ? "{$lang_abbr}" : "/{$lang_abbr}";
+                $index_page .= empty($index_page) ? $lang_abbr : '/'.$lang_abbr;
             }
         }
         
-        /* reset the the config index_page value */
-        $index_page .= ($index_page == '') ? '' : '/';
-        
+        /* reset the index_page value */
+        $index_page .= empty($index_page) ? '' : '/';
         $RTR->config->set_item('index_page', $index_page);
+        
+        /* load the user language file */
+        parent::load($user_lang, $user_lang);
+        
+        log_message('debug', "MY_Language Class Initialized");
     }
 }
 
+/* shift array values left */
+function array_shift_left(&$arr1) {
+    $shift = array_shift($arr1);
+    foreach (array_keys($arr1) as $k) {
+        $arr2[$k+1] = $arr1[$k];
+    }
+    isset($arr2) AND $arr1 = $arr2;
+    return $shift;
+}
+
 /* Override CI current_url helper (from CI 1.7.0) */
-function current_url()
-{
+function current_url() {
     global $URI;
     $arr = explode('/',rtrim($URI->config->site_url(),'/'));
-    if ($URI->config->item('language_abbr') == array_pop($arr))
-        return implode('/',$arr).$URI->uri_string();
-    return $URI->config->site_url($URI->uri_string());    
+    if ($URI->config->item('language_abbr') == array_pop($arr)) {
+        return implode('/',$arr).$URI->uri_string;
+    }
+    return $URI->config->site_url($URI->uri_string);    
 }
 [/code]
 
