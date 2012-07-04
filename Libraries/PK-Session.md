@@ -1,6 +1,8 @@
-CI_Session extension that includes a method to remove session cookie when browse closes.
+[[Category:Libraries::Session]]
 
-<pre>
+A MY_Session that includes a method to remove session cookie when browse closes.
+
+[code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * MY_Session Class
@@ -55,33 +57,38 @@ class MY_Session extends CI_Session {
     }
     
 }
-</pre>
+[/code]
 
-== What this does: ==
+[h3]What this does[/h3]
 
 - Extends CI_Session
 -- Adds new variable 'close'.
 -- Overwrites the '_set_cookie' method.
 -- Creates new function 'expired_cookie'
 
-== How to use: ==
+[h3]How to use[/h3]
 
-# Put MY_Session.php in your system\application\libraries folder
-# Call $this->session->expire_cookie(true); when cookie should be removed when browser close
-# Call $this->session->expire_cookie(false); when cookie should last as long as $this->config->item('sess_expiration')
+   * Put MY_Session.php in your system\application\libraries folder
+   * Call $this->session->expire_cookie(true); when cookie should be removed when browser close
+   * Call $this->session->expire_cookie(false); when cookie should last as long as $this->config->item('sess_expiration')
 
-== Example: ==
+[h3]Example[/h3]
 
-1) In your view include a input[type=checkbox]
+   * In your view include a input[type=checkbox]
 
+[code]
 &lt;input type="checkbox" name="remember_me" id="remember" value="true" /&gt;
+[/code]
 
-2) In your controller
+   * In your controller
 
+[code]
 if (!$this->input->post('sign_in_remember')) 
 {
     $this->CI->session->expire_cookie(true);
 }
+[/code]
+
 
 The session cookie which CI_Session creates always last between 1 sec to 2 years by default depending on what you set you config.php sess_expiration to.
 
