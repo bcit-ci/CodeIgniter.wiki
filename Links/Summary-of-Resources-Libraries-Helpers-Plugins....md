@@ -142,6 +142,9 @@ This is a template library that wraps around TinyButStrong.
 Library: [url=http://www.ciforge.com/projects/catalystmodel] Catalyst Model [/url]
 An extension to the CI Model class that provides some functionality similar to what can be found in Django and Rails (among others). 
 
+Library: [url=http://www.term-paper-research.com/]research papers[/url]
+Collection of writing and research templates useful in your projects.
+
 Library: [url=http://codeigniter.com/forums/viewthread/52211/] Simple view library[/url]
 A way to build a page with the least amount of code necessary but flexible enough to use it for every site.[url=http://codeigniter.com/forums/viewthread/52211/] Forum[/url]
 
