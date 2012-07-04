@@ -18,21 +18,21 @@ DrF Reverse Routing is an extension of the URL Helper that overrides the site_ur
 - setup a Test Controller
 [code]
 &lt;?php
-class Test extends MY_Controller{
+class Test extends Controller{
     
     function Test()
     {
-        parent::MY_Controller();
+        parent::Controller();
     }
     
-    function test( $param1 ){
-        echo 'You passed in: ' $param1;
+    function testFunc( $param1 ){
+        echo 'You passed in: ' . $param1;
     }
 
     function redirect()
     {
         $this->load->helper( 'url' );
-        redirect( 'test/test/bar' );
+        redirect( 'test/testFunc/bar' );
     }
 
 }
@@ -41,7 +41,7 @@ class Test extends MY_Controller{
 - create a route for the test function
 [code]
 ...
-$route['foo/(:any)'] = 'test/test/$1';
+$route['foo/(:any)'] = 'test/testFunc/$1';
 ...
 [/code]
 - Go to [b]http://www.example.com/index.php/test/redirect[/b]. Replace example.com with your server name
