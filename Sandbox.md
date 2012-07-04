@@ -1,8 +1,8 @@
 [[:Category:One::Two]]
 [[:Category:One::Two::Three]]
 
-[style=left]blockityblock[/style]
 [style=right]blockityblock[/style]
+[style=left]blockityblock[/style]
 
 [[Page title]]
 
