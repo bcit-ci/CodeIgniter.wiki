@@ -12,7 +12,6 @@ Here are the following things need to be done in order to integrate PHPlot with 
 3) put the extracted files in the new directory(graph). The files are phplot.php, phplot_data.php, rgb.inc.php
 4) Create the new file named graph.php, place in libraries directory , with the following contents :
 
-These files below was created by : Hatena, Japan
 
 <b>graph.php</b>
 [code]
