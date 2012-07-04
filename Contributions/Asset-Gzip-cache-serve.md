@@ -1,17 +1,11 @@
-[h3]gzip/cache/serve js, ,css, jpg, png etc..[/h3]
-[b]This helper can be used if[/b]
-[b]
-You wish to reduce your assets size
-[/b]
-[b]
-You wish cache your assets
-[/b]
-[b]
-You wish to hide the full path of assets in your html
-[/b]
-[b]
-You wish all of the above to be done with as little effort as possible 
-[/b]
+[h4]gzip/cache/serve js,css, jpg, png etc..[/h4]
+
+[code]## This helper can be used if ##
+// You wish to reduce your assets size
+// You wish cache your assets
+// You wish to hide the full path of assets in your html
+// You wish all of the above to be done with as little effort as possible 
+[/code]
 [quote]
 [b][size=4][[File:gz_asset_helper.zip]][/size][/b]
 [/quote]
