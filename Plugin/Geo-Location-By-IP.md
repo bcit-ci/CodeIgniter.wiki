@@ -20,7 +20,6 @@ Copy the code and create a file as [em]geo_location_pi.php[/em], Place the file 
  * @package        CodeIgniter
  * @subpackage        System
  * @category        Plugin
- * @author        Shadhiq.S
  */
 
 // ------------------------------------------------------------------------
