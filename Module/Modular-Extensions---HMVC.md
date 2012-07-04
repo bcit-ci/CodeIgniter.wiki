@@ -32,6 +32,10 @@ Download new version 5.2: [[File:modular_extensions_5209.zip]] (PHP5 only)
 Download version 4.3: [[File:modular_extensions_4305.zip]] 
  
  
+[h3]Structure[/h3]
+[[Image:hmvc_structure.gif]]
+ 
+ 
 [h3]Notes[/h3]
 
 Controllers may also be loaded from application/controllers subdirectories.
