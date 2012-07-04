@@ -225,7 +225,7 @@ function authorize()
  *
  * @access  public
  * @return  mixed   array - decoded userdata array / 
- *                          false - if the userdata does not exist or when it is incorrect
+ *                  false - if the userdata does not exist or when it is incorrect
  */        
 function get_decoded_userdata()
 {
@@ -248,9 +248,9 @@ function get_decoded_userdata()
  *
  * @access  public  
  * @param   bool    true - verify the userdata cookie's content / 
- *                          false - do not verify the userdata cookie's content
+ *                  false - do not verify the userdata cookie's content
  * @return  mixed   array - encoded userdata array / 
- *                          false - if the userdata does not exist or when it is incorrect
+ *                  false - if the userdata does not exist or when it is incorrect
  */        
 function get_encoded_userdata($verify = false)
 {
@@ -277,7 +277,8 @@ function get_encoded_userdata($verify = false)
  * @access  public  
  * @param   string  the key of the item in the userdata array
  * @return  mixed   string - the value of the item / 
- *                          false - if the userdata array is incorrect or when the specified item does not exist
+ *                  false - if the userdata array is incorrect or when 
+ *                            the specified item does not exist
  */        
 function get_userdata_item($key)
 {
@@ -297,7 +298,7 @@ function get_userdata_item($key)
  * @param   string  the key of the item
  * @param   string  the value of the item
  * @param   bool    true - use the 'remember me' functionality / 
- *                          false - do not use the 'remember me' functionality
+ *                  false - do not use the 'remember me' functionality
  */        
 function set_userdata_item($key, $value, $remember = false)
 {
