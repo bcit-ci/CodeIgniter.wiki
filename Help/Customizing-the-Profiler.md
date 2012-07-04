@@ -1,4 +1,4 @@
-[[Category:Profiler]]
+[[category:Help::TipsAndTricks]] | [[Category:Help::Profiler]]
 
 You want to show the profiler's output only on localhost (i.e. your development machine) and not on the bottom of the page but in a JavaScript popup window.
 
