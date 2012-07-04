@@ -22,8 +22,8 @@ in your view ('my_lightwindow.php')
 --------------------------------------
 
 &lt;link href="base_url().'javascript/ajax_lightwindow/css/lightwindow.css'" type="text/css" rel=stylesheet /&gt;
-
-
+<s\cript type="text/javascript" src="&lt;?=base_url()?&gt;javascript/prototype/prototype-1.6.0.2.js">
+<s\cript type="text/javascript" src="&lt;?=base_url()?&gt;javascript/scriptaculous/scriptaculous.compressed.js?load=effects">
 
  
 &lt;a href="#" onClick="FuncName(); return false;"&gt;Open Lighwindow</a>
