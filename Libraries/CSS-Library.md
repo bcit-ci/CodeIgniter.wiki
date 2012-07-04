@@ -35,11 +35,11 @@ Getting started:
 your_cache_directory_path/css
 and change the permissions so PHP can write to it
 5) autoinclude the css library (if you are using the Site Library, be sure to include the Site Library before the CSS Library)
-5) add CSS links from your controllers/models/libraries/subviews/wherever like this:
+6) add CSS links from your controllers/models/libraries/subviews/wherever like this:
 
 $this->css->addlink('form');
 
-6) add the following code to your template (where you would normally put the links to your CSS files)
+7) add the following code to your template (where you would normally put the links to your CSS files)
 
 &lt;?php
 $ci=& get_instance();
