@@ -2,8 +2,7 @@ Cart Library Version 1.0
 
 I notice that insert() delete`s the previous Identical item and insert a new one so I decided to do little changes here it is:
 
-<code>
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+<code>&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
@@ -239,7 +238,7 @@ class CI_Cart {
         // let's unset this first, just to make sure our index contains only the data from this submission
         
         
-        if($this->_cart_contents[$rowid]["rowid"] == $rowid)
+        if(isset($this->_cart_contents[$rowid]["rowid"]) && $this->_cart_contents[$rowid]["rowid"] == $rowid)
         {
             $items["rowid"] = $rowid;
             $items["qty"] = $this->_cart_contents[$rowid]['qty'] + $items['qty'];
