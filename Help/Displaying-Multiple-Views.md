@@ -110,3 +110,5 @@ $this->load->view('maintemplate', $template);
 How this works is the first two views return output, which is added to our $template array. This array is then passed to the final template, where all the rendering happens.
 
 The benefit of this over method #1 above is that each view contains a more-or-less standalone and relevant chunk of HTML (ie, you don't need a seperate header and footer that have &lt;body&gt; and &lt;/body&gt;, respectively). This makes adding things like the wrapper <div> much easier, as there's only one file to edit, and thus minimizes the possibility of unmatched elements and other HTML errors. To make things even easier to read, you can put HTML comments in your views at the start and end, like &lt;!-- START of menu view --&gt;. When debugging, these will make the resulting HTML very simple to read.
+
+See also Displaying_Multiple_Templates
