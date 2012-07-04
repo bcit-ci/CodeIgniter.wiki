@@ -48,3 +48,53 @@ $hook['pre_system'][] = array(
      'filepath' => 'hooks'
      );
 [/code]
+
+[h4]Step four[/h4]
+Almost there. We need to create a new hook-file.
+
+Create a new file called site_offline_hook.php in the application/hooks folder.
+If there is no such folder, then create it.
+
+Insert the following code into application/hookssite_offline_hook.php
+
+[code]
+&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+/**
+ * Check whether the site is offline or not.
+ *
+ */
+class site_offline_hook {
+
+    public function __construct()
+    {
+    log_message('debug','Accessing site_offline hook!');
+    }
+    
+    public function is_offline()
+    {
+    if(file_exists(APPPATH.'config/config.php'))
+    {
+        include(APPPATH.'config/config.php');
+        
+        if(isset($config['is_offline']) && $config['is_offline']===TRUE)
+        {
+        $this->show_site_offline();
+        exit;
+        }
+    }
+    }
+
+    private function show_site_offline()
+    {
+    echo '&lt;html&gt;&lt;body>Due to maintenance this site is offline.&lt;/body&gt;&lt;/html>';
+    }
+
+}
+/* Location: ./system/application/hooks/site_offline_hook.php */
+[/code]
+
+[h4]Step five - the final step[/h4]
+You can set you site offline by setting $config['is_offline'] = TRUE;
+
+[h5]Customize the message[/h5]
