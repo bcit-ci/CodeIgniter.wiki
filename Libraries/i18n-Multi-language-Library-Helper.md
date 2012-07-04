@@ -28,19 +28,30 @@ http://domain.com/news
 // dutch
 $lang['news'] = "nieuws";
 $lang['news_item'] = "nieuws item %s";
+$lang['news_items'] = "nieuws item %s en %s";
 
 // english
 $lang['news'] = "news";
 $lang['news_item'] = "news item %s";
+$lang['news_items'] = "nieuws item %s and %s";
 
 // if dutch
 echo lang('news');
-// news
-
-// if dutch
+// prints: nieuws
 echo lang('news_item', '123');
-// nieuws item 123
+// prints: nieuws item 123
+echo lang('news_items', array('123','456'));
+// prints: nieuws item 123 en 456
+
+// if english
+echo lang('news');
+// prints: news
+echo lang('news_item', '123');
+// prints: news item 123
+echo lang('news_items', array('123','456'));
+// prints: news item 123 and 456
 [/code]
+
 
 [b]Used ideas from:[/b]
 
