@@ -176,4 +176,4 @@ Online download / Support site:
 
 [h3]P.S.[/h3]
 
-current version : 0.9.5 beta based on CI 1.5.1
+current version : 0.9.6 based on CI 1.5.2
