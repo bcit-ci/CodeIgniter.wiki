@@ -2,7 +2,7 @@
 
 [size=6]Introduction[/size]
 
-The purpose of the gchart helper is to provide functions to help with the use of Google's chart api: [[http://code.google.com/apis/chart/]]
+The purpose of the gchart helper is to provide functions to help with the use of [url=http://code.google.com/apis/chart/]Google's chart api[/url].
 
 Currently, the only function in the helper is extendedencode(). To use the gChart api, one generates a series of HTTP GET parameters attached to a google url, which returns an image. The most complicated part of generating this url is encoded the data that represents the chart. This helper makes that easy.
 
