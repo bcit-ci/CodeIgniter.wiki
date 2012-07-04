@@ -51,7 +51,11 @@ SQLite3 (the PHP default), which came along in 2004, [strong]requires the PDO da
 
 Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC database abstraction layer from the early 1990's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from <em> each </em> database vendor - to implement the specific features of that vendor's database offering.
 
-The SQLite site documentation is sketchy.  [strong]"The Definitive Guide to SQLite" by Michael Owens[/strong] is a 5-star Apress (hardcover) book ... MORE than worthwhile for using SQLite, expertly.
+The SQLite.org documentation is sketchy.  
+
+[strong]"The Definitive Guide to SQLite" by Michael Owens[/strong] delves into the SQLite internal design and its C API, but only touches on PHP PDO-SQLite use in pages 335 - 340.
+
+[strong]"Learning PHP Data Objects" by Dennis Popel [/strong] is full of PDO examples, including MVC implementation in Chapter 7.  Most examples are rendered for MySQL, SQLite and PostgreSQL.
 
 [h3] When to use (and not use) SQLite [/h3]
 
