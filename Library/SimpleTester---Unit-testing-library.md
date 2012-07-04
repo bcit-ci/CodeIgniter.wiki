@@ -22,4 +22,4 @@ If you haven't heard of the SimpleTest framework before, it's well worth a look:
 
 [b]Note for machines with IP != 127.0.0.1[/b]
 
-If you develop on a machine where PHP doesn’t see the server IP as 127.0.0.1, you must change the configuration file to allow the IP your development machine has.
+If you develop on a machine where PHP doesn’t see the server IP as 127.0.0.1, the tests won't run automatically in the default configuration. You must change the configuration file to allow the IP your development machine has.
