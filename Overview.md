@@ -12,4 +12,4 @@ Libraries
 
 [style=clear" style="display:block" id="]-----[/style]
 
-[size=4][color=#f93d00]Featured Article[/color][/size]
+[size=1em" yay"]Featured Article[/size]
