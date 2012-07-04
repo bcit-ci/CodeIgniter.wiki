@@ -2,20 +2,21 @@
 [[Category:Libraries::Template Engines]]
 
 [h2]Example[/h2]
-To load a view into a template, instead of
+How you're used to load a view with CodeIgniter:
 [code]
 $this->load->view('about', $data);
 [/code]
 
-just use:
+How you can load a view into a template with this library:
 [code]
 $this->template->load->('mainTemplate', 'about', $data);
 [/code]
 
-This will load the view about.php into the template mainTemplate.php.
+Loads the view about.php into the template mainTemplate.php.
 
 
 [h2]Installation[/h2]
+  * Download Template.php.zip
   * Put Template.php in the "libraries" folder
   * Autoload it: in config/autoload.php: ''$autoload['libraries'] = array('template');''
 
