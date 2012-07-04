@@ -68,7 +68,7 @@ From your Controller function
 There is an online demo available at [url=http://bleakview.orgfree.com/]Panaci[/url]
 
 [h4]Download[/h4]
-A download is available from here [url=http://bleakview.orgfree.com/dl/Panaci.zip]Panaci.zip[/url]
+A download is available from here [url=http://bleakview.orgfree.com/]Panaci[/url]
 
 The file contains everything you need, including documentation and examples.
 Unzip the file into a temporary directory, open the index.html file for instructions.
