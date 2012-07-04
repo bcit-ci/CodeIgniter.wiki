@@ -1,10 +1,8 @@
 [[Category:Core]] | [[Category:Core::Database]] | [[Category:Core::Community]]
-[url=http://codeigniter.com/forums/viewthread/54113/]forum thread[/url]
 
-This is a replacement of the [b]system/database/DB_active_rec.php[/b] file, allowing you to use several CI Active Record threads at the same time without overlapping.
+This is a replacement of the [b]system/database/DB_active_rec.php[/b] file, allowing you to use several CI Active Record threads at the same time without overlapping. See the relevant [url=http://codeigniter.com/forums/viewthread/54113/]forum thread[/url].
 
 Sample code:
-
 [code]$this->db->set_identifier('my_first_query');
 $this->db->from('blabla');
 $this->db->where('blibli');
