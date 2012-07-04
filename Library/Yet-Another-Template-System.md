@@ -171,7 +171,7 @@ Example:
 [code]style("init.js");[/code]
 
 Instead of writhing the following code...
-[code]&lt;/script&gt;
+[code]&lt;/script&gt;[/code]
 You'd simply write...
 [code]&lt;?script('init.js)?&gt;[/code] 
 
