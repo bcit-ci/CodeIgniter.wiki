@@ -1,4 +1,4 @@
-[[Category:Libraries::SuperModel]
+[[Category:Libraries::SuperModel]]
 
 The output of the form is meant to be as versatile as possible for formatting with CSS. 
 
