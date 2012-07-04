@@ -15,7 +15,7 @@ $array = explode('?s=',  $_SERVER['REQUEST_URI']);
 Then usldecode it and addslashes for security (you can xss_clean it too) 
 
 [code]
-$searchStr = isset($arr[1]) ? addslashes(xss_clean(urldecode(trim($arr[1])))) : '';
+$searchStr = isset($array[1]) ? addslashes($this->input->xss_clean(urldecode(trim($arr[1])))) : '';
 [/code]
 
 You can figure out the rest yourself.
@@ -26,7 +26,7 @@ function search() {
     $this->load->helper('url');   //required for base_url()
     
     $array = explode('?s=',  $_SERVER['REQUEST_URI']);
-    $searchStr = isset($arr[1]) ? addslashes(urldecode(trim($arr[1]))) : '';
+    $searchStr = isset($array[1]) ? addslashes($this->input->xss_clean(urldecode(trim($arr[1])))) : '';
     
     echo '&lt;form method="get" action="'. base_url() . 'my_controller/my_function/"&gt;'
     ."Search for phrase:<br />" 
