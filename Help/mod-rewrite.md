@@ -48,6 +48,8 @@ The blank file .htaccess will be created. Now you can edit it using Notepad or s
 
 Note: Most Windows editors will assume that you are attempting to save an .htaccess file as a file with an extension and no filename. The Crimson Editor can be used to create and save .htaccess files and other files that have no filename. 
 
+Note: If your site is placed in subfolder specify the path in the "RewriteBase /subfolder/" line.
+
 [h3]2. Set $config['index_page']  to an empty string[/h3]
 Open your [code]system/application/config/config.php[/code] and find the line that assigns $config['index_page'] a value, usually:
 [code]$config['index_page'] = "index.php";[/code]
