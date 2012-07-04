@@ -4,7 +4,7 @@
 
 This library is the attempt to simplify Curl operations in CodeIgniter.
 
-Features:
+[h3]Features[/h3]
 
 * Handy functions for HTTP GET/POST operations.
 * Easy access to request/response headers.
