@@ -59,6 +59,7 @@ Inside the view you have to use the open() method for the form and then print ea
 &lt;?php echo $this->form_generation->get_input("name"); ?&gt;
 &lt;?php echo $this->form_generation->get_label("pass"); ?&gt;
 &lt;?php echo $this->form_generation->get_input("pass"); ?&gt;
+&lt;?php echo $this->form_generation->close(); ?&gt;
 [/code]
 
 [h4]Type: Select[/h4]
