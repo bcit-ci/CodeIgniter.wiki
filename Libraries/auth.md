@@ -106,3 +106,14 @@ sql: [[File:auth_mysql.txt]]
 
 Discusion on the forums about auth, you wil find 
 [url=http://www.codeigniter.com/forums/viewthread/2586/]here[/url]
+
+
+[h4]Notes[/h4]
+Bugfix for 1.5.2 - 2007-04-06: On system/application/controllers/auth.php on line 159 it must be 
+[code]
+$this->load->vars($data)
+[/code]
+instead of 
+[code]
+$this->load->setdata($data)
+[/code]
