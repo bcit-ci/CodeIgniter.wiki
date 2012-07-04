@@ -88,9 +88,9 @@ class View
         $ci = get_instance();        
         $ci->load->vars(self::$partials);
         
-    if ($this->layout)
+        if ($this->layout)
         {
-        return $ci->load->view($this->layout, self::$vars, $render);
+            return $ci->load->view($this->layout, self::$vars, $render);
         }
         else 
         {
@@ -98,7 +98,7 @@ class View
             
             foreach(self::$partials as $partial) 
             {
-        $partial->render(self::$vars);
+                $partial->render(self::$vars);
             }
                 
             if ($render) return ob_get_clean();
