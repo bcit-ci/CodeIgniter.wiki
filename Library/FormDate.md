@@ -12,7 +12,7 @@ FormDate is a class that creates select and option tags for date and time elemen
 
 [h3]Example[/h3]
 
-Load and instanciate in controller
+Load and instantiate in controller
 [code]$this->load->library('formdate');
 $formdate = new FormDate();[/code]
 
