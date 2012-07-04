@@ -11,13 +11,9 @@ The files used are:
 [/b]
 
 [h4]
--- application
----- controllers
------- asset_controller.php
----- config
------- assets.php
----- libraries
------- Assets.php
+application>controllers>asset_controller.php
+application>config>assets.php
+application>libraries>Assets.php
 [/h4]
 
 [h4]
