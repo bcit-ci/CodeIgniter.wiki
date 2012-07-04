@@ -51,6 +51,8 @@ ME is different from Matchbox because you can nest those modules. So, from anoth
 
 Modular HMVC means modular MVC triads. Matchbox and Modular Extensions allows related controllers, models, libraries, views, etc. to be grouped together in module directories and used like a mini application. But, ME goes one step further and allows those modules to "talk" to each other.
 
+[color=red][b]Note:[/b][/color]
+You can find more FAQ at the wiki page [[Modular Extensions - FAQ]]
 
 [h3]Features:[/h3]
 
@@ -98,7 +100,7 @@ Put this in your controller-file:
 On your view-file:
 [code]&lt;?php echo $this->lang->line('name');?&gt;[/code]
 
-If you want to specify the language of the language-file you are going to use, you can alter the first line in something like too:
+If you want to specify the language of the language-file you are going to use, you can alter the first line in something like:
 [code]$this->load->language('home','english');[/code]
 
 [b]Using debug[/b]
@@ -113,3 +115,8 @@ If you debug_in() the CodeIgniter Core ($CI), you will get a page full of recurs
  
 [h3]Issues[/h3]
 Do not place file named [b]MY_Controller[/b] to your application/libraries directory. This will cause CodeIgniter to bypass loading Modular Extensions and modules will not function. If you need to run methods in a base controller define them in another module controller and use the controller autoload functionality.
+Furthermore you are not allowed to call your module 'modules' as this will cause an error.
+
+[color=red][b]NOTE:[/b][/color]
+Do you get notices or error-messages? You might want to have a look at the wiki page 
+[[Modular Extensions - Notices and errors]] as well.
