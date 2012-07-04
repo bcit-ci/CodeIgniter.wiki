@@ -14,7 +14,7 @@
 
 [b]Site migrations, relocations and platform differences[/b]
 * [i]After moving from development to production, my site stopped working[/i]
-* [i]How do I migrate my existing PHP site to CodeIgniter?
+* [i]How do I migrate my existing PHP site to CodeIgniter?[/i]
 
 [b]CodeIgniter and Ellis Labs and Expression Engine[/b]
 * [i]When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?[/i]
