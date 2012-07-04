@@ -51,3 +51,5 @@ This integration is not exhaustive and I am releasing this under the same licens
 [h2]Links[/h2]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
 [url=http://www.professays.com/]Essay Help[/url]- essay writing help [url=http://www.hqessays.com/]Buy Essay[/url] - help with writing essay papers
+[url=http://seoappraisal.com/seo-services/]seo services[/url] - seo services
+[url=http://seoappraisal.com/learn/]learn seo[/url] - seo services
