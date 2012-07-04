@@ -2,9 +2,14 @@ An extension to CI_Input to add support for uploaded files.
 
 Extension parses the $_FILES array to reorder the array for better integration with Code Igniter's CI_Upload library.
 
+Use $this->input->file&#40;"user_file"&#41;; to return an array of uploaded file data to pass to CI_Upload library.
+
+Returned array includes remapped 'key' for ease of use as well as all appropriate $_FILES array key and value pairs.
+
 Usage:
 
 [code]
+//gather uploaded file array
 $file = $this->input->file&#40;"user_file"&#41;;
 [/code]
 
@@ -70,7 +75,7 @@ class SM_Input extends CI_Input
         //reset array of parsed files
         $this->files = array();
         
-        //check $_FILES array is valid and return boolean result
+        //check $_FILES array is valid
         if(is_array($this->_files) && count($this->_files) > 0)
         {
             //reset $_FILES array
