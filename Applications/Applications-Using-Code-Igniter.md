@@ -147,6 +147,8 @@ Lanka matters is a real estate completely free website offers to deal with prope
 
 [h3]Websites using Code Igniter[/h3]
 
+[b][url=http://edgetube.com]EdgeTube Cellular[/url][/b]. Online cell phone store based on CodeIgniter 2.0.
+
 [b][url=http://ratemymechanic.us]Rate My Mechanic[/url][/b]. Rate My Mechanic is a website based on helping people find mechanics they can trust based on user ratings and reviews.
 
 [b][url=http://appliedcodingtech.com]Applied Coding Technologies[/url][/b]. Applied Coding Technologies is a company that specializes in printing and coding machinery for industrial use.
