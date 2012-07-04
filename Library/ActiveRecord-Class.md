@@ -240,6 +240,47 @@ function view($name)
 
 [h3]Administrative functions - Create and Delete[/h3]
 
+So we can view our pages and people in various different ways; what about creating or deleting records?
 
+There are two ways to create a new record - the first is to instantiate the object, set various properties, and then call the [b]save()[/b] method:
 
-__PAGE UNDER CONSTRUCTION__
+[code]
+$me = new Person();
+$me->first_name = 'Matthew';
+$me->last_name = 'Pennell';
+$me->save();
+[/code]
+
+The second way to create a new record is to pass an array of data to the [b]create()[/b] method:
+
+[code]
+$data = array(
+    'first_name' => 'Matthew',
+    'last_name' => 'Pennell'
+);
+$this->Person->create($data);
+[code]
+
+To delete a record, call the [b]delete()[/b] method:
+
+[code]
+$me->delete();
+[/code]
+
+There is also a [b]delete_all()[/b] method, in case you want to empty an entire table:
+
+[code]
+$this->Person->delete_all();
+[/code]
+
+Finally, you may be wondering how to create a relationship between different objects. Handily there is a [b]create_relationship()[/b] method that lets you pass one object to another and creates an entry in the corresponding table:
+
+[code]
+$pages = $this->Page->find(ALL);
+$me = $this->Person->find_by_first_name('Matthew');
+foreach ($pages as $page)
+{
+    $me->create_relationship($page);
+}
+echo "Hooray! I wrote everything!";
+[/code]
