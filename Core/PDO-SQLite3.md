@@ -22,13 +22,13 @@ SQLite3 (the PHP default) requires PDO access, rather than PHP calls, as was the
 
 Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC from the early `90's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from each database vendor - to implement the specific features of that vendor's database offering.
 
-The SQLite site documentation is sketchy.  "The Definitive Guide to SQLite" by Michael Owens is a 5-star Apress (hardcover) book ... MORE than worthwhile for using SQLite, expertly.
+The SQLite site documentation is sketchy.  [strong]"The Definitive Guide to SQLite" by Michael Owens[/strong] is a 5-star Apress (hardcover) book ... MORE than worthwhile for using SQLite, expertly.
 
 [h3] When to use (and not use) SQLite [/h3]
 
 Communicating, directly, with a file or memory locks the entire file or memory location. Since SQLite is file or memory based, it is not suitable for cross-network, client-server architecture; so, SQLite would not be suitable for high-volume, high-contention (e.g. transaction) sites. However, calling SQLite from server-side code (e.g. from PHP) works great.
 
-SQLite excels at SELECTs (file reading, especially small, configuration files). If your INSERTs or UPDATEs are infrequent, compared to SELECTs, SQLite may be several times faster than a full-blown RDBMS.
+SQLite excels at SELECTs (file reading, especially small, configuration files). If your INSERTs or UPDATEs are infrequent, compared to SELECTs, SQLite may be several times [strong]faster than a full-blown RDBMS[/strong].
 
 Because an SQLite in-memory database is bundled with its creation process (the PHP script that created it), the SQLite in-memory database will be dropped from memory after the PHP script is parsed.
 
