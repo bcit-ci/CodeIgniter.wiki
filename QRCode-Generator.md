@@ -80,9 +80,10 @@ In addition, there are structured append items m of n that are experimental:
 Once your array is set, simply pass it to the [em]qrencode()[/em] function:
 
 [code]
+$data = 'this is a test';
 $filename = 'qrImage.jpg';
 $qrdata = array(
-    'd' => 'this is a test',
+    'd' => $data,
     'e' => 'M',
     's' => 12,
     'v' => 1,
