@@ -12,6 +12,10 @@ When the article is done, it the markup should look somewhat like this
 [[Category:Contributions::Languages]]
 [/code]
 
-Most of the time, what people will be looking for is CodeIgniter language packs and thus we should position those at the top. Some nationalities might be in the fortunate situation of having the user guide translated into their language, so this should be the second set of links. At the bottom of the article, the category should be placed. That way, other users can see the article when viewing the language contributions category.
+Most of the time, what people will be looking for is CodeIgniter language packs and thus we should position those at the top.
+
+Some nationalities might be in the fortunate situation of having the user guide translated into their language, so this should be the second set of links.
+
+At the bottom of the article, the category should be placed. That way, other users can see the article when viewing the language contributions category.
 
 [[Category:Wiki::Blueprints]]
