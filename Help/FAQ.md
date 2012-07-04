@@ -356,7 +356,7 @@ If your .htaccess mod_rewrite is no longer working -- check that you have [b]All
 [b][i][u]Subcategory[/u] - my library/model/etc isn't loading/running/etc[/i][/b]
 If this has bitten you as you've gone from MS-Windows to a GNU/Linux platform, please verify the case of your libraries and models.  Note this is not a bug with GNU/Linux - rather an unfortunate side effect of NTFS being case-insensitive and consequently hiding any failure to abide by the documented standards for class and file names.
 
-Consult the user guide for specifics, but briefly - Model classes should be a capitalised (first character only) with file names entirely lower case.  Library classes are capitalised (first character only) with file names capitalised similarly.  Core class extensions start with MY_ (unless you've changed the prefix in config.php) for both filename and class name.
+Consult the user guide for specifics, but briefly - Controller and Model classes should be a capitalised (first character only) with file names entirely lower case.  Library classes are capitalised (first character only) with file names capitalised similarly.  Core class extensions start with MY_ (unless you've changed the prefix in config.php) for both filename and class name.
 
 
 
