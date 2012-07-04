@@ -4,6 +4,16 @@
 
 If you have a standard "CRUD" aspect in your web application, you will probably realise that there is a very fine line between adding and editing. If this is the case, it makes sense to have a single View file that will handle the adding and editing of an item - empty fields when adding and fields populated from the database when editing. This allows you to have a single form which you only need to update once.
 
+[h3]How it works[/h3]
+
+When you call the [b]add[/b] or [b]edit/<id>[/b] functions of the controller, the [b]add[/b] view is loaded. If you call [b]edit/<id>[/b] however, the information for the item is retrived from the database and also passed to the view.
+
+The view is configured in such a way that it can handle adding [i]and[/i] adding of information. It achieves this by checking the values of data that is passed to it, and is helped by a function called [b]field()[/b] (listed at the end of this page) which just makes it easier.
+
+Part of the magic is in setting/getting the ID value. The view first checks to see if an ID is present (it will be if you are editing an item). If one is present, the hidden ID field will be set this ID. If, however, no ID is set, the hidden ID field is set to 'X'.
+
+When your form is submitted to save the details, the validation runs, and when successful checks the ID field. If this ID field is X then it calls the model function to insert into the database. Otherwise, it updates the database going by the ID supplied.
+
 [h3]Controller[/h3]
 
 [b]/controllers/departments.php[/b]
