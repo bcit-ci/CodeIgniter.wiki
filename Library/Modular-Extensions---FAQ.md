@@ -7,13 +7,8 @@
 [b]A:[/b] Put the following line in your view file
 
 [code]
-&lt;?php echo modules::run('MODULE/CONTROLLER/METHOD') ?&gt;
+&lt;?php echo modules::run('module/controller/method') ?&gt;
 [/code]
-
-Explanation:
-MODULE = The name of the module you want to use (required). Example: 'blog'
-$DATA  = The data which will be available in the method. This can be either a string or an array. (optional)
-METHOD = The controller->method you want to use. The default method is index. (optional). Example: 'blog_read'
 
 You may return a value as the output of a module controller or you can output a view or simply use echo, because the output is buffered and returned it can be used as needed. 
 
@@ -50,4 +45,4 @@ $this->mymodelname->function();
 
 mymodelname = The name of the model you want to load.
 function = The function of the model you want to use.
-The model can be stored in the application folder (system/application/models/mymodelname.php) or in the models folder of a module (system/application/modules/mymodule/models/mymodelname.php)
+The model can be stored in the application folder (system/application/models/mymodelname.php) or in the models subdirectory of a module (system/application/modules/mymodule/models/mymodelname.php)
