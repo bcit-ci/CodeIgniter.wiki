@@ -82,6 +82,10 @@ ajax.php?controller=test&function=test
 //ajax.php?$controller/$function
 ajax.php?test/test
 //ajax/$controller/$function
+
+#as of 5.0beta2
+ajax.php/$controller/$function
+
 #This one requires mod_rewrite
 ajax/test/test
 [/code]
