@@ -32,3 +32,21 @@ File name: application/views/testphxview.php
 [code]
 Hi, I'm the rendered view file.
 [/code]
+
+Create a controller:
+
+File name: application/controller/test.php
+[code]
+&lt;?php
+
+class Test extends Controller
+{
+    function index()
+    {
+        $this->load->phxview->RenderView('testphxview');
+        $this->load->phxview->RenderLayout('deafult.php');
+    }
+}
+
+?&gt;
+[/code]
