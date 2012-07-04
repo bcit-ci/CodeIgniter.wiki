@@ -99,47 +99,47 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 [h3]Development version[/h3]
 
 [h4]Things you should keep in mind[/h4]
-* API has been changed (see the code).
+* API has changed a lot (see the code).
 * Only tested using MySQL DB driver.
-* CodeIgniter's own ActiveRecord library is no longer required (It has its own where(), like(), having(), limit(), group_by(), order_by() methods for setting query clauses, grouping and sorting).
-* You can [b]count[/b],[b]sum[/b],[b]average[/b],[b]concatenate[/b] any number of columns. You can count() rows that satisfy an arbitrary condition.[code]
-    $this->book
-        ->concatenate_authors('name');    // $record->author_names           
-        ->concatenate_genres('name');     // $record->genre_names
-        ->count_orders('id','YEAR(NOW()) = YEAR(book_orders.date_placed)','this_year'); // $record->orders_count_this_year
-        ->sum_stock('quantity','stock');  // $record->stock_quantity_sum
-        ->find_all();
+* CodeIgniter's own ActiveRecord library is no longer required. Use  [b]where()[/b], [b]like()[/b], [b]having()[/b], [b]limit()[/b], [b]group_by()[/b], order_by() methods to set query clauses, group and sort.
+* You can [b]count[/b],[b]sum[/b],[b]average[/b],[b]concatenate[/b] any number of columns. You can count()only those records that satisfy an arbitrary condition.[code]
+$this->book
+    ->concatenate_authors('name');    // $record->author_names           
+    ->concatenate_genres('name');     // $record->genre_names
+    ->count_orders('id','YEAR(NOW()) = YEAR(book_orders.date_placed)','this_year'); // $record->orders_count_this_year
+    ->sum_stock('quantity','stock');  // $record->stock_quantity_sum
+    ->find_all();
 [/code]
 * You can no longer create() a record. Use the following pattern instead: [code]
-    $this->book->set_values(array('name' => 'Book name', 'year' => 1990));
-    $this->book->save();
+$this->book->set_values(array('name' => 'Book name', 'year' => 1990));
+$this->book->save();
 [/code]
 * You can specify whether to return results fount as plain objects or ActiveRecord instances. [code]
-    $books = $this->book->find_all(PLAIN_OBJECT); // will return an array of stdclass objects instead of ActiveRecord objects.
+$books = $this->book->find_all(PLAIN_OBJECT); // will return an array of stdclass objects instead of ActiveRecord objects.
 [/code]
 * You can either return a single record found using find() method or assign it to self.[code]
-    $this->book->find_by_id(12,ASSIGN_SELF);
-    echo $this->book->name;
+$this->book->find_by_id(12,ASSIGN_SELF);
+echo $this->book->name;
 [/code]
-* You can specify columns to be selected using [b]select()[/b] method. [b]select(null)[/] returns nothing.
+* You can specify columns to be selected using [b]select()[/b] method. [b]select(null)[/b] returns nothing.
 * You can create vary complex join statements, join distant relatives, perform count_*(), sum_*() and other operations on joined tables using new join syntax: [code]
-    $this->load->model('member','user');
-    $this->load->model('user_account','user');
+$this->load->model('member','user');
+$this->load->model('user_account','user');
 
-    $member = $this->member
-        ->select(null)
-        ->sum_credits('amount')
-        ->join($this->user
-            ->count_reviews()
-            ->count_responses()
-            ->select('name'))
-        ->find_by_id($id);
+$member = $this->member
+    ->select(null)
+    ->sum_credits('amount')
+    ->join($this->user
+        ->count_reviews()
+        ->count_responses()
+        ->select('name'))
+    ->find_by_id($id);
 
-    // $member->credit_amount_sum
-    // $member->user_reviews_count
-    // $member->user_responses_count
-    // $member->user_responses_count
-    // $member->user_name
+// $member->credit_amount_sum
+// $member->user_reviews_count
+// $member->user_responses_count
+// $member->user_responses_count
+// $member->user_name
 [/code]
 
 [[File:Activerecord_v0.7_dev.zip | Download]]
