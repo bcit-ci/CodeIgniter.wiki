@@ -1,6 +1,10 @@
-[b]November 2, 2011[/b]
+[b]June 5, 2012[/b]
 
-I just switched all of my CodeIgniter application repos to private. I'm not going to play games with licenses. I'm just too busy. If anyone would like a copy of Community Cart, Community Auth, or the CI Session version of Community Auth, just send me a message and I'll send you a download link.
+Community Auth hasn't been maintained in over a year and a half. At some point in the future, I'd love to rebuild the entire application, because I've got better ideas and important changes to make.
+
+If you would like to check it out, feel free to download here:
+
+[url=https://bitbucket.org/skunkbad/community-cart]https://bitbucket.org/skunkbad/community-cart[/url]
 
 Blessings,
 Brian Gottier
