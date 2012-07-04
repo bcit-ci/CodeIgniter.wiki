@@ -36,3 +36,5 @@ $db['default']['options'] = array('i5_lib' => 'TSTDTA');
 
 <b>Download [[File:db2u_v2.zip]] (DB2 Uncataloged or Remote Driver)</b>
 <b>Download [[File:db2c.zip]] (DB2 Cataloged Driver)</b>
+
+<b>Download [[File:db2u_v3.zip]] (DB2 Uncataloged or Remote Driver) for CI 1.7.2 (Fixes by Drew Yeaton [[http://drewyeaton.com/]]</b>
