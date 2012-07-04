@@ -12,7 +12,7 @@ I've become sick and tired of CodeIgniter's [b]$this[/b]-centeredness and I want
 * PHP5+
 
 [b]Installation:[/b]
-This is a plugin so no core hacking is required. Simply download [b]modular_pi.php[/b] and drop it in your [b]application/plugins[/b] folder. Load it just like any other plugin.
+This is a plugin so no core hacking is required. Simply download [b][url=http://codeigniter.com/wiki/2928466684f73b3cba7a3510995bc94e/]modular_pi.zip[/url][/b] and extract it into your [b]application/plugins[/b] folder. Load it just like any other plugin.
 
 [h2]Examples[/h2]
 
