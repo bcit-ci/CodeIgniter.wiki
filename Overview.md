@@ -18,7 +18,6 @@ To view a full list of available articles, please [url=http://www.codeigniter.co
 [url=/wiki/Category:Community][color=black;cursor:pointer;font-weight:bold]Community »[/color][/url]
 [color=inherited;display:block;margin-left:1em][url=/forums/]Forums[/url]
 [url=/wiki/IRC]IRC[/url]
-[url=/wiki/Category:Community::Websites]CodeIgniter websites[/url]
 [/color][/style]
 
 [style=" style="display:block;float:left;width:33%]
