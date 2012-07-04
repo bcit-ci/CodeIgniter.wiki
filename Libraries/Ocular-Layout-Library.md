@@ -11,6 +11,7 @@ Here are a few of the features that it provides you, simply by installing the li
     * Built in function to render view partials from within other views. This helps us to “Don’t Repeat Yourself”.
     * Simple mechanic for passing data to views and partials.
     * Automatically combines multiple stylesheets and javascript files to speed up page display for the user.
+    * Simple creation of static pages with 2 lines of code.
 
 [[File:ocular011.zip]]
 
@@ -18,6 +19,8 @@ Here are a few of the features that it provides you, simply by installing the li
 11-19-07:
 - minor bugfixes.
 - modified to allow AutoPages.
+11-28-07
+- Added remapping example
 
 [h2]How to use Ocular[/h2]
 [h3]Getting Started[/h3]
@@ -121,7 +124,28 @@ class Help extends Controller {
 
 Now, just put the html partials that you want displayed for your help files in the [i]views/help/[/i] directory, and they'll immediately be accessible by the name of the partial. 
 
-So, if you had a [i]views/help/formatting.php[/i] file, it could be accessed by going to [i]http://your-site.com/help/formatting[/i].  
+So, if you had a [i]views/help/formatting.php[/i] file, it could be accessed by going to [i]http://your-site.com/help/formatting[/i]. 
+
+[h2]Remap Example[/h2]
+In the forums, I've often seen people trying to accomplish some magical routing that swaps the order of the id and function in the url. This might be for a users page where you want the url to look like: http://www.your-site.com/user/username/edit. That's fairly easy to fix with the _remap function, but causes a slight hiccup with Ocular. Using the same technique we used for static pages, we can make the magic work like this:
+
+[code]
+function _remap($method) {
+  if (function_exists($method) ) {
+    // No nickname/id/username provided
+    $this->$method();
+  } else {
+    // Reassign our method to the 3rd uri segment
+    $method = $this->uri->segment(3);
+    // Tell Ocular about it
+    $this->ocular->set_view_data('_viewName', $this->uri->segment(3) );
+    // Call the method and pass the username as an argument
+    $this->$method($this->uri->segment(2));
+  }
+}
+[/code]
+
+Then, to use your username that you passed into your function, simply use the PHP func_get_args() function.
 
 [h2]Files[/h2]
 
