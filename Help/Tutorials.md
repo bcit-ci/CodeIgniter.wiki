@@ -38,4 +38,4 @@ shows Ajax with Prototype and script.aculo.us, models, sessions
 [h3]All CodeIgniter resources in 1 place:[/h3]
 [url=http://www.codeigniterdirectory.com/]www.codeigniterdirectory.com[/url]
 
-[[Category:Help::Tutorials]]
+[[Category:Help]]
