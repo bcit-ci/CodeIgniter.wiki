@@ -20,3 +20,5 @@ Please read the posts devoted to Curl library
  * Authorization
  * Caching
  * File uploading
+
+[[Category:Contributions::Libraries::Networking]]
