@@ -14,7 +14,7 @@ Finally, you must create the directory [i]/modules/[/i] in your [i]/application/
 And that's it!
 
 [h3]... Unless you are running PHP 4[/h3]
-In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custom Base4.php file]]. Download it and overwrite the original in your [i]/codeigniter/[/i] folder. Fear not, for it changes only a single line of code.
+In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custom Base4.php file]]. Download it and overwrite the original in your [i]/codeigniter/[/i] folder.
 
 [h2]Usage[/h2]
 I would like to start with pointing out that you are still able to use controllers, models and views as usual when using Modular Separation. This also means that you can have global models and views in your standard folders and call them from your modules. If you, on the other hand, want to get rid of the folders then you are free to do so, [b]with the exception of the controllers folder[/b].
