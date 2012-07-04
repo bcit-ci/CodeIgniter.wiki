@@ -90,7 +90,7 @@ class Asset_controller extends Controller {
         parent::Controller();
     }
     
-    function load_files(){
+    function index(){
         $this->load->config("assets");
         $asset_folder = $this->config->item("assets_path");
         $type = $this->uri->segment(2);
