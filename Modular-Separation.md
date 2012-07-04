@@ -17,6 +17,7 @@ And that's it! *sound of party blowers*
 In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custom Base4.php file]]. Download it and overwrite the original in your [i]/codeigniter/[/i] folder.
 
 [h2]Usage[/h2]
+[h3]Folder structure[/h3]
 I would like to start with pointing out that you are still able to use models, views, controllers and other resources as usual when using Modular Separation. This also means that you can have global resources in your standard folders and call them from your modules. If you, on the other hand, want to get rid of the folders then you are free to do so, [b]with the exception of the controllers folder[/b].
 
 Modules must be placed in the /application/modules/ folder. A module is a folder (the foldername is the name of the module) containing folders for models, views, controllers and other resources. These are not required and you do not have to add folders for e.g. models if you are not including any models in the module.
@@ -45,3 +46,5 @@ system
           list.php
           categories.php
 [/code]
+
+[h3]Loader methods[/h3]
