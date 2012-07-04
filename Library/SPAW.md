@@ -49,6 +49,7 @@ There are many, many other configurable options (width, height, stylehseet to us
 
 This integration is not exhaustive and I am releasing this under the same license the software came with.
 [h2]Links[/h2]
+[url=http://www.eluneart.com]Web design company[/url]
+[url=http://www.pariorul-sportiv.com]Pariuri sportive[/url]
 [url=http://codeigniter.com/forums/viewthread/53053/]Forum thread[/url]
-[url=http://www.puredissertation.com/]Custom Dissertation[/url] [url=http://www.professays.com/]Custom Essay[/url] 
-[url=http://www.hqessays.com/]Buy Essays[/url] [url=http://www.avipstore.com/]Bath & Body[/url] [url=http://www.spyonsale.com/]Spy Pen Camera[/url] [url=http://www.accath.com/]Celebrate America[/url] [url=http://www.ebusinesssubmit.com/]SEO Services[/url] [url=http://www.herbalproductslive.com/]Herbal Products[/url]
+[url=http://www.spaweditor.com/spaw/spaw2/docs/documentation/integrators.html]SPAW documentation[/url] (needed!)
