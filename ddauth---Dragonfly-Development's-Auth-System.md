@@ -27,6 +27,9 @@ The core security principles were inspired by [url=http://cookies.lcs.mit.edu/pu
 
 If you are looking "kitchen sink" functionality, ddauth is not for you. If you want to have the flexibility to handle all of the user management and authorization yourself but not worry about having to reinvent the basic authentication wheel for every project, ddauth [i]may[/i] be for you!
 
+[h3]Project[/h3]
+ddauth is hosted on Google Code and can be found here: [url]http://code.google.com/p/dd-ci-ddauth/[/url]
+
 [h3]Examples[/h3]
 Check out some [url=http://code.google.com/p/dd-ci-ddauth/wiki/SimpleExamples]simple examples[/url].
 
