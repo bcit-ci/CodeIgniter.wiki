@@ -1,9 +1,8 @@
 [h3]Download[/h3]
 [[File:MDB2.zip]]
 
-<p>i use codeigniter frequently for my project, but what i always need to do is use Pear MDB2 insist of codeigniter ADR, so below is some simple step by which you can use PEAR MDB2 in your codeigniter framework.</p>
-
-[h3]Steps[/h3]
+<br>
+<p>I use codeigniter frequently for my project, but what i always need to do is use Pear MDB2 insist of codeigniter ADR, so below is some simple step by which you can use PEAR MDB2 in your codeigniter framework.</p>
 
 <b>Step 1</b> : Install Pear and add pear folder in your php.ini files require option.
 
@@ -12,7 +11,7 @@
 <b>Step 3</b> : Create one directory named 'pear' in application folder.
 
 <b>Step 4</b> : Unzip the attached file in the same folder i.e : application/pear
-        what is in the attachment nothing but just a MDB2 files with all supported database driver, provided by pear.php.net with latest version. So that's you wont need to copy each driver separately in that folder.
+        what is in the attachment?? nothing but just a MDB2 files with all supported database driver, provided by pear.php.net with latest version. So that's you wont need to copy each driver separately in that folder.
     Now your file structure like 
  application/pear/MDB2/MDB2.php (mdb2 class file)
         application/pear/MDB2/MDB2/ (all database driver in it)
