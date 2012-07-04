@@ -43,4 +43,4 @@ $this->fckeditor->Create() ;
 That's it! Hope this helps.
 
 -Ralph
-The Seventh Letter
+Iron Eye/The Seventh Letter
