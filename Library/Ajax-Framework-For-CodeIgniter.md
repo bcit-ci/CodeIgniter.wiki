@@ -304,7 +304,7 @@ $ajax->warning($hello);
 
 You will be able to see each one of the message for three seconds. There is no real world use for this, but it is a demonstration of the usage of timeouts. You may use timeouts for most API functions within the framework.
 
-<h2>Submt Ajax Form</h2>
+<h2>Submit Ajax Form</h2>
 
 To Submit Ajax form is quite simple and straight forward.
 
