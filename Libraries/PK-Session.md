@@ -2,6 +2,7 @@
 
 A MY_Session that includes a method to remove session cookie when browse closes.
 
+
 Create MY_Session.php in your system\application\libraries folder and paste the following code.
 [code]
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
