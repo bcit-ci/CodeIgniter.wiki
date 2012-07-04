@@ -12,8 +12,8 @@ Add the gVis Library to you "libraries" folder
 Add the Google AJAX Library to the header of your page:
 [code]
 &lt;head&gt;
-    [removed][removed]
-
+//remove $ before the script
+     <$script type='text/javascript' src='http://www.google.com/jsapi'></$script>
 &lt;/head&gt;
 [/code]
 
