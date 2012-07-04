@@ -76,7 +76,7 @@ Like any CI library, you can either autoload it:
 
 [b]configs/autoload.php[/b]
 
-[code]$autoload['core'] = array('tbswrapper');[/code]
+[code]$autoload['libraries'] = array('tbswrapper');[/code]
 
 Or, load it manually inside any controller method:
 
