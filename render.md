@@ -4,7 +4,7 @@ I think you might find a happy medium with this library.
 
 Essentially, it’ll let you call a view with a wrapper command and some data like so: 
 [code]
-$data[’wrap’] = ‘<span class="bigbox><span class="littlebox></span></span>’; 
+$data[’wrap’] = ‘<span class="bigbox"><span class="littlebox></span></span>’; 
 $this->render->wrap(’content’,$data); 
 [/code]
 That’ll produce the equivalent of [code]<span class="bigbox"><span class="littlebox"><h1>Your content here...</h1></span></span>[/code]
