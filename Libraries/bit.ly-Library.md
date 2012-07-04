@@ -37,3 +37,5 @@ echo $this-bitly->shorten('http://www.example.com/', TRUE); // shortURL
 $response = ($this->bitly->response());[/code]
 
 Returns full response in an array assuming the format is JSON, otherwise just a string for XML or TXT formats.
+
+[[Category:Contributions::Libraries]]
