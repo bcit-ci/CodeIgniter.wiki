@@ -2,4 +2,6 @@ This is a library that I created to make it easy for me to create smarty templat
 
 The file is located here:
 <a href="http://codeigniter.com/wiki/File:smarty-hmvc-environ.tar/">http://codeigniter.com/wiki/File:smarty-hmvc-environ.tar/</a>
-it is currently only tarred, I'm working on zip now.
+CI complained about my mime type when uploading a zip file compressed either in windows or linux(weird) so I uploaded it to code.google.com
+
+<a href="http://code.google.com/p/smarty-hmvc-environment-variables">http://code.google.com/p/smarty-hmvc-environment-variables/downloads/list</a>
