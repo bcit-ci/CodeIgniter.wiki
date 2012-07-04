@@ -18,40 +18,34 @@ class MY_Validation extends CI_Validation
     
     function greater_than($str,$min)
     {
-        if(!is_numeric($min)){ return false; } // developer error
         if(!is_numeric($str)){ return false; }
         return $str > $min;
     }
     
     function less_than($str,$max)
     {
-        if(!is_numeric($max)){ return false; } // developer error
         if(!is_numeric($str)){ return false; }
         return $str < $max;
     }
     
     function equal_to($str,$eq)
     {
-        if(!is_numeric($eq)){ return false; } // developer error
         if(!is_numeric($str)){ return false; }
         return $str == $eq; 
     }
     
-    function max_checked($str,$max)
+    function max_count($str,$max)
     {
-        if(!is_numeric($max)){ return false; } // developer error
-        return count($str) <= $max;
+        return (count($str) <= $max);
     }
     
-    function min_checked($str,$min)
+    function min_count($str,$min)
     {
-        if(!is_numeric($min)){ return false; } // developer error
         return count($str) >= $min;
     }
     
-    function exact_checked($str,$eq)
+    function exact_count($str,$eq)
     {
-        if(!is_numeric($eq)){ return false; } // developer error
         return count($str) == $eq;
     }
 
