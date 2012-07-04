@@ -48,6 +48,10 @@ I [i]really dislike[/i] using a [b]_model[/b] suffix on my Model names, so inste
 
 Model and Controller names, as well as table and column names in my DB, are consistently singular.
 
+Controllers tend to be [b]nouns[/b], and their methods tend to be [b]verbs[/b].  This aligns with the 'controller is a resource manager', as well as the 'method is a way of doing something' approaches.  People who don't follow this approach, as a [i]very[/i] general rule, at least if the forums are indicative - are usually much more confused about their controller design.
+
+
+
 
 
 [h3]MY_Controller[/h3]
