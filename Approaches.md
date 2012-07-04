@@ -1,7 +1,7 @@
 [b][color=green]Category of approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color][/b]
 
 
-[b]Explanation:[/b]
+[h2]Explanation:[/h2]
 
 This section is in response to the handful of regular forum posts that either cover old ground, or cover subjects for which there is no agreed Right Way of doing something.
 
@@ -14,12 +14,15 @@ For the [b]novice[/b] this provides an excellent learning resource - they can ex
 For the more [b]experienced forum user[/b] it means they can point newbies at a more easily locatable and maintainable description of their preferred approach.
 
 
-[b]Future:[/b]
+[h2]Topics:[/h2]
 
-We'll have a list of items under category:approaches here, I reckon.  In the SHORT TERM I'll suggest that two obvious main categories that will be popular are:
+Here's the current list of approaches:
+
  [b]o[/b]  [[I have the welcome page - but now what]]
  [b]o[/b]  [[Header and footer and menu on every page]]
- [b]o[/b]  [color=purple]Basic user authentication system [/color]
+
+Suggestions:
+ [b]o[/b]  [color=grey]Basic user authentication system - perhaps using thody's user-library as base[/color]
 
 
 
