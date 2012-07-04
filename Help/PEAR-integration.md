@@ -1,4 +1,4 @@
-[h4]This is a tutorial how to integrate PEAR into Codeigniter[/h4]
+[b]This is a tutorial how to integrate PEAR into Codeigniter[/b]
 [email=code@manjie.net]Fabian Wesner[/email] 
 
 
