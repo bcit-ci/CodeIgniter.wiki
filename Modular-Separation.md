@@ -1,14 +1,16 @@
+[h6]Forum Thread:[/h6] http://codeigniter.com/forums/viewthread/46669/
+
 This is a solution for people that are looking for a way to keep associated models, views and controllers in the same directory and thereby making their application more modular.
 
 [h2]Installation[/h2]
 First of all you should go ahead and grab yourself a copy of the [[File:Modular_Separation.zip | MY_Loader and MY_Router files]].
 
-When you are done grabbing, you should place both files in your [i]application/libraries/[/i] folder.
+When you are done grabbing, you should place both files in your [i]/application/libraries/[/i] folder.
 
 And that is it!
 
 [h3]... Unless you are running PHP 4[/h3]
-In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custom Base4.php file]]. Download it and place it in the [i]codeigniter/[/i] folder.
+In which case you will have to use [[File:Modular_Separation_PHP4.zip | my custom Base4.php file]]. Download it and overwrite the original in your [i]/codeigniter/[/i] folder.
 
 [h2]Usage[/h2]
 A module consists of at least one controller and might include a number of models and/or views. These must be placed in the [b]application/modules/MODULENAME/[/b] folder (with [b]MODULENAME[/b] being the name of your module, ie. blog, forum, etc).
