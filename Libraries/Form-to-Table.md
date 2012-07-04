@@ -76,21 +76,21 @@ class MY_Table extends CI_Table {
     function form_table_tmpl()
     {
         return array (
-            'table_open'          => '<table class="form">',
+            'table_open'          => '<table class="form" style="width: 100%;">',
             
             'heading_row_start'   => '<tr class="form">',
             'heading_row_end'     => '</tr>',
-            'heading_cell_start'  => '<th class="form">',
+            'heading_cell_start'  => '<th class="form" style="text-align: left;">',
             'heading_cell_end'    => '</th>',
             
             'row_start'           => '<tr class="form">',
             'row_end'             => '</tr>',
-            'cell_start'          => '<td class="form">',
+            'cell_start'          => '<td class="form style="text-align: left;"">',
             'cell_end'            => '</td>',
             
             'row_alt_start'       => '<tr class="form">',
             'row_alt_end'         => '</tr>',
-            'cell_alt_start'      => '<td class="form">',
+            'cell_alt_start'      => '<td class="form style="text-align: left;"">',
             'cell_alt_end'        => '</td>',
             
             'table_close'         => '</table>'
@@ -102,13 +102,6 @@ class MY_Table extends CI_Table {
 ?&gt;
 [/code]
 
-
-Add this to your css file
-[code]
-table.form {
-    width: 100%;
-}
-[/code]
 
 
 
