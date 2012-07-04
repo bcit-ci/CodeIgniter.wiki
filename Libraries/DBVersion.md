@@ -26,7 +26,7 @@ DBVersion is a database versioning tool, used to synchronize and keep track of d
 [/code]
 [b]3.[/b] Check out the configuration file for the CIDBVersion library, point it to the XML file and make sure you have a DB user that can ALTER, CREATE and DROP.
 
-[b]4.[/b] Execute a Dry run of the library, testing what it looks like. Here's an example (from a controller) how to run it:
+[b]4.[/b] Execute a Dry run of the library, testing what the sql output looks like. Here's an example (from a controller) how to run it:
 [code]
 $this->load->library('CIDBVersion');
 $this->cidbversion->DryRun();
