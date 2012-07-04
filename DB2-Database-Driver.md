@@ -9,7 +9,7 @@ When those are up and running, feel free to use the DB2 drivers provided below. 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <b>DB2 Uncataloged or Remote Connections</b>
-<b>Download</b>: [[File:db2u_v2.zip]]
+<b>Download</b>: [[File:db2u_v3.zip]]
 
 Take the zip file, extract the contents of it to your system/database/drivers folder of your CodeIgniter installation. Make sure the following 5 elements are defined properly in your database config file. All 5 elements are required to successfully connect, and use, especially the database name element.
 
@@ -37,4 +37,4 @@ $db['default']['options'] = array('i5_lib' => 'TSTDTA');
 <b>Download [[File:db2u_v2.zip]] (DB2 Uncataloged or Remote Driver)</b>
 <b>Download [[File:db2c.zip]] (DB2 Cataloged Driver)</b>
 
-<b>Download [[File:db2u_v3.zip]] (DB2 Uncataloged or Remote Driver) for CI 1.7.2 - Fixes by Drew Yeaton ([[http://drewyeaton.com/]])</b>
+<b>Download [[File:db2u_v3.zip]] (DB2 Uncataloged or Remote Driver) for CI 1.7.2 - Fixes by Drew Yeaton</b>
