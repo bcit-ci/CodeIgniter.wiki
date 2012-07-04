@@ -44,6 +44,6 @@ Another factor is these calculations have been made using non-compressed cache f
 
 PLEASE NOTE I HAVE TESTED THE LIBRARY BUT CANNOT GUARANTEE IT TO WORK PERFECTLY. THERE ARE ALSO SEVERAL FEATURES I HAVE NOT FULLY IMPLEMENTED (LIKE THE CACHE COMPRESSION FUNCTIONS) I HOPE I CAN FINISH THESE OFF SOON.
 
-Please also take into consideration if you use this library that this is my first real piece of code I have realised for public use, so my documentation and coding standards may be lacking. I hope it can be of use to someone. Please do get back to me in the CI forum ##HERE## about any problems and improvements.
+Please also take into consideration if you use this library that this is my first real piece of code I have released for public use, so my documentation and coding standards may be lacking. I hope it can be of use to someone. Please do get back to me in the CI forum ##HERE## about any problems and improvements.
 
 [b][i]Asset Linker library was tested using PHP 4.4.4[/i][/b]
