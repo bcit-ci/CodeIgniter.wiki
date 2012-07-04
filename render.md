@@ -17,9 +17,9 @@ $this->render->wrap('footer',array('wrap'=>htmlentities('&lt;/body&gt;')));[/cod
 
 I also threw in my XSLT send() function.
 
-[size=3]You will need to rewrite all of the html brackets in this code.  This wiki automatically interpret's them into < and >.  Make sure that you put them back to lt; and gt; as I intended.[/size]
-
 Codeigniter will not let you pass unencoded entities, so your tags will have to be within htmlentities().
+
+[size=5]You will need to rewrite all of the html brackets in this code before you can use it.  This wiki automatically interpret's them into < and >.  Make sure that you put them back to lt; and gt; as I intended.[/size]
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
