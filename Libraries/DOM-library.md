@@ -130,3 +130,5 @@ class Example extends Controller
 Download is not available, I am having hosting issues - if there is enough demand for it, or someone is willing to host it, PM me through the forums! (Iksander)
 
 The forum topic is here: [url=http://codeigniter.com/forums/viewthread/50082/]DOMLib thread[/url]
+
+[[Category:Contributions::Libraries::PHP]]
