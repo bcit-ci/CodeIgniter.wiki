@@ -17,6 +17,7 @@ For the more [b]experienced forum user[/b] it means they can point newbies at a 
 [b]Future:[/b]
 
 We'll have a list of items under category:approaches here, I reckon.  In the SHORT TERM I'll suggest that two obvious main categories that will be popular are:
+ [b]o[/b]  [[I have the welcome page - but now what]]
  [b]o[/b]  [[Header and footer and menu on every page]]
  [b]o[/b]  [color=purple]Basic user authentication system [/color]
 
