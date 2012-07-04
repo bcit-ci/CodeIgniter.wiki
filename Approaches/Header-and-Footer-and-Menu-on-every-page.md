@@ -1,7 +1,7 @@
 [[Category:Approaches]]
 
 
-[b]The Goal:[/b]
+[h2]The Goal[/h2]
 
 You have some content - typically a header and footer, perhaps a menu that maybe lives in a div - and you want to present these items on pretty much every page on your site.
 
@@ -9,7 +9,7 @@ The problem is that you don't want to cut-and-paste that code into each of your 
  
  
  
-[b]Discussion:[/b]
+[h2]Discussion[/h2]
 
 Broadly speaking there are a handful of approaches to this challenge:
 
@@ -19,7 +19,7 @@ Broadly speaking there are a handful of approaches to this challenge:
 
 
 
-[b]The approaches:[/b]
+[h2]The approaches[/h2]
 
  [b]o[/b]  [[Header and Footer and Menu on every page - jedd | Jedd's take]] - using a master view, and extending MY_Controller,
  [b]o[/b]  [[Header and Footer and Menu on every page - yournamehere | Your take?]] -description of your approach goes here ...
