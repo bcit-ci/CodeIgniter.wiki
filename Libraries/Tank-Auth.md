@@ -51,6 +51,7 @@ Project repository:
 Forum discussion:
 [url]http://codeigniter.com/forums/viewthread/110993/[/url]
 [url="http://www.rushessay.com/"]Write My Essay[/url]
+[url="http://www.ukulc.com"]Translater[/url]
 
 Categories:
 [[Category:Libraries::Authentication]]
