@@ -33,7 +33,7 @@
  * @subpackage    Libraries
  * @category    Libraries
  * @author        Ross Monge (Antivanity on freenode)
- * @link        http://www.codeigniter.com/user_guide/libraries/benchmark.html
+ * @link        http://codeigniter.com/wiki/Geo_Locater/
  */
 class CI_Geolocater {
 
@@ -123,5 +123,3 @@ $obj_geolocation = $this->geolocater->getlocation('192.168.1.1', TRUE);
 
 The 2 params are ('STRING:IP ADDRESS', 'BOOLEAN:GET CITY').
 By default the class always gets the country.
-
-Any questions, email: antivanity at gmail dot com.
