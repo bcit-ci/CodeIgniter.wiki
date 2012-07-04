@@ -18,6 +18,11 @@ Check the comments in file or the accompanying html manual on how to use the mod
 
 <b>Thread:</b> http://codeigniter.com/forums/viewthread/72706/
 
+<br />
+A simple admin interface (supports moving, deleting and insertion of nodes (editing you have to implement yourselves)):<br />
+[[File:MPTtree_admin_0_1.zip]]
+
+
 <h3>Author</h3>
 Martin Wernstahl &lt;m4rw3r at gmail dot com&gt;
 
