@@ -1,4 +1,4 @@
-[[Categories:Help::ApacheConfig]]
+[[Category:Help::ApacheConfig]]
 
 Create a new file named .htaccess and put it in your web directory
 
