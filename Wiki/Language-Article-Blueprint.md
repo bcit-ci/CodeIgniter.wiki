@@ -26,8 +26,7 @@ When the article is done, it the markup should look somewhat like this
 
 [b]User Guide translations[/b]
 [quote]
-[File:file.zip|Version x.x.x] translated by author
-[File:file.zip|Version x.x.x] translated by author
+None available.
 [/quote]
 
 [[Category:Contributions::Languages]]
