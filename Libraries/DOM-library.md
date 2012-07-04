@@ -2,7 +2,7 @@
 
 [h3]DOMLib[/h3]
 
-This library was built to ease the use of the PHP DOM functions. I found it too tedious to always be writing this:
+This library was built to ease the use of the PHP DOM object. I found it too tedious to always be writing this:
 [CODE]
 $this->doc                        = new DOMDocument ('1.0', 'iso-8859-1');
 $this->doc->preserveWhiteSpace    = false;
@@ -13,7 +13,8 @@ $this->doc->appendChild($root);
 
 An example of the above using this library would be:
 [CODE]
-// Must load the library properly
+// Must load the library properly, example:
+$this->load->library('domlib'); // In controller
 $doc = $this->domlib->domNew(false); // Creates new DOMDocument object.
 $this->domlib->domRoot('root', $doc); // Creates root element and appends to the document.
 [/CODE]
@@ -37,3 +38,6 @@ You can create these types of nodes with the library:
 -- Output DOMDocument tree as an XML string to browser
 -- Output DOMDocument tree as a file
 -- Load an XML document for processing
+
+You can download it here: [url=http://www.orchadea.com/dl/domlib.php.zip]domlib.php.zip[/url]
+The forum topic is here: [url=http://codeigniter.com/forums/viewthread/50082/]DOMLib thread[/url]
