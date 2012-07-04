@@ -8,28 +8,44 @@ This wiki has to be clearly organised. If it is not organised logically it canno
 The structure is easy to figure out. The hard part is to make all the entries compliant. The structure I propose is this.
 
 Categories:
-Core
-Everything that has to do with the core system of CodeIngiter goes here.
+[quote]Core
+[quote]Everything that has to do with the core system of CodeIngiter goes here.
 Core::Tips
 
 Core::Intergration
 
 Core::Help
-
+[/quote]
 Library
+[quote]
 [em]Various Library infos[/em]
 ::Community
 [em]Community contributed libraries go here they must also be attached to an appropriate sub category like in the library example, below.[/em]
 ::(subject)
 Where (object) is the name of the subject
+[/quote]
 Helper
+[quote]
+[/quote]
 Class
+[quote]
+[/quote]
 Config
+[quote]
+[/quote]
 Model
+[quote]
+[/quote]
 View
+[quote]
+[/quote]
 Controller
+[quote]
+[/quote]
 Community
-
+[quote]
+[/quote]
+[/quote]
 [h3]Examples[/h3]
 [h5]Library[/h5]
 Say we have a new Authorization library we categorize it like Library, Library::Community and Library::Community::Authorization
