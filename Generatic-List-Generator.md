@@ -47,8 +47,8 @@ Will generate (without the spaces/linebreaks):
     <li style="color: blue;">b</li>
     <li style="color: red;">c</li>
   </ul>
-<li style="color: blue;">test</li>
-<li style="color: red;">and something else</li>
+  <li style="color: blue;">test</li>
+  <li style="color: red;">and something else</li>
 </ul>[/code]
 
 [code]&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
