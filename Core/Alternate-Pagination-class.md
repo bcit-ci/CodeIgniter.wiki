@@ -124,7 +124,7 @@ class Testpagination extends Controller {
 
 [h3]Example View[/h3]
 
-Here's the example view complete with example CSS, note how the current page is handled in the loop because you'll need to deal with this in your template or view. 
+Here's the example view in [url=http://www.rushessay.com]custom essays[/url]  complete with example CSS, note how the current page is handled in the loop because you'll need to deal with this in your template or view. 
 
 [b]application/views/pgtest.php[/b]
 [code]&lt;html&gt;
