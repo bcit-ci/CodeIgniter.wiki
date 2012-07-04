@@ -29,7 +29,7 @@ Supports multiple series plots on the same image
 Supports automatic scaling of plot area by axis labels size
 
 [h4]An example plot[/h4]
-[img]http://bleakview.orgfree.com/images/file.png[/img] 
+[img]http://bleakview.orgfree.com/images/chart.png[/img] 
 
 [h4]Basic usage[/h4]
 From your controller
