@@ -1,6 +1,6 @@
 [b]Code Igniter Richmail Library version 0.1[/b]
 
-By Jan Willem Penterman <[[jw@shapers.nl]]> (Genoil on codeigniter.com)
+By Jan Willem Penterman <[[<jw@shapers.nl>]]> (Genoil on codeigniter.com)
 September 29, 2006
 
 [[File:richmail-0.1.zip]]
