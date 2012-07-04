@@ -45,7 +45,7 @@ $config['lang_ignore'] = TRUE;
 * Adds a language identifier prefix to all site_url links
 * 
 * @copyright     Copyright (c) 2011 Wiredesignz
-* @version         0.28
+* @version         0.29
 * 
 * Permission is hereby granted, free of charge, to any person obtaining a copy
 * of this software and associated documentation files (the "Software"), to deal
@@ -89,7 +89,7 @@ class MY_Lang extends CI_Lang
             if (isset($lang_uri_abbr[$uri_abbr])) {
             
                 /* set the language_abbreviation cookie */
-                $IN->set_cookie('user_lang', $uri_abbr, -1);
+                $IN->set_cookie('user_lang', $uri_abbr, $config['sess_expiration']);
                 
             } else {
                 
@@ -138,7 +138,7 @@ class MY_Lang extends CI_Lang
            }
 
            /* set the language_abbreviation cookie */               
-           $IN->set_cookie('user_lang', $lang_abbr, -1);
+           $IN->set_cookie('user_lang', $lang_abbr, $config['sess_expiration']);
            
         } else {
                        
@@ -160,7 +160,7 @@ class MY_Lang extends CI_Lang
             }
 
             /* set the language_abbreviation cookie */                
-            $IN->set_cookie('user_lang', $default_abbr, -1);
+            $IN->set_cookie('user_lang', $default_abbr, $config['sess_expiration']);
         }
         
         log_message('debug', "Language_Identifier Class Initialized");
