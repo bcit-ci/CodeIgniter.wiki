@@ -7,6 +7,10 @@ HMVC stands for Hierarchical Model View Controller.
 
 Module Controllers can be used as normal Controllers or HMVC Controllers and they can be used to help you build view partials.
 
+[h3]Support development of Modular Extensions - HMVC[/h3]
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FK79XNCUE9P5C"><img src="https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif" alt="Support development" /></a>
+
+
 [h3]Features:[/h3]
 
 All controllers can contain an $autoload class variable, which holds an array of items to load prior to running the constructor. This can be used together with module/config/autoload.php, however using the $autolaod variable only works for that specific controller. 
