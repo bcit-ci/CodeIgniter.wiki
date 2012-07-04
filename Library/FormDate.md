@@ -3,7 +3,7 @@
 
 FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function.
 
-The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] were it all started.
+The [url=http://www.codeigniter.com/forums/viewthread/823/]forum thread[/url] where it all started.
 
 [h3]Installation[/h3]
 
