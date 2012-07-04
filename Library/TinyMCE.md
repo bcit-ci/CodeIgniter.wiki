@@ -28,14 +28,13 @@ Below I’ve put my configuration for TinyMCE. (take the + sign out of the scrip
             extended_valid_elements :"img[src|border=0|alt|title|width|height|align|name],"
             +"a[href|target|name|title],"
             +"p,"
-            +"i,"
-            +"b,"
-            +"br,"
-            +"em",
             invalid_elements: "table,span,tr,td,tbody,font"
 
         });
         
     </scri+pt>
 [/code]
+
+Your init may vary based on the features you want. I didn’t want my clients to screw anything up by pasting in word html, so I made things like table tags & span tags invalid and removed formatting from p tags, etc. I also use imagemanager & filemanager (which I included in the plugins list at the top.
+
 [[Category:WYSIWYG]]
