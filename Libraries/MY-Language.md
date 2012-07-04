@@ -153,7 +153,14 @@ class MY_Language extends CI_Language
              {
                  foreach($this->_set as $key2=> $val2)
                  {
-                     $this->language[$line] = str_replace($key2,$val2,$this->language[$line]);
+                     if(is_array($val2))
+                     {
+                        $this->language[$line] = str_replace($key2,$val2[$i],$this->language[$line]);
+                     }
+                     else
+                     {
+                        $this->language[$line] = str_replace($key2,$val2,$this->language[$line]);
+                     }
                  }
                  $i++;
              }
