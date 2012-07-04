@@ -49,7 +49,7 @@ This helper can actualy :
 
 function js_insert_bbcode($form_name = '', $form_field = '')
 {
-    return <<<EOF
+    ?&gt;
     &lt;script type="text/javascript"&gt;
     function insert_bbcode(bbopen, bbclose)
     {
@@ -113,7 +113,7 @@ function js_insert_bbcode($form_name = '', $form_field = '')
         }
     } 
 &lt;/script&gt; 
-EOF; 
+&lt;?php 
 } 
 
 // ------------------------------------------------------------------------
