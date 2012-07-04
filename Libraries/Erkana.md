@@ -39,6 +39,7 @@ function _check_login($username) {
 [/code]
 
 [b]try_session_login()[/b]
+
 This method will attempt to see if the user is currently logged in by checking if there is a session variable named user_id. If so, it will check to verify that is a valid user ID, and will return TRUE if both cases are met satisfactorily (otherwise, it will return FALSE).
 
 This function is great for the pages within your admin area that are protected:
@@ -50,7 +51,9 @@ function index() {
   }
 }
 [/code]
+
 [b]logout()[/b]
+
 The simplest of all the methods - it merely logs the user out be setting their user ID session variable to FALSE. This method does not return anything (as the chance for failure is virtually impossible).
 
 [code]
@@ -61,13 +64,17 @@ function logout() {
 [/code]
 
 [b]getField($field = ”)[/b]
+
 This method is also a helper (therefore it can be used in either the controller or the view). It simply returns a field from the users table and is great for returning a username, date created, whether the user is active, etc. The example below is from a view file:
+
 [code]
 Welcome, &lt;?= getField('username'); ?&gt;!
 [/code]
 
 [b]getRole()[/b]
+
 This method is also a helper (therefore it can be used in either the controller or the view). It returns the user’s role. A user’s role is defined as an integer within the role_id field of the users table, and corresponds to a name field (VARCHAR) within the roles table. The example below comes from a view:
+
 [code]
 <ul id="nav">
   <li>&lt;?= anchor('admin/pages', 'Pages'); ?&gt;</li>
