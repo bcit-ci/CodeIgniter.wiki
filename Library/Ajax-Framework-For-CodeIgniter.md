@@ -9,7 +9,7 @@ A very basic but powerful implementation of Ajax Framework that complements Code
 New Download Location:
 [b]Download here[/b]
 [quote]
-[b]Current Version[/b] AJAXFW_4CI_5.0-RC2.zip
+[b]Current Version[/b] AJAXFW_4CI_5.0-RC3.zip
 [url]https://sourceforge.net/projects/cjax/files/CodeIgnater/[/url]
 [/quote]
 
