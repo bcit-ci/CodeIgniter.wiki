@@ -5,6 +5,7 @@
 - Download this file &#40;[url=http://hostip.ww.com/hostip_current.sql.gz]hostip_current.sql.gz[/url]&#41; from [url=http://www.hostip.info/dl/index.html]here[/url].
 - Import the unzipped file &#40;hostip_current.sql&#41; into your database.
 - Create a file called [b]Geolocater.php[/b] in [b]./system/libraries/[/b] and paste the follow code into the file.
+- Database needs to be autoload from config.
 
 [code]
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
