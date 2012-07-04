@@ -1,3 +1,5 @@
+[[Category:Help:TipsAndTricks]]
+
 I have a suggestion for the email attachments.
 
 I had a requirement that users could send attachments from web forms and those were forwarded to an email account.
