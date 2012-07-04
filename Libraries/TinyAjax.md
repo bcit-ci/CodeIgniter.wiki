@@ -146,7 +146,7 @@ by
 
 One small thing in TinyAjax.js 
 
-If the page is longer and you have a scroll the loading text is not vivible so you need to add property to make it always visble:
+If the page is longer and you have a scroll the loading text is not vivible so you need to add property to make it always visible for [url="http://www.eluneart.com"]web design[/url]:
 
 [code]
 function loading_show()
