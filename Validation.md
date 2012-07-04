@@ -66,23 +66,25 @@ $lang['no_space']        = "The %s field may not contain spaces.";[/code]
 [code]
 /**
 * Checks for a valid country code
+* If valid, will return the country name
+* Otherwise returns an empty string
 * 
 * @access    public
 * @param    string
 * @return    string
 */    
-function valid_country($countrycode='') {
-    if(empty($countrycode)) {
-        return '';
+function valid_country($country_code = '') {
+    if($country_code == '') {
+        return;
     }
 
-    $countrycode = strtolower($countrycode);
+    $country_code = strtolower($country_code);
 
-    if((strlen($countrycode)) != 2) {
-        return '';
+    if((strlen($country_code)) != 2) {
+        return;
     }
 
-    $ccodes = array(
+    $cc = array(
         'do' => 'Dominican Republic',
         'ad' => 'Andorra',
         'ae' => 'United Arab Emirates',
@@ -328,13 +330,13 @@ function valid_country($countrycode='') {
         'zw' => 'Zimbabwe'
     );
     
-    if(isset($ccodes[$countrycode])) {
-        $return = $ccodes[$countrycode];
+    if(isset($cc[$country_code])) {
+        $str = $cc[$country_code];
     } else {
-        $return = '';
+        return;
     }
 
     unset($ccodes);
 
-    return '';
+    return $str;
 }[/code]
