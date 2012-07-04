@@ -16,7 +16,8 @@ Here is a given scenario: You have a table containing countries and you would li
 - Hooking up of lookup-tables
 - Hooks: Provide custom behavour</p>
 
-<p>You can find the project <a href="http://www.bird.li/TableEditor/">here</a></p>
+<p>You can find the project <a href="http://www.bird.li/TableEditor/">here</a></p>.
+<p>Discuss it <a href="http://codeigniter.com/forums/viewthread/141147/">here</a></p>.
 
 <p>&nbsp;</p>
 
