@@ -1,11 +1,11 @@
 [[Category:Databases]]
 
 Much complaints about not being able to extend the CI database class. In the docs it says this can't be done, but here is a simple solution that fits it all! Don't believe it, well read on..
-
+ 
 [size=4][b]The solution comes in 3 simple steps:[/b][/size]
-
+ 
 1) If you haven't already extended your loader class, you do so by creating the file MY_Loader.php into your libraries directory in the application path. It's content is at first:
-
+ 
 
 [code]
 &lt;?php
@@ -16,9 +16,9 @@ class MY_Loader extends CI_Loader {
       
 ?&gt;
 [/code]
-
+ 
 2) Then you add the following function to your MY_Loader class:
-
+ 
 [code]
          /**
      * Database Loader
@@ -67,9 +67,9 @@ class MY_Loader extends CI_Loader {
     }
 
 [/code]
-
+ 
 3) Now you are ready to create your Database driver extension class, that you name depending on which driver (mysql, postgre, ..) you use. You put it also in your applications libraries directory, name it accordingly MY_DB_mysql_driver.php (again substitute the mysql part for whatever is accurate):
-
+ 
 [code]
 &lt;?php
 
@@ -87,9 +87,9 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 }
 ?&gt;
 [/code]
-
+ 
 There you are done! Congrats, now you can use the following, where idonothing() is the sample function from above, that just does nothing else than pass on your db object. 
-
+ 
 [code]
   $this->db->from('sometable')->idonothing()->limit(1)->get();
 [/code]
