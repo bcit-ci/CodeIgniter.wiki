@@ -223,11 +223,15 @@ Customizing YATS is quite easy. We have two groups of settings, the library's ha
 
 [b]Library Settings[/b]
 
-layout_default: name of the default theme 
-layout_folder: the path to the assets folder (make sure you don't forget the ending slash)
+layout_default: path to the default theme 
+layout_assets: path to the assets folder 
+layout_shared: path to a shared assets folder
 layout_styles: path to css folder inside assets
 layout_images: path to images folder inside assets
 layout_script: path to javascript folder inside assets
+layout_commons: path to common elements folder inside view/theme
+layout_content: path to content elements folder inside view/theme
+layout_model: common elements model name
 
 [b]Layout Elements[/b]
 
