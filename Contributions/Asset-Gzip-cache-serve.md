@@ -1,7 +1,5 @@
 [b]This is a asset(js,css,jpg,png etc...) serving gzip compressing caching class [/b]
-[code]
-
-//set variables
+[code]//set variables
     var $debug = FALSE;
     var $headers = array();
     var $target_file = array();
@@ -45,5 +43,4 @@
         'png'=>'sysFunc/cache/',
         'swf'=>'sysFunc/cache/'    
     );
-
-[code]
+[/code]
