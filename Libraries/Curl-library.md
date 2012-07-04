@@ -8,14 +8,11 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 * Follows redirects
 * Returns error string
 * Provides debug information
-
-[h3]Soon adding (if I get round to it)[/h3]
 * Proxy support
 * Cookies
-* FTP files
 
 [h3]Download[/h3]
-[[File:curl-library-1-0.zip]]
+[[File:curl-library-1-1.zip]]
 
 [h3]Examples[/h3]
 
