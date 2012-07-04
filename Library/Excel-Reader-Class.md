@@ -31,7 +31,7 @@ Excel_reader.php:
  * @link sc.openoffice.org/excelfileformat.pdf Excel format documentation 
  * @license http://opensource.org/licenses/gpl-license.php GNU Public License
  * @category Spredsheets
- * @version 0.1
+ * @version 0.1.1
  * @filesource
  * @todo Too many things to list at this time
  */
@@ -244,6 +244,11 @@ class Excel_reader
      */
     function _build_ssat ($ssat_start, $ssat_size)
     {
+        if ($ssat_start == 0xfffffffe)
+        {
+            return;
+        }
+        
         $ssat_chain = array($ssat_start);
         $ssat_sid = $ssat_start;
         
@@ -336,9 +341,14 @@ class Excel_reader
      * @return void
      */
     function _build_sscs ($root)
-    {
+    {    
         $sscs_start = $this->_get_value($root, 116, 4);
         $sscs_size = $this->_get_value($root, 120, 4);
+        
+        if ($sscs_start == 0xfffffffe)
+        {
+            return;
+        }
         
         $sscs_chain = array($sscs_start);
         $sscs_sid = $sscs_start;
