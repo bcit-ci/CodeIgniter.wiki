@@ -29,4 +29,4 @@ function openidverify()
 
 [[File:openidrpx-0.9.zip]]
 
-NOTE: The library requires CURL to work.
+[i]NOTE: The library requires CURL to work.[/i]
