@@ -28,7 +28,9 @@ $hCard_data = array (
     'email' => 'email@yoursite.com',
     'url' => 'http://yoursite.com',
     'aim_screenname' => 'aimname',
-    'yim_screenname' => 'yimname'
+    'yim_screenname' => 'yimname',
+    'avatar' => '/images/your_photo.png',
+    'title' => 'title', 
 );
 
 echo hCard($hCard_data);
@@ -38,11 +40,13 @@ The output of the above will be:
 //output would be
 <div class="vcard">
     <a href="http://yoursite.com" class="fn n">
+        <img src="/images/your_photo.png" alt="avatar" class="photo" />
         <span class="given-name">Firstname</span>
         <span class="additional_name">Middlename</span>
         <span class="family_name">Lastname</span>
     </a>
     <div class="org">OrganizationName</div>
+    <div class="title">title</div>
 <a class="email" href="mailto:email@yoursite.com">email@yoursite.com</a>
     <div class="adr">
         <div class="street-address">123 Street</div>
@@ -113,9 +117,9 @@ Save the following as  system/helpers/microformats_helper.php
  * Generates an microformats hCard.  Accepts either distinct variable references
  * (for example hCard ("Firstname", "Middlename", "Lastname", "Organizationname")
  * or more commonly an array such as
- * $hCard_data = array (
+ * $hCard_data = array ( 
  *    'given_name' => 'Firstname',
- *    'middle_name' => 'Middlename',
+ *    'middle_name' => 'Middlename', 
  *    'family_name' => 'Lastname',
  *    'organization' => 'OrganizationName',
  *    'street' => '123 Street',
@@ -127,8 +131,10 @@ Save the following as  system/helpers/microformats_helper.php
  *    'email' => 'email@yoursite.com',
  *    'url' => 'http://yoursite.com',
  *    'aim_screenname' => 'aimname',
- *    'yim_screenname' => 'yimname'
- *);
+ *    'yim_screenname' => 'yimname'  
+ *     'avatar' => '/images/your_photo.png',
+ *     'title' => 'title',
+ *); 
  *
  * @access    public
  * @param    array
@@ -137,11 +143,11 @@ Save the following as  system/helpers/microformats_helper.php
  
 
  
-function hCard($given_name = '', $middle_name = '', $family_name = '', $organization = '', $street = '', $city = '', $province = '', $postal_code = '', $country = '', $phone = '', $email = '', $url = '', $aim_screenname = '', $yim_screenname = '')
+function hCard($given_name = '', $middle_name = '', $family_name = '', $organization = '', $street = '', $city = '', $province = '', $postal_code = '', $country = '', $phone = '', $email = '', $url = '', $aim_screenname = '', $yim_screenname = '', $avatar = '', $title = '' )
 {
 
     if (is_array($given_name)) {        
-        foreach (array('middle_name', 'family_name', 'organization', 'street', 'city', 'province', 'postal_code', 'country', 'phone', 'email', 'url', 'aim_screenname', 'yim_screenname', 'given_name') as $item) {
+        foreach (array('middle_name', 'family_name', 'organization', 'street', 'city', 'province', 'postal_code', 'country', 'phone', 'email', 'url', 'aim_screenname', 'yim_screenname', 'avatar','title','given_name') as $item) {
             if (isset($given_name[$item])) {
                 $$item = $given_name[$item];
             }
@@ -159,6 +165,10 @@ function hCard($given_name = '', $middle_name = '', $family_name = '', $organiza
 
     $hCard = "<div class=\"vcard\">\n";
     $hCard .= "\t$name_wrapper_start\n";
+    if ($avatar != '') {
+        $hCard .="\t\t<img src=\"$avatar\" alt=\"avatar\" class=\"photo\" />\n";
+    }
+
     if ($given_name != '') {
         $hCard .= "\t\t<span class=\"given-name\">$given_name</span>\n";    
     }
@@ -171,6 +181,9 @@ function hCard($given_name = '', $middle_name = '', $family_name = '', $organiza
     $hCard .= "\t$name_wrapper_end\n";
     if ($organization != '') {
         $hCard .= "\t<div class=\"org\">$organization</div>\n";    
+    }
+    if ($title !=''){
+        $hCard .= "\t<div class=\"title\">$title</div>\n";    
     }
     if ($email != '') {
         $hCard .= "<a class=\"email\" href=\"mailto:$email\">$email</a>\n";
