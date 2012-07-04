@@ -63,7 +63,7 @@ $db['default']['dbdriver'] = "mysql"; //there are other drivers available!
 [/code]
 I will assume you can configure the rest of CI, so I'm not going to discuss that.  I prefer to autoload the database, so go ahead and do that.
 
-[h3]Where do I go now?[h3]
+[h3]Where do I go now?[/h3]
 The Model expects input from the controller
 the view needs a controller to be displayed
 the controller needs input from the view
