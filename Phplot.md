@@ -1,0 +1,1 @@
+This page intended to be used as how to integrating PHPlot with CodeIgniter
