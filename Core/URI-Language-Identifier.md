@@ -1,13 +1,13 @@
 [[Category:Core Extensions::Language]]
 [[Category:Libraries::Language]]
-
+ 
 This language class extension allows you to automatically prefix all site urls with a language abbreviation that is pre-defined in your config file or from a link and automatically load the corresponding language translation file, the route will then be corrected by the route regex for everything to work as normal. 
-
+ 
 Somewhere in the site you can provide the user with links allowing them to change their desired language name. 
 [color=red]http://[/color][color=red]domain.tld/en/controller/method[/color]
 [color=red]http://[/color][color=red]domain.tld/es/controller/method[/color]
 [color=red]http://[/color][color=red]domain.tld/de/controller/method[/color]
-
+ 
 application/config/routes.php
 [code]
 
