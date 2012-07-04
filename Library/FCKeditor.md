@@ -206,3 +206,9 @@ from now you can initialize your FCK-editor like this:
 [/code]
 
 Note: XSS filtering may result in an empty post being returned.
+
+[h3]TIP: crashing httpd when using .htaccess[/h3]
+
+I was having problems with a clean install while using a rewrite rule; whenever I tried to browse the uploads directory, the httpd process serving the request for the dir would crash.  There is a recursive call in filemanager/connectors/php/io.php CreateServerFolder() that never exists.  On one occasion it did, so there is something odd going on in there.
+
+Workaround is to create your upload directory, and under that create your image and file directories rather than rely on FCKeditor creating them.
