@@ -1,3 +1,6 @@
+You can download Simplelogin 0.1 here:
+http://www.filepanda.com/get/6bv5rm3b/
+
 Name: Simplelogin 0.1
 License: Simplelogin is released to the public domain.
 Released: April 25, 2007
