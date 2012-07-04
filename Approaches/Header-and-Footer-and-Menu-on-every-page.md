@@ -22,10 +22,9 @@ Broadly speaking there are a handful of approaches to this challenge:
 [h2]The approaches[/h2]
 
  [b]o[/b]  [[Header and Footer and Menu on every page - jedd | Jedd's take]] - (summary - a master view, extending with MY_Controller),
- [b]o[/b]  [url=http://maestric.com/en/doc/php/codeigniter_template]Most Simple Template Library for CodeIgniter[/url] - (summary - put them in a template file)
  [b]o[/b]  [[Header and Footer and Menu on every page - BrianDHall | BrianDHall's take]] - ([i]summary yet to be provided[/i])
+ [b]o[/b]  [url=http://maestric.com/en/doc/php/codeigniter_template] Jérôme Jaglale's take (off-site)[/url]  Summary - most simple template library
  [b]o[/b]  [[Header and Footer and Menu on every page - your-CI-login-name-goes-here | {Your CI login-name goes here}'s take?]] - summary of your approach goes here - [color=grey]COPY-THIS-LINE-WHEN-ADDING-YOURS[/color]
-
 
 
 
