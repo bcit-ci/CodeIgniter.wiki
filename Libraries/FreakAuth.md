@@ -2,7 +2,7 @@
 
 Well guys, after long... here we go!
 
-[h2]CURRENT RELEASED VERSION: [url=http://www.4webby.com/freakauth/downloads.html]FreakAuth_light_1.0.4[/url][/h2]
+[h2]CURRENT RELEASED VERSION: [url=http://www.4webby.com/freakauth/downloads.html]FreakAuth_light_1.1[/url][/h2]
 
 I released [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testing.
 
