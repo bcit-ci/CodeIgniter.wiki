@@ -1,3 +1,6 @@
+[[Category:Contributions::Plugins::Miscellaneous]]
+
+
 [b]A simple plug-in to get user's geo location details by current/given IP address[/b]
 
 
