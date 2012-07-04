@@ -12,4 +12,4 @@ Grid generator will generate grid interface with pagination. Grid interface also
 Security is using to managed user access to table and fields on that table. Nabila CRUD using "Table Security" and "Field Security" to filter user access.
 
 
-Link : <a href="www.jakcollagoration.com">www.jakcollaboration.com</a>
+Link : <a href="www.jakcollaboration.com">www.jakcollaboration.com</a>
