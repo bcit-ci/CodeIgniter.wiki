@@ -12,7 +12,7 @@ The PHP vCard Class Library (applications/libraries/Vcard.php):
 /*
  * ---------------------------------------------------------------------------------------------------------------------------
  *  vCard library for Code Igniter applications extended from class_vcard from Troy Wolf [troy@troywolf.com]
- *  <carlos.alcala@upandrunningsoftware.com> 
+ *  <carlos@online.com.bo> 
  * ---------------------------------------------------------------------------------------------------------------------------
  */
  
