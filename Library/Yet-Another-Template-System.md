@@ -103,7 +103,7 @@ On the first line inside the function the $retval variable is where you'll put t
 
 Once you've coded the function, open the file config/layout.php and look for this array $config['layout_elements'], and add it there. The function's name as a key and its parameters as value, if you have more than one parameter set an array for them. This way YATS will automatically generate and make that element available to all CI's view system.
 
-Note: If you need to reset some of these parameters you can do it in the Constructor function bellow line 25.
+Note: If you need to reset some of these parameters you can do it in the Constructor function below line 25.
 
 
 [h3]Building The Whole Thing[/h3]
