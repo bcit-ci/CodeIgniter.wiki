@@ -45,3 +45,5 @@ A zip file with the class:
 
 A modified version of this class with support for plaintext file attachments (i.e. .html, .php, .txt).
 [[File:imap_pop_text.zip]]
+
+[[Category:Libraries::Email]]
