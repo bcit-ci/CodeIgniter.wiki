@@ -123,7 +123,7 @@ You will need to create the language files yourself. ie: language/english/englis
  
 Added translation helper t() to the library.
  
-Use the $config['language'] value or $this->uri->segment(0) to determine the correct language abbreviation when loading your application or module.
+Use the $config['language'] value or $config['lang_abbr'] to determine the active language when loading your application or module.
 
 [h3]Extending url helper to display links to content in another language[/h3] 
 If you want to display links to another languages for your content, you can extend url helper.
