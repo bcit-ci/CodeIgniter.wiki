@@ -1,5 +1,10 @@
 [[Category:Help::ApacheConfig]]
 
+This article explains how to take away "index.php" from your CI application URLs. To quote the User Guide,
+
+[quote]You can easily remove this file by using a .htaccess file with some simple rules.[/quote]
+
+
 You need to perform the following steps to get this working:
 
 [b]1. Create a .htaccess file to configure the rewrite engine[/b]
