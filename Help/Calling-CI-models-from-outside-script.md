@@ -1,4 +1,4 @@
-Warning: I just put this here since it was to bit and couldn't fit it into a post. If it turns out it's ok it might remain here.
+Warning: I just put this here since it was to big and couldn't fit it into a post. If it turns out it's ok it might remain here.
 
 The system consists of 3 files.
 
