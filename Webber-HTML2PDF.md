@@ -1,0 +1,1 @@
+Content that violates any copyright will be deleted. You agree to license your contributions under the Creative Commons Attribution-Share Alike License. See the Copyrights and Content License page for details.

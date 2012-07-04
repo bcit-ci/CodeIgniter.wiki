@@ -1,0 +1,1 @@
+Content that violates any copyright will be deleted

@@ -1,0 +1,1 @@
+To enable Gettext multilanguage support into your Code Igniter application, please go to [[Category:Internationalization::Gettext]] .
