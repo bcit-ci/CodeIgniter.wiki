@@ -20,3 +20,5 @@ Version 1.7.2 same as Version 1.7.1
 [quote]
 [url=https://github.com/tomcode/ci-french-language-set]github.com/tomcode/ci-french-language-set[/url] 
 [/quote]
+
+[[Category:Contributions::Languages]]
