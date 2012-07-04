@@ -1,6 +1,6 @@
 # Code Igniter - Frequently Asked Questions
 
-<hr>
+[hr]
 Q. When is the next version of Code Igniter coming out?  What can I expect from the next version of Code Igniter?
 
 A. Code Igniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
