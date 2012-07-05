@@ -76,7 +76,7 @@ echo 'We release our code under a ' . license('ci', 'Code Igniter') . ' license.
 // will output
 We release our code under a <a rel="license" href="http://www.codeigniter.com/user_guide/license.html">Code Igniter</a> license.
 ```
-Save the following as [b]system/helpers/microformats_helper.php[/b]
+Save the following as **system/helpers/microformats_helper.php**
 ```php
 &lt;?php
 //  if (!defined('BASEPATH')) exit('No direct script access allowed');

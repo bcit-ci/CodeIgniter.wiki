@@ -2,13 +2,13 @@
 
 Google AJAX Libraries library is a one line code for loading CDN hosted, compressed javascript libraries such as jquery and mootools! This means saved bandwidth for you and the possibility of a cached file on a visitor's browser. 
 
-[size=3][b]Usage[/b][/size]
+[size=3]**Usage**[/size]
 Load the library as normal:
 ```php
 $this->load->library('google_load');
 ```
 
-[size=3][b]Loading[/b][/size]
+[size=3]**Loading**[/size]
 To load one library: 
 ```php
 $this->google_load->load("jquery")

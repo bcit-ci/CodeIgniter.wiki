@@ -94,7 +94,7 @@ The usage is simple:
 ```
 
 
-Here's [b]MY_Validation.php[/b] in its entirety:
+Here's **MY_Validation.php** in its entirety:
 
 ```php
 

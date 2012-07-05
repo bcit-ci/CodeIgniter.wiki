@@ -2,9 +2,9 @@
 
 This language class extension allows you to automatically prefix all site urls with a language abbreviation that is pre-defined in your config file or from a link and automatically load the corresponding language translation file, the route will then be corrected by the route regex for everything to work as normal. 
  
-Somewhere in the site you can provide the user with links allowing them to change their desired language name. http://domain.tld/[color=red][b]en[/b][/color]/controller/method, http://domain.tld/[color=red][b]es[/b][/color]/controller/method, http://domain.tld/[color=red][b]de[/b][/color]/controller/method
+Somewhere in the site you can provide the user with links allowing them to change their desired language name. http://domain.tld/[color=red]**en**[/color]/controller/method, http://domain.tld/[color=red]**es**[/color]/controller/method, http://domain.tld/[color=red]**de**[/color]/controller/method
  
-[b]application/config/routes.php[/b]
+**application/config/routes.php**
 ```php
 
 //route example: http://domain.tld/en/controller => http://domain.tld/controller
@@ -13,7 +13,7 @@ $route['(\w{2})'] = $route['default_controller'];
 
 ```
 
-[b]application/config/config.php[/b]
+**application/config/config.php**
 ```php
 
 /*
@@ -40,7 +40,7 @@ $config['lang_ignore'] = TRUE;
 
 ```
 
-[b]application/core/MY_Lang.php[/b]
+**application/core/MY_Lang.php**
 ```php
 
 &lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');

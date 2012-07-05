@@ -11,7 +11,7 @@ The XML library is an XML parser. It currently has limited features, and is more
 - XML file loading
 - XML -> array parsing
 - Attribute parsing of all non-bottom tags
-- written for PHP5 ([b]not[/b] PHP4 compatible)
+- written for PHP5 (**not** PHP4 compatible)
 ### Usage
 
 ```php

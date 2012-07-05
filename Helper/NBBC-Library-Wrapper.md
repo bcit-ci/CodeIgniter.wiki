@@ -6,10 +6,10 @@ First, I packaged the [[http://nbbc.sourceforge.net/ | NBBC library]] into a lib
 
 Here are the steps I followed:
 
-[b]1. Download the package from http://nbbc.sourceforge.net/[/b]
-[b]2. Decompress it. Copy and rename the file nbbc.php to bbcode.php and move it into your 'application/libraries' folder[/b]
-[b]3. Move 'smileys' folder somewhere public on your webserver[/b]
-[b]4. In your configuration file, you will need something like those as follows:[/b]
+**1. Download the package from http://nbbc.sourceforge.net/**
+**2. Decompress it. Copy and rename the file nbbc.php to bbcode.php and move it into your 'application/libraries' folder**
+**3. Move 'smileys' folder somewhere public on your webserver**
+**4. In your configuration file, you will need something like those as follows:**
 
 ```php
 
@@ -36,7 +36,7 @@ $config['bbcode_url_detection'] = TRUE;
 
 ```
 
-[b]5. Then, in your controller, you'll need the following lines for setting the library up (I use it in the constructor of my forum controllers)[/b]
+**5. Then, in your controller, you'll need the following lines for setting the library up (I use it in the constructor of my forum controllers)**
 
 ```php
 
@@ -49,12 +49,12 @@ $config['bbcode_url_detection'] = TRUE;
 
 ```
 
-[b]6. Finally, you can then call the bbcode parser on content:[/b]
+**6. Finally, you can then call the bbcode parser on content:**
 ```php
 $messagehtml = $this->bbcode->Parse($message);
 ```
 
-[b]Final thoughts[/b]
+**Final thoughts**
 
 It would be possible to change the smiley images for those of your own, or even provide a switch between smiley folders. Potentially, you could even map the library to use CI's built in smiley system.
 

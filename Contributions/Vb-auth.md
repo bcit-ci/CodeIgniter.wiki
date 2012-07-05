@@ -73,7 +73,7 @@ $db['vbulletin']['dbcollat'] = "utf8_general_ci";
 
 ```
 
-[b]Important![/b] Make sure that you reconfigure your default database [b]not to use persistent database connection[/b] otherwise CI will not be able to handle this dual DB solution.
+**Important!** Make sure that you reconfigure your default database **not to use persistent database connection** otherwise CI will not be able to handle this dual DB solution.
 
 #### Step 4.
 

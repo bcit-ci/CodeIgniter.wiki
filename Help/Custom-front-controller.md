@@ -1,14 +1,14 @@
 [[Category:Help::TipsAndTricks]] | [[Category:Help::Controller]]
 
-[b]Introduction[/b]
+**Introduction**
 Almost everything from the framework is extendable but only a few people dare to touch the front controller. This tutorial shows you how to do this without having to touch the out-of-the-box font controller and has an example of what is possible.
 
-[b]The front controller[/b]
+**The front controller**
 People who already looked at the index.php file in the root directory see a file called CodeIgniter.php placed in the system/codeigniter directory is included. This file loads all the magic of the framework.
 
 Because the file is included it's easy to direct it to another file and then the experimentation can start. 
 
-[b]The front controller content[/b]
+**The front controller content**
 The first thing you see in the CodeIgniter.php is the creation of the CI version constant. 
 
 Next you see the inclusion of the file Common.php. This file contains following functions :
@@ -28,7 +28,7 @@ Following this the loading of the libraries starts. Between the loading of the l
 Then the base class is loaded. Everything is added to the base class from now on.
 Next the controller that is called via the url is included en called and everything is wrapped up. 
 
-[b]The example[/b]
+**The example**
 I'm going to add the line numbers to give you a clue where to look but it's possible in your CodeIginter.php file the line numbers could be different.
 
 First i'm going to make some changes that aren't necessary but improve the readability of the code.

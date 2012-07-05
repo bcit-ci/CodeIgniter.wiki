@@ -2,7 +2,7 @@
 
 
 
-[b]Current Version: [url=http://ciex.levallois.biz/downloads/]0.9.2 beta (download here)[/url][/b]
+**Current Version: [url=http://ciex.levallois.biz/downloads/]0.9.2 beta (download here)[/url]**
 
 CIEX (CIEXtended) is a PHP framework based on CI which includes by default an extremely light-weight ORM (object-relational mapping).
 
@@ -13,14 +13,14 @@ The goal of CIEX is to extend what we think CI has missed, and to add some imple
 As CIEX is based on CodeIgniter, it also has an extremely small footprint, in fact probably smaller than CodeIgniter as CIEX has been optimized thoroughly. You should also find that CIEX is easier to use, and more convenient. Some of the missed features in CodeIgniter has been implemented/changed in CIEX, which will make your job (as web developers) more efficient and with ease.
 
 
-[b]New Features Include:[/b]
-- [b]$_GET[/b] or [b]$this->input->get()[/b] can now be used in conjunction with friendly URLs
+**New Features Include:**
+- **$_GET** or **$this->input->get()** can now be used in conjunction with friendly URLs
 - PHP v5.3 compatible
-- [b]Improved File Upload class, with allow all, disallowed types, MIME/File Extension (or both) checking![/b]
+- **Improved File Upload class, with allow all, disallowed types, MIME/File Extension (or both) checking!**
 - More MIME types available and ready to use
 
 
-[b]Features:[/b]
+**Features:**
 - Modular code separation
 - File structure re-organized
 - Optimizations and tweaks
@@ -29,7 +29,7 @@ As CIEX is based on CodeIgniter, it also has an extremely small footprint, in fa
 
 -------------------------------
 
-[b]Server Requirements:[/b]
+**Server Requirements:**
 - PHP 5 or later
 
 

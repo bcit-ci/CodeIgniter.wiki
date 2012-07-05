@@ -13,7 +13,7 @@ This is a View engine that wraps the built in CI engine and allows the use of co
 
 ### Simple Usage:
 
-[b]Create a layout file:[/b]
+**Create a layout file:**
 
 File name: application/views/layouts/default.php
 ```php
@@ -29,7 +29,7 @@ File name: application/views/layouts/default.php
 
 ```
 
-[b]Create a view file:[/b]
+**Create a view file:**
 
 File name: application/views/testphxview.php
 ```php
@@ -38,7 +38,7 @@ Hi, I'm the rendered view file.
 
 ```
 
-[b]Create a controller:[/b]
+**Create a controller:**
 
 File name: application/controller/test.php
 ```php
@@ -74,7 +74,7 @@ Hi, I'm the rendered view file.
 
 ### More Complicated Usage:
 
-[b]Create a layout class:[/b]
+**Create a layout class:**
 Notes: Layout and component classes have one requirement.  They must implement a Render method that accepts a data array as the first parameter and an engine array as the second parameter by reference.  The engine array is used to reference back to the phxview engine for the final rendering. Also the file name and class name should be the same.
 
 File name: application/layouts/default.php
@@ -96,7 +96,7 @@ class default
 
 ```
 
-[b]Create a layout file:[/b]
+**Create a layout file:**
 
 File name: application/views/layouts/default.php
 ```php
@@ -114,7 +114,7 @@ File name: application/views/layouts/default.php
 
 ```
 
-[b]Create a view file:[/b]
+**Create a view file:**
 
 File name: application/views/testphxview.php
 ```php
@@ -123,7 +123,7 @@ Hi, I'm the rendered view file.
 
 ```
 
-[b]Create a controller:[/b]
+**Create a controller:**
 
 File name: application/controller/test.php
 ```php

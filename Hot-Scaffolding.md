@@ -35,7 +35,7 @@ then this library is sufficient that you create a controller and configured as y
 
 could be:
 
-[b]Example class users[/b]
+**Example class users**
 
 
 /system/controllers/users.php

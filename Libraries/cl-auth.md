@@ -2,22 +2,22 @@
 
 Developed as a lightweight and fully featured authentication system.
 
-[b]Note:[/b] CL Auth implements it's own [i]system/libraries/Session.php[/i].
+**Note:** CL Auth implements it's own [i]system/libraries/Session.php[/i].
 
 
 ### Project Details
 
-[b]Latest release[/b]
+**Latest release**
 August 17th, 2008, v0.2.5 BETA
 
-[b]CodeIgniter Compatibility[/b]
+**CodeIgniter Compatibility**
 1.5.x - 1.6.3
 
-[b]Author[/b]
+**Author**
 Jason Ashdown
 
-[b]Project Homepage:[/b] [url]http://www.jasonashdown.co.uk/cl_auth_doc/[/url]
-[b]Forum Thread:[/b] [url]http://codeigniter.com/forums/viewthread/78533/[/url]
+**Project Homepage:** [url]http://www.jasonashdown.co.uk/cl_auth_doc/[/url]
+**Forum Thread:** [url]http://codeigniter.com/forums/viewthread/78533/[/url]
 
 
 ### Author's Comment:

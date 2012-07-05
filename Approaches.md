@@ -1,6 +1,6 @@
 [[Category:Community]]
 
-[b][color=green]Different approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color][/b]
+**[color=green]Different approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color]**
 
 
 ## Explanation
@@ -10,11 +10,11 @@ This section is in response to the handful of regular forum posts that either co
 
 What you'll find here is a bunch of [i]very subjective[/i] descriptions of different ways of doing things.  It's unlikely that you'll find complete solutions to things, but rather extracts from existing projects that demonstrate a particular approach.
 
-Under each '[b]How can you do this[/b]?' sub-category, each page belongs to one person, and consequently describes exactly one way of approaching a task or problem.
+Under each '**How can you do this**?' sub-category, each page belongs to one person, and consequently describes exactly one way of approaching a task or problem.
 
-For the [b]novice[/b] this provides an excellent learning resource - they can examine different user's approach to the same problem, picking and choosing as they see fit.
+For the **novice** this provides an excellent learning resource - they can examine different user's approach to the same problem, picking and choosing as they see fit.
 
-For the more [b]experienced forum user[/b] it means they can point newbies at a more easily locatable and maintainable description of their preferred approach.
+For the more **experienced forum user** it means they can point newbies at a more easily locatable and maintainable description of their preferred approach.
 
 
 ## Topics
@@ -22,17 +22,17 @@ For the more [b]experienced forum user[/b] it means they can point newbies at a 
 
 Here's the current list of approaches:
 
- [b]o[/b]  [[I have the welcome page - but now what]]
- [b]o[/b]  [[Header and footer and menu on every page]]
- [b]o[/b]  [[I want to take my site offline for maintenance]]
- [b]o[/b]  [[How do I handle images and thumbnails]]
+ **o**  [[I have the welcome page - but now what]]
+ **o**  [[Header and footer and menu on every page]]
+ **o**  [[I want to take my site offline for maintenance]]
+ **o**  [[How do I handle images and thumbnails]]
 
 Suggestions:
- [b]o[/b]  [color=grey]Roll-your-own basic user authentication system - perhaps using thody's user-library as base[/color]
- [b]o[/b]  [color=grey]Setting up a debugging suite - firebug, dump() helper function, others[/color]
+ **o**  [color=grey]Roll-your-own basic user authentication system - perhaps using thody's user-library as base[/color]
+ **o**  [color=grey]Setting up a debugging suite - firebug, dump() helper function, others[/color]
 
 
-[color=purple][b]Note to would-be contributors[/b] - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what [b]you[/b] do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?[/color]
+[color=purple]**Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?[/color]
 
 
 

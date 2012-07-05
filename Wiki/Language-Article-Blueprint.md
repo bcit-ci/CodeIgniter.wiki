@@ -25,13 +25,13 @@ At the bottom of the article, the category should be placed. That way, other use
 When the article is done, it the markup should look somewhat like this
 ```php
 
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [File:file.zip|Version x.x.x] translated by author
 [File:file.zip|Version x.x.x] translated by author
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

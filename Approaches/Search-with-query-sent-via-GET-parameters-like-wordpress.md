@@ -14,7 +14,7 @@ In this example the text input box is named "s":
 
 ```
 
-After typing in the searchbox the words "duffy duck" and click the search button you will go to an url like this: http://www.myserver.com/my_controller/my_function/[color=green][b]?s=duffy+duck[/b][/color]
+After typing in the searchbox the words "duffy duck" and click the search button you will go to an url like this: http://www.myserver.com/my_controller/my_function/[color=green]**?s=duffy+duck**[/color]
 
 The browser does this automaticly if you set method="get" in the form. But codeigniter form_open() doesnt support this so you will have to write the form manually:
 

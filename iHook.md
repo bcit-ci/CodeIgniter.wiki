@@ -1,14 +1,14 @@
 ## iHook - Internal Hook System
 
 
-[b]Lang: EN[/b]
+**Lang: EN**
 ## Description
 
 iHook allows to create points into your code that can be called by an external function.
 This allows you to change the behavior of the application, without having to change the original code. 
 
 
-[b]Lang: PT_BR[/b]
+**Lang: PT_BR**
 ## Descrição
 
 o iHook permite que ao desenvolver uma aplicação, você insira pontos onde o código pode ser alterado por uma função externa.

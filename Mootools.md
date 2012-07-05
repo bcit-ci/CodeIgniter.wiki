@@ -5,7 +5,7 @@ This Mootools article was written to make it easy to utilize mootools in CI proj
 
 This wraps up mootools to make is easier to use with the helpers.  Hopefully someone finds it useful.
 
-[b]NB:[/b] This was written when Mootools r83 was around.  I haven't tested with with v1 release, so it may or may not work.  With some minor tweaks I suspect it would work like a charm.
+**NB:** This was written when Mootools r83 was around.  I haven't tested with with v1 release, so it may or may not work.  With some minor tweaks I suspect it would work like a charm.
 
 ```php
 
@@ -112,7 +112,7 @@ You'll notice it's very simple, and basically a drop in for form_open but for Mo
 
 I'm be bad here and assume you've already included the helper and you don't need hand-holding.  Here is how you implement it into a view.
 
-[b]Repeating form (that is the form stays there after you've submitted)[/b]
+**Repeating form (that is the form stays there after you've submitted)**
 ```php
 
 &lt;?=form_open_ajax_repeat('mycontroller', array('id' => 'formname'), NULL, 'loading', 'returned_data');?&gt;
@@ -124,7 +124,7 @@ I'm be bad here and assume you've already included the helper and you don't need
 
 ```
 
-[b]Non-repeating form (that is the form goes away after you've submitted)[/b]
+**Non-repeating form (that is the form goes away after you've submitted)**
 ```php
 
 &lt;?=form_open_ajax('mycontroller', array('id' => 'formname'), NULL, 'loading', 'returned_data');?&gt;

@@ -95,7 +95,7 @@ This will return the current URL.
 http://example.com/forum/page/2
 
 ```
-This will return the site URL, and optionally you can pass the segments using [b]url[/b] parameter.
+This will return the site URL, and optionally you can pass the segments using **url** parameter.
 
 
 
@@ -130,7 +130,7 @@ This will return the URL with http:// if it's missing.
 Whats-wrong-with-CSS
 
 ```
-Create a human-friendly URL string. You can use [b]mode[/b] parameter to determine the word delimiter, it can be [i]dash[/i] or [i]underscore[/i], and you can also pass the [b]lower[/b] parameter to lowercase the string, it can be [i]1[/i] or [i]0[/i]. (If it's 1 then the string will be lowercase)
+Create a human-friendly URL string. You can use **mode** parameter to determine the word delimiter, it can be [i]dash[/i] or [i]underscore[/i], and you can also pass the **lower** parameter to lowercase the string, it can be [i]1[/i] or [i]0[/i]. (If it's 1 then the string will be lowercase)
 
 
 ### auto_link()
@@ -143,7 +143,7 @@ Create a human-friendly URL string. You can use [b]mode[/b] parameter to determi
 <a href="http://example.com">http://example.com</a>
 
 ```
-Converts URLs and e-mail addresses into links. You can use [b]mode[/b] parameter to determine if only emails or urls are converted, or both, it can be [i]email[/i] and [i]url[/i]. You can also pass the [b]new[/b] parameter which determines if the link is opened in a new window or not. (If it's one then the link will be shown in a new window)
+Converts URLs and e-mail addresses into links. You can use **mode** parameter to determine if only emails or urls are converted, or both, it can be [i]email[/i] and [i]url[/i]. You can also pass the **new** parameter which determines if the link is opened in a new window or not. (If it's one then the link will be shown in a new window)
 
 
 ### anchor()
@@ -156,7 +156,7 @@ Converts URLs and e-mail addresses into links. You can use [b]mode[/b] parameter
 <a href="http://example.com" title="Title">Text of link</a>
 
 ```
-Creates a link. You can pass [b]text[/b] parameter to define the text of the link, and [b]attr[/b] parameter to define the attributes.
+Creates a link. You can pass **text** parameter to define the text of the link, and **attr** parameter to define the attributes.
 
 
 ### mail()
@@ -169,7 +169,7 @@ Creates a link. You can pass [b]text[/b] parameter to define the text of the lin
 <a href="mailto:mail@example.com" title="Title">Text of link</a>
 
 ```
-Creates an email link. You can pass [b]text[/b] parameter to define the text of the link, and [b]attr[/b] parameter to define the attributes.
+Creates an email link. You can pass **text** parameter to define the text of the link, and **attr** parameter to define the attributes.
 
 
 ### safe_mail()

@@ -4,9 +4,9 @@ This page details an implementation of Active Record for CodeIgniter that more a
 
 [[File:Activerecord.0.3.2.php.zip | Download Version 0.3.2 of the ActiveRecord class ]]
 
-[b]NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5![/b] But, check [url=http://codeigniter.com/forums/viewthread/61192/]the forum thread[/url] for the changes needed to make a partly-working PHP4 version.
+**NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5!** But, check [url=http://codeigniter.com/forums/viewthread/61192/]the forum thread[/url] for the changes needed to make a partly-working PHP4 version.
 
-[b]In order to avoid useless notices when saving or updating, patch the save() and update() method like this:[/b]
+**In order to avoid useless notices when saving or updating, patch the save() and update() method like this:**
 ```php
 
 foreach ($this->_columns as $column)
@@ -22,9 +22,9 @@ foreach ($this->_columns as $column)
 ### Implementation
 
 
-To begin using the ActiveRecord class, download the most recent version and save it into your [b]/application/libraries[/b] folder. This file replaces the CodeIgniter Model class, and all your models will inherit from it.
+To begin using the ActiveRecord class, download the most recent version and save it into your **/application/libraries** folder. This file replaces the CodeIgniter Model class, and all your models will inherit from it.
 
-Next, edit [b]/application/config/autoload.php[/b] and make sure that both the ActiveRecord and database libraries are automatically loaded when CodeIgniter runs:
+Next, edit **/application/config/autoload.php** and make sure that both the ActiveRecord and database libraries are automatically loaded when CodeIgniter runs:
 
 ```php
 
@@ -43,23 +43,23 @@ When creating your database tables, there are certain conventions that the Activ
 
 - Every model maps to a database table
 - The table name will be the lowercase pluralised model name
-- Every table's unique key will be named [b]id[/b]
+- Every table's unique key will be named **id**
 - Relationships between tables will be handled by a separate relationship table, named for the two tables it connects, in alphabetical order, separated by an underscore ("_")
 
 Some examples to clarify those three requirements:
 
-- I have a model named [b]Page[/b], so the table it maps to is named [b]pages[/b]
-- I have a model named [b]Person[/b], so the table it maps to is named [b]people[/b]
-- The [b]pages[/b] table contains fields:
+- I have a model named **Page**, so the table it maps to is named **pages**
+- I have a model named **Person**, so the table it maps to is named **people**
+- The **pages** table contains fields:
 -- id
 -- title
 -- content
-- The [b]people[/b] table contains fields:
+- The **people** table contains fields:
 -- id
 -- first_name
 -- last_name
-- Relationships between people and pages are held in a table named [b]pages_people[/b]
-- The [b]pages_people[/b] table contains fields:
+- Relationships between people and pages are held in a table named **pages_people**
+- The **pages_people** table contains fields:
 -- page_id
 -- person_id
 
@@ -145,7 +145,7 @@ class Wiki extends Controller {
 
 Fairly straightforward so far, but note that we have created instances of our two models as global variables inside our controller. They will now be available within our functions.
 
-The most basic functionality we need is to be able to view a page - we'll assume that the URL structure we want is [b]/wiki/view/123[/b], where "123" is the id of the page we want to see:
+The most basic functionality we need is to be able to view a page - we'll assume that the URL structure we want is **/wiki/view/123**, where "123" is the id of the page we want to see:
 
 ```php
 
@@ -157,7 +157,7 @@ function view($id)
 
 ```
 
-Pretty cool, right? We didn't have to write anything special in our [b]Page[/b] model to be able to use a neat [b]find()[/b] method. But suddenly we realise that our URL structure isn't that great - most wikis use the page name, not the database ID! Not a problem, we just need to make a simple change:
+Pretty cool, right? We didn't have to write anything special in our **Page** model to be able to use a neat **find()** method. But suddenly we realise that our URL structure isn't that great - most wikis use the page name, not the database ID! Not a problem, we just need to make a simple change:
 
 ```php
 
@@ -169,9 +169,9 @@ function view($title)
 
 ```
 
-That's right - you can use [b]find_by_[i]fieldname[/i]()[/b] to query your data using any field name you want! (Actually there are probably encoding issues, or at the very least you'd want to prevent the use of spaces or special characters in the [b]title[/b] field, but the principle is sound.)
+That's right - you can use **find_by_[i]fieldname[/i]()** to query your data using any field name you want! (Actually there are probably encoding issues, or at the very least you'd want to prevent the use of spaces or special characters in the **title** field, but the principle is sound.)
 
-With both of the above [b]view()[/b] functions, the View file you load would look something like this:
+With both of the above **view()** functions, the View file you load would look something like this:
 
 ```php
 
@@ -184,7 +184,7 @@ With both of the above [b]view()[/b] functions, the View file you load would loo
 ### Retrieving and displaying Relationships
 
 
-Let's modify the above example to include the name of the author(s) of the page. Remembering what we said earlier about relationships between tables, we know that there is a table named [b]pages_people[/b] that contains the relationships between all of the pages and people in the database. But how do we write a complicated MySQL JOIN query to find the right data? With ActiveRecord, we don't need to:
+Let's modify the above example to include the name of the author(s) of the page. Remembering what we said earlier about relationships between tables, we know that there is a table named **pages_people** that contains the relationships between all of the pages and people in the database. But how do we write a complicated MySQL JOIN query to find the right data? With ActiveRecord, we don't need to:
 
 ```php
 
@@ -213,12 +213,12 @@ endforeach;
 
 ```
 
-With one additional line, we have retrieved an array of [b]Person[/b] objects representing all the people linked to the current page. (NB: The [b]fetch_related_[i]objecttype[/i]()[/b] method only needs an argument if the singular of the object cannot be divined from the plural.)
+With one additional line, we have retrieved an array of **Person** objects representing all the people linked to the current page. (NB: The **fetch_related_[i]objecttype[/i]()** method only needs an argument if the singular of the object cannot be divined from the plural.)
 
 ### Other ways to find with ActiveRecord
 
 
-So we can use [b]find()[/b] and pass in an id, or use [b]find_by_[i]fieldname[/i]()[/b] and pass in anything we want - what other ways are there to get a set of objects?
+So we can use **find()** and pass in an id, or use **find_by_[i]fieldname[/i]()** and pass in anything we want - what other ways are there to get a set of objects?
 
 ```php
 
@@ -234,7 +234,7 @@ $people_called_john = $this->Person->find_all_by_first_name('John');
 
 ```
 
-Where [b]find_by_[i]fieldname[/i]()[/b] will only return a single record, you can use [b]find_all_by_[i]fieldname[/i]()[/b] to get an array of all the matching records.
+Where **find_by_[i]fieldname[/i]()** will only return a single record, you can use **find_all_by_[i]fieldname[/i]()** to get an array of all the matching records.
 
 What about if you want to apply a more complicated query?
 
@@ -256,7 +256,7 @@ $pages = $this->Page->find_and_limit_by(10, 10);
 
 ```
 
-The [b]find_and_limit_by()[/b] function is what you need when you're working with paging result sets. If you are paging through a subset of records, you'll need to pass in the query as well:
+The **find_and_limit_by()** function is what you need when you're working with paging result sets. If you are paging through a subset of records, you'll need to pass in the query as well:
 
 ```php
 
@@ -272,7 +272,7 @@ $untitled_pages = $this->Page->find_and_limit_by(10, 10, array(
 ### What else does ActiveRecord do?
 
 
-To add error handling, you can check whether an object [b]exists()[/b] or not:
+To add error handling, you can check whether an object **exists()** or not:
 
 ```php
 
@@ -293,9 +293,9 @@ function view($name)
 ### I want to do something different - how do I create new functionality?
 
 
-If you want to add a new method to your model, you do it in exactly the same way as you normally would in CodeIgniter - create a new function in the model. Just remember that the [b]$this[/b] variable refers to an instance of the model class.
+If you want to add a new method to your model, you do it in exactly the same way as you normally would in CodeIgniter - create a new function in the model. Just remember that the **$this** variable refers to an instance of the model class.
 
-For example, let's add a shortcut for retrieving the full name of a person to our [b]Person[/b] model:
+For example, let's add a shortcut for retrieving the full name of a person to our **Person** model:
 
 ```php
 
@@ -322,14 +322,14 @@ class Person extends ActiveRecord {
 
 ```
 
-It's that simple! Now there is a [b]$me->fullname();[/b] method that can be used in controllers or views. Add useful extensions to your model and keep data-related manipulation out of your controllers where appropriate.
+It's that simple! Now there is a **$me->fullname();** method that can be used in controllers or views. Add useful extensions to your model and keep data-related manipulation out of your controllers where appropriate.
 
 ### Administrative functions - Create, Update, and Delete
 
 
 So we can view our pages and people in various different ways; what about creating or deleting records?
 
-There are two ways to create a new record - the first is to instantiate the object, set various properties, and then call the [b]save()[/b] method:
+There are two ways to create a new record - the first is to instantiate the object, set various properties, and then call the **save()** method:
 
 ```php
 
@@ -340,7 +340,7 @@ $me->save();
 
 ```
 
-The second way to create a new record is to pass an array of data to the [b]create()[/b] method:
+The second way to create a new record is to pass an array of data to the **create()** method:
 
 ```php
 
@@ -352,7 +352,7 @@ $this->Person->create($data);
 
 ```
 
-To update a record, call the [b]update()[/b] method (obviously it will only make any difference if you have changed some of the properties of the object before updating):
+To update a record, call the **update()** method (obviously it will only make any difference if you have changed some of the properties of the object before updating):
 
 ```php
 
@@ -362,7 +362,7 @@ $me->update();
 
 ```
 
-To delete a record, call the [b]delete()[/b] method:
+To delete a record, call the **delete()** method:
 
 ```php
 
@@ -370,7 +370,7 @@ $me->delete();
 
 ```
 
-There is also a [b]delete_all()[/b] method, in case you want to empty an entire table:
+There is also a **delete_all()** method, in case you want to empty an entire table:
 
 ```php
 
@@ -378,7 +378,7 @@ $this->Person->delete_all();
 
 ```
 
-Finally, you may be wondering how to create a relationship between different objects. Handily there is a [b]create_relationship()[/b] method that lets you pass one object to another and creates an entry in the corresponding table:
+Finally, you may be wondering how to create a relationship between different objects. Handily there is a **create_relationship()** method that lets you pass one object to another and creates an entry in the corresponding table:
 
 ```php
 
@@ -394,7 +394,7 @@ echo "Hooray! I wrote everything!";
 
 ### Keep Active Record from escaping MySQL functions
 
-By default, [i]Active Record[/i] escapes your select statements in order to protect against malicious attacks, like [i]SQL injections[/i]. However, the select method has a second optional boolean parameter that you can set to [b]FALSE[/b] to keep [i]Active Record[/i] from escaping the statement:
+By default, [i]Active Record[/i] escapes your select statements in order to protect against malicious attacks, like [i]SQL injections[/i]. However, the select method has a second optional boolean parameter that you can set to **FALSE** to keep [i]Active Record[/i] from escaping the statement:
 
 ```php
 

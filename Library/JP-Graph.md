@@ -9,9 +9,9 @@ This is a brief summary of how to integrate the JpGraph charting library with Co
 
 #### Setup
 
-[b]1)[/b] Download JpGraph (I used version 2.14 for PHP5) and copy the contents of the "src" folder to the "system/plugins/jpgraph" directory.
-[b]2)[/b] Create a directory "temp" in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
-[b]3)[/b] If you use mod_rewrite, add the "temp" directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
+**1)** Download JpGraph (I used version 2.14 for PHP5) and copy the contents of the "src" folder to the "system/plugins/jpgraph" directory.
+**2)** Create a directory "temp" in your document root (same directory as your index.php) to store the generated charts.  Make sure this directory is writable by Apache.
+**3)** If you use mod_rewrite, add the "temp" directory to your .htaccess exclusion list.  My .htaccess file now looks like the following:
 ```php
 RewriteEngine on
 RewriteRule ^$ /index.php [L]
@@ -20,7 +20,7 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
 ```
 #### Create the CI Files
 
-[b]1)[/b] Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
+**1)** Create the Plugin “jpgraph_pi.php” in “system/plugins” with a function for each of your required chart types (only use the libraries you need for any given chart to reduce overhead).  The charting code is from the example0.php file included with the JpGraph download.
 
 ```php
 &lt;?php
@@ -48,7 +48,7 @@ function linechart($ydata, $title='Line Chart')
 ?&gt;
 ```
 
-[b]2)[/b] Create the Controller (system/application/controllers/chart.php):
+**2)** Create the Controller (system/application/controllers/chart.php):
 ```php
 &lt;?php
 
@@ -87,7 +87,7 @@ class Chart extends Controller {
 ?&gt;
 ```
 
-[b]3)[/b] Create the View (system/application/views/chart_view.php):
+**3)** Create the View (system/application/views/chart_view.php):
 ```php
 &lt;html&gt;
 &lt;body&gt;

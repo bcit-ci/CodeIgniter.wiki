@@ -1,12 +1,12 @@
 [[Category:Approaches::Header and Footer and Menu on every page]]
 
-[b]Overview[/b]
+**Overview**
 A very simple but neat way to add some "constant" content to every page by
 overriding the "view" function in CI's "Loader" class. This enables content
 such as headers / footers to be added to some or all pages without hacking
 any of CI's system files or changing all your existing controllers.
 
-[b]Approach (brief)[/b]
+**Approach (brief)**
 The ubiquitous $this->load->view() function is overridden using CI's inbuilt
 mechanism for dynamically replacing it's code (i.e.
 [url="http://codeigniter.com/user_guide/general/core_classes.html"]extending
@@ -17,7 +17,7 @@ customising further. For example, code could be added to alter the static
 pages that are provided (instead of turning the function on or off as is
 presently the case).
 
-[b]Approach (in detail)[/b]
+**Approach (in detail)**
 The code below is valid when the following assumptions are made:
 + A complete page can be constructed from three views, "header", "content"
 and "footer"
@@ -40,7 +40,7 @@ content:
 $this->load->view('content', $data);
 ```
 
-[b]What's Going On[/b]
+**What's Going On**
 As seasoned coders will easily see, we've derived a new class from
 "CI_Loader" in which we've overridden the existing function, "view()". A
 feature of CI is that you can replace any of the existing core classes by
@@ -64,7 +64,7 @@ changing (or may not work at all) for versions prior to 2.0.0 and, of
 course, future versions are also subject to change (although I'd expect the
 approach to be reasonably robust).
 
-[b]Downsides[/b]
+**Downsides**
 The main problem with this technique is that things become more complicated
 if you need to construct pages from more than one view: every call to view()
 will add all the static content or none of it to the output page (depending

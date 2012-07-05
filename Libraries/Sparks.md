@@ -1,6 +1,6 @@
 [size=4]Sparks: The caching view library[/size]
 
-[b]Goals[/b]
+**Goals**
 
 Sparks is a view library designed to solve two problems:
 
@@ -8,7 +8,7 @@ Sparks is a view library designed to solve two problems:
 
 2) Including views within views (parts). Also automatically wrap view files in "wrapper templates".
 
-[b]Usage[/b]
+**Usage**
 
 Write your templates with the following syntax:
 
@@ -45,7 +45,7 @@ Also, within your templates you can use the sparks helpers:
 
 This inserts a 'part' into the view.
 
-[b]Example[/b]
+**Example**
 
 Controller:
 
@@ -114,7 +114,7 @@ Cache file generated at: &lt;?= $generate_time ?&gt;, this page generated at: <$
 
 This example demonstrates automatically wrapping files with a 'wrapper template'. The default template can be configured from config/sparks.php if you want.
 
-[b]What actually happens:[/b]
+**What actually happens:**
 
 In the first pass, when the cache file is written, the php view file is eval'ed and the <$? ?$> tags are rewritten as &lt;? ?&gt; tags. I.e. the cache file for the example is:
 

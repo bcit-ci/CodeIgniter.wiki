@@ -4,10 +4,10 @@ The Random Plugin for CodeIgniter is a simple plugin that allow to generate rand
 
 It's composed by two functions, the first help you to generate random strings, and the second to generate random int.
 
-[b]Plugin home :[/b] [url=http://www.kromack.com/codeigniter/plugin-random-pour-codeigniter/]Random Plugin[/url]
+**Plugin home :** [url=http://www.kromack.com/codeigniter/plugin-random-pour-codeigniter/]Random Plugin[/url]
 
 
-[b]How to use :[/b]
+**How to use :**
 
 ```php
 
@@ -23,7 +23,7 @@ echo generateInt(8);
 ```
 
 
-[b]Plugin's code :[/b]
+**Plugin's code :**
 
 ```php
 

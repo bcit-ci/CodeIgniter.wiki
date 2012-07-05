@@ -1,4 +1,4 @@
-[b]IMAP functionality in CodeIgniter[/b] 
+**IMAP functionality in CodeIgniter** 
 
 The point of this article is to develop some kind of IMAP functionality to CI, to connect to a mail server through IMAP, POP3 or NNTP.
 

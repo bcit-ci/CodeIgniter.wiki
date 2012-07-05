@@ -1,4 +1,4 @@
-[b]Introduction[/b]
+**Introduction**
 Hello all, so I have been working with Google Visualizations quite a bit in a number of different projects.  Before I was running loops that just sent the data to the page and did the rest with javascript.  Yesterday I finally started writing a library that would handle all of the javascript and options for google visualization and worked as easily as the CI table library.  I call it <b>gVis</b>.
 
 <b>Usage</b>

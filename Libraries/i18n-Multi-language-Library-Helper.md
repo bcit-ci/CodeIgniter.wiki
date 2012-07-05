@@ -12,10 +12,10 @@ Version 0.9 (optimization tips are welcome, CI not in root is not tested)
 
 This library / helper uses the default way CI stores language-files.
 
-[size=4][b]This tutorial is about four language things:[/b][/size]
+[size=4]**This tutorial is about four language things:**[/size]
 
 
-[b]1) Using multi-language websites[/b]
+**1) Using multi-language websites**
 
 http://domain.com [default language]
 http://domain.com/nl/...
@@ -23,7 +23,7 @@ http://domain.com/nl/...
 (Default is redirected to root: if default is dutch and the url is http://domain.com/nl/... the page is redirected to http://domain.com/...)
 
 
-[b]2) Using multi-language segments[/b]
+**2) Using multi-language segments**
 
 http://domain.com/news
 http://domain.com/nl/nieuws
@@ -31,7 +31,7 @@ http://domain.com/nl/nieuws
 (Default segment is the one of the default language. If a segment for and language is not set/given in the specific language file the default is given. If that one is not present the one given in the code is used.)
 
 
-[b]3) Using multi-language domains[/b]
+**3) Using multi-language domains**
 
 http://domain.nl/nieuws
 http://domain.nl/en/news
@@ -41,7 +41,7 @@ http://domain.com/nl/nieuws
 (This sounds strange but imagine if you have many domains (like me) using the same website and it is not so simple to just say .com is english and .nl is dutch and at the same time you want it to be possible to have a multi-language domain (each domain) without changing the domain (because the sites have nothing to do with each other for example))
 
 
-[b]4) Using multi-language text with parameters[/b]
+**4) Using multi-language text with parameters**
 
 ```php
 
@@ -78,7 +78,7 @@ echo lang('news_items', '', array('123','456'));
 ```
 
 
-[b]Used ideas from:[/b]
+**Used ideas from:**
 
 [url=http://maestric.com/doc/php/codeigniter_i18n]Internationalization (i18n) library by Jérôme Jaglale[/url]
 [url=http://codeigniter.com/wiki/URI_Language_Identifier/]URI Language Identifier by Wiredesignz[/url]
@@ -89,7 +89,7 @@ Others:
 [url=http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/]Placeholders substitution in language strings[/url]
 [url=http://codeigniter.com/wiki/MY_Language/]MY Language[/url]
 
-[b]application/config/routes.php[/b]
+**application/config/routes.php**
 
 ```php
 
@@ -109,7 +109,7 @@ $route['^mobiel|^handy|^movil|^cell(/:any)?'] = "mobile$1";
 The part "Urls" is only for the controllers (or modules).
 
 
-[b]application/config/language.php[/b]
+**application/config/language.php**
 
 The language setting $config['language'] in config.php is not used, because it is also in this file and overrides the one in config.php
 
@@ -163,7 +163,7 @@ $config['language_debug'] = TRUE;
 ```
 
 
-[b]application/libraries/MY_Config.php[/b]
+**application/libraries/MY_Config.php**
 
 ```php
 
@@ -220,7 +220,7 @@ class MY_Config extends CI_Config {
 ```
 
 
-[b]application/libraries/MY_Language.php[/b]
+**application/libraries/MY_Language.php**
 
 ```php
 
@@ -504,7 +504,7 @@ class MY_Language extends CI_Language {
 ```
 
 
-[b]application/helper/MY_language_helper.php[/b]
+**application/helper/MY_language_helper.php**
 
 Added "param" and "language" to lang() and the new function i18n()
 
@@ -595,7 +595,7 @@ echo lang('time_met_you', '', '3rd', 'nl');
 ```
 
 
-[b]application/helpers/MY_url_helper.php[/b]
+**application/helpers/MY_url_helper.php**
 
 Added "language" to current_url() and new function i18n_url()
 

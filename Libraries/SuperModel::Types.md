@@ -40,7 +40,7 @@ Basic parameters: label, rules (see [[SuperMode::Types::Rules]]),
 
 Other parameters:
 
-[b]$size[/b] is the HTML size= parameter. Optimally, this would be specified with CSS (so presentation logic wouldn't need to be here) but since (1) not all browsers support all CSS options, and (2) you are not forced to use CSS with SuperModel, it is specified here. 
+**$size** is the HTML size= parameter. Optimally, this would be specified with CSS (so presentation logic wouldn't need to be here) but since (1) not all browsers support all CSS options, and (2) you are not forced to use CSS with SuperModel, it is specified here. 
 
 If a rule for max_length is specified, then the html maxlength= tag automatically gets this value. This is a bit of a hack, but simplifies fields definition.
 
@@ -71,7 +71,7 @@ Outputs:
 ### password
 
 
-Exactly the same as [b]text[/b], but outputs as an HTML password input (characters are hidden). 
+Exactly the same as **text**, but outputs as an HTML password input (characters are hidden). 
 
 ### textarea
 
@@ -82,7 +82,7 @@ Basic parameters: label, rules (see [[SuperMode::Types::Rules]]),
 
 Other parameters:
 
-[b]$rows[/b] and [b]$cols[/b] specify the HTML size of the box.
+**$rows** and **$cols** specify the HTML size of the box.
 
 
 ### checkbox
@@ -101,11 +101,11 @@ not done yet
 ### submit
 
 
-A submit button to submit the form. By default this value is not stored, but this can be overridden using the [b]$store[/b] boolean option. 
+A submit button to submit the form. By default this value is not stored, but this can be overridden using the **$store** boolean option. 
 
 By default, no label will be used unless you specify one.
 
-[b]$value[/b] is the text of the button. 
+**$value** is the text of the button. 
 
 ### static
 
@@ -152,4 +152,4 @@ Static content. Useful for providing help text in the form, or anything else tha
 
 Parameters: label
 
-[b]$value[/b] represents the text to output.
+**$value** represents the text to output.

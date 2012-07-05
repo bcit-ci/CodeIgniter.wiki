@@ -22,8 +22,8 @@ CodeIgniter_x.x.x/
 ```
 
 For the following examples, we'll create two applications.
-1. a [b]frontend[/b] application (public site)
-2. a [b]backend[/b] application (admin site)
+1. a **frontend** application (public site)
+2. a **backend** application (admin site)
 
 [size=4][color=red]Method #1 - Application Subfolders[/color][/size]
 
@@ -46,7 +46,7 @@ A better way would be to move the applications out of the system folder.
 
 [size=4][color=red]Method #2 - Separate Application Folders[/color][/size]
 
-This method involves changing the default layout of the files by moving the [color=blue]/application/[/color] folder [b]out[/b] of the [color=blue]/system/[/color] folder.
+This method involves changing the default layout of the files by moving the [color=blue]/application/[/color] folder **out** of the [color=blue]/system/[/color] folder.
 
 We still need to duplicate the application folder.
 

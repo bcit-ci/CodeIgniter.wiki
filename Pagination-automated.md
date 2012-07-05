@@ -1,12 +1,12 @@
 Extends CI's pagination class (http://codeigniter.com/user_guide/libraries/pagination.html). Just drop it in application/libraries.
 
 
-[b]EDIT: Latest version of code is in [url=https://github.com/accent-interactive/MY_Pagination]https://github.com/accent-interactive/MY_Pagination[/url][/b]
+**EDIT: Latest version of code is in [url=https://github.com/accent-interactive/MY_Pagination]https://github.com/accent-interactive/MY_Pagination[/url]**
 
 
 This MY_Pagination class library is loaded automatically when you load CI's pagination lib. It sets some variables for configuration of the pagination class dynamically, depending on the URI. And it returns the pagination HTML without having to set a lot of data. This makes CI pagination a lot easier to use.
 
-[b]Example use (in controller):[/b]
+**Example use (in controller):**
 ```php
 
 $count = $this->db->count_all_results('my_table');
@@ -15,7 +15,7 @@ $this->data['pagination'] = $this->pagination->get_pagination($count, $results_p
 
 ```
 
-[b]Here's the entire library[/b]
+**Here's the entire library**
 ```php
 
 if (! defined('BASEPATH'))

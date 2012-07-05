@@ -23,7 +23,7 @@ Ran Aroussi
 
 Several people have had some problems getting the IPN function to work with this library. Gunther, Derek, Oscar, Joeles, and a guy from Japan were able to get it working. Here are the fixes:
 
-[b][u]Controller:[/b][/u] paypal.php Around Line 90:
+**[u]Controller:**[/u] paypal.php Around Line 90:
 ** Change: 
 ```php
 $data['pp_info'] = $this->input->post();
@@ -33,7 +33,7 @@ $data['pp_info'] = $this->input->post();
 $data['pp_info'] = $_POST;
 ```
 
-[b][u]Library:[/b][/u] Paypal_Lib.php Around Line 153:
+**[u]Library:**[/u] Paypal_Lib.php Around Line 153:
 ** Change:
 ```php
 if ($this->CI->input->post())

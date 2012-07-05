@@ -1,9 +1,9 @@
 I have noticed many posts about the repopulation of selects, checkboxes and radios. In particular, the repopulation of multiple select items and using the set_select() method does not work without defining it in the form_validation->set_rules(). 
 
-[b]This article deals with the repopulation of mulitple select values.[/b]
+**This article deals with the repopulation of mulitple select values.**
 It relates to the library form_validation and the helper form_helper and the methods set_select() and form_dropdown().
 
-[b]Reference example code:[/b]
+**Reference example code:**
 ```php
 
 # controller : register
@@ -39,7 +39,7 @@ else
 
 ```
 
-[b]Frequently encountered problems:[/b]
+**Frequently encountered problems:**
 - form_dropdown() cannot be used with set_select() and therefore values will always be re-populated with default data.
 - If the select item is not defined in the form validation rules repopulation does not occur. The fix is to add a 'dummy' rule (if it is not required).
 ```php
@@ -49,15 +49,15 @@ $this->form_validation->set_rule('interests[]','Interests','');
 
 In short it is difficult to create a solution without having to write a custom helper or callback function to validate multiple selects. This is especially true if the list of values are dynamically created or is very long - since each option must be declared and repopulated manually. 
 
-[b]Solution[/b]
+**Solution**
 The solution to all of the above problems is to use the form_dropdown() function and modify it to manually check the $_POST for selected values. This can easilly be achieved by using a MY_form_helper and overriding the form_dropdown() method.
 
 You can also preserve the original function and use a prefix my_form_dropdown() if you do not want to preserve the CI core code. 
 
 The solution is described below:
 [quote]
-1. Create a file in your application/helpers directory called [b]MY_form_helper[/b].
-2. Copy the [b]form_dropdown()[/b] function in the form_helper file &#40;system/helpers&#41;.
+1. Create a file in your application/helpers directory called **MY_form_helper**.
+2. Copy the **form_dropdown()** function in the form_helper file &#40;system/helpers&#41;.
 3. Look for the following two lines of code.
 ```php
 
@@ -112,7 +112,7 @@ Notes
 - Minimal modifications, no hacks and no extra methods needed
 - Works with optgroups.
 
-[b]Example Usage:[/b]
+**Example Usage:**
 In the reference example above, the following could be used.
 ```php
 

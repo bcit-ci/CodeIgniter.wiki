@@ -18,7 +18,7 @@ Upload the Minify folder to your libraries folder. This is built using CI2 packa
 Below is an overview of different usages:
 
 
-[b]Minify JS file[/b]
+**Minify JS file**
 
 ```php
 
@@ -28,7 +28,7 @@ echo $this->minify->js->min($file);
 
 ```
 
-[b]Minify CSS file[/b]
+**Minify CSS file**
 
 ```php
 
@@ -38,7 +38,7 @@ echo $this->minify->css->min($file);
 
 ```
 
-[b]Minify and combine an array of files.[/b] Useful if you need files to be in a certain order.
+**Minify and combine an array of files.** Useful if you need files to be in a certain order.
 
 ```php
 
@@ -47,7 +47,7 @@ $this->minify->combine_files(array('test/css/calendar.css', 'test/css/colorbox.c
 
 ```
 
-[b]Minify and save a physical file[/b]
+**Minify and save a physical file**
 
 ```php
 
@@ -58,7 +58,7 @@ $this->minify->save_file&#40;$contents, 'test/css/all.css'&#41;;
 
 ```
 
-[b]Minify an entire directory.[/b] The second param is an array of ignored files.
+**Minify an entire directory.** The second param is an array of ignored files.
 
 ```php
 

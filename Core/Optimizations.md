@@ -4,16 +4,16 @@ This page will keep track of all Regex improvements. Once the code improvement h
 DO NOT EDIT SUBMITTED CODE. IF YOU THINK OF A BETTER IMPROVEMENT, MARK THE CURRENT CODE AS "NOT APPROVED" AND SUBMIT YOUR OWN.
 
 ****************************************************************************************************
-[b][color=red]NOT ADDED[/color][/b] [b]system/helpers/string_helper.php - line 70[/b]
+**[color=red]NOT ADDED[/color]** **system/helpers/string_helper.php - line 70**
 ****************************************************************************************************
-[b][color=green]SUGGESTED BY:[/color][/b] Geert De Deckere
+**[color=green]SUGGESTED BY:[/color]** Geert De Deckere
 ****************************************************************************************************
-[b][color=green]APPROVED BY:[/color][/b] 
+**[color=green]APPROVED BY:[/color]** 
 ****************************************************************************************************
-[b][color=red]NOT APPROVED BY:[/color][/b] 
+**[color=red]NOT APPROVED BY:[/color]** 
 ****************************************************************************************************
 
-[b][color=red]BEFORE:[/color][/b] 10000 iterations take about [b]0.0873 seconds[/b]
+**[color=red]BEFORE:[/color]** 10000 iterations take about **0.0873 seconds**
 ```php
 
 function reduce_double_slashes($str)
@@ -24,7 +24,7 @@ function reduce_double_slashes($str)
 ```
 
 
-[b][color=green]AFTER:[/color][/b] 10000 iterations take about [b]0.0429 seconds[/b]
+**[color=green]AFTER:[/color]** 10000 iterations take about **0.0429 seconds**
 ```php
 
 function reduce_double_slashes($str)
@@ -37,18 +37,18 @@ function reduce_double_slashes($str)
 
 
 
-[b]Just copy and paste the template below to add your own addition.[/b]
+**Just copy and paste the template below to add your own addition.**
 
 ****************************************************************************************************
-[b][color=red]NOT ADDED[/color][/b] [b]system/REPLACE/REPLACE.php - line ??[/b]
+**[color=red]NOT ADDED[/color]** **system/REPLACE/REPLACE.php - line ??**
 ****************************************************************************************************
-[b][color=green]SUGGESTED BY:[/color][/b] 
+**[color=green]SUGGESTED BY:[/color]** 
 ****************************************************************************************************
-[b][color=green]APPROVED BY:[/color][/b] 
+**[color=green]APPROVED BY:[/color]** 
 ****************************************************************************************************
-[b][color=red]NOT APPROVED BY:[/color][/b] 
+**[color=red]NOT APPROVED BY:[/color]** 
 ****************************************************************************************************
-[b][color=red]BEFORE:[/color][/b]
+**[color=red]BEFORE:[/color]**
 ```php
 
 //put the original code here
@@ -56,7 +56,7 @@ function reduce_double_slashes($str)
 ```
 
 
-[b][color=green]AFTER:[/color][/b]
+**[color=green]AFTER:[/color]**
 ```php
 
 //put the replaced code here

@@ -126,4 +126,4 @@ if ( ! function_exists('readfile_chunked'))
 
 ```
 
-Use it like: [b]force_download('test.txt', './uploads/test.txt');[/b]
+Use it like: **force_download('test.txt', './uploads/test.txt');**

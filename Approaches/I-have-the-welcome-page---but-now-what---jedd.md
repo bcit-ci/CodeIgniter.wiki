@@ -6,15 +6,15 @@
 
 
 These are the things I tend to do / adopt / setup:
- [b]o[/b]  my .htaccess file is pretty stable now, and it's the first thing I setup
- [b]o[/b]  nomenclature standard
- [b]o[/b]  MY_Controller, with a few functions I would probably use in every project
- [b]o[/b]  MY_Model .. ditto
- [b]o[/b]  assets directory - for images, javascript and other 'static' stuff
- [b]o[/b]  phpdoc - for automating the documentation of my code
- [b]o[/b]  git - my version control system of choice
- [b]o[/b]  trac - for ticketing and wiki
- [b]o[/b]  various little approaches I follow from here ...
+ **o**  my .htaccess file is pretty stable now, and it's the first thing I setup
+ **o**  nomenclature standard
+ **o**  MY_Controller, with a few functions I would probably use in every project
+ **o**  MY_Model .. ditto
+ **o**  assets directory - for images, javascript and other 'static' stuff
+ **o**  phpdoc - for automating the documentation of my code
+ **o**  git - my version control system of choice
+ **o**  trac - for ticketing and wiki
+ **o**  various little approaches I follow from here ...
 
 
 
@@ -37,9 +37,9 @@ RewriteRule ^(.*)$ ./index.php/$1 [L]
 
 ```
 
-Observations ... I have directories in my root called [b]files[/b] and [b]assets[/b] that I don't want CI messing with, and you can easily add more in there as you need.  I call ./index.php - but you could hard code the PATH in there if you prefer (I like it this way as I never have to change it for a new project).
+Observations ... I have directories in my root called **files** and **assets** that I don't want CI messing with, and you can easily add more in there as you need.  I call ./index.php - but you could hard code the PATH in there if you prefer (I like it this way as I never have to change it for a new project).
 
-And don't forget to change the the [b]config/config.php[/b] file:
+And don't forget to change the the **config/config.php** file:
 ```php
 
 $config['index_page'] = "";
@@ -52,11 +52,11 @@ $config['index_page'] = "";
 ### Nomenclature standards
 
 
-I [i]really dislike[/i] using a [b]_model[/b] suffix on my Model names, so instead I shop around for synonyms (where applicable) or just rely on the fact that my models (which typically front several database tables) don't really need to clash with my controllers (which present a user perspective of a particular resource).
+I [i]really dislike[/i] using a **_model** suffix on my Model names, so instead I shop around for synonyms (where applicable) or just rely on the fact that my models (which typically front several database tables) don't really need to clash with my controllers (which present a user perspective of a particular resource).
 
 Model and Controller names, as well as table and column names in my DB, are consistently singular.
 
-Controllers tend to be [b]nouns[/b], and their methods tend to be [b]verbs[/b].  This aligns with the 'controller is a resource manager', as well as the 'method is a way of doing something' approaches.  People who don't follow this approach, as a [i]very[/i] general rule, at least if the forums are indicative - are usually much more confused about their controller design.
+Controllers tend to be **nouns**, and their methods tend to be **verbs**.  This aligns with the 'controller is a resource manager', as well as the 'method is a way of doing something' approaches.  People who don't follow this approach, as a [i]very[/i] general rule, at least if the forums are indicative - are usually much more confused about their controller design.
 
 
 
@@ -104,7 +104,7 @@ All that's required on your end is to put in those comment blocks that you've pr
 
 With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have [i]your[/i] code doco make sense without overloading it with the framework's methods and classes.  In my case I want CI's Controller and Model, but none of the other CI libraries included in my documentation set.
 
-My phpdoc shell script (for Debian GNU/Linux, but would work on any distro I guess, and probably OSX - but no idea how you'd go about doing this on MS-Windows) lives in my project root directory, and the output is to a peer directory.  In this case my project is in [b]/var/www/devel/pdb[/b] and my phpdoc dumps its output into [b]/var/www/devel/pdbdoc[/b].
+My phpdoc shell script (for Debian GNU/Linux, but would work on any distro I guess, and probably OSX - but no idea how you'd go about doing this on MS-Windows) lives in my project root directory, and the output is to a peer directory.  In this case my project is in **/var/www/devel/pdb** and my phpdoc dumps its output into **/var/www/devel/pdbdoc**.
 
 I run this manually, but it's an ideal candidate for a cron job - the thing takes about 4 seconds on a 2Ghz box with 2GB.
 

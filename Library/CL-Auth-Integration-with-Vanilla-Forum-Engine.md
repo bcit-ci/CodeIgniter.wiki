@@ -4,35 +4,35 @@ After a week of picking through code upon code, and even more time wasted on deb
 
 Before I proceed I must give thanks to Grahack, one of the contributors to [[FreakAuth]]. I used his integration AND Dip method/Vanilla integration doc as a foundation for this write up and the eventual code that lead to it's completion.
 
-[b]Requirements[/b]
+**Requirements**
 
 1) [url=http://www.codeigniter.com]Codeigniter[/url] - You will need the Codeigniter Framework of course. This has been confirmed to work with version 1.6.3.
 2) You will then need to [url=http://codeigniter.com/wiki/dip_into_CI/]dip into CI[/url] - You will need to make use of this technique that has been dubbed "dipping into CI". It will provide you with a means to make use of CI in external applications without too much fuss (Use at your own risk).
 3) [url=http://www.jasonashdown.co.uk/downloads/CL_Auth_BETA-v0.2.zip]CL Auth[/url] - You will need the latest copy of CL Auth.
 4) [url=http://www.getvanilla.com]Vanilla[/url] - You will need the latest copy of Vanilla
 
-[b]Original Guides Used[/b]
+**Original Guides Used**
 
 [url=http://www.bubbleeconomics.com/blog/]Pligg Vanilla Integration Write Up[/url] <-- Originally made use of the [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:drupal]Drupal Integration[/url] Doc over at Lussumo
 [url=http://codeigniter.com/wiki/dip_into_CI/]Dip into CI[/url]
 [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress]Vanilla Integration with Wordpress[/url]
 [url=http://www.jasonashdown.co.uk/cl_auth_doc/]CL Auth Documentation[/url]
 
-[b]Vanilla Installation[/b]
+**Vanilla Installation**
 
 This part threw me for a loop at first. I wasn't sure where to place the Vanilla directory in relation to my main Codeigniter application and system directory. 
 
 You have to install Vanilla in a subdirectory next to your System folder (In other words, it should live in your root folder). Run the installation and follow all of Vanilla's steps making sure to include Vanilla's database in the same table as your CI installation (Vanilla tables will be prefixed with "LUM_").
 
-Note: If you are working on a test server and do not have a mysql password set for your mysql user, then you will want to add the following line to [b]/conf/database.php[/b]
+Note: If you are working on a test server and do not have a mysql password set for your mysql user, then you will want to add the following line to **/conf/database.php**
 
 [CODE] $Configuration['DATABASE_PASSWORD'] = ''; [/CODE]
 
 Once Vanilla has been installed properly, we get to the good stuff.
 
-[b]Database Mapping[/b]
+**Database Mapping**
 
-in [b]/conf/database.php[/b], add the following lines before the closing php bracket ([b]?&gt;[/b])
+in **/conf/database.php**, add the following lines before the closing php bracket (**?&gt;**)
 
 replace "YOUR USER TABLE NAME HERE" with the actual name of your User table. I used a prefix for my user table, but the default CL auth table is "users".
 
@@ -45,7 +45,7 @@ include 'ci_integration_database.php';
 
 ```
 
-Now you must create the [b]CI_integration_database.php[/b]. In this file you are going to map the appropriate columns of your user table to Vanilla's DB schema.
+Now you must create the **CI_integration_database.php**. In this file you are going to map the appropriate columns of your user table to Vanilla's DB schema.
 
 ```php
 
@@ -153,11 +153,11 @@ update users set
 
 ```
 
-[b]Now for the business end of it all.[/b]
+**Now for the business end of it all.**
 
 The authenticator class is the class that makes the magic happen in Vanilla. It handles the logging in and logging out of users, as well as their sessions and cookies while they are on the site.
 
-Add the following to [b]/conf/settings.php[/b]
+Add the following to **/conf/settings.php**
 
 ```php
 
@@ -167,7 +167,7 @@ $Configuration['SAFE_REDIRECT'] = '../index.php/auth/';
 
 ```
 
-Now we must create the [b]People.Class.CI_Authenticator.php[/b]. We are going to place this file in the [b]/library/People/[/b] folder.
+Now we must create the **People.Class.CI_Authenticator.php**. We are going to place this file in the **/library/People/** folder.
 
 ```php
 
@@ -323,11 +323,11 @@ class Authenticator {
 
 ```
 
-Finally, we need to place one final touch on it all. Go to your "[b]themes[/b]" folder in Vanilla. Make a copy of the "[b]vanilla[/b]" folder found there. Name this copy whatever you would like, for our purposes we will call this folder "[b]Vanilla_2[/b]". This will provide you with a new theme/styling template that you can use to make changes to the look and feel of your forum. 
+Finally, we need to place one final touch on it all. Go to your "**themes**" folder in Vanilla. Make a copy of the "**vanilla**" folder found there. Name this copy whatever you would like, for our purposes we will call this folder "**Vanilla_2**". This will provide you with a new theme/styling template that you can use to make changes to the look and feel of your forum. 
 
-Go back to the "[b]themes[/b]" folder, make a copy of the [b]head.php[/b], [b]menu.php[/b], and [b]foot.php[/b] and place the copies in your new "[b]Vanilla_2[/b]" folder. 
+Go back to the "**themes**" folder, make a copy of the **head.php**, **menu.php**, and **foot.php** and place the copies in your new "**Vanilla_2**" folder. 
 
-Now open up the [b]menu.php[/b] in your new theme folder and find the section at the top that looks like this:
+Now open up the **menu.php** in your new theme folder and find the section at the top that looks like this:
 
 ```php
 
@@ -368,6 +368,6 @@ Replace it all with the following:
 
 ```
 
-If you've installed CL Auth and Codeigniter properly, then you should now be able to log into CL Auth using [b]Your Website URL/auth/login[/b] and have your session/cookie carry over to Vanilla.
+If you've installed CL Auth and Codeigniter properly, then you should now be able to log into CL Auth using **Your Website URL/auth/login** and have your session/cookie carry over to Vanilla.
 
 Go have fun, play around, test it, break it, and let me know if I've missed anything.

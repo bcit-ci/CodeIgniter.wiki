@@ -1,20 +1,20 @@
 ## Plugin Introduction
 
 
-I've become sick and tired of CodeIgniter's [b]$this[/b]-centeredness and I want to use static PHP5 classes to access core CodeIgniter objects such as libraries, models, view, and db. So, I have written a very simple set of wrapper classes.
+I've become sick and tired of CodeIgniter's **$this**-centeredness and I want to use static PHP5 classes to access core CodeIgniter objects such as libraries, models, view, and db. So, I have written a very simple set of wrapper classes.
 
-[b]Advantages:[/b]
+**Advantages:**
 * No more calling get_instance() when you need to access the framework inside a model, library, helper, or view
 * No more manual loading of libraries, models, or databases
 * More concise syntax
 * Support for multiple database connections
 
-[b]Requirements:[/b]
+**Requirements:**
 * CodeIgniter 1.5+
 * PHP5+
 
-[b]Installation:[/b]
-This is a plugin so no core hacking is required. Simply download [b][url=http://codeigniter.com/wiki/5db90a196965c9991afabcf9e66726f6/]modular_11.zip[/url][/b] and extract it into your [b]application/plugins[/b] folder. Load it just like any other plugin.
+**Installation:**
+This is a plugin so no core hacking is required. Simply download **[url=http://codeigniter.com/wiki/5db90a196965c9991afabcf9e66726f6/]modular_11.zip[/url]** and extract it into your **application/plugins** folder. Load it just like any other plugin.
 
 ## How to use the Modularity Plugin
 

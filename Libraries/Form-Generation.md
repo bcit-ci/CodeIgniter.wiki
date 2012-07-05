@@ -4,19 +4,19 @@
 
 
 Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x. 
-[b]IMPORTANT:[/b] To run this class in UNIX enviroment you must rename /system/application/config/form_generation.php to /system/application/config/[b]F[/b]orm_generation.php
+**IMPORTANT:** To run this class in UNIX enviroment you must rename /system/application/config/form_generation.php to /system/application/config/**F**orm_generation.php
 
 ### Included files
 
 
-[b]Core[/b]
+**Core**
 
 /application/config/form_generation.php - Config file. Allowed attributes for each input type and autovalidation.
 /application/libraries/Form_generation.php - The library itself.
 /application/libraries/MY_Validation.php - Extension for validation library. Allows Javascript validation and Validation for linked dropdowns.
 /helper/form_helper.php Native helper with two extra methods.
 
-[b]Example[/b]
+**Example**
 
 /application/controllers/forms.php - Example controller
 /application/forms/form_test.php - Example form sintaxis

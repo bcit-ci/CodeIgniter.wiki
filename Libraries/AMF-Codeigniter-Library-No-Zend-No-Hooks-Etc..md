@@ -2,13 +2,13 @@ This is a clean Codeigniter AMFPHP Library, we do not use Zend, Hooks, bootstrap
 
 At first glance there is a lot to digest, but it is actually a pretty simple installation and is basically just replacing the gateway file with a CI controller
 
-[b]What it does[/b]
+**What it does**
 this AMF library will give you full access to your CI Models, as well as any libraries. In other words, it was written to work with Codeigniter, as Codeigniter was intended to be used - and you can drop this into your existing setup.
 
-[b]How??[/b]
+**How??**
 Instead of trying to bootstrap CI, or use models outside of your app.  We create a CI controller, and a CI AMF library that uses AMF as packaged. - Then you create an AMF Services in the services folder that just extends your CI models, and gives you full access
 
-[b]Full Working Example[/b]
+**Full Working Example**
 We have packaged up the entire working sample that includes a fresh CI 1.7.1, AMF 1.9 and 2 flash samples modified from the Open Source Flash Development book chapter by ([url=http://www.wadearnold.com/blog] Wade Arnold[/url]) and a sample product mysql table.
 
 
@@ -16,12 +16,12 @@ All of the sample code assumes you ARE NOT using a .htaccess file, and also assu
 
 [url=http://www.philpalmieri.com/public/clean-ci-amfphp.zip] Dowload the files [/url]
 
-[b]And away we go: Instructions / Explanation of whats going on[/b]
+**And away we go: Instructions / Explanation of whats going on**
 
-[b]Step 1:[/b] Download CI and AMFPHP (or pull apart the link above)
-[b]Step 2:[/b] Make sure CI works as expected before moving forward
-[b]Step 3:[/b] Put the unzipped amfphp package into your libraries folder
-[b]Step 4:[/b] Create your amf_gateway.php in 'controllers'
+**Step 1:** Download CI and AMFPHP (or pull apart the link above)
+**Step 2:** Make sure CI works as expected before moving forward
+**Step 3:** Put the unzipped amfphp package into your libraries folder
+**Step 4:** Create your amf_gateway.php in 'controllers'
 ```php
 
 &lt;?php
@@ -50,9 +50,9 @@ class Amf_gateway extends Controller
 }
 
 ```
-[b]Step 5:[/b] Create a standard CI model or use an existing one
-[b]Step 6:[/b] Drop in the amfci_db.php file provided into 'libraries/amfphp/services/amfci_db.php'
-[b]Step 7:[/b] Create AMFPHP Service in 'libraries/amfphp/services' folder using the template provided
+**Step 5:** Create a standard CI model or use an existing one
+**Step 6:** Drop in the amfci_db.php file provided into 'libraries/amfphp/services/amfci_db.php'
+**Step 7:** Create AMFPHP Service in 'libraries/amfphp/services' folder using the template provided
 ```php
 
 &lt;?php
@@ -83,7 +83,7 @@ class your_model_service extends your_model
 
 ```
 
-[b]Step 8:[/b] Add the amfci.php library to your library folder
+**Step 8:** Add the amfci.php library to your library folder
 [quote]The amfci library is used by amf_gateway controller that replaces the default gateway.php file, by creating an instance of the gateway as $this->gateway, and settign the needed options[/quote]
 ```php
 
@@ -129,7 +129,7 @@ class Amfci
 
 ```
 
-[b]Step 9:[/b] Connect and call from flash
+**Step 9:** Connect and call from flash
 ```php
 
 package com.page12.hello_world {
@@ -171,7 +171,7 @@ package com.page12.hello_world {
 
 ```
 
-[b]Step 10:[/b] Send us beer money
+**Step 10:** Send us beer money
 
 We use [url=http://www.charlesproxy.com]Charles Proxy debugging tool[/url] and highly recommedn it when developing with flash.
 

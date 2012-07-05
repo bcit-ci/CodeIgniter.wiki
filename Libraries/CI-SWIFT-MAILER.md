@@ -44,15 +44,15 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 [/h3]
 
 [h3]
-3) create a folder called [b]my_classes[/b] in your [b]system/application[/b] directory
+3) create a folder called **my_classes** in your **system/application** directory
 [/h3]
 
 [h3]
-4) copy the files [b]INSIDE[/b] the folder [b]Swift-X.0.X-phpX/lib/[/b] in your [b]system/application/my_classes/ [/b]directory
+4) copy the files **INSIDE** the folder **Swift-X.0.X-phpX/lib/** in your **system/application/my_classes/ **directory
 [/h3]
 
 [h3]
-5) enable hooks in your [b]application/config/config.php[/b] file
+5) enable hooks in your **application/config/config.php** file
 [/h3]
 ```php
 
@@ -70,7 +70,7 @@ $config['enable_hooks'] = TRUE;
 ```
 
 [h3]
-6) add the following lines in [b]application/config/hooks.php[/b]
+6) add the following lines in **application/config/hooks.php**
 [/h3]
 ```php
 
@@ -84,7 +84,7 @@ $hook['pre_controller'][] = array(
 ```
 
 [h3]
-7) in your [b]system/application/hooks/[/b] create a new file called [b]MyClasses.php[/b] with the following inside
+7) in your **system/application/hooks/** create a new file called **MyClasses.php** with the following inside
 [/h3]
 
 ```php
@@ -152,7 +152,7 @@ class Mail extends Controller
 9) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
 [/h3]
 
-[b]IMPORTANT NOTICE: [/b]
+**IMPORTANT NOTICE: **
 use the examples in the documentation, but change
 ```php
 

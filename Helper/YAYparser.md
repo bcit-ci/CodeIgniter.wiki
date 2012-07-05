@@ -2,7 +2,7 @@
 
 YAYparser is a regular expression driven YAML parser that is aimed to be small and easy to use.
 
-[b]It is still very new, so it may have some errors or missing features.[/b]
+**It is still very new, so it may have some errors or missing features.**
 <br />
 <br />
 Forum Thread: [url=http://codeigniter.com/forums/viewthread/81069]CodeIgniter Forum[/url]
@@ -29,7 +29,7 @@ Forum Thread: [url=http://codeigniter.com/forums/viewthread/81069]CodeIgniter Fo
 
 <h2>Installation</h2>
 
-Copy and paste the code below into a new file called [b]yayparser_helper.php[/b] in your helpers dir.
+Copy and paste the code below into a new file called **yayparser_helper.php** in your helpers dir.
 
 <h2>Usage</h2>
 

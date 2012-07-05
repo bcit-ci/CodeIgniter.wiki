@@ -3,14 +3,14 @@ What's new?
 - 2 way for store your session information: private & public zone.
 - native php session used
 
-[b]Config[/b]
+**Config**
 [u]sess_expiration[/u] - 0 -> never expire (2 years), -1 -> browser session, greater 0 -> your special expire
 [u]sess_revalidate_id[/u] - TRUE or FALSE
 [i]Warning![/i]
 [u]public data[/u] has never expire setting
 It's works with database store enabled only!
 
-[b]SQL[/b]
+**SQL**
 ```php
 
 create table ci_sessions (
@@ -23,7 +23,7 @@ private text default '' not null
 
 ```
 
-[b]Reference[/b]
+**Reference**
 ```php
 
 function system&#40;$item&#41; // get CI standart session information
@@ -37,7 +37,7 @@ function unset_public_data($items) // delete items (array) from public data
 
 ```
 
-[b]CI standart[/b]
+**CI standart**
 ```php
 
 function set_flashdata(...)
@@ -45,7 +45,7 @@ function flashdata(...)
 
 ```
 
-[b]How to install[/b]
+**How to install**
 1. replace CI session class & edit your code with special Secure Native Session reference
 2. rename this name class & use with happy
 

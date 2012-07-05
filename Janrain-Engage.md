@@ -34,4 +34,4 @@ Basically, the token is passed to the library, then the authinfo method is calle
 
 The library also contains functions to add Engage login to your site.  The function embed() will print the HTML for an iframe, and the functions script() and popup() will print the HTML for the JS file and the RPX popup link.
 
-[b]Library Download: [[File:JanrainEngage.zip]][/b]
+**Library Download: [[File:JanrainEngage.zip]]**

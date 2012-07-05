@@ -269,7 +269,7 @@ $bbcode = array(
 
 //    name                onClick
 
-    "b"            =>        "[removed]insert_bbcode('[b]', '[/b]');return(false)",
+    "b"            =>        "[removed]insert_bbcode('**', '**');return(false)",
     "i"            =>        "[removed]insert_bbcode('[i]', '[/i]');return(false)",
     "u"            =>        "[removed]insert_bbcode('[u]', '[/u]');return(false)",
     "center"       =>        "[removed]insert_bbcode('[center]', '[/center]');return(false)",

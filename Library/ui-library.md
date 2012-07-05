@@ -16,7 +16,7 @@ Thank you for your feedback,
 
 [url=http://www.mindware.ro/2007/10/simple-interface-library-for-code.html]Here are the details for implementation[/url]
 
-[b]Implemented[/b]
+**Implemented**
 
 * jQuery and the UI components
 * tabs

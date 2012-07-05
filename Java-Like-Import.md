@@ -1,6 +1,6 @@
 This is a primitive java like import for CI. 
 
-[b]CAUTION [/b]: It may produce unpredictable result If you have two class with the same name (even if you put it in a different file/package).
+**CAUTION **: It may produce unpredictable result If you have two class with the same name (even if you put it in a different file/package).
 
 You must enable hooks first at yout config.php
 ```php

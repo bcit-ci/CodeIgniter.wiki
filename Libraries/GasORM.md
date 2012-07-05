@@ -26,7 +26,7 @@ A lighweight and easy-to-use ORM for CodeIgniter. Gas was built specifically for
 14. Included phpunit test suite, to ensure most of API consistency.
 
 [i]Cheers.[/i]
-Taufan Aditya A.K.A [b]Toopay[/b]
+Taufan Aditya A.K.A **Toopay**
 
 
 [[Category:Libraries::Database]]

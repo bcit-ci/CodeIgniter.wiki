@@ -16,10 +16,10 @@ YATS is a template system designed as a library with helper functions for Code I
 - Easy to design for and easy for designers
 ### Download and Links
 
-[b]Download [url=http://codeigniter.com/wiki/File:yats13r21.zip]YATS 1.3 r21[/url][/b]
+**Download [url=http://codeigniter.com/wiki/File:yats13r21.zip]YATS 1.3 r21[/url]**
 
-[b][url="http://codeigniter.com/forums/viewthread/47456/"]Support forum[/url][/b]
+**[url="http://codeigniter.com/forums/viewthread/47456/"]Support forum[/url]**
 
-[b][url="http://svn.mariomariani.net/yats/"]Subversion repository[/url][/b]
+**[url="http://svn.mariomariani.net/yats/"]Subversion repository[/url]**
 
-[b][url="http://svn.mariomariani.net/yats/trunk/license.txt"]License[/url][/b]
+**[url="http://svn.mariomariani.net/yats/trunk/license.txt"]License[/url]**

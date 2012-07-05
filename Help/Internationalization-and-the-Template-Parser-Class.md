@@ -48,13 +48,13 @@ class Example extends Controller {
 ?&gt;
 ```
 
-As you can see, loading the template parser for use is straightforward. Also, you will notice, as I mentioned beforehand, that we have indeed placed it into the controller's constructor. The template parser will now be available to all of our methods, including our [b]index()[/b] method.
+As you can see, loading the template parser for use is straightforward. Also, you will notice, as I mentioned beforehand, that we have indeed placed it into the controller's constructor. The template parser will now be available to all of our methods, including our **index()** method.
 
 The other option at our disposal is a bit more constructive and will help you to better organize your code. Suffice to say, the template parser class is most likely going to be used repeatedly throughout your application. For this reason, it may be more efficient for you to load it automatically at the initialization of your application so that it is also available to any of the other controllers that may need to take advantage of them and not just this single controller.
 
-To automatically load the class each time the application is initialized, we will add the following to our [b]autoload.php[/b] configuration file found in the [b]/system/application/config[/b] directory.
+To automatically load the class each time the application is initialized, we will add the following to our **autoload.php** configuration file found in the **/system/application/config** directory.
 
-Open [b]autoload.php[/b] and add find this section:
+Open **autoload.php** and add find this section:
 ```php
 /*
 | -------------------------------------------------------------------
@@ -91,13 +91,13 @@ We can now effectively forget about loading the template parser each time it is 
 
 Moving on, we'll next need to create a language file which will be used in our application.
 
-The first step is to create the [b]language[/b] directory in our [b]application[/b] folder. This is the first location that CodeIgniter will attempt to find our language file. And because this language file will be specific to this application alone, it makes more sense to create it within our [b]application[/b] directory in the event that we would like to expand our CodeIgniter installation into multiple applications.
+The first step is to create the **language** directory in our **application** folder. This is the first location that CodeIgniter will attempt to find our language file. And because this language file will be specific to this application alone, it makes more sense to create it within our **application** directory in the event that we would like to expand our CodeIgniter installation into multiple applications.
 
-Within our [b]language[/b] directory, we must create a subdirectory for each language that we plan to provide support for. For now, we'll settle for just English. Create a directory called [b]english[/b] in [b]/system/application/language/[/b].
+Within our **language** directory, we must create a subdirectory for each language that we plan to provide support for. For now, we'll settle for just English. Create a directory called **english** in **/system/application/language/**.
 
-The [b]english[/b] directory will now house a number of files containing phrases of text written in the English language.
+The **english** directory will now house a number of files containing phrases of text written in the English language.
 
-We'll start with a single file that should be named [b]example_lang.php[/b] to follow the convention CodeIgniter has defined. Each file within this directory must contain [b]_lang[/b] as a supplement to its filename as well as the typical [b].php[/b] extension. Without this naming convention, CodeIgniter will be unable to locate the file.
+We'll start with a single file that should be named **example_lang.php** to follow the convention CodeIgniter has defined. Each file within this directory must contain **_lang** as a supplement to its filename as well as the typical **.php** extension. Without this naming convention, CodeIgniter will be unable to locate the file.
 
 I have a tendency to name files based on the views that will make use of them. Additionally, if a file will be used by multiple views I prefer to give it a descriptive name that is both sensible and easy to remember.
 
@@ -143,15 +143,15 @@ class Example extends Controller {
 ?&gt;
 ```
 
-Our first task here is to load the language file. This is done with [b]$this->lang->load[/b] followed by two parameters: the filename (without the extension) and the language (which is the name of the subdirectory we created earlier) to be used.
+Our first task here is to load the language file. This is done with **$this->lang->load** followed by two parameters: the filename (without the extension) and the language (which is the name of the subdirectory we created earlier) to be used.
 
-Secondly, we loaded each of our phrases into the template parser using [b]$this->lang->line[/b] (which loads the specified phrase) in the form of an array for later use.
+Secondly, we loaded each of our phrases into the template parser using **$this->lang->line** (which loads the specified phrase) in the form of an array for later use.
 
-Lastly, we pass the [b]$data[/b] array to the parser. By default, the parser will automatically replace the placeholders in our view file with their corresponding variables, which we will visit momentarily, and then output the view to the browser.
+Lastly, we pass the **$data** array to the parser. By default, the parser will automatically replace the placeholders in our view file with their corresponding variables, which we will visit momentarily, and then output the view to the browser.
 
 Now, in order to make use of these variables we must create a view to insert them into. You may have noticed that in the last line of our previous edit, our parser requires two parameters. The first is the name of the view to parse and the second is an array of variable pairs that will be replaced when the view is rendered. We will create the specified view now.
 
-Create a new file in your views folder named [b]example.php[/b] and insert the following:
+Create a new file in your views folder named **example.php** and insert the following:
 ```php
 &lt;html&gt;
 

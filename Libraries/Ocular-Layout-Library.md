@@ -1,4 +1,4 @@
-[b]Ocular Layout Library v0.10[/b]
+**Ocular Layout Library v0.10**
 
 [[Category:Libraries]]
 
@@ -13,9 +13,9 @@ Here are a few of the features that it provides you, simply by installing the li
     * Automatically combines multiple stylesheets and javascript files to speed up page display for the user.
     * Simple creation of static pages with 2 lines of code.
 
-[b]NOTE: This library is now being hosted at [url=http://ocular.googlecode.com]Google Code[/url].[/b]
+**NOTE: This library is now being hosted at [url=http://ocular.googlecode.com]Google Code[/url].**
 
-[b]Changelog:[/b]
+**Changelog:**
 11-19-07:
 - minor bugfixes.
 - modified to allow AutoPages.
@@ -90,9 +90,9 @@ This tells Ocular to render a partial. A partial is a small snippet of html/php 
 
 The following commands provide easy ways to insert scripts and stylesheets into your view.
 
-[b]stylesheet_link_tag(“file1”, “file2”)[/b] This inserts two external stylesheet links, one for “file1.css” and another for “file2.css”. The ”.css” extension is optional for files passed in. If no arguments are passed with the file, it inserts a link for a stylesheet named “application.css”. This allows for as much separation (and code reuse) in your stylesheets as you want, without slowing down page display time. Since most browsers only allow 2 simultaneous connections to a server, this helps to speed up the display of your page.
+**stylesheet_link_tag(“file1”, “file2”)** This inserts two external stylesheet links, one for “file1.css” and another for “file2.css”. The ”.css” extension is optional for files passed in. If no arguments are passed with the file, it inserts a link for a stylesheet named “application.css”. This allows for as much separation (and code reuse) in your stylesheets as you want, without slowing down page display time. Since most browsers only allow 2 simultaneous connections to a server, this helps to speed up the display of your page.
 
-[b]javascript_include_tag(“file1”, “file2”)[/b] This inserts the external javascript links. The ”.js” extension is optional for filenames. If no arguments are passed in, it inserts a link for a javascript named “application.js”. One of the benefits of this tag is that you can place it toward the bottom of your template page, and then [i]set_view_data[/i] (see below) with a variable that holds your javascript files. This will increase page display time, since the browser pauses it’s display while downloading scripts.
+**javascript_include_tag(“file1”, “file2”)** This inserts the external javascript links. The ”.js” extension is optional for filenames. If no arguments are passed in, it inserts a link for a javascript named “application.js”. One of the benefits of this tag is that you can place it toward the bottom of your template page, and then [i]set_view_data[/i] (see below) with a variable that holds your javascript files. This will increase page display time, since the browser pauses it’s display while downloading scripts.
 
 Note: Both of the above functions generate code that helps to optimize your page load times. It does this by creating a link to the [i]assets[/i] controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
 
@@ -101,9 +101,9 @@ Note: Both of the above functions generate code that helps to optimize your page
 
 Passing data into your views is easy. The data is stored in the [i]$this->ocular[/i] object and is automatically passed into the views during render.
 
-[b]set_view_data($name, $data)[/b] You can pass an array of data, just like you would for any standard Code Igniter Views, into this function. [i]$name[/i] is the index in the $vars array. Inside your views, this will be the variable to access to display or work with this data. [i]$data[/i] is a string or an array that you want made available within your views.
+**set_view_data($name, $data)** You can pass an array of data, just like you would for any standard Code Igniter Views, into this function. [i]$name[/i] is the index in the $vars array. Inside your views, this will be the variable to access to display or work with this data. [i]$data[/i] is a string or an array that you want made available within your views.
 
-[b]get_view_data($name)[/b] Retrieves the contents of the variable named [i]$name[/i] that you set earlier. This won’t be needed very often, but it is here if you need it.
+**get_view_data($name)** Retrieves the contents of the variable named [i]$name[/i] that you set earlier. This won’t be needed very often, but it is here if you need it.
 
 ## Displaying your pages.
 

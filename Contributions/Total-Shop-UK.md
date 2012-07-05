@@ -1,4 +1,4 @@
-Title: [b]Total Shop UK eCommerce[/b]
+Title: **Total Shop UK eCommerce**
 Version: 1.0
 Homepage: [url]http://www.totalshopuk.com/[/url]
 Download From: [url]http://sourceforge.net/projects/totalshopuk/files/[/url]
@@ -7,11 +7,11 @@ How to install: [url]http://www.youtube.com/watch?v=4PDbmBsow_s[/url]
 
 Total Shop UK eCommerce is finally ready for its first initial public trials.
 
-[b]What is it?[/b]
+**What is it?**
 
 Total Shop UK is an eCommerce project for developers written in PHP for the CodeIgniter framework. It’s not like other eCommerce projects that provide you with loads of unnecessary features.
 
-[b]Features:[/b]
+**Features:**
 
     * Search Engine Optimised (SEO)
     * Ajax Functionality

@@ -1,8 +1,8 @@
-[b]Warning - the following code is not compatible with CodeIgniter version 1.5.3 and above - it needs updating[/b]
+**Warning - the following code is not compatible with CodeIgniter version 1.5.3 and above - it needs updating**
 
 See: [url=http://codeigniter.com/forums/viewthread/49977/]Simple Authorization Library Discussion[/url] 
 
-[b]See also:[/b] [url=http://www.codeigniter.com/forums/viewthread/1596/]Simple Authorization Library Thread[/url] 
+**See also:** [url=http://www.codeigniter.com/forums/viewthread/1596/]Simple Authorization Library Thread[/url] 
 
 
 
@@ -27,7 +27,7 @@ Now you can:
 - retrieve user's data from authorization cookies like this: 
   $this->authorization->get_userdata_item('first_name')
 
-[b]Library class file - Authorization.php:[/b]
+**Library class file - Authorization.php:**
 ```php
 
 &lt;?php
@@ -337,7 +337,7 @@ function set_userdata_item($key, $value, $remember = false)
 
 ```
 
-[b]Library config file - authorization.php:[/b]
+**Library config file - authorization.php:**
 ```php
 
 &lt;?php
@@ -421,7 +421,7 @@ $config['admin_area']['control_string'] = 'control_string_admin';
 
 ```
 
-[b]Init Library file - init_authorization.php:[/b]
+**Init Library file - init_authorization.php:**
 ```php
 
 &lt;?php

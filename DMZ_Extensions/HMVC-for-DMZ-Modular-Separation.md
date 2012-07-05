@@ -8,7 +8,7 @@ Tested on:
 [DMZ] 1.7.1 (http://www.overzealous.com/dmz/pages/download.html)
 
 
-[b]What is is? HMVC for DMZ Modular Separation 1.0[/b]
+**What is is? HMVC for DMZ Modular Separation 1.0**
 I always used the DMZ with CodeIgniter for organizing and developing my application, then I discovered that the Modular Separation helps organize my application further.
 But although the Modular Separation ja is well compatible with the DMZ, DMZ but not load the 'DMZ_Models' in the folder of a module and then I had the idea of editing to make it
 
@@ -21,7 +21,7 @@ Mas embora o Modular Separation ja seja bem compativel com o DMZ, mas o DMZ não
 Criticas e sugestões me contate
 [/i]
 
-[b]How to use:[/b]
+**How to use:**
 Copy the original datamapper.php file from libraries directory and paste on your libraries module diretory and then edit it like this:
 
 

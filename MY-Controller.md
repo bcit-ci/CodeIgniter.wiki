@@ -1,6 +1,6 @@
-[color=green]This page describes a standard feature of the CodeIgniter framework - the ability to extend core libraries.  It concerns itself with extending [b]Controller[/b] only - as this is the most common application of this feature - but the concepts shown here also apply to the other core libraries.[/color]
+[color=green]This page describes a standard feature of the CodeIgniter framework - the ability to extend core libraries.  It concerns itself with extending **Controller** only - as this is the most common application of this feature - but the concepts shown here also apply to the other core libraries.[/color]
 
-[color=green]Take care - these instructions are for CodeIgniter [b]1.7.x[/b] - the [b]2.x[/b] release sees MY_ class extenders relocated to app/core - see the relevant documentation for 2.x.  CI 2.x controllers also extend CI_Controller instead of just Controller.[/color]
+[color=green]Take care - these instructions are for CodeIgniter **1.7.x** - the **2.x** release sees MY_ class extenders relocated to app/core - see the relevant documentation for 2.x.  CI 2.x controllers also extend CI_Controller instead of just Controller.[/color]
 
 
 [h2]
@@ -10,7 +10,7 @@ We assume here that you have an understanding of CI and MVC fundamentals.  You w
 
 The subject of extending core controllers is discussed briefly in a few places in the manual - specifically in the [url="user_guide/general/core_classes.html"]Core Classes[/url] and [url="user_guide/general/creating_libraries.html"]Creating Libraries[/url] pages.
 
-The [b]intent[/b] of extending the core Controller is to provide methods and attributes to all your normal Controllers.  There are other ways of providing this kind of pervasive functionality - including [url="/user_guide/general/hooks.html"]Hooks[/url], [url="/user_guide/general/creating_libraries.html"]Libraries[/url] and [url="/user_guide/general/helpers.html"]Helpers[/url].  You should familiarise yourself with the methods and benefits of those alternatives before assuming the following is [i]the[/i] answer to your question.
+The **intent** of extending the core Controller is to provide methods and attributes to all your normal Controllers.  There are other ways of providing this kind of pervasive functionality - including [url="/user_guide/general/hooks.html"]Hooks[/url], [url="/user_guide/general/creating_libraries.html"]Libraries[/url] and [url="/user_guide/general/helpers.html"]Helpers[/url].  You should familiarise yourself with the methods and benefits of those alternatives before assuming the following is [i]the[/i] answer to your question.
 
 Finally, it's assumed that you have an application that does [i]something[/i] - it doesn't matter what, merely that you have an existing Controller that we can work with here.
 
@@ -20,13 +20,13 @@ Finally, it's assumed that you have an application that does [i]something[/i] - 
 [h2]
 Creating the MY_Controller file
 [/h2]
-Extensions to the core libraries are placed in [b]application/libraries[/b] and the file name is determined by adding the [b]$config['subclass_prefix'][/b] to the core library name.
+Extensions to the core libraries are placed in **application/libraries** and the file name is determined by adding the **$config['subclass_prefix']** to the core library name.
 
-The $config['subclass_prefix'] variable is set in [b]application/config/config.php[/b] and by default it is set to '[b]MY_[/b]'.  You probably don't want to change this unless you know what you're doing (and if you know what you're doing you're probably not reading this guide).
+The $config['subclass_prefix'] variable is set in **application/config/config.php** and by default it is set to '**MY_**'.  You probably don't want to change this unless you know what you're doing (and if you know what you're doing you're probably not reading this guide).
 
-In any case, this explains why it's usually called the [b]MY_Controller[/b] approach.
+In any case, this explains why it's usually called the **MY_Controller** approach.
 
-So, create your file - [b]application/libraries/MY_Controller.php[/b] - and fill it with this code:
+So, create your file - **application/libraries/MY_Controller.php** - and fill it with this code:
 ```php
 
 &lt;?php
@@ -50,7 +50,7 @@ Save and quit.  Obviously this file doesn't actually [i]do anything useful[/i] b
 Modifying your existing Controller
 [/h2]
 
-We'll now modify one of your Controllers to work via the MY_Controller.  The following code partial is obviously not a fully functional Controller - I'm just showing enough so you know what you have to change.  Here we're using the Controller [b]Forum[/b].  CodeIgniter encourages users to stick with the PHP4 (constructor name is the same as class name) syntax, but both formats are shown here.
+We'll now modify one of your Controllers to work via the MY_Controller.  The following code partial is obviously not a fully functional Controller - I'm just showing enough so you know what you have to change.  Here we're using the Controller **Forum**.  CodeIgniter encourages users to stick with the PHP4 (constructor name is the same as class name) syntax, but both formats are shown here.
 
 ```php
 
@@ -87,12 +87,12 @@ class  Forum  extends  MY_Controller  {
 
 Now test your application - it will work exactly the same as it did previously.  MY_Controller [i]is[/i] being loaded - the extra processing time would be difficult to detect, so you'll just have to trust me here.
 
-[i]If you don't trust me - and good for you if so - you can edit the MY_Controller briefly and introduce an obvious syntax error, such as changing [b]parent[/b] to [b]patent[/b] for example, and then try reloading your page.  Revert your error before continuing.[/i]
+[i]If you don't trust me - and good for you if so - you can edit the MY_Controller briefly and introduce an obvious syntax error, such as changing **parent** to **patent** for example, and then try reloading your page.  Revert your error before continuing.[/i]
 
 
 ### Theory side note
 
-All we've done here is inserted this [b]MY_Controller[/b] class in between your normal Controller and the CI Controller class.  Previously your Controller was descended directly from the CI core.  This is basic OO theory, but if you're not familiar with that then a ludicrous analogy might be that we've just inserted a new generation between you and your dad - with your dad suddenly becoming your grand-dad.  You have still inherited the blue eyes and sparkling wit, but it means you can also now inherit (once you create them!) things from this new intermediate ancestor - such as curly hair or date formatters.
+All we've done here is inserted this **MY_Controller** class in between your normal Controller and the CI Controller class.  Previously your Controller was descended directly from the CI core.  This is basic OO theory, but if you're not familiar with that then a ludicrous analogy might be that we've just inserted a new generation between you and your dad - with your dad suddenly becoming your grand-dad.  You have still inherited the blue eyes and sparkling wit, but it means you can also now inherit (once you create them!) things from this new intermediate ancestor - such as curly hair or date formatters.
 
 
 
@@ -100,9 +100,9 @@ All we've done here is inserted this [b]MY_Controller[/b] class in between your 
 Putting useful stuff in MY_Controller
 [/h2]
 
-Usually people are looking for a way of making functions accessible across all their Controllers - and so we'll make a very simple function in your [b]MY_Controller[/b] to demonstrate how this can work.
+Usually people are looking for a way of making functions accessible across all their Controllers - and so we'll make a very simple function in your **MY_Controller** to demonstrate how this can work.
 
-Edit your [b]application/libraries/MY_Controller.php[/b] file again, and modify it to look like this:
+Edit your **application/libraries/MY_Controller.php** file again, and modify it to look like this:
 ```php
 
 &lt;?php
@@ -160,7 +160,7 @@ Using a MY_Controller method from your Controller
 
 The pretty_date() function above is particularly useful for ISO8601 timestamps that come in from EXIF information, for example.  We'll just use a hard-coded input string here.
 
-Edit your functioning Controller and add in a reference to this function.  I'll assume you're using $this->data for your view data, and that you have a view file you can use this in.  You'll see that we simply use the [b]$this->[/b] prefix, which will look in the parent controller (in this case MY_Controller) for a matching method or attribute.
+Edit your functioning Controller and add in a reference to this function.  I'll assume you're using $this->data for your view data, and that you have a view file you can use this in.  You'll see that we simply use the **$this->** prefix, which will look in the parent controller (in this case MY_Controller) for a matching method or attribute.
 
 ```php
 
@@ -173,7 +173,7 @@ Edit your functioning Controller and add in a reference to this function.  I'll 
 
 ```
 
-In your view you can now [b]echo $friendly_date[/b] - so go and make that change to your view file and then reload your web page to confirm that it's all tickety-boo.
+In your view you can now **echo $friendly_date** - so go and make that change to your view file and then reload your web page to confirm that it's all tickety-boo.
 
 Impressive, eh?
 
@@ -186,9 +186,9 @@ Final notes on this method
 This is a fairly trivial example of what you can do with MY_Controller - most people would put a function like pretty_date() into a helper, as it requires no database access, and is only needed for views that have to generate a pretty date from an ISO8601 one.
 
 More often you would use a MY_Controller for 'on-every-page-load' activities like:
- [b]o[/b] calling models to retrieve database information,
- [b]o[/b] setting / retrieving Session data,
- [b]o[/b] applying an authentication layer - often tied in with Session data,
- [b]o[/b] generating common view partials (headers, footers, menus).
+ **o** calling models to retrieve database information,
+ **o** setting / retrieving Session data,
+ **o** applying an authentication layer - often tied in with Session data,
+ **o** generating common view partials (headers, footers, menus).
 
 As an example of the last one there, have a read of Jedd's [url="/wiki/Header_and_Footer_and_Menu_on_every_page_-_jedd/"]header, footer and menu on every page[/url] article.

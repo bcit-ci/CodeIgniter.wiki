@@ -8,7 +8,7 @@ This alternate pagination lib (Requires PHP5) uses page numbers in the URI as op
 
 This is the library init code
 
-[b]application/init/init_altpage.php[/b]
+**application/init/init_altpage.php**
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('Direct access not permitted!');
 
@@ -27,7 +27,7 @@ $obj-&gt;ci_is_loaded[] = 'altpage';
 
 This is the lib itself. 
 
-[b]application/libraries/altpage.php[/b]
+**application/libraries/altpage.php**
 ```php
 &lt;?php
 /* CI License & stuff */
@@ -111,7 +111,7 @@ class Altpage {
 
 Here's the simple controller 
 
-[b]application/controllers/testpagination.php[/b]
+**application/controllers/testpagination.php**
 ```php
 &lt;?php
 
@@ -139,7 +139,7 @@ Here's the example view in [url=http://course-works.com/customized-paper]customi
 
 [url=http://www.unitransservice.org]English Translations[/url]
 
-[b]application/views/pgtest.php[/b]
+**application/views/pgtest.php**
 ```php
 &lt;html&gt;
  &lt;head&gt;

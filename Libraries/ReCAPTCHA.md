@@ -14,13 +14,13 @@ Forum Discussion:[url=http://codeigniter.com/forums/viewthread/67250/]Here[/url]
 [[File:recaptcha_2.0.0.zip]]
 <h3>Files Included</h3>
 (These all go under your system/application folder)
- * [b]config/form_validation[/b] - enables you to add/edit any rules you may need to include if the reCaptcha is part of a larger form
- * [b]config/recaptcha[/b] - configuration of the reCaptcha parameters
- * [b]controllers/recaptchademo[/b] - a quick demonstration page you can use for testing
- * [b]views/recaptcha_demo[/b] - a view to help in testing
- * [b]views/recaptcha[/b] - the form snippet used to generate the reCaptcha to the user
- * [b]libraries/recaptcha[/b] - The reCaptcha library
- * [b]language/english/recaptcha_lang[/b] - language entries
+ * **config/form_validation** - enables you to add/edit any rules you may need to include if the reCaptcha is part of a larger form
+ * **config/recaptcha** - configuration of the reCaptcha parameters
+ * **controllers/recaptchademo** - a quick demonstration page you can use for testing
+ * **views/recaptcha_demo** - a view to help in testing
+ * **views/recaptcha** - the form snippet used to generate the reCaptcha to the user
+ * **libraries/recaptcha** - The reCaptcha library
+ * **language/english/recaptcha_lang** - language entries
 <h3>Configuration</h3>
 <h4>config/recaptcha</h4>
 ```php

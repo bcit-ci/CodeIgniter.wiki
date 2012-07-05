@@ -4,10 +4,10 @@ The unicode2iso Plugin for CodeIgniter is a simple plugin that allow you to cove
 
 You have to set manually in $retrieve all HTML elements wich you allow to be retrieved.
 
-[b]Plugin home :[/b] [url=http://www.kromack.com/codeigniter/plugin-unicode2iso-pour-codeigniter/]unicode2iso Plugin[/url]
+**Plugin home :** [url=http://www.kromack.com/codeigniter/plugin-unicode2iso-pour-codeigniter/]unicode2iso Plugin[/url]
 
 
-[b]How to use :[/b]
+**How to use :**
 
 ```php
 
@@ -22,7 +22,7 @@ echo unicode2iso($yourString);
 ```
 
 
-[b]Plugin's code :[/b]
+**Plugin's code :**
 
 ```php
 

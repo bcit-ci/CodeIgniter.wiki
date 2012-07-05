@@ -1,8 +1,8 @@
 This extension to the core Validation class provides a method for setting custom error messages per field. CodeIgniter's default behaviour is to set errors based on the validation rule that failed to be satisfied. These can be customized, but not per field.
 
-Note that errors configured with this new method will be displayed [b]regardless[/b] of what rule was unsatisfied, so it is good practice to make your custom errors very clear as to what is required.
+Note that errors configured with this new method will be displayed **regardless** of what rule was unsatisfied, so it is good practice to make your custom errors very clear as to what is required.
 
-Here's the code which you can save in [b]application/libraries/MY_Validation.php[/b], or, if you're already extending Validation, add this method to your extension.
+Here's the code which you can save in **application/libraries/MY_Validation.php**, or, if you're already extending Validation, add this method to your extension.
 
 ```php
 &lt;?php
@@ -35,9 +35,9 @@ class MY_Validation extends CI_Validation {
 }
 ```
 
-[size=4][b]How to use set_errors()[/b][/size]
+[size=4]**How to use set_errors()**[/size]
 
-This extension creates a [b]$this->validation->set_errors()[/b] method. Because the run() method generates the error string based on your rules, this method [b]MUST[/b] be called [b]AFTER[/b] $this->validation->run() and [b]BEFORE[/b] your store or print $this->validation->error_string. 
+This extension creates a **$this->validation->set_errors()** method. Because the run() method generates the error string based on your rules, this method **MUST** be called **AFTER** $this->validation->run() and **BEFORE** your store or print $this->validation->error_string. 
 
 Consider this in a controller:
 

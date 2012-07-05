@@ -38,7 +38,7 @@ Check if the question is already answered in the Forums
 Consider if this is a genuinely CodeIgniter-ish subject
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]CodeIgniter problems often stem from the inter-relationships between a bunch of technologies - Apache, PHP, MySQL, various GNU tools, etc - and sometimes it's not clear where the root cause of your problem lies.  [b]But[/b] if it looks like you're knowingly asking about something entirely not related to CodeIgniter you'll likely irritate the locals, and possibly lose out on a lot of potential help in the future.[/color]
+[color=GREY;inherited;display:block;margin-left:1em]CodeIgniter problems often stem from the inter-relationships between a bunch of technologies - Apache, PHP, MySQL, various GNU tools, etc - and sometimes it's not clear where the root cause of your problem lies.  **But** if it looks like you're knowingly asking about something entirely not related to CodeIgniter you'll likely irritate the locals, and possibly lose out on a lot of potential help in the future.[/color]
 
 
 
@@ -83,7 +83,7 @@ Post code - whether it's working or not
 Use the message formatting codes
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]Specifically - use [b][ code ][/b] tags around your code snippets - it makes it much easier for us to read.  You can either put them in manually (easy!) or you can select your code and then click the [b]code[/b] button at the top of the editor (just as easy!).
+[color=GREY;inherited;display:block;margin-left:1em]Specifically - use **[ code ]** tags around your code snippets - it makes it much easier for us to read.  You can either put them in manually (easy!) or you can select your code and then click the **code** button at the top of the editor (just as easy!).
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
@@ -111,7 +111,7 @@ Describe yourself - your knowledge, experience, background
 Check your message before walking away
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]Use the [b]Preview[/b] feature, or at the very least scan over your message after you post it so you know it looks like you intended.  Common mistakes are forgetting to close a [ quote] tag and turning the whole message into a misquoted quote - or discovering the joy of the rampant javascript filter.
+[color=GREY;inherited;display:block;margin-left:1em]Use the **Preview** feature, or at the very least scan over your message after you post it so you know it looks like you intended.  Common mistakes are forgetting to close a [ quote] tag and turning the whole message into a misquoted quote - or discovering the joy of the rampant javascript filter.
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]

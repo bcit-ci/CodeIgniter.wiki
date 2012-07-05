@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [[File:turkish_210.zip|Version 2.1.0]] Translated by Mustafa NAVRUZ
 [[File:CI-RC-V202-Turkish_Lang_Pack.zip|Version Reactor 2.0.2]] translated by Mustafa NAVRUZ
@@ -10,7 +10,7 @@
 [[File:turkish_153_windows1254.zip|Version 1.5.3]] translated by M.Musa Ülker - musaulker (Note: Windows-1254 Encoded)
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 [url]http://codeigniter.gen.tr/user_guide[/url]
 [/quote]

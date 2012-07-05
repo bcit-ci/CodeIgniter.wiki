@@ -1,10 +1,10 @@
 I have extended the Output class to serve multiple versions of the same page to different types of users.
 
-[b]The problem[/b]: You need to cache a page, but it is not possible, because it differs for logged-in users and guests.
+**The problem**: You need to cache a page, but it is not possible, because it differs for logged-in users and guests.
 
-[b]The solution[/b]: If we store information about the user in $_SESSION array, we may well  cache the page, substituting the the user specific output such as name, number of unread messages, etc. with some tokens. Then, when we serve the cached page to the user, we substitute these tokens with values from the $_SESSION array.
+**The solution**: If we store information about the user in $_SESSION array, we may well  cache the page, substituting the the user specific output such as name, number of unread messages, etc. with some tokens. Then, when we serve the cached page to the user, we substitute these tokens with values from the $_SESSION array.
 
-[b]The implementation[/b]: Download the class ([[File:MY_Output.zip]]) and move it into the application/libraries directory. Now you need to add two configuration options to your application/config/config.php file:
+**The implementation**: Download the class ([[File:MY_Output.zip]]) and move it into the application/libraries directory. Now you need to add two configuration options to your application/config/config.php file:
 
 ```php
 

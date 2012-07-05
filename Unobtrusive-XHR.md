@@ -18,9 +18,9 @@ $this->load>view('action.json.php', $view_data);
 
 ```
 
-If a different extension than [b]json[/b] is required, it can optionally be configured in the file.
+If a different extension than **json** is required, it can optionally be configured in the file.
 
-[b]To use:[/b] Copy and Paste the code below and save it to ~/system/application/libraries/MY_Loader.php
+**To use:** Copy and Paste the code below and save it to ~/system/application/libraries/MY_Loader.php
 ```php
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');

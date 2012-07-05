@@ -30,7 +30,7 @@ Create a /pdo/ subdirectory, as in:
  CodeIgniter/system/database/drivers/pdo/ 
 ``` 
 
-Unzip pdo_sqlite_driver.zip into the new directory [b]/pdo/[/b].
+Unzip pdo_sqlite_driver.zip into the new directory **/pdo/**.
 
 Un-comment the PHP5 PDO database interface drivers in PHP.ini 
 ```php

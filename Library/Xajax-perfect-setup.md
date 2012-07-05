@@ -7,10 +7,10 @@ After trying to install Xajax newest version in CI and found a view articles her
 
 ### Installation
 
-[b]1.[/b]Download the latest version on [url=http://www.xajaxproject.org/]Xajax[/url].
-[b]2.[/b]After unzipping the downloaded folder, move all files and sub folders under folder [b]xajax_core/[/b] to [b]/application/libraries[/b]
-[b]3.[/b]Rename the file [b]xajax.inc.php[/b] to [b]xajax.php[/b] to look more like a codeigniter file.
-[b]4.[/b]Create the folder [b]/application/init[/b] and place a newly created that you should call: init_ajax.php
+**1.**Download the latest version on [url=http://www.xajaxproject.org/]Xajax[/url].
+**2.**After unzipping the downloaded folder, move all files and sub folders under folder **xajax_core/** to **/application/libraries**
+**3.**Rename the file **xajax.inc.php** to **xajax.php** to look more like a codeigniter file.
+**4.**Create the folder **/application/init** and place a newly created that you should call: init_ajax.php
 ```php
 //example of init_ajax file
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -25,8 +25,8 @@ $obj->ci_is_loaded[] = 'xajax';
 
 ?&gt;
 ```
-[b]5.[/b] Copy the folder [b]xajax_js/[/b] and all its contents to the main root folder of your web application ([em]example httpdocs/[/em]), and do not change the folder name.
-[b]6.[/b] OPTIONAL - If you are using mod_rewrite which was my case, add the xajax_js in your .htaccess rule to look something like this:
+**5.** Copy the folder **xajax_js/** and all its contents to the main root folder of your web application ([em]example httpdocs/[/em]), and do not change the folder name.
+**6.** OPTIONAL - If you are using mod_rewrite which was my case, add the xajax_js in your .htaccess rule to look something like this:
 ```php
 RewriteEngine on
 RewriteBase /
@@ -34,7 +34,7 @@ RewriteCond $1 !^(index\.php|img|css|public|tmp|download|javascript|rte|document
 RewriteRule ^(.*)$ /index.php/$1 [L] 
 ```
 
-[b]7.[/b] If you need to test it, create a controller testxajax and write this code inside```php
+**7.** If you need to test it, create a controller testxajax and write this code inside```php
 &lt;?php
 class Testxajax extends Controller
 {
@@ -67,7 +67,7 @@ class Testxajax extends Controller
 }
 ?&gt;
 ```
-[b]8.[/b] Then create a index file in the view folder and place this inside, in my case I place it under the template folder in my view folder.
+**8.** Then create a index file in the view folder and place this inside, in my case I place it under the template folder in my view folder.
 ```php
 &lt;html&gt;
 &lt;head&gt;
@@ -80,7 +80,7 @@ class Testxajax extends Controller
 &lt;/body&gt;
 &lt;/html&gt;
 ```     
-[b]9.[/b] And you are done you should be able to view a working example of xajax.
+**9.** And you are done you should be able to view a working example of xajax.
 
 ### Notes
 

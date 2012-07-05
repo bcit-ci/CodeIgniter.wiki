@@ -1,7 +1,7 @@
 By [url=http://codeigniter.com/forums/member/57801/]JoostV[/url]
 Forum thread [url=http://codeigniter.com/forums/viewthread/108264/]http://codeigniter.com/forums/viewthread/108264/[/url]
 
-[b]EDIT: most recent code is on Github: [url=https://github.com/accent-interactive/xml_writer]https://github.com/accent-interactive/xml_writer[/url][/b]
+**EDIT: most recent code is on Github: [url=https://github.com/accent-interactive/xml_writer]https://github.com/accent-interactive/xml_writer[/url]**
 
 This is a very easy to use XML writer library I developed to write XLM for communication with a Flash app. But it can be used to generate any well-formed XML document. Thought I’d share. Any comments welcome, of course smile
 
@@ -12,7 +12,7 @@ Basically, you can add two types of data:
 * nodes - nodes are children to a branch. You do not have to start and end a node, just add it.
 
 Example use: place this in your controller (of course you would normally collect the data from a database, making the code much cleaner than it is in this example)
-[b]CONTROLLER[/b]
+**CONTROLLER**
 ```php
 
 function write_xml() {
@@ -83,7 +83,7 @@ This will produce the following XML:
 </my_store>
 ```
 
-[b]EXTRA OPTIONS[/b]
+**EXTRA OPTIONS**
 Before you call initiate() you can set some XML settings if you wish:
 $xml->setRootName($string); // Set the value of the root tag for this XML. Defaults to 'root'
 $xml->setXmlVersion($string); // Set the value of the XMl version for this XML. Defaults to '1.0'
@@ -91,12 +91,12 @@ $xml->setCharSet($string); // Set the character set for this XML. Defaults to 'U
 $xml->setIndentStr($string); // Set indenting for every new node in this XML. Defaults to '&nbsp;&nbsp;&nbsp;&nbsp;'.
 $xml->setXsltFilePath($string); // Set the XSLT filepath for this XML. This should be an absolute URL. Defaults to '' (no XSL)
 
-[b]USE A VIEW[/b]
+**USE A VIEW**
 If you do not wish to print, but rather send the XML string to a view file:
 $data['xml'] = $xml->getXml();
 $this->load->view('xml_template', $data);
 
-[b]LIBRARY SOURCE CODE[/b]
+**LIBRARY SOURCE CODE**
 MY_Xml_writer.php
 ```php
 

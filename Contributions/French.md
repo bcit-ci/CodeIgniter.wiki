@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [url=https://github.com/tomcode/ci-french-language-set/zipball/v2.1.2]Version v2.1.2[/url] Version 2.1.2 same as Version 2.1.0
 [url=https://github.com/tomcode/ci-french-language-set/zipball/v2.1.1]Version v2.1.1[/url] Version 2.1.1 same as Version 2.1.0
@@ -16,7 +16,7 @@ Version 1.7.2 same as Version 1.7.1
 [url=http://tomcode.com/inside/codeigniter/zips/ci_v1.5_lang_french_corr.zip]Version 1.5.x[/url] translated by tomcode (Note: fixed one left accent in db_lang.php of metalking's version)
 
 
-[b]CodeIgniter language repository[/b]
+**CodeIgniter language repository**
 [quote]
 [url=https://github.com/tomcode/ci-french-language-set]github.com/tomcode/ci-french-language-set[/url] 
 [/quote]

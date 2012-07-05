@@ -8,7 +8,7 @@ I've reuse the form helper documentation for most of methods description, as the
 
 ### Object oriented
 
-The first big difference is that I've coded it as a class instead of a serie of function, because I prefer the object syntax even a views. So once you've loaded the helper, you've to instanciate a [b]Form[/b] object:
+The first big difference is that I've coded it as a class instead of a serie of function, because I prefer the object syntax even a views. So once you've loaded the helper, you've to instanciate a **Form** object:
 ```php
 
 $this->load->helper('objform');
@@ -23,7 +23,7 @@ The second big difference is that its methods don't have the double [i]list of p
 ### Changelog
 
 Dates are in iso format so no ambiguity ;-) (I'm french, my natural format is dd/mm/yyyy)
-20070227 - integrated [b]foxzgerald[/b]'s update for multiple selection on listbox
+20070227 - integrated **foxzgerald**'s update for multiple selection on listbox
 
 ### Methods list
 
@@ -33,7 +33,7 @@ Dates are in iso format so no ambiguity ;-) (I'm french, my natural format is dd
 ```php
 open($action, $post = true, $name = '', $id = false, $attributes = null, $append = true)
 ```
-Creates an opening form tag with a base URL [b]built from your config preferences[/b]. It will optionally let you choose between the get and post methods, and add attributes. The last three parameters are common to all element definition methods, see [b]The 3 magic parameters[/b] at the end for an explaination of their use.
+Creates an opening form tag with a base URL **built from your config preferences**. It will optionally let you choose between the get and post methods, and add attributes. The last three parameters are common to all element definition methods, see **The 3 magic parameters** at the end for an explaination of their use.
 
 #### open_multipart()
 
@@ -82,7 +82,7 @@ This method is identical in all respects to the text() method above except that 
 ```php
 textarea($name = '', $value = '', $id = false, $attributes = null, $append = true)
 ```
-[b]This method isn't finished yet, I'll edit the document when it's be done (the rows and cols should be accessible as parameters).[/b]
+**This method isn't finished yet, I'll edit the document when it's be done (the rows and cols should be accessible as parameters).**
 
 #### dropdown()
 
@@ -155,7 +155,7 @@ are computed, to make the life of the view coder easier.
 
 This parameter tells if an 'id' attribute must be set, and if so, it's value.
 
-If it's a string value, it will be use nearly 'as is' (see [b]The id prefix[/b] below). If it's a boolean and is false (the default), the attribute isn't set, if it's a boolean and is true, the id attribute will have the same value as the name attribute (nearly, see [b]The id prefix[/b]).
+If it's a string value, it will be use nearly 'as is' (see **The id prefix** below). If it's a boolean and is false (the default), the attribute isn't set, if it's a boolean and is true, the id attribute will have the same value as the name attribute (nearly, see **The id prefix**).
 
 Thus, putting and id attribute equals to the name one is as easy as specifying 'true' to the method.
 
@@ -664,7 +664,7 @@ class Form {
 ```
 ### A little modification for supporting multiple selection in listbox()
 
-[b]riri[/b]:[em]this section could be removed as I integrated your modification ;-)[/em]
+**riri**:[em]this section could be removed as I integrated your modification ;-)[/em]
 ```php
 // After modification ...
 // $default_selected_array will make option A and C to be selected as default.

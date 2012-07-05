@@ -2,7 +2,7 @@
 
 I have created a URL Redirecting service using CodeIgniter 1.7.1.  If you are interested in the source, let me know and I will post the controllers and models.
 
-The site is called [b]9source[/b].  The URL is [url=http://9src.com]http://9src.com[/url]
+The site is called **9source**.  The URL is [url=http://9src.com]http://9src.com[/url]
 
 It was actually very easy to create.  The hardest part was generating the short URL.  I had to come up with a way to create a unique identifier, and keep it short.  I came up with the idea of just starting the first one at 'a' (url of http://9src.com/a) and then "add" 1 to it each time.  URLs would end up looking like this:
 

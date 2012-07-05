@@ -1,11 +1,11 @@
 [[Category:Help]] | [[Category:Help::TipsAndTricks]] | [[Category:Help::Databases]] 
 
-Much complaints about not being able to extend the CI database class. In the docs it says this can't be done, but here is a simple solution that fits it all! [b]Don't believe it?, well read on..[/b]
+Much complaints about not being able to extend the CI database class. In the docs it says this can't be done, but here is a simple solution that fits it all! **Don't believe it?, well read on..**
  
 #### The solution comes in 3 simple steps:
 
  
-[b]1)[/b] Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
+**1)** Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
 ```php
 &lt;?php
 
@@ -17,7 +17,7 @@ class MY_Loader extends CI_Loader {
 
 ```
  
-[b]2)[/b] Add the following function to your MY_Loader class:
+**2)** Add the following function to your MY_Loader class:
 ```php
      /**
      * Database Loader
@@ -66,11 +66,11 @@ class MY_Loader extends CI_Loader {
     }
 ```
 
-[b]Please note[/b] if you are using CI 2.x.x then you need to comment out the last statement:- ```php
+**Please note** if you are using CI 2.x.x then you need to comment out the last statement:- ```php
 //$this->_ci_assign_to_models();
 ```
 
-[b]3)[/b] Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!). Put this file also in your applications libraries directory:
+**3)** Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!). Put this file also in your applications libraries directory:
 ```php
 &lt;?php
 
@@ -89,7 +89,7 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 ?&gt;
 ```
  
-[b]Congrats, now you can use your own db functions![/b]
+**Congrats, now you can use your own db functions!**
 Eg. get_first($table), the sample function from above, now fetches the first entry from your table:```php
 $this->db->get_first('sometable');
 ```

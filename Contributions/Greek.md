@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [url=/wiki/File:greek_v1_1.7.2.zip/]Version 1.7.2[/url] translated by Iraklis Mathiopoulos
 [/quote]
@@ -7,7 +7,7 @@
 [[File:greek_v2.0.2.1.zip]] [CI Version 2.0.2 - Language Revision 1] translated by osci
 [/quote]
 
-[b]Notes[/b]
+**Notes**
 Όλα τα αρχεία έχουν UTF-8 encoding.
 
 Μερικά λήμματα έχουν μείνει αμετάφραστα για λόγους κοινής λογικής: Η μετάφραση πρέπει να μας βοηθάει και όχι να προσπαθούμε να καταλάβουμε τη εννοεί ο ποιητής. Παραδείγματα είναι τα λήμματα IP,HTML,URL. Λήμματα στα οποία υπάρχει ελληνική μετάφραση η οποία δεν είναι δημοφιλής έχω προσθέσει και τον αγγλικός όρο σε παρένθεση. Πχ. Επιφόρτωση(upload) Διακομιστής(server) Μεταφόρτωση(Download).
@@ -20,7 +20,7 @@
 Με βάση τα αρχεία της έκδοσης 1.7.2 έγινε και η αναβάθμιση στην έκδοση 2.0.2
 Ισχύουν τα παραπάνω.
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

@@ -6,15 +6,15 @@ This article explains how to take away "index.php" from your CI application URLs
 
 You need to perform the following steps to get this working:
 
-[b]1. Create a .htaccess file to configure the rewrite engine[/b]
+**1. Create a .htaccess file to configure the rewrite engine**
 
-[b]2. Set $config['index_page'] to an empty string[/b]
+**2. Set $config['index_page'] to an empty string**
 
-[b]3. Make sure your apache uses the mod_rewrite module[/b]
+**3. Make sure your apache uses the mod_rewrite module**
 
-[b]4. Make sure apache is configured to accept needed .htaccess directives[/b]
+**4. Make sure apache is configured to accept needed .htaccess directives**
 
-[b]5. Restart apache and test[/b]
+**5. Restart apache and test**
 
 
 ### 1. Create your .htaccess file
@@ -142,7 +142,7 @@ AllowOverride FileInfo
 
 ```
 
-There might be other Options listed, just make sure you have [b]FollowSymLinks[/b] as well.
+There might be other Options listed, just make sure you have **FollowSymLinks** as well.
 
 Should you get a 500 Internal Server Error, try the following syntax:
 ```php
@@ -159,7 +159,7 @@ Allow from all
 ### 5. Restart apache and test your application
 
 
-[b]Works? Congratulations![/b]
+**Works? Congratulations!**
 
 Doesn't work? Ehrrr... well, do not give up; equip yourself with patience, double check all steps above and if it still does not work, post on the forum giving all details of your setup.
 

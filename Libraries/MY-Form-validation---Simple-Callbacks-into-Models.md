@@ -6,7 +6,7 @@ This code is from June 2009. It is as of now (December 2011) untested and unmant
 
 I recommend using a simpler solution that doesn't imply hacking any core file:
 
-[b]CI 2.1.0 form validation external callbacks via the newly available param (by skunkbad)[/b]
+**CI 2.1.0 form validation external callbacks via the newly available param (by skunkbad)**
 [url=http://codeigniter.com/forums/viewthread/205469/]http://codeigniter.com/forums/viewthread/205469/[/url]
 
 <br />
@@ -15,7 +15,7 @@ I recommend using a simpler solution that doesn't imply hacking any core file:
 
 The aim of this library is to allow a simple (simplistic!) way of storing Validation Callbacks into Models. With minimal modifications to the Form validation library and resembling as much as possible the CI conventions for validation rules.
 
-Once installed the library you will only need to append [b]_model[your_model_name][/b] to your callback name, where [b]your_model_name[/b] indicates the model which stores the callback function.
+Once installed the library you will only need to append **_model[your_model_name]** to your callback name, where **your_model_name** indicates the model which stores the callback function.
 
 If no model is specified, it is assumed that the callback resides in the requested Controller, as CodeIgniter Form validation library behaves by default.
 
@@ -25,12 +25,12 @@ If no model is specified, it is assumed that the callback resides in the request
 
 
 
-Let's say we want to assign the [b]_validate_authcode[/b] callback to the [b]authcode[/b] form field.
+Let's say we want to assign the **_validate_authcode** callback to the **authcode** form field.
 
 
 
-[b]callback__validate_authcode[/b]
-_validate_authcode callback is located in the requested [b]Controller[/b] (the default CI's callback behavior)
+**callback__validate_authcode**
+_validate_authcode callback is located in the requested **Controller** (the default CI's callback behavior)
 ```php
 
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode');
@@ -39,8 +39,8 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 
 
 
-[b]callback__validate_authcode_model[admin][/b]
-_validate_authcode callback is located in the [b]'admin' Model[/b]
+**callback__validate_authcode_model[admin]**
+_validate_authcode callback is located in the **'admin' Model**
 ```php
 
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode_model[admin]'); 
@@ -49,8 +49,8 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 
 
 
-[b]callback__validate_authcode_model[public][/b]
-_validate_authcode callback is located in the [b]'public' Model[/b]
+**callback__validate_authcode_model[public]**
+_validate_authcode callback is located in the **'public' Model**
 ```php
 
 $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__validate_authcode_model[public]'); 
@@ -71,10 +71,10 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 
 
 
-[b]NOTE:[/b] This is not the whole library source code. Use the downloadable version instead!
+**NOTE:** This is not the whole library source code. Use the downloadable version instead!
 
 
-[b]Snippet from MY_Form_validation.php[/b]
+**Snippet from MY_Form_validation.php**
 
 ```php
 
@@ -135,7 +135,7 @@ if ($callback === TRUE)
 ```
 
 
-[b]Snippet from CI's native Form_validation.php (Lines 580 - 606)[/b]
+**Snippet from CI's native Form_validation.php (Lines 580 - 606)**
 
 ```php
 

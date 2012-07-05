@@ -11,13 +11,13 @@ Paging Simplified is an alternative paging class that is easier to use than Code
 
 Links are in the format:
 
-http://mysite.com/controller/function/...[segments].../[b][id]:[page number][/b]/...[segments]...
+http://mysite.com/controller/function/...[segments].../**[id]:[page number]**/...[segments]...
 
-The segment containing the current page number can vary (there can be additional segments before or after). Paging Simplified will automatically parse the segments and find the id that you pass to the [b]Paging::init()[/b] function.
+The segment containing the current page number can vary (there can be additional segments before or after). Paging Simplified will automatically parse the segments and find the id that you pass to the **Paging::init()** function.
 
 Here's another example:
 
-http://mysite.com/controller/function/segment/[b]pg:5[/b]/segment/segment
+http://mysite.com/controller/function/segment/**pg:5**/segment/segment
 
 ## Example Controller Code
 
@@ -51,7 +51,7 @@ Paging Simplified will automatically use the tag configuration in your paginatio
 ## Installation
 
 
-Just copy/paste the following code and save it as [b]paging_pi.php[/b] in your [b]application/plugins[/b] folder. (I made this a plugin so I could us it as a static class rather than having it attached to [b]$this[/b].
+Just copy/paste the following code and save it as **paging_pi.php** in your **application/plugins** folder. (I made this a plugin so I could us it as a static class rather than having it attached to **$this**.
 
 ```php
 

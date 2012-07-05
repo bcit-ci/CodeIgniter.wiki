@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 
 From now on the language pack is available on [url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter]GitHub[/url], this is a direct download link to [url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/tarball/master]latest available translation[/url]. I will use tags to keep track of versions, and post them below.
 
@@ -22,7 +22,7 @@ From now on the language pack is available on [url=https://github.com/Coccodrill
 [[File:slovenian.zip|Version 1.7.2 (UTF8)]] translated by Coccodrillo
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

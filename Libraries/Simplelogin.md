@@ -7,7 +7,7 @@ CI Version: Tested with CodeIgniter 1.5.3 (should work with previous versions an
 Author: Anthony Graddy
 
 ************************
-[b]INTRODUCTION[/b]
+**INTRODUCTION**
 ************************
 Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help. Feel free to edit it in any way to suit your needs.
 
@@ -15,7 +15,7 @@ It is designed to help if you need it; otherwise, it stays out of your way.
 
 
 ************************
-[b]INSTALLATION[/b]
+**INSTALLATION**
 ************************
 
 To install, just copy Simplelogin.php to your application/libraries directory. You will need to load the database, session, and simplelogin libraries to run it (I recommend just autoloading them).
@@ -34,7 +34,7 @@ UNIQUE (
 
 
 ************************
-[b]METHODS[/b]
+**METHODS**
 ************************
 Simplelogin currently has four methods:
 login, logout, create, delete
@@ -54,7 +54,7 @@ if($this->session->userdata('logged_in')) {
 
 
 ************************
-[b]CONTROLLER EXAMPLES[/b]
+**CONTROLLER EXAMPLES**
 ************************
 
 example.php and example_obsession_version.php are simply controller examples of how to work with the library (you should never use controllers like this in a real project) - these files are examples and are not necessary. They assume that you are auto loading 'database', 'session', 'simplelogin'.
@@ -65,7 +65,7 @@ I highly recommend Oscar Bajner's [[OB Session]] library. If you would like to u
 
 
 ************************
-[b]FINAL NOTES[/b]
+**FINAL NOTES**
 ************************
 Since Simplelogin is released to the public domain, feel free to use it in any way you want. It is designed to be easily modified to work with your setup (for instance, you may want to add additional columns to your database or you may want to add error messages in the library itself).
 

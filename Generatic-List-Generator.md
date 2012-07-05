@@ -1,16 +1,16 @@
-[b]Title should be "Generic List Generator with templating"[/b]
+**Title should be "Generic List Generator with templating"**
 
 After having rewritten the same function for different controllers and only changing minor things within the function itself, I finally got round to creating a helperfunction that does the trick. This helper should be able to generate just about any list you might want, whether it be a UL, OL, <select>/<option>, table or a Script.aculo.us inPlaceCollectionEditor list.
 
-The helper is tested but not yet fully. I created a thread in the forums, and added [b][url=http://codeigniter.com/forums/viewreply/490938/]some more advanced examples in the 3rd post[/url][/b].
+The helper is tested but not yet fully. I created a thread in the forums, and added **[url=http://codeigniter.com/forums/viewreply/490938/]some more advanced examples in the 3rd post[/url]**.
 
 This helper contains one function:
-[b][i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)[/b]
+**[i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)**
 
-[b][i]array/object[/i] $resource[/b]
+**[i]array/object[/i] $resource**
 Takes either an array or an object and uses it as the data for its list, it can contain arrays which it will either accept as an associative array (to create a single entry with multiple parameters) or just multiple values to create a sublist which will be nested.
 
-[b][i]array[/i] $options[/b]
+**[i]array[/i] $options**
 Takes the following values:
 - [i]int[/i] level (defaults to 0)
 Keeps track of the level, the toplist gets 0 and a nested list gets 1, a list nested in the nested list gets 2, etc...
@@ -58,7 +58,7 @@ Will generate (without the spaces/linebreaks):
 ```
 
 
-[b]The contents of"generate_list_helper.php" (updated december 10, 1:49 GMT)[/b]
+**The contents of"generate_list_helper.php" (updated december 10, 1:49 GMT)**
 Bugfix (11/20): added a str_replace at the end that replaces any double added $option['link'], should be prevented but don't have the time to figure out a decent patch.
 Bugfix (12/10): moved the foreach loop for external functions within and outside classes, which now detects if the expected class is the current controller. Though it still wouldn't handle a class correctly for which the classname and the variablename within CI aren't the same. (for example: a library "Example" would be instantiated on $this->example)
 ```php

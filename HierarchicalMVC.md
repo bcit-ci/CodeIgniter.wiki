@@ -28,7 +28,7 @@ Another solution would be to use a dedicated page/controller that just outputs t
 ### Installing and Using HierarchicalMVC
 
 
-To install HierarchicalMVC, just add the HierarchicalMVC.php file provided below in [b]application/libraries[/b]
+To install HierarchicalMVC, just add the HierarchicalMVC.php file provided below in **application/libraries**
 To use the library, just load and call the controller with it's parametters as you would normally do in the browser url:
 ```php
 
@@ -38,7 +38,7 @@ $this->hierarchicalmvc->get_page('welcome');
 ```
 This line of code loads the contents of the default "welcome" controller that comes with CI at the position wher the line was called.
 
-[b]application/libraries/HierarchicalMVC.php[/b]
+**application/libraries/HierarchicalMVC.php**
 ```php
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');

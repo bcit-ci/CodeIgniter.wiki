@@ -3,7 +3,7 @@
 This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
 ### Source
 
-[b]application/init/init_tbswrapper.php[/b]
+**application/init/init_tbswrapper.php**
 ```php
 
 &lt;?php
@@ -21,7 +21,7 @@ $obj->ci_is_loaded[] = 'tbswrapper';
 ?&gt;
 ```
 
-[b]application/libraries/tbswrapper.php[/b]
+**application/libraries/tbswrapper.php**
 ```php
 
 &lt;?php
@@ -68,7 +68,7 @@ class Tbswrapper{
 ?&gt;
 ```
 
-Note: That was a php5 version of the wrapper. Here's the same thing in php4, still as the file [b]application/libraries/tbswrapper.php[/b]: 
+Note: That was a php5 version of the wrapper. Here's the same thing in php4, still as the file **application/libraries/tbswrapper.php**: 
 
 ```php
 &lt;?php
@@ -116,13 +116,13 @@ class Tbswrapper{
 ```
 
 
-Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in [b]application/libraries/[/b] folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
+Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in **application/libraries/** folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
 
 ### Usage
 
 
 Like any CI library, you can either autoload it:
-[b]configs/autoload.php[/b]
+**configs/autoload.php**
 ```php
 $autoload['libraries'] = array('tbswrapper');
 ```

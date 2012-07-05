@@ -1,6 +1,6 @@
 Don’t you just hate it, when you move from development server to production server that you have to change the $config[’base_url’] setting?
 
-Well I do. Because I do it a lot, specially when I’m demoing a web application, that’s why I added this code to the [b]config.php[/b]
+Well I do. Because I do it a lot, specially when I’m demoing a web application, that’s why I added this code to the **config.php**
 ```php
 
 $config['base_url'] = "http://".$_SERVER['HTTP_HOST'];

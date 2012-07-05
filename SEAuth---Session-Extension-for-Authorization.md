@@ -7,24 +7,24 @@ $this->session->logout();
 $this->session->auth($privilege_type_needed);
 ```
 
-[b]Login[/b] checks the user name and password, then loads the privileges in to the cookie. 
+**Login** checks the user name and password, then loads the privileges in to the cookie. 
 
-[b]Logout[/b] removes all privileges
+**Logout** removes all privileges
 
-[b]Auth[/b] checks to see if the user has that privilege.
+**Auth** checks to see if the user has that privilege.
 
 It has a config file called auth.php that needs the following:
-[quote][b]$user_table[/b] - The name of the database table to use for user lookup.
+[quote]**$user_table** - The name of the database table to use for user lookup.
 
-[b]$user_name[/b] - This is the record where the user name is stored.
+**$user_name** - This is the record where the user name is stored.
 
-[b]$password[/b] - This is the record where the user password is stored.
+**$password** - This is the record where the user password is stored.
 
-[b]$session_auth[/b] - This is the variable saved in the cookie that validates the user is logged in.
+**$session_auth** - This is the variable saved in the cookie that validates the user is logged in.
 
-[b]$privilege[/b] - This is an array of boolean records to indicate if the user has permission to access various types of content.[/quote]
+**$privilege** - This is an array of boolean records to indicate if the user has permission to access various types of content.[/quote]
 
-Here is a [b]SUPER[/b] simple login page:
+Here is a **SUPER** simple login page:
 ```php
       function login(){
       $data = array();
@@ -40,7 +40,7 @@ Here is a [b]SUPER[/b] simple login page:
 
 ```
 
-Here is a [b]SUPER[/b] simple logout page:
+Here is a **SUPER** simple logout page:
 ```php
       function logout(){
         $this->session->logout();
@@ -49,7 +49,7 @@ Here is a [b]SUPER[/b] simple logout page:
 
 ```
 
-Here is a [b]SUPER[/b] simple admin page (with session authorization):
+Here is a **SUPER** simple admin page (with session authorization):
 ```php
       function admin(){
         $user_is_admin = $this->session->auth('user_admin');
@@ -83,7 +83,7 @@ Install instructions:
 
 
 
-[b][u]/application/config/auth.php[/u][/b]
+**[u]/application/config/auth.php[/u]**
 ```php
 
 &lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
@@ -184,7 +184,7 @@ CREATE TABLE IF NOT EXISTS `auth` (
 
 
 
-[b][u]/application/libraries/My_Session.php[/u][/b]
+**[u]/application/libraries/My_Session.php[/u]**
 ```php
 
 &lt;?php

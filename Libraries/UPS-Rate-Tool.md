@@ -7,15 +7,15 @@ Blessings,
 Brian Gottier
 [url=http://brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
 
-[b]Features[/b]
+**Features**
 
 1) Request a single service rate, or leave empty to "shop" for rates.
 2) Uses cURL to make the request
 3) Uses php5's simpleXML format
 
-[b]Tested Environment[/b]
+**Tested Environment**
 
-1) [b]CodeIgniter 1.7.2[/b]
+1) **CodeIgniter 1.7.2**
 2) PHP versions greater than 5.2.0
 
 ```php
@@ -160,7 +160,7 @@ class United_parcel_service
 
 ```
 
-[b]Usage[/b]
+**Usage**
 
 ```php
 

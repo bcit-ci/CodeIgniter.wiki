@@ -52,8 +52,8 @@ $route['foo/(:any)'] = 'test/testFunc/$1';
 ...
 
 ```
-- Go to [b]http://www.example.com/index.php/test/redirect[/b]. Replace example.com with your server name
-- You should be redirected to [b]http://www.example.com/index.php/foo/bar[/b]
+- Go to **http://www.example.com/index.php/test/redirect**. Replace example.com with your server name
+- You should be redirected to **http://www.example.com/index.php/foo/bar**
 
 ## Download
 
@@ -61,7 +61,7 @@ $route['foo/(:any)'] = 'test/testFunc/$1';
 
 ## Changelog
 
-[b]2009.03.31[/b]  by AJ Heller <aj@drfloob.com>
+**2009.03.31**  by AJ Heller <aj@drfloob.com>
   Fixed a bug that did not handle unordered backreferences correctly (when $2 comes before $1, for example.  Bug reported by Johan André [url=http://codeigniter.com/forums/viewthread/80283/#552682]View original report[/url]
 
 ## Code

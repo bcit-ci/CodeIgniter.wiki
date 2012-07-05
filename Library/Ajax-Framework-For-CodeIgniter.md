@@ -7,9 +7,9 @@
 A very basic but powerful implementation of Ajax Framework that complements Codeigniter.
 
 New Download Location:
-[b]Download here[/b]
+**Download here**
 [quote]
-[b]Current Version[/b] AJAXFW_4CI_5.0-RC3.zip
+**Current Version** AJAXFW_4CI_5.0-RC3.zip
 [url]https://sourceforge.net/projects/cjax/files/CodeIgnater/[/url]
 [/quote]
 
@@ -28,7 +28,7 @@ http://yoursite.com/ajax.php?test/test
 
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
-[i][b]20+ [/b] [/i][b]Demos:[/b]
+[i]**20+ ** [/i]**Demos:**
 [quote][url]https://sourceforge.net/projects/cjax/files/Demos/[/url] [/quote] 
 
 [i]Usage of demos: [/i]just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
@@ -213,7 +213,7 @@ $ajax = ajax();
 
 
 
-[b]Important:[/b] 
+**Important:** 
 As of Cjax version 4.1RC1 you may instantiate Cjax as Follows:
 ```php
 $ajax = ajax();
@@ -271,7 +271,7 @@ Now that the ajax request has fired,  it will trigger method test() inside class
 
 We'll show a message in the screen, see below a list of messaging types.
 
-[b]Messaging API:[/b]
+**Messaging API:**
  * success
  * error
  * info
@@ -293,7 +293,7 @@ class controller_test extends CI_Controller {
 
 ```
 
-The word [b]Hello[/b] is passed through the ajax call parameter, and we make use of the ajax messaging api to display a success message in the middle screen. 
+The word **Hello** is passed through the ajax call parameter, and we make use of the ajax messaging api to display a success message in the middle screen. 
 
 Each message function is pre-configured to stay on the screen for three seconds, but you may change that with a second parameter, lets try 10 seconds:
 
@@ -372,7 +372,7 @@ $ajax->Exec&#40;'button_id', $ajax->form('ajax.php?form/submit','form_id'&#41;);
 
 <h2>Recursive Ajax Requests</h2>
 
-Using the same [b]Hello[/b] Application, we'll create recursive ajax requests, each 5 seconds.
+Using the same **Hello** Application, we'll create recursive ajax requests, each 5 seconds.
 
 
 ```php
@@ -434,12 +434,12 @@ You may also update any other inputs or elements using the method above.
 
 <h2>Overlays Lightbox</h2>
 
-[b]Watch Video Demonstration[/b]
+**Watch Video Demonstration**
 [quote]
 [url]http://www.youtube.com/watch?v=KCJkcLEK-X4[/url]
 [/quote]
 
-One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our [b]Hello[/b] Application and use it instead of the messaging.
+One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our **Hello** Application and use it instead of the messaging.
 
 <h3>Basic use of OverlayCotent()</h3>
 ```php
@@ -553,11 +553,11 @@ Put bluntly, with the Ajax Framework you can literally execute JavaScript from P
 
 There is available documentation for plugins, you may download plugin samples  here:
 
-[b]Download Advanced Plugin Example[/b] (5.0+)
+**Download Advanced Plugin Example** (5.0+)
 
 [url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.ExamplePlugin.API.zip[/url]
 
-[b]Download Basic Plugin Example[/b]  (5.0+)
+**Download Basic Plugin Example**  (5.0+)
 
 [url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.basic-plugin.zip[/url]
 
@@ -585,7 +585,7 @@ Plugins can be executed on page load, or within every ajax request.
 ```
 
 
-[b]Call your plugin[/b]
+**Call your plugin**
 
      
 ```php
@@ -604,7 +604,7 @@ Plugins can be executed on page load, or within every ajax request.
 ```
 
 
-[b]        Acess parameters in your JavaScript Plugin[/b]
+**        Acess parameters in your JavaScript Plugin**
 ```php
                     //cjax/plugins/YourPlugin.js
                     function YourPlugin(str, arr) {

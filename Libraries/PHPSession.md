@@ -9,7 +9,7 @@ This library also supports 'flash' variables, as described in [url=http://codeig
 ### FILES
 
 
-[b]application/init/init_phpsession.php[/b]
+**application/init/init_phpsession.php**
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -25,7 +25,7 @@ $obj->ci_is_loaded[] = 'phpsession';
 ?&gt; 
 ```
 
-[b]application/libraries/phpsession.php[/b]
+**application/libraries/phpsession.php**
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -118,7 +118,7 @@ var $_flash = array();
 
 Like any CI library, you can either autoload it:
 
-[b]configs/autoload.php[/b]
+**configs/autoload.php**
 
 For CI 1.4.x
 ```php

@@ -1,5 +1,5 @@
 [[Category:Wiki]]
-[color=red][b]We need to agree on the organization of the wiki, category names, and special subcategories.[/b][/color]
+[color=red]**We need to agree on the organization of the wiki, category names, and special subcategories.**[/color]
 
 Don't hesitate to help out or join the [url=http://codeigniter.com/forums/viewthread/82044/]discussion[/url].
 

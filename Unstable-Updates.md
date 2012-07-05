@@ -1,4 +1,4 @@
-[b] FAL XML configuration system PHP5 ONLY!!!! [/b]
+** FAL XML configuration system PHP5 ONLY!!!! **
 
 (Unstable until tested by developer)
 

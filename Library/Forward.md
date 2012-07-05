@@ -17,12 +17,12 @@ CodeIgniter 1.6.2
 ### Included files
 
 
-[b]Core[/b]
+**Core**
 codeigniter/CodeIgniter.php
 libraries/Controller.php
 libraries/URI.php
 
-[b]Example[/b]
+**Example**
 application/controllers/test.php
 application/controllers/welcome.php
 
@@ -42,6 +42,6 @@ many strings (for example "welcome", "index", "argument")
 an array with strings (array("welcome", "index", "argument"))
 
 Any of these examples will generate the same URI.
-The URI [b]will be[/b] routed using your custom route rules.
+The URI **will be** routed using your custom route rules.
 If any of the forwarded controllers is not found, a 404 error page will be displayed.
 Also, all loaded models and libraries will persist on the forwarded CI object.

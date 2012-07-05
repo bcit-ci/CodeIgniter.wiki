@@ -16,7 +16,7 @@ PHP 5
 ### Installation
 
 Create a MY_Controller.php, insert the class that follows and store it in
-[b]APPPATH/libraries/[/b] folder
+**APPPATH/libraries/** folder
 
 ### Download
 
@@ -392,7 +392,7 @@ class MY_Controller extends Controller {
 
 ```
 
-Create a file default.php insert the foolowing code and store it in [b]APPPATH/views/templates/[/b] folder:
+Create a file default.php insert the foolowing code and store it in **APPPATH/views/templates/** folder:
 ```php
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">

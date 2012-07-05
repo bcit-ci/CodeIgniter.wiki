@@ -1,6 +1,6 @@
 [[Category:Help::TipsAndTricks]]
 
-Trick for implement easily an Autocomplete Ajax. [b]This requires jQuery![/b]
+Trick for implement easily an Autocomplete Ajax. **This requires jQuery!**
 
 <b>Advantages!</b>
 

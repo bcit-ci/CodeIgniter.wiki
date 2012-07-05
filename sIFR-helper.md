@@ -1,7 +1,7 @@
 Here's my sIFR helper.
 
-1. Put "[b]sifr_helper.php[/b]" in "[b]helpers[/b]" folder.
-2. sifr's [b]Swf-fonts[/b], sifr's [b]css[/b], and sifr's [b]js[/b], as a default i put it in "&lt;?php echo base_url(); ?&gt;/statics/sifr/".
+1. Put "**sifr_helper.php**" in "**helpers**" folder.
+2. sifr's **Swf-fonts**, sifr's **css**, and sifr's **js**, as a default i put it in "&lt;?php echo base_url(); ?&gt;/statics/sifr/".
    - In your view put these lines.
 ```php
 
@@ -65,8 +65,8 @@ HERE ARE THE DEFAULT VALUES, AND YOU CAN PASS NEW VALUE BY THE ARRAY:
 
 ```
 
-[b]Download HERE[/b]
+**Download HERE**
     [url=http://codeigniter.com/wiki/File:sIFR_helper0.1.zip/][[File:sIFR_helper0.1.zip]][/url]
 
 Enjoy ..
-[b]Amr Numan Tamimi - brainythink[/b] :)
+**Amr Numan Tamimi - brainythink** :)

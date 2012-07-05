@@ -1,11 +1,11 @@
 [[Category:Config]] | [[Category:Config::Community]] | [[Category:Config::Cron]]
 
-This is a simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a [b]very easy[/b] and elegant solution for using CI controllers for cron jobs. It also supports [b]logging[/b].
+This is a simple bootstrapper file that you can use to directly run your CodeIgniter controllers from the commandline. It's a **very easy** and elegant solution for using CI controllers for cron jobs. It also supports **logging**.
 
 ## Installation
 
 
-1) Copy the code at the bottom of this code and save it in a file called [b]cron.php[/b] anywhere on your server (but not in the document root!).
+1) Copy the code at the bottom of this code and save it in a file called **cron.php** anywhere on your server (but not in the document root!).
 
 2) Set the CRON_CI_INDEX constant to the full absolute file/path of your CodeIgniter index.php file
 
@@ -44,7 +44,7 @@ You can use this file to call any controller function:
 ### Troubleshooting
 
 
-[b]"I get this error when I try to execute ./cron.php:"[/b]
+**"I get this error when I try to execute ./cron.php:"**
 ```php
 Invalid interpreter: /usr/bin/php^M
 ```
@@ -59,14 +59,14 @@ rm cron.old
 
 ```
 
-[b]cron.php bombs around line 111:[/b]
+**cron.php bombs around line 111:**
 ```php
 require(CRON_CI_INDEX);           // Main CI index.php file[/cron]
-This would only happen if you don't have the path to your application's main [b]index.php[/b] defined correctly at line 24:
+This would only happen if you don't have the path to your application's main **index.php** defined correctly at line 24:
 [code]define('CRON_CI_INDEX', '/var/www/vhosts/intranet/index.php');   // Your CodeIgniter main index.php file
 ```
 
-[b]"I don't get any errors or output and the script doesn't seem to run. What would cause this?"[/b]
+**"I don't get any errors or output and the script doesn't seem to run. What would cause this?"**
 Apparently some authentication libraries, such as Michael Wales' Erkana authentication library, cause this sort of behaviour (it's possible that any code that depends on sessions could cause this). Just use some conditional logic testing to see if the CRON constant is defined before auto-loading any authentication libraries.
 
 

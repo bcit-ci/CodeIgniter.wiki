@@ -8,9 +8,9 @@ Licensed under [url=http://www.gnu.org/licenses/lgpl.html/]GNU Lesser General Pu
 
 Please note that this class requires PHP 5.1.0 with SimpleXML and libxml and the cURL extension.
 
-[b]For more details, support, feature request or packaged downloads please see[/b] the [url=http://www.kromack.com/feedburner-library-for-php-and-codeigniter/]FeedBurner Library for PHP and CodeIgniter[/url] dedicated page on my blog.
+**For more details, support, feature request or packaged downloads please see** the [url=http://www.kromack.com/feedburner-library-for-php-and-codeigniter/]FeedBurner Library for PHP and CodeIgniter[/url] dedicated page on my blog.
 
-[b]FAQ[/b]
+**FAQ**
 
 - If a path related error occurs when enabling cache, please ensure to add the final trailing slash to $path (e.g. ./folder/sub-folder/final-folder/).
 
@@ -18,7 +18,7 @@ Please note that this class requires PHP 5.1.0 with SimpleXML and libxml and the
 
 
 
-[b]How to use :[/b]
+**How to use :**
 
 ```php
 
@@ -53,7 +53,7 @@ class Test extends Controller {
 ```
 
 
-[b]Library's code (system/application/libraries/Feedburner.php):[/b]
+**Library's code (system/application/libraries/Feedburner.php):**
 
 ```php
 

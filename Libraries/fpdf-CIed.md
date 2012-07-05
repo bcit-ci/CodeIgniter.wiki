@@ -1,6 +1,6 @@
 [[Category:Libraries::Community]]
 
-[b]Introduction[/b]
+**Introduction**
 With the fpdf library found on [url=http://fpdf.org/]fpdf.org[/url] there is a problem if you want to use it in a loop when you load it as a CI library.
 ```php
 
@@ -20,7 +20,7 @@ foreach($filenames as $key=>$filename)
 ```
 This will not have the desired output as the content for the both files will be: content 1. If you extend the fpdf library to add your own header with a logo you will get an error because the fpdf library unsets the image data once it's done with it.
 
-[b]The alteration[/b]
+**The alteration**
 The alteration is not more than moving the content of the FPDF function to an added initialize function. Which makes it possible to do this;
 ```php
 
@@ -47,7 +47,7 @@ $this->load->library('fpdf',array('P','mm','A4'));
 ```
 This is how libraries like the CI file upload work that is why i called the modified library fpdf CIed
 
-[b]download[/b]
+**download**
 [[File:fpdf.zip]]
 
 [[Category:Contributions::Libraries::Files]]

@@ -5,7 +5,7 @@
 
 See also: http://alessandrovermeulen.me/2009/04/16/extending-the-v-in-mvc/
 
-[b]Version: 0.10[/b]
+**Version: 0.10**
 
 In this article I'll explain why this snippet is a nice thing to have when developping large applications which need to present their data in different formats. (i.e. .xhtml; .rss/xml; .xml; .csv; .msg; etc...)
 

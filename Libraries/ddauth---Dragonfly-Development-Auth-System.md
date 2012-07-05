@@ -11,16 +11,16 @@ The core security principles were inspired by [url=http://cookies.lcs.mit.edu/pu
 
 ### Goals
 
-[b]1) Unobtrusive to Model[/b]
+**1) Unobtrusive to Model**
   * Does not require any Model interaction whatsoever
   * Makes only the following assumptions about what is needed to authenticate a "user":
     - A username
     - A password
     - A user identifier (could be username!)
-[b]2) Unobtrusive to Controller[/b]
+**2) Unobtrusive to Controller**
   * Only requires one call from the Controller to start
   * Only requires one method be implemented by the Controller
-[b]3) Must work in absence of cookies[/b]
+**3) Must work in absence of cookies**
   * Falls back to finding authentication information from GET or POST params
 
 ### What doesn't ddauth do?

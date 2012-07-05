@@ -11,7 +11,7 @@ this very useful tool is your Image Manager. It is possible to upload, view, edi
 
 Using it in Code Igniter is very easy, but it is necessary to edit some lines of the code of the original tool.
 
-[b]First[/b], download the code from [url=http://xinha.python-hosting.com/]Xinha web site[/url] and copy the xinha folder in the root of Code Igniter, as
+**First**, download the code from [url=http://xinha.python-hosting.com/]Xinha web site[/url] and copy the xinha folder in the root of Code Igniter, as
 
 ```php
 htdocs
@@ -22,7 +22,7 @@ htdocs
     |-------- etc
 ```
 
-[b]Second[/b], you need to create the plugin code as
+**Second**, you need to create the plugin code as
 
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');

@@ -1,7 +1,7 @@
 Extends the functionality of the CI_Log class by allowing users to choose which threshold levels they want to log, rather than logging all the way up to the given threshold value.
 
 
-[b]Usage[/b]
+**Usage**
 
 
 Create a file named Log.php in application/libraries/ and paste the script below into it:
@@ -161,7 +161,7 @@ $config['log_threshold'] = array(3);
 ```
 
 
-[b]Note:[/b] If you wish to retain the original functionality of the $config['log_threshold'] variable, simply pass an integer as the value:
+**Note:** If you wish to retain the original functionality of the $config['log_threshold'] variable, simply pass an integer as the value:
 
 
 ```php

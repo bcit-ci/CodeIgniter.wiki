@@ -33,8 +33,8 @@ This library includes pretty much all of the most common functions - I may inclu
 You can create these types of nodes with the library:
 
 -- Standard XML elements
--- Element text (must be appended [b]TO[/b] an element)
--- Element attributes (must be appended [b]TO[/b] an element)
+-- Element text (must be appended **TO** an element)
+-- Element attributes (must be appended **TO** an element)
 -- XML comments &lt;!-- comment --&gt;
 -- CDATA sections [[CDATA[
 -- Transforms with XSLT and optional parameters
@@ -71,7 +71,7 @@ For root elements (to be valid XML you must have a root element!):
 $root = $this->domlib->domRoot('root', $doc);
 [/CODE]
 
-The first parameter sets the name of the element, and the second parameter appends the root element to the DOMDocument; the third parameter sets the [b]value[/b] of the element.
+The first parameter sets the name of the element, and the second parameter appends the root element to the DOMDocument; the third parameter sets the **value** of the element.
 
 For regular elements you would do this:
 

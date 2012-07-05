@@ -1,6 +1,6 @@
 [[Category:Libraries]]
 
-[b]Code Igniter Richmail Library version 0.1[/b]
+**Code Igniter Richmail Library version 0.1**
 
 By Jan Willem Penterman <jw@shapers.nl> (Genoil on codeigniter.com)
 September 29, 2006
@@ -8,19 +8,19 @@ September 29, 2006
 Version 0.1 - [[File:richmail-0.1.zip]]
 Version 0.2 - [[File:MY_Email.zip]] (Updated for Code Igniter 1.5.3)
 
-[b]Features:[/b]
+**Features:**
 
 This library extends the Email library, adding the following functions:
 
 * parse message body for images and add them as inline attachments
 * caches base64 encoded attachments for better performance
 
-[b]Installation:[/b]
+**Installation:**
 
 The directories inside this archive should look familiar enough to you to know
 where to put the files...
 
-[b]Usage example:[/b]
+**Usage example:**
 ```php
 
 ;
@@ -46,7 +46,7 @@ $this->richmail->send();
 
 ```
 
-[b]Notes:[/b]
+**Notes:**
 
 * Currently, only HTML image references are supported, no CSS. This is  
   because inline CSS background images aren't supported very well in HTML

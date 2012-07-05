@@ -1,6 +1,6 @@
 [[Category:Core::Deprecated]]
 
-[b]Note:[/b] This patch has been removed in favour of using [[ConfigLoadPatch]]
+**Note:** This patch has been removed in favour of using [[ConfigLoadPatch]]
 
 ### Migrating
 

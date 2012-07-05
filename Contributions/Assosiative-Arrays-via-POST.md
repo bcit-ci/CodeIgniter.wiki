@@ -17,7 +17,7 @@ I've written a small sample controller which illustrates everything for you, jus
 
 Don't be silly and try the sample controller before installing the modified libraries as it won't work :P
 
-Create a new controller file and call it [b]test.php[/b]
+Create a new controller file and call it **test.php**
 fill the following codes:
 
 ```php
@@ -107,7 +107,7 @@ class test extends controller{
 ## Attention!
 
 
-[b]after applying this contribution you have to note some changes:[/b]
+**after applying this contribution you have to note some changes:**
 
 1- due to the fact that we can't use brackets [ ] into a class variable, we can't access $this->validation->mycheckbox[element1]_error anymore to print the field error, so use $this->validation->error('mycheckbox[element1]') instead.
 
@@ -122,13 +122,13 @@ class test extends controller{
 all you need is to create two files under your "application/libraries" folder,
 and name them:
 
-[b]MY_Input.php[/b]
-[b]MY_Validation.php[/b]
+**MY_Input.php**
+**MY_Validation.php**
 
 
 fill the following codes:
 
-[b]MY_Input.php Codes[/b]
+**MY_Input.php Codes**
 ```php
 
 &lt;?php
@@ -347,7 +347,7 @@ class MY_Input extends CI_Input{
 
 
 
-[b]MY_Validation.php[/b]
+**MY_Validation.php**
 ```php
 
 &lt;?php
@@ -666,7 +666,7 @@ var $_value = array();
 ```
 
 
-[b]Congratulations, now you are able to access, validate and redefine assosiative arrays elements with no limits![/b]
+**Congratulations, now you are able to access, validate and redefine assosiative arrays elements with no limits!**
 
 
 [[Category:Contributions::Libraries::Miscallenous]]

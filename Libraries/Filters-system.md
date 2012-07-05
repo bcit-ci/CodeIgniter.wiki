@@ -1,7 +1,7 @@
 ###  Introduction 
 
 
-Filters allow you to execute code before, after or 'around' a controller; modifing a controllers execution path [b] without modifying the controller itself [/b]. Filters permit customization of an application to specific deployment requirements using CI hooks.
+Filters allow you to execute code before, after or 'around' a controller; modifing a controllers execution path ** without modifying the controller itself **. Filters permit customization of an application to specific deployment requirements using CI hooks.
 
 The filters system is similar to servlet filters in Java or filters in Rails. A filter is a class that is called right before calling the controller method and / or just after returning back from the controller.
 
@@ -27,11 +27,11 @@ Filter is the base class for user defined filters. You should extend it to imple
 ###  Naming conventions 
 
 
-[b]Filter name[/b] used in config file should be written in lowercase. Examples: auth, xss_remove, force_login
+**Filter name** used in config file should be written in lowercase. Examples: auth, xss_remove, force_login
 
-[b]Filter class name[/b] - the same like filter name, but first letter uppercase and with _filter suffix appended. Examples: Auth_filter, Xss_remove_filter, Force_login_filter
+**Filter class name** - the same like filter name, but first letter uppercase and with _filter suffix appended. Examples: Auth_filter, Xss_remove_filter, Force_login_filter
 
-[b]Filter class file name[/b] - the same like filter name with .php suffix. File should be located in system/application/filters/. Examples: auth.php, xss_remove.php, force_login.php
+**Filter class file name** - the same like filter name with .php suffix. File should be located in system/application/filters/. Examples: auth.php, xss_remove.php, force_login.php
 
 
 ###  How it works 
@@ -45,7 +45,7 @@ If slashes are used in the filter name, Pipe will search for the filter in the g
 
 Each filter can define one or both filtering methods - before() and after(). The before() method is executed just before calling controller action (and before scaffolding code). The after() method is executed right after finishing controller action (but before displaying any output)
 
-Note that if you use redirect() in the controller action or in the before() filter method, the after() method will [b] NOT [/b] be called.
+Note that if you use redirect() in the controller action or in the before() filter method, the after() method will ** NOT ** be called.
 
 
 ###  Request execution flow 
@@ -229,7 +229,7 @@ class Test_filter extends Filter {
 
 I've found a bug on the way filters are applied, [url=http://codeigniter.com/forums/viewthread/54842/]discussion[/url] is over here.
 
-[b]Temporary fix:[/b] [url]http://codeigniter.com/forums/viewthread/46009/P30/#270877[/url]
+**Temporary fix:** [url]http://codeigniter.com/forums/viewthread/46009/P30/#270877[/url]
 
 
 ###  Files 

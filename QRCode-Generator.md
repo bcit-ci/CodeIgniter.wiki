@@ -1,4 +1,4 @@
-[b]INTRODUCTION[/b]
+**INTRODUCTION**
 This is a port of the QRcode image PHP scripts  version 0.50g, by [url=http://www.swetake.com/]Y.Swetake[/url] (Japanese page). The code itself is pretty much untouched from his original version, I simply converted it into a CodeIgniter helper file. The zip file below contains all of the original read-me files as well as his original source file.
 
 [i]Note: this file is now hosted on my personal site: [url]http://bobsawyer.com/files/qr_image_helper.zip[/url][/i]
@@ -12,13 +12,13 @@ Here's a typical QRCode image. If you have a QRCode reader already installed on 
 For more information on QRCode images and what you can do with them, check out [url]http://semapedia.org/[/url] and [url]http://p8t.ch/[/url] for some cool examples.
 
 
-[b]INSTRUCTIONS:[/b]
+**INSTRUCTIONS:**
 1. Download the .zip file below and open it.
-2. Place the [em]qr_img_helper.php[/em] file into your [b]/system/helpers/[/b] directory.
-3. Put the [b]/data[/b] and [b]/image[/b] directories somewhere and make a note of their location. I suggest putting them in your [b]/system/libraries/[/b] directory.
+2. Place the [em]qr_img_helper.php[/em] file into your **/system/helpers/** directory.
+3. Put the **/data** and **/image** directories somewhere and make a note of their location. I suggest putting them in your **/system/libraries/** directory.
 
 
-[b]SETTING UP THE CONFIGS[/b]
+**SETTING UP THE CONFIGS**
 Either create a new config file for the qrcode configs or add them to
 your existing config.php file.
 
@@ -50,7 +50,7 @@ $config['qrcode_save_path']     = '/path/to/your/home/images/qrs/';
 ```
 
 
-[b]SETTING UP THE CONTROLLER[/b]
+**SETTING UP THE CONTROLLER**
 In the controller that you'll be using to generate the QRCode image, you'll need to create an array to pass the data to the helper function:
 
 ```php
@@ -70,18 +70,18 @@ $qrdata = array(
 
 The variables represented above are:
 
-[b]d[/b] = URL encoded data - whatever you want to encode into the image.
-[b]e[/b] = ECC level: L, M, Q, H (default M)
-[b]s[/b] = module size: 4-16 (default PNG:4, JPEG:8)
-[b]v[/b] = version: 1-40 or Auto (default: Auto)
-[b]t[/b] = image type: J = jpeg image, P = PNG image
+**d** = URL encoded data - whatever you want to encode into the image.
+**e** = ECC level: L, M, Q, H (default M)
+**s** = module size: 4-16 (default PNG:4, JPEG:8)
+**v** = version: 1-40 or Auto (default: Auto)
+**t** = image type: J = jpeg image, P = PNG image
 
 In addition, there are structured append items m of n that are experimental:
 
-[b]n[/b] = structure append n (2-16)
-[b]m[/b] = structure append m (1-16)
-[b]p[/b] = parity
-[b]o[/b] = original data (URL encoded data)  for calculating parity
+**n** = structure append n (2-16)
+**m** = structure append m (1-16)
+**p** = parity
+**o** = original data (URL encoded data)  for calculating parity
 
 Once your array is set, simply pass it to the [em]qrencode()[/em] function:
 
@@ -118,15 +118,15 @@ Which of course allows you to do this:
 ```
 
 
-[b]GET THE FILE[/b]
+**GET THE FILE**
 Download the archive: [url]http://bobsawyer.com/files/qr_image_helper.zip[/url]
 
 
-[b]VERSION HISTORY[/b]
+**VERSION HISTORY**
 Version 1.0: 03 December 2008
 
 
-[b]TECHNICAL SUPPORT[/b]
+**TECHNICAL SUPPORT**
 Bear in mind that I did not write the QRCode generator itself, I merely ported it to CI, and can only support it to that extent. In other words, if you have problems with the generator itself, please contact the original author. If you have problems setting up or using this helper within your CI project, I can probably help with that. For any questions or problems with this helper file, visit the [url=http://codeigniter.com/forums/viewthread/98807/]official support forum thread[/url] and I'll do my best to assist.
 
 Cheers,

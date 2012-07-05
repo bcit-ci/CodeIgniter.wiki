@@ -26,7 +26,7 @@ $form[2]['Template'] = '&lt;input type="text" name="Template" /&gt;';
 ```
 
 This will create the form and the table:
-[em][b]Note[/b] the two 'not intended' lines, that is all it takes to wrap the table.[/em]
+[em]**Note** the two 'not intended' lines, that is all it takes to wrap the table.[/em]
 ```php
 function addPage()
 {
@@ -44,7 +44,7 @@ $data .= $this->table->form_table($form);
 ```
 ### Source
 
-[b]/system/application/libraries/MY_Table.php[/b]
+**/system/application/libraries/MY_Table.php**
 ```php
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 

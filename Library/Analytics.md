@@ -23,7 +23,7 @@ $report = array
     
 echo $analytics->report ( $report );//    output is XML[/pre]
 
-In the above example we're fetching the dashboard. There are other report types such as [b]Visits, UniqueVisitors, Resolutions, content.TopContent, Keywords, ReferringSources, TrafficSources, Speeds[/b] and many others.
+In the above example we're fetching the dashboard. There are other report types such as **Visits, UniqueVisitors, Resolutions, content.TopContent, Keywords, ReferringSources, TrafficSources, Speeds** and many others.
 
 [[File:wb_analytics1.zip]]
 

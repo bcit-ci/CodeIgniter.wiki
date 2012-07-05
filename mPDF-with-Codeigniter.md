@@ -4,13 +4,13 @@ and other way...
 
 now i can add mPDF to Codeigniter 1.7..
 
-[b]Step 1[/b]
+**Step 1**
 download [url=http://mpdf.bpm1.com/download]mPDF[/url] first..
-[b]Step 2[/b]
+**Step 2**
 extract that file..
 i rename it to mpdf..
 and place outside or inside of your CI application
-[b]Step 3[/b]
+**Step 3**
 copy mpdf/mpdf.php to CI library..
 and Open mpdf.php to change some row...
 
@@ -24,7 +24,7 @@ Change:
 if (!defined('_MPDF_PATH')) define('_MPDF_PATH','mpdf/');
 ```
 i place mpdf outside of my CI application
-[b]Step 4[/b]
+**Step 4**
 that is ready to use..
 in Controller
 ```php
@@ -34,9 +34,9 @@ $this->mpdf->WriteHTML('<p>Hello There</p>');
 $this->mpdf->Output();
 
 ```
-[b]Step 5[/b]
+**Step 5**
 Enjoy ^_^
 
 Thanks... 
 
-[b][color=black]dezafu[/color].[color=red]redline[/color][/b]
+**[color=black]dezafu[/color].[color=red]redline[/color]**

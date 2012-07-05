@@ -8,13 +8,13 @@ I've fixed them and adjusted the constructor to enable it, reading a params arra
 You can download it here:
 [[File:Spreadsheet_Excel_Reader.zip]]
 
-[b]1. Save the Spreadsheet_Excel_Reader.php from downloaded archive to[/b]
+**1. Save the Spreadsheet_Excel_Reader.php from downloaded archive to**
 ./system/application/libraries/
 
-[b]2. change error_reporting in your index.php to[/b]
+**2. change error_reporting in your index.php to**
 error_reporting(E_ALL ^ E_NOTICE);
 
-[b]3. Add this to you Controller[/b]
+**3. Add this to you Controller**
 
 $pathToFile = 'anyPath';
 $params = array('file' => $pathToFile, 'store_extended_info' => true,'outputEncoding' => '');
@@ -23,5 +23,5 @@ $this->load->library('Spreadsheet_Excel_Reader', $params);
 $data['xlsFile'] = $this->spreadsheet_excel_reader->dump(true, true);
 $this->load->view('yourView', $data);
 
-[b]4. and this to your View[/b]
+**4. and this to your View**
 &lt;?php echo $xlsFile; ?&gt;

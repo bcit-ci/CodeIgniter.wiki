@@ -10,7 +10,7 @@ You can create message groups, for instance, if you have a feedback form and a n
 
 You can set an HTML wrapper around the messages, this is useful if you want to use css and javascript to show the messages overtop of your content.
 
-[b]v2.1[/b]
+**v2.1**
 Added the ability to get an array of messages, in case you don't want to echo them.
 
 ### Requirements:

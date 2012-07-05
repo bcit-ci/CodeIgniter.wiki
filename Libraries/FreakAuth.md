@@ -5,7 +5,7 @@ Well guys, after long... here we go!
 ## CURRENT RELEASED VERSION: [url=http://www.4webby.com/freakauth/downloads.html]FreakAuth_light_1.1 - 2007-07-17[/url]
 
 
-I released [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testing.
+I released **FreakAuth_light** for all of you to enjoy (hopefully) and testing.
 
 - [url=http://www.4webby.com/freakauth/]official website & downloads[/url]
 
@@ -13,7 +13,7 @@ I released [b]FreakAuth_light[/b] for all of you to enjoy (hopefully) and testin
 
 - [url=http://codeigniter.com/forums/viewthread/56647/]official forum[/url]!
 
-I also included a kinda [b]installation-checkin[/b] in the release, so that you can make sure everything is set ok for FreakAuth_light to work, and work safely!
+I also included a kinda **installation-checkin** in the release, so that you can make sure everything is set ok for FreakAuth_light to work, and work safely!
 
 This release will be suitable for not extremely complex applications, where you will need to distinguish among:
 - superadmin (full control of the API)
@@ -24,7 +24,7 @@ This release will be suitable for not extremely complex applications, where you 
 ## FreakAuth_light includes:
 
 --------------------------------------------
-[b]FRONTEND [/b]
+**FRONTEND **
 
 --------------------------------------------
 - login/logout
@@ -33,7 +33,7 @@ This release will be suitable for not extremely complex applications, where you 
 - change password
 - simple ACL with custom roles/permissions
 ---------------------------------------------
-[b]ADMINISTRATION BACKEND[/b]
+**ADMINISTRATION BACKEND**
 
 ---------------------------------------------
 - list/detail/add/edit/del admins
@@ -42,10 +42,10 @@ This release will be suitable for not extremely complex applications, where you 
 - a kinda advanced CRUD that let's you have custome user profile fields + validation rules in backend
 
 ---------------------------------------------
-[b]EXTRAS[/b]
+**EXTRAS**
 
 ---------------------------------------------
-=> the applications uses nice [b]dynamic flash messages[/b]!!
+=> the applications uses nice **dynamic flash messages**!!
 
 Let’s say that FreakAuth_light is much better in terms of performance than Auth that just for a login runs 9 queries!
 And, more important, more secure!

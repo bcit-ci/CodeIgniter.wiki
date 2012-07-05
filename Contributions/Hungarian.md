@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 
 [quote]
 [[File:hungarian-1.7.1.zip|Version 1.7.1]] translated by Edmond
@@ -11,7 +11,7 @@
 [[File:hungarian163.zip|Version 1.6.3]] translated by Thoer
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

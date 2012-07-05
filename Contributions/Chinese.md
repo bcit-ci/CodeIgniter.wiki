@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [[File:chinese_traditional_1.7.2.zip]] Chinese Traditional translated by achi
 Version 1.7.1 Chinese Traditional translated by achi
@@ -7,7 +7,7 @@ Version 1.7.0 Chinese Traditional translated by achi
 [url=http://my.opera.com/yarco/homes/blog/chinese.tar.gz]Version 1.3.3[/url] translated by yarco
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 [url=http://codeigniter.org.cn/user_guide]http://codeigniter.org.cn/user_guide[/url] CodeIgniter Chinese User Guide
 [/quote]

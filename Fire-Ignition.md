@@ -29,13 +29,13 @@ $this->firephp->log('ding');
 ### Included files
 
 
-[b]Core[/b]
+**Core**
 
 /system/application/config/fireignition.php - Config value (fireignition_enabled) to enable/disable
 /system/application/libraries/Firephp_fake.php - FirePHP Fake Library to disallow the library and mantain interface
 /system/application/libraries/MY_Controller.php - Controller extension
 
-[b]Example[/b]
+**Example**
 
 /system/application/controllers/welcome.php - How to use
 

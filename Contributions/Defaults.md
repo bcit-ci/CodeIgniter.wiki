@@ -1,7 +1,7 @@
-[b]Introduction[/b]
+**Introduction**
 A while ago i was wild about [url=http://codeigniter.com/forums/viewthread/80439/]customizing codeigniter.php[/url] but it's possible to do this with hooks too and this is where the defaults library comes in
 
-[b]The code[/b]
+**The code**
 
 config/defaults.php :
 ```php
@@ -100,7 +100,7 @@ class Defaults
 
 ```
 
-[b]Installation[/b]
+**Installation**
 _ config/config.php setting enable_hooks to true
 _ config/hooks.php
 ```php
@@ -117,7 +117,7 @@ $hook['post_controller'] = array('class'    => 'Defaults',
 
 ```
 
-[b]Usage[/b]
+**Usage**
 If you use the config file as it is you can create following file structure
 
 application

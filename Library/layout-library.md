@@ -4,7 +4,7 @@
 This is a cake-like layout/view system... 
 
 ### Source
-[b]/application/libraries/Layout.php[/b]
+**/application/libraries/Layout.php**
 ```php
 &lt;?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -52,13 +52,13 @@ You can use it in two ways. First and obvious is to place the following line in 
 ```php
 $this->load->library('layout', 'layout_main');
 ```
-The second is by enabling codeIgniter to autoload the library by editing [b]/application/config/autoload.php[/b]```php
+The second is by enabling codeIgniter to autoload the library by editing **/application/config/autoload.php**```php
 $autoload['libraries'] = array('layout');
 ```After you do either of the above, and the library is loaded, in your controller you may do this: ```php
 $this->layout->view('/shop/view_cart', $data);
 ```
 [h4]Master layout[/h2]
-[b]/application/views/layout_main.php[/b]
+**/application/views/layout_main.php**
 Your view file must use $content_for_layout. For example:```php
 &lt;html&gt;
 &lt;head&gt;

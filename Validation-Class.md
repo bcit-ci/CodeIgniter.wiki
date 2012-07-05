@@ -13,9 +13,9 @@ I have a small fix to make validation class more flexible.
 In this case validation class is not really helpful as we can declare as a rule 
 just field in the first level array. What if you want to have n level array ?
 
-[b]TO DO:[/b]
+**TO DO:**
 
-[b]1.[/b] Add just after : 
+**1.** Add just after : 
 
 ```php
 
@@ -33,13 +33,13 @@ var $_inputdata            = array();
 ```
 
 
-[b]2.[/b] Replace all $_POST vars to : (ctrl+h)
+**2.** Replace all $_POST vars to : (ctrl+h)
 ```php
 $this->_inputdata
 ```
 
 
-[b]3.[/b] You need to add this function into Validation library : (system/libraries/Validation.php)
+**3.** You need to add this function into Validation library : (system/libraries/Validation.php)
 
 ```php
 
@@ -61,7 +61,7 @@ $this->_inputdata
 ``` 
 
 
-[b]4.[/b] in [i]set_rules()[/i] function add one line just before foreach :
+**4.** in [i]set_rules()[/i] function add one line just before foreach :
 
 ```php
 
@@ -85,7 +85,7 @@ $this->_inputdata
 
 ```
 
-[b]Sample : [/b]
+**Sample : **
 
 ```php
 

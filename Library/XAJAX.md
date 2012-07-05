@@ -1,7 +1,7 @@
 [[Category:Library::AJAX]]
 
 
-[b]Nov 6, 2007.  For updated references:[/b]
+**Nov 6, 2007.  For updated references:**
 See forum topic: [url=http://codeigniter.com/forums/viewthread/59808/]Xajax 0.5.3 in Code Igniter 1.5.4[/url]
 Wiki Entry: [[Xajax perfect setup]]
 
@@ -31,7 +31,7 @@ $obj->ci_is_loaded[] = 'xajax';
 
 You also need to put xajax.js somewhere web-accessable, I used a top-level folder called "/js". You'll need to reference this file when called xajax::getjavascript()
 
-[b]Note: if you want to put this in your core codeigniter libraries path (ie, system/libraries and system/init), you should change [em]APPPATH[/em] to [em]BASEPATH[/em] in the above code.[/b]
+**Note: if you want to put this in your core codeigniter libraries path (ie, system/libraries and system/init), you should change [em]APPPATH[/em] to [em]BASEPATH[/em] in the above code.**
 
 ### Example of use
 
@@ -116,6 +116,6 @@ Class Testajax Extends Controller
 
 ```
 
-[b]Couple of caveats:[/b]
+**Couple of caveats:**
 
 You have to define the function before you call xajax->registerFunction(), and you have to register all the functions before calling xajax->processRequests(). I was hoping to build processRequests into the init file, but unfortunately it wasn’t possible.

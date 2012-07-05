@@ -13,11 +13,11 @@ Code Igniter comes with various libraries that you can use on-demand. You can al
 ```
 $this->load->library('samplelib');
 ```
-CI first checks to see if a [b]method[/b] is defined for loading that library. In this case, it will look for a method called _init_samplelib() within your application controller (although this isn't documented in the User Guide yet).
+CI first checks to see if a **method** is defined for loading that library. In this case, it will look for a method called _init_samplelib() within your application controller (although this isn't documented in the User Guide yet).
 
-If it doesn't find that, it will search for a [b]file[/b] within application/init called "init_samplelib" (with EXT as the extension).
+If it doesn't find that, it will search for a **file** within application/init called "init_samplelib" (with EXT as the extension).
 
-The advantage of both of these techniques is that you can then load a library with [i]any name that you desire[/i]. Why is this cool? Because it simplifies [b]version management[/b].
+The advantage of both of these techniques is that you can then load a library with [i]any name that you desire[/i]. Why is this cool? Because it simplifies **version management**.
 
 With a growing community and access to new tools for distributing add-ons for Code Igniter, versioning is going to become really important.
 

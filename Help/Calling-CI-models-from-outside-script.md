@@ -4,20 +4,20 @@ Sometimes you need to access ci models from other PHP scripts. The problem is th
 A potential use for this is making amfphp use your models for services. Especially with the new amfphp, this is really neat since you don't need a table describing each function so it's all automatic. 
 
 [QUOTE]
-[b]EDIT:[/b] (added by Hickeroar)  If you are using $this->load->database() (or loading any other library for that matter) in your model and it's not working, try putting that library into the autoload.php file in the system/application/config folder.  
+**EDIT:** (added by Hickeroar)  If you are using $this->load->database() (or loading any other library for that matter) in your model and it's not working, try putting that library into the autoload.php file in the system/application/config folder.  
 
-I encountered a problem where commands such as $this->db->query() were giving me: "[b]Fatal error: Call to a member function on a non-object[/b]" and through playing around I noticed that this ceased when the library was autoloaded.
+I encountered a problem where commands such as $this->db->query() were giving me: "**Fatal error: Call to a member function on a non-object**" and through playing around I noticed that this ceased when the library was autoloaded.
 
 Associated Forum Thread:  [url]http://codeigniter.com/forums/viewthread/54430/[/url]
 
-[b]UPDATE:[/b] It was pointed out in the forum thread that I wasn't using $this->load->database(); inside the constructor of my model (I used it in the method I was calling directly).  No one's officially tested it trying both ways specifically, but it's [b]possible[/b] it works properly when that line is put right into the constructor.  For my use, autoloading works just fine and the problem is solved.
+**UPDATE:** It was pointed out in the forum thread that I wasn't using $this->load->database(); inside the constructor of my model (I used it in the method I was calling directly).  No one's officially tested it trying both ways specifically, but it's **possible** it works properly when that line is put right into the constructor.  For my use, autoloading works just fine and the problem is solved.
 
 Also, there's a good example of how to integrate CI and AMFPHP in the previously linked forum thread, FYI.  ( This Post: [url]http://codeigniter.com/forums/viewthread/54430/#269161[/url] )  That example can also be applied to a great many other things, not just AMFPHP.
 [/QUOTE]
 
 The system consists of 3 files.
 
-[b]config_constants.php:[/b]
+**config_constants.php:**
 ```php
 
 &lt;?php
@@ -140,7 +140,7 @@ if ( ! defined('E_STRICT'))
 
 ```
 
-[b]ci_model_remote_open.php:[/b]
+**ci_model_remote_open.php:**
 ```php
 
 &lt;?php
@@ -224,7 +224,7 @@ require_once(BASEPATH.'libraries/Model'.EXT);
 
 ```
 
-[b]ci_model_remote_close.php[/b]
+**ci_model_remote_close.php**
 ```php
 
 &lt;?php

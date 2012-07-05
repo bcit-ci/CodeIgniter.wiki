@@ -5,7 +5,7 @@ Migrations is a simple utility inspired by its Ruby on Rails counterpart that ma
 
 The concept is really simple: abstract each change to your database schema to a "migration" class in a way that other team members can apply (and undo) each change easily.
 
-[b]Note that Migrations are now available in the core, and this wiki is no longer relevant![/b]
+**Note that Migrations are now available in the core, and this wiki is no longer relevant!**
 
 ### Common usage
 
@@ -25,9 +25,9 @@ A [[Database Utilities helper]] is included to make your migrations code a lot c
 
 Edit config/migrations.php file in order to enable migrations and setting your migrations path.
 
-[b]Note:[/b] It is recommended that migrations are disabled on your live environment when you are not migrating your schema. It is intended to add further security measures in future realeses.
+**Note:** It is recommended that migrations are disabled on your live environment when you are not migrating your schema. It is intended to add further security measures in future realeses.
 
-[b]Note 2:[/b] Your migrations path should be write-enabled.
+**Note 2:** Your migrations path should be write-enabled.
 
 ### How it works
 
@@ -40,7 +40,7 @@ Where ### is the version number of the migration and migration_unique_name is a 
 
 The version number is very important, since it will determine the order in which the migrations are installed and uninstalled. If two or more migrations share the same version number, a conflict will be announced and the migration will not work until it is resolved by the user.
 
-The name of the migration should be [b]unique[/b]. That is, no other migration can share its name (ignoring the version number and the first underscore). This is because a migration name is supposed to be descriptive as what it does when installed. For example 001_create_table_ratings.php would intuitively create a new table in our schema and it will be named "ratings".
+The name of the migration should be **unique**. That is, no other migration can share its name (ignoring the version number and the first underscore). This is because a migration name is supposed to be descriptive as what it does when installed. For example 001_create_table_ratings.php would intuitively create a new table in our schema and it will be named "ratings".
 
 If a development team defines a solid naming convention for their migrations, it would be very unlikely that two developers work on the same database migration without raising any alerts from the migrations utility.
 
@@ -53,9 +53,9 @@ The new class must implement the methods "up" and "down" which should work in op
 
 When you have your migrations files ready, you are ready to start applying your changes.
 
-The migrate controller is in charge of doing this with two methods: [b]version[/b] and [b]install[/b]
+The migrate controller is in charge of doing this with two methods: **version** and **install**
 
-When calling [b]version[/b] and specifying the desired version number, Migrate wil move [b]up[/b] or [b]down[/b] as many migrations as needed to reach the desired version, calling each migration method (corresponding to the direction of your migration) in the order specified by its number.
+When calling **version** and specifying the desired version number, Migrate wil move **up** or **down** as many migrations as needed to reach the desired version, calling each migration method (corresponding to the direction of your migration) in the order specified by its number.
 
 Example (migrations in this example are included in the zip):
 
@@ -123,7 +123,7 @@ class Create_articles_schema {
 
 ```
 
-Both functions: [b]create_table[/b] and [b]drop_table[/b] are defined in the dbutil helper. If you do not want to use this helper, you can always call get_instance() to retrieve the CI instance and call each query in the traditional way.
+Both functions: **create_table** and **drop_table** are defined in the dbutil helper. If you do not want to use this helper, you can always call get_instance() to retrieve the CI instance and call each query in the traditional way.
 
 To make use of the functions in the dbutil helper, add the following line inside the Migrate constructor in migrate.php:
 
@@ -145,7 +145,7 @@ Imagine that later on the table name "articles" is no longer considered appropia
 
 A new migration is required for this change. 
 
-[b]002_rename_articles.php[/b]
+**002_rename_articles.php**
 ```php
 
 &lt;?php
@@ -192,7 +192,7 @@ The idea is to get as much feedback as possible both here and in the forums to w
 
 Some of the features I have planned to add:
 
-* [b]Version history:[/b] store information on installed migrations and avoid conflicts when moving back to a previous migration
-* [b]Conflict solving:[/b] I plan on a way to merge migrations when a version conflict arises or totally ignore specified migrations. My idea is to make this work much like the SVN conflicts.
-* [b]Graphic interface:[/b] It would be nice to have a simple graphic interface to choose versions and the like.
-* [b]Command line:[/b] Although CI devs never encouraged the use of command line, this feature would move CI Migrations one step closer to it's RoR counterpart.
+* **Version history:** store information on installed migrations and avoid conflicts when moving back to a previous migration
+* **Conflict solving:** I plan on a way to merge migrations when a version conflict arises or totally ignore specified migrations. My idea is to make this work much like the SVN conflicts.
+* **Graphic interface:** It would be nice to have a simple graphic interface to choose versions and the like.
+* **Command line:** Although CI devs never encouraged the use of command line, this feature would move CI Migrations one step closer to it's RoR counterpart.

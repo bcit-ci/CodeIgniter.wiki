@@ -40,11 +40,11 @@ It generate full HTML-Table like this:
 
 ### Version
 
-[b]0.1[/b] based on CI 1.7.1 Date: May 2009.
+**0.1** based on CI 1.7.1 Date: May 2009.
 
 ### Installation
 
-Copy the code below into a file called [b]MY_Table.php[/b] and place it in the [b]/application/libraries[/b] folder. Like every extention you can activate it through the table class
+Copy the code below into a file called **MY_Table.php** and place it in the **/application/libraries** folder. Like every extention you can activate it through the table class
 ```php
 $this->load->library('table');
 ```

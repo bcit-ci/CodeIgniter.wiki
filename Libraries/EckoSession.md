@@ -61,7 +61,7 @@ Here is the table schema needed by the new session class :
 
 Just get the zip [[File:EckoSession_1.0.2.zip]].
 
-Move the file [b]Session.php[/b] in your [b]application/libraries[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "session" in the core autoload array :
+Move the file **Session.php** in your **application/libraries** directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "session" in the core autoload array :
 
 ```php
 $autoload['libraries'] = array('database', 'session');

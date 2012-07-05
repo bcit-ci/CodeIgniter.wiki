@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 PT-BR
 [[File:pt-br_2.1.0_utf8.zip | Version 2.1.0 (pt-br)]] | Revised 29.11.2011 | UTF-8 | by Matheus G. Bombonato
@@ -15,7 +15,7 @@ PT-PT
 
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

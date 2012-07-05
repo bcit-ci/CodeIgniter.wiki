@@ -5,29 +5,29 @@ CodeIgniter users [i]tend[/i] to use a SQL database for many of their projects. 
 This page is where we should be able to point those people, and hopefully reduce the SQL noise in the forums.
 
 
-[b][color=green]SQL FAQ : Table of Contents[/color][/b]
+**[color=green]SQL FAQ : Table of Contents[/color]**
 [color=grey][i](Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)[/i][/color]
 
 
-[b]Basic trouble-shooting[/b]
+**Basic trouble-shooting**
 * [i]Something is going wrong[/i]
 
-[b]Complex trouble-shooting[/b]
+**Complex trouble-shooting**
 * [i]How do I limit the memory usage?[/i]
 
-[b]SELECT queries[/b]
+**SELECT queries**
 * [i]How do I see the raw SQL query that AR is generating?[/i]
 * [i]How do I do a COUNT('foo') using AR?[/i]
-* [i]How do I JOIN two tables, using AR, if both tables have a common column, eg. [b]id[/b]?[/i]
-* [i]How do I emulate a [b]BETWEEN[/b] clause using AR?[/i]
+* [i]How do I JOIN two tables, using AR, if both tables have a common column, eg. **id**?[/i]
+* [i]How do I emulate a **BETWEEN** clause using AR?[/i]
 
-[b]INSERT queries[/b]
+**INSERT queries**
 * [i]How do I find out the ID of the row I just inserted?[/i]
 
-[b]UPDATE queries[/b]
+**UPDATE queries**
 * [i]How can I tell if an UPDATE was successful, or how many rows were updated?[/i]
 
-[b]DELETE queries[/b]
+**DELETE queries**
 * [i]How can I tell if a DELETE was successful, or how many rows were deleted?[/i]
 
 
@@ -40,8 +40,8 @@ This page is where we should be able to point those people, and hopefully reduce
 Before posting a message with this level of detail, review the guide on  [url="http://codeigniter.com/wiki/How_to_ask_a_good_question/"]how to ask a good question[/url].
 
 In general, the process is simple:
- [b]1[/b]. Confirm what SQL is actually being passed to your database (see the [url="/wiki/FAQ"]FAQ[/url] for how to do this)
- [b]2[/b]. Replicate the SQL using a native interface (eg. the MySQL CLI) to determine where the problem lies
+ **1**. Confirm what SQL is actually being passed to your database (see the [url="/wiki/FAQ"]FAQ[/url] for how to do this)
+ **2**. Replicate the SQL using a native interface (eg. the MySQL CLI) to determine where the problem lies
 
 
 
@@ -54,7 +54,7 @@ In general, the process is simple:
 
 ### How do I limit the memory usage?
 
-You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as [b]INSERTs[/b]) do not return a database object, so you can't free() them.  With [i]very many[/i] INSERTs this can really bite you, as CI defaults to saving all your queries.
+You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as **INSERTs**) do not return a database object, so you can't free() them.  With [i]very many[/i] INSERTs this can really bite you, as CI defaults to saving all your queries.
 
 An [i]undocumented[/i] CI feature is available to turn this off:
 ```php
@@ -75,10 +75,10 @@ There may be performance (caching) issues associated with disabling this across 
 ### How do I see the raw SQL query that AR is generating?
 
 
-[b]Answer 1[/b]
+**Answer 1**
 Turn on [url="http://codeigniter.com/user_guide/general/profiling.html"]profiling[/url] (part of the benchmarking class) - this will show the full detail of all the SQL queries for the page.
 
-[b]Answer 2[/b]
+**Answer 2**
 You can do this before your query:
 ```php
 
@@ -96,7 +96,7 @@ $this->db->last_query();
 
 ### How do I do a COUNT('foo') using the Active Record functions?
 
-You need to use the SQL [b]AS[/b] feature, where you assign a new name to a piece of data, viz:
+You need to use the SQL **AS** feature, where you assign a new name to a piece of data, viz:
 ```php
 
 $this->db->select("COUNT('foo') AS foo_count", FALSE);
@@ -109,11 +109,11 @@ Refer to the CI User Manual's section on [url="/user_guide/database/active_recor
 
 
 
-### How do I JOIN two tables, using AR, if both tables have a common column, eg. [b]id[/b]?
+### How do I JOIN two tables, using AR, if both tables have a common column, eg. **id**?
 
 If you JOIN two tables that share an identically named column, your result set will include only one column with that name.
 
-The simple answer is to use the [b]AS[/b] feature, as described for the previous [b]COUNT('foo') AS foo_count[/b] question.  This works best when you are SELECTING specific columns.  For example:
+The simple answer is to use the **AS** feature, as described for the previous **COUNT('foo') AS foo_count** question.  This works best when you are SELECTING specific columns.  For example:
 ```php
 
 $this->db->select ("foo.id AS foo_id, bar.id AS bar_id, ... ");
@@ -161,15 +161,15 @@ Array
 ```
 
 To clarify:
- 1.  The [b][id][/b] field should be ignored - the contents is predictable, as it will reflect the most recent JOINed table with an [b]id[/b] column - but using it will inspire ambiguity.  We basically just discard it for the sake of coding consistency and clarity.
- 2. The [b][foo_id][/b] and [b][bar_id][/b] fields are what we rely on here.
- 3. You only need to do this trick - forcing the first SELECT("*"), with subsequent [b]AS[/b] constructs - when you do not know what specific fields you should SELECT - but this should be an exceptional, rather than your normal use case.
+ 1.  The **[id]** field should be ignored - the contents is predictable, as it will reflect the most recent JOINed table with an **id** column - but using it will inspire ambiguity.  We basically just discard it for the sake of coding consistency and clarity.
+ 2. The **[foo_id]** and **[bar_id]** fields are what we rely on here.
+ 3. You only need to do this trick - forcing the first SELECT("*"), with subsequent **AS** constructs - when you do not know what specific fields you should SELECT - but this should be an exceptional, rather than your normal use case.
 
 
 
 
 
-### How do I emulate a [b]BETWEEN[/b] clause using AR?
+### How do I emulate a **BETWEEN** clause using AR?
 
 
 With MySQL you can do a query like this:
@@ -262,7 +262,7 @@ This page also provides a caveat for MySQL users.  The affected_rows() function 
 
 ```
 
-Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] reveals the underlying function has its own caveats.  Btw, the [i]delete hack[/i] mentioned is located at line 47 of the [b]mysql_driver.php[/b] file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
+Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] reveals the underlying function has its own caveats.  Btw, the [i]delete hack[/i] mentioned is located at line 47 of the **mysql_driver.php** file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
 
 
 

@@ -1,9 +1,9 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 See [[Language_Translations]]
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

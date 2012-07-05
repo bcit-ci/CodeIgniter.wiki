@@ -1,6 +1,6 @@
-[b]Current Version:[/b] 0.6.1
-[b]Forum Thread:[/b] [url=http://codeigniter.com/forums/viewthread/76078/]http://codeigniter.com/forums/viewthread/76078/[/url]
-[b]Updated: [/b] 12th August 2009
+**Current Version:** 0.6.1
+**Forum Thread:** [url=http://codeigniter.com/forums/viewthread/76078/]http://codeigniter.com/forums/viewthread/76078/[/url]
+**Updated: ** 12th August 2009
 
 ## Description
 

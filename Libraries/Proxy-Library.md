@@ -63,7 +63,7 @@ $this->proxy->controller('your_target_controller_name/target_function/some_id');
 ```
 ============================================================================
 [i][from version 1.0.1][/i]
-[b]MORE FEATURES(All old feature still there):[/b]
+**MORE FEATURES(All old feature still there):**
 
 1. Get Full HTTP Header.
 2. Set Proxy Call.
@@ -94,7 +94,7 @@ $this->proxy->site('twitter.com',TRUE);
 cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
 ============================================================================
 [i][from version 1.0.3][/i]
-[b]MORE FEATURES(All old feature still there):[/b]
+**MORE FEATURES(All old feature still there):**
 
 1. Get Crawled web content.
 2. Maintained css path, js path, image, anchor tag and form at rendered option.
@@ -108,7 +108,7 @@ $this->proxy->crawl('codeigniter.com/forums',TRUE);
 ```
 ============================================================================
 [i][from version 1.0.4][/i]
-[b]MORE FEATURES(All old feature still there):[/b]
+**MORE FEATURES(All old feature still there):**
 
 1. Google Geocoding Functionality.
 
@@ -128,7 +128,7 @@ $map_data = $this->proxy->geocode(array(40.714224,-73.961452),'XML',TRUE);
 Fixing URL Schema Builder bug for multiple call
 ============================================================================
 [i][from version 1.0.6][/i]
-[b]All General HTTP Method Support(All old feature still there):[/b]
+**All General HTTP Method Support(All old feature still there):**
 
 HTTP (GET, POST, PUT, DELETE), REST and HTTP Authentfication.
 
@@ -165,7 +165,7 @@ echo $this->proxy->http('PUT','api.yourdomain.com/api/users', $new_user, array('
 ```
 ============================================================================
 [i][from version 1.0.7][/i]
-[b]Set HTTP Parameter Support(All old feature still there):[/b]
+**Set HTTP Parameter Support(All old feature still there):**
 
 ```php
 
@@ -181,6 +181,6 @@ echo $this->proxy->http('DELETE','api.yourdomain.com/api/users');
 ```
 ============================================================================
 [i]Hope you find this object useful, Cheers![/i]
-Taufan Aditya A.K.A [b]Toopay[/b]
+Taufan Aditya A.K.A **Toopay**
 
 [[Category:Contributions::Libraries::Networking]]

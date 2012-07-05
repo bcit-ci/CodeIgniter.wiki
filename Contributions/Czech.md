@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [url=http://file.pulc.eu/ci_czech_1.7.1.zip]Version 1.7.1[/url] translated by Petr Pulc (UTF8)
 [url=http://file.pulc.eu/ci_czech_1.7.0.zip]Version 1.7.0[/url] translated by Petr Pulc (UTF8)
@@ -7,7 +7,7 @@
 [[File:czech.zip|Version 1.6.2]] translated by bretik (Note: mixed UTF8 & CP1250)
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 by Petr Pulc, [url=http://ci.pulc.eu]http://ci.pulc.eu[/url]:
 

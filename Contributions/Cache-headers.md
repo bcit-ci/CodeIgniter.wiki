@@ -12,7 +12,7 @@ This can be very problematic: if you're caching CSS, for example, you want the c
 ### Compatibility
 
 
-The following code is compatible and tested with [b]CodeIgniter 1.6.3 and 1.7.0[/b], if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [url=http://codeigniter.com/forums/member/67455/] Aquillyne[/url] for the idea and the previous version.
+The following code is compatible and tested with **CodeIgniter 1.6.3 and 1.7.0**, if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [url=http://codeigniter.com/forums/member/67455/] Aquillyne[/url] for the idea and the previous version.
 
 ### Advantages over built-in cache
 

@@ -35,7 +35,7 @@ if ( ! function_exists('bbcode'))
 
 Features
 
-[b][/b] Bold
+**** Bold
 [i][/i] Italic
 http://url/ Url
 <img src="" alt="" /> Image

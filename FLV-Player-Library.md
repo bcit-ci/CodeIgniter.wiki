@@ -1,9 +1,9 @@
-[size=4][b][color=red]Note: links to developer's site and file download are dead. Please update with new links[/color][/b][/size]
+[size=4]**[color=red]Note: links to developer's site and file download are dead. Please update with new links[/color]**[/size]
 
 FLV Player Class to play the video flash on your application, by http://www.dwi.web.id/.
 Download here: [strike]http://www.dwi.web.id/public/files/ci_flv_player.zip[/strike]
 
-[b]Mirror:[/b] [url=http://pixelsandcode.net/downloads]http://pixelsandcode.net/downloads[/url]
+**Mirror:** [url=http://pixelsandcode.net/downloads]http://pixelsandcode.net/downloads[/url]
 
  *--------------------------------------------------------------------------------------------------------
 INSTALLATION:

@@ -1,4 +1,4 @@
-[b]Replace the default CI Inflector helper with this more versatile inflector library.[/b] 
+**Replace the default CI Inflector helper with this more versatile inflector library.** 
 
 I was looking for an inflector class to greatly improve the results of a search for a CI built media e-commerce site similar to iStockPhoto. The results need to show the maximum number of images that are relevant based on the filtering criteria established by the user and/or defaults. The Zend/Cake and other frameworks had very similar inflectors which i’m sure borrowed from each other but did not fully encompass the vocabulary. I feel this class does now have a good amount of array elements to parse and make the changes.
 
@@ -231,7 +231,7 @@ class Inflector
 ?&gt;
 ```
 
-[b]Example Usage[/b]
+**Example Usage**
 
 ```php
 

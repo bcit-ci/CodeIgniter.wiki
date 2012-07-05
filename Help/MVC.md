@@ -18,7 +18,7 @@ Each of these elements are represented by the MVC model
 ## Some Rules
 
 When it comes to MVC programming, there are some rules that need to be considered.  Here are a few to help get started:
-[b]Don’t[/b] do these:
+**Don’t** do these:
 Views:
 1.  Never access the database
 2.  Never use anything more complicated than loops and if statements
@@ -28,7 +28,7 @@ Controllers:
 Models:
 1.  Never ever ever spit out HTML
 
-[b]DO[/b] these:
+**DO** these:
 Views:
 1.  Are modular - code fragments
 2.  Contain loops and simple if logic

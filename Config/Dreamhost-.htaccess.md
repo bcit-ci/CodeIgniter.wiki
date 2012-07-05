@@ -10,7 +10,7 @@ RewriteCond $1 !^(index\.php|public|user_guide|robots\.txt)
 RewriteRule ^(.*)$ /index.php?/$1 [L]
 ```
 
-[b]NOTE: The previous solution also works for ICDSoft hosting.[/b]
+**NOTE: The previous solution also works for ICDSoft hosting.**
 ### Solution 2
 
 1. Open system/application/config/config.php

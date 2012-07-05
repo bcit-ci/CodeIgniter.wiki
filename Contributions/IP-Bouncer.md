@@ -7,7 +7,7 @@ This helper function, written by [url=http://www.twitter.com/seangates]Sean Gate
 
 This could easily be done in each controller, but I decided to write a small helper.
 
-[b]NOTE:[/b] The "if" statement also includes a check for the script being located in a subdomain path.  This is for a "dev" and "staging" setup where the the dev and staging servers are subdomains of the main URL.  This is specific to MediaTemple's (dv) v3.0 servers using Plesk.
+**NOTE:** The "if" statement also includes a check for the script being located in a subdomain path.  This is for a "dev" and "staging" setup where the the dev and staging servers are subdomains of the main URL.  This is specific to MediaTemple's (dv) v3.0 servers using Plesk.
 
 ```php
 

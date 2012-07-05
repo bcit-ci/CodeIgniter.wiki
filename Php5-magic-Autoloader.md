@@ -1,4 +1,4 @@
-[b]Advantages[/b]
+**Advantages**
 
 ```php
 

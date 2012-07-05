@@ -23,7 +23,7 @@ The Form library is a complete replacement for the Form helper. It reads an XML 
 - Built in validation using CI Validation
 - 1 call data retrieval
 - XHTML 1.0 output code
-- written for PHP5 ([b]not[/b] PHP4 compatible)
+- written for PHP5 (**not** PHP4 compatible)
 
 ### Usage
 
@@ -496,7 +496,7 @@ class Form {
 
 ```
 
-[b]Sample Form:[/b]
+**Sample Form:**
 ```php
 &lt;?xml version="1.0" encoding="UTF-8" ?&gt;
 &lt;form action="user/login" name="user_login"&gt;

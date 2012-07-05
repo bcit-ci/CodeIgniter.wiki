@@ -1,4 +1,4 @@
-[b]This is a tutorial how to integrate PEAR into Codeigniter by [url=http://www.tecsteps.de/codeigniter]Fabian Wesner (german specialist for codeigniter )[/url][/b]
+**This is a tutorial how to integrate PEAR into Codeigniter by [url=http://www.tecsteps.de/codeigniter]Fabian Wesner (german specialist for codeigniter )[/url]**
 
 #### What is PEAR?
 
@@ -21,7 +21,7 @@ PEAR is a community-driven project governed by its developers. PEAR's governing 
 
 #### PEAR and Codeigniter
 
-[b]1. Preparation[/b]
+**1. Preparation**
 To use some of PEARs Libraries in Codeigniter you need to create a new folder.
 ```php
 system/application/pear
@@ -39,8 +39,8 @@ system/application/pear/Net/Socket.php
 system/application/pear/Net/URL.php
 ```
 
-[b]2. Enable Hooks[/b]
-[b]Note: the purpose of the hook is to set the include path to include the path to PEAR. As an alternative to a hook, you could put the same ini_set() function in your config.php file or the main CI index.php file.[/b]
+**2. Enable Hooks**
+**Note: the purpose of the hook is to set the include path to include the path to PEAR. As an alternative to a hook, you could put the same ini_set() function in your config.php file or the main CI index.php file.**
 
 You need to enable hooks inside the config.php:
 ```php
@@ -79,7 +79,7 @@ class Pear_hook{
 ?&gt;
 ```
 
-[b]3. Use It![/b]
+**3. Use It!**
 create a library called PearLoader.
 ```php
 system/application/libraries/Pearloader.php

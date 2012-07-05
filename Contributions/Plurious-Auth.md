@@ -10,13 +10,13 @@ The forum thread mentioned above discusses the established need for a supported 
 ### The key question
 
 
-[b]Question:[/b] Why a commercial product?
+**Question:** Why a commercial product?
 
    or as it was asked in the forums...
 
           Why not just open up the code?
 
-[b]Answer:[/b] [url=http://codeigniter.com/forums/viewreply/465207/]Forum Post[/url]
+**Answer:** [url=http://codeigniter.com/forums/viewreply/465207/]Forum Post[/url]
 
 ## Resources
 

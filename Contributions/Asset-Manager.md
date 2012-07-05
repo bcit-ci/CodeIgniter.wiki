@@ -36,7 +36,7 @@ assets/shared/flash[/pre]
 
 ## The files
 
-[b]application>config>assets.php[/b]
+**application>config>assets.php**
 ```php
 &lt;?php
 $config["assets_folder"] = "assets";
@@ -56,7 +56,7 @@ $config["asset_types"] = array(
 ?&gt;
 ```
 
-[b]application>controllers>asset_controller.php[/b]
+**application>controllers>asset_controller.php**
 ```php
 &lt;?php
 
@@ -85,7 +85,7 @@ class Asset_controller extends Controller {
 ?&gt;
 ```
 
-[b]application>libraries>Assets.php[/b]
+**application>libraries>Assets.php**
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 

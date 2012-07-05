@@ -25,18 +25,18 @@ Co-Author:    Pat Andrew  ( [url]http://patandrew.com[/url] )
 
 
 
-[size=5][b]Installation:[/b][/size]
+[size=5]**Installation:**[/size]
 ----------------------------------------------------------------------
 
 
-[size=4][b]Step 1.[/b][/size]
-Upload the vBuser files to their respective folders from [b]application/[/b]
+[size=4]**Step 1.**[/size]
+Upload the vBuser files to their respective folders from **application/**
 
 
 
 
-[size=4][b]Step 2.[/b][/size]
-Add the following to the config file:  [b]hooks.php[/b]
+[size=4]**Step 2.**[/size]
+Add the following to the config file:  **hooks.php**
 
 ```php
      
@@ -60,26 +60,26 @@ Add the following to the config file:  [b]hooks.php[/b]
 
 
 
-[size=4][b]Step 3.[/b][/size]
-Modify [b]config/vbuser.php[/b] and add your Forum URL, and default avatar path.  Also modify any other features you need.
+[size=4]**Step 3.**[/size]
+Modify **config/vbuser.php** and add your Forum URL, and default avatar path.  Also modify any other features you need.
     
 
 
-[size=4][b]Step 4.[/b][/size]
+[size=4]**Step 4.**[/size]
 Implement in your CI powered pages and Enjoy!
 
 
 
 
 
-[size=5][b]Usage:[/b][/size]
+[size=5]**Usage:**[/size]
 ----------------------------------------------------------------------
 
 
-Set up a form as seen in [b]example/views/login.php[/b]  that points to your processing controller/function.   I have created a simple processing controller called [b]example/controllers/process.php[/b] for login and logout procedures.  You may use them or edit them as you wish.
+Set up a form as seen in **example/views/login.php**  that points to your processing controller/function.   I have created a simple processing controller called **example/controllers/process.php** for login and logout procedures.  You may use them or edit them as you wish.
 
 
-User data will be stored in an array  [b]$this->vbuser->info;[/b]
+User data will be stored in an array  **$this->vbuser->info;**
 
 
 You can get a user's avatar url with:
@@ -91,12 +91,12 @@ $this->vbuser->getAvatar($this->vbuser->info['userid']);
 
 
 
-[size=4][b]Download:[/b][/size]
+[size=4]**Download:**[/size]
 ----------------------------------------------------------------------
 
 
 
-[size=3][b][url=http://codeigniter.com/wiki/552550cf455f7f2247c226b35a010b30/]Download this package![/url][/b][/size]
+[size=3]**[url=http://codeigniter.com/wiki/552550cf455f7f2247c226b35a010b30/]Download this package![/url]**[/size]
 
 
 [[Category:Contributions::Libraries::Authentication]]

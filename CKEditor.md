@@ -1,4 +1,4 @@
-[b]Please note that the wiki tutorial is outdated, please visit the [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor helper homepage[/url] to read the up-to-date tutorial.[/b]
+**Please note that the wiki tutorial is outdated, please visit the [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor helper homepage[/url] to read the up-to-date tutorial.**
 
 [i]Changelog[/i]
 

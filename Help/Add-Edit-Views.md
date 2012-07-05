@@ -5,9 +5,9 @@ If you have a standard "CRUD" aspect in your web application, you will probably 
 ### How it works
 
 
-When you call the [b]add[/b] or [b]edit/<id>[/b] functions of the controller, the [b]add[/b] view is loaded. If you call [b]edit/<id>[/b] however, the information for the item is retrived from the database and also passed to the view.
+When you call the **add** or **edit/<id>** functions of the controller, the **add** view is loaded. If you call **edit/<id>** however, the information for the item is retrived from the database and also passed to the view.
 
-The view is configured in such a way that it can handle adding [i]and[/i] editing of information. It achieves this by checking the values of data that is passed to it, and is helped by a function called [b]field()[/b] (listed at the end of this page) which just makes it easier.
+The view is configured in such a way that it can handle adding [i]and[/i] editing of information. It achieves this by checking the values of data that is passed to it, and is helped by a function called **field()** (listed at the end of this page) which just makes it easier.
 
 Part of the magic is in setting/getting the ID value. The view first checks to see if an ID is present (it will be if you are editing an item). If one is present, the hidden ID field will be set this ID. If, however, no ID is set, the hidden ID field is set to 'X'.
 
@@ -18,7 +18,7 @@ Please take a look at the example controller, model and view code below to get a
 ### Controller
 
 
-[b]/controllers/departments.php[/b]
+**/controllers/departments.php**
 
 ```php
 
@@ -97,7 +97,7 @@ function save(){
 ### Model
 
 
-[b]/models/departments_model.php[/b]
+**/models/departments_model.php**
 
 ```php
 
@@ -220,7 +220,7 @@ echo form_open(
 ### Field() function - Script
 
 
-[b]/scripts/field.php[/b]:
+**/scripts/field.php**:
 
 ```php
 function field($validation, $database = NULL, $last = ''){
@@ -230,7 +230,7 @@ function field($validation, $database = NULL, $last = ''){
 ```
 
 Please note that the application/scripts directory functionality has been deprecated. Rather, put the function here:
-[b]/application/helpers/field_helper.php[/b]
+**/application/helpers/field_helper.php**
 
 then, in your controller do:
 ```php

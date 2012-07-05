@@ -1,13 +1,13 @@
 [[Category:Approaches::Header and Footer and Menu on every page]]
 
 
-[b]Overview:[/b]
+**Overview:**
 
  [i] ... yet to be updated ... [/i]
 
  
  
-[b]Approach (brief):[/b]
+**Approach (brief):**
 
 Declare public variable $data in the constructor, then pass $this->data to views.
 
@@ -15,6 +15,6 @@ When adding information to views you just always add them to $this->data - great
 
 
  
-[b]Approach (in detail):[/b]
+**Approach (in detail):**
 
  [i] ... yet to be updated ... [/i]

@@ -2,7 +2,7 @@ Removing index.php in codeigniter xampp for windows
 
 
 
-[color=green][b]***STEP 1:[/b]Create .htaccess using command prompt[/color]
+[color=green]*****STEP 1:**Create .htaccess using command prompt[/color]
 
 To create .htaccess file in windows:
 
@@ -91,7 +91,7 @@ then use
 [/quote]
 
 6.) After typing the code above type 
-[b] [color=blue] [ctrl]+Z [/color] [/b]
+** [color=blue] [ctrl]+Z [/color] **
 
 ^Z will appear on the cmd line
  
@@ -103,7 +103,7 @@ then use
 
 
 
-[color=green] [b] ***STEP 2: [/b] Configure mod_rewrite in httpd.conf [/color]
+[color=green] ** ***STEP 2: ** Configure mod_rewrite in httpd.conf [/color]
 
 1.) Locate your httpd.conf
 
@@ -125,7 +125,7 @@ LoadModule rewrite_module modules/mod_rewrite.so
 ```
 4.) Save Changes.
 
-[color=green] [b] ***STEP 3: [/b] Configure config in you site_folder (codeigniter) folder[/color]
+[color=green] ** ***STEP 3: ** Configure config in you site_folder (codeigniter) folder[/color]
 
 1.) Locate your config.php
 

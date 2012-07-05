@@ -51,7 +51,7 @@ This article will assume you haven't already extended the CI model. If you have,
 
 Create a new class in application/libraries. Name it MY_Model.php . Insert the following code.
 
-[b]Note:[/b] There is an assumption that you have not changed the configuration value 'subclass_prefix'. If you have, use your custom subclass prefix instead of 'MY_'.
+**Note:** There is an assumption that you have not changed the configuration value 'subclass_prefix'. If you have, use your custom subclass prefix instead of 'MY_'.
 
 ```php
 

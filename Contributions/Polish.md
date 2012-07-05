@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [url=http://prdownloads.sourceforge.net/rkcmf/polish_code_igniter.zip?download]Version 1.3.3[/url] translated by riklaunim, groadin
 [/quote]
@@ -15,7 +15,7 @@
 [url=http://www.sinsoft.pl/files/codeigniter-1.7.2-polish-utf8.zip]Version 1.7.2[/url] translated by sinsoft
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 None available.
 [/quote]

@@ -11,7 +11,7 @@ Integrating Textile in to CodeIgniter is pretty straight forward, and is ideal f
 ### Textile as a CI Library
 
 
-To use Textile in Code Igniter is very simple - just take the [b]classTextile.php[/b] file, rename it to [b]Textile.php[/b] and drop it in to your [b]application/libraries[/b] folder.
+To use Textile in Code Igniter is very simple - just take the **classTextile.php** file, rename it to **Textile.php** and drop it in to your **application/libraries** folder.
 
 Add the following line immediately after the opening &lt;?php tag:
 
@@ -19,12 +19,12 @@ Add the following line immediately after the opening &lt;?php tag:
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 ```
 
-Textile is now ready to load into your controllers and models or in [b]config/autoload.php[/b].
+Textile is now ready to load into your controllers and models or in **config/autoload.php**.
 
 ### Using Textile - basic example
 
 
-[b]Controller[/b]
+**Controller**
 ```php
 
 function index(){
@@ -44,7 +44,7 @@ function index(){
 
 ```
 
-[b]View:[/b] text/example.php
+**View:** text/example.php
 
 ```php
 h3. This is a subhead
@@ -56,7 +56,7 @@ p{color:red}. This is some text of dubious character. Isn't the use of "quotes" 
 * And this one, too!
 ```
 
-[b]Output[/b]
+**Output**
 
 The resulting page will contain a Size 3 heading, a red-coloured paragraph of text, and an unordered list:
 
@@ -77,15 +77,15 @@ The resulting page will contain a Size 3 heading, a red-coloured paragraph of te
 
 When processing large Textile pages, it may take longer than desired to load a page, as the text has to be processed each and every time it is loaded. Therefore, it is considered best practice to retrieve only the HTML each time for a given page. There are two methods you can do this in Code Igniter.
 
-[b]* Method one - caching[/b]. Use the native Code Igniter caching facility to cache the HTML output (obviously the page has to be loaded atleast once). However, you must consider how you will handle changes to the page.
+*** Method one - caching**. Use the native Code Igniter caching facility to cache the HTML output (obviously the page has to be loaded atleast once). However, you must consider how you will handle changes to the page.
 
-[b]* Method two - database[/b]. Have a form to handle the editing of pages - take the Textile input and store it [i]and the HTML output[/i] in a database. When the page is loaded - only retrieve the HTML field for the given page; but when editing the page [i]retrieve the Textile source[/i] so that it can be changed and updated.
+*** Method two - database**. Have a form to handle the editing of pages - take the Textile input and store it [i]and the HTML output[/i] in a database. When the page is loaded - only retrieve the HTML field for the given page; but when editing the page [i]retrieve the Textile source[/i] so that it can be changed and updated.
 
 Consider the following basic example code.
 
 
 
-[b]Database table structure[/b]
+**Database table structure**
 
 ```php
 
@@ -101,7 +101,7 @@ PRIMARY KEY ( `page_id` )
 
 
 
-[b]Controller or model function to fetch page title and HTML[/b]
+**Controller or model function to fetch page title and HTML**
 
 ```php
 function GetPage($page_id){
@@ -117,7 +117,7 @@ function GetPage($page_id){
 
 
 
-[b]Controller function to show page[/b]
+**Controller function to show page**
 
 ```php
 
@@ -131,7 +131,7 @@ function page($id){
 
 
 
-[b]Function to handle update from form[/b]
+**Function to handle update from form**
 
 ```php
 

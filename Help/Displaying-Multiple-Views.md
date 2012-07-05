@@ -1,5 +1,5 @@
 [[Category:Help::Views]] | [[Category:Help::TipsAndTricks]]
-[b]NOTE: This article was written before version 1.6. Version 1.6 of CI allows multiple views to be loaded in same controller function.[/b]
+**NOTE: This article was written before version 1.6. Version 1.6 of CI allows multiple views to be loaded in same controller function.**
 ### Introduction
 
 When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a bunch of ways to do this
@@ -66,7 +66,7 @@ This method embeds a view within another view.
 
 You can have a view that formats a menu, one that displays the contents of an article, and one that contains the overall template.
 
-[b]views/menu.php:[/b]
+**views/menu.php:**
 ```php
 <ul>
 &lt;?php foreach ($items as $url=>$item) {
@@ -76,7 +76,7 @@ You can have a view that formats a menu, one that displays the contents of an ar
 </ul>
 ```
 
-[b]views/article.php:[/b]
+**views/article.php:**
 ```php
 <div id="article">
 <h1>&lt;?= $title ?&gt;</h1>
@@ -86,7 +86,7 @@ You can have a view that formats a menu, one that displays the contents of an ar
 </div>
 ```
 
-[b]views/maintemplate.php:[/b]
+**views/maintemplate.php:**
 ```php
 &lt;html&gt;
 &lt;head&gt;

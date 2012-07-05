@@ -2,19 +2,19 @@
 
 Carabiner is a library for managing JavaScript and CSS assets.  It's different from others that currently exist (for CodeIgniter, anyway) in that it acts differently depending on whether it is in a [i]production[/i] or [i]development[/i] environment.  In a production environment, it will combine, minify, and cache assets. (As files are changed, new cache files will be generated.) In a development environment, it will simply include references to the original assets.
 
-[size=3][b]Requirements[/b][/size]
+[size=3]**Requirements**[/size]
 Carabiner requires the [url=http://codeigniter.com/forums/viewthread/103039/]JSMin[/url] and [url=http://codeigniter.com/forums/viewthread/103269/]CSSMin[/url] libraries that I previously ported.  They're both included in this release.  You don't need to load them, unless you'll be using them elsewhere.  Carabiner will load them automatically as needed. [i](Note: the only reason they're included as separate libraries is that it allows you to use them independently of Carabiner.  If desired, you could probably include them in the carabiner.php file itself.  You'd have to edit the Carabiner functions, but it could work.)[/i]
 
 
-[size=3][b]GZIP, Packer, etc.[/b][/size]
+[size=3]**GZIP, Packer, etc.**[/size]
 Carabiner does not implement GZIP encoding, because I think that the web server should handle that.  I think GZIPing is important, I just prefer not to do it PHP. If you need GZIP in an Asset Library, [url=http://code.google.com/p/assetlib-pro/]AssetLibPro[/url] does it.  I've also chosen not to implement any kind of JavaScript obfuscation (like [url=http://dean.edwards.name/packer/]packer[/url]), primarily because of the client-side decompression overhead. More about this idea from [url=http://ejohn.org/blog/library-loading-speed/]John Resig[/url]. However, that's not to say you can't do it.  You can easily provide a production version of a script that is packed.  However, note that combining a packed script with minified scripts could cause problems.  In that case, you can flag it to be not combined. (See usage below) Also, that's not to say that I won't port a [url=http://joliclic.free.fr/php/javascript-packer/en/]PHP Version[/url] and include it eventually. 
 
 
-[size=3][b]Inspiration/License[/b][/size]
+[size=3]**Inspiration/License**[/size]
 Carabiner is inspired by [url=http://code.google.com/p/minify/]Minify[/url], [url=http://rakaz.nl/extra/code/combine/]PHP Combine[/url] by Niels Leenheer and [url=http://code.google.com/p/assetlib-pro/]AssetLibPro[/url] by Vincent Esche, among other things. Carabiner is released under a [url=http://www.opensource.org/licenses/bsd-license.php]BSD License[/url].
 
 
-[size=3][b]Usage[/b][/size]
+[size=3]**Usage**[/size]
 Load the library as normal:
 ```php
 $this->load->library('carabiner');
@@ -42,30 +42,30 @@ $this->carabiner->config($carabiner_config);
 
 There are 8 relevant configuration options.  The first 3 are required for Carabiner to function, the last 5 are not.
 
-[b]script_dir[/b]
+**script_dir**
 STRING Path to the script directory.  Relative to the CI front controller (index.php)
     
-[b]style_dir[/b]
+**style_dir**
 STRING Path to the style directory.  Relative to the CI front controller (index.php)
     
-[b]cache_dir[/b]
+**cache_dir**
 STRING Path to the cache directory.  Must be writable. Relative to the CI front controller (index.php)
 
 
     
-[b]base_uri[/b]
+**base_uri**
 STRING Base uri of the site, like 'http://www.example.com/'. Defaults to base_url config setting from main CodeIgniter config.
 
-[b]dev[/b]
+**dev**
 BOOLEAN Flags whether your in a development environment or not.  See above for what this means. Defaults to FALSE.
     
-[b]combine[/b]
+**combine**
 BOOLEAN Flags whether to combine files.  Defaults to TRUE.
     
-[b]minify_js[/b]
+**minify_js**
 BOOLEAN Flags whether to minify javascript. Defaults to TRUE.
 
-[b]minify_css[/b]
+**minify_css**
 BOOLEAN Flags whether to minify CSS. Defaults to TRUE.
 
 

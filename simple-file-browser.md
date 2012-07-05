@@ -3,7 +3,7 @@ Feel free to improve it here, but PLEASE fill the 'notes' field below to explain
 
 ### documentation
 
-An url like http://www.your-site.com/index.php/browser/[b]virtual_root[/b]/[b]path[/b] will allow people to browse directories and files that are under [b]path[/b] from [b]absolute_path[/b]. You define an [b]absolute_path[/b] (in the file system of the server) for a [b]virtual_root[/b] with this array 
+An url like http://www.your-site.com/index.php/browser/**virtual_root**/**path** will allow people to browse directories and files that are under **path** from **absolute_path**. You define an **absolute_path** (in the file system of the server) for a **virtual_root** with this array 
 ```php
 
 var $roots = array(

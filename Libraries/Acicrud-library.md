@@ -4,7 +4,7 @@ Acicrud (Automatic CodeIgniter Create Replace Update Delete)is a CRUD library th
 
 The 2009-12-30 release have been fully tested and is currently used in production environment by more than 15 web applications over the Web. 
 
-Please se the [url=http://www.kromack.com/acicrud-english/]Acicrud project's home in english[/url] or in [url=http://www.kromack.com/acicrud/]french[/url] for [b]downloading[/b], [b]API documentation[/b], [b]tutorials[/b] and [b]support[/b].
+Please se the [url=http://www.kromack.com/acicrud-english/]Acicrud project's home in english[/url] or in [url=http://www.kromack.com/acicrud/]french[/url] for **downloading**, **API documentation**, **tutorials** and **support**.
 
 Please note that currently, Acicrud can fully (and only) manage a table for which at least the first normal form is applicable.
 

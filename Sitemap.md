@@ -4,8 +4,8 @@ I have whipped up a very simple and easy-to-use library for automatically buildi
 
 ## Features
 
-* [b]NEW[/b]: generate() method to build a complete site map
-* [b]NEW[/b]: easy filtering in case you want to exclude certain controllers or method names (see the sample controller below)
+* **NEW**: generate() method to build a complete site map
+* **NEW**: easy filtering in case you want to exclude certain controllers or method names (see the sample controller below)
 * Supports templates
 * Can be used to just show pages in one specific controller via the get_links() method
 

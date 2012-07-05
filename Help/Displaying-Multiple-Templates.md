@@ -2,7 +2,7 @@
 
 When you try and load more than one View (for whatever reason) in one function, you see that it simply just won't work. There are a number of ways to do this using cascaded templates or nested templates: 
 
-[b]Main template[/b]
+**Main template**
 ```php
 &lt;html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"&gt;
 &lt;head&gt;
@@ -30,7 +30,7 @@ When you try and load more than one View (for whatever reason) in one function, 
 &lt;/html&gt;
 ```
 
-[b]Main controller[/b]
+**Main controller**
 ```php
 $maindata['navside'] = $this->parser->parse('navside',$data,true);
 $maindata['intro'] = $this->parser->parse('intro',$data,true);

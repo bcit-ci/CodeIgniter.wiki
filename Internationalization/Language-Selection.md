@@ -1,6 +1,6 @@
 There is the new [[Language Selection 2]] package that exhibits a slightly different behavior and should be preferred for new projects.
 
-[b]Overview[/b]
+**Overview**
 This package allows you to select the national language of your web site. The initial language is determined from the browser's language list as available to PHP as the $_SERVER['HTTP_ACCEPT_LANGUAGE'] value. This list should reflect the language preferences of the user.
 
 The entries of the browser's list usually are predefined by the language variant of the browser, but the user can modify this list if he or she likes to read web content in various languages.
@@ -14,12 +14,12 @@ The language selection results in a change of the standard Code Igniter language
 [url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select]Further information[/url]
 
 
-[b]Requirements[/b]
+**Requirements**
   * CodeIgniter - I have tested it on 1.5.x.
   * [[DB Session]], [[OB Session]], etc.
   * PHP of course - I have tested it on PHP 4.4.4, and 5.2.1.
 
-[b]Download[/b]
+**Download**
 All files necessary for the Language Selection are here:
 
 - [[File:lang_select_20090326.zip]] Release 3, 2009-03-26, 
@@ -32,7 +32,7 @@ All files necessary for the Language Selection are here:
       original release.
 
 
-[b]Installation and Configuration[/b]
+**Installation and Configuration**
   1. Unzip the downloaded archive into your Code Igniter installation. The archive contains subdirectories that show where the files have to go.
 
   2. Modify your 'application/config/autoload.php' file:
@@ -43,13 +43,13 @@ $autoload['libraries'] = array('session','lang_detect');
 $autoload['config'] = array('lang_detect');
 ```
 
-  3. Modify your [b]'application/config/lang_detect.php'[/b] file:
-Assign the standard ISO language code and optionally the ISO country code (that the browser sends) to the name of the respective language directory in the array [b]$config['lang_avail'][/b].
-And set one of the language-country codes as default value to [b]$config['lang_default'][/b].
+  3. Modify your **'application/config/lang_detect.php'** file:
+Assign the standard ISO language code and optionally the ISO country code (that the browser sends) to the name of the respective language directory in the array **$config['lang_avail']**.
+And set one of the language-country codes as default value to **$config['lang_default']**.
 
-  4. Provide language flag images for each of the supported languages in your site's [b]'img/lang'[/b] directory. The images need to have the names [b]<language>.gif[/b] for the unselected and [b]<language>_sel.gif[/b] for the selected language, e.g. en-uk.gif and en-uk_sel.gif.
+  4. Provide language flag images for each of the supported languages in your site's **'img/lang'** directory. The images need to have the names **<language>.gif** for the unselected and **<language>_sel.gif** for the selected language, e.g. en-uk.gif and en-uk_sel.gif.
 
-  5. Modify all [b]'application/language/<language>/lang_lang.php[/b] files of the supported languages so that the tool tips of the flag image buttons show up correctly.
+  5. Modify all **'application/language/<language>/lang_lang.php** files of the supported languages so that the tool tips of the flag image buttons show up correctly.
 
   6. Insert the language selection view element into your view file:
 ```php
@@ -58,7 +58,7 @@ And set one of the language-country codes as default value to [b]$config['lang_d
 ...
 ```
 
-  7. Ensure that your web page is rendered in [b]UTF-8[/b] character encoding:
+  7. Ensure that your web page is rendered in **UTF-8** character encoding:
 ```php
 &lt;?php
 // get selected language
@@ -73,10 +73,10 @@ $this->output->set_header('Content-Type: text/html; charset=UTF-8');
 ...
 ```
 
-  8. And last but not least - write the texts in your language files in [b]UTF-8[/b] character encoding.
+  8. And last but not least - write the texts in your language files in **UTF-8** character encoding.
 
 
-[b]Inspired by[/b]
+**Inspired by**
   * CakePHP Locale Package, by Andy Dawson
   * Code Igniter Mini-App, Language Detect Library by George Dunlop
 

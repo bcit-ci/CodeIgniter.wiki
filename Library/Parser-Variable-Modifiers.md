@@ -9,10 +9,10 @@ CI_Parser extension that implements Smarty variable modifiers.
 
 Used almost exactly the way [url=http://www.smarty.net/manual/en/language.modifiers.php]Smarty variable modifiers[/url] are used.
 
-[b]Exceptions[/b]
+**Exceptions**
 Strings do not need quotes.
 
-[b]Not implemented[/b]
+**Not implemented**
 default
 indent
 regex_replace

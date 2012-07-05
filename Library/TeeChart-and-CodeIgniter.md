@@ -30,10 +30,10 @@ Please check all the [url=http://www.steema.com/products/teechart/php/specificat
 ### Installation
 
 
-[b]1)[/b] Download TeeChart for PHP and copy the contents of the “source” folder to the “system/libraries/teechart” directory.
+**1)** Download TeeChart for PHP and copy the contents of the “source” folder to the “system/libraries/teechart” directory.
 If you're using the Eval version you will need to download the PHPExpress loaders, copy them into the webroot folder and set as an extension. You can find detailed instructions in the Install.txt file &#40;included with the zip installer&#41;.
-[b]2)[/b] Create a directory “temp” in your document root (same directory as your index.php) to store the generated charts. Make sure this directory is writable by Apache.
-[b]3)[/b] If you use mod_rewrite, add the “temp” directory to your .htaccess exclusion list.  
+**2)** Create a directory “temp” in your document root (same directory as your index.php) to store the generated charts. Make sure this directory is writable by Apache.
+**3)** If you use mod_rewrite, add the “temp” directory to your .htaccess exclusion list.  
 
 ### Example of use
 

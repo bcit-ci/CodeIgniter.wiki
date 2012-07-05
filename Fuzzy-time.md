@@ -8,7 +8,7 @@ This page should consolidate the various ways, often hidden deep in the forums, 
 
 [color=red]Approach The First[/color]
 
-[b]ebot[/b] posted a [url="http://codeigniter.com/forums/viewthread/131830/#650456"]relative timeline[/url] function you can drop straight into your helper.
+**ebot** posted a [url="http://codeigniter.com/forums/viewthread/131830/#650456"]relative timeline[/url] function you can drop straight into your helper.
 
 ```php
 

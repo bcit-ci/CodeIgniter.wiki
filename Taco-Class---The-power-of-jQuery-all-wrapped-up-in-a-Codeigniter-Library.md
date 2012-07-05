@@ -1,4 +1,4 @@
-[color=green][size=4][b]The Taco class for codeigniter.[/b] [/size][/color]
+[color=green][size=4]**The Taco class for codeigniter.** [/size][/color]
 [color=green]&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-[/color]
 You can see a demonstration of this libaray at http://findmeonthe.net/TACONITE/ 
 It has lots of examples.
@@ -7,9 +7,9 @@ It has lots of examples.
 
 What does this class do:
 
- - [b]Manipulate html elements from within your controller [/b]
- - [b]Transmit data via AJAX[/b]
- - [b]Send JQUERY commands e.g. slideUp, fade, show, hide, replaceWith, append, etc etc. to munipulate your webpages, without reloading the pages[/b]
+ - **Manipulate html elements from within your controller **
+ - **Transmit data via AJAX**
+ - **Send JQUERY commands e.g. slideUp, fade, show, hide, replaceWith, append, etc etc. to munipulate your webpages, without reloading the pages**
 
 This class simply generates an xml file that allows you to take control of your webpage.
 
@@ -158,7 +158,7 @@ class Taco{
 ```
 For this to work you need the [url=http://jquery.com]JQUERY [/url]library and the Taconite library from [url=http://malsup.com/jquery/taconite]malsup.com[/url] added to your [VIEW] file.
 
-[b]The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.[/b]
+**The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.**
 
 This example shows how you can easily manipulate the structure of the DOM. The markup is as follows.
 

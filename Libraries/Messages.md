@@ -17,7 +17,7 @@ Requires:
 ### Usage:
 
 
-Use of the Message system is as easy as calling the [b]add()[/b] method as follows:
+Use of the Message system is as easy as calling the **add()** method as follows:
 
 #### Load/Autoload Libraries
 

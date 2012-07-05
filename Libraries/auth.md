@@ -10,7 +10,7 @@ The user authorization system that handles login and registration of users based
 * Auto-login via cookie.
 * Support for multiple languages.
 
-[b]The Auth system is made up of the following components:[/b]
+**The Auth system is made up of the following components:**
 * AuthLib core library class in the system\application\libraries
 [i]AuthLib core library handles the heavy lifting of performing the security functions.[/i]
 
@@ -34,7 +34,7 @@ Requires:
 * Auth (included)
 * Database (MySQL sample scripts for user and country tables included)
 
-[b]Database:[/b]
+**Database:**
 Create the necessary tables in your database importing the following file:
 * [url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
 
@@ -50,7 +50,7 @@ PRIMARY KEY (session_id)
 );
 ```
 
-[b]Files:[/b]
+**Files:**
 The zip file contains the Auth and the DBSession library files. Simple unzip them to your Code Igniter location.  The zip file contains the correct directory structure for a standard Code Igniter installations.
 
 If you have a non-standard installation, I would recommend installing the DBSession and Auth libraries to the system\libraries folder so that it is available across applications.  The init script can handle the auth system being in either the application or system libraries folder. 
@@ -69,7 +69,7 @@ A system account has been provided with the database scripts.  It has a user nam
 
 ### Usage:
 
-Use of the Auth system is as easy as calling the [b]check()[/b] method as follows:
+Use of the Auth system is as easy as calling the **check()** method as follows:
 ```php
 $this->authlib->check();
 ```
@@ -77,12 +77,12 @@ The check() method determines if a user is logged on and if not redirects them t
 
 ### Other useful methods are:
 
-* [b]isValidUser()[/b] library or helper methods are places you can check for whether a user has been authenticated.
-* [b]isAdmin()[/b] allows you to use a user authorization system to determine if user is an admin.
-* [b]asPermission()[/b] allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
-* [b]getUserName()[/b] returns the name of the logged in user.
-* [b]getSecurityRole()[/b] returns the name of the security role of the logged in user.
-* [b]getSecurityRoleId()[/b] returns the id of the security role of the logged in user.
+* **isValidUser()** library or helper methods are places you can check for whether a user has been authenticated.
+* **isAdmin()** allows you to use a user authorization system to determine if user is an admin.
+* **asPermission()** allows you to use a user authorization system to determine if a user has a specific permission (or priviledge).
+* **getUserName()** returns the name of the logged in user.
+* **getSecurityRole()** returns the name of the security role of the logged in user.
+* **getSecurityRoleId()** returns the id of the security role of the logged in user.
 
 These methods can be called from the auth object, i.e.
 ```php

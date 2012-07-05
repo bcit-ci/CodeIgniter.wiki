@@ -4,7 +4,7 @@ This is a small template class that I am currently using on a university project
 
 ### Setup
 
-Open [b]config/autoload.php[/b] and add [[template]] as shown below.
+Open **config/autoload.php** and add [[template]] as shown below.
 
 ```php
 $autoload['libraries'] = array('template');
@@ -12,7 +12,7 @@ $autoload['libraries'] = array('template');
 
 ### Source
 
-[b]application/libraries/Template.php[/b]
+**application/libraries/Template.php**
 ```php
 
 &lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -76,7 +76,7 @@ class Template {
 
 ```
 
-[b]application/views/about.php[/b]
+**application/views/about.php**
 ```php
 
 <h1>Small Template Library</h1>
@@ -124,7 +124,7 @@ h1 {
 
 ```
 
-[b]application/controller/home.php[/b]
+**application/controller/home.php**
 ```php
 
 &lt;?php

@@ -7,9 +7,9 @@
 
 Action Message Format(AMF) is a binary file format representing a serialized ActionScript object. The AMF file type is used throughout the Flash Player for data storage and data exchange. For example in the Flash Player AMF is used in SharedObjects, RemoteObjects, LocalConnection, ByteArray, RTMP, and all RPC operations. Some of the benefits of AMF include:
 
-[b]*File Size[/b] - AMF objects are very small and are compressed using zlib.
-[b]*Fast Serialization/ Deserialization[/b] - AMF is transformed using native C code in the Flash Player making it very fast. The AMF format was designed to serialize and deserialize quickly under low memory and slower CPU conditions making it perfect for the web. AMF data is parsed directly into objects, meaning there is no lag for interpretation or parsing of AMF making the creation of objects complete in a single pass.
-[b]*Native Types and Custom classes supported[/b] - You can serialize any object in Flash Player with the only exception being a displayObject.you can also map serialized objects back to custom class instanced provided the custom class is in the Flash Player when the AMF object is deserialized.
+***File Size** - AMF objects are very small and are compressed using zlib.
+***Fast Serialization/ Deserialization** - AMF is transformed using native C code in the Flash Player making it very fast. The AMF format was designed to serialize and deserialize quickly under low memory and slower CPU conditions making it perfect for the web. AMF data is parsed directly into objects, meaning there is no lag for interpretation or parsing of AMF making the creation of objects complete in a single pass.
+***Native Types and Custom classes supported** - You can serialize any object in Flash Player with the only exception being a displayObject.you can also map serialized objects back to custom class instanced provided the custom class is in the Flash Player when the AMF object is deserialized.
 
 AMF existed in ActionScript 2 and was just called AMF as of ActionScript 3 the AMF protocol has been updated and is referred to as AMF3. For historical reasons the original AMF format is now referred to as AMF0. One of the main upgrades to AMF3 is that the object is now zlib compressed for faster transfer do to the smaller file size and the additional of data types that were released with ActionScript 3.
 
@@ -30,13 +30,13 @@ W: [url=http://www.coolfiremedia.com]www.coolfiremedia.com[/url]
 
 ### Part 1: Download and integrate the Zend Framework
 
-[b](A)[/b] Start by visiting [url=http://framework.zend.com]framework.zend.com[/url] and download the current minimal package, which at the time of authoring is 1.7.2.  This will provide you with all the core components needed to implement AMF into your project.  Once unzipped you should create the following folder and copy over your Zend framework files.  Make sure the Zend package contains the AMF directory.
+**(A)** Start by visiting [url=http://framework.zend.com]framework.zend.com[/url] and download the current minimal package, which at the time of authoring is 1.7.2.  This will provide you with all the core components needed to implement AMF into your project.  Once unzipped you should create the following folder and copy over your Zend framework files.  Make sure the Zend package contains the AMF directory.
 
 ```php
 system->application->libraries->Zend
 ```
 
-[b](B)[/b] Now update your config file to enable hooks if this has not been done already.
+**(B)** Now update your config file to enable hooks if this has not been done already.
 
 ```php
 
@@ -46,7 +46,7 @@ $config['enable_hooks'] = TRUE;
 
 ```
 
-[b](C)[/b] Define a generic hook pre-controller for using Zend and other frameworks
+**(C)** Define a generic hook pre-controller for using Zend and other frameworks
 
 ```php
 
@@ -61,7 +61,7 @@ $hook['pre_controller'][] = array(
 
 ```
 
-[b](D)[/b] Create the app_hook described in the pre-controller to make sure your Zend files are located and loaded correctly in the include path.
+**(D)** Create the app_hook described in the pre-controller to make sure your Zend files are located and loaded correctly in the include path.
 
 ```php
 
@@ -78,7 +78,7 @@ class App_hook
 
 ```
 
-[b](E)[/b] Finally, create a library file that you can use to load Zend classes or other framework classes that you may install later.  There are a lot of different options here, but I typically like to load an array through the constructor or individual items through the load method shown below.  Use whatever method suits you best.
+**(E)** Finally, create a library file that you can use to load Zend classes or other framework classes that you may install later.  There are a lot of different options here, but I typically like to load an array through the constructor or individual items through the load method shown below.  Use whatever method suits you best.
 
 ```php
 
@@ -108,7 +108,7 @@ class Apps
 ### Part 2: Load Zend AMF and create a Remoting Class
 
 
-[b](A)[/b] In your application directory, create a new controller called "remote.php" and implement Zend AMF by loading the server class and creating a new AMF Server object.  In the setClass method, use "$this" so the server knows to find the requested method in the Remote controller itself.  
+**(A)** In your application directory, create a new controller called "remote.php" and implement Zend AMF by loading the server class and creating a new AMF Server object.  In the setClass method, use "$this" so the server knows to find the requested method in the Remote controller itself.  
 
 Then call the handle() method which will process the incoming AMF request and return the data to your Flash application.  At this point you should also be able to point your browser to this controller and receive the message "Zend AMF Endpoint" which lets you know that everything is running as expected.
 
@@ -197,7 +197,7 @@ class AmfModel extends Model
 
 ### Part 3: Create a new Flash CS3 application and test the connection
 
-[b](A)[/b] Open Flash CS3 and create a new ActionScript 3 Flash File.  Then open the actions panel and enter the following code.
+**(A)** Open Flash CS3 and create a new ActionScript 3 Flash File.  Then open the actions panel and enter the following code.
 
 ```php
 

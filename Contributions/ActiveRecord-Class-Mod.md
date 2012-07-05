@@ -1,6 +1,6 @@
 This page describes a heavily modified version of the great [[ActiveRecord_Class]] library. Please note that some of the methods and functionality of the original are deprecated. Also, the original library was trying to replicate Ruby on Rails' look'n'feel. This is no longer the case with this mod.
 
-[b]Last updated on 19 Jan 2008.[/b]
+**Last updated on 19 Jan 2008.**
 
 ### Changelog
 
@@ -15,7 +15,7 @@ This page describes a heavily modified version of the great [[ActiveRecord_Class
 #### Version 0.5
 
 * Added: query modifiers (see below).
-* Changed: the code structure. [b]Warning![/b] Some method name were changed.
+* Changed: the code structure. **Warning!** Some method name were changed.
 
 
 ### Three modifiers to rule all queries
@@ -23,7 +23,7 @@ This page describes a heavily modified version of the great [[ActiveRecord_Class
 
 This library introduces the concept of query modifiers. Basically, a query modifier is a method you can chain to modify the result of any find*() method call. To better explain this we need an example application.
 
-Let's pretend we are developing a simple book management system for a library. The system will track books and their authors. Each book title and author are stored as separate records in two tables: [b]books[/b] and [b]authors[/b]. A book can have multiple authors, that is why we've got a [b]authors_books[/b] relationship table. Also, a book belongs to a genre, thus we have [b]genres[/b] table.
+Let's pretend we are developing a simple book management system for a library. The system will track books and their authors. Each book title and author are stored as separate records in two tables: **books** and **authors**. A book can have multiple authors, that is why we've got a **authors_books** relationship table. Also, a book belongs to a genre, thus we have **genres** table.
 
 We create three models:
 ```php
@@ -69,7 +69,7 @@ foreach($books as $book)
     echo '<li>'.$book->name.' ('.$book->genre_name.')</li>';
 echo '</ul>';
 ```
-If you have more than one table your table [b]belongs_to[/b], instead of joining_*() each table you can use joining_related() method.
+If you have more than one table your table **belongs_to**, instead of joining_*() each table you can use joining_related() method.
 
 #### Counting related
 
@@ -95,8 +95,8 @@ foreach($books as $book)
 echo '</ul>';
 ```
 
-[b]Warning![/b] You cannot use counting_*() and concatenating_*() together.
-[b]Warning![/b] concatenating_*() is only available for MySQL version 4.1 and higher
+**Warning!** You cannot use counting_*() and concatenating_*() together.
+**Warning!** concatenating_*() is only available for MySQL version 4.1 and higher
 
 ### Other notable changes
 
@@ -137,9 +137,9 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 
 * Only tested using MySQL DB driver.
 
-* CodeIgniter's own ActiveRecord library is no longer required. Use  [b]where()[/b], [b]like()[/b], [b]having()[/b], [b]limit()[/b], [b]group_by()[/b], order_by() methods to set query clauses, group and sort.
+* CodeIgniter's own ActiveRecord library is no longer required. Use  **where()**, **like()**, **having()**, **limit()**, **group_by()**, order_by() methods to set query clauses, group and sort.
 
-* You can [b]count[/b],[b]sum[/b],[b]average[/b],[b]concatenate[/b] any number of columns. You can also count only those records that satisfy an arbitrary condition.```php
+* You can **count**,**sum**,**average**,**concatenate** any number of columns. You can also count only those records that satisfy an arbitrary condition.```php
 
 
 $this->book
@@ -172,7 +172,7 @@ echo $this->book->name;
 
 ```
 
-* You can specify columns to be selected using [b]select()[/b] method. [b]select(null)[/b] returns nothing.
+* You can specify columns to be selected using **select()** method. **select(null)** returns nothing.
 
 * You can create vary complex join statements, join distant relatives, perform count_*(), sum_*() and other operations on joined tables using new join syntax: ```php
 
@@ -195,7 +195,7 @@ $member = $this->member
 
 ```
 
-* Implement [b]serialize()[/b] and [b]unserialize()[/b] methods in your own model to serialize data when you save() or update() and unserialize it when retrieved from the database using find_*() methods. ```php
+* Implement **serialize()** and **unserialize()** methods in your own model to serialize data when you save() or update() and unserialize it when retrieved from the database using find_*() methods. ```php
  
 function serialize ( &$data )
 {

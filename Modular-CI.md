@@ -1,10 +1,10 @@
-[b]Requirements:[/b]
+**Requirements:**
 - CodeIgniter version 1.7.2
 - CodeIgniter version 2.0
 - PHP5+
 
 
-[b]Introduction:[/b]
+**Introduction:**
 
 Modular extensions for CodeIgniter have been around for quite some time: Modular Extensions, HMVC, Matchbox and Modular Separation.
 
@@ -15,7 +15,7 @@ At the same time, the solution needs to support modulair routing. Not with a fix
 Also, I wanted as little impact on a standard CodeIgniter installation, as every extension of a core library method might break some CodeIgniter functionality in the future.
 
 
-[b]Features:[/b]
+**Features:**
 
 - Location of your modules is configurable
 - Supports routing to a module controller
@@ -29,12 +29,12 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - Allows loading your application folder as a module, so you can call these controllers too
 
 
-[b]Documentation[/b]
+**Documentation**
 
 Modular CI is fully documented in the readme included in the download. You can read this online on the [url=http://bitbucket.org/wanwizard/modular-ci/src/]bitbucket[/url] website.
 
 
-[b]Download:[/b]
+**Download:**
 
 Modular CI is available on [url=http://bitbucket.org/wanwizard/modular-ci/]BitBucket[/url]. 
 Click on the 'get source' button to download the code, or clone the repository using Mercurial.
@@ -42,9 +42,9 @@ Click on the 'get source' button to download the code, or clone the repository u
 Alternatively, you can download the latest version directly [url=http://bitbucket.org/wanwizard/modular-ci/get/tip.zip]here[/url].
 
 
-[b]Discuss:[/b]
+**Discuss:**
 
 See this [url=http://codeigniter.com/forums/viewthread/164350/]forum thread[/url].
 
 
-[color=red][b]Developed by WanWizard[/b][/color]
+[color=red]**Developed by WanWizard**[/color]

@@ -1,6 +1,6 @@
 [[Category:Library::Community]] | [[Category:Library::Template Engine]]
 
-[color=red][b](abandoned code)[/b][/color]
+[color=red]**(abandoned code)**[/color]
 
 ### Introduction
 
@@ -25,32 +25,32 @@ I have also renamed the view function and added another.
 
 This is the main library file. The class methods:
 
-- [b]view[/b] (viewpage in 1.5) : which you use in the controllers to display the layout you want.
+- **view** (viewpage in 1.5) : which you use in the controllers to display the layout you want.
 f
-- [b]viewpart[/b] (1.5) : to display partials.
+- **viewpart** (1.5) : to display partials.
 
-- [b]ci_replace[/b] (removed in 1.5) : this is a helper function to get data from various CI resources defining them in the config file. For now it supports:
--- [b]config->item()[/b] use : ConfigItem-xxx|
--- [b]argumentless[/b] config functions use : ConfigFunct-xxx|
--- [b]argumentless[/b] uri functions use : UriFunct-xxx|
--- [b]session->userdata()[/b] use : SessionItem-xxx|
+- **ci_replace** (removed in 1.5) : this is a helper function to get data from various CI resources defining them in the config file. For now it supports:
+-- **config->item()** use : ConfigItem-xxx|
+-- **argumentless** config functions use : ConfigFunct-xxx|
+-- **argumentless** uri functions use : UriFunct-xxx|
+-- **session->userdata()** use : SessionItem-xxx|
 
 #### libraries/MY_Config
  
 This file contains one method that is used in the main library file:
-- [b]items[/b] : it looks for similar named variables in the config array using a regular expression
+- **items** : it looks for similar named variables in the config array using a regular expression
 
 #### config/simpleview.php
 
 This file holds all the configuration variables.The variable names are divided into sections using an underscore. 
 The variables are divided into three sections : page parts, general variables and partial variables
 
-- [b]Part parts[/b] : 
+- **Part parts** : 
 there are two prefixes used:
--- [b]partials_[/b] :  this is a comma delimited string which holds the variable names     used in the master pages. The second part has to be the file name of the master view file, for example```php
+-- **partials_** :  this is a comma delimited string which holds the variable names     used in the master pages. The second part has to be the file name of the master view file, for example```php
 $config['partials_layout'] = 'header,main,footer';
 ```
--- [b]part_[/b] : these variables define the default view files, for example ```php
+-- **part_** : these variables define the default view files, for example ```php
 $config['part_main'] = 'main';
 ```
 1.5 behaviour for part_ :
@@ -59,7 +59,7 @@ use the prefixes view/ and ctrl/ for the value.
 $config['part_main'] = 'view/main';
 ```
 
-- [b]general and partial variables[/b] : 
+- **general and partial variables** : 
 the prefix used for these variables is var_. A general variable has 3 sections and a partial variables 4. the second section is the master view file and the third section is the partial view file. The last section is always the variable name used in the view file&#40;s&#41;.
 general example : 
 ```php
@@ -70,7 +70,7 @@ partial example :
 $config['var_layout_main_title'] = 'Hello';
 ```
 
-[b]The general variable gets overwritten by the partial variable with the same name and the partial variable gets overwritten by the controller variable for that partial.[/b]
+**The general variable gets overwritten by the partial variable with the same name and the partial variable gets overwritten by the controller variable for that partial.**
 ```php
 // config
 $config['var_layout_title'] = 'Hello';

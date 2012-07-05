@@ -2,7 +2,7 @@ Without trying to replace the other great wiki article here: <a href="http://cod
 
 Now onto the meat ...
 
-[b]MY REQUIREMENTS[/b]
+**MY REQUIREMENTS**
 
 My project called for a specific configuration of sites and applications:
 
@@ -17,15 +17,15 @@ site #4: one application (internal access)
 
 All 4 sites are heavily related ... and will often want to use the same models, libraries, helpers, views etc. Unfortunately CI doesn't give me a place to store these resources cross-application, and I really didn't feel comfortable editing or extending the core CI classes. That might have made upgrading the framework painful with later releases. I like the idea of just 'dropping in' a new system folder without worry.
 
-[b]MY HOMEWORK (B-)[/b]
+**MY HOMEWORK (B-)**
 
 So as I was looking into CI initially, I found a lot of posts about running multiple-application sites. Overall, I got the impression that this was something CI 'could' do with tweaking (depending on your specific sites/applications) but wasn't particularly great at out of the box. Thankfully, CI is so easy to work with that there are a number of solutions to consider.
 
-[b]Option 1:[/b]
+**Option 1:**
 
 One alternative was to run all my apps out of the same application folder, and just give them unique controllers ... I considered this but thought it might be difficult to keep site #1 from calling site #2's controllers by editing the urls. My sites needed to be fairly secure in this regard.
 
-[b]Option 2:[/b]
+**Option 2:**
 
 Another alternative was to modify the loader of the CI core classes to include a new search path, essentially adding a Library level where cross-application code goes. This would have been the most attractive option if I felt more comfortable editing core files. But I don't ... ick! Hopefully CI adopts a similar solution officially in a later release.
 
@@ -36,11 +36,11 @@ Some related links on that method:
 
 And other options I won't get into right now ...
 
-[b]MY BACKGROUND INFO[/b]
+**MY BACKGROUND INFO**
 
 My situation is unique to me perhaps. I happen to own the box my sites are being hosted on, so all configuration options are available. My sites use the traditional php5, mysql5, apache2 on Free(as in beer)BSD. I can edit httpd.conf freely and create .htaccess files as needed.
 
-[b]MY SOLUTION[/b]
+**MY SOLUTION**
 
 [color=red]I found I was able to share a (parent) application folder (located outside each site's root) with a specific site's (local) application folder ... I did this by creating a series of symbolic links in each (local) application folder to represent the corresponding folders in my (parent) application folder ... [/color]
 
@@ -72,7 +72,7 @@ www_site4/
     the site root for site #4
 ```
 
-[b]A closer look at my (GLOBAL) application folder:[/b]
+**A closer look at my (GLOBAL) application folder:**
 
 ```php
 
@@ -103,7 +103,7 @@ views
     standard codeigniter
 ```
 
-[b]A closer look at my (LOCAL) application folders (EACH SITE HAS ITS OWN):[/b]
+**A closer look at my (LOCAL) application folders (EACH SITE HAS ITS OWN):**
 
 ```php
 
@@ -134,7 +134,7 @@ views
     symbolic link to parent
 ```
 
-[b]A closer look at my individual site's ROOT folders[/b]
+**A closer look at my individual site's ROOT folders**
 
 ```php
     
@@ -147,7 +147,7 @@ applications
     mostly contains symbolic links, but has a legit controllers folder
 ```
         
-[b]A closer look at my sites individual .htaccess files:[/b]
+**A closer look at my sites individual .htaccess files:**
 
 ```php
 
@@ -161,11 +161,11 @@ Options +SymLinksIfOwnerMatch
 ```
 
 
-[b]TWEAKAGE:[/b]
+**TWEAKAGE:**
 
 A few small edits I made along the way.
 
-[b]For SSL. [/b]
+**For SSL. **
 
 Since I have a single CI config file for multiple applications/sites I had to make a small change to the way the $config[base_url] was captured. It now prefixes the URL with the proper protocol if SSL is in use on that site.
 
@@ -179,7 +179,7 @@ instead of
 $config['base_url']    = "http://".$_SERVER['HTTP_HOST']."/";
 ```
 
-[b]For Smarty.[/b]
+**For Smarty.**
 
 In my (global) applications autoload.php file, I add the following:
 

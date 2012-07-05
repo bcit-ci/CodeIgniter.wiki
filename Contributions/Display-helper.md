@@ -1,4 +1,4 @@
-[b]Introduction[/b]
+**Introduction**
 
 I noticed my view files get confusing because of all the little checks that have to be made when displaying values. For example
 ```php
@@ -19,7 +19,7 @@ array(
 ```
 This is why i created the display helper.
 
-[b]Code[/b] 
+**Code** 
 The code is split up in two parts. There are constants and there is the display_helper.php file
 
 The constants are added to the config/constants.php files and make it easier for you to change the default value where ever you used it.
@@ -83,7 +83,7 @@ function display_isset($value,$str='')
 ```
 It are only a few functions but they make view files a lot easier to read.
 
-[b]Usage[/b]
+**Usage**
 The example view code with the helper is
 ```php
 
@@ -113,7 +113,7 @@ An example of the display_isset function
 
 ```
 
-[b]Updates[/b]
+**Updates**
 29-08-2008 : added replacement parameter to display function. Usage ;
 ```php
 display($row['start_date'],DEFAULT_DATE,date('Y-m-d'))

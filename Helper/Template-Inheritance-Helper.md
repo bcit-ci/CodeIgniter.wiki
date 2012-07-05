@@ -28,7 +28,7 @@ Imagine you have a website with the same basic structure in every page. Somethin
 Then you might have different sub-pages which actually use the same basic structure.
 Now you can use PHP to include separate files for every area of that template, but I always felt like this was a suboptimal solution. So the idea is to put some kind of markers into the base template which can be extended from child templates. We'll call it "main_template.php". An example could look like this:
 
-[b]main_template.php[/b]```php
+**main_template.php**```php
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 &lt;html&gt;
 &lt;head&gt;
@@ -61,7 +61,7 @@ Now you can use PHP to include separate files for every area of that template, b
 If you include just this, essentially you would get the same output as in the first example, because no special block content has been assigned yet.
 To use this file as a base template for different content, you have to use the extend() function and start overriding the blocks of the base template. Let's call this one "guitars.php". It will be a section template which includes some extra content for the guitar section of our music store.
 
-[b]guitars.php:[/b]```php
+**guitars.php:**```php
 &lt;? extend('main_template.php') ?&gt;
 
     &lt;? startblock('title') ?&gt;
@@ -119,7 +119,7 @@ So now we have the extra content for the title and the head. The body has been o
 Then we need a page where we display the specific guitars. We'll create a file
 'destroyer_guitar.php'. It will extend the "guitar.php" - file. Of course the contents of this file will probably be dynamic in your case and not only a file for a specific guitar, but this is an example, mkaaaaay?
 
-[b]destroyer_guitar.php[/b]```php
+**destroyer_guitar.php**```php
 &lt;? extend('guitars.php') ?&gt;
 
     &lt;? startblock('title'); ?&gt;
@@ -182,7 +182,7 @@ If we would include "destroyer_guitar.php" now instead of "main_template.php" or
 ```
 ... now isn't that just beautiful? :)
 
-[b][color=red]CAUTION[/color][/b]
+**[color=red]CAUTION[/color]**
 EVERY block within the inheritance hierarchy will be executed ONCE - whether its contents will be used or not.
 That means that if some base template block contains anything, it will always be executed, whether its output will be used or not.
 If this calculation would be too expensive, there is a function you can call to check if the current block's content is required or if it only will be overridden by the child templates anyways. Call block_rendering_neccessary() to find out if the block you're currently crafting will be rendered to avoid unneccessary computation. Like this:```php
@@ -199,7 +199,7 @@ That's it for now. If you have questions, ideas or problems, please write me at 
 ### Code
 
 Complete Helper File
-[b]template_inheritance_helper.php[/b]
+**template_inheritance_helper.php**
 ```php
 &lt;?php
     /**

@@ -3,11 +3,11 @@
 If you want to generate documents from your data (database, xml or any other source), I've found that odtPHP does a very good job. So here is a simple tutorial on how to use this library.
 
 
-[b]1[/b]. Download odtPHP from http://www.odtphp.com/index.php?i=download
+**1**. Download odtPHP from http://www.odtphp.com/index.php?i=download
 
-[b]2[/b]. Extract the zip file somewhere where you like, you will see there will be two folders "library" and "tests". Rename the "library" folder to "odtPHP" and put it in your codeigniter "plugin" folder.
+**2**. Extract the zip file somewhere where you like, you will see there will be two folders "library" and "tests". Rename the "library" folder to "odtPHP" and put it in your codeigniter "plugin" folder.
 
-[b]3[/b]. In the plugin folder create the file "odf_pi.php", and put this content inside
+**3**. In the plugin folder create the file "odf_pi.php", and put this content inside
 ```php
 
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
@@ -16,7 +16,7 @@ require_once("odf/odf.php");
 
 ```
 
-[b]4[/b]. For the library to work, you need a temporary folder where odfPHP can write to when generating the document. Create a folder in the root of your application, name it for example "tmp", then open your index.php file of your CI app, and put this line
+**4**. For the library to work, you need a temporary folder where odfPHP can write to when generating the document. Create a folder in the root of your application, name it for example "tmp", then open your index.php file of your CI app, and put this line
 ```php
 
 define('TMP_PATH', str_replace(SELF, '', __FILE__) . 'tmp/');
@@ -29,7 +29,7 @@ define('BASEPATH', $system_folder.'/');
 
 ```
 
-[b]5[/b]. Open file "odf.php", you've got this array at the beginning of the file
+**5**. Open file "odf.php", you've got this array at the beginning of the file
 ```php
 
 protected $config = array(

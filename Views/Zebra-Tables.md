@@ -1,6 +1,6 @@
 [[Category:Views]]
 
-[color=blue][b]Community:[/b] Please feel free to add other methods :-)[/color]
+[color=blue]**Community:** Please feel free to add other methods :-)[/color]
 
 Zebra tables is a term used to describe tables that have alternating row colours:
 
@@ -11,7 +11,7 @@ This effect can be achieved using various methods, both server and client-side u
 ### Basic method
 
 
-[b]CSS[/b]
+**CSS**
 
 ```php
 
@@ -20,7 +20,7 @@ This effect can be achieved using various methods, both server and client-side u
 
 ```
 
-[b]View[/b]
+**View**
 
 Make sure the string helper is loaded. It contains a function called [i]alternator()[/i], which is exactly what we need here. This function allows two or more items to be alternated between when cycling through a loop.
 
@@ -38,7 +38,7 @@ Make sure the string helper is loaded. It contains a function called [i]alternat
 
 ```
 
-[b]Output[/b]
+**Output**
 
 ```php
 

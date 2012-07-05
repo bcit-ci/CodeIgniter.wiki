@@ -6,7 +6,7 @@ If I have a list and moving through it Pagination working fine.
 http://domain/index.php/admin/list/index/50
 
 However there is no option to have anything after Pagination's index.
-http://domain/index.php/admin/list/index/50[b]/ID/asc[/b]
+http://domain/index.php/admin/list/index/50**/ID/asc**
 
 As the library will not consider it.
 

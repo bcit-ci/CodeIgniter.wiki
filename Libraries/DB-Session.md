@@ -59,7 +59,7 @@ PRIMARY KEY (session_id)
 Just get the zip [[File:db_sessions.zip]] .
 
 
-Move the file [b]DB_Session.php[/b] in your [b]application/libraries[/b] directory, and (for CI < 1.5) the file [b]init_db_session.php[/b] inside your [b]application/init[/b] directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
+Move the file **DB_Session.php** in your **application/libraries** directory, and (for CI < 1.5) the file **init_db_session.php** inside your **application/init** directory. Then use the autoload feature of Code Igniter : open your "autoload.php" configuration file and add "db_session" in the core autoload array :
 
 For ci < 1.5:
 ```php

@@ -6,12 +6,12 @@
 ## Making TCPDF work with CodeIgniter
 
 
-1) Create a [b]3rdparty[/b] folder inside your application folder:
+1) Create a **3rdparty** folder inside your application folder:
 ```php
 application/3rdparty
 ```
 
-2) [url=http://sourceforge.net/project/showfiles.php?group_id=128076]Download TCPDF[/url] and extract it into the [b]3rdparty[/b] folder you just created. You should now have:
+2) [url=http://sourceforge.net/project/showfiles.php?group_id=128076]Download TCPDF[/url] and extract it into the **3rdparty** folder you just created. You should now have:
 ```php
 application/3rdparty/tcpdf/...
 ```

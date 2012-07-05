@@ -77,7 +77,7 @@ class MasterPage {
 
 ```
 
-[b]Usage: [/b]
+**Usage: **
 
 In the controller:
 ```php

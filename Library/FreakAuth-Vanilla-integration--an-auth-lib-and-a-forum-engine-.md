@@ -13,17 +13,17 @@ The following steps are based on [url=http://lussumo.com/docs/doku.php?id=vanill
 ### Vanilla Installation
 
 First, you will run the Vanilla installation and put all of the Vanilla tables into your existing database. In the step 3 of the Vanilla Installation Wizard, you have to set up some administrative stuff. Since we now use FAL, this admin won't be used after integration has succeeded.
-[b]WARNING[/b]: if testing with a weak local mysql account with a blank password,
-you'll have to be sure to have this line in [b]/conf/database.php[/b]```php
+**WARNING**: if testing with a weak local mysql account with a blank password,
+you'll have to be sure to have this line in **/conf/database.php**```php
 $Configuration['DATABASE_PASSWORD'] = '';
 ```
 
 #### Database Mapping
 
-In [b]/conf/database.php[/b], add this line:```php
+In **/conf/database.php**, add this line:```php
 include  FAL_integration_database.php';
 ```
-Now create the [b]FAL_integration_database.php[/b], where we will tell Vanilla the right table and columns.
+Now create the **FAL_integration_database.php**, where we will tell Vanilla the right table and columns.
 ```php
 // Vanilla-FreakAuth light Integration
 
@@ -179,13 +179,13 @@ update fa_user set
 
 Eventually, you will need to write a new Authenticator class, to make Vanilla use your existing session management code.
 
-In [b]conf/settings.php[/b], please add:
+In **conf/settings.php**, please add:
 ```php
 // FAL integration
 $Configuration['AUTHENTICATION_MODULE'] = 'People/People.Class.FAL_Authenticator.php';
 $Configuration['SAFE_REDIRECT'] = '../index.php/auth/';
 ```
-The file [b]People.Class.FAL_Authenticator.php[/b] must be created in [b]library/People/[/b].
+The file **People.Class.FAL_Authenticator.php** must be created in **library/People/**.
 ```php
 &lt;?php
 /*
@@ -288,20 +288,20 @@ class Authenticator {
 ?&gt;
 ```
 
-[b]Visual Stuff[/b]
+**Visual Stuff**
 Do as the Vanilla docs suggest:
-[quote][b]1)[/b] Copy the “Vanilla” folder within the root “themes” folder and paste it with your new name, like [b]themes/your_new_theme_name[/b]. Once this is complete, you have a skeleton of the folder structure, images, and css required for a theme.
+[quote]**1)** Copy the “Vanilla” folder within the root “themes” folder and paste it with your new name, like **themes/your_new_theme_name**. Once this is complete, you have a skeleton of the folder structure, images, and css required for a theme.
 
-[b]2)[/b] Copy the template file&#40;s&#41; you want to change into this new directory. Then change the file&#40;s&#41; as much as you want. Only copy the template files you need to alter.
+**2)** Copy the template file&#40;s&#41; you want to change into this new directory. Then change the file&#40;s&#41; as much as you want. Only copy the template files you need to alter.
 
-[b]note[/b]: since [b]People.Class.FAL_Authenticator.php[/b] doesn't provide every  function, you'll have to hide some links or buttons (like in menu.php, see below).
+**note**: since **People.Class.FAL_Authenticator.php** doesn't provide every  function, you'll have to hide some links or buttons (like in menu.php, see below).
 
-[b]3)[/b] Finally, change the css and image files in the styles/default folder as necessary to work with your new templates.[/quote]
+**3)** Finally, change the css and image files in the styles/default folder as necessary to work with your new templates.[/quote]
 
 What I personnaly did:
-[quote]- override [b]menu.php[/b] (removed the <div id="Session"> and used '&lt;?php $obj =& get_instance();echo $obj->load->view('my_menu', null, true); ?&gt;' to catch the menu I use everywhere on my site)
-- override [b]head.php[/b] (hardcoded the css link because of a bug (the bug consists of the css sytle sheet path being saved in the vanilla database, in PREFIX_style. If you relocate your vanilla installation path, make sure you change this path too!)  change path to favicon.ico)
-- override [b]foot.php[/b] (added my footer with the same trick than for the menu)[/quote]
+[quote]- override **menu.php** (removed the <div id="Session"> and used '&lt;?php $obj =& get_instance();echo $obj->load->view('my_menu', null, true); ?&gt;' to catch the menu I use everywhere on my site)
+- override **head.php** (hardcoded the css link because of a bug (the bug consists of the css sytle sheet path being saved in the vanilla database, in PREFIX_style. If you relocate your vanilla installation path, make sure you change this path too!)  change path to favicon.ico)
+- override **foot.php** (added my footer with the same trick than for the menu)[/quote]
 
 ### What's Next
 

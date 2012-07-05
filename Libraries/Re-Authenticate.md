@@ -1,7 +1,7 @@
-[b]Re-Authenticate (RAuth)[/b] , in simpliest terms ,is an authentication package. It does not provide you controllers and views but a helper library and a model to minimize time spend for authentication process.
+**Re-Authenticate (RAuth)** , in simpliest terms ,is an authentication package. It does not provide you controllers and views but a helper library and a model to minimize time spend for authentication process.
 
  
-[b]Re-Authenticate features[/b]
+**Re-Authenticate features**
 
     * Account creation and activation
     * login , logout, ( automatic login with cookies )

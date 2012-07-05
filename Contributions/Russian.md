@@ -1,4 +1,4 @@
-[b]CodeIgniter language packs[/b]
+**CodeIgniter language packs**
 [quote]
 [[File:CI-Russian-2.0.0.zip|Version 2.0]]
 [/quote]
@@ -15,7 +15,7 @@
 [url=http://rmcreative.ru/files/translations/ci_russian_162.rar]Version 1.6.2[/url] translated by Alexei Shulga / Alexander 'Sam Dark' Makarov
 [/quote]
 
-[b]User Guide translations[/b]
+**User Guide translations**
 [quote]
 [url=http://code-igniter.ru/]Russian community translation[/url]
 [/quote]

@@ -15,7 +15,7 @@ I really like some of the features in it, [url=http://phplens.com/lens/adodb/doc
 
 ### Source
 
-[b]system/application/init/init_adodb.php[/b]
+**system/application/init/init_adodb.php**
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
@@ -87,9 +87,9 @@ $config['adodb']['debug'] = false;
 
 All values are optional.
 
-[b]dsn[/b] can be any valid DSN string, as described at [url=http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex]http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex[/url]. If not specified, the settings in config/database.php are used.
-[b]db_var[/b] if true will set $this->db to be a reference to $this->adodb, overwriting CodeIgniter's database object. Defaults to false.
-[b]debug[/b] sets ADOdb debug mode, defaults to false.
+**dsn** can be any valid DSN string, as described at [url=http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex]http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex[/url]. If not specified, the settings in config/database.php are used.
+**db_var** if true will set $this->db to be a reference to $this->adodb, overwriting CodeIgniter's database object. Defaults to false.
+**debug** sets ADOdb debug mode, defaults to false.
 
 You can get going very fast:
 ```php

@@ -1,10 +1,10 @@
 [[Category:Library::HMVC]] 
 
-[b]Q: What does the abbreviation ME stand for?[/b]
-[b]A:[/b] In forum threads and the wiki ME is used as a abbreviation for Modular Extensions. 
+**Q: What does the abbreviation ME stand for?**
+**A:** In forum threads and the wiki ME is used as a abbreviation for Modular Extensions. 
 
-[b]Q: How can I load a module from within a view?[/b]
-[b]A:[/b] Put the following line in your view file
+**Q: How can I load a module from within a view?**
+**A:** Put the following line in your view file
 
 ```php
 
@@ -37,8 +37,8 @@ class Blog extends Controller {
 
 ```
 
-[b]Q: How can I load a model in a controller of a module?[/b]
-[b]A:[/b] Take the following code as an example:
+**Q: How can I load a model in a controller of a module?**
+**A:** Take the following code as an example:
 
 ```php
 

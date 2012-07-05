@@ -2,9 +2,9 @@
 
 At this time, CodeIgniter (1.3.3) does not support fragment caching. To overcome this limitation, here is a technique that can be used in the event that you do need a fragment caching feature.
 
-This technique involves breaking out a fragment into its own method, and from within the main view, referencing the URL of the fragment with a [b]require()[/b] statement.
+This technique involves breaking out a fragment into its own method, and from within the main view, referencing the URL of the fragment with a **require()** statement.
 
-[b]controllers/fragment.php[/b]
+**controllers/fragment.php**
 ```php
 
 &lt;?php
@@ -32,7 +32,7 @@ $this->load->view('cached_time_view',$data);
 ```
 
 
-[b]views/time_view.php[/b]
+**views/time_view.php**
 ```php
 
 <p>The current time is: &lt;?=$current_time;?&gt;.</p>
@@ -41,7 +41,7 @@ $this->load->view('cached_time_view',$data);
 ```
 
 
-[b]views/cached_time_view.php[/b]
+**views/cached_time_view.php**
 ```php
 
 <p>The cached time is: &lt;?=$cached_time;?&gt;.</p>
