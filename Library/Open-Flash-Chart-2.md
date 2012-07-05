@@ -1,4 +1,4 @@
-OFC2 Plugin - A simple plugin to use [url=http://teethgrinder.co.uk/open-flash-chart-2/]Open Flash Chart 2[/url] with CodeIgniter.
+OFC2 Plugin - A simple plugin to use [Open Flash Chart 2](http://teethgrinder.co.uk/open-flash-chart-2/) with CodeIgniter.
 
 
 The file contains all you need: [[File:ci_ofc2_plugin_v001.zip|ci_ofc2_plugin.zip]]

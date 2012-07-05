@@ -1,6 +1,6 @@
 DrF Reverse Routing is an extension of the URL Helper that overrides the site_url function to provide a reverse lookup.  If a custom route can be found that matches the given "standard CodeIgniter URI", a custom route URI will be created and returned.  Otherwise, a standard site_url will be returned.
 
-[url=http://codeigniter.com/forums/viewthread/80283/]Discuss this in the Forum[/url]
+[Discuss this in the Forum](http://codeigniter.com/forums/viewthread/80283/)
 
 ## Overview
 
@@ -62,7 +62,7 @@ $route['foo/(:any)'] = 'test/testFunc/$1';
 ## Changelog
 
 **2009.03.31**  by AJ Heller <aj@drfloob.com>
-  Fixed a bug that did not handle unordered backreferences correctly (when $2 comes before $1, for example.  Bug reported by Johan André [url=http://codeigniter.com/forums/viewthread/80283/#552682]View original report[/url]
+  Fixed a bug that did not handle unordered backreferences correctly (when $2 comes before $1, for example.  Bug reported by Johan André [View original report](http://codeigniter.com/forums/viewthread/80283/#552682)
 
 ## Code
 

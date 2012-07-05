@@ -1,6 +1,6 @@
 **CodeIgniter language packs**
 [quote]
-[url=http://www.derekallard.com/img/post_resources/bulgarian.zip]Version 1.5.x[/url]
+[Version 1.5.x](http://www.derekallard.com/img/post_resources/bulgarian.zip)
 [/quote]
 
 **User Guide translations**

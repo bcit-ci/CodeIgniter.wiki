@@ -12,13 +12,13 @@ Language: English
 ISBN-10: 1849510903
 ISBN-13: 978-1849510905
 
-[url=https://www.packtpub.com/codeigniter-1-7-professional-development/book]Description of book and excerpts on Publisher's Website[/url]
+[Description of book and excerpts on Publisher's Website](https://www.packtpub.com/codeigniter-1-7-professional-development/book)
 
 ### Reviews by CodeIgniter Members
 
 
-  * [url=http://blog.umnet.co.il/2010/06/04/book-review-codeigniter-1-7-professional-development-by-adam-griffiths/]Udi Mosayev[/url]
-  * [url=http://ericlbarnes.com/blog/post/codeigniter_professional_development]Eric Barnes[/url]
+  * [Udi Mosayev](http://blog.umnet.co.il/2010/06/04/book-review-codeigniter-1-7-professional-development-by-adam-griffiths/)
+  * [Eric Barnes](http://ericlbarnes.com/blog/post/codeigniter_professional_development)
 
 ### Reviews on external Websites
 

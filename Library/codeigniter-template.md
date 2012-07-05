@@ -53,7 +53,7 @@ in there including your css and metadata stuff, for example:
 
 
 
-3. Now in some global code (this could be a post_controller_constructor Hook or [url=/wiki/MY_Controller_-_how_to_extend_the_CI_Controller/]MY_Controller[/url]) add to the constructor the template configuration, for example:
+3. Now in some global code (this could be a post_controller_constructor Hook or [MY_Controller](/wiki/MY_Controller_-_how_to_extend_the_CI_Controller/)) add to the constructor the template configuration, for example:
 ```php
 
     function __construct()

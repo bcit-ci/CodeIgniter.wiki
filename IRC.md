@@ -1,5 +1,5 @@
-First, grab yourself an [url=http://en.wikipedia.org/wiki/Comparison_of_Internet_Relay_Chat_clients]IRC Client[/url], or use [url=http://www.mibbit.com/]Mibbit[/url], then join the channel at [url=irc://irc.freenode.com/codeigniter]irc.freenode.net, #codeigniter[/url].
+First, grab yourself an [IRC Client](http://en.wikipedia.org/wiki/Comparison_of_Internet_Relay_Chat_clients), or use [Mibbit](http://www.mibbit.com/), then join the channel at [irc.freenode.net, #codeigniter](irc://irc.freenode.com/codeigniter).
 
-For more info on how to use IRC channels, visit [url=http://en.wikibooks.org/wiki/Internet_Technologies/IRC]IRC on Wikibooks[/url]. 
+For more info on how to use IRC channels, visit [IRC on Wikibooks](http://en.wikibooks.org/wiki/Internet_Technologies/IRC). 
 
 [[Category:Community]]

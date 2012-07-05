@@ -3,13 +3,13 @@
 
 **A simple plug-in to get user's geo location details by current / given IP address**
 
-Following plug-in is based on [url=http://codeigniter.com/wiki/Geo_Location_By_IP/] Geo Location By IP [/url]
-Which is based on [url=http://ipinfodb.com/ip_location_api.php] IP Address Geolocation XML API[/url]
+Following plug-in is based on [ Geo Location By IP ](http://codeigniter.com/wiki/Geo_Location_By_IP/)
+Which is based on [ IP Address Geolocation XML API](http://ipinfodb.com/ip_location_api.php)
 
 
 [size=4]Installation[/size]
 - Database needs to be autoload from CI config.
-- Download the tables from [url=http://www.ipinfodb.com/ip_database.php]ipinfodb.com[/url].
+- Download the tables from [ipinfodb.com](http://www.ipinfodb.com/ip_database.php).
 - Import the unzipped SQL file into your database.
 - Copy the code and create a file as [em]geo_location_db_pi.php[/em], Place the file into your system/plugins folder.
 

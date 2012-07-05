@@ -277,7 +277,7 @@ $bbcode = array(
     "justify"      =>        "[removed]insert_bbcode('[justify]', '[/justify]');return(false)",
     "quote"        =>        "[removed]insert_bbcode('[q=AUTHOR]', '[/q]');return(false)",
     "img"          =>        "[removed]insert_bbcode('[img]', '[/img]');return(false)",
-    "url"          =>        "[removed]insert_bbcode('[url=]', '[/url]');return(false)",
+    "url"          =>        "[removed]insert_bbcode('[', ']()');return(false)",
     "email"        =>        "[removed]insert_bbcode('[email=]', '[/email]');return(false)"
         );
         

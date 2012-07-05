@@ -1,8 +1,8 @@
 [[Category:Libraries]]
 
-### [url=http://www.digg.com]Digg[/url] Style Pagination, Based on [url=http://codeigniter.com/wiki/Digg_Style_Pagination/]woopsicle's[/url] article 
+### [Digg](http://www.digg.com) Style Pagination, Based on [woopsicle's](http://codeigniter.com/wiki/Digg_Style_Pagination/) article 
 
-First of all thanks to [url=http://codeigniter.com/member/39998/]woopsicle[/url] for making the [url=http://codeigniter.com/wiki/Digg_Style_Pagination/]first article[/url]. If you didnt read his article please do, it may suit your needs better than this one.
+First of all thanks to [woopsicle](http://codeigniter.com/member/39998/) for making the [first article](http://codeigniter.com/wiki/Digg_Style_Pagination/). If you didnt read his article please do, it may suit your needs better than this one.
 I personally liked it very much and helped a lot, but i wanted a different approach that didn't change the way the default CodeIgniter lib works, and I didn't have to replace any CI core files which is a pain when updating CI. Furthermore i optimized the code a bit.
 
 

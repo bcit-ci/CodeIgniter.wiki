@@ -31,8 +31,8 @@ Another alternative was to modify the loader of the CI core classes to include a
 
 Some related links on that method:
 
-[url=http://www.jaaulde.com/test_bed/CodeIgniter/modLoader/]http://www.jaaulde.com/test_bed/CodeIgniter/modLoader/[/url]
-[url=http://codeigniter.com/forums/viewthread/49157/]http://codeigniter.com/forums/viewthread/49157/[/url]
+[http://www.jaaulde.com/test_bed/CodeIgniter/modLoader/](http://www.jaaulde.com/test_bed/CodeIgniter/modLoader/)
+[http://codeigniter.com/forums/viewthread/49157/](http://codeigniter.com/forums/viewthread/49157/)
 
 And other options I won't get into right now ...
 

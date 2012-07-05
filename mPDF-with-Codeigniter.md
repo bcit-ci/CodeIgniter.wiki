@@ -5,7 +5,7 @@ and other way...
 now i can add mPDF to Codeigniter 1.7..
 
 **Step 1**
-download [url=http://mpdf.bpm1.com/download]mPDF[/url] first..
+download [mPDF](http://mpdf.bpm1.com/download) first..
 **Step 2**
 extract that file..
 i rename it to mpdf..

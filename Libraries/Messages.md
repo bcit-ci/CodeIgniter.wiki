@@ -2,7 +2,7 @@
 
 ### Introduction
 
-This is a library inspired by (but not derived from) the Horde Notification [url=http://www.horde.org/] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels:
+This is a library inspired by (but not derived from) the Horde Notification [[http://www.horde.org/]] to enable your scripts to write messages that can be output to the end-user or logged to a file.  By default there are 4 message levels:
 
 * success - a successful event has take place
 * message - a notification message

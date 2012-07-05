@@ -1,6 +1,6 @@
 [[Category:Library::Export vCard Data]]
 
-The code for installation (with steps): [url=http://codeigniter.com/wiki/File:vcard1.0.zip/]vCard Download[/url]
+The code for installation (with steps): [vCard Download](http://codeigniter.com/wiki/File:vcard1.0.zip/)
 
 The little explanation:
 

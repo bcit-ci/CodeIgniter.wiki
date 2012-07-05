@@ -240,6 +240,6 @@ $this->load->helper('field');
 
 ===Other Resources about "CRUD"====
 
-   * [url=http://en.wikipedia.org/wiki/Create,_read,_update_and_delete]Wikipedia[/url]
-   * [url=http://www.adobe.com/education/instruction/teach/workshop/3ccrud/3ccrud.html]Adobe CRUD[/url]
-   * [url=http://casperfabricius.com/site/2006/06/25/railsconf-dhh/]RailsConf[/url]
+   * [Wikipedia](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
+   * [Adobe CRUD](http://www.adobe.com/education/instruction/teach/workshop/3ccrud/3ccrud.html)
+   * [RailsConf](http://casperfabricius.com/site/2006/06/25/railsconf-dhh/)

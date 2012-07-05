@@ -3,7 +3,7 @@
 #### Random password helper
 
 
-This helper will help you get a random password, written by [url=http://www.twitter.com/bjornbjorn]bjornbjorn[/url].
+This helper will help you get a random password, written by [bjornbjorn](http://www.twitter.com/bjornbjorn).
 
 ```php
 

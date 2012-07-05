@@ -1,7 +1,7 @@
 This is a subquery library for CodeIgniter's active record class.  It lets you use active record methods to create subqueries in SQL queries.
 It supports SELECT, JOIN, FROM (and other statements, I guess).  It also supports subqueries inside subqueries.
 
-DOWNLOAD (From GitHub): [url=https://github.com/NTICompass/CodeIgniter-Subqueries]https://github.com/NTICompass/CodeIgniter-Subqueries[/url]
+DOWNLOAD (From GitHub): [https://github.com/NTICompass/CodeIgniter-Subqueries](https://github.com/NTICompass/CodeIgniter-Subqueries)
 
 Example 1 (SELECT):
 ```php

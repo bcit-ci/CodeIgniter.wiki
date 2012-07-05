@@ -12,7 +12,7 @@ Language: English
 ISBN-10: 0470282452
 ISBN-13: 978-0470282458
 
-[url=http://www.wrox.com/WileyCDA/WroxTitle/Professional-CodeIgniter.productCd-0470282452.html]Description of book and excerpts on Publisher's Website[/url]
+[Description of book and excerpts on Publisher's Website](http://www.wrox.com/WileyCDA/WroxTitle/Professional-CodeIgniter.productCd-0470282452.html)
 
 ### Reviews by CodeIgniter Members
 
@@ -33,4 +33,4 @@ Even I won't recommend this to anyone. Code has a lot of bugs, and readability s
 
 ### Reviews on external Websites
 
-[url=http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452]Amazon[/url]
+[Amazon](http://www.amazon.com/Professional-CodeIgniter-Thomas-Myer/dp/0470282452)

@@ -1,7 +1,7 @@
 Extends CI's pagination class (http://codeigniter.com/user_guide/libraries/pagination.html). Just drop it in application/libraries.
 
 
-**EDIT: Latest version of code is in [url=https://github.com/accent-interactive/MY_Pagination]https://github.com/accent-interactive/MY_Pagination[/url]**
+**EDIT: Latest version of code is in [https://github.com/accent-interactive/MY_Pagination](https://github.com/accent-interactive/MY_Pagination)**
 
 
 This MY_Pagination class library is loaded automatically when you load CI's pagination lib. It sets some variables for configuration of the pagination class dynamically, depending on the URI. And it returns the pagination HTML without having to set a lot of data. This makes CI pagination a lot easier to use.

@@ -19,7 +19,7 @@ Development directories:
 
 ### Download and Install
 
-First I downloaded [url=http://httpd.apache.org/download.cgi]Apache[/url], [url=http://mysql.com/downloads/mysql/5.0.html]MySQL[/url] (you want the lighter Essentials package) and [url=http://www.php.net/downloads.php]PHP[/url].
+First I downloaded [Apache](http://httpd.apache.org/download.cgi), [MySQL](http://mysql.com/downloads/mysql/5.0.html) (you want the lighter Essentials package) and [PHP](http://www.php.net/downloads.php).
 
 There's alot of options that you can make to lower the resources used by the install, but I won't venture into that - there's book about it, thick books...
 
@@ -29,7 +29,7 @@ http://blog.stardust
 http://forum.stardust
 http://gallery.stardust
 ```
-These are made by the usage of Apache's [url=http://httpd.apache.org/docs/2.2/vhosts/]vhosts[/url] and the windows hosts (C:\WINDOWS\system32\drivers\etc\hosts) file you can make nice URL's, but that's not the point - really, it makes it alot easier to separate projects and expand/incorporate them.
+These are made by the usage of Apache's [vhosts](http://httpd.apache.org/docs/2.2/vhosts/) and the windows hosts (C:\WINDOWS\system32\drivers\etc\hosts) file you can make nice URL's, but that's not the point - really, it makes it alot easier to separate projects and expand/incorporate them.
 
 To make a new "host", you first add it to the hosts file like this
 ```php
@@ -45,7 +45,7 @@ then you add it to the Apache vhost configuration file &#40;httpd-vhosts.conf&#4
 </VirtualHost>
 
 ```
-another then... reload apache and you're set to use [url=http://mynew.host[/url] Code Igniter projects.
+another then... reload apache and you're set to use [[http://mynew.host]] Code Igniter projects.
 
 This may not make alot of sense on why to use a setup like this, but when you have 10-15 projects/forks/tests running on your can it makes life easier...
 

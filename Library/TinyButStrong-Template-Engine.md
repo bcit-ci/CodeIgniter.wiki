@@ -1,6 +1,6 @@
 [[Category:Library::Template Engine]] | [[Category:Library::External]]
 
-This is a template library that wraps around [url=http://www.tinybutstrong.com]TinyButStrong[/url].
+This is a template library that wraps around [TinyButStrong](http://www.tinybutstrong.com).
 ### Source
 
 **application/init/init_tbswrapper.php**

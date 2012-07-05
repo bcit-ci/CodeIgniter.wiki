@@ -36,7 +36,7 @@ Requires:
 
 **Database:**
 Create the necessary tables in your database importing the following file:
-* [url=http://www.codeigniter.com/wiki/File:auth_mysql.txt/]auth_mysql.txt[/url]
+* [auth_mysql.txt](http://www.codeigniter.com/wiki/File:auth_mysql.txt/)
 
 Create the db_session table in your DB:
 ```php
@@ -63,7 +63,7 @@ Autoload the following helpers by editing the $autoload[’helper] array in your
 
 Almost all the configuration for the auth system can be done via the application\auth.php.  Almost anything from table and field names to views to security can be configured without any code changes to the auth system.
 
-You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide Email chapter, [url=http://www.codeigniter.com/user_guide/libraries/email.html]Guide Setting Email Preferences section[/url], for information on email configuration.  See the Code Igniter User Guide Database chapter, [url=http://www.codeigniter.com/user_guide/database/configuration.html]Database Configuration section[/url], for information on database configuration. 
+You will also need to specify a database.php and email.php configuration scripts.  See the Code Igniter User Guide Email chapter, [Guide Setting Email Preferences section](http://www.codeigniter.com/user_guide/libraries/email.html), for information on email configuration.  See the Code Igniter User Guide Database chapter, [Database Configuration section](http://www.codeigniter.com/user_guide/database/configuration.html), for information on database configuration. 
 
 A system account has been provided with the database scripts.  It has a user name of ‘system’ and a password of ‘changeme’.
 
@@ -97,7 +97,7 @@ SQL: [[File:auth_mysql.txt]]
 SQL(Postgres): [[File:auth_pg.zip]]
 ## Links
 
-The relevant [strike][url=http://www.codeigniter.com/forums/viewthread/2586/]forum thread[/url][/strike] forum threads are [url=http://codeigniter.com/forums/viewthread/45791/P75/#225431]here[/url] and perhaps [url=http://codeigniter.com/forums/viewthread/47119/]here[/url].
+The relevant [strike][forum thread](http://www.codeigniter.com/forums/viewthread/2586/)[/strike] forum threads are [here](http://codeigniter.com/forums/viewthread/45791/P75/#225431) and perhaps [here](http://codeigniter.com/forums/viewthread/47119/).
 
 
 #### Notes

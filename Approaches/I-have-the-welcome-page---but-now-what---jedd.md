@@ -80,7 +80,7 @@ Controllers tend to be **nouns**, and their methods tend to be **verbs**.  This 
 
 ### phpdoc - documentation generator
 
-There's two popular PHP documentation utilities out there, and I happen to have discovered [url="http://www.phpdoc.org/"]phpdoc[/url] first.
+There's two popular PHP documentation utilities out there, and I happen to have discovered [phpdoc]("http://www.phpdoc.org/") first.
 
 It is a script, that uses the PHP command line interpreter, that runs through your code and produces a set of web pages that describe all your functions and classes and stuff.
 
@@ -129,7 +129,7 @@ phpdoc -d /var/www/devel/pdb/app \
 
 ### git - version control
 
-There are lots of resources out on the Intergoogle about setting up and using git - and I recommend this one for starters: [url="http://www.spheredev.org/wiki/Git_for_the_lazy"]Git for the lazy person[/url].
+There are lots of resources out on the Intergoogle about setting up and using git - and I recommend this one for starters: [Git for the lazy person]("http://www.spheredev.org/wiki/Git_for_the_lazy").
 
 git is insanely easy to set up - pretty much 'git init' - and it's about a half hour to get your head around the basic functions.  Perhaps less if you're already familiar with Subversion or something similar.
 

@@ -10,10 +10,10 @@
 Original Author: **Jérôme Jaglale**.
 Original Post (and instructions): [url]http://maestric.com/doc/php/codeigniter_i18n[/url].
 Modifications by **Yeb Reitsma**
-*Placeholders substitution in language strings*: **[url=http://codeigniter.com/member/40637]alvil[/url]** (original wiki page: [url]http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/[/url])
+*Placeholders substitution in language strings*: **[alvil](http://codeigniter.com/member/40637)** (original wiki page: [url]http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/[/url])
 ## What it does:
 
-Use [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class[/url] through the language in the URI:
+Use [CodeIgniter's Language Class](http://codeigniter.com/user_guide/libraries/language.html) through the language in the URI:
 [pre]http://example.com/en/welcome
 http://example.com/es/welcome[/pre]
 with the possibility to add placeholders ("%s") inside your language strings, to make it more dinamic.
@@ -21,7 +21,7 @@ with the possibility to add placeholders ("%s") inside your language strings, to
 
 ### 1. Use pretty URLs (without index.php)
 
-a) With Apache it's usually achieved with **mod_rewrite** through an .htaccess. (See [url=http://codeigniter.com/user_guide/general/urls.html]CodeIgniter User Guide for URLs[/url] for more information about this)
+a) With Apache it's usually achieved with **mod_rewrite** through an .htaccess. (See [CodeIgniter User Guide for URLs](http://codeigniter.com/user_guide/general/urls.html) for more information about this)
 
 
 b) In **.application/config/config.php** set to blank
@@ -337,7 +337,7 @@ where **en|de|fr|nl** are the same languages as in your "MY_Lang"'s "$languages"
 
 ### 6. Creating languages files
 
-As explained in [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class user guide[/url]. Read this carefully to learn how to load, store and write language files.
+As explained in [CodeIgniter's Language Class user guide](http://codeigniter.com/user_guide/libraries/language.html). Read this carefully to learn how to load, store and write language files.
 
 You can add **placeholders** inside your strings. For instance, if you like to add the "username" to a string, you can by writing this lang string:
 ```php
@@ -379,7 +379,7 @@ To fetch a lang line or add an anchor:
 <p>&lt;?=anchor('music','Shania Twain')?&gt;</p>
 ```
 
-Read [url=http://codeigniter.com/user_guide/helpers/language_helper.html]CodeIgniter's Language Helper user guide[/url] to learn more on how to fetch language lines.
+Read [CodeIgniter's Language Helper user guide](http://codeigniter.com/user_guide/helpers/language_helper.html) to learn more on how to fetch language lines.
 
 
 In case you use placeholders inside your language strings, you can use them like this:
@@ -422,7 +422,7 @@ anchor($this->lang->switch_uri('fr'),'Display current page in French');
 
 ## Further information and useful modifications
 
-- [url=http://codeigniter.com/forums/viewthread/197965/#930928]Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"[/url]
+- [Avoid Spider Bots problems with "$_SERVER['HTTP_ACCEPT_LANGUAGE']"](http://codeigniter.com/forums/viewthread/197965/#930928)
 
 ## Disclaimer
 

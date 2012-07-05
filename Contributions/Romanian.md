@@ -1,15 +1,15 @@
 **CodeIgniter language packs**
 
 [quote]
-[url=http://codeigniter.com/wiki/File:romanian-1.7.1.zip/]Version 1.7.x[/url] translated by Edmond.
+[Version 1.7.x](http://codeigniter.com/wiki/File:romanian-1.7.1.zip/) translated by Edmond.
 [/quote]
 
 [quote]
-[url=http://codeigniter.com/wiki/File:romanian163.zip/]Version 1.6.x[/url] translated by Edmond.
+[Version 1.6.x](http://codeigniter.com/wiki/File:romanian163.zip/) translated by Edmond.
 [/quote]
 
 [quote]
-[url=http://www.derekallard.com/img/post_resources/romanian.zip]Version 1.5.x[/url] translated by Marius Visan
+[Version 1.5.x](http://www.derekallard.com/img/post_resources/romanian.zip) translated by Marius Visan
 [/quote]
 
 **User Guide translations**

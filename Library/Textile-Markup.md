@@ -1,10 +1,10 @@
 [[Category:Library::Markup]] | [[Category:Library::External]]
 
-[url=http://textism.com/tools/textile/]Textile[/url] is a lightweight markup language originally developed by Dean Allen and billed as a "humane Web text generator". Textile converts its marked-up text input to valid, well-formed XHTML and also inserts character entity references for apostrophes, opening and closing single and double quotation marks, ellipses and em dashes.
+[Textile](http://textism.com/tools/textile/) is a lightweight markup language originally developed by Dean Allen and billed as a "humane Web text generator". Textile converts its marked-up text input to valid, well-formed XHTML and also inserts character entity references for apostrophes, opening and closing single and double quotation marks, ellipses and em dashes.
 
-Previously, the use of [url=http://jimandlissa.com/project/textilephp]TextilePHP[/url] was the recommended way to get Textile for use with CI. However, TextilePHP now seems to be defunct. You might think that downloading Textile from the [url=http://textile.thresholdstate.com/]Textile homepage[/url] would seem like a good option, but the Textile version 2.0 available for download from the Textile homepage is outdated and contains at least one bug relating to outputting lists.
+Previously, the use of [TextilePHP](http://jimandlissa.com/project/textilephp) was the recommended way to get Textile for use with CI. However, TextilePHP now seems to be defunct. You might think that downloading Textile from the [Textile homepage](http://textile.thresholdstate.com/) would seem like a good option, but the Textile version 2.0 available for download from the Textile homepage is outdated and contains at least one bug relating to outputting lists.
 
-For the most up to date Textile, download the latest [url=http://textpattern.com/download]Textpattern[/url], extract the files and grab the classTextile.php file. Even though this file is also designated as version 2.0 it is in fact newer than the one that you get from the Textile homepage and works better.
+For the most up to date Textile, download the latest [Textpattern](http://textpattern.com/download), extract the files and grab the classTextile.php file. Even though this file is also designated as version 2.0 it is in fact newer than the one that you get from the Textile homepage and works better.
 
 Integrating Textile in to CodeIgniter is pretty straight forward, and is ideal for content-based websites where it makes sense to use Textile-formatted text for page content - it can be stored in plain text files and loaded as views, or it can be stored in a database.
 

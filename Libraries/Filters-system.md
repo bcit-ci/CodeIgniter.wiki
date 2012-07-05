@@ -227,7 +227,7 @@ class Test_filter extends Filter {
 ###  BUG 
 
 
-I've found a bug on the way filters are applied, [url=http://codeigniter.com/forums/viewthread/54842/]discussion[/url] is over here.
+I've found a bug on the way filters are applied, [discussion](http://codeigniter.com/forums/viewthread/54842/) is over here.
 
 **Temporary fix:** [url]http://codeigniter.com/forums/viewthread/46009/P30/#270877[/url]
 

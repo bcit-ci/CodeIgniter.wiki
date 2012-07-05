@@ -37,10 +37,10 @@ This page is where we should be able to point those people, and hopefully reduce
 
 ### Something is going wrong
 
-Before posting a message with this level of detail, review the guide on  [url="http://codeigniter.com/wiki/How_to_ask_a_good_question/"]how to ask a good question[/url].
+Before posting a message with this level of detail, review the guide on  [how to ask a good question]("http://codeigniter.com/wiki/How_to_ask_a_good_question/").
 
 In general, the process is simple:
- **1**. Confirm what SQL is actually being passed to your database (see the [url="/wiki/FAQ"]FAQ[/url] for how to do this)
+ **1**. Confirm what SQL is actually being passed to your database (see the [FAQ]("/wiki/FAQ") for how to do this)
  **2**. Replicate the SQL using a native interface (eg. the MySQL CLI) to determine where the problem lies
 
 
@@ -54,7 +54,7 @@ In general, the process is simple:
 
 ### How do I limit the memory usage?
 
-You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as **INSERTs**) do not return a database object, so you can't free() them.  With *very many* INSERTs this can really bite you, as CI defaults to saving all your queries.
+You can use [$result->free_result()]("/user_guide/database/results.html") to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as **INSERTs**) do not return a database object, so you can't free() them.  With *very many* INSERTs this can really bite you, as CI defaults to saving all your queries.
 
 An *undocumented* CI feature is available to turn this off:
 ```php
@@ -76,7 +76,7 @@ There may be performance (caching) issues associated with disabling this across 
 
 
 **Answer 1**
-Turn on [url="http://codeigniter.com/user_guide/general/profiling.html"]profiling[/url] (part of the benchmarking class) - this will show the full detail of all the SQL queries for the page.
+Turn on [profiling]("http://codeigniter.com/user_guide/general/profiling.html") (part of the benchmarking class) - this will show the full detail of all the SQL queries for the page.
 
 **Answer 2**
 You can do this before your query:
@@ -103,7 +103,7 @@ $this->db->select("COUNT('foo') AS foo_count", FALSE);
 // Run your query, and then use the foo_count variable.
 
 ```
-Refer to the CI User Manual's section on [url="/user_guide/database/active_record.html"]Active Record Class[/url] for more information.
+Refer to the CI User Manual's section on [Active Record Class]("/user_guide/database/active_record.html") for more information.
 
 
 
@@ -207,7 +207,7 @@ $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
 
 *(Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)*
 
-This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
+This is covered in the [Query Helper Functions]("http://codeigniter.com/user_guide/database/helpers.html") section of the CI User Guide - the function you're looking for is:
 ```php
 
 $foo = $this->db->insert_id();
@@ -223,14 +223,14 @@ $foo = $this->db->insert_id();
 ### How can I tell if an UPDATE was successful, or how many rows were updated?
 
 
-The [url="/user_guide/database/helpers.html"]AR Helpers[/url] page suggests this construct will work for you:
+The [AR Helpers]("/user_guide/database/helpers.html") page suggests this construct will work for you:
 ```php
 
 $x = $this->db->affected_rows();
 
 ```
 
-Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] provides some cautionary words for MySQL users.  Specifically:
+Consulting the [PHP.net documentation for mysql_affected_rows()]("http://php.net/manual/en/function.mysql-affected-rows.php") provides some cautionary words for MySQL users.  Specifically:
 [quote][i]"When using UPDATE, MySQL will not update columns where the new value is the same as the old value. This creates the possibility that mysql_affected_rows() may not actually equal the number of rows matched, only the number of rows that were literally affected by the query."
 [/i]
 [/quote]
@@ -245,7 +245,7 @@ Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]
 ### How can I tell if a DELETE was successful, or how many rows were deleted?
 
 
-The [url="/user_guide/database/helpers.html"]AR Helpers[/url] page suggests this construct will work for you:
+The [AR Helpers]("/user_guide/database/helpers.html") page suggests this construct will work for you:
 ```php
 
 $x = $this->db->affected_rows();
@@ -262,7 +262,7 @@ This page also provides a caveat for MySQL users.  The affected_rows() function 
 
 ```
 
-Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] reveals the underlying function has its own caveats.  Btw, the *delete hack* mentioned is located at line 47 of the **mysql_driver.php** file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
+Consulting the [PHP.net documentation for mysql_affected_rows()]("http://php.net/manual/en/function.mysql-affected-rows.php") reveals the underlying function has its own caveats.  Btw, the *delete hack* mentioned is located at line 47 of the **mysql_driver.php** file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
 
 
 

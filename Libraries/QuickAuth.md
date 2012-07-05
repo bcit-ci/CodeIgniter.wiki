@@ -12,9 +12,9 @@ Features:
 
 In my opinion the best thing about QuickAuth is that it will accept variables posted from your controller allowing you to use any style of form that you wish, ranging from a simple HTML one through to a flash login application.
 
-[url=http://www.daveblencowe.com/category/development/codeigniter/quickauth-authentication-library/]Click here to find out more about QuickAuth including links to the latest revisions.[/url]
+[Click here to find out more about QuickAuth including links to the latest revisions.](http://www.daveblencowe.com/category/development/codeigniter/quickauth-authentication-library/)
 
-[url=http://github.com/syntaxmonster/Codeigniter-Authentication-Library/tree/master]Click here to get the code on Github.[/url]
+[Click here to get the code on Github.](http://github.com/syntaxmonster/Codeigniter-Authentication-Library/tree/master)
 
 [[Category:Libraries::Community]]
 [[Category:Libraries::Authorization]]

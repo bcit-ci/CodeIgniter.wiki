@@ -14,12 +14,12 @@ There are two versions to download: The basic, and the full. The full comes with
 To install the basic version, just drag & drop the files/folders into their respective folders (as shown in the directory structure of the zip)
 ### Resources
 
-[url=http://citastic.com/JTabyBackend/JTaby1_2Final/backend.php]Live Demo (username: demo, password: demo)[/url]
-[url=http://citastic.com/JTabyBackend/CodeIgniter/Documentation.html] Documentation [/url]
-[url=http://citastic.com/JTabyBackend/JTabyBackendBasic_1_2_1.zip]Download JTabyBackend Basic[/url] (932 KB)
-[url=http://citastic.com/JTabyBackend/JTabyBackend_1_2_1.zip]Download link (With CI Bundled - contains a bug fix)[/url] (1.2 MB)
-[url=http://citastic.com/JTabyBackend/JTaby Setup Walkthrough.mov]Setup video[/url]
-[url=http://codeigniter.com/forums/viewthread/64053/]Forum[/url]
+[Live Demo (username: demo, password: demo)](http://citastic.com/JTabyBackend/JTaby1_2Final/backend.php)
+[ Documentation ](http://citastic.com/JTabyBackend/CodeIgniter/Documentation.html)
+[Download JTabyBackend Basic](http://citastic.com/JTabyBackend/JTabyBackendBasic_1_2_1.zip) (932 KB)
+[Download link (With CI Bundled - contains a bug fix)](http://citastic.com/JTabyBackend/JTabyBackend_1_2_1.zip) (1.2 MB)
+[Setup video](http://citastic.com/JTabyBackend/JTaby Setup Walkthrough.mov)
+[Forum](http://codeigniter.com/forums/viewthread/64053/)
 
 The zip also contains CodeIgniter (latest release). The video should be sufficient to help you setup the system and play with it. It shouldn't take you longer than 1 hour to figure how everything works, it's quite simple: Just look at the bundled examples.
 ### Main System Features

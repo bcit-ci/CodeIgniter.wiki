@@ -4,10 +4,10 @@ Community Auth has just been updated to use CI 2.1.0. The download available at 
 
 Blessings,
 Brian Gottier
-[url=http://brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
+[Brian's Web Design - Temecula, CA](http://brianswebdesign.com)
 
 Offical Website:
-[url=http://community-auth.com]Community Auth[/url]
+[Community Auth](http://community-auth.com)
 
 Repository and Download at Bitbucket:
 [url]https://bitbucket.org/skunkbad/community-auth-ci-session-version[/url]

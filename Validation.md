@@ -29,7 +29,7 @@ no_space     No     Returns FALSE if the supplied post contains spaces.
 =================[size=4]Code[/size]========================
 
 [size=3]no_space[/size]
-[url=http://codeigniter.com/forums/member/41074/]Author: TaMeR[/url]
+[Author: TaMeR](http://codeigniter.com/forums/member/41074/)
 ```php
 
 /**
@@ -70,7 +70,7 @@ $lang['no_space']        = "The %s field may not contain spaces.";
 =================[size=4]Code[/size]========================
 
 [size=3]valid_country[/size]
-[url=http://codeigniter.com/forums/member/49849/]Author: Higher Logic[/url]
+[Author: Higher Logic](http://codeigniter.com/forums/member/49849/)
 ```php
 
 /**

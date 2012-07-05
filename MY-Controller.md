@@ -6,11 +6,11 @@ Take care - these instructions are for CodeIgniter **1.7.x** - the **2.x** relea
 [h2]
 Overview
 [/h2]
-We assume here that you have an understanding of CI and MVC fundamentals.  You will have read through the [url="/user_guide"]User Guide[/url], especially the sections on [url="/user_guide/general/controllers.html"]Controllers[/url] and [url="/user_guide/general/models.html"]Models[/url].
+We assume here that you have an understanding of CI and MVC fundamentals.  You will have read through the [User Guide]("/user_guide"), especially the sections on [Controllers]("/user_guide/general/controllers.html") and [Models]("/user_guide/general/models.html").
 
-The subject of extending core controllers is discussed briefly in a few places in the manual - specifically in the [url="user_guide/general/core_classes.html"]Core Classes[/url] and [url="user_guide/general/creating_libraries.html"]Creating Libraries[/url] pages.
+The subject of extending core controllers is discussed briefly in a few places in the manual - specifically in the [Core Classes]("user_guide/general/core_classes.html") and [Creating Libraries]("user_guide/general/creating_libraries.html") pages.
 
-The **intent** of extending the core Controller is to provide methods and attributes to all your normal Controllers.  There are other ways of providing this kind of pervasive functionality - including [url="/user_guide/general/hooks.html"]Hooks[/url], [url="/user_guide/general/creating_libraries.html"]Libraries[/url] and [url="/user_guide/general/helpers.html"]Helpers[/url].  You should familiarise yourself with the methods and benefits of those alternatives before assuming the following is *the* answer to your question.
+The **intent** of extending the core Controller is to provide methods and attributes to all your normal Controllers.  There are other ways of providing this kind of pervasive functionality - including [Hooks]("/user_guide/general/hooks.html"), [Libraries]("/user_guide/general/creating_libraries.html") and [Helpers]("/user_guide/general/helpers.html").  You should familiarise yourself with the methods and benefits of those alternatives before assuming the following is *the* answer to your question.
 
 Finally, it's assumed that you have an application that does *something* - it doesn't matter what, merely that you have an existing Controller that we can work with here.
 
@@ -191,4 +191,4 @@ More often you would use a MY_Controller for 'on-every-page-load' activities lik
  **o** applying an authentication layer - often tied in with Session data,
  **o** generating common view partials (headers, footers, menus).
 
-As an example of the last one there, have a read of Jedd's [url="/wiki/Header_and_Footer_and_Menu_on_every_page_-_jedd/"]header, footer and menu on every page[/url] article.
+As an example of the last one there, have a read of Jedd's [header, footer and menu on every page]("/wiki/Header_and_Footer_and_Menu_on_every_page_-_jedd/") article.

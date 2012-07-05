@@ -35,7 +35,7 @@ The implementation of flash attributes is based on the Native_session session im
 
 The original concept:
  * [[PHPsession]]
- * [url=http://www.codeigniter.com/forums/viewthread/529/]Discussion thread[/url]
+ * [Discussion thread](http://www.codeigniter.com/forums/viewthread/529/)
 
 ### Variable Session Times
 

@@ -1,6 +1,6 @@
 [[Category:Core::GET]]
-If you want to enable $_GET in your CI app, [url=http://codeigniter.com/forums/viewthread/56389/]check out this thread[/url]
-For enabling it site-wide [url=http://codeigniter.com/forums/viewthread/56389/#277621]look here[/url]
+If you want to enable $_GET in your CI app, [check out this thread](http://codeigniter.com/forums/viewthread/56389/)
+For enabling it site-wide [look here](http://codeigniter.com/forums/viewthread/56389/#277621)
 
 Briefly, it depends on if you want it site wide or for a few pages.
 

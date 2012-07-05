@@ -9,31 +9,31 @@ We encourage you to post your tutorials, tidbits, examples, and other resources 
 
 ### Selected categories & articles
 
-To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
+To view a full list of available articles, please [click here](http://www.codeigniter.com/wiki/Special:Titles) or use the navigation on the left.
 
 [style=" style="display:block;float:left;width:33%]
-[url=/wiki/Category:Help]Getting started »[/url]
-[url=/wiki/FAQ]FAQ[/url]
-[url=/wiki/Category:Help::Tutorials]Tutorials[/url]
-[url=/user_guide/]User Guide[/url]
-[url=/wiki/Approaches]Approaches[/url]
+[Getting started »](/wiki/Category:Help)
+[FAQ](/wiki/FAQ)
+[Tutorials](/wiki/Category:Help::Tutorials)
+[User Guide](/user_guide/)
+[Approaches](/wiki/Approaches)
 
-[url=/wiki/Category:Community]Community »[/url]
-[url=/wiki/How_to_ask_a_good_question/]How to ask a good question[/url]
-[url=/forums/]Forums[/url]
-[url=/wiki/IRC]IRC[/url]
+[Community »](/wiki/Category:Community)
+[How to ask a good question](/wiki/How_to_ask_a_good_question/)
+[Forums](/forums/)
+[IRC](/wiki/IRC)
 
 [/style]
 
 [style=" style="display:block;float:left;width:33%]
-[url=/wiki/Contributions]Contributions »[/url]
-[url=/wiki/Applications]Applications[/url]
-[url=/wiki/Controllers]Controllers[/url]
-[url=/wiki/Helpers]Helpers[/url]
-[url=/wiki/Languages]Languages[/url]
-[url=/wiki/Libraries]Libraries[/url]
-[url=/wiki/Modifications]Modifications[/url]
-[url=/wiki/Plugins]Plugins[/url]
+[Contributions »](/wiki/Contributions)
+[Applications](/wiki/Applications)
+[Controllers](/wiki/Controllers)
+[Helpers](/wiki/Helpers)
+[Languages](/wiki/Languages)
+[Libraries](/wiki/Libraries)
+[Modifications](/wiki/Modifications)
+[Plugins](/wiki/Plugins)
 [/style]
 
 

@@ -6,8 +6,8 @@ PT-BR
 
 Deprecated
 [[File:pt-br_1.7.2_utf8.zip | Version 1.7.2 (pt-br)]] | Revised 03.12.2009 | UTF-8 + Fixes | by Matheus G. Bombonato
-[[File:pt-br_1.7.1_.zip | Version 1.7.2 (pt-br)]] fixed file bugs by [url=http://www.controledereservas.com.br/]Fernando E. Borba[/url] - Revised 02-10-2009
-[[File:pt-br_1.7.1.zip | Version 1.7.1 (pt-br)]] translated by [url=http://www.avro.com.br/]AVRO – Sistemas e Normas de Tradução Ltda.[/url]
+[[File:pt-br_1.7.1_.zip | Version 1.7.2 (pt-br)]] fixed file bugs by [Fernando E. Borba](http://www.controledereservas.com.br/) - Revised 02-10-2009
+[[File:pt-br_1.7.1.zip | Version 1.7.1 (pt-br)]] translated by [AVRO – Sistemas e Normas de Tradução Ltda.](http://www.avro.com.br/)
 
 PT-PT
 [[File:pt-pt_1.7.1_utf8.zip | Version 1.7.1 (pt-pt)]] | 14.8.2009 | UTF-8 | by Alexandre Parra da Silva

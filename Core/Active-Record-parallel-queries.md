@@ -1,6 +1,6 @@
 [[Category:Core]] | [[Category:Core::Database]] | [[Category:Core::Community]]
 
-This is a replacement of the **system/database/DB_active_rec.php** file, allowing you to use several CI Active Record threads at the same time without overlapping. See the relevant [url=http://codeigniter.com/forums/viewthread/54113/]forum thread[/url].
+This is a replacement of the **system/database/DB_active_rec.php** file, allowing you to use several CI Active Record threads at the same time without overlapping. See the relevant [forum thread](http://codeigniter.com/forums/viewthread/54113/).
 
 Sample code:
 ```php

@@ -138,6 +138,6 @@ class MY_Hooks extends CI_Hooks {
 ```
 
 If there are any bugs and question feel free to pm/email me.
-**Author:** [url=http://codeigniter.com/forums/member/90431/]dazoe[/url]
+**Author:** [dazoe](http://codeigniter.com/forums/member/90431/)
 
 [[Category:Contributions::Libraries::Miscallenous]]

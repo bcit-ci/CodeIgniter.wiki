@@ -1,5 +1,5 @@
 **INTRODUCTION**
-This is a port of the QRcode image PHP scripts  version 0.50g, by [url=http://www.swetake.com/]Y.Swetake[/url] (Japanese page). The code itself is pretty much untouched from his original version, I simply converted it into a CodeIgniter helper file. The zip file below contains all of the original read-me files as well as his original source file.
+This is a port of the QRcode image PHP scripts  version 0.50g, by [Y.Swetake](http://www.swetake.com/) (Japanese page). The code itself is pretty much untouched from his original version, I simply converted it into a CodeIgniter helper file. The zip file below contains all of the original read-me files as well as his original source file.
 
 *Note: this file is now hosted on my personal site: [url]http://bobsawyer.com/files/qr_image_helper.zip[/url]*
 
@@ -127,7 +127,7 @@ Version 1.0: 03 December 2008
 
 
 **TECHNICAL SUPPORT**
-Bear in mind that I did not write the QRCode generator itself, I merely ported it to CI, and can only support it to that extent. In other words, if you have problems with the generator itself, please contact the original author. If you have problems setting up or using this helper within your CI project, I can probably help with that. For any questions or problems with this helper file, visit the [url=http://codeigniter.com/forums/viewthread/98807/]official support forum thread[/url] and I'll do my best to assist.
+Bear in mind that I did not write the QRCode generator itself, I merely ported it to CI, and can only support it to that extent. In other words, if you have problems with the generator itself, please contact the original author. If you have problems setting up or using this helper within your CI project, I can probably help with that. For any questions or problems with this helper file, visit the [official support forum thread](http://codeigniter.com/forums/viewthread/98807/) and I'll do my best to assist.
 
 Cheers,
 

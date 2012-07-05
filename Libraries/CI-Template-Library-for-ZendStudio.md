@@ -30,7 +30,7 @@ I'm expect for your suggestions.
 
 ### Download
 
-[url=http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/]CI Template Library for ZStudio v1.0 (CI 1.5.2 and Ci 1.5.3)[/url]
+[CI Template Library for ZStudio v1.0 (CI 1.5.2 and Ci 1.5.3)](http://www.codeigniter.com/wiki/83f9a6650110d1762072dc4780650563/)
 
 What's new on CI Template Library for ZStudio v1.2:
 Included templates for most used helpers:

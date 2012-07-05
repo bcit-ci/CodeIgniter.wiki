@@ -3,8 +3,8 @@
 
 The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
 
-[url=http://www.phpdoctrine.org/documentation/manual/0_10]Doctrine 0.10 Manual[/url]
-[url=http://www.phpdoctrine.org/documentation/api/0_10]Doctrine 0.10 API Docs[/url]
+[Doctrine 0.10 Manual](http://www.phpdoctrine.org/documentation/manual/0_10)
+[Doctrine 0.10 API Docs](http://www.phpdoctrine.org/documentation/api/0_10)
 
 ### Download Doctrine
 
@@ -26,7 +26,7 @@ $ svn propedit svn:externals database
 
 ```
 
-Check [url=http://www.doctrine-project.org/download]Doctrine download page[/url] for the latest version
+Check [Doctrine download page](http://www.doctrine-project.org/download) for the latest version
 
 ### Setup Doctrine
 
@@ -92,7 +92,7 @@ require_once BASEPATH.'codeigniter/CodeIgniter'.EXT;
 
 ### Another Method to Bootstrap Doctrine
 
-While the above listed technique is effective, it requires editing index.php, which I would like to avoid (to be sure upgrades are seamless I like to avoid all core CI files). CI provides a "hooks" mechanism that can be used in a much cleaner and easier fashion. This technique is described [url="http://blog.medryx.org/2008/10/04/codeigniter-and-doctrine/"]here[/url]
+While the above listed technique is effective, it requires editing index.php, which I would like to avoid (to be sure upgrades are seamless I like to avoid all core CI files). CI provides a "hooks" mechanism that can be used in a much cleaner and easier fashion. This technique is described [here]("http://blog.medryx.org/2008/10/04/codeigniter-and-doctrine/")
 
 ### Setup Command Line Interface
 

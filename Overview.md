@@ -8,28 +8,28 @@ We encourage you to post your tutorials, tidbits, examples, and other resources 
 
 ### Selected categories & articles
 
-To view a full list of available articles, please [url=http://www.codeigniter.com/wiki/Special:Titles]click here[/url] or use the navigation on the left.
+To view a full list of available articles, please [click here](http://www.codeigniter.com/wiki/Special:Titles) or use the navigation on the left.
 
 [style=" style="display:block;float:left;width:33%]
-[url=/wiki/Category:Help]Help »[/url]
-[url=/wiki/FAQ]FAQ[/url]
-[url=/wiki/Category:Help::Tutorials]Tutorials[/url]
-[url=/user_guide/]User Guide[/url]
+[Help »](/wiki/Category:Help)
+[FAQ](/wiki/FAQ)
+[Tutorials](/wiki/Category:Help::Tutorials)
+[User Guide](/user_guide/)
 
-[url=/wiki/Category:Community]Community »[/url]
-[url=/forums/]Forums[/url]
-[url=/wiki/IRC]IRC[/url]
+[Community »](/wiki/Category:Community)
+[Forums](/forums/)
+[IRC](/wiki/IRC)
 [/style]
 
 [style=" style="display:block;float:left;width:33%]
-[url=/wiki/Category:Contributions]Contributions »[/url]
-[url=/wiki/Category:Contributions::Applications]Applications[/url]
-[url=/wiki/Category:Contributions::Helpers]Helpers[/url]
-[url=/wiki/Category:Contributions::Languages]Languages[/url]
-[url=/wiki/Category:Contributions::Libraries]Libraries[/url]
-[url=/wiki/Category:Contributions::Modifications]Modifications[/url]
-[url=/wiki/Category:Contributions::Plugins]Plugins[/url]
-[url=/wiki/Category:Contributions::Miscallenous]Miscallenous[/url]
+[Contributions »](/wiki/Category:Contributions)
+[Applications](/wiki/Category:Contributions::Applications)
+[Helpers](/wiki/Category:Contributions::Helpers)
+[Languages](/wiki/Category:Contributions::Languages)
+[Libraries](/wiki/Category:Contributions::Libraries)
+[Modifications](/wiki/Category:Contributions::Modifications)
+[Plugins](/wiki/Category:Contributions::Plugins)
+[Miscallenous](/wiki/Category:Contributions::Miscallenous)
 [/style]
 
 

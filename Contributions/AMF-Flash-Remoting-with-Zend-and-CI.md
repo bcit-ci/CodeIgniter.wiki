@@ -19,8 +19,8 @@ Matt Johnson
 Lead Interactive Developer
 Coolfire Media
 St. Louis, MO USA
-E: [url=mailto:mjohnson@coolfiremedia.com]mjohnson@coolfiremedia.com[/url]
-W: [url=http://www.coolfiremedia.com]www.coolfiremedia.com[/url]
+E: [mjohnson@coolfiremedia.com](mailto:mjohnson@coolfiremedia.com)
+W: [www.coolfiremedia.com](http://www.coolfiremedia.com)
 
 ### The following components are needed to make this work:
 
@@ -30,7 +30,7 @@ W: [url=http://www.coolfiremedia.com]www.coolfiremedia.com[/url]
 
 ### Part 1: Download and integrate the Zend Framework
 
-**(A)** Start by visiting [url=http://framework.zend.com]framework.zend.com[/url] and download the current minimal package, which at the time of authoring is 1.7.2.  This will provide you with all the core components needed to implement AMF into your project.  Once unzipped you should create the following folder and copy over your Zend framework files.  Make sure the Zend package contains the AMF directory.
+**(A)** Start by visiting [framework.zend.com](http://framework.zend.com) and download the current minimal package, which at the time of authoring is 1.7.2.  This will provide you with all the core components needed to implement AMF into your project.  Once unzipped you should create the following folder and copy over your Zend framework files.  Make sure the Zend package contains the AMF directory.
 
 ```php
 system->application->libraries->Zend
@@ -295,7 +295,7 @@ function saveJpgImage($obj)
 
 ### Closing Remarks:
 
-This is just a simple example of using AMF and you can get much more complex.  A great resource for learning more is from the original AMFPHP project or through the Community Wiki at Zend [url=http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold](http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold)[/url]
+This is just a simple example of using AMF and you can get much more complex.  A great resource for learning more is from the original AMFPHP project or through the Community Wiki at Zend [(http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold)](http://framework.zend.com/wiki/display/ZFPROP/Zend_Amf+-+Wade+Arnold)
 
 The Zend programming documentation for AMF can be found here
-[url=http://framework.zend.com/manual/en/zend.amf.html]http://framework.zend.com/manual/en/zend.amf.html[/url]
+[http://framework.zend.com/manual/en/zend.amf.html](http://framework.zend.com/manual/en/zend.amf.html)

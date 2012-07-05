@@ -1,4 +1,4 @@
-**This is a tutorial how to integrate PEAR into Codeigniter by [url=http://www.tecsteps.de/codeigniter]Fabian Wesner (german specialist for codeigniter )[/url]**
+**This is a tutorial how to integrate PEAR into Codeigniter by [Fabian Wesner (german specialist for codeigniter )](http://www.tecsteps.de/codeigniter)**
 
 #### What is PEAR?
 
@@ -124,6 +124,6 @@ function example(){
 
 ```
 
-Thanks to [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com[/url]
+Thanks to [4webby.com](http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter)
 
 [[Category:Help::Tutorials]]

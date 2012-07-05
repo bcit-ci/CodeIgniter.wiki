@@ -11,12 +11,12 @@
 application/3rdparty
 ```
 
-2) [url=http://sourceforge.net/project/showfiles.php?group_id=128076]Download TCPDF[/url] and extract it into the **3rdparty** folder you just created. You should now have:
+2) [Download TCPDF](http://sourceforge.net/project/showfiles.php?group_id=128076) and extract it into the **3rdparty** folder you just created. You should now have:
 ```php
 application/3rdparty/tcpdf/...
 ```
 
-3) Download the [url=http://codeigniter.com/wiki/5b16a3c51a694839b3470eaa8d838b2e/]TCPDF integration library[/url] and install it in your application folder:
+3) Download the [TCPDF integration library](http://codeigniter.com/wiki/5b16a3c51a694839b3470eaa8d838b2e/) and install it in your application folder:
 ```php
 application/config/tcpdf.php
 application/libraries/pdf.php

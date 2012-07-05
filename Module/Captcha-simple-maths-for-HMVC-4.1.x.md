@@ -10,7 +10,7 @@ This is a simple textual maths captcha that can be freely configured, and allows
 
 ### Installation:
 
-You first need to install the [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]HMVC 4.1.x module[/url]. It is tested with CI 1.6.x (tested on latest 1.6.3 as well) and HMVC version 4.1.11 (and up) - should work with versions above this as well (I guess it's not up to me, though :) )
+You first need to install the [HMVC 4.1.x module](http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/). It is tested with CI 1.6.x (tested on latest 1.6.3 as well) and HMVC version 4.1.11 (and up) - should work with versions above this as well (I guess it's not up to me, though :) )
 After you download the file, extract the kcs_captcha_module folder from the attached zip to your app/modules folder. You are good.
 
 

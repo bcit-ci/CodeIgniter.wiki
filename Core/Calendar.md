@@ -12,7 +12,7 @@ For developing international projects using CodeIgniter framework, beside langua
 
 ### Architecture
 
-There is a Multi_Calendar library in the heart of new calendar library. This class is a collection of functions and constants converted to PHP syntax from an already JS code mentions in PHP documentation, [url=http://www.fourmilab.ch/documents/calendar/]Calendar reference[/url].
+There is a Multi_Calendar library in the heart of new calendar library. This class is a collection of functions and constants converted to PHP syntax from an already JS code mentions in PHP documentation, [Calendar reference](http://www.fourmilab.ch/documents/calendar/).
 
 User can load it and use it to convert about 11 different calendars dates or check if it is Leap year in that calendar. This way users will have a complete calendar library for almost all existing calendar.
 

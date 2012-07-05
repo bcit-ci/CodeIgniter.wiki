@@ -2,15 +2,15 @@
 
 
 **Nov 6, 2007.  For updated references:**
-See forum topic: [url=http://codeigniter.com/forums/viewthread/59808/]Xajax 0.5.3 in Code Igniter 1.5.4[/url]
+See forum topic: [Xajax 0.5.3 in Code Igniter 1.5.4](http://codeigniter.com/forums/viewthread/59808/)
 Wiki Entry: [[Xajax perfect setup]]
 
 
 Note: This doc is obsolete
 
-(Originally at [url=http://www.codeigniter.com/forums/viewthread/493/]http://www.codeigniter.com/forums/viewthread/493/[/url] and [url=http://www.codeigniter.com/forums/viewthread/248/]http://www.codeigniter.com/forums/viewthread/248/[/url])
+(Originally at [http://www.codeigniter.com/forums/viewthread/493/](http://www.codeigniter.com/forums/viewthread/493/) and [http://www.codeigniter.com/forums/viewthread/248/](http://www.codeigniter.com/forums/viewthread/248/))
 
-[url=http://xajax.sourceforge.net]Xajax[/url] is an AJAX library for PHP that allows you to create AJAX functionality without writing javascript. It's very functional and fairly simple to use.
+[Xajax](http://xajax.sourceforge.net) is an AJAX library for PHP that allows you to create AJAX functionality without writing javascript. It's very functional and fairly simple to use.
 
 To set this up, put xajax.php (originally called xajax.inc.php - removed the .inc to be more Codeigniter-like) and xajaxResponse.inc.php (I left the .inc in here, since it’s included by xajax.php) in your application/libraries/ folder. Create an application/init/init_xajax.php file:
 

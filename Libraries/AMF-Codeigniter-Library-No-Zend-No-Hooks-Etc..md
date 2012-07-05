@@ -9,12 +9,12 @@ this AMF library will give you full access to your CI Models, as well as any lib
 Instead of trying to bootstrap CI, or use models outside of your app.  We create a CI controller, and a CI AMF library that uses AMF as packaged. - Then you create an AMF Services in the services folder that just extends your CI models, and gives you full access
 
 **Full Working Example**
-We have packaged up the entire working sample that includes a fresh CI 1.7.1, AMF 1.9 and 2 flash samples modified from the Open Source Flash Development book chapter by ([url=http://www.wadearnold.com/blog] Wade Arnold[/url]) and a sample product mysql table.
+We have packaged up the entire working sample that includes a fresh CI 1.7.1, AMF 1.9 and 2 flash samples modified from the Open Source Flash Development book chapter by ([ Wade Arnold](http://www.wadearnold.com/blog)) and a sample product mysql table.
 
 
 All of the sample code assumes you ARE NOT using a .htaccess file, and also assumes you are using the default everything.  If you have moved your app and system path outside your webroot (as you should) it should still work fine too.
 
-[url=http://www.philpalmieri.com/public/clean-ci-amfphp.zip] Dowload the files [/url]
+[ Dowload the files ](http://www.philpalmieri.com/public/clean-ci-amfphp.zip)
 
 **And away we go: Instructions / Explanation of whats going on**
 
@@ -173,7 +173,7 @@ package com.page12.hello_world {
 
 **Step 10:** Send us beer money
 
-We use [url=http://www.charlesproxy.com]Charles Proxy debugging tool[/url] and highly recommedn it when developing with flash.
+We use [Charles Proxy debugging tool](http://www.charlesproxy.com) and highly recommedn it when developing with flash.
 
 If you get any weird errors, add soem comments so others can benefit.
 

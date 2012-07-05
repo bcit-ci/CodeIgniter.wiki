@@ -2,7 +2,7 @@
 A simple extension to add an adaptive resize method to the native CI Image_lib.  Just download the library and extract it to your libraries folder.
 
 <h2>Download</h2>
-[url=http://codeigniter.com/wiki/69d1d9e6512160de3f41d4e72976e1f1/]Download[/url]
+[Download](http://codeigniter.com/wiki/69d1d9e6512160de3f41d4e72976e1f1/)
 
 <h2>What does this adaptive_resize method do?</h2>
 It crops an images.  The difference between this extension and the native crop is it first re-sizes the image to your specification and then crops the re-sized image giving you a fixed image size.

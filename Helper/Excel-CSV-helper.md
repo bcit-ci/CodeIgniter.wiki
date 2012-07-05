@@ -3,7 +3,7 @@
 ### Excel CSV helper for CodeIgniter
 
 
-[url=http://maestric.com/en/doc/php/codeigniter_csv]Usage examples[/url]
+[Usage examples](http://maestric.com/en/doc/php/codeigniter_csv)
 
 
 ```php

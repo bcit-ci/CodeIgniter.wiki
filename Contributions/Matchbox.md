@@ -13,7 +13,7 @@ To test your installation, open up your browser and test the uri **http://yoursi
 
 If you see the Matchbox dashboard, you've successfully installed Matchbox!
 
-If it's not working see **Troubleshooting** further down this page, or if that doesn't answer your questions, ask them in the [url=argh]forum thread[/url].
+If it's not working see **Troubleshooting** further down this page, or if that doesn't answer your questions, ask them in the [forum thread](argh).
 
 ## Usage
 

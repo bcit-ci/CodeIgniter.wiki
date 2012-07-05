@@ -4,11 +4,11 @@
 
 #### Xampp
 
-First I'd suggest you install [url=http://www.xampp.org]xampp[/url]. Get the full version, because i did it as well.
+First I'd suggest you install [xampp](http://www.xampp.org). Get the full version, because i did it as well.
 
 #### Some PhpED configuration
 
-Then use the [url=http://www.nusphere.com/media/dbg-wizard.php] dbg installer wizard[/url] from nusphere to copy the right debugger file from de PhpED distribution to the php from xampp. They also have instructions int the wizard on how to configure the projects.
+Then use the [ dbg installer wizard](http://www.nusphere.com/media/dbg-wizard.php) from nusphere to copy the right debugger file from de PhpED distribution to the php from xampp. They also have instructions int the wizard on how to configure the projects.
 
 #### Configure PHPEd to only use external browsers.
 
@@ -21,4 +21,4 @@ Use the following Project Properties: [[Image:Screenshot phped.jpg|left|thumb|30
 Don't use breakpoints in the code instead insert
 ```php
 DebugBreak();
-```this is unfortunately a limitation of useing PhpED and codeigniter. ([url=http://support.nusphere.com/viewtopic.php?t=3204]see here[/url])
+```this is unfortunately a limitation of useing PhpED and codeigniter. ([see here](http://support.nusphere.com/viewtopic.php?t=3204))

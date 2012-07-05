@@ -1,7 +1,7 @@
 [[Category:Libraries::Community]]
 
 **Introduction**
-With the fpdf library found on [url=http://fpdf.org/]fpdf.org[/url] there is a problem if you want to use it in a loop when you load it as a CI library.
+With the fpdf library found on [fpdf.org](http://fpdf.org/) there is a problem if you want to use it in a loop when you load it as a CI library.
 ```php
 
 $this->load->library('fpdf');

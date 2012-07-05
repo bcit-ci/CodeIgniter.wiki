@@ -52,7 +52,7 @@ asset_exp: is the expiry date of the cached asset (in milliseconds)
         );
 ```
 
-asset_types: asset content [url=http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html]types[/url]
+asset_types: asset content [types](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html)
 ```php
     var $assets_folder = array(
         'js'=>'assets/js/',

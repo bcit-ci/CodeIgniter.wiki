@@ -2,13 +2,13 @@
 
 
 
-**Current Version: [url=http://ciex.levallois.biz/downloads/]0.9.2 beta (download here)[/url]**
+**Current Version: [0.9.2 beta (download here)](http://ciex.levallois.biz/downloads/)**
 
 CIEX (CIEXtended) is a PHP framework based on CI which includes by default an extremely light-weight ORM (object-relational mapping).
 
 The goal of CIEX is to extend what we think CI has missed, and to add some implementations which we think is useful to everyone for everyday use, whilst still keeping the flexibility of CI as much as possible.
 
-[u][url=http://ciex.levallois.biz/forum/]We love feedback[/url][/u], and we will base our features in the future heavily on what feedback we get, assuming it is practical and reasonable. So please provide any feedback on any new features you would like to see in the next release(s)!
+[u][We love feedback](http://ciex.levallois.biz/forum/)[/u], and we will base our features in the future heavily on what feedback we get, assuming it is practical and reasonable. So please provide any feedback on any new features you would like to see in the next release(s)!
 
 As CIEX is based on CodeIgniter, it also has an extremely small footprint, in fact probably smaller than CodeIgniter as CIEX has been optimized thoroughly. You should also find that CIEX is easier to use, and more convenient. Some of the missed features in CodeIgniter has been implemented/changed in CIEX, which will make your job (as web developers) more efficient and with ease.
 
@@ -34,8 +34,8 @@ As CIEX is based on CodeIgniter, it also has an extremely small footprint, in fa
 
 
 
-For more detailed information of what features are in CIEXtended, please visit the [url=http://ciex.levallois.biz/documents/]documentations page[/url].
+For more detailed information of what features are in CIEXtended, please visit the [documentations page](http://ciex.levallois.biz/documents/).
 
-If you need to contact us, please do not hesitate to do so [url=http://ciex.levallois.biz/contacts/]here[/url] and we will endeavor to respond to your request as soon as possible.
+If you need to contact us, please do not hesitate to do so [here](http://ciex.levallois.biz/contacts/) and we will endeavor to respond to your request as soon as possible.
 
-Follow us on twitter: [url=http://twitter.com/ciextended/]CIEXtended[/url]
+Follow us on twitter: [CIEXtended](http://twitter.com/ciextended/)

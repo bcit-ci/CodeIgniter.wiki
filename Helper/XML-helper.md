@@ -4,7 +4,7 @@
 
 
 Four methods to easily generate XML
-[url=http://maestric.com/en/doc/php/codeigniter_xml]Download and documentation[/url]
+[Download and documentation](http://maestric.com/en/doc/php/codeigniter_xml)
 
 
 Example

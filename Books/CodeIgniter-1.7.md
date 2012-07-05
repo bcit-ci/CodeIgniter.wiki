@@ -12,7 +12,7 @@ Language: English
 ISBN-10: 1847199488
 ISBN-13: 978-1847199485
 
-[url=https://www.packtpub.com/improve-coding-productivity-with-codeigniter-1-7/book]Description of book and excerpts on Publisher's Website[/url]
+[Description of book and excerpts on Publisher's Website](https://www.packtpub.com/improve-coding-productivity-with-codeigniter-1-7/book)
 
 ### Reviews by CodeIgniter Members
 
@@ -21,4 +21,4 @@ No reviews have been posted yet. This page will be updated as more are released.
 
 ### Reviews on external Websites
 
-[url=http://www.amazon.co.uk/product-reviews/1847199488/ref=dp_top_cm_cr_acr_txt?ie=UTF8&showViewpoints=1]Amazon[/url]
+[Amazon](http://www.amazon.co.uk/product-reviews/1847199488/ref=dp_top_cm_cr_acr_txt?ie=UTF8&showViewpoints=1)

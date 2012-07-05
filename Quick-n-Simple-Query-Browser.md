@@ -13,7 +13,7 @@ I built it because I needed to experiment with some Informix queries, and Inform
 ## Download
 
 
-[url=http://codeigniter.com/wiki/1d6b8570b7f9ebec538089b919098421/]Download Now[/url]
+[Download Now](http://codeigniter.com/wiki/1d6b8570b7f9ebec538089b919098421/)
 
 
 ## Minimum System Requirements

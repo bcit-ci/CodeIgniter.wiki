@@ -2,7 +2,7 @@
 
 This page is a kind of RFC for building a common API for authentication libraries. Since there is no such core lib, at least we could decide a **common interface**.
 
-[url=http://codeigniter.com/forums/viewthread/53036/]here is the forum thread[/url]
+[here is the forum thread](http://codeigniter.com/forums/viewthread/53036/)
 
 Feel free to add/edit/delete, but if you do so, please fill in the small **notes** field below the edit area.
 

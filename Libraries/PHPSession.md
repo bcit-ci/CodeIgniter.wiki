@@ -1,10 +1,10 @@
 [[Category:Libraries::Session]]
 
-(Originally discussed at [url=http://codeigniter.com/forums/viewthread/44945/]http://codeigniter.com/forums/viewthread/44945/[/url])
+(Originally discussed at [http://codeigniter.com/forums/viewthread/44945/](http://codeigniter.com/forums/viewthread/44945/))
 
 This is a session library that uses native PHP sessions. It stores data server-side, instead of client-side (like regular CI sessions). 
 
-This library also supports 'flash' variables, as described in [url=http://codeigniter.com/forums/viewthread/45062/]this forum thread[/url]. These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL.
+This library also supports 'flash' variables, as described in [this forum thread](http://codeigniter.com/forums/viewthread/45062/). These let you set a variable that will only exist for one page load, then be automatically destroyed (unless you specify you want to keep them for one more load). Useful for passing variables from one page to the next (ie, error messages) without having to do anything in the URL.
 
 ### FILES
 

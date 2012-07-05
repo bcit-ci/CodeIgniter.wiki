@@ -1,4 +1,4 @@
-While looking around for usage and performance examples of application configuration should come from a database or file system. I found an [url=http://weblogs.asp.net/jeff/archive/2006/07/28/Config-versus-Database.aspx]interesting example[/url] between the pros and cons of each. So whipped out the trusty IDE (PHP Eclipse) and whipped up this simple addition to the core of CI.
+While looking around for usage and performance examples of application configuration should come from a database or file system. I found an [interesting example](http://weblogs.asp.net/jeff/archive/2006/07/28/Config-versus-Database.aspx) between the pros and cons of each. So whipped out the trusty IDE (PHP Eclipse) and whipped up this simple addition to the core of CI.
 ```php
 
 &lt;?php

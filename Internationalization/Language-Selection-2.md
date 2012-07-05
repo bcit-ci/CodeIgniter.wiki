@@ -13,15 +13,15 @@ To persist this overridden language selection both a **cookie** and an **additio
 
 The language selection results in a change of the standard Code Igniter language configuration ($config['language']), so no further modifications of your web application is necessary.
 
-[url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select_2]Further information[/url]
+[Further information](http://roland.blochberger.us/index.php/pages/packdesc/lang_select_2)
 
 
 **Requirements**
   * CodeIgniter  - I have tested it on 1.7.0 but other versions should work fine too.
-  * PHP of course - I have tested it on PHP [url=http://php4ci.blochberger.us/]4.4.9[/url], and [url=http://roland.blochberger.us/]5.2.1[/url].
+  * PHP of course - I have tested it on PHP [4.4.9](http://php4ci.blochberger.us/), and [5.2.1](http://roland.blochberger.us/).
 
 **See It Run**
-[url=http://lang_select.blochberger.us/]Here you can find a demo site[/url].
+[Here you can find a demo site](http://lang_select.blochberger.us/).
 
 **Download**
 All files necessary for the Language Selection are here:

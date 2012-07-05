@@ -3,7 +3,7 @@
 ### CSV Formatted Data Reader
 
 
-This is a utility class built to support my own strategy for multilingual and translation management as explained in the [url=http://www.codeigniter.com/Wiki/LangBuilder]LangBuilder[/url] entry.
+This is a utility class built to support my own strategy for multilingual and translation management as explained in the [LangBuilder](http://www.codeigniter.com/Wiki/LangBuilder) entry.
 
 But I'm sure you'll find other kind of usage...
 

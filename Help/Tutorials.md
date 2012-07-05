@@ -1,48 +1,48 @@
 #### Official video tutorials
 
-* [url=http://codeigniter.com/tutorials/watch/intro/]Hello World! Introduction to Code Igniter[/url]
-* [url=http://codeigniter.com/tutorials/watch/blog/]Create a Blog in 20 Minutes[/url]
+* [Hello World! Introduction to Code Igniter](http://codeigniter.com/tutorials/watch/intro/)
+* [Create a Blog in 20 Minutes](http://codeigniter.com/tutorials/watch/blog/)
 
 #### Video tutorials on external sites
 
-* [url=http://video.derekallard.com/]Derek Allard's Tutorial using AJAX, Scriptaculous, and Models[/url]
-* [url=http://www.filepanda.com/get/pelzttpw/]Elliot Haughin's 1st screencast: Basic Pages Module & App Structure[/url] (See also: [url=http://www.haughin.com/2007/03/23/codeigniter-screencast-1-basic-pages-module-app-structure/]his blog post[/url] and [url=http://codeigniter.com/forums/viewthread/49148/]CI forum thread[/url])
-* [url=http://www.filepanda.com/get/gdvfyee3/]Elliot Haughin's 2nd screencast: Dynamic Routing, Models and Page Navigation[/url] (See also: [url=http://www.haughin.com/2007/03/28/codeigniter-screencast-2-dynamic-routing-models-and-page-navigation/]his blog post[/url] and [url=http://codeigniter.com/forums/viewthread/49489/]CI forum thread[/url])
-* [url=http://www.haughin.com/screencasts/]Elliot Haughin's Screencast Page[/url] Includes four CodeIgniter Quick Time movies.
-* [url=http://www.revver.com/video/366983/ignited-the-screencast-configuration/]Michael Wales' Ignited: The Screencast[/url] - Episode 1: Configuration
+* [Derek Allard's Tutorial using AJAX, Scriptaculous, and Models](http://video.derekallard.com/)
+* [Elliot Haughin's 1st screencast: Basic Pages Module & App Structure](http://www.filepanda.com/get/pelzttpw/) (See also: [his blog post](http://www.haughin.com/2007/03/23/codeigniter-screencast-1-basic-pages-module-app-structure/) and [CI forum thread](http://codeigniter.com/forums/viewthread/49148/))
+* [Elliot Haughin's 2nd screencast: Dynamic Routing, Models and Page Navigation](http://www.filepanda.com/get/gdvfyee3/) (See also: [his blog post](http://www.haughin.com/2007/03/28/codeigniter-screencast-2-dynamic-routing-models-and-page-navigation/) and [CI forum thread](http://codeigniter.com/forums/viewthread/49489/))
+* [Elliot Haughin's Screencast Page](http://www.haughin.com/screencasts/) Includes four CodeIgniter Quick Time movies.
+* [Michael Wales' Ignited: The Screencast](http://www.revver.com/video/366983/ignited-the-screencast-configuration/) - Episode 1: Configuration
 
 #### Written tutorials
 
-* [url=http://codeigniter.com/wiki/PEAR_integration/]PEAR integration [/url]
+* [PEAR integration ](http://codeigniter.com/wiki/PEAR_integration/)
 
 #### Written tutorials on external sites
 
-* [url=http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-1/]Capsize Designs: Getting Started With CodeIgniter: Part 1 - Installation[/url]
-* [url=http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-2/]Capsize Designs: Getting Started With CodeIgniter: Part 2 - MVC[/url]
-* [url=http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-3-database/]Capsize Designs: Getting Started With CodeIgniter: Part 3 - Database [/url]
-* [url=http://capsizedesigns.com/blog/2008/06/getting-started-with-codeigniter-part-4-security/]Capsize Designs: Getting Started With CodeIgniter: Part 4 - Security[/url]
-* [url=http://capsizedesigns.com/blog/2008/06/getting-started-with-codeigniter-part-5-loose-ends/]Capsize Designs: Getting Started With CodeIgniter: Part 5 - Loose Ends[/url]
+* [Capsize Designs: Getting Started With CodeIgniter: Part 1 - Installation](http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-1/)
+* [Capsize Designs: Getting Started With CodeIgniter: Part 2 - MVC](http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-2/)
+* [Capsize Designs: Getting Started With CodeIgniter: Part 3 - Database ](http://capsizedesigns.com/blog/2008/05/getting-started-with-codeigniter-part-3-database/)
+* [Capsize Designs: Getting Started With CodeIgniter: Part 4 - Security](http://capsizedesigns.com/blog/2008/06/getting-started-with-codeigniter-part-4-security/)
+* [Capsize Designs: Getting Started With CodeIgniter: Part 5 - Loose Ends](http://capsizedesigns.com/blog/2008/06/getting-started-with-codeigniter-part-5-loose-ends/)
 
-* [url=http://godbit.com/article/introduction-to-code-igniter]Godbit Project - Introduction to Code Igniter: Part 1[/url]
-* [url=http://godbit.com/article/introduction-to-code-igniter-part-2]Godbit Project - Introduction to Code Igniter: Part 2[/url]
-* [url=http://godbit.com/article/introduction-to-code-igniter-part-3]Godbit Project - Introduction to Code Igniter: Part 3[/url]
-* [url=http://godbit.com/article/pagination-with-code-igniter]Godbit Project - Pagination with Code Igniter[/url]
+* [Godbit Project - Introduction to Code Igniter: Part 1](http://godbit.com/article/introduction-to-code-igniter)
+* [Godbit Project - Introduction to Code Igniter: Part 2](http://godbit.com/article/introduction-to-code-igniter-part-2)
+* [Godbit Project - Introduction to Code Igniter: Part 3](http://godbit.com/article/introduction-to-code-igniter-part-3)
+* [Godbit Project - Pagination with Code Igniter](http://godbit.com/article/pagination-with-code-igniter)
 
-* [url=http://www.4webby.com/freakauth/tutorials/ci-swift-mailer]4webby.com - Using SWIFT MAILER with Code Igniter[/url]
-* [url=http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter]4webby.com - Using Zend Framework components in Code Igniter[/url]
-* [url=http://www.derekallard.com/blog/post/building-an-rss-feed-in-code-igniter/]Building an RSS Feed in Code Igniter[/url]
+* [4webby.com - Using SWIFT MAILER with Code Igniter](http://www.4webby.com/freakauth/tutorials/ci-swift-mailer)
+* [4webby.com - Using Zend Framework components in Code Igniter](http://www.4webby.com/freakauth/tutorials/using-zend-framework-components-in-code-igniter)
+* [Building an RSS Feed in Code Igniter](http://www.derekallard.com/blog/post/building-an-rss-feed-in-code-igniter/)
 
-* [url=http://pr0digy.com/codeigniter/unobtrusive-ajax-with-codeigniter-and-mootools/]pr0digy.com - Unobtrusive AJAX with CodeIgniter and Mootools[/url]
-* [url=http://pr0digy.com/codeigniter/live-search-with-codeigniter-and-mootools/]pr0digy.com - Live search with CodeIgniter and Mootools (JSON)[/url]
+* [pr0digy.com - Unobtrusive AJAX with CodeIgniter and Mootools](http://pr0digy.com/codeigniter/unobtrusive-ajax-with-codeigniter-and-mootools/)
+* [pr0digy.com - Live search with CodeIgniter and Mootools (JSON)](http://pr0digy.com/codeigniter/live-search-with-codeigniter-and-mootools/)
 
-* [url=http://www.zenperfect.com/2007/07/12/model-view-controller-and-codeigniter/] zenperfect - Introduction to MVC Approach[/url]
-* [url=http://www.zenperfect.com/2007/07/27/sample-codeigniter-application/] zenperfect - Sample Application with Source Code[/url]
+* [ zenperfect - Introduction to MVC Approach](http://www.zenperfect.com/2007/07/12/model-view-controller-and-codeigniter/)
+* [ zenperfect - Sample Application with Source Code](http://www.zenperfect.com/2007/07/27/sample-codeigniter-application/)
 shows Ajax with Prototype and script.aculo.us, models, sessions
 
-* [url=http://www.devshed.com/c/a/PHP/Introduction-to-the-CodeIgniter-PHP-Framework/]devshed - Introduction to the CodeIgniter Framework Part 1[/url]
+* [devshed - Introduction to the CodeIgniter Framework Part 1](http://www.devshed.com/c/a/PHP/Introduction-to-the-CodeIgniter-PHP-Framework/)
 
 ### All CodeIgniter resources in 1 place:
 
-[url=http://www.codeigniterdirectory.com/]www.codeigniterdirectory.com[/url]
+[www.codeigniterdirectory.com](http://www.codeigniterdirectory.com/)
 
 [[Category:Help]]

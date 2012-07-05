@@ -5,7 +5,7 @@ Here you will find integration of Projax in to CodeIgniter
 
 Projax stands for Prototype and Ajax. Projax is a set of Open Source PHP Classes which help you build more interactive Web Application / websites with minimal effort. Projax help you build better applications by providing easy to use API which siplifies tasks involving Ajax , Effects , DOM etc. At its core Projax is a RoR javascript helpers port for PHP. For Ajax and DOM Projax uses Prototype on client side , and for Effects like drag and drop etc it uses Script.aculo.us.
 
-Download the code from the [url=http://www.ngcoders.com/projax/]Projex Website[/url] then copy the files from the projax/classes folder to your CI/libraries folder
+Download the code from the [Projex Website](http://www.ngcoders.com/projax/) then copy the files from the projax/classes folder to your CI/libraries folder
 then also copy the projax.php file to your CI/libraries folder
 
 open your CI/libraries/projax.php file and change the includes to look like this:
@@ -41,4 +41,4 @@ Then create a test page in your CI/controller/test.php
 ```
 
 
-[url=http://codeigniter.com/forums/viewthread/46307/]Forum Link[/url]
+[Forum Link](http://codeigniter.com/forums/viewthread/46307/)

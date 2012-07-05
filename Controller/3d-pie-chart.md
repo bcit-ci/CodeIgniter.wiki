@@ -1,7 +1,7 @@
 [[Category:Controller::Charts]] | [[Category:Controller::Community]]
 
 <h3>3D Pie Chart Library</h3>
-This library is an implementation of the [url=http://www.peters1.dk/webtools/php/lagkage.php?sprog=en]Script to 3D pie chart with PHP[/url] by [url=http://www.peters1.dk]Rasmus Petersen[/url] - all credits go to him.
+This library is an implementation of the [Script to 3D pie chart with PHP](http://www.peters1.dk/webtools/php/lagkage.php?sprog=en) by [Rasmus Petersen](http://www.peters1.dk) - all credits go to him.
 
 **My changes**
 * Accepts data and labels as arrays

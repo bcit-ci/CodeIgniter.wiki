@@ -2,17 +2,17 @@ Name: SimpleLoginSecure 1.0.1
 Download: [[File:SimpleLoginSecure-1.0.1.zip]]
 Released: October 3, 2008
 CI Version: Tested with CodeIgniter 1.6.3
-Author: [url=http://dunae.ca]Alex Dunae[/url]
+Author: [Alex Dunae](http://dunae.ca)
 
 SimpleLogin-Secure for Code Igniter is a modified version of [[Simplelogin | Anthony Graddy's Simplelogin library]]. In Anthony&rsquo;s words:
 
-[strong]This library is now maintained by Stéphane Bourzeix at [url=https://github.com/DaBourz/SimpleLoginSecure]https://github.com/DaBourz/SimpleLoginSecure[/url].[/strong]
+[strong]This library is now maintained by Stéphane Bourzeix at [https://github.com/DaBourz/SimpleLoginSecure](https://github.com/DaBourz/SimpleLoginSecure).[/strong]
 
   [quote]Simplelogin is designed to give you a quick and simple login library that will get you up and running with an unobtrusive authorization system very quickly. It does not try to guess how you want to structure your app, it simply tries to give you a little help.[/quote]
 
-There are three primary modifications to Anthony&rsquo;s original code.  Most importantly, SimpleLogin-Secure uses the [url=http://www.openwall.com/phpass/]phpass framework[/url] for secure, portable password hashing instead of straight [em]md5[/em] without a salt.  Secondly, SimpleLogin-Secure uses an e-mail address instead of a user name as the login key.  And finally, it adds [em]user_date[/em], [em]user_modified[/em] and [em]user_last_login[/em] date/time fields to the default install.
+There are three primary modifications to Anthony&rsquo;s original code.  Most importantly, SimpleLogin-Secure uses the [phpass framework](http://www.openwall.com/phpass/) for secure, portable password hashing instead of straight [em]md5[/em] without a salt.  Secondly, SimpleLogin-Secure uses an e-mail address instead of a user name as the login key.  And finally, it adds [em]user_date[/em], [em]user_modified[/em] and [em]user_last_login[/em] date/time fields to the default install.
 
-For more information on why [em]md5[/em] hashing is not enough, see the excellent post about [url=http://www.matasano.com/log/958/enough-with-the-rainbow-tables-what-you-need-to-know-about-secure-password-schemes/]password schemes on the Matasano Security blog[/url].
+For more information on why [em]md5[/em] hashing is not enough, see the excellent post about [password schemes on the Matasano Security blog](http://www.matasano.com/log/958/enough-with-the-rainbow-tables-what-you-need-to-know-about-secure-password-schemes/).
 
 <h3>Installation and configuration</h3>
 
@@ -64,7 +64,7 @@ $this->simpleloginsecure->delete($user_id);
 
 <h3>Credits</h3>
 
-The original Simplelogin library was written by Anthony Graddy.  SimpleLogin-Secure was written by [url=http://dunae.ca]Alex Dunae[/url], 2008.
+The original Simplelogin library was written by Anthony Graddy.  SimpleLogin-Secure was written by [Alex Dunae](http://dunae.ca), 2008.
 
 <h3>Updates</h3>
 

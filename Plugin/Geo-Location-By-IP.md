@@ -4,7 +4,7 @@
 **A simple plug-in to get user's geo location details by current / given IP address**
 
 
-Following plug-in is based on [url=http://ipinfodb.com/ip_location_api.php] IP Address Geolocation XML API[/url]
+Following plug-in is based on [ IP Address Geolocation XML API](http://ipinfodb.com/ip_location_api.php)
 
 
 Copy the code and create a file as [em]geo_location_pi.php[/em], Place the file into your system/plugins  folder.

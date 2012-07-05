@@ -7,7 +7,7 @@ CI_Parser extension that implements Smarty variable modifiers.
 [[File:VariableModifiers-v0.2.zip]]
 ### Usage
 
-Used almost exactly the way [url=http://www.smarty.net/manual/en/language.modifiers.php]Smarty variable modifiers[/url] are used.
+Used almost exactly the way [Smarty variable modifiers](http://www.smarty.net/manual/en/language.modifiers.php) are used.
 
 **Exceptions**
 Strings do not need quotes.

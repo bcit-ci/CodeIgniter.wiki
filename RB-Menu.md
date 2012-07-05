@@ -6,7 +6,7 @@ The RB-Menu package allows you to setup the menu items and sub items independent
 
 During rendering RB-Menu checks for each menu item whether it is allowed to be rendered by calling a method of an acl (access control list) library class if such a class is available. Thus the acl library class can control at runtime the visibility of menu items - for example according to a logged-in status of the user.
 
-[url=http://roland.blochberger.us/index.php/pages/packdesc/rb_menu]Further information[/url]
+[Further information](http://roland.blochberger.us/index.php/pages/packdesc/rb_menu)
 
 
 **Requirements**
@@ -14,7 +14,7 @@ During rendering RB-Menu checks for each menu item whether it is allowed to be r
   * PHP of course - I have tested it on PHP 4.4.9, 5.2.1, and now 5.3.8 (XAMPP).
 
 **See It Run**
-[url=http://rb_menu.blochberger.us/]Here you can find a demo site (not yet updated)[/url].
+[Here you can find a demo site (not yet updated)](http://rb_menu.blochberger.us/).
 
 **Download**
 All files necessary for the RB Menu are here:

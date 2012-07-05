@@ -6,9 +6,9 @@ If you use [[Freakuth light authentication API]] (FAL), you'll be able to integr
 If you already use Vanilla, you won't find a way here to insert your users in FAL's tables. But we'll be glad if you explain how you managed to do so in a week or two.
 ### Requirements
 
-This integration of Vanilla needs to [[dip into CI]], CI 1.5.1 or 1.5.2, [[Freakuth light authentication API]] and [url=http://getvanilla.com]Vanilla[/url]. Check out the relative [url=http://codeigniter.com/forums/viewthread/51174/]forum thread[/url]
+This integration of Vanilla needs to [[dip into CI]], CI 1.5.1 or 1.5.2, [[Freakuth light authentication API]] and [Vanilla](http://getvanilla.com). Check out the relative [forum thread](http://codeigniter.com/forums/viewthread/51174/)
 
-The following steps are based on [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress]this article[/url].
+The following steps are based on [this article](http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress).
 
 ### Vanilla Installation
 
@@ -309,4 +309,4 @@ Merging FAL and Vanilla accounts of existing installations is another story...
 
 ### Discussions
 
-[url=http://codeigniter.com/forums/viewthread/63771/]Forum thread[/url]
+[Forum thread](http://codeigniter.com/forums/viewthread/63771/)

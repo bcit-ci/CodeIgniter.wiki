@@ -5,7 +5,7 @@ When using CSS in your site it is usually best to place all CSS code in separate
 &lt;link rel="stylesheet" href='css/fonts.css' type="text/css" media="screen, projection" /&gt;
 ```
 
-With Code Igniter if you are using the [url=http://codeigniter.com/user_guide/general/urls.html]apache mod_rewrite rule[/url] to remove the index.php file from your urls you need to change the rule to allow any linked css files to be loaded.  By default the rule will re-direct any url that does not include the text "index.php", "images", or "robots.txt" to your default controller. 
+With Code Igniter if you are using the [apache mod_rewrite rule](http://codeigniter.com/user_guide/general/urls.html) to remove the index.php file from your urls you need to change the rule to allow any linked css files to be loaded.  By default the rule will re-direct any url that does not include the text "index.php", "images", or "robots.txt" to your default controller. 
 
 Default rule.
 ```php
@@ -40,5 +40,5 @@ Then use the url helper to link your css file.
 
 
 Further Reading
-[url=http://httpd.apache.org/docs/2.0/mod/mod_rewrite.html]Apache Mod_Rewrite[/url]
-[url=http://www.regular-expressions.info/]Regular Expressions[/url]
+[Apache Mod_Rewrite](http://httpd.apache.org/docs/2.0/mod/mod_rewrite.html)
+[Regular Expressions](http://www.regular-expressions.info/)

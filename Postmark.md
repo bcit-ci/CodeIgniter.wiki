@@ -8,4 +8,4 @@ Postmark is a transactional e-mail delivery service from Wildbit. Transactional 
 
 [size=3]**Download**[/size]
 
-For more information and download visit the library's [url=http://www.rusiczki.net/2010/01/25/postmark-library-for-codeigniter/]page[/url].
+For more information and download visit the library's [page](http://www.rusiczki.net/2010/01/25/postmark-library-for-codeigniter/).

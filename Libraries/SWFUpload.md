@@ -2,7 +2,7 @@
 
 ### SWFUpload with CI 1.5x.
 
-SWFUpload is a small JavaScript/Flash library to get the best of both worlds. It features the great upload capabilities of Flash and the accessibility and ease of HTML/CSS. [url=http://swfupload.org/documentation/demonstration]See it in action[/url].
+SWFUpload is a small JavaScript/Flash library to get the best of both worlds. It features the great upload capabilities of Flash and the accessibility and ease of HTML/CSS. [See it in action](http://swfupload.org/documentation/demonstration).
 * Upload multiple files at once by ctrl/shift-selecting in dialog
 * Javascript callbacks on all events
 * Get file information before upload starts

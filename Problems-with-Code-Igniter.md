@@ -4,10 +4,10 @@ List problems with solutions for Code Igniter here.
 Problems occurs when you try sent headers after there has been output somewhere. Check all files for spaces before &lt;? and after ?&gt;, make sure to remove them all. Other problem could be that your editor is saving in unicode or whatever where it shouldn't, consult the manual of the editor to fix this.
 
 **.htaccess doesn't work**
-Check [url=http://codeigniter.com/wiki/Dreamhost_.htaccess/]here[/url], or [url=http://codeigniter.com/wiki/mod_rewrite/]here[/url]
+Check [here](http://codeigniter.com/wiki/Dreamhost_.htaccess/), or [here](http://codeigniter.com/wiki/mod_rewrite/)
 
 **Safe mode problem with email**
-Check this [url=http://codeigniter.com/forums/viewthread/47511/]thread[/url].
+Check this [thread](http://codeigniter.com/forums/viewthread/47511/).
 
 **PHP Fatal error:  Call to undefined function get_instance() in .../system/libraries/Input.php on line 855 **
 The simplest solution is around line 855 in input.php:
@@ -22,4 +22,4 @@ The error is however caused because in codeigniter.php the Base4/5.php file is o
 [url]http://codeigniter.com/forums/viewthread/61857/[/url]
 
 **Segmented URLS not working**
-Check [url=http://codeigniter.com/forums/viewthread/63099/]this[/url] thread.
+Check [this](http://codeigniter.com/forums/viewthread/63099/) thread.

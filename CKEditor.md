@@ -1,4 +1,4 @@
-**Please note that the wiki tutorial is outdated, please visit the [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor helper homepage[/url] to read the up-to-date tutorial.**
+**Please note that the wiki tutorial is outdated, please visit the [CKEditor helper homepage](http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/) to read the up-to-date tutorial.**
 
 *Changelog*
 
@@ -9,7 +9,7 @@
     * 2010-01-30: Fixed Internet Explorer compatibility issue.
 
 
-Please download first the last release of my [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor Helper for CodeIgniter[/url].
+Please download first the last release of my [CKEditor Helper for CodeIgniter](http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/).
 
 This helper can, for the moment, manage all CKEditor’s available configuration options and custom styles definitions.
 
@@ -110,7 +110,7 @@ class Ckeditor extends Controller {
 
 ### More...
 
-For more information or for feature request, please see [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]the full tutorial[/url].
+For more information or for feature request, please see [the full tutorial](http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/).
 
 ### CKEditor 3.2 
 
@@ -122,7 +122,7 @@ Tested in:
 * Apache/2.2.12 (Win32)
 * Windows Vista
 
-1. Download the package [url=http://ckeditor.com/download]here[/url]
+1. Download the package [here](http://ckeditor.com/download)
 2. Unzip into system\plugins\ it looks like this: \htdocs\example\system\plugins\ckeditor
 3. cp .\system\plugins\ckeditor\ckeditor_php5.php .\system\application\libraries\ckeditor.php
 4. load the library:

@@ -1,4 +1,4 @@
-(Originally posted in this topic [url=http://www.codeigniter.com/forums/viewthread/312/]pagination and post variables[/url])
+(Originally posted in this topic [pagination and post variables](http://www.codeigniter.com/forums/viewthread/312/))
 
 
 If the values from the**$_POST**array are used in a database query to extract a subset of records from the main database.
@@ -7,7 +7,7 @@ Then, when a pagination link is clicked to create another *page* of records, the
 
 Therefore the problem is to make the **$_POST**array values persistent.
 
-My way of doing this is involves extending the session class with an adaption of the code posted in this thread [url=http://www.codeigniter.com/forus/viewthread/337/]http://www.codeigniter.com/forums/viewthread/337/[/url] by Kelvin Luck.
+My way of doing this is involves extending the session class with an adaption of the code posted in this thread [http://www.codeigniter.com/forums/viewthread/337/](http://www.codeigniter.com/forus/viewthread/337/) by Kelvin Luck.
 
 First, update your database with the following SQL:
 ```php

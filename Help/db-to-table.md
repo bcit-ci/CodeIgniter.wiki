@@ -4,7 +4,7 @@
 Updating my contributions on the wiki has become a nightmare.
 Please check my svn at google for the latest revisions:
 http://code.google.com/p/tamer/ 
-[url=http://code.google.com/p/tamer/]CI_TaMeR SVN[/url]
+[CI_TaMeR SVN](http://code.google.com/p/tamer/)
 
 I feel we don't have enough sample code so here is one from me on how to get stuff from the database and feed it in to a table:
 ```php

@@ -69,7 +69,7 @@ Pulling the JS/CSS minifying and even variable parsing/caching
 We will pull it out of our SVN soon and stick it on google code or something, but for now i'll just keep posting the zip files as we upgrade.
 
 8 Minute Screencast
-[url=http://vimeo.com/2170796/] http://vimeo.com/2170796[/url] (go full screen, color sucks.)
+[ http://vimeo.com/2170796](http://vimeo.com/2170796/) (go full screen, color sucks.)
 
 Download:
-[url=http://www.page12.com/ci/viewlib/ViewLib.zip]Version 1.0[/url]
+[Version 1.0](http://www.page12.com/ci/viewlib/ViewLib.zip)

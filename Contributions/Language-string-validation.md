@@ -10,6 +10,6 @@ When called, it will check and validate all your language files.
 
 Missing files, or missing language strings (keys) in a file are reported.
 
-The controller can be downloaded from this [url=http://codeigniter.com/forums/viewreply/804344/]forum post[/url].
+The controller can be downloaded from this [forum post](http://codeigniter.com/forums/viewreply/804344/).
 
 [[Category:Contributions::Controllers::Language_string_validation]]

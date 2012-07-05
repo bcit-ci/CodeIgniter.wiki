@@ -5,7 +5,7 @@
 
 This utility class eases the process of translation management for CI language files. The goal is to centralize all translated items in one CSV file. This allows to keep a consistent baseline for translated data and to keep track (thanks to OpenOffice) of those who need to be translated (the blank columns) after a huge amount of change/improvement in your multilingual views.
 
-The data could be retrieved and organized as needed from a CSV file through the use of the [url=http://www.codeigniter.com/Wiki/CSVReader]CSVReader[/url] library.
+The data could be retrieved and organized as needed from a CSV file through the use of the [CSVReader](http://www.codeigniter.com/Wiki/CSVReader) library.
 
 Here is an example of CSV file that I use:
 
@@ -20,7 +20,7 @@ The first column name ([em]line[/em]) must be strictly respected.
 ### Note
 
 
-You have probably noticed that I do not prefix item names as recommended in the [url=http://www.codeigniter.com/user_guide/libraries/language.html]language[/url] manual page and that I extensively use spaces. In case of missing definition, it allows to display an [em]understandable[/em] (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
+You have probably noticed that I do not prefix item names as recommended in the [language](http://www.codeigniter.com/user_guide/libraries/language.html) manual page and that I extensively use spaces. In case of missing definition, it allows to display an [em]understandable[/em] (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
 
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');

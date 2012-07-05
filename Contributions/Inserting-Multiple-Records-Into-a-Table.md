@@ -2,7 +2,7 @@
 
 ### Overview
 
-This subclass of CodeIgniter's Model class was originally posted by [url=http://codefury.net]Kenny Katzgrau at CodeFury.net[/url].
+This subclass of CodeIgniter's Model class was originally posted by [Kenny Katzgrau at CodeFury.net](http://codefury.net).
 
 Inserting multiple records into a database table at once is something that is not currently handled by CodeIgniter's database methods.
 
@@ -45,7 +45,7 @@ VALUES
 
 ### Implementing
 
-To add this functionality to your models, you will be extending the model class, which you can read more about here: [url=http://codeigniter.com/user_guide/general/core_classes.html]Extending The Core[/url]
+To add this functionality to your models, you will be extending the model class, which you can read more about here: [Extending The Core](http://codeigniter.com/user_guide/general/core_classes.html)
 
 This article will assume you haven't already extended the CI model. If you have, feel free to copy and paste what you need. 
 

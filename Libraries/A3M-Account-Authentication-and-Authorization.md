@@ -1,7 +1,7 @@
 **Current Version:** 0.6
-**Forum Thread:** [url=http://codeigniter.com/forums/viewthread/144755/]http://codeigniter.com/forums/viewthread/144755/[/url]
-**Project on Google Code:** [url=http://code.google.com/p/a3m/]http://code.google.com/p/a3m/[/url]
-**Author's web:** [url=http://www.sirwan.me/]http://www.sirwan.me/[/url]
+**Forum Thread:** [http://codeigniter.com/forums/viewthread/144755/](http://codeigniter.com/forums/viewthread/144755/)
+**Project on Google Code:** [http://code.google.com/p/a3m/](http://code.google.com/p/a3m/)
+**Author's web:** [http://www.sirwan.me/](http://www.sirwan.me/)
 
 ## Description
 
@@ -21,7 +21,7 @@ A3M is a CodeIgniter Module that leverages on bleeding edge web technologies lik
 
 ## Design Goals
 
-**1.**  User Experience ([url=http://it.euphoriatwentythree.com/projects/a3m/]See A3M Demo[/url])
+**1.**  User Experience ([See A3M Demo](http://it.euphoriatwentythree.com/projects/a3m/))
 **2.**  Create code that is easily re-purposed - loosely coupled and follows CI PHP Style Guide
 **3.**  Adhere to security best practices - salt hash, sql injection, xss
 **4.**  Proper MVC separation (working with and without CI's Modular extensions by wiredesignz)

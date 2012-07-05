@@ -57,7 +57,7 @@ foreach($posts as $post){
 
 <h2>Download</h2>
 
-You can download it in a prepackaged zip from Assembla [url=http://www.assembla.com/spaces/IgnitedRecord/documents]here[/url].
+You can download it in a prepackaged zip from Assembla [here](http://www.assembla.com/spaces/IgnitedRecord/documents).
 Or you can download the latest version via svn at this url: http://svn.assembla.com/svn/IgnitedRecord/trunk .
 
 <h2>Where can I find more information?</h2>

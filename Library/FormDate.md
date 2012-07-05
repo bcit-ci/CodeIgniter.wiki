@@ -2,13 +2,13 @@
 [[Category:Library::Date]]
 [[Category:Library::Form]]
 
-FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [url=http://codeigniter.com/forums/viewthread/45356/]forum thread[/url] where it all started.
+FormDate is a class that creates select and option tags for date and time elements. It relies on the form helpers form_dropdown function. The [forum thread](http://codeigniter.com/forums/viewthread/45356/) where it all started.
 
 ### Installation
 
 
 • Code Igniter version 1.5 or newer required.
-• [url=http://temp.senhaerens.be/formdate016.zip]Download & unzip formdate[/url].
+• [Download & unzip formdate](http://temp.senhaerens.be/formdate016.zip).
 • Put the formdate.php in your apps libraries folder. Create a libraries folder if it doesn’t exist.
 
 ### Example
@@ -54,7 +54,7 @@ Display in view
 ### Date Validation
 
 
-Date validations are easy to do with php's built in [url=http://be2.php.net/checkdate/]checkdate()[/url]. Put this function in a validation callback, feed it with the month, day and year from your POST array and it will return bool true if valid.
+Date validations are easy to do with php's built in [checkdate()](http://be2.php.net/checkdate/). Put this function in a validation callback, feed it with the month, day and year from your POST array and it will return bool true if valid.
 
 ```php
 

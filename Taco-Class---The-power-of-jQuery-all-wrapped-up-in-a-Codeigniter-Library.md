@@ -156,9 +156,9 @@ class Taco{
 ?&gt;
 
 ```
-For this to work you need the [url=http://jquery.com]JQUERY [/url]library and the Taconite library from [url=http://malsup.com/jquery/taconite]malsup.com[/url] added to your [VIEW] file.
+For this to work you need the [JQUERY ](http://jquery.com)library and the Taconite library from [malsup.com](http://malsup.com/jquery/taconite) added to your [VIEW] file.
 
-**The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [url=http://malsup.com/jquery/taconite]MALSUP[/url] website.**
+**The power behind this library is the Taconite Plugin for JQUERY which is well documented on the [MALSUP](http://malsup.com/jquery/taconite) website.**
 
 This example shows how you can easily manipulate the structure of the DOM. The markup is as follows.
 

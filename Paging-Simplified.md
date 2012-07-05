@@ -46,7 +46,7 @@ $this->load->view('items_view', $this->data);
 ## Customizing the links
 
 
-Paging Simplified will automatically use the tag configuration in your pagination.php config file if it is present. For more information on the tag configuration options, see the [url=http://codeigniter.com/user_guide/libraries/pagination.html]CodeIgniter User Guide[/url].
+Paging Simplified will automatically use the tag configuration in your pagination.php config file if it is present. For more information on the tag configuration options, see the [CodeIgniter User Guide](http://codeigniter.com/user_guide/libraries/pagination.html).
 
 ## Installation
 

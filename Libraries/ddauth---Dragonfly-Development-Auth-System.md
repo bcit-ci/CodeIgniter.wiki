@@ -7,7 +7,7 @@ The primary purpose for writing this library was the fact that many of the exist
 
 The latter is particularly important when using any sort of application with a web application that requires authentication as Flash cannot be assumed to send the browser's cookies reliably. In this case, it is beneficial to be able to pass the authentication ticket to the Flash movie and instruct it to pass the ticket along as a GET or POST param.
 
-The core security principles were inspired by [url=http://cookies.lcs.mit.edu/pubs/webauth:tr.pdf]"Dos and Don'ts of Client Authentication on the Web."[/url]
+The core security principles were inspired by ["Dos and Don'ts of Client Authentication on the Web."](http://cookies.lcs.mit.edu/pubs/webauth:tr.pdf)
 
 ### Goals
 
@@ -36,15 +36,15 @@ ddauth is hosted on Google Code and can be found here: [url]http://code.google.c
 
 ### Examples
 
-Check out some [url=http://code.google.com/p/dd-ci-ddauth/wiki/SimpleExamples]simple examples[/url].
+Check out some [simple examples](http://code.google.com/p/dd-ci-ddauth/wiki/SimpleExamples).
 
 ### Download
 
-ddauth can be [url=http://code.google.com/p/dd-ci-ddauth/downloads]downloaded here[/url].
+ddauth can be [downloaded here](http://code.google.com/p/dd-ci-ddauth/downloads).
 
 ### Source
 
-The source for ddauth can be [url=http://github.com/dflydev/dd-ci-ddauth]found on GitHub[/url].
+The source for ddauth can be [found on GitHub](http://github.com/dflydev/dd-ci-ddauth).
 
 ### Categories
 

@@ -50,7 +50,7 @@ You can download a ZIP file containing the Nested_sets_model.php model class fil
 
 I've started a forum topic for this package to help with providing feedback, criticism, bug reports etc. The thread can be found here:
 
-[url=http://codeigniter.com/forums/viewthread/47671/]http://codeigniter.com/forums/viewthread/47671/[/url]
+[http://codeigniter.com/forums/viewthread/47671/](http://codeigniter.com/forums/viewthread/47671/)
 
 ### Adjacency List Emulation
 
@@ -121,7 +121,7 @@ function _setNewNode()
 
 ### Further Reading
 
-[url=http://dev.mysql.com/tech-resources/articles/hierarchical-data.html]Excellent article on MySQL.com[/url]
+[Excellent article on MySQL.com](http://dev.mysql.com/tech-resources/articles/hierarchical-data.html)
 
 
 ### Credits
@@ -131,6 +131,6 @@ Sources: Joe Celko, Rolf Brugger
 
 ###  References 
 
-[url=http://www.dbmsmag.com/9604d06.html]DBMS Online magazine: Joe Celko article[/url]
-[url=http://www.sitepoint.com/article/hierarchical-data-database/2]Sitepoint article: Hierarchical Data in a Database[/url]
-[url=http://www.edutech.ch/contribution/nstrees/index.php]Nested Set trees[/url]
+[DBMS Online magazine: Joe Celko article](http://www.dbmsmag.com/9604d06.html)
+[Sitepoint article: Hierarchical Data in a Database](http://www.sitepoint.com/article/hierarchical-data-database/2)
+[Nested Set trees](http://www.edutech.ch/contribution/nstrees/index.php)

@@ -11,7 +11,7 @@ Additionally you can insert a view element for language selection at some positi
 
 The language selection results in a change of the standard Code Igniter language configuration ($config['language']), so no further modifications of your web application is necessary.
 
-[url=http://roland.blochberger.us/index.php/pages/packdesc/lang_select]Further information[/url]
+[Further information](http://roland.blochberger.us/index.php/pages/packdesc/lang_select)
 
 
 **Requirements**

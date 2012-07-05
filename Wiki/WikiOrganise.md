@@ -1,7 +1,7 @@
 [[Category:Wiki]]
 **We need to agree on the organization of the wiki, category names, and special subcategories.**
 
-Don't hesitate to help out or join the [url=http://codeigniter.com/forums/viewthread/82044/]discussion[/url].
+Don't hesitate to help out or join the [discussion](http://codeigniter.com/forums/viewthread/82044/).
 
 ### Introduction
 

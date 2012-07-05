@@ -2,7 +2,7 @@ Information about SQL trees:
 http://dev.e-taller.net/dbtree/
 
 => a bit of inspiration... 
- * [url=http://pear.php.net/package/Tree]PEAR Tree Package[/url]
+ * [PEAR Tree Package](http://pear.php.net/package/Tree)
 
 [[Category:Models::3rd Party]]
 <h2>Modified Preorder Tree Traversal (or Nested Sets) tree model</h2>

@@ -19,7 +19,7 @@ In this example, the model name is **user_model**. It gets prepended to the id e
 
 The container div is always named as **[em]modelname[/em]_[em]fieldname[/em]_container**. The actual input control is always named **[em]modelname[/em]_[em]fieldname[/em]**. Nothing else gets a specific name, as it can be specified from CSS using combinations of the container id and class accessors. 
 
-In most cases, the CodeIgniter [url=http://codeigniter.com/user_guide/helpers/form_helper.html]form helper[/url] is used to actually output the &lt;input&gt; tags. 
+In most cases, the CodeIgniter [form helper](http://codeigniter.com/user_guide/helpers/form_helper.html) is used to actually output the &lt;input&gt; tags. 
 
 The **form_field_error** div only appears if there is an actual error. **form_field_footer** never contains anything, it is simply there for formatting (ie, to use for clearing).
 

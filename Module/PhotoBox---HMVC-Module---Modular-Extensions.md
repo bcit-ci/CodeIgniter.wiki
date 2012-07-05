@@ -1,12 +1,12 @@
 [[Category:Module]] | [[Category:Module::Images]] | [[Category:Module::Photo Gallery]]
 
-New version PhotoBox2: [url=http://codeigniter.com/wiki/PhotoBox2/]http://codeigniter.com/wiki/PhotoBox2/[/url]
+New version PhotoBox2: [http://codeigniter.com/wiki/PhotoBox2/](http://codeigniter.com/wiki/PhotoBox2/)
 
 A very basic photo gallery module. This is primarily for demonstration purposes to show how to build a simple gallery module with very little code. NOTE: it only works with JPGs out-of-the-box. 
 
 ### Installation:
 
-You first need to install the [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/]HMVC 4 module[/url]. Tested with CI 1.6.3 and HMVC version 4.2.06
+You first need to install the [HMVC 4 module](http://codeigniter.com/wiki/Modular_Extensions_-_HMVC/). Tested with CI 1.6.3 and HMVC version 4.2.06
 
 Then, create a module folder named "photobox" and in that module directory put three new directories: controllers, views, and photobox (yes, another directory called photobox). Make this photobox sub-directory writeable by the webserver. This is where you will dump your full size images and where thumbnails can be written/cached by the module.
 

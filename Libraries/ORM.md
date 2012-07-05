@@ -1,18 +1,18 @@
 ### Under Active Development
 
-[url=http://codeigniter.com/wiki/ActiveRecord_Class/]ActiveRecord[/url]
-[url=http://codeigniter.com/wiki/ActiveRecord_Class_Mod/]ActiveRecord Mod[/url]
-[url=http://codeigniter.com/wiki/DataMapper/]DataMapper[/url]
-[url=http://codeigniter.com/wiki/Using_Doctrine_with_Code_Igniter/]Doctrine[/url]
-[url=http://codeigniter.com/wiki/GasORM/]Gas ORM[/url]
-[url=http://codeigniter.com/wiki/IgnitedRecord/]IgnitedRecord[/url]
-[url=http://codeigniter.com/forums/viewthread/95565/]Outlet[/url]
-[url=http://codeigniter.com/wiki/Using_Propel_as_Model/]Propel[/url]
+[ActiveRecord](http://codeigniter.com/wiki/ActiveRecord_Class/)
+[ActiveRecord Mod](http://codeigniter.com/wiki/ActiveRecord_Class_Mod/)
+[DataMapper](http://codeigniter.com/wiki/DataMapper/)
+[Doctrine](http://codeigniter.com/wiki/Using_Doctrine_with_Code_Igniter/)
+[Gas ORM](http://codeigniter.com/wiki/GasORM/)
+[IgnitedRecord](http://codeigniter.com/wiki/IgnitedRecord/)
+[Outlet](http://codeigniter.com/forums/viewthread/95565/)
+[Propel](http://codeigniter.com/wiki/Using_Propel_as_Model/)
 
 ### Deceased
 
 
-[url=http://codeigniter.com/forums/viewthread/51495/]ORM[/url]
+[ORM](http://codeigniter.com/forums/viewthread/51495/)
 
 ### Categories
 

@@ -1,6 +1,6 @@
 **CodeIgniter language packs**
 [quote]
-[url=/wiki/File:greek_v1_1.7.2.zip/]Version 1.7.2[/url] translated by Iraklis Mathiopoulos
+[Version 1.7.2](/wiki/File:greek_v1_1.7.2.zip/) translated by Iraklis Mathiopoulos
 [/quote]
 
 [quote]

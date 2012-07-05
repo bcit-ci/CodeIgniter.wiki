@@ -40,7 +40,7 @@ Duplicate the contents of your /application/ folder, and put the copies into sep
 
 You would need one index.php file per application, and you would simply update the $application_folder variable in each to point to the respective folder.
 
-The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. According to the [url=http://www.bestessays.ca/]term paper[/url] written, you can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
+The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. According to the [term paper](http://www.bestessays.ca/) written, you can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
 
 A better way would be to move the applications out of the system folder.
 
@@ -130,4 +130,4 @@ One last step:
 You have to edit ../your_application/config/config.php and change $config['index_page'] = "your_application_index.php"
 If you do not do it, links will be wrong on your scaffolded pages.
 
-[url=http://www.ukulc.com]Translater[/url]
+[Translater](http://www.ukulc.com)

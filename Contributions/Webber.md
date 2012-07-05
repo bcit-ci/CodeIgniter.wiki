@@ -1,22 +1,22 @@
-[url=http://www.drsoft.com/p/Webber-21.html]Webber[/url] is a web application framework based on codeigniter allowing PHP developers to easily create dynamic websites.
+[Webber](http://www.drsoft.com/p/Webber-21.html) is a web application framework based on codeigniter allowing PHP developers to easily create dynamic websites.
 
-[url=http://www.drsoft.com/p/Webber-21.html]Webber[/url], at it's core, is an advanced membership manager built to help you better administrate all the details about your website's members. [url=http://www.drsoft.com/p/Webber-21.html]Webber[/url] also has the capability to expand in any direction using modules or plugins which makes it a very powerful tool for every webmaster or internet business owner.
+[Webber](http://www.drsoft.com/p/Webber-21.html), at it's core, is an advanced membership manager built to help you better administrate all the details about your website's members. [Webber](http://www.drsoft.com/p/Webber-21.html) also has the capability to expand in any direction using modules or plugins which makes it a very powerful tool for every webmaster or internet business owner.
 
 
 ## Further reading
 
 
-[url=http://www.drsoft.com/p/Webber-21.html]Project url[/url]
-[url=http://www.drsoft.com/p/Webber-21.html#features]Features page[/url]
-[url=http://www.drsoft.com/p/Support-9.html]Support page[/url]
-[url=http://www.drsoft.com/p/Modules-28.html]Webber modules[/url]
-[url=http://www.drsoft.com/p/Plugins-33.html]Webber plugins[/url]
+[Project url](http://www.drsoft.com/p/Webber-21.html)
+[Features page](http://www.drsoft.com/p/Webber-21.html#features)
+[Support page](http://www.drsoft.com/p/Support-9.html)
+[Webber modules](http://www.drsoft.com/p/Modules-28.html)
+[Webber plugins](http://www.drsoft.com/p/Plugins-33.html)
 
 
 ## Key features
 
 
-Below are some of the key features of Webber. For a full list along with a more detailed explanation please visit the [url=http://www.drsoft.com/p/Features-27.html]features[/url] page
+Below are some of the key features of Webber. For a full list along with a more detailed explanation please visit the [features](http://www.drsoft.com/p/Features-27.html) page
 
 ### Modular expansion
 

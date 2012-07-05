@@ -192,7 +192,7 @@ If this calculation would be too expensive, there is a function you can call to 
     &lt;? endif; ?&gt;
 &lt;? endblock() ?&gt;
 ```
-You could also check [url=http://www.djangoproject.com/documentation/templates/#template-inheritance]django's template inheritance documentation[/url] for another example. Django's template inheritance was my inspiration - actually I pretty much copied its functionality. I hope they don't mind.
+You could also check [django's template inheritance documentation](http://www.djangoproject.com/documentation/templates/#template-inheritance) for another example. Django's template inheritance was my inspiration - actually I pretty much copied its functionality. I hope they don't mind.
 
 That's it for now. If you have questions, ideas or problems, please write me at daniel AT dornhardt.com.
 

@@ -12,12 +12,12 @@ This can be very problematic: if you're caching CSS, for example, you want the c
 ### Compatibility
 
 
-The following code is compatible and tested with **CodeIgniter 1.6.3 and 1.7.0**, if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [url=http://codeigniter.com/forums/member/67455/] Aquillyne[/url] for the idea and the previous version.
+The following code is compatible and tested with **CodeIgniter 1.6.3 and 1.7.0**, if you want instructions for an older version of CodeIgniter, please view an older revision of this page. Thanks to [ Aquillyne](http://codeigniter.com/forums/member/67455/) for the idea and the previous version.
 
 ### Advantages over built-in cache
 
 
-This extension is more memory efficient as the current (1.7.0) caching system, so even if you don't need the header caching, this extension is worth installing. For benchmarks, please visit the [url=http://codeigniter.com/forums/viewthread/84852/P75/] Header caching thread[/url]
+This extension is more memory efficient as the current (1.7.0) caching system, so even if you don't need the header caching, this extension is worth installing. For benchmarks, please visit the [ Header caching thread](http://codeigniter.com/forums/viewthread/84852/P75/)
 
 ### Instructions
 

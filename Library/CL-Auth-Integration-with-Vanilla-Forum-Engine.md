@@ -6,17 +6,17 @@ Before I proceed I must give thanks to Grahack, one of the contributors to [[Fre
 
 **Requirements**
 
-1) [url=http://www.codeigniter.com]Codeigniter[/url] - You will need the Codeigniter Framework of course. This has been confirmed to work with version 1.6.3.
-2) You will then need to [url=http://codeigniter.com/wiki/dip_into_CI/]dip into CI[/url] - You will need to make use of this technique that has been dubbed "dipping into CI". It will provide you with a means to make use of CI in external applications without too much fuss (Use at your own risk).
-3) [url=http://www.jasonashdown.co.uk/downloads/CL_Auth_BETA-v0.2.zip]CL Auth[/url] - You will need the latest copy of CL Auth.
-4) [url=http://www.getvanilla.com]Vanilla[/url] - You will need the latest copy of Vanilla
+1) [Codeigniter](http://www.codeigniter.com) - You will need the Codeigniter Framework of course. This has been confirmed to work with version 1.6.3.
+2) You will then need to [dip into CI](http://codeigniter.com/wiki/dip_into_CI/) - You will need to make use of this technique that has been dubbed "dipping into CI". It will provide you with a means to make use of CI in external applications without too much fuss (Use at your own risk).
+3) [CL Auth](http://www.jasonashdown.co.uk/downloads/CL_Auth_BETA-v0.2.zip) - You will need the latest copy of CL Auth.
+4) [Vanilla](http://www.getvanilla.com) - You will need the latest copy of Vanilla
 
 **Original Guides Used**
 
-[url=http://www.bubbleeconomics.com/blog/]Pligg Vanilla Integration Write Up[/url] <-- Originally made use of the [url=http://lussumo.com/docs/doku.php?id=vanilla:integration:drupal]Drupal Integration[/url] Doc over at Lussumo
-[url=http://codeigniter.com/wiki/dip_into_CI/]Dip into CI[/url]
-[url=http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress]Vanilla Integration with Wordpress[/url]
-[url=http://www.jasonashdown.co.uk/cl_auth_doc/]CL Auth Documentation[/url]
+[Pligg Vanilla Integration Write Up](http://www.bubbleeconomics.com/blog/) <-- Originally made use of the [Drupal Integration](http://lussumo.com/docs/doku.php?id=vanilla:integration:drupal) Doc over at Lussumo
+[Dip into CI](http://codeigniter.com/wiki/dip_into_CI/)
+[Vanilla Integration with Wordpress](http://lussumo.com/docs/doku.php?id=vanilla:integration:wordpress)
+[CL Auth Documentation](http://www.jasonashdown.co.uk/cl_auth_doc/)
 
 **Vanilla Installation**
 

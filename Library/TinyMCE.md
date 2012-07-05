@@ -5,9 +5,9 @@ TinyMCE is SUPER easy to put in a CI view. You just have to add the TinyMCE to y
 
 ## Download
 
-[url=http://sourceforge.net/projects/tinymce/]Download TinyMCE[/url]
-[url=http://tinymce.moxiecode.com/]TinyMCE homepage[/url]
-[url=http://wiki.moxiecode.com/]TinyMCE Wiki[/url]
+[Download TinyMCE](http://sourceforge.net/projects/tinymce/)
+[TinyMCE homepage](http://tinymce.moxiecode.com/)
+[TinyMCE Wiki](http://wiki.moxiecode.com/)
 
 ## Instructions
 

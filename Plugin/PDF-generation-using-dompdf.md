@@ -1,9 +1,9 @@
 [[Category:Plugin::Data Conversion]]
 
-Well... its not so much of a helper as a "how-to".  I've needed to be able to generate PDFs on the fly for the application I'm building.  I've played with [url=http://www.fpdf.org/]FPDF[/url] but found it the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they'd essentially need to learn a new language).  So then I tried [url=http://html2fpdf.sourceforge.net/]html2fpdf[/url] to create them on the fly from HTML pages.  I was very, very disappointed with its lack of support for simple HTML.  I then found [url=http://xhtml2pdf.mandragor.org/fr/index]xhtml2pdf[/url] and [url=http://user.it.uu.se/~jan/html2ps.html]html2ps[/url]... same thing.  Finally, I hit upon [url=http://www.digitaljunkies.ca/dompdf/]dompdf[/url].  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML.
+Well... its not so much of a helper as a "how-to".  I've needed to be able to generate PDFs on the fly for the application I'm building.  I've played with [FPDF](http://www.fpdf.org/) but found it the syntax to onerous to be practical (I want users to be able to control the look of their PDFs, and with FPDF they'd essentially need to learn a new language).  So then I tried [html2fpdf](http://html2fpdf.sourceforge.net/) to create them on the fly from HTML pages.  I was very, very disappointed with its lack of support for simple HTML.  I then found [xhtml2pdf](http://xhtml2pdf.mandragor.org/fr/index) and [html2ps](http://user.it.uu.se/~jan/html2ps.html)... same thing.  Finally, I hit upon [dompdf](http://www.digitaljunkies.ca/dompdf/).  EXCELLENT!  Decent support for what I needed to do, and has decent (not great) support for many CSS styles and XHTML.
 
 So here's how to implement it in your own project.
-1) Get a copy from [url=http://code.google.com/p/dompdf/]http://code.google.com/p/dompdf/[/url]
+1) Get a copy from [http://code.google.com/p/dompdf/](http://code.google.com/p/dompdf/)
 
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/helpers/dompdf
 3) Create the plugin.  I've named it "dompdf_helper.php"```php
@@ -45,7 +45,7 @@ function pdf()
 - You might find that there is limited or no support for a specific CSS style you want (ie: floating) and you'll need to work around with old-school tables.  Ugh <shutter>..... Sorry for that...
 - I in no way can claim credit for writing this fine code.  dompdf was released under an lgpl license, and you'll obviously need to respect that in your apps if you choose to use it.
 
-Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/45118/]http://www.codeigniter.com/forums/viewthread/45118/[/url]
+Based on my forum post at [http://www.codeigniter.com/forums/viewthread/45118/](http://www.codeigniter.com/forums/viewthread/45118/)
 
 
 
@@ -60,4 +60,4 @@ write_file&#40;&#41;
 
 ### Related
 
-- [url=http://codeigniter.com/news/codeigniter_community_voice_generating_pdf_files_using_codeigniter/ ]Generating PDF files using CodeIgniter[/url] by Chris Monnat from CodeIgniter Community Voice
+- [Generating PDF files using CodeIgniter](http://codeigniter.com/news/codeigniter_community_voice_generating_pdf_files_using_codeigniter/ ) by Chris Monnat from CodeIgniter Community Voice

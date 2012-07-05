@@ -1,14 +1,14 @@
 ### Introduction
 
-([url=http://www.codeigniter.com/forums/viewthread/612/]Originally discussed here[/url])
-Here's an [url=http://adodb.sourceforge.net/]ADOdb[/url] library for use in CI.
+([Originally discussed here](http://www.codeigniter.com/forums/viewthread/612/))
+Here's an [ADOdb](http://adodb.sourceforge.net/) library for use in CI.
 
-What are the benefits of Adodb? It's mature, and supports [url=http://phplens.com/adodb/supported.databases.html]lots of databases[/url].
-I really like some of the features in it, [url=http://phplens.com/lens/adodb/docs-adodb.htm#autoexecute]autoexecute()[/url], and [url=http://phplens.com/lens/adodb/docs-adodb.htm#getrow]getrow()[/url] are particularly useful. 
+What are the benefits of Adodb? It's mature, and supports [lots of databases](http://phplens.com/adodb/supported.databases.html).
+I really like some of the features in it, [autoexecute()](http://phplens.com/lens/adodb/docs-adodb.htm#autoexecute), and [getrow()](http://phplens.com/lens/adodb/docs-adodb.htm#getrow) are particularly useful. 
 
 ### Setup
 
-1. [url=http://sourceforge.net/project/showfiles.php?group_id=42718]Grab ADODB[/url]
+1. [Grab ADODB](http://sourceforge.net/project/showfiles.php?group_id=42718)
 2. Unzip to system/application/libraries/adodb/
 3. Optionally apply [[ConfigLoadPatch]] (as of CI 1.3.3, this is not included), otherwise you'll have to create a valid config/adodb.php or you'll get a CI error (if you apply the patch, ADOdb will be able to detect that config/adodb.php doesn't exist and instead read your config/database.php file).
 4. Add the following source code to the appropriate directory
@@ -87,7 +87,7 @@ $config['adodb']['debug'] = false;
 
 All values are optional.
 
-**dsn** can be any valid DSN string, as described at [url=http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex]http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex[/url]. If not specified, the settings in config/database.php are used.
+**dsn** can be any valid DSN string, as described at [http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex](http://phplens.com/lens/adodb/docs-adodb.htm#connect_ex). If not specified, the settings in config/database.php are used.
 **db_var** if true will set $this->db to be a reference to $this->adodb, overwriting CodeIgniter's database object. Defaults to false.
 **debug** sets ADOdb debug mode, defaults to false.
 
@@ -108,12 +108,12 @@ $autoload['core'] = array('adodb');
 
 #### Patch Notice
 
-Note that you need the patch described at this [url=http://www.codeigniter.com/forums/viewthread/611/]thread[/url] for the init to work, or alternatively, you can create a config/adodb.php file, or comment out the whole IF block where it mentions that patch url. 
+Note that you need the patch described at this [thread](http://www.codeigniter.com/forums/viewthread/611/) for the init to work, or alternatively, you can create a config/adodb.php file, or comment out the whole IF block where it mentions that patch url. 
 
 #### In the future..
 
 Something that may be useful is to write wrappers for the ADOdb object that emulate all the functions in the CI database class, as well as the QueryResult class. Now, this adds abstraction to an abstraction layer.. so it may be unnecessarily complex, not to mention you kind of defeat the purpose of using ADOdb.
 
-I have not yet played with the ADOdb [url=http://phplens.com/lens/adodb/docs-active-record.htm]active record[/url] stuff, but it may be possible to integrate it with models somehow.
+I have not yet played with the ADOdb [active record](http://phplens.com/lens/adodb/docs-active-record.htm) stuff, but it may be possible to integrate it with models somehow.
 
 [[Category:Contributions::Libraries::Database]]

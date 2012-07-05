@@ -4,7 +4,7 @@ Learn how to use CI code in other PHP applications.
 
 ### Warning
 
-Please note that this mechanism may lead to unstable software. If you want a forum or a wiki for a production environment, have a look at [url=http://expressionengine.com/]Expression Engine[/url]. Take a look at the related [url=http://www.codeigniter.com/forums/viewthread/49423/]forum thread[/url].
+Please note that this mechanism may lead to unstable software. If you want a forum or a wiki for a production environment, have a look at [Expression Engine](http://expressionengine.com/). Take a look at the related [forum thread](http://www.codeigniter.com/forums/viewthread/49423/).
 ### Purpose
 
 CI allows us to create custom libraries easily. This way we can use some smart classes in our CI applications.

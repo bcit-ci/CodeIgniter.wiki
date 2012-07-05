@@ -20,11 +20,11 @@ So Ben Edmunds and Phil Sturgeon have refactored the code and added new methods 
 
 ### Link
 
-[url=http://github.com/benedmunds/CodeIgniter-Ion-Auth]Ion Auth is hosted at Github[/url]
+[Ion Auth is hosted at Github](http://github.com/benedmunds/CodeIgniter-Ion-Auth)
 
 ### Please reference the following forum topic for support and technical questions
 
-[url=http://codeigniter.com/forums/viewthread/145263/]http://codeigniter.com/forums/viewthread/145263/[/url]
+[http://codeigniter.com/forums/viewthread/145263/](http://codeigniter.com/forums/viewthread/145263/)
 
 
 [[Category:Libraries]]

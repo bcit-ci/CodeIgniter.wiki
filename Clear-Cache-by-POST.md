@@ -1,4 +1,4 @@
-If you want use form->open() without setting the action while still caching the page, this modification will be sure to clear the page's cache once any form values are submitted.  Useful for global login forms, especially in conjunction with [url=http://codeigniter.com/wiki/Slightly_better_caching/]Slightly Better Caching[/url]
+If you want use form->open() without setting the action while still caching the page, this modification will be sure to clear the page's cache once any form values are submitted.  Useful for global login forms, especially in conjunction with [Slightly Better Caching](http://codeigniter.com/wiki/Slightly_better_caching/)
 
 [size=4]Output Modification[/size]
 

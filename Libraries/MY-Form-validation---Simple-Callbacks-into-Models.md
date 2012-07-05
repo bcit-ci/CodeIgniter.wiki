@@ -7,7 +7,7 @@ This code is from June 2009. It is as of now (December 2011) untested and unmant
 I recommend using a simpler solution that doesn't imply hacking any core file:
 
 **CI 2.1.0 form validation external callbacks via the newly available param (by skunkbad)**
-[url=http://codeigniter.com/forums/viewthread/205469/]http://codeigniter.com/forums/viewthread/205469/[/url]
+[http://codeigniter.com/forums/viewthread/205469/](http://codeigniter.com/forums/viewthread/205469/)
 
 <br />
 [size=6]Description[/size]
@@ -62,7 +62,7 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 [size=6]Installation[/size]
 
 
-1. [url=http://bit.ly/codeigniter-simple-callbacks-into-models]Download the latest version[/url]
+1. [Download the latest version](http://bit.ly/codeigniter-simple-callbacks-into-models)
 2. Copy it to your application libraries folder (example: application/libraries/MY_Form_validation.php)
 
 
@@ -175,8 +175,8 @@ if ($callback === TRUE)
 
 
 
-[url=http://codeigniter.com/forums/viewthread/123780/]Forum announcement[/url]
-[url=http://code.google.com/p/margenn-ci-resources/source/browse/trunk/libraries/MY_Form_validation.php]Source browser[/url]
+[Forum announcement](http://codeigniter.com/forums/viewthread/123780/)
+[Source browser](http://code.google.com/p/margenn-ci-resources/source/browse/trunk/libraries/MY_Form_validation.php)
 
 
 [[Category:Libraries::Validation]] | [[Category:Libraries::Model]]

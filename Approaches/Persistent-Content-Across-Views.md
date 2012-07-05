@@ -9,7 +9,7 @@ any of CI's system files or changing all your existing controllers.
 **Approach (brief)**
 The ubiquitous $this->load->view() function is overridden using CI's inbuilt
 mechanism for dynamically replacing it's code (i.e.
-[url="http://codeigniter.com/user_guide/general/core_classes.html"]extending
+[[http://codeigniter.com/user_guide/general/core_classes.html]] extending
 core classes[/url]).
 
 The basic method is very easy (just a few lines of code) and is ripe for

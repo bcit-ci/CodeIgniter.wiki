@@ -1,3 +1,3 @@
-[url=http://codeigniter.com/wiki/File:Localized_404s.zip/]Download (.zip)[/url]
+[Download (.zip)](http://codeigniter.com/wiki/File:Localized_404s.zip/)
 
-See [url=http://codeigniter.com/forums/viewthread/60515/]forum thread[/url].
+See [forum thread](http://codeigniter.com/forums/viewthread/60515/).

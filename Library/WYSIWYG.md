@@ -2,7 +2,7 @@
 
 ## WYSIWYG  features
 
-[url=http://xinha.python-hosting.com/]Xinha WYSIWYG editor[/url] is a very useful tool to edit and create html; <br>
+[Xinha WYSIWYG editor](http://xinha.python-hosting.com/) is a very useful tool to edit and create html; <br>
 [[Image:xinha.jpg]]
 
 this very useful tool is your Image Manager. It is possible to upload, view, edit and delete all images on the folder server. 
@@ -11,7 +11,7 @@ this very useful tool is your Image Manager. It is possible to upload, view, edi
 
 Using it in Code Igniter is very easy, but it is necessary to edit some lines of the code of the original tool.
 
-**First**, download the code from [url=http://xinha.python-hosting.com/]Xinha web site[/url] and copy the xinha folder in the root of Code Igniter, as
+**First**, download the code from [Xinha web site](http://xinha.python-hosting.com/) and copy the xinha folder in the root of Code Igniter, as
 
 ```php
 htdocs
@@ -183,6 +183,6 @@ $dati['xinha_java']= return_xihna('txt');
 ```
 where the argument is the name of textarea turned in xinha area.
 
-For download the code and xinha, you go at [url=http://www.andreabersi.com/Saibal/AutoIndex/]http://www.andreabersi.com/Saibal/AutoIndex/[/url] 
+For download the code and xinha, you go at [http://www.andreabersi.com/Saibal/AutoIndex/](http://www.andreabersi.com/Saibal/AutoIndex/) 
 
 That's all! Please excuse my english language! Thank you.

@@ -1,10 +1,10 @@
-Country codes are defined by the International Standard [url="http://en.wikipedia.org/wiki/Iso_3166"]ISO 3166-1-alpha-2[/url].  When writing an application that has to recognise and handle different countries, it's handy to have a drop-down helper for users to nominate a country.
+Country codes are defined by the International Standard [ISO 3166-1-alpha-2]("http://en.wikipedia.org/wiki/Iso_3166").  When writing an application that has to recognise and handle different countries, it's handy to have a drop-down helper for users to nominate a country.
 
 There are two useful components on this page:
  **o** - the country code array (which you can easily use for your own applications) and
  **o** - a helper to generates the HTML for a drop-down box, and takes a few parameters.
 
-**Watermark Studios** originally published a country code array in [url="http://codeigniter.com/forums/viewthread/141781/"]thread 141781[/url] on 2010-01-17:
+**Watermark Studios** originally published a country code array in [thread 141781]("http://codeigniter.com/forums/viewthread/141781/") on 2010-01-17:
 
 ```php
 
@@ -236,7 +236,7 @@ $config['country_list'] = array(
 ```
 
 
-**Watermark Studios** published, in [url="http://codeigniter.com/forums/viewthread/141730/"]thread 141730[/url], the following code that can be used within a helper.
+**Watermark Studios** published, in [thread 141730]("http://codeigniter.com/forums/viewthread/141730/"), the following code that can be used within a helper.
 
 The helper function takes four parameters:
  1) Select name - the <SELECT NAME=$name>, defaults to 'country'

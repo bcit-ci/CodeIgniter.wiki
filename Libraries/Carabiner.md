@@ -3,15 +3,15 @@
 Carabiner is a library for managing JavaScript and CSS assets.  It's different from others that currently exist (for CodeIgniter, anyway) in that it acts differently depending on whether it is in a *production* or *development* environment.  In a production environment, it will combine, minify, and cache assets. (As files are changed, new cache files will be generated.) In a development environment, it will simply include references to the original assets.
 
 [size=3]**Requirements**[/size]
-Carabiner requires the [url=http://codeigniter.com/forums/viewthread/103039/]JSMin[/url] and [url=http://codeigniter.com/forums/viewthread/103269/]CSSMin[/url] libraries that I previously ported.  They're both included in this release.  You don't need to load them, unless you'll be using them elsewhere.  Carabiner will load them automatically as needed. *(Note: the only reason they're included as separate libraries is that it allows you to use them independently of Carabiner.  If desired, you could probably include them in the carabiner.php file itself.  You'd have to edit the Carabiner functions, but it could work.)*
+Carabiner requires the [JSMin](http://codeigniter.com/forums/viewthread/103039/) and [CSSMin](http://codeigniter.com/forums/viewthread/103269/) libraries that I previously ported.  They're both included in this release.  You don't need to load them, unless you'll be using them elsewhere.  Carabiner will load them automatically as needed. *(Note: the only reason they're included as separate libraries is that it allows you to use them independently of Carabiner.  If desired, you could probably include them in the carabiner.php file itself.  You'd have to edit the Carabiner functions, but it could work.)*
 
 
 [size=3]**GZIP, Packer, etc.**[/size]
-Carabiner does not implement GZIP encoding, because I think that the web server should handle that.  I think GZIPing is important, I just prefer not to do it PHP. If you need GZIP in an Asset Library, [url=http://code.google.com/p/assetlib-pro/]AssetLibPro[/url] does it.  I've also chosen not to implement any kind of JavaScript obfuscation (like [url=http://dean.edwards.name/packer/]packer[/url]), primarily because of the client-side decompression overhead. More about this idea from [url=http://ejohn.org/blog/library-loading-speed/]John Resig[/url]. However, that's not to say you can't do it.  You can easily provide a production version of a script that is packed.  However, note that combining a packed script with minified scripts could cause problems.  In that case, you can flag it to be not combined. (See usage below) Also, that's not to say that I won't port a [url=http://joliclic.free.fr/php/javascript-packer/en/]PHP Version[/url] and include it eventually. 
+Carabiner does not implement GZIP encoding, because I think that the web server should handle that.  I think GZIPing is important, I just prefer not to do it PHP. If you need GZIP in an Asset Library, [AssetLibPro](http://code.google.com/p/assetlib-pro/) does it.  I've also chosen not to implement any kind of JavaScript obfuscation (like [packer](http://dean.edwards.name/packer/)), primarily because of the client-side decompression overhead. More about this idea from [John Resig](http://ejohn.org/blog/library-loading-speed/). However, that's not to say you can't do it.  You can easily provide a production version of a script that is packed.  However, note that combining a packed script with minified scripts could cause problems.  In that case, you can flag it to be not combined. (See usage below) Also, that's not to say that I won't port a [PHP Version](http://joliclic.free.fr/php/javascript-packer/en/) and include it eventually. 
 
 
 [size=3]**Inspiration/License**[/size]
-Carabiner is inspired by [url=http://code.google.com/p/minify/]Minify[/url], [url=http://rakaz.nl/extra/code/combine/]PHP Combine[/url] by Niels Leenheer and [url=http://code.google.com/p/assetlib-pro/]AssetLibPro[/url] by Vincent Esche, among other things. Carabiner is released under a [url=http://www.opensource.org/licenses/bsd-license.php]BSD License[/url].
+Carabiner is inspired by [Minify](http://code.google.com/p/minify/), [PHP Combine](http://rakaz.nl/extra/code/combine/) by Niels Leenheer and [AssetLibPro](http://code.google.com/p/assetlib-pro/) by Vincent Esche, among other things. Carabiner is released under a [BSD License](http://www.opensource.org/licenses/bsd-license.php).
 
 
 [size=3]**Usage**[/size]
@@ -181,4 +181,4 @@ $this->carabiner->empty_cache('both', 'yesterday');
 ```
 
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/117966/]Ignited Code thread[/url].
+Download Carabiner in the [Ignited Code thread](http://codeigniter.com/forums/viewthread/117966/).

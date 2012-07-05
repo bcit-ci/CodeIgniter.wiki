@@ -1,4 +1,4 @@
-[[Category:Contributions::Libraries]] | [[Category:Library::SagePay]] | Author: [url=http://toomanytabs.com/hire-me]Ollie Rattue[/url]
+[[Category:Contributions::Libraries]] | [[Category:Library::SagePay]] | Author: [Ollie Rattue](http://toomanytabs.com/hire-me)
 
 
 **Introduction**
@@ -6,7 +6,7 @@
 
 This CodeIgniter library handles payments via SagePay's Form e-commerce system.
 
-Code can be found at [url=https://github.com/ollierattue/codeigniter-sagepay-form]https://github.com/ollierattue/codeigniter-sagepay-form[/url]
+Code can be found at [https://github.com/ollierattue/codeigniter-sagepay-form](https://github.com/ollierattue/codeigniter-sagepay-form)
 
 
 **Setup instructions**

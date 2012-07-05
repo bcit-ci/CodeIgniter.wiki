@@ -7,9 +7,9 @@ This library provides a neat and simple method to interface with PayPal and the 
 
 PayPal_Lib requires CI 1.5.0.1 and higher and the [em]url[/em] and [em]form[/em] helpers to be loaded.
 
-Distributed under [url=http://www.gnu.org/licenses/lgpl.html]LGPL[/url] by [url=http://aroussi.com/weblog]Ran Aroussi[/url] (based on the Paypal PHP class by [url=http://www.micahcarrick.com]Micah Carrick[/url]).
+Distributed under [LGPL](http://www.gnu.org/licenses/lgpl.html) by [Ran Aroussi](http://aroussi.com/weblog) (based on the Paypal PHP class by [Micah Carrick](http://www.micahcarrick.com)).
 
-Extensive documentation is available in the download and [url=http://aroussi.com/ci/paypal_lib/]here[/url].
+Extensive documentation is available in the download and [here](http://aroussi.com/ci/paypal_lib/).
 ### Download
 
 [[File:paypal_lib.zip]]
@@ -17,7 +17,7 @@ Extensive documentation is available in the download and [url=http://aroussi.com
 Cheers!
 
 Ran Aroussi
-[url=http://aroussi.com/weblog]Web Consultant & Entrepreneur[/url]
+[Web Consultant & Entrepreneur](http://aroussi.com/weblog)
 
 ### EDIT:
 

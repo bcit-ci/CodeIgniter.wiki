@@ -4,7 +4,7 @@ This page details an implementation of Active Record for CodeIgniter that more a
 
 [[File:Activerecord.0.3.2.php.zip | Download Version 0.3.2 of the ActiveRecord class ]]
 
-**NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5!** But, check [url=http://codeigniter.com/forums/viewthread/61192/]the forum thread[/url] for the changes needed to make a partly-working PHP4 version.
+**NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5!** But, check [the forum thread](http://codeigniter.com/forums/viewthread/61192/) for the changes needed to make a partly-working PHP4 version.
 
 **In order to avoid useless notices when saving or updating, patch the save() and update() method like this:**
 ```php

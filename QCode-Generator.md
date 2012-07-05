@@ -1,1 +1,1 @@
-This should be "QRCode Generator." The correct page is [url=QRCode_Generator]here[/url]
+This should be "QRCode Generator." The correct page is [here](QRCode_Generator)

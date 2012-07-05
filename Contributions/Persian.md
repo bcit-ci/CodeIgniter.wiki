@@ -1,9 +1,9 @@
 **CodeIgniter language packs**
 [quote]
-[url=http://www.kishmate.com/CodeIgniter/language/1.7.1_persian.zip]Version 1.7.1[/url] translated by Borzoo Mossavari
-[url=http://www.kishmate.com/CodeIgniter/language/1.7.0_persian.zip]Version 1.7.0[/url] translated by Borzoo Mossavari
-[url=http://www.kishmate.com/CodeIgniter/language/1.6.3_persian.zip]Version 1.6.3[/url] translated by Borzoo Mossavari
-[url=http://www.kishmate.com/CodeIgniter/language/1.6.2_persian.zip]Version 1.6.2[/url] translated by Borzoo Mossavari
+[Version 1.7.1](http://www.kishmate.com/CodeIgniter/language/1.7.1_persian.zip) translated by Borzoo Mossavari
+[Version 1.7.0](http://www.kishmate.com/CodeIgniter/language/1.7.0_persian.zip) translated by Borzoo Mossavari
+[Version 1.6.3](http://www.kishmate.com/CodeIgniter/language/1.6.3_persian.zip) translated by Borzoo Mossavari
+[Version 1.6.2](http://www.kishmate.com/CodeIgniter/language/1.6.2_persian.zip) translated by Borzoo Mossavari
 [/quote]
 
 **User Guide translations**

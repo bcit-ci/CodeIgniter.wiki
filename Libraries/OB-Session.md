@@ -108,7 +108,7 @@ Please enable cookie encryption if you do not want this info to be visible.
 
 Please note: My host does not allow a direct download link. You will only be able to download the zip file "obsession.zip" from the home page given below.
 
- * For general usage, please see the CI session documentation [url=http://www.codeigniter.com/user_guide/libraries/sessions.html]user_guide[/url]
- * To view documentation online, or to download, please go to  [url=http://bleakview.orgfree.com/obsession/]OB Session[/url]
+ * For general usage, please see the CI session documentation [user_guide](http://www.codeigniter.com/user_guide/libraries/sessions.html)
+ * To view documentation online, or to download, please go to  [OB Session](http://bleakview.orgfree.com/obsession/)
  * To discuss, post questions or bug reports please see thread
-[url=http://codeigniter.com/forums/viewthread/49253/]Discussion thread[/url]
+[Discussion thread](http://codeigniter.com/forums/viewthread/49253/)

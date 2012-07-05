@@ -13,7 +13,7 @@ A few examples are available at project page
 
 #### Google Code Link
 
-[url=http://code.google.com/p/re-authenticate/]Rauth@GoogleCode[/url]
+[Rauth@GoogleCode](http://code.google.com/p/re-authenticate/)
  
  
  

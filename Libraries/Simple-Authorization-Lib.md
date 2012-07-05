@@ -1,8 +1,8 @@
 **Warning - the following code is not compatible with CodeIgniter version 1.5.3 and above - it needs updating**
 
-See: [url=http://codeigniter.com/forums/viewthread/49977/]Simple Authorization Library Discussion[/url] 
+See: [Simple Authorization Library Discussion](http://codeigniter.com/forums/viewthread/49977/) 
 
-**See also:** [url=http://www.codeigniter.com/forums/viewthread/1596/]Simple Authorization Library Thread[/url] 
+**See also:** [Simple Authorization Library Thread](http://www.codeigniter.com/forums/viewthread/1596/) 
 
 
 

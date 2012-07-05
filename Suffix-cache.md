@@ -1,6 +1,6 @@
 [size=2]Updated to work with the new Output library from CI 1.7svn[/size]
 
-Josh Surber's Suffix forking and header caching via his [url=http://codeigniter.com/forums/viewthread/76260/]forum post[/url].
+Josh Surber's Suffix forking and header caching via his [forum post](http://codeigniter.com/forums/viewthread/76260/).
 
 [size=5]$this->uri->suffix(string)[/size]
  

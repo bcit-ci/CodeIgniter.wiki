@@ -1,4 +1,4 @@
-There is a completely rewritten version of this class at bitbucket now: [url=http://codeigniter.com/wiki/peeker]peeker[/url]
+There is a completely rewritten version of this class at bitbucket now: [peeker](http://codeigniter.com/wiki/peeker)
 
 imap_pop has been superseded! try peeker.
 

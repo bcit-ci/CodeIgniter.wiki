@@ -1,17 +1,17 @@
 **CodeIgniter language packs**
 
-From now on the language pack is available on [url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter]GitHub[/url], this is a direct download link to [url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/tarball/master]latest available translation[/url]. I will use tags to keep track of versions, and post them below.
+From now on the language pack is available on [GitHub](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter), this is a direct download link to [latest available translation](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/tarball/master). I will use tags to keep track of versions, and post them below.
 
 [quote]
-[url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/zipball/v2.1.0] Version 2.1.0 (UTF8)[/url]
+[ Version 2.1.0 (UTF8)](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/zipball/v2.1.0)
 [/quote]
 
 [quote]
-[url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/zipball/v2.0.3] Version 2.0.3 (UTF8)[/url] translated by Coccodrillo
+[ Version 2.0.3 (UTF8)](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/zipball/v2.0.3) translated by Coccodrillo
 [/quote]
 
 [quote]
-[url=https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/zipball/v2.0.2] Version 2.0.2 (UTF8)[/url] translated by Coccodrillo
+[ Version 2.0.2 (UTF8)](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/zipball/v2.0.2) translated by Coccodrillo
 [/quote]
 
 [quote]

@@ -66,7 +66,7 @@ HERE ARE THE DEFAULT VALUES, AND YOU CAN PASS NEW VALUE BY THE ARRAY:
 ```
 
 **Download HERE**
-    [url=http://codeigniter.com/wiki/File:sIFR_helper0.1.zip/][[File:sIFR_helper0.1.zip]][/url]
+    [[[File:sIFR_helper0.1.zip]]](http://codeigniter.com/wiki/File:sIFR_helper0.1.zip/)
 
 Enjoy ..
 **Amr Numan Tamimi - brainythink** :)

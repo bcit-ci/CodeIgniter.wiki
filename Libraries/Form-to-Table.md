@@ -5,7 +5,7 @@
 How about not having to create any tables around forms anymore?
 
 If you need help or even better have improvements let me know, please.
-[url=http://www.codeigniter.com/forums/viewthread/50690/]I watch this forum thread[/url]
+[I watch this forum thread](http://www.codeigniter.com/forums/viewthread/50690/)
 ### Usage
 
 This will create a row with a single item and the key will be the heading:

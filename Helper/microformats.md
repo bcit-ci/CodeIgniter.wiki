@@ -1,15 +1,15 @@
 [[Category:Helper::Microformats]] | [[Category:Helper::Community]]
 ### Microformats
 
-Designed for humans first and machines second, [url=http://microformats.org/]microformats[/url] are a set of simple, open data formats built upon existing and widely adopted standards. 
-This helper is meant to ease the creation of various well known microformats.  Currently, the most popular [url=http://microformats.org/wiki/hcard]hCard format[/url] is supported.
+Designed for humans first and machines second, [microformats](http://microformats.org/) are a set of simple, open data formats built upon existing and widely adopted standards. 
+This helper is meant to ease the creation of various well known microformats.  Currently, the most popular [hCard format](http://microformats.org/wiki/hcard) is supported.
 ### Download
 
-[url=http://www.derekallard.com/docs/microformats_helper.txt]the helper file[url]
+[the helper file](http://www.derekallard.com/docs/microformats_helper.txt)
 [em](linked file does not contain minor modifications made to the code below to add support for Title and Photo)[em]
 ### hCard()
 
-hCard is a simple, open, distributed format for representing people, companies, organizations, and places, using a 1:1 representation of the properties and values of the vCard standard ([url=http://www.ietf.org/rfc/rfc2426.txt]RFC2426[/url]) in semantic XHTML. hCard is one of several open microformat standards suitable for embedding in (X)HTML, Atom, RSS, and arbitrary XML.
+hCard is a simple, open, distributed format for representing people, companies, organizations, and places, using a 1:1 representation of the properties and values of the vCard standard ([RFC2426](http://www.ietf.org/rfc/rfc2426.txt)) in semantic XHTML. hCard is one of several open microformat standards suitable for embedding in (X)HTML, Atom, RSS, and arbitrary XML.
 #### Usage
 
 The hCard help will accept data either in distinct variable references (for example hCard ("Firstname", "Middlename", "Lastname", "Organizationname"), or more commonly in an array (see below).

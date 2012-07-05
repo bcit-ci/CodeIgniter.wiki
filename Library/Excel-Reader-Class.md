@@ -639,4 +639,4 @@ class Excel_reader
 
 ```
 
-Please post any feedback to this thread: [url=http://www.codeigniter.com/forums/viewthread/47299/]http://www.codeigniter.com/forums/viewthread/47299/[/url]
+Please post any feedback to this thread: [http://www.codeigniter.com/forums/viewthread/47299/](http://www.codeigniter.com/forums/viewthread/47299/)

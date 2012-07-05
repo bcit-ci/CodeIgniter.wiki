@@ -156,4 +156,4 @@ This is a small procedure example, you can extend with form handling (serialize 
 Take care to extend the JS, if you send a new container with the AJAX result - as you see in the downloadable sample app at the bottom.
 You need change the javascript functions if you use rewrite rule to hide index.php!
 
-[url=http://www.adminlight.com/static/files/ci_ajax.zip]Download code and sample apps[/url]
+[Download code and sample apps](http://www.adminlight.com/static/files/ci_ajax.zip)

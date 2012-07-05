@@ -15,11 +15,11 @@ If you don't want this, say because you only want to show these snippets on some
  
 **Approach (brief):**
 
-I [url="http://codeigniter.com/user_guide/general/core_classes.html"]extend the core Controller[/url] and make **MY_Controller.php**.
+I [extend the core Controller]("http://codeigniter.com/user_guide/general/core_classes.html") and make **MY_Controller.php**.
 
-If you don't know what that means, then you should definitely read the [url="/wiki/MY_Controller"]MY_Controller[/url] wiki page first - it explains the concept in lurid detail.
+If you don't know what that means, then you should definitely read the [MY_Controller]("/wiki/MY_Controller") wiki page first - it explains the concept in lurid detail.
 
-Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the **load->view('view', $data, TRUE)** feature - described in detail at the [url="http://codeigniter.com/user_guide/general/views.html"]very bottom of the Views[/url] page in the CI User Guide.
+Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the **load->view('view', $data, TRUE)** feature - described in detail at the [very bottom of the Views]("http://codeigniter.com/user_guide/general/views.html") page in the CI User Guide.
 
 These view outputs are stored into variables within the **$this->data** array.  The primary view file then just displays these data using simple echo statements.
   

@@ -182,7 +182,7 @@ It works in the same way es mail, but it creates the link with JavaScript.
 
 ## Good to know
 
-If you want to know more about these functions then you can find the User Guide [url=http://codeigniter.com/user_guide/helpers/url_helper.html]here[/url].
+If you want to know more about these functions then you can find the User Guide [here](http://codeigniter.com/user_guide/helpers/url_helper.html).
 
 If something is not clear, send me an email (or a PM), and I'll help.
 

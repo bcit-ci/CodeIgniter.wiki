@@ -4,11 +4,11 @@ This library provides a simple way to get the number of subscribers of a FeedBur
 
 The library is also available as a PHP5 class for non CodeIgniter applications.
 
-Licensed under [url=http://www.gnu.org/licenses/lgpl.html/]GNU Lesser General Public License[/url]. 
+Licensed under [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.html/). 
 
 Please note that this class requires PHP 5.1.0 with SimpleXML and libxml and the cURL extension.
 
-**For more details, support, feature request or packaged downloads please see** the [url=http://www.kromack.com/feedburner-library-for-php-and-codeigniter/]FeedBurner Library for PHP and CodeIgniter[/url] dedicated page on my blog.
+**For more details, support, feature request or packaged downloads please see** the [FeedBurner Library for PHP and CodeIgniter](http://www.kromack.com/feedburner-library-for-php-and-codeigniter/) dedicated page on my blog.
 
 **FAQ**
 

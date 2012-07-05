@@ -1,6 +1,6 @@
 [[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Library::Database]] | [[Category:Libraries::Database]] | [[Category:Contributions::Libraries::Database]]
 A lighweight and easy-to-use ORM for CodeIgniter. Gas was built specifically for CodeIgniter app. It uses standard CI DB packages, also take anvantages of its validator class. Gas provide methods that will map your database table and its relation, into accesible object.
-#### For download or recent update, look at [url=http://goo.gl/43B7w]Gas ORM @ GitHub[/url]. This library also [url=http://getsparks.org/packages/gas/versions/HEAD/show]available at Sparks[/url]. For guide and example go to [url=http://gasorm-doc.taufanaditya.com/]Home of Gas ORM[/url].
+#### For download or recent update, look at [Gas ORM @ GitHub](http://goo.gl/43B7w). This library also [available at Sparks](http://getsparks.org/packages/gas/versions/HEAD/show). For guide and example go to [Home of Gas ORM](http://gasorm-doc.taufanaditya.com/).
 
 
 ### Requirements

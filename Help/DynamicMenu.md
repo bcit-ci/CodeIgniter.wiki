@@ -5,7 +5,7 @@
 Updating my contributions on the wiki has become a nightmare.
 Please check my svn at google for the latest revisions:
 http://code.google.com/p/tamer/ 
-[url=http://code.google.com/p/tamer/]CI_TaMeR SVN[/url]
+[CI_TaMeR SVN](http://code.google.com/p/tamer/)
 
 
 
@@ -153,4 +153,4 @@ color: #ffffff;
 
 If you make an improvement or have questions post them here:
 
-[url=http://codeigniter.com/forums/viewthread/48152/]Dynamic Menu Forum[/url]
+[Dynamic Menu Forum](http://codeigniter.com/forums/viewthread/48152/)

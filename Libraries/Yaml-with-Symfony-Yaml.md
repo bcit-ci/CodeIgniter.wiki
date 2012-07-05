@@ -9,10 +9,10 @@ YAML is a human friendly data serialization standard for all programming languag
 ### Symfony YAML
 
 Symfony YAML is a PHP library that parses YAML strings and converts them to PHP arrays. It can also converts PHP arrays to YAML strings.
-sfYaml is licensed by a Attribution-Share Alike 3.0 Unported License. [url=http://components.symfony-project.org/yaml/trunk/book/A-License]see license[/url]
+sfYaml is licensed by a Attribution-Share Alike 3.0 Unported License. [see license](http://components.symfony-project.org/yaml/trunk/book/A-License)
 
 
-Thread: [url=http://codeigniter.com/forums/viewthread/168491/]http://codeigniter.com/forums/viewthread/168491/[/url]
+Thread: [http://codeigniter.com/forums/viewthread/168491/](http://codeigniter.com/forums/viewthread/168491/)
 
 
 [strong]Wrapper (codeigniter library) and sfyaml.[/strong]
@@ -48,7 +48,7 @@ $this->yaml->load($input); // return array
 
 [strong]dump[/strong]
 Dumps a PHP array to a YAML string.
-* @param integer $inline - The level where you switch to [url=http://en.wikipedia.org/wiki/YAML#Basic_components_of_YAML]inline[/url] YAML
+* @param integer $inline - The level where you switch to [inline](http://en.wikipedia.org/wiki/YAML#Basic_components_of_YAML) YAML
 
 ```php
 $this->yaml->dump($array, $inline); // return string

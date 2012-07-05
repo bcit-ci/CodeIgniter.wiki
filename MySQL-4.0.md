@@ -47,8 +47,8 @@ Test your connection -- you should be good to go.
 
 ### Notes
 
-See [url=http://codeigniter.com/forums/viewthread/70698/]this forum post[/url] for more clarification.
+See [this forum post](http://codeigniter.com/forums/viewthread/70698/) for more clarification.
 
 One final note: If at all possible, move away or upgrade from mysql 4.0, as it is no longer supported by MySQL (since 2006) and after december 2008, will no longer receive security updates. 
 
-Lastly, [url=http://codeigniter.com/forums/viewthread/70452/#348035]according[/url] to a Codeigniter admin, there are other additional upcoming features that will require MySQL 4.1 and above.
+Lastly, [according](http://codeigniter.com/forums/viewthread/70452/#348035) to a Codeigniter admin, there are other additional upcoming features that will require MySQL 4.1 and above.

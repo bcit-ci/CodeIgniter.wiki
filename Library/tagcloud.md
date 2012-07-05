@@ -26,12 +26,12 @@ $comparison = compareTagCloud($this->relativeTagCloud($example_array_one), $this
 
 ### License
 
-The AM_tagcloud class is being released under a [url=http://www.opensource.org/licenses/lgpl-license.php]LGPL license[/url].
+The AM_tagcloud class is being released under a [LGPL license](http://www.opensource.org/licenses/lgpl-license.php).
 
 ### Download
 
-[url=http://www.amazingminds.nl/blog/wp-content/uploads/2007/06/tagcloud.zip]Download the latest version of the AM_Tagcloud class here.[/url]
+[Download the latest version of the AM_Tagcloud class here.](http://www.amazingminds.nl/blog/wp-content/uploads/2007/06/tagcloud.zip)
 
 ### Questions
 
-Check the [url=http://codeigniter.com/forums/viewthread/55446/]support thread[/url] for news, questions & updates
+Check the [support thread](http://codeigniter.com/forums/viewthread/55446/) for news, questions & updates

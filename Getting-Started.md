@@ -23,7 +23,7 @@ A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.
 
 Which would display this:
 
-[em]A mug of [url=#]hot chocolate[/url] goes great with this sandwich.[/em]
+[em]A mug of [hot chocolate](#) goes great with this sandwich.[/em]
 
 When you click the [strong]hot chocolate[/strong] link, the wiki discovers that the article doesn't exist and then gives you the opportunity to create it by clicking the edit link. If the hot chocolate article already existed then this method would automatically link to it.
 

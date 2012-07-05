@@ -3,7 +3,7 @@
 #### IP Bouncer
 
 
-This helper function, written by [url=http://www.twitter.com/seangates]Sean Gates[/url], allows you to easily restrict a controller, or method, by a visitor's IP address.
+This helper function, written by [Sean Gates](http://www.twitter.com/seangates), allows you to easily restrict a controller, or method, by a visitor's IP address.
 
 This could easily be done in each controller, but I decided to write a small helper.
 

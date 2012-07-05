@@ -14,7 +14,7 @@ I've become sick and tired of CodeIgniter's **$this**-centeredness and I want to
 * PHP5+
 
 **Installation:**
-This is a plugin so no core hacking is required. Simply download **[url=http://codeigniter.com/wiki/5db90a196965c9991afabcf9e66726f6/]modular_11.zip[/url]** and extract it into your **application/plugins** folder. Load it just like any other plugin.
+This is a plugin so no core hacking is required. Simply download **[modular_11.zip](http://codeigniter.com/wiki/5db90a196965c9991afabcf9e66726f6/)** and extract it into your **application/plugins** folder. Load it just like any other plugin.
 
 ## How to use the Modularity Plugin
 

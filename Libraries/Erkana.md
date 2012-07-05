@@ -112,7 +112,7 @@ CREATE TABLE `roles` (
 ### Download
 
 
-<strike>[url=http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip] download[/url]</strike> [url=http://codeigniter.com/wiki/File:erkanaauth.zip/]download from mirror[/url], extract and copy into your CodeIgniter /system/ directory.
+<strike>[ download](http://www.michaelwales.com/wp-content/uploads/2007/10/erkanaauth.zip)</strike> [download from mirror](http://codeigniter.com/wiki/File:erkanaauth.zip/), extract and copy into your CodeIgniter /system/ directory.
 
 [[Category:Libraries::Community]]
 [[Category:Libraries::Authorization]]

@@ -8,6 +8,6 @@ You would end up with dozens of duplicates and handling those caches would suck 
 I got pretty sick of this and thus I of re-wrote pretty much CI's entire caching storage mechanisms.
 Using my code CI now supports **several** different ways to cache database queries.
  
-See this [url=http://codeigniter.com/forums/viewthread/78146/]topic[/url] for ongoing discussions.
+See this [topic](http://codeigniter.com/forums/viewthread/78146/) for ongoing discussions.
  
-And this [url=http://code.google.com/p/improved-query-caching/]Google Code Project[/url] for documentation and source code
+And this [Google Code Project](http://code.google.com/p/improved-query-caching/) for documentation and source code

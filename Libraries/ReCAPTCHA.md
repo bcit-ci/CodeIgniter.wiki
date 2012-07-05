@@ -2,7 +2,7 @@
 [[Category:Libraries::reCAPTCHA]]
 <h3>Description</h3>
 This a CI 2.0.x implementation of the ReCAPTCHA API ([url]http://code.google.com/apis/recaptcha[/url])
-Forum Discussion:[url=http://codeigniter.com/forums/viewthread/67250/]Here[/url]
+Forum Discussion:[Here](http://codeigniter.com/forums/viewthread/67250/)
 <h3>Features:</h3>
  * Uses config file for saving your reCaptcha keys and theme
  * Uses an editable view for the reCaptcha form that can be inserted anywhere in your code

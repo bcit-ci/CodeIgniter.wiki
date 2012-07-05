@@ -24,7 +24,7 @@ A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.
 
 Hvilket ville vise dette:
 
-[em]A mug of [url=#]hot chocolate[/url] goes great with this sandwich.[/em]
+[em]A mug of [hot chocolate](#) goes great with this sandwich.[/em]
 
 Når du klikker på [strong]hot chocolate[/strong] linket, opdager wikien at artiklen ikke eksisterer og giver dig muligheden for at oprette den ved at klikke på edit linket. Hvis hot chocolate artiklen allerede eksisterede ville denne metode automatisk linke til den.
 

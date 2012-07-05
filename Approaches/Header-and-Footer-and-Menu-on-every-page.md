@@ -25,7 +25,7 @@ Broadly speaking there are a handful of approaches to this challenge:
 
  **o**  [[Header and Footer and Menu on every page - jedd | Jedd's take]] - (summary - a master view, extending with MY_Controller),
  **o**  [[Header and Footer and Menu on every page - BrianDHall | BrianDHall's take]] - (*summary yet to be provided*)
- **o**  [url=http://maestric.com/en/doc/php/codeigniter_template] Jérôme Jaglale's take (off-site)[/url]  Summary - most simple template library
+ **o**  [ Jérôme Jaglale's take (off-site)](http://maestric.com/en/doc/php/codeigniter_template)  Summary - most simple template library
  **o**  [[Chuck Son's take | Chuck Son's take]] - Hooks
  **o** [[{Your CI login-name goes here}'s take?]] - summary of your approach goes here - COPY-THIS-LINE-WHEN-ADDING-YOURS
 

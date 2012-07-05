@@ -15,4 +15,4 @@ define('PROGRESS', 'less work for myself :)');
 
 ### Download\Userguide:
 
-Go to [url="http://codeigniter.com/forums/viewthread/134786/"]Forum[/url].
+Go to [Forum]("http://codeigniter.com/forums/viewthread/134786/").

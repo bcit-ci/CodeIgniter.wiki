@@ -11,7 +11,7 @@ Now, you can either [[Special:Uploads|upload your archive right here on the wiki
 
 Alternatively, if you've uploaded the file somewhere else, do like this
 ```php
-[url=http://example.com/file.zip]Version x.x.x[/url] translated by author
+[Version x.x.x](http://example.com/file.zip) translated by author
 ```
 
 ### The Article

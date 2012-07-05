@@ -4,7 +4,7 @@ The unicode2iso Plugin for CodeIgniter is a simple plugin that allow you to cove
 
 You have to set manually in $retrieve all HTML elements wich you allow to be retrieved.
 
-**Plugin home :** [url=http://www.kromack.com/codeigniter/plugin-unicode2iso-pour-codeigniter/]unicode2iso Plugin[/url]
+**Plugin home :** [unicode2iso Plugin](http://www.kromack.com/codeigniter/plugin-unicode2iso-pour-codeigniter/)
 
 
 **How to use :**

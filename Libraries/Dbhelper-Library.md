@@ -1,6 +1,6 @@
 [[Category:Libraries]] | [[Category:Libraries::Community]] | [[Category:Libraries::Database]]
 This class is intend to help you crafting an SQL statement with funky way.
-#### For recent update, this Library has moved into Github repo, [url=https://github.com/toopay/CI-DBHelper-Library]CI-DBHelper-Library@Github[/url]
+#### For recent update, this Library has moved into Github repo, [CI-DBHelper-Library@Github](https://github.com/toopay/CI-DBHelper-Library)
 
 ### FEATURES
 

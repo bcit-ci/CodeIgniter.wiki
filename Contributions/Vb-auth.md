@@ -2,7 +2,7 @@ Authentication library for CodeIgnited vBulletin extensions
 
 Inspired by Pat Andrew's [[vBuser_-_vBulletin_based_Auth_Library]] package
 
-Author: [url=http://codeigniter.com/forums/member/155463/]MiklosK[/url]
+Author: [MiklosK](http://codeigniter.com/forums/member/155463/)
 
 ### Introduction
 
@@ -34,7 +34,7 @@ In case of a logged in user, vb_auth sends user activity messages to vBulletin's
 ### Download source:
 
 
-[url=http://github.com/MiklosK/Vb_auth]Vb_auth on github[/url]
+[Vb_auth on github](http://github.com/MiklosK/Vb_auth)
 
 ### Installation:
 

@@ -18,7 +18,7 @@ This extension works in the similar way as original HTML Form extension.
 
 All it does is provide **render_table()** method that builds html code based on settings given by user. It can save some time for you and make table-generation part of the view more readable. Extension is shipped with two table templates: object_per_row and object_per_column.
 
-Docs are included in [url=http://codeigniter.com/wiki/File:dmz_htmltable_0_1_1.zip/]Distrib[/url].
+Docs are included in [Distrib](http://codeigniter.com/wiki/File:dmz_htmltable_0_1_1.zip/).
 
 **Installation:** To make HTML Table available, copy application folder’s content from distrib into your application folder. 
 

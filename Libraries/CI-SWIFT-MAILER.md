@@ -6,17 +6,17 @@ Anyway, this is my solution for using SWIFT MAILER library with CI.
 ## RESOURCES:
 
 
-=> [url=http://www.codeigniter.com/forums/viewthread/3049/]FORUM[/url]
+=> [FORUM](http://www.codeigniter.com/forums/viewthread/3049/)
 
-=> official [url=http://www.swiftmailer.org/]SWIFT MAILER WEBSITE[/url]
+=> official [SWIFT MAILER WEBSITE](http://www.swiftmailer.org/)
 
-=> [url=http://www.4webby.com/freakauth/tutorials/ci-swift-mailer/]4webby.com[/url] for tutorials
+=> [4webby.com](http://www.4webby.com/freakauth/tutorials/ci-swift-mailer/) for tutorials
 
 ## CREDITS:
 
 [b]Author: Daniel Vecchiato (danfreak)
-website: [url=http://www.4webby.com/]http://www.4webby.com[/url]
-The original Swift Mailer package has been released by Chris Corbyn [url=http://www.swiftmailer.org/]http://www.swiftmailer.org/[/url][/b]
+website: [http://www.4webby.com](http://www.4webby.com/)
+The original Swift Mailer package has been released by Chris Corbyn [http://www.swiftmailer.org/](http://www.swiftmailer.org/)[/b]
 
 #
 * @license GNU Lesser General Public License
@@ -35,7 +35,7 @@ The original Swift Mailer package has been released by Chris Corbyn [url=http://
 [/h2]
 
 [h3]
-1) download SWIFT MAILER from [url=http://www.swiftmailer.org/]SWIFT MAILER website[/url] 
+1) download SWIFT MAILER from [SWIFT MAILER website](http://www.swiftmailer.org/) 
     (choose PHP4 or PHP5 version according to your needs)
 [/h3]
 
@@ -112,7 +112,7 @@ class Myclasses
 ```
 
 [h3]
-8) build a controller to test that every works fine ([url=http://www.swiftmailer.org/wikidocs/v3/basic]example taken here[/url])
+8) build a controller to test that every works fine ([example taken here](http://www.swiftmailer.org/wikidocs/v3/basic))
 [/h3]
 
 ```php
@@ -149,7 +149,7 @@ class Mail extends Controller
 ```
 
 [h3]
-9) now build other controllers/methods to suit your needs. Check out the [url=http://www.swiftmailer.org/wikidocs/]SWIFT MAILER DOCUMENTATION[/url]
+9) now build other controllers/methods to suit your needs. Check out the [SWIFT MAILER DOCUMENTATION](http://www.swiftmailer.org/wikidocs/)
 [/h3]
 
 **IMPORTANT NOTICE: **

@@ -12,7 +12,7 @@ Version 1.0 (05.08.2009): Initial release
 
 ## Discussion and support
 
-[url=http://codeigniter.com/forums/viewthread/125350/]phpBB3 library at codeigniter.com forums[/url]
+[phpBB3 library at codeigniter.com forums](http://codeigniter.com/forums/viewthread/125350/)
 
 ## Code
 

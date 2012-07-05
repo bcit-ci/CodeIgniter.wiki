@@ -5,7 +5,7 @@ The following library can be used to get shipping rates from UPS (United Parcel 
 
 Blessings,
 Brian Gottier
-[url=http://brianswebdesign.com]Brian's Web Design - Temecula, CA[/url]
+[Brian's Web Design - Temecula, CA](http://brianswebdesign.com)
 
 **Features**
 

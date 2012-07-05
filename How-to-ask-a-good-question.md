@@ -1,4 +1,4 @@
- (You should read this before venturing into the [url=/forums]Forums[/url] for the first time.).
+ (You should read this before venturing into the [Forums](/forums) for the first time.).
 
  
  
@@ -24,14 +24,14 @@ Before you post
 Check if the question is already answered in the FAQ
 
 
-The [url=/wiki/FAQ]FAQ[/url] contains lots of good information - including links to existing forum posts, and other wiki articles.  Be *very* sure that your question isn't already answered by the FAQ, or you'll cop some serious grief.
+The [FAQ](/wiki/FAQ) contains lots of good information - including links to existing forum posts, and other wiki articles.  Be *very* sure that your question isn't already answered by the FAQ, or you'll cop some serious grief.
 
 
 
 Check if the question is already answered in the Forums
 
 
-The [url=/forums/search]Forum Search[/url] function is very effective.  Consider the key words to your problem or question, search on Titles only at first, try a few variations on the key words, and then expand your search to Titles + Text.  Using the search function will likely yield you a much better and faster response than repeating a commonly asked question.
+The [Forum Search](/forums/search) function is very effective.  Consider the key words to your problem or question, search on Titles only at first, try a few variations on the key words, and then expand your search to Titles + Text.  Using the search function will likely yield you a much better and faster response than repeating a commonly asked question.
 
 
 

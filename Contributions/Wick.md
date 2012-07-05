@@ -1,6 +1,6 @@
 Wick is a library for CodeIgniter. It provides a method for loading and rendering one controller from within another controller. Some call it HMVC, some yell witchcraft and hunt you down with a pitchfork. Either way, it's free and released under the LGPL.
 
-[url=http://incendiary.googlecode.com/files/wick-0.91.zip]Download latest version of Wick[/url]
+[Download latest version of Wick](http://incendiary.googlecode.com/files/wick-0.91.zip)
 
 ### Installation
 

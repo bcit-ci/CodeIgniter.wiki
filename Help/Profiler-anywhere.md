@@ -18,6 +18,6 @@ $this->load->view('blank');
 if(isset($this->profiler)){print($this->profiler->run());}
 ```
  
-[url=http://codeigniter.com/forums/member/41074/]Contact me link[/url]
-[url=http://codeigniter.com/forums/viewthread/50997/]Forum Link[/url]
-[url=http://code.google.com/p/tamer/]CI_TaMeR SVN[/url]
+[Contact me link](http://codeigniter.com/forums/member/41074/)
+[Forum Link](http://codeigniter.com/forums/viewthread/50997/)
+[CI_TaMeR SVN](http://code.google.com/p/tamer/)

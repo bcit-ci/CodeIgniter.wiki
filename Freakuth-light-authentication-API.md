@@ -1,1 +1,1 @@
-Moved [url=http://codeigniter.com/wiki/FreakAuth/]to the right uri->FreakAuth[/url]
+Moved [to the right uri->FreakAuth](http://codeigniter.com/wiki/FreakAuth/)

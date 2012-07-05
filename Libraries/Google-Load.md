@@ -37,4 +37,4 @@ Google load makes loading javascript libraries super easy and in one line!
 
 If you have any questions just ask! There is more documentation in on the files.
 
-Download Carabiner in the [url=http://codeigniter.com/forums/viewthread/157689/]Ignited Code thread[/url] or from the Wiki:[[File:Google_load_1.0.zip]]
+Download Carabiner in the [Ignited Code thread](http://codeigniter.com/forums/viewthread/157689/) or from the Wiki:[[File:Google_load_1.0.zip]]

@@ -1,4 +1,4 @@
-[size=4]Update 17/09/2010: Modular Separation has been merged into [url=http://codeigniter.com/wiki/Modular_Extensions_-_HMVC]Modular Extensions[/url].[/size]
+[size=4]Update 17/09/2010: Modular Separation has been merged into [Modular Extensions](http://codeigniter.com/wiki/Modular_Extensions_-_HMVC).[/size]
 
 Modular Extensions adds HMVC aspects to your modules which means you can load controllers from other controllers which Modular Separation did not support. To continue using modules in the same way as in Modular Separation simply do not use or include the MX/Controller or extend from MX_Controller, just use the old Controller in the same way.
 
@@ -25,11 +25,11 @@ You should be able to take any CodeIgniter application and place it into a modul
 ### Download
 
 
-The repository is gone, but you can use [url=http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc]Modular Extensions 5.3[/url] to run the exact same codebase.
+The repository is gone, but you can use [Modular Extensions 5.3](http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc) to run the exact same codebase.
 
 ### Discuss
 
 
-[url=http://codeigniter.com/forums/viewthread/121820]Forum thread[/url]
+[Forum thread](http://codeigniter.com/forums/viewthread/121820)
 
 Developed by: wiredesignz

@@ -1,7 +1,7 @@
-By [url=http://codeigniter.com/forums/member/57801/]JoostV[/url]
-Forum thread [url=http://codeigniter.com/forums/viewthread/108264/]http://codeigniter.com/forums/viewthread/108264/[/url]
+By [JoostV](http://codeigniter.com/forums/member/57801/)
+Forum thread [http://codeigniter.com/forums/viewthread/108264/](http://codeigniter.com/forums/viewthread/108264/)
 
-**EDIT: most recent code is on Github: [url=https://github.com/accent-interactive/xml_writer]https://github.com/accent-interactive/xml_writer[/url]**
+**EDIT: most recent code is on Github: [https://github.com/accent-interactive/xml_writer](https://github.com/accent-interactive/xml_writer)**
 
 This is a very easy to use XML writer library I developed to write XLM for communication with a Flash app. But it can be used to generate any well-formed XML document. Thought I’d share. Any comments welcome, of course smile
 
@@ -337,4 +337,4 @@ class MY_Xml_writer extends XMLWriter
 Enjoy!
 Joost van Veen
 Accent Interactive
-[url=http://twitter.com/joostvanveen]http://twitter.com/joostvanveen[/url]
+[http://twitter.com/joostvanveen](http://twitter.com/joostvanveen)

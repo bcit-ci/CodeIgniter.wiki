@@ -80,14 +80,14 @@ echo lang('news_items', '', array('123','456'));
 
 **Used ideas from:**
 
-[url=http://maestric.com/doc/php/codeigniter_i18n]Internationalization (i18n) library by Jérôme Jaglale[/url]
-[url=http://codeigniter.com/wiki/URI_Language_Identifier/]URI Language Identifier by Wiredesignz[/url]
+[Internationalization (i18n) library by Jérôme Jaglale](http://maestric.com/doc/php/codeigniter_i18n)
+[URI Language Identifier by Wiredesignz](http://codeigniter.com/wiki/URI_Language_Identifier/)
 
 Others:
-[url=http://codeigniter.com/wiki/Category:Internationalization::Internationalization_Views_i18n/]Internationalization Views i18n[/url]
-[url=http://codeigniter.com/wiki/LangBuilder/]LangBuilder[/url]
-[url=http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/]Placeholders substitution in language strings[/url]
-[url=http://codeigniter.com/wiki/MY_Language/]MY Language[/url]
+[Internationalization Views i18n](http://codeigniter.com/wiki/Category:Internationalization::Internationalization_Views_i18n/)
+[LangBuilder](http://codeigniter.com/wiki/LangBuilder/)
+[Placeholders substitution in language strings](http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/)
+[MY Language](http://codeigniter.com/wiki/MY_Language/)
 
 **application/config/routes.php**
 

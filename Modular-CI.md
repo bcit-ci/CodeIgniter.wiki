@@ -24,27 +24,27 @@ Also, I wanted as little impact on a standard CodeIgniter installation, as every
 - Introduces $this->load->module() via a Loader library extension
 - Support for the default index() method and the _remap() method when routing
 - Supports loading models without CI object assignment, to support ORM libraries
-- Supports module controller return values for true HMVC (as suggested by [url=http://codeigniter.com/forums/member/87583/]n0xie[/url])
+- Supports module controller return values for true HMVC (as suggested by [n0xie](http://codeigniter.com/forums/member/87583/))
 - Allow loading of modules from alternate locations (p.e if you have a modules and a themes directory with a module structure)
 - Allows loading your application folder as a module, so you can call these controllers too
 
 
 **Documentation**
 
-Modular CI is fully documented in the readme included in the download. You can read this online on the [url=http://bitbucket.org/wanwizard/modular-ci/src/]bitbucket[/url] website.
+Modular CI is fully documented in the readme included in the download. You can read this online on the [bitbucket](http://bitbucket.org/wanwizard/modular-ci/src/) website.
 
 
 **Download:**
 
-Modular CI is available on [url=http://bitbucket.org/wanwizard/modular-ci/]BitBucket[/url]. 
+Modular CI is available on [BitBucket](http://bitbucket.org/wanwizard/modular-ci/). 
 Click on the 'get source' button to download the code, or clone the repository using Mercurial.
 
-Alternatively, you can download the latest version directly [url=http://bitbucket.org/wanwizard/modular-ci/get/tip.zip]here[/url].
+Alternatively, you can download the latest version directly [here](http://bitbucket.org/wanwizard/modular-ci/get/tip.zip).
 
 
 **Discuss:**
 
-See this [url=http://codeigniter.com/forums/viewthread/164350/]forum thread[/url].
+See this [forum thread](http://codeigniter.com/forums/viewthread/164350/).
 
 
 **Developed by WanWizard**

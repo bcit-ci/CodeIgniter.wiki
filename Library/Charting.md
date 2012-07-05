@@ -4,7 +4,7 @@
 
 Panaci is an application library for CodeIgniter.
 If your application needs to output graphic charts at run-time, such as bar, line
-area, step or impulse charts, then Panaci makes this rather easy.It utilises the [url=http://sourceforge.net/projects/panachart/]Panachart[/url] charting class released under the GPL by Eugen Fernea.
+area, step or impulse charts, then Panaci makes this rather easy.It utilises the [Panachart](http://sourceforge.net/projects/panachart/) charting class released under the GPL by Eugen Fernea.
 
 #### Requirements
 
@@ -15,7 +15,7 @@ The graphics library GD version 2
 **Update **2007-04-22: (Please download latest version)
 Fixed a bug in the class not trapping division by zero.
 Added an initialization routine, this will improve handling of multiple plots to one page
-Thx to [url=http://codeigniter.com/forums/member/41058/]justhatched[/url] for the patch.
+Thx to [justhatched](http://codeigniter.com/forums/member/41058/) for the patch.
 
 **Update **2006-11-04:
 There are now 2 versions, one is for CI v1.4.x and the other for CI v1.5.0
@@ -72,11 +72,11 @@ function graph()
 
 ### Demo and Documentation
 
-There is an online demo available at [url=http://bleakview.orgfree.com/]Panaci[/url]
+There is an online demo available at [Panaci](http://bleakview.orgfree.com/)
 
 ### Download
 
-A download is available from here [url=http://bleakview.orgfree.com/]Panaci[/url]
+A download is available from here [Panaci](http://bleakview.orgfree.com/)
 
 The file contains everything you need, including documentation and examples.
 Unzip the file into a temporary directory, open the index.html file for instructions.

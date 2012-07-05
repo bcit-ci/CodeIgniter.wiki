@@ -138,7 +138,7 @@ Cache file generated at: 11343243255, this page generated at: &lt;?= $view_time 
 
 Viewing the cache file simply includes this file.
 
-Anyway, please let me know what you think in the [url=http://codeigniter.com/forums/viewthread/56456/]Forum post[/url]
+Anyway, please let me know what you think in the [Forum post](http://codeigniter.com/forums/viewthread/56456/)
 
 [[File:Sparks.zip]]
 [[File:Sparks.v1.1.zip]]

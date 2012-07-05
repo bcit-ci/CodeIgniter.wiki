@@ -1,6 +1,6 @@
 **CodeIgniter language packs (with working link)**
 [quote]
-[url=http://www.invernomuto.net/images/stories/applicazioni/codeigniter/italian_1.7.x.zip]CodeIgniter 1.7.x[/url] translated by invernomuto
+[CodeIgniter 1.7.x](http://www.invernomuto.net/images/stories/applicazioni/codeigniter/italian_1.7.x.zip) translated by invernomuto
 [/quote]
 
 

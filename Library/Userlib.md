@@ -8,4 +8,4 @@ Userlib is a Library made by Mike Owens [Xikeon]. It will allow you to let peopl
 [[File:Userlib.zip]]
 
 **Links**
-[url=http://codeigniter.com/forums/viewthread/55743/]http://codeigniter.com/forums/viewthread/55743/[/url]
+[http://codeigniter.com/forums/viewthread/55743/](http://codeigniter.com/forums/viewthread/55743/)

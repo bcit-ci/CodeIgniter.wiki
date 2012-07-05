@@ -8,11 +8,11 @@ code the easy way. This library includes many Chart styles, Functions, Tools and
 
 customisable.
 
-Don't forget to check the [url=http://www.steema.com/products/teechart/php/demos/Features/]Online Demo[/url] from 
+Don't forget to check the [Online Demo](http://www.steema.com/products/teechart/php/demos/Features/) from 
 
 our web site.
 
-You can also download the [url=http://www.steema.com/downloads/dwn_tch_php.html]Eval version[/url].
+You can also download the [Eval version](http://www.steema.com/downloads/dwn_tch_php.html).
 
 
 ### Requirements
@@ -24,7 +24,7 @@ PHP5 or above.
 ### Features
 
 
-Please check all the [url=http://www.steema.com/products/teechart/php/specifications.html]Features[/url]
+Please check all the [Features](http://www.steema.com/products/teechart/php/specifications.html)
 
 
 ### Installation
@@ -163,4 +163,4 @@ That’s it!  On my configuration, I run the file as http://mysite/chart.
 
 
 Enjoy with TeeChart for PHP !
-[url=http://www.steema.com/]Steema Software[/url]
+[Steema Software](http://www.steema.com/)
