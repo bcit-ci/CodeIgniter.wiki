@@ -1,1 +1,0 @@
-You can get a customized <a href="http://www.buy-thesis.com">online thesis</a> that's original, non-plagiarized and delivered right on time. We offer 100% satisfaction guarantee!
