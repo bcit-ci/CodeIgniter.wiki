@@ -9,14 +9,14 @@ However, this recursion business is somewhat expensive in terms of processor cyc
 
 Enter then, an appropriate alternative method for handling tree data suited to situations where the tree needs to be read much more often than it needs to be changed or modified. 
 
-[strong]Nested sets, or the modified preorder inverse tree traversal[/strong]
+**Nested sets, or the modified preorder inverse tree traversal**
 
 The nested sets approach involves giving each node of the tree two integer references, one on its left hand side and the other on its right hand side. The left hand side of the root node is always '1'. The rest of the tree is numbered by travelling down the left hand side and up the right hand side of every node until you get back to the right hand side of the root node, where the number used will be exactly twice the number of nodes in the tree. Please see the reference articles for further information on this.
 
 ### Nested_sets_model.php
 
 
-This is the heart of the machine; the model class that actually does the reading, writing and manipulation of the tree. It is [strong]not[/strong] intended to be used directly by your controllers, rather to be extended by another model class that you write in order to give it the "character" required. In this sense, it really ought to be an abstract class, which is how I wrote it in the first place before remembering that PHP4.x doesn't support abstract classes. Consequently, I've rewritten it a little to make it compatible with PHP4.x installations. PHP5 users can use it as it is, a concrete class, or mod it back to being an abstract class as they see fit. 
+This is the heart of the machine; the model class that actually does the reading, writing and manipulation of the tree. It is **not** intended to be used directly by your controllers, rather to be extended by another model class that you write in order to give it the "character" required. In this sense, it really ought to be an abstract class, which is how I wrote it in the first place before remembering that PHP4.x doesn't support abstract classes. Consequently, I've rewritten it a little to make it compatible with PHP4.x installations. PHP5 users can use it as it is, a concrete class, or mod it back to being an abstract class as they see fit. 
 
 This base class is extended in the usual fashion:
 ```php
@@ -96,11 +96,11 @@ ORDER BY   cat.leftval;
 
 
 
-### [strong]Errata[/strong]
+### **Errata**
 
 PHP4.x users will need to modify the private function declarations at the bottom of Nested_sets_model.php by removing the "private" keyword. 
 
-[strong]e.g.[/strong]
+**e.g.**
 ```php
 
 private function _setNewNode() 

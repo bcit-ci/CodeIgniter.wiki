@@ -11,7 +11,7 @@ Which is based on [ IP Address Geolocation XML API](http://ipinfodb.com/ip_locat
 - Database needs to be autoload from CI config.
 - Download the tables from [ipinfodb.com](http://www.ipinfodb.com/ip_database.php).
 - Import the unzipped SQL file into your database.
-- Copy the code and create a file as [em]geo_location_db_pi.php[/em], Place the file into your system/plugins folder.
+- Copy the code and create a file as *geo_location_db_pi.php*, Place the file into your system/plugins folder.
 
 
 ```php

@@ -15,7 +15,7 @@ sfYaml is licensed by a Attribution-Share Alike 3.0 Unported License. [see licen
 Thread: [http://codeigniter.com/forums/viewthread/168491/](http://codeigniter.com/forums/viewthread/168491/)
 
 
-[strong]Wrapper (codeigniter library) and sfyaml.[/strong]
+**Wrapper (codeigniter library) and sfyaml.**
 
 -[[File:ci_sfyaml.zip]]
 
@@ -35,7 +35,7 @@ $this->load->library('yaml');
 ### Method Summary
 
 
-[strong]load[/strong]
+**load**
 Loads YAML into a PHP array.
 * @param string $input Path of YAML file or string containing YAML
 ```php
@@ -46,7 +46,7 @@ $this->yaml->load($input); // return array
 ```
 
 
-[strong]dump[/strong]
+**dump**
 Dumps a PHP array to a YAML string.
 * @param integer $inline - The level where you switch to [inline](http://en.wikipedia.org/wiki/YAML#Basic_components_of_YAML) YAML
 
@@ -100,7 +100,7 @@ two:
 ```
 
 
-[strong]write_yml[/strong]
+**write_yml**
 Save a file with a YAML string Dumped from a PHP array.
 * @param string  $file   File name
 * @param array   $array  PHP array
@@ -120,22 +120,22 @@ $file = APPPATH.'fixtures/temp.yml';
 $this->yaml->write_yml($file, $array);
 
 ```
-In both cases the file is saved to: [em]application/fixtures/temp.yml[/em]
+In both cases the file is saved to: *application/fixtures/temp.yml*
 
 
-[strong]getSpecVersion[/strong]
+**getSpecVersion**
 Gets the YAML specification version to use.
 ```php
 $this->yaml->getSpecVersion() // return string
 ```
 
 
-[strong]setSpecVersion[/strong]
+**setSpecVersion**
 Sets the YAML specification version to use.
 ```php
 $this->yaml->setSpecVersion($version) // return void
 ```
 
-[strong]Note:[/strong] Default Yaml specification version is 1.2
+**Note:** Default Yaml specification version is 1.2
 
-Codeigniter Comunity username: [strong]OliverHR[/strong]
+Codeigniter Comunity username: **OliverHR**

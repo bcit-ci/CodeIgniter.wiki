@@ -10,7 +10,7 @@ I didn't want to restrict developers to use a formatted file structure or a data
 
 ### Updates
 
-[em]13-10-2007[/em]
+*13-10-2007*
 For the 1.5 version i added controller support for partials and i removed the ci_replace function.
 
 Controller support for partials was something i wanted after a topic i was discussing in the forum. The implementation is rough but it works.

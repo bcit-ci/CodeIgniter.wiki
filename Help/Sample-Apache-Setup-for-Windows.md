@@ -3,7 +3,7 @@
 ### My development setup
 
 This is how I've setup up my testing suite of Apache, MySQL and PHP (and yes, I don't like prefabricated bundles with a lot of third party scripts/plugins/apps included).
-I must stress that [strong]this is not something that you would put on a production server![/strong]
+I must stress that **this is not something that you would put on a production server!**
 You should also consider this as a stub, not a full blow fool-proof setup walk through - but you should get some hints here.
 
 This document assumes a couple of things, like paths etc.

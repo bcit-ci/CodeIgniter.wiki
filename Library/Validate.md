@@ -1,17 +1,17 @@
 [[Category:Library::Validation]]
 
-[strong]Introduction[/strong]
+**Introduction**
 
 Because the CI Validation library is too restrictive by validating only $_POST values and it also want to do more than only validating, altering input and setting default input field values, i decided to create a validation library that is more intuitive. 
 
 More information about the library you can find in the zip file.  
 
-[strong]To do[/strong]
+**To do**
 
 - more rules
 - extended input library for altering input and repopulating forms
 
-[strong]Downloads[/strong]
+**Downloads**
 
 0.7 : [[File:validate-0.7.zip]]
 Put rules in helper file

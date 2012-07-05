@@ -28,7 +28,7 @@ Create a /sqlite/ subdirectory, as in:
  CodeIgniter/system/database/sqlite/ 
 ``` 
 
-Open your [strong]system/application/config/database.php[/strong] file for editing.
+Open your **system/application/config/database.php** file for editing.
 
 You only need to define two things here, the database filename and the database driver:
 [pre]

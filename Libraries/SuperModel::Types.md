@@ -2,14 +2,14 @@
 
 The following are the pre-defined types and controls defined. See [[SuperModel::CustomTypes]] for information on creating custom types/controls. See [[SuperModel::Fields]] for values that are applicable to all field types.
 
-[em]Any unrecoginized types will be defaulted to text.[/em]
+*Any unrecoginized types will be defaulted to text.*
 
 ### header
 
 
 Defines a fieldset <legend> tag. Takes only label as a parameter. 
 
-[em]If a <fieldset> tag has already been opened, it is closed first. SuperModel has special code to detect when a <fieldset> is used, and will automatically close it at the end of the form.[/em]
+*If a <fieldset> tag has already been opened, it is closed first. SuperModel has special code to detect when a <fieldset> is used, and will automatically close it at the end of the form.*
 
 Example:
 

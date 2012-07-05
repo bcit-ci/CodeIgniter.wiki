@@ -31,7 +31,7 @@ $obj->ci_is_loaded[] = 'xajax';
 
 You also need to put xajax.js somewhere web-accessable, I used a top-level folder called "/js". You'll need to reference this file when called xajax::getjavascript()
 
-**Note: if you want to put this in your core codeigniter libraries path (ie, system/libraries and system/init), you should change [em]APPPATH[/em] to [em]BASEPATH[/em] in the above code.**
+**Note: if you want to put this in your core codeigniter libraries path (ie, system/libraries and system/init), you should change *APPPATH* to *BASEPATH* in the above code.**
 
 ### Example of use
 

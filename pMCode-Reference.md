@@ -123,7 +123,7 @@ You can easily display an image.
 &#91;quote]Some text. blah, blah, blah...&#91;/quote]
 ```
 
-You can surround text written by someone else which you'd like to "quote".  These tags will be replaced with [strong]&lt;blockquote&gt;[/strong] HTML tags.
+You can surround text written by someone else which you'd like to "quote".  These tags will be replaced with **&lt;blockquote&gt;** HTML tags.
 
 
 
@@ -138,4 +138,4 @@ You can surround text written by someone else which you'd like to "quote".  Thes
 &#91;code]Some pre-formatted text...&#91;/code]
 ```
 
-You can submit pre-formatted text such as script examples.  These will be replaced with [strong]&lt;pre&gt; &lt;/pre&gt;[/strong] HTML tags.  Whitespace and line wrapping will be preserved as you input it.  Note that very long lines will <strong>not</strong> automatically be wrapped and thus these could affect your site layout.
+You can submit pre-formatted text such as script examples.  These will be replaced with **&lt;pre&gt; &lt;/pre&gt;** HTML tags.  Whitespace and line wrapping will be preserved as you input it.  Note that very long lines will <strong>not</strong> automatically be wrapped and thus these could affect your site layout.

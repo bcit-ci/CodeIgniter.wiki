@@ -1,4 +1,4 @@
-[strong]UPDATE: Version 2.0 - Oct 4, 2011![/strong]
+**UPDATE: Version 2.0 - Oct 4, 2011!**
 
 This article describes a plugin that I wrote that enables GeSHi syntax highlighting in CodeIgniter Sites.
 

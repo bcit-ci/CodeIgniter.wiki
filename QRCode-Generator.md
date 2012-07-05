@@ -14,7 +14,7 @@ For more information on QRCode images and what you can do with them, check out  
 
 **INSTRUCTIONS:**
 1. Download the .zip file below and open it.
-2. Place the [em]qr_img_helper.php[/em] file into your **/system/helpers/** directory.
+2. Place the *qr_img_helper.php* file into your **/system/helpers/** directory.
 3. Put the **/data** and **/image** directories somewhere and make a note of their location. I suggest putting them in your **/system/libraries/** directory.
 
 
@@ -83,7 +83,7 @@ In addition, there are structured append items m of n that are experimental:
 **p** = parity
 **o** = original data (URL encoded data)  for calculating parity
 
-Once your array is set, simply pass it to the [em]qrencode()[/em] function:
+Once your array is set, simply pass it to the *qrencode()* function:
 
 ```php
 

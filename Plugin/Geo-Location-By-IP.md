@@ -7,7 +7,7 @@
 Following plug-in is based on [ IP Address Geolocation XML API](http://ipinfodb.com/ip_location_api.php)
 
 
-Copy the code and create a file as [em]geo_location_pi.php[/em], Place the file into your system/plugins  folder.
+Copy the code and create a file as *geo_location_pi.php*, Place the file into your system/plugins  folder.
 
 
 

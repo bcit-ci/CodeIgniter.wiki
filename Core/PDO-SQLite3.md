@@ -92,22 +92,22 @@ SQLite is an open-source, embedded, relational database.  SQLite is written in C
 
 SQLite has been used for fairly large applications (the Apple OS X, Sun Solaris, Mozilla, Linux Palm OS, KDE Amarok audio player, YUM package manager, smart phones, D-Link etc.); there are many forums, blogs and wikis, based on SQLite.  So, don't dismiss SQLite - just because it's not mySQL or PostgreSQL.  Like any tool, there's a proper time and place for it e.g. for occasions when "squirrel hunting with an elephant gun" is not called for, such as a configuration repository, simple small volume uses etc.  Remember, mySQL or PostgreSQL are not ALWAYS called for (or fastest), either.
 
-SQLite3 (the PHP default), which came along in 2004, [strong]requires the PDO database interface[/strong], rather than PHP calls, as was the case with SQLite2.  SQLite3 is 25% smaller than SQLite2.
+SQLite3 (the PHP default), which came along in 2004, **requires the PDO database interface**, rather than PHP calls, as was the case with SQLite2.  SQLite3 is 25% smaller than SQLite2.
 
 Without an in-depth investigation it appears that the objective of PDO is analogous to Microsoft's ODBC database abstraction layer from the early 1990's i.e. PDO, as a database interface layer, offers generic database programatic access, which depends upon a "driver" from <em> each </em> database vendor - to implement the specific features of that vendor's database offering.
 
 The SQLite.org documentation is sketchy.  
 
-[strong]"The Definitive Guide to SQLite" by Michael Owens[/strong] delves into the SQLite internal design and its C API, but only touches on PHP PDO-SQLite use in pages 335 - 340.
+**"The Definitive Guide to SQLite" by Michael Owens** delves into the SQLite internal design and its C API, but only touches on PHP PDO-SQLite use in pages 335 - 340.
 
-[strong]"Learning PHP Data Objects" by Dennis Popel [/strong] is full of PDO examples, including MVC implementation in Chapter 7.  Most examples are rendered for MySQL, SQLite and PostgreSQL.
+**"Learning PHP Data Objects" by Dennis Popel ** is full of PDO examples, including MVC implementation in Chapter 7.  Most examples are rendered for MySQL, SQLite and PostgreSQL.
 
 ###  When to use (and not use) SQLite 
 
 
-Communicating, directly, with a file or memory locks the entire file or memory location. Since SQLite is file or memory based, it is [strong] not [/strong] suitable for cross-network, client-server architecture; so, SQLite would not be suitable for high-volume, high-contention (e.g. transaction) sites.  However, calling SQLite from server-side code (e.g. from PHP on the [strong] same [/strong] box as the Apache web server i.e. NOT across a network) works Great ... and is [strong] F A S T[/strong].
+Communicating, directly, with a file or memory locks the entire file or memory location. Since SQLite is file or memory based, it is ** not ** suitable for cross-network, client-server architecture; so, SQLite would not be suitable for high-volume, high-contention (e.g. transaction) sites.  However, calling SQLite from server-side code (e.g. from PHP on the ** same ** box as the Apache web server i.e. NOT across a network) works Great ... and is ** F A S T**.
 
-SQLite excels at SELECTs (file reading, especially small, configuration files). If your INSERTs or UPDATEs are infrequent, compared to SELECTs, SQLite may be several times [strong] faster than a full-blown RDBMS[/strong], like MySQL or PostgreSQL.
+SQLite excels at SELECTs (file reading, especially small, configuration files). If your INSERTs or UPDATEs are infrequent, compared to SELECTs, SQLite may be several times ** faster than a full-blown RDBMS**, like MySQL or PostgreSQL.
 
 Because an SQLite in-memory database is bundled with its creation process (the PHP script that created it), the SQLite in-memory database will be dropped from memory after the PHP script is parsed.
 
@@ -116,7 +116,7 @@ SQLite has <strong> No </strong> user access control - other than file system pe
 ### CodeIgniter PDO SQLite Implementation
 
 
-SQLite3 [strong]requires[/strong] the PHP5 PDO database interface drivers; ```php
+SQLite3 **requires** the PHP5 PDO database interface drivers; ```php
 extension=php_pdo.dll
 ``` and 
 ```php

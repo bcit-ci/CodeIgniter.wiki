@@ -25,7 +25,7 @@ $obj->ci_is_loaded[] = 'xajax';
 
 ?&gt;
 ```
-**5.** Copy the folder **xajax_js/** and all its contents to the main root folder of your web application ([em]example httpdocs/[/em]), and do not change the folder name.
+**5.** Copy the folder **xajax_js/** and all its contents to the main root folder of your web application (*example httpdocs/*), and do not change the folder name.
 **6.** OPTIONAL - If you are using mod_rewrite which was my case, add the xajax_js in your .htaccess rule to look something like this:
 ```php
 RewriteEngine on

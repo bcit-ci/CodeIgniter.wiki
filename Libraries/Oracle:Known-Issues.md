@@ -3,7 +3,7 @@ This page lists known issues with the Oracle Database Driver (and it's solution 
 ### Connection Parameters
 
 
-Not all of the parameters in [strong]application/config/database.php[/strong] are used as one might expect.  Namely, [strong]$db['default']['database'][/strong] isn't used at all.  The value used for [strong]$db['default']['hostname'][/strong] depends on whether the Oracle client's [strong]tnsnames.ora[/strong] file exists and contains information about the database to be used.  If the file exists and is configured for the intended database, this parameter should be set to the symbolic name.  Otherwise, it should be set to a single string of the connection parameters that [strong]tnsmames.ora[/strong] would normally contain.
+Not all of the parameters in **application/config/database.php** are used as one might expect.  Namely, **$db['default']['database']** isn't used at all.  The value used for **$db['default']['hostname']** depends on whether the Oracle client's **tnsnames.ora** file exists and contains information about the database to be used.  If the file exists and is configured for the intended database, this parameter should be set to the symbolic name.  Otherwise, it should be set to a single string of the connection parameters that **tnsmames.ora** would normally contain.
 
 An example of connection parameters for the latter case:
 
@@ -17,7 +17,7 @@ $db['default']['dbdriver'] = 'oci8';
 
 ```
 
-In this case, the appropriate values need to be set for the [strong]HOST[/strong], [strong]PORT[/strong], and [strong]SID[/strong] keywords in the [strong]hostname[/strong] parameter.
+In this case, the appropriate values need to be set for the **HOST**, **PORT**, and **SID** keywords in the **hostname** parameter.
 
 ### Different queries return the same results
 
@@ -39,7 +39,7 @@ $result2 = $query2->result(); // Also returns Value of table 1
 
 #### Solution
 
-In file [strong]codeigniter/database/driver/oci8/oci8_driver.php[/strong] you should change the lines
+In file **codeigniter/database/driver/oci8/oci8_driver.php** you should change the lines
 
 ```php
 

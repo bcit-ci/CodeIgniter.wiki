@@ -3,7 +3,7 @@
 [[Category:Library::Dropbox API]]
 
 
-[strong]Please checkout the github repository for the latest version[/strong] 
+**Please checkout the github repository for the latest version** 
 
 
  [[https://github.com/jimdoescode/CodeIgniter-Dropbox-API-Library]]

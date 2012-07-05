@@ -7,7 +7,7 @@ First I download nusoap:
 
 I opened the zip file &#40;nusoap-0.7.3.zip&#41; and copied the lib folder to my *application/libraries* folder.
 
-I renamed the lib folder: [quote]application/libraries/[strong]lib[/strong][/quote] to [quote]application/libraries/[strong]nusoap[/strong][/quote]
+I renamed the lib folder: [quote]application/libraries/**lib**[/quote] to [quote]application/libraries/**nusoap**[/quote]
 
 Now I have a function in my controller called soap_test.
 

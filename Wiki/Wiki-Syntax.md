@@ -21,7 +21,7 @@ This would link to a page title "Peanut Butter Sandwiches" or it would allow you
 ### Linking to Image or Uploaded File
 
 
-[strong]NOTE:[/strong] The wiki can automatically give you a file or image's code. On the article Edit page click on <em>View 10 Most Recent File Uploads</em>. If you need an older file click on <em>Uploaded Files</em> in the navigation and then select file. You'll see the appropriate code to use to call that file or image.
+**NOTE:** The wiki can automatically give you a file or image's code. On the article Edit page click on <em>View 10 Most Recent File Uploads</em>. If you need an older file click on <em>Uploaded Files</em> in the navigation and then select file. You'll see the appropriate code to use to call that file or image.
 
 ```php
 [[File:filename.zip]]

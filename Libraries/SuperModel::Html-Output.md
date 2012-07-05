@@ -17,7 +17,7 @@ Sample output:
 
 In this example, the model name is **user_model**. It gets prepended to the id elements so that it's possible to use multiple forms (from different models) on the same page.
 
-The container div is always named as **[em]modelname[/em]_[em]fieldname[/em]_container**. The actual input control is always named **[em]modelname[/em]_[em]fieldname[/em]**. Nothing else gets a specific name, as it can be specified from CSS using combinations of the container id and class accessors. 
+The container div is always named as ***modelname*_*fieldname*_container**. The actual input control is always named ***modelname*_*fieldname***. Nothing else gets a specific name, as it can be specified from CSS using combinations of the container id and class accessors. 
 
 In most cases, the CodeIgniter [form helper](http://codeigniter.com/user_guide/helpers/form_helper.html) is used to actually output the &lt;input&gt; tags. 
 

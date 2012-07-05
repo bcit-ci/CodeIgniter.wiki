@@ -12,7 +12,7 @@ In the download you find an sql file, you have to import that in your database u
 
 If you are having problems with the script you can reply at the forums that is found here: [http://codeigniter.com/forums/viewthread/146324/](http://codeigniter.com/forums/viewthread/146324/).
 
-[strong]Database:[/strong]
+**Database:**
 [[File:tellafriend.zip]] // Deprecated
 [[File:tellafriend_-_V1.1.zip]] // Deprecated
 

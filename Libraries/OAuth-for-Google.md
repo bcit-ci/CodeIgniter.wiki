@@ -33,7 +33,7 @@ Your consumer secret can either be defined by google if you have elected to use 
 
 
 If you decide to use RSA-SHA1 I suggest making your .pem inaccessible using an htaccess file restriction or something. 
-[strong]If someone figures out your secret whether RSA or HMAC your users are compromised so keep it safe and secure.[/strong] 
+**If someone figures out your secret whether RSA or HMAC your users are compromised so keep it safe and secure.** 
 
 
 I was unable to get HMAC signatures to work with google so I ended up going with RSA (I later realized I was missing some stuff from my HMAC signature and fixed my helper but by then I was already using RSA.) Much of the library defaults to RSA as the signing algorithm so if you want to make things easier on your self I would use that.

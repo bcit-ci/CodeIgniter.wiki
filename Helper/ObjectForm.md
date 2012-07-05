@@ -664,7 +664,7 @@ class Form {
 ```
 ### A little modification for supporting multiple selection in listbox()
 
-**riri**:[em]this section could be removed as I integrated your modification ;-)[/em]
+**riri**:*this section could be removed as I integrated your modification ;-)*
 ```php
 // After modification ...
 // $default_selected_array will make option A and C to be selected as default.

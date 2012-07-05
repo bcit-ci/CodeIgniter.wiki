@@ -15,12 +15,12 @@ Checkout;Commander;Checkout
 Remove item;Retirer l'article;Remove item
 ```
 
-The first column name ([em]line[/em]) must be strictly respected.
+The first column name (*line*) must be strictly respected.
 
 ### Note
 
 
-You have probably noticed that I do not prefix item names as recommended in the [language](http://www.codeigniter.com/user_guide/libraries/language.html) manual page and that I extensively use spaces. In case of missing definition, it allows to display an [em]understandable[/em] (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
+You have probably noticed that I do not prefix item names as recommended in the [language](http://www.codeigniter.com/user_guide/libraries/language.html) manual page and that I extensively use spaces. In case of missing definition, it allows to display an *understandable* (I know this is controversial and localization dependent) alternative to the user through the direct use of the item name and thanks to a dedicated helper. Here is the helper:
 
 ```php
 &lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');

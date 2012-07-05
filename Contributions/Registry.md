@@ -2,7 +2,7 @@ A simple PHP storage registry.
 
 This class was originally written independent of CodeIgniter but also works nicely as an autoloaded class.
 
-[strong]Download:[/strong] [https://github.com/alwarren/php.registry/zipball/master](https://github.com/alwarren/php.registry/zipball/master)
+**Download:** [https://github.com/alwarren/php.registry/zipball/master](https://github.com/alwarren/php.registry/zipball/master)
 
 ## Usage
 

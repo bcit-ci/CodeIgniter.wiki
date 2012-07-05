@@ -184,7 +184,7 @@ class My_controller extends Controller
 As you can see, this is very simple to implement, you can fetch data from your database and create your urls on the fly, you can even create a cron job on your server to auto create the sitemap and ping google like:
 ```php
 wget http://your-host.com/my_controller/ , then your controller will generate a new sitemap.xml.gz and submit it to www.google.com//webmasters/sitemaps/ping?sitemap=http://your-host.com/sitemap.xml.gz
-```I use this on my website and it's perfectly running, I hope this would help you in anyway.[em]**PS:** Make sure you have permissions to read/write on ./sitemap.xml and ./sitemap.xml.gz[/em]
+```I use this on my website and it's perfectly running, I hope this would help you in anyway.***PS:** Make sure you have permissions to read/write on ./sitemap.xml and ./sitemap.xml.gz*
 
 Cheers,
 Henrique Barroso

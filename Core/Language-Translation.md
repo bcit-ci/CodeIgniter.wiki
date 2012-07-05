@@ -16,19 +16,19 @@ On other pages:
 (order by country name)
 
 
-[strong]Chinese[/strong] (1.7.2) HTML(Wiki) -  [[http://codeigniter.org.cn/user_guide]]
+**Chinese** (1.7.2) HTML(Wiki) -  [[http://codeigniter.org.cn/user_guide]]
 
-[strong]German[/strong] (1.7.1) HTML -  [[http://codeigniter.ch/user_guide]]
+**German** (1.7.1) HTML -  [[http://codeigniter.ch/user_guide]]
 
-[strong]Japanese[/strong] (2.0.1) HTML -  [[http://codeigniter.jp/user_guide_ja/]]
+**Japanese** (2.0.1) HTML -  [[http://codeigniter.jp/user_guide_ja/]]
 
-[strong]Korean[/strong] (1.7.2) HTML -  [[http://www.codeigniter-kr.org/user_guide/]]
+**Korean** (1.7.2) HTML -  [[http://www.codeigniter-kr.org/user_guide/]]
 
-[strong]Russian[/strong] (1.6.3) HTML -  [[http://code-igniter.ru/]]
+**Russian** (1.6.3) HTML -  [[http://code-igniter.ru/]]
 
-[strong]Spanish[/strong] (1.6.3)PDF & HTML -  [[http://www.conocimientovirtual.edu.co/descargas.html]]
+**Spanish** (1.6.3)PDF & HTML -  [[http://www.conocimientovirtual.edu.co/descargas.html]]
 
-[strong]Turkish[/strong] (1.7.2) HTML -  [[http://www.codeigniter.gen.tr/user_guide]]
+**Turkish** (1.7.2) HTML -  [[http://www.codeigniter.gen.tr/user_guide]]
 
 
 ## Core Language translations

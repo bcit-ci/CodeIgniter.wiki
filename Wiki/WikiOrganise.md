@@ -13,7 +13,7 @@ When faced with categorizing a code contribution, the first thing that need cons
 
 When this has been decided, you will need to choose a subcategory. It is preferable to select an existing category, as this will make it easier to find related contributions. If none of the current categories are fitting, however, you are welcome to assign it a new category.
 
-[strong]This is the general structure that the wiki should adhere to (including a few example subcategories and articles).[/strong]
+**This is the general structure that the wiki should adhere to (including a few example subcategories and articles).**
 
 [size=5]Core[/size]
 .... Tips

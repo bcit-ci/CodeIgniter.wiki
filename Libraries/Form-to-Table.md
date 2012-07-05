@@ -26,7 +26,7 @@ $form[2]['Template'] = '&lt;input type="text" name="Template" /&gt;';
 ```
 
 This will create the form and the table:
-[em]**Note** the two 'not intended' lines, that is all it takes to wrap the table.[/em]
+***Note** the two 'not intended' lines, that is all it takes to wrap the table.*
 ```php
 function addPage()
 {
