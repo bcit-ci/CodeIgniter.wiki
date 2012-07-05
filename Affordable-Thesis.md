@@ -1,1 +1,0 @@
-At <a href="http://www.affordable-thesis.com">Affordable Thesis</a> you will get the best quality, customized, 100% original and non-plagiarized thesis written by experts with an on-time delivery guarantee.
