@@ -3,7 +3,7 @@ This is how I used the nusoap client library within CI.
 
 First I download nusoap:
 
-[url]http://sourceforge.net/project/downloading.php?group_id=57663&use_mirror=internap&filename=nusoap-0.7.3.zip&12547277;[/url]
+ [[http://sourceforge.net/project/downloading.php?group_id=57663&use_mirror=internap&filename=nusoap-0.7.3.zip&12547277;]]
 
 I opened the zip file &#40;nusoap-0.7.3.zip&#41; and copied the lib folder to my *application/libraries* folder.
 

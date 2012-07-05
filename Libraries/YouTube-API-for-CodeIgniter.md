@@ -4,13 +4,13 @@
 
 
 [strong]NOTE: I have moved the code for this project to GitHub the url is:
-[url]https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library[/url]
+ [[https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library]]
 Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.[/strong]
 
 
 I have finished up work on the YouTube API library. This will let you make YouTube api calls without having to include all of the Zend Gdata libraries. This library has a single dependency which is on an OAuth signing helper I wrote which can be found at
 
-[url]http://codeigniter.com/wiki/OAuth_Helper/[/url]
+ [[http://codeigniter.com/wiki/OAuth_Helper/]]
 
 This library only works with OAuth authentication but a number of calls can be made without any authentication at all. You must pass in a few parameters while loading the library these are as follows:
 
@@ -71,11 +71,11 @@ Methods where you define the user (by the users name) only require authenticatio
 
 In addition to requiring an authenticated user getFormUploadToken also requires some XML meta data be passed in. You can find out more about what this should look like at:
 
-[url]http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html#Sending_a_Browser_Upload_API_Request[/url]
+ [[http://code.google.com/apis/youtube/2.0/developers_guide_protocol.html#Sending_a_Browser_Upload_API_Request]]
 
 I wrote a library to get an OAuth access token from a google service it can be found at:
 
-[url]http://codeigniter.com/wiki/OAuth_for_Google/[/url] 
+ [[http://codeigniter.com/wiki/OAuth_for_Google/]] 
 
 EDIT: Updated the library to fix a bug with multi-chunked responses from youtube. Also added an API method to add a comment to a video.
 

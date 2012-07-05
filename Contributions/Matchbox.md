@@ -1,5 +1,5 @@
 **Current version:** [[File:Matchbox-RC2.zip | RC2]]
-**Forum Thread:** [url]http://codeigniter.com/forums/viewthread/128084/[/url]
+**Forum Thread:**  [[http://codeigniter.com/forums/viewthread/128084/]]
 **Last update:** 2009-09-18
 
 Matchbox is a set of extended libraries that lets you organize your application in small components (modules). These modules have several advantages, the main one being portability. Modules are stored in their own folders and so they can be reused in other applications or shared between users by copying just that one folder.

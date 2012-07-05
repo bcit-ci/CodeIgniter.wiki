@@ -16,8 +16,8 @@ August 17th, 2008, v0.2.5 BETA
 **Author**
 Jason Ashdown
 
-**Project Homepage:** [url]http://www.jasonashdown.co.uk/cl_auth_doc/[/url]
-**Forum Thread:** [url]http://codeigniter.com/forums/viewthread/78533/[/url]
+**Project Homepage:**  [[http://www.jasonashdown.co.uk/cl_auth_doc/]]
+**Forum Thread:**  [[http://codeigniter.com/forums/viewthread/78533/]]
 
 
 ### Author's Comment:

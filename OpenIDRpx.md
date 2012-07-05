@@ -1,4 +1,4 @@
-OpenID sure seems promising, right? But it's a mountain of work to implement, until now. Finally a company called JanRain has released RPX, a simple solution for OpenID implementations. It can be found here: [url]https://rpxnow.com/[/url]
+OpenID sure seems promising, right? But it's a mountain of work to implement, until now. Finally a company called JanRain has released RPX, a simple solution for OpenID implementations. It can be found here:  [[https://rpxnow.com/]]
 
 This great service is free for up to 6 providers. I've made a CI library for it. When using the library, OpenID authentication becomes as easy as this (in a start controller):
 
@@ -31,6 +31,6 @@ function openidverify()
 
 [[File:openidrpx-0.92a.zip]]
 
-Forum thread: [url]http://codeigniter.com/forums/viewthread/126012/[/url]
+Forum thread:  [[http://codeigniter.com/forums/viewthread/126012/]]
 
 *NOTE: The library requires PHP5 and CURL to work.*

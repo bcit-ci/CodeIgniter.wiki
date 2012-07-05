@@ -16,11 +16,11 @@ MySQL
 
 ##### Yahoo! User Interface Library
 
- -  [url]http://developer.yahoo.com/yui/[/url]
+ -   [[http://developer.yahoo.com/yui/]]
  
 ##### Jack Slocum's yui-ext extenstion for YUI
 
- - [url]http://yui-ext.com[/url]
+ -  [[http://yui-ext.com]]
  
 ### 1.
 

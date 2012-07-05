@@ -4,7 +4,7 @@
 
 This tutorial is based on Phil Sturgeon's template and themeing library which can be found at: 
 
-[url]http://bitbucket.org/philsturgeon/codeigniter-template/[/url]
+ [[http://bitbucket.org/philsturgeon/codeigniter-template/]]
 
 
 ### Installation

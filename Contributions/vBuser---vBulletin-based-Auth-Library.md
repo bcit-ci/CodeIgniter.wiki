@@ -4,7 +4,7 @@ This package allows for an easy session handler and auth library by piggybacking
 
 
 Author:        ?
-Co-Author:    Pat Andrew  ( [url]http://patandrew.com[/url] )
+Co-Author:    Pat Andrew  (  [[http://patandrew.com]] )
 -----------------------------------------------------------------
 
 [b]

@@ -1,4 +1,4 @@
-To implement a google maps api library into CI I did the following. Firstly, download this file: [url]http://www.phpinsider.com/php/code/GoogleMapAPI/GoogleMapAPI-2.3.tar.gz[/url] from this site [url]http://www.phpinsider.com/php/code/GoogleMapAPI/[/url]
+To implement a google maps api library into CI I did the following. Firstly, download this file:  [[http://www.phpinsider.com/php/code/GoogleMapAPI/GoogleMapAPI-2.3.tar.gz]] from this site  [[http://www.phpinsider.com/php/code/GoogleMapAPI/]]
 
 
 Extract the file and put GoogleMapAPI.class.php into your libraries folder. Next step is to make it compatible with CI. 
@@ -94,9 +94,9 @@ function CiGoogleMapAPI(){
 
 ```
 
-When that's done we can begin loading the library and the code to show something. The example is taken from the original website and adapted to CI. It should work, I haven't tested it. Hopefully it shows [url]http://www.phpinsider.com/php/code/GoogleMapAPI/demo/[/url]
+When that's done we can begin loading the library and the code to show something. The example is taken from the original website and adapted to CI. It should work, I haven't tested it. Hopefully it shows  [[http://www.phpinsider.com/php/code/GoogleMapAPI/demo/]]
 
-More functions to use in the library are available here[url]http://www.phpinsider.com/php/code/GoogleMapAPI/[/url]
+More functions to use in the library are available here [[http://www.phpinsider.com/php/code/GoogleMapAPI/]]
 ```php
 
 &lt;?PHP

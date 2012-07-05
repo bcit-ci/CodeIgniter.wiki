@@ -1,13 +1,13 @@
 [[Category:Libraries]]
 [[Category:Libraries::reCAPTCHA]]
 <h3>Description</h3>
-This a CI 2.0.x implementation of the ReCAPTCHA API ([url]http://code.google.com/apis/recaptcha[/url])
+This a CI 2.0.x implementation of the ReCAPTCHA API ( [[http://code.google.com/apis/recaptcha]])
 Forum Discussion:[Here](http://codeigniter.com/forums/viewthread/67250/)
 <h3>Features:</h3>
  * Uses config file for saving your reCaptcha keys and theme
  * Uses an editable view for the reCaptcha form that can be inserted anywhere in your code
  * Logs errors and messages to your log files rather than to the user's screen
- * Multilingual support.  Check [url]http://code.google.com/apis/recaptcha/docs/customization.html#i18n[/url] for supported languages and codes.  English is the only language included (other language contributions welcome)
+ * Multilingual support.  Check  [[http://code.google.com/apis/recaptcha/docs/customization.html#i18n]] for supported languages and codes.  English is the only language included (other language contributions welcome)
  * Uploaded needed files as a zip rather than copy/paste from the wiki
  * Download includes a sample that only requires you to include your API Keys from recaptcha.net
 <h3>Download:</h3>

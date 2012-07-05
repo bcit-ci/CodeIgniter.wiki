@@ -10,7 +10,7 @@ Offical Website:
 [Community Auth](http://community-auth.com)
 
 Repository and Download at Bitbucket:
-[url]https://bitbucket.org/skunkbad/community-auth-ci-session-version[/url]
+ [[https://bitbucket.org/skunkbad/community-auth-ci-session-version]]
 
 
 Categories:

@@ -1,6 +1,6 @@
 [[Category:Library::External]]
 
-While searching for an elegant solution of reading excel files with CodeIgniter I found this one here --&gt; [url]http://code.google.com/p/php-excel-reader/ [/url]
+While searching for an elegant solution of reading excel files with CodeIgniter I found this one here --&gt;  [[http://code.google.com/p/php-excel-reader/ ]]
 
 There have been some severity depreciated php errors in the code.
 I've fixed them and adjusted the constructor to enable it, reading a params array passed by CodeIgniter's loader.

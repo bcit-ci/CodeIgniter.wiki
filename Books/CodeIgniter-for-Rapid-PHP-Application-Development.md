@@ -13,7 +13,7 @@ Language: English
 ISBN-10: 1847191746
 ISBN-13: 978-1847191748
 
-[url]http://www.packtpub.com/codeigniter-php-application-development-mvc/book[/url]
+ [[http://www.packtpub.com/codeigniter-php-application-development-mvc/book]]
 
 ### Reviews on other Sites
 

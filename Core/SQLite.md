@@ -19,7 +19,7 @@ Upon creating a SQLite v.2 database file, it worked fine without errors, so it a
 As of PHP 5, the <strong>php_sqlite</strong> extension is enabled by default.
 In Linux or Unix operating systems, you must build SQLite as a shared extension, although most pre-built packages are already configured correctly.
 
-More information can be found at [url]http://us.php.net/manual/en/sqlite.installation.php[/url].
+More information can be found at  [[http://us.php.net/manual/en/sqlite.installation.php]].
 
 ###  Getting Started 
 
@@ -77,6 +77,6 @@ That's it for the setup.
 ###  Additional Notes 
 
 
-If you're looking for a phpmyadmin equivalent for sqlite, the best I've found yet is [url]http://sqliteadmin.orbmu2k.de/[/url].  
+If you're looking for a phpmyadmin equivalent for sqlite, the best I've found yet is  [[http://sqliteadmin.orbmu2k.de/]].  
 
 I also recommend reading the notes on SQLite databases on the [[PDO_SQLite3]] page of this wiki.

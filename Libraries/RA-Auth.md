@@ -1,6 +1,6 @@
 An authenication library from systemsos (Version 1.0) working.
 
-Originally introduced here: [url]http://codeigniter.com/forums/viewthread/71537/[/url]
+Originally introduced here:  [[http://codeigniter.com/forums/viewthread/71537/]]
 
 ```php
 

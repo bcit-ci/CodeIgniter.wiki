@@ -14,7 +14,7 @@ This library was made to make using cURL in CodeIgniter a little easier. It hand
 
 ### Download
 
-[url]http://philsturgeon.co.uk/code/codeigniter-curl[/url]
+ [[http://philsturgeon.co.uk/code/codeigniter-curl]]
 
 ### Examples
 

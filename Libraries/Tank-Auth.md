@@ -37,19 +37,19 @@ Tank Auth is tested in CI 1.7.0, but should be working for above version.
 
 
 Library home:
-[url]http://konyukhov.com/soft/tank_auth/[/url]
+ [[http://konyukhov.com/soft/tank_auth/]]
 
 
 Download link:
-[url]http://konyukhov.com/soft/tank_auth/tank_auth.zip[/url]
+ [[http://konyukhov.com/soft/tank_auth/tank_auth.zip]]
 
 
 Project repository:
-[url]https://github.com/ilkon/Tank-Auth/[/url]
+ [[https://github.com/ilkon/Tank-Auth/]]
 
 
 Forum discussion:
-[url]http://codeigniter.com/forums/viewthread/110993/[/url]
+ [[http://codeigniter.com/forums/viewthread/110993/]]
 [Write My Essay]("http://www.rushessay.com/")
 [Translater]("http://www.ukulc.com")
 

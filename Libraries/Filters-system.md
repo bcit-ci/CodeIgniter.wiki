@@ -229,7 +229,7 @@ class Test_filter extends Filter {
 
 I've found a bug on the way filters are applied, [discussion](http://codeigniter.com/forums/viewthread/54842/) is over here.
 
-**Temporary fix:** [url]http://codeigniter.com/forums/viewthread/46009/P30/#270877[/url]
+**Temporary fix:**  [[http://codeigniter.com/forums/viewthread/46009/P30/#270877]]
 
 
 ###  Files 

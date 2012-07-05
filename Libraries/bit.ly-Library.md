@@ -12,7 +12,7 @@ Library to access the bit.ly API from CodeIgniter
 
 ### Download
 
-[url]http://github.com/patrickpopowicz/bit.ly-Library-for-CodeIgniter[/url]
+ [[http://github.com/patrickpopowicz/bit.ly-Library-for-CodeIgniter]]
 
 ### Usage
 

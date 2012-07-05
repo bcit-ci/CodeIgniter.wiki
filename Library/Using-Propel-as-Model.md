@@ -4,12 +4,12 @@ This document has not been updated sometime so I will try to complete it from th
 
 First, install Propel to your system. I recommend using Propel 1.3 as it uses PDO instead of Creole for DB abstraction and the performance gain is as much as 100% against Creole.
 
-URL to the Propel-Framework: [url]http://propel.phpdb.org/trac/[/url]
+URL to the Propel-Framework:  [[http://propel.phpdb.org/trac/]]
 
 Please follow the steps below to setup Propel in your system:
 
-[url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/Installation[/url]
-[url]http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/QuickStart[/url]
+ [[http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/Installation]]
+ [[http://propel.phpdb.org/trac/wiki/Users/Documentation/1.3/QuickStart]]
 
 Now you have Propel in your system so let's try to integrate it with CI!
 

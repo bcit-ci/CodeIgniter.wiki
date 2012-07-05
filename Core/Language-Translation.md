@@ -16,19 +16,19 @@ On other pages:
 (order by country name)
 
 
-[strong]Chinese[/strong] (1.7.2) HTML(Wiki) - [url]http://codeigniter.org.cn/user_guide[/url]
+[strong]Chinese[/strong] (1.7.2) HTML(Wiki) -  [[http://codeigniter.org.cn/user_guide]]
 
-[strong]German[/strong] (1.7.1) HTML - [url]http://codeigniter.ch/user_guide[/url]
+[strong]German[/strong] (1.7.1) HTML -  [[http://codeigniter.ch/user_guide]]
 
-[strong]Japanese[/strong] (2.0.1) HTML - [url]http://codeigniter.jp/user_guide_ja/[/url]
+[strong]Japanese[/strong] (2.0.1) HTML -  [[http://codeigniter.jp/user_guide_ja/]]
 
-[strong]Korean[/strong] (1.7.2) HTML - [url]http://www.codeigniter-kr.org/user_guide/[/url]
+[strong]Korean[/strong] (1.7.2) HTML -  [[http://www.codeigniter-kr.org/user_guide/]]
 
-[strong]Russian[/strong] (1.6.3) HTML - [url]http://code-igniter.ru/[/url]
+[strong]Russian[/strong] (1.6.3) HTML -  [[http://code-igniter.ru/]]
 
-[strong]Spanish[/strong] (1.6.3)PDF & HTML - [url]http://www.conocimientovirtual.edu.co/descargas.html[/url]
+[strong]Spanish[/strong] (1.6.3)PDF & HTML -  [[http://www.conocimientovirtual.edu.co/descargas.html]]
 
-[strong]Turkish[/strong] (1.7.2) HTML - [url]http://www.codeigniter.gen.tr/user_guide[/url]
+[strong]Turkish[/strong] (1.7.2) HTML -  [[http://www.codeigniter.gen.tr/user_guide]]
 
 
 ## Core Language translations
@@ -47,23 +47,23 @@ You can contribute to your own language. This way everybody can download the lat
 
 33 / 54 languages are 95% - 100% ready
 
- * Download - [url]http://mygengo.com/string/p/codeigniter-2-1[/url]
+ * Download -  [[http://mygengo.com/string/p/codeigniter-2-1]]
 
- * Download all - [url]http://mygengo.com/string/p/codeigniter-2-1/export/all/[/url]
+ * Download all -  [[http://mygengo.com/string/p/codeigniter-2-1/export/all/]]
 
- * Contribute request - [url]http://mygengo.com/string/p/codeigniter-2-1/access/request[/url]
+ * Contribute request -  [[http://mygengo.com/string/p/codeigniter-2-1/access/request]]
 
     When you send a contribute request, send the languages you want to edit.
 
- * Dutch - nl - [url]http://mygengo.com/string/p/codeigniter-2-1/export/language/nl/[/url]
+ * Dutch - nl -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/nl/]]
 
- * German - de - [url]http://mygengo.com/string/p/codeigniter-2-1/export/language/de/[/url]
+ * German - de -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/de/]]
 
- * Italian - it - [url]http://mygengo.com/string/p/codeigniter-2-1/export/language/it/[/url]
+ * Italian - it -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/it/]]
 
- * Persian - fa - [url]http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/[/url]
+ * Persian - fa -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/]]
 
- * Other languages (30+) - [url]http://mygengo.com/string/p/codeigniter-2-1[/url]
+ * Other languages (30+) -  [[http://mygengo.com/string/p/codeigniter-2-1]]
 
 
 
@@ -72,9 +72,9 @@ You can contribute to your own language. This way everybody can download the lat
 
 20 / 21 languages 95% - 100% ready
 
- * Download - [url]http://mygengo.com/string/p/codeigniter-language-packs-1[/url]
+ * Download -  [[http://mygengo.com/string/p/codeigniter-language-packs-1]]
 
- * Download all - [url]http://mygengo.com/string/p/codeigniter-language-packs-1/export/all/[/url]
+ * Download all -  [[http://mygengo.com/string/p/codeigniter-language-packs-1/export/all/]]
 
     When you send a contribute request, send the languages you want to edit.
 
@@ -111,11 +111,11 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - NORWEGIAN [[File:CodeIgniter_1.7.2_-_norwegian.zip]]
 
-- POLISH [url]http://www.sinsoft.pl/files/codeigniter-1.7.2-polish-utf8.zip[/url] (sinsoft)
+- POLISH  [[http://www.sinsoft.pl/files/codeigniter-1.7.2-polish-utf8.zip]] (sinsoft)
 
 - SINHALA [[File:sinhala.zip]] (Chamila De Alwis)
 
-- SLOVAK [url]http://www.codeigniter.sk/files/CI-1.7.2-slovak-utf8.zip[/url] (patie)
+- SLOVAK  [[http://www.codeigniter.sk/files/CI-1.7.2-slovak-utf8.zip]] (patie)
 
 - SPANISH [[File:spanish_1.7.2.zip]] (Miguel Herrero, Ivan Argulo)
 
@@ -134,7 +134,7 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - DUTCH [version 1.7.0](www.cross-motion.nl/CI/CodeIgniter_v1_7_dutch_language.zip) (Dennis)
 
-- ESTONIAN [url]http://www.derekallard.com/img/post_resources/cilang_estonian1_7_0.zip[/url]
+- ESTONIAN  [[http://www.derekallard.com/img/post_resources/cilang_estonian1_7_0.zip]]
 
 - FRENCH [[File:french_1.7.0.zip]] (Caribou)
 
@@ -146,11 +146,11 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - HUNGARIAN [[File:hungarian-1.7.1.zip]] (Edmond)
 
-- PERSIAN [url]http://www.kishmate.com/CodeIgniter/language/1.7.0_persian.zip[/url] (Borzoo Mossavari)
+- PERSIAN  [[http://www.kishmate.com/CodeIgniter/language/1.7.0_persian.zip]] (Borzoo Mossavari)
 
-- PERSIAN [url]http://www.kishmate.com/CodeIgniter/language/1.7.1_persian.zip[/url] (Borzoo Mossavari)
+- PERSIAN  [[http://www.kishmate.com/CodeIgniter/language/1.7.1_persian.zip]] (Borzoo Mossavari)
 
-- POLISH [url]http://www.sinsoft.pl/files/codeigniter-1.7.0-polish-utf8.zip[/url] (sinsoft)
+- POLISH  [[http://www.sinsoft.pl/files/codeigniter-1.7.0-polish-utf8.zip]] (sinsoft)
 
 - PORTUGUESE [[File:pt-br_1.7.0.zip]] (Thiago Pojda - Credits to Matheus Bombonato)
 
@@ -162,9 +162,9 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - RUSSIAN [[File:CI_Russian_1.7.0.zip]] (DyaGa)
 
-- RUSSIAN [url]http://rmcreative.ru/files/translations/ci_russian_170.zip[/url] (Alexei Shulga / Alexander 'Sam Dark' Makarov)
+- RUSSIAN  [[http://rmcreative.ru/files/translations/ci_russian_170.zip]] (Alexei Shulga / Alexander 'Sam Dark' Makarov)
 
-- SLOVAK [url]http://store.starktomas.sk/public/ci_slovak_1.7.1.zip[/url] (Tomáš Štark)
+- SLOVAK  [[http://store.starktomas.sk/public/ci_slovak_1.7.1.zip]] (Tomáš Štark)
 
 - SPANISH [[File:spanish_1.7.1.zip]] (Miguel Herrero, Ivan Argulo)
 
@@ -186,7 +186,7 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - DUTCH [version 1.6.3](http://www.bijsterz.nl/ci_lang_pack/dutch.zip) (Bijsterz)
 
-- GALICIAN [url]http://www.derekallard.com/img/post_resources/cilang_galician1_6_1.zip[/url]
+- GALICIAN  [[http://www.derekallard.com/img/post_resources/cilang_galician1_6_1.zip]]
 
 - FRENCH [CI_1.6.3_french_metalking.zip](metalking.net/CI_1.6.3_french_metalking.zip) (metalking - html accents)
 
@@ -204,25 +204,25 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 - HUNGARIAN [[File:hungarian163.zip]] (Thoer), (1.6.3)
 
-- ITALIAN [url]http://www.rollcage.it/external/codeigniter/italian_1.6.zip[/url] (gyo)
+- ITALIAN  [[http://www.rollcage.it/external/codeigniter/italian_1.6.zip]] (gyo)
 
-- PERSIAN [url]http://www.kishmate.com/CodeIgniter/language/1.6.3_persian.zip[/url] (Borzoo Mossavari)
+- PERSIAN  [[http://www.kishmate.com/CodeIgniter/language/1.6.3_persian.zip]] (Borzoo Mossavari)
 
-- PERSIAN [url]http://www.kishmate.com/CodeIgniter/language/1.6.2_persian.zip[/url] (Borzoo Mossavari)
+- PERSIAN  [[http://www.kishmate.com/CodeIgniter/language/1.6.2_persian.zip]] (Borzoo Mossavari)
 
-- POLISH [url]http://www.polak.ro/uploads/codeigniter/codeigniter-1.6.3-polish.zip[/url] (riklaunim, groadin, Piotr Polak)
+- POLISH  [[http://www.polak.ro/uploads/codeigniter/codeigniter-1.6.3-polish.zip]] (riklaunim, groadin, Piotr Polak)
 
 - PORTUGUESE [[File:pt-pt.zip | version 1.6.x]] (Rui Peixoto)
 
 - ROMANIAN [[File:romanian163.zip]] (Edmond)
 
-- RUSSIAN [url]http://rmcreative.ru/files/translations/ci_russian_163.zip[/url] (Alexei Shulga / Alexander 'Sam Dark' Makarov)
+- RUSSIAN  [[http://rmcreative.ru/files/translations/ci_russian_163.zip]] (Alexei Shulga / Alexander 'Sam Dark' Makarov)
 
 - SPANISH [ Version 1.6.3](http://www.4shared.com/file/57477180/a1c0f41f/163_spanish.html) (Miguel Herrero)
 
-- SPANISH [url]http://www.derekallard.com/img/post_resources/cilang_spanish_1_6_1.zip[/url] (ReynierPM, fdog)
+- SPANISH  [[http://www.derekallard.com/img/post_resources/cilang_spanish_1_6_1.zip]] (ReynierPM, fdog)
 
-- SWEDISH [url]http://www.derekallard.com/blog/post/swedish-language-pack-for-codeigniter-16/[/url] (Mikael Johansson)
+- SWEDISH  [[http://www.derekallard.com/blog/post/swedish-language-pack-for-codeigniter-16/]] (Mikael Johansson)
 
 - TURKISH [[File:turkish_163_utf8.zip]] (Fatih BAZMAN / fatigue (1.6.3)), (Note: UTF8 Encoded)
 
@@ -231,35 +231,35 @@ See also [[Category:Contributions::Languages]] for more language packs.
 #### [1.5.1 - 1.5.4]
 
 
-- BULGARIAN [url]http://www.derekallard.com/img/post_resources/cilang_bulgarian.zip[/url]
+- BULGARIAN  [[http://www.derekallard.com/img/post_resources/cilang_bulgarian.zip]]
 
 - CHINESE [chinese for 1.5.4](http://www.esnips.com/doc/20161941-c4b4-4460-bd8e-a5fed8a623ef/chinese-1.5.4.rar)(by speedu)
 
 - DANISH [Danish language pack (1.5.4)](http://www.filepanda.com/get/yldxxzk0/) (daath, Zacharias)
-[url]http://mirror.ordo.dk/codeigniter.com/danish_1.5.x.zip[/url] (daath, Zacharias)
+ [[http://mirror.ordo.dk/codeigniter.com/danish_1.5.x.zip]] (daath, Zacharias)
 
 - DUTCH [Updated Dutch translations](http://www.nmwebservices.nl/blog/2007/01/07/dutch-translation-of-code-igniter/)
 WARNING! The php-files all end with an empty code after the '?&gt;' They could give a 'header already sent' error.
 
-- FRENCH [url]http://codeigniter.nouvelle-aire.net/[/url] (mEga)
+- FRENCH  [[http://codeigniter.nouvelle-aire.net/]] (mEga)
 [french translation (all new - accents fixed)](http://metalking.net/ci_v1.5_lang_french.zip) (metalking.net)
 [ci_v1.5_lang_french_corr.zip](http://tomcode.com/inside/codeigniter/zips/ci_v1.5_lang_french_corr.zip) (tomcode), (Note: fixed one left accent in db_lang.php of metalking's version)
 
-- GALICIAN [url]http://www.derekallard.com/img/post_resources/cilang_galician1_5_3.zip[/url]
+- GALICIAN  [[http://www.derekallard.com/img/post_resources/cilang_galician1_5_3.zip]]
 
 - GERMAN [[File:ci_GermanTranslations_1.5.4.zip]] (UnrealMinds), (Note: umlauts as html entities)
 [[File:codeigniter_language_german.zip]] (ArtemisX), (Note: umlauts as html entities)
-[url]http://www.berndmatzner.de/codeigniter/ci_lang_german_1.5.1.zip[/url] (bmatzner), (Note: including Sentry language file)
+ [[http://www.berndmatzner.de/codeigniter/ci_lang_german_1.5.1.zip]] (bmatzner), (Note: including Sentry language file)
 
-- ITALIAN [url]http://www.rollcage.it/external/codeigniter/italian_1.5.zip[/url] (gyo)
+- ITALIAN  [[http://www.rollcage.it/external/codeigniter/italian_1.5.zip]] (gyo)
 
-- JAPANESE [url]http://www.cilab.info/data/japanese_translations1.5.zip[/url]
-Japanese version user guide is also available at: [url]http://userguide.cilab.info/[/url]
+- JAPANESE  [[http://www.cilab.info/data/japanese_translations1.5.zip]]
+Japanese version user guide is also available at:  [[http://userguide.cilab.info/]]
 
-- ROMANIAN [url]http://www.derekallard.com/img/post_resources/cilang_romanian.zip[/url] (Marius Visan)
+- ROMANIAN  [[http://www.derekallard.com/img/post_resources/cilang_romanian.zip]] (Marius Visan)
 
-- SPANISH [url]http://www.derekallard.com/img/post_resources/cilang_spanish_1.5.x.zip[/url] (ReynierPM)
-[url]http://www.tractores.co.cr/spanish_1.6.x.zip[/url]
+- SPANISH  [[http://www.derekallard.com/img/post_resources/cilang_spanish_1.5.x.zip]] (ReynierPM)
+ [[http://www.tractores.co.cr/spanish_1.6.x.zip]]
 
 - TURKISH [[File:turkish_153_utf8.zip]] (M.Musa Ülker - musaulker), (Note: UTF8 Encoded)
 [[File:turkish_153_windows1254.zip]] (M.Musa Ülker - musaulker), (Note: Windows-1254 Encoded)
@@ -269,29 +269,29 @@ Japanese version user guide is also available at: [url]http://userguide.cilab.in
 #### [1.4.1]
 
 
-- FRENCH [url]http://codeigniter.nouvelle-aire.net/[/url] (mEga)
+- FRENCH  [[http://codeigniter.nouvelle-aire.net/]] (mEga)
 
-- SPANISH [url]http://www.derekallard.com/img/post_resources/cilang_spanish_1.4.x.zip[/url] (ReynierPM)
+- SPANISH  [[http://www.derekallard.com/img/post_resources/cilang_spanish_1.4.x.zip]] (ReynierPM)
 
 
 
 #### [1.3.3]
 
 
-- CHINESE [url]http://my.opera.com/yarco/homes/blog/chinese.tar.gz[/url] (by yarco)
+- CHINESE  [[http://my.opera.com/yarco/homes/blog/chinese.tar.gz]] (by yarco)
 
-- GERMAN [url]http://tomcode.com/inside/codeigniter/zips/ci_german_translations_1.3.3_v1.zip[/url] (tomcode)
+- GERMAN  [[http://tomcode.com/inside/codeigniter/zips/ci_german_translations_1.3.3_v1.zip]] (tomcode)
 
-- POLISH [url]http://prdownloads.sourceforge.net/rkcmf/polish_code_igniter.zip?download[/url] (riklaunim, groadin)
+- POLISH  [[http://prdownloads.sourceforge.net/rkcmf/polish_code_igniter.zip?download]] (riklaunim, groadin)
 
-- SPANISH [url]http://www.semjanelas.net/codeigniter/ci_spanish_1.3.3.zip[/url] (ReynierPM)
+- SPANISH  [[http://www.semjanelas.net/codeigniter/ci_spanish_1.3.3.zip]] (ReynierPM)
 
 
 
 #### [1.3]
 
 
-- ITALIAN [url]http://www.rollcage.it/external/codeigniter/italian_1.3.zip[/url] (gyo)
+- ITALIAN  [[http://www.rollcage.it/external/codeigniter/italian_1.3.zip]] (gyo)
 
 
 [[Category:Core::Language Files]]

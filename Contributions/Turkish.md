@@ -12,7 +12,7 @@
 
 **User Guide translations**
 [quote]
-[url]http://codeigniter.gen.tr/user_guide[/url]
+ [[http://codeigniter.gen.tr/user_guide]]
 [/quote]
 
 [[Category:Contributions::Languages]]

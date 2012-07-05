@@ -1,7 +1,7 @@
 **INTRODUCTION**
 This is a port of the QRcode image PHP scripts  version 0.50g, by [Y.Swetake](http://www.swetake.com/) (Japanese page). The code itself is pretty much untouched from his original version, I simply converted it into a CodeIgniter helper file. The zip file below contains all of the original read-me files as well as his original source file.
 
-*Note: this file is now hosted on my personal site: [url]http://bobsawyer.com/files/qr_image_helper.zip[/url]*
+*Note: this file is now hosted on my personal site:  [[http://bobsawyer.com/files/qr_image_helper.zip]]*
 
 In a nutshell, these are 2D barcode images that can be read and interpreted by any one of several small applications you install on your mobile phone. The barcode can be a bit of text, a URL (in which case your smartphone will open the URL in your mobile browser), or can even send an SMS message. 
 
@@ -9,7 +9,7 @@ Here's a typical QRCode image. If you have a QRCode reader already installed on 
 
 [img]http://www.pixelsandcode.net/images/pixelsandcode_qrcode.png[/img]
 
-For more information on QRCode images and what you can do with them, check out [url]http://semapedia.org/[/url] and [url]http://p8t.ch/[/url] for some cool examples.
+For more information on QRCode images and what you can do with them, check out  [[http://semapedia.org/]] and  [[http://p8t.ch/]] for some cool examples.
 
 
 **INSTRUCTIONS:**
@@ -119,7 +119,7 @@ Which of course allows you to do this:
 
 
 **GET THE FILE**
-Download the archive: [url]http://bobsawyer.com/files/qr_image_helper.zip[/url]
+Download the archive:  [[http://bobsawyer.com/files/qr_image_helper.zip]]
 
 
 **VERSION HISTORY**

@@ -46,6 +46,6 @@ $CI->output->_display();
 
 ```
 
-Reference: [url]http://maestric.com/en/doc/php/codeigniter_compress_html[/url]
+Reference:  [[http://maestric.com/en/doc/php/codeigniter_compress_html]]
 
 Jérôme Jaglale

@@ -1,4 +1,4 @@
-Download: [url]https://github.com/ericbarnes/ci-minify[/url]
+Download:  [[https://github.com/ericbarnes/ci-minify]]
 Release Date: January 6, 2011
 Author: [Eric Barnes](http://ericlbarnes.com)
 Issues: [Bug Tracker](https://github.com/ericbarnes/ci-minify/issues)

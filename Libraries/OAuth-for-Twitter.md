@@ -6,7 +6,7 @@ This is another OAuth library I wrote. It should work with the twitter API and a
 
 If you did want to have this work with another site you would change the host and uri constants specified at the top of the file.  
 
-This library has one dependency and that is on the oauth_helper I wrote it can be found at [url]http://codeigniter.com/wiki/OAuth_Helper/[/url] or at my blog linked below.
+This library has one dependency and that is on the oauth_helper I wrote it can be found at  [[http://codeigniter.com/wiki/OAuth_Helper/]] or at my blog linked below.
 
 
 To load this library you would make a call like this
@@ -79,7 +79,7 @@ function access_token()
 
 
 Here is the full library, if you would rather download a copy you can do so at my blog: 
-[url]http://jimdoescode.blogspot.com/2010/10/twitter-oauth-codeigniter-library-that.html[/url]
+ [[http://jimdoescode.blogspot.com/2010/10/twitter-oauth-codeigniter-library-that.html]]
 
 
 ```php

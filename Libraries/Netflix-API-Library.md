@@ -6,7 +6,7 @@
 [strong]Please checkout the github repository for the latest version[/strong] 
 
 
-[url]https://github.com/jimdoescode/CodeIgniter-Netflix-API-Library[/url]
+ [[https://github.com/jimdoescode/CodeIgniter-Netflix-API-Library]]
 
 
 This documentation expects that you have a reasonable understanding of OAuth and have gotten and API Key and API Secret from Netflix.
@@ -90,13 +90,13 @@ $this->netflix->get_recommendations($id, array $params = array());
 For further documentation or if you have any questions you can reach me at my blog 
 
 
-[url]http://jimdoescode.blogspot.com/2011/10/probably-bad-timing-but-here-is-netflix.html[/url]
+ [[http://jimdoescode.blogspot.com/2011/10/probably-bad-timing-but-here-is-netflix.html]]
 
 
 This library is kind of tough to work with since it requires many ID's that you must retrieve from other API calls. Make sure you read the Netflix API docs for more information 
 
 
-[url]developer.netflix.com/docs/REST_API_Reference[/url]
+ [[developer.netflix.com/docs/REST_API_Reference]]
 
 
 Have fun.

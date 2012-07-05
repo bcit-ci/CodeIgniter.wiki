@@ -1,7 +1,7 @@
 For anyone else that's using the FreeBSD OS and its ports system to manage software instalations, I've created a CodeIgniter port for easy installation.
 
 
-Full details can be found here: [url]http://www.freshports.org/www/codeigniter/[/url]
+Full details can be found here:  [[http://www.freshports.org/www/codeigniter/]]
 
 
 With the ports system, package installation is as easy as:

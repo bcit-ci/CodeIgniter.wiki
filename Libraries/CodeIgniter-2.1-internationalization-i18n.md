@@ -4,13 +4,13 @@
 [[Category:Libraries::Language]]
 
 
-**Internationalization (i18n) for CodeIgniter 2.x** is small modification to: [url]http://maestric.com/doc/php/codeigniter_i18n[/url] to work with CodeIgniter 2.1.
+**Internationalization (i18n) for CodeIgniter 2.x** is small modification to:  [[http://maestric.com/doc/php/codeigniter_i18n]] to work with CodeIgniter 2.1.
 ## Credits:
 
 Original Author: **Jérôme Jaglale**.
-Original Post (and instructions): [url]http://maestric.com/doc/php/codeigniter_i18n[/url].
+Original Post (and instructions):  [[http://maestric.com/doc/php/codeigniter_i18n]].
 Modifications by **Yeb Reitsma**
-*Placeholders substitution in language strings*: **[alvil](http://codeigniter.com/member/40637)** (original wiki page: [url]http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/[/url])
+*Placeholders substitution in language strings*: **[alvil](http://codeigniter.com/member/40637)** (original wiki page:  [[http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/]])
 ## What it does:
 
 Use [CodeIgniter's Language Class](http://codeigniter.com/user_guide/libraries/language.html) through the language in the URI:

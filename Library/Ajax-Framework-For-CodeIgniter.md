@@ -10,7 +10,7 @@ New Download Location:
 **Download here**
 [quote]
 **Current Version** AJAXFW_4CI_5.0-RC3.zip
-[url]https://sourceforge.net/projects/cjax/files/CodeIgnater/[/url]
+ [[https://sourceforge.net/projects/cjax/files/CodeIgnater/]]
 [/quote]
 
 
@@ -29,7 +29,7 @@ http://yoursite.com/ajax.php?test/test
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
 ***20+ ** ***Demos:**
-[quote][url]https://sourceforge.net/projects/cjax/files/Demos/[/url] [/quote] 
+[quote] [[https://sourceforge.net/projects/cjax/files/Demos/]] [/quote] 
 
 *Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
@@ -436,7 +436,7 @@ You may also update any other inputs or elements using the method above.
 
 **Watch Video Demonstration**
 [quote]
-[url]http://www.youtube.com/watch?v=KCJkcLEK-X4[/url]
+ [[http://www.youtube.com/watch?v=KCJkcLEK-X4]]
 [/quote]
 
 One of the fancy features of Cjax is how  easy is to create overlays without much code foot print. Lets  take our **Hello** Application and use it instead of the messaging.
@@ -555,11 +555,11 @@ There is available documentation for plugins, you may download plugin samples  h
 
 **Download Advanced Plugin Example** (5.0+)
 
-[url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.ExamplePlugin.API.zip[/url]
+ [[http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.ExamplePlugin.API.zip]]
 
 **Download Basic Plugin Example**  (5.0+)
 
-[url]http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.basic-plugin.zip[/url]
+ [[http://code.google.com/p/ajax-framework-for-codeigniter/downloads/detail?name=4Developers.basic-plugin.zip]]
 
 
 

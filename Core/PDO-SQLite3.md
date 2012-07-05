@@ -7,14 +7,14 @@ The approach has been 'broken', as of CodeIgniter 1.7 (or so).  To see the old c
 Between:
 
 * the SQLite versions (v.2 in 2000 and v.3 in 2004) and
-* a dizzying array of SQLite language 'extensions', including for PHP, at: [url]http://sqlite.org/cvstrac/wiki?p=SqliteWrappers[/url]
+* a dizzying array of SQLite language 'extensions', including for PHP, at:  [[http://sqlite.org/cvstrac/wiki?p=SqliteWrappers]]
 * PHP main [zend review](http://zendreview.wordpress.com) database library 'extensions', ADOdb, PEAR DB and PDO and
 * procedural vs. object-oriented (e.g. PDO) functions syntax and 
-* dismal SQLite.org docs, albeit a tad better at [url]http://us3.php.net/manual/en/book.sqlite3.php[/url] 
+* dismal SQLite.org docs, albeit a tad better at  [[http://us3.php.net/manual/en/book.sqlite3.php]] 
 
 ... who can blame Rick Ellis & Co. for throwing up their hands and saying, 'Ya know what, I haven't got time to figure out all these SQLite alternatives ... and why should CodeIgniter add to the SQLite confusion with yet another database abstraction layer?  What additional benefit might there be?' How well might PDO map to CodeIgniter's 'Active Record' data design implementation?
 
-To get PDO and SQLite3 working, I suppose one could copy the SQLite2 driver, rename it for SQLite3, place it in a <em> /PDO/ </em> directory and edit the function names to get them to make SQLite3_whateverFunction() calls.  Someone did that, here: [url]http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/[/url]
+To get PDO and SQLite3 working, I suppose one could copy the SQLite2 driver, rename it for SQLite3, place it in a <em> /PDO/ </em> directory and edit the function names to get them to make SQLite3_whateverFunction() calls.  Someone did that, here:  [[http://blog.trevorbramble.com/past/2009/9/20/codeigniter_sqlite3/]]
 
 So, for now, there is no real CodeIgniter PDO SQLite3 support!  CodeIgniter is often billed as a 'help', when appropriate; for PDO-SQLite one may be better off 'dialing direct'.
 

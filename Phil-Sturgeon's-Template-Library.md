@@ -1,1 +1,1 @@
-**NOTICE:** This information was really out of date and confusing. More up-to-date documentation can be found here: [url]http://philsturgeon.co.uk/demos/codeigniter-template/user_guide/[/url].
+**NOTICE:** This information was really out of date and confusing. More up-to-date documentation can be found here:  [[http://philsturgeon.co.uk/demos/codeigniter-template/user_guide/]].

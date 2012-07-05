@@ -173,12 +173,12 @@ Version 1.6 (Released January 31, 2008) has support for multiple views. See the 
 
 First, basic information on views and the optional third 'return' parameter: [http://www.codeigniter.com/wiki/Displaying_Multiple_Views/](http://www.codeigniter.com/wiki/Displaying_Multiple_Views/) and also, [The CI Loader class documentation page](http://codeigniter.com/user_guide/libraries/loader.html)
 
-Coolfactor's View Library is one solution to nesting views in a tidy way. [url]http://codeigniter.com/forums/viewthread/49910/[/url]
+Coolfactor's View Library is one solution to nesting views in a tidy way.  [[http://codeigniter.com/forums/viewthread/49910/]]
 
 Gyorgy Fekete's View library similar to Coolfactor's with the differences spelled out in the thread.
-[url]http://codeigniter.com/forums/viewthread/62521/[/url]
+ [[http://codeigniter.com/forums/viewthread/62521/]]
 
-Another place to get advice if you don't want to add a new library is Rick Ellis' original thread on the subject (Embedding Views within Views). [url]http://codeigniter.com/forums/viewthread/44916/[/url]
+Another place to get advice if you don't want to add a new library is Rick Ellis' original thread on the subject (Embedding Views within Views).  [[http://codeigniter.com/forums/viewthread/44916/]]
 
 Also, teamhurting has implemented a Ruby On Rails style Yield approach that uses CI's hooks system:
 [Yield using hooks - http://codeigniter.com/forums/viewthread/57902/](http://codeigniter.com/forums/viewthread/57902/)
@@ -476,7 +476,7 @@ Because of this - and also because generating HTML within the Controller goes a 
 
 
 CodeIgniter is a product of EllisLab.  New releases and new features in the framework are made available when it is possible to release them, and may always be a surprise:
-[url]http://codeigniter.com/forums/viewthread/53619/P15/#262381[/url]
+ [[http://codeigniter.com/forums/viewthread/53619/P15/#262381]]
 
 You can glean some insight from reading the [Changelog]("http://codeigniter.com/user_guide/changelog.html"), which shows the historical frequency of releases and the types and scale of changes.
 

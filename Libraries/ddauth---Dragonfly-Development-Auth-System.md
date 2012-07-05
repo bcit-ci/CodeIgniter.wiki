@@ -32,7 +32,7 @@ If you are looking "kitchen sink" functionality, ddauth is not for you. If you w
 
 ### Project
 
-ddauth is hosted on Google Code and can be found here: [url]http://code.google.com/p/dd-ci-ddauth/[/url]
+ddauth is hosted on Google Code and can be found here:  [[http://code.google.com/p/dd-ci-ddauth/]]
 
 ### Examples
 

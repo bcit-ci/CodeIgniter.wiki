@@ -87,5 +87,5 @@ $edit->build();
 
 
 Online download / Support site:
-[url]http://www.rapyd.com/[/url]
+ [[http://www.rapyd.com/]]
 current version : 0.6 can be used standalone or as library in CI 1.7.1

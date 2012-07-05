@@ -8,7 +8,7 @@ If you have a CodeIgniter application or just a remote instance that you need to
 
 Here is the GitHub repo:
 
-[url]https://github.com/jimdoescode/CodeIgniter-GitHub-Updater[/url]
+ [[https://github.com/jimdoescode/CodeIgniter-GitHub-Updater]]
 
 
 It works with GitHub and determines if the current file version locally is the same as the version on GitHub. If not then it will update your local files to the version on GitHub. There are two methods to the library.
@@ -28,4 +28,4 @@ Please make sure that you perform a backup prior to running the update method. I
 
 For more information check out my blog
 
-[url]http://jimdoescode.blogspot.com/2012/02/keep-your-ci-instances-up-to-date-with.html[/url] 
+ [[http://jimdoescode.blogspot.com/2012/02/keep-your-ci-instances-up-to-date-with.html]] 

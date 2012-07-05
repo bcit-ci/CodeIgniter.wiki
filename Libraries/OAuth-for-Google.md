@@ -4,20 +4,20 @@
 
 
 [strong]NOTE: I have moved the code for this project to GitHub the url is:
-[url]https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library[/url]
+ [[https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library]]
 Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.[/strong]
 
 
 I wrote this library to work with the youtube api. It will let you get an OAuth Request token, authorize the request token, then retrieve an access token. It should be noted that you have to have OAuth setup with google before this will work. 
 
 
-This library uses a helper I wrote in conjunction and have already posted on this wiki. It can be found at [url]http://codeigniter.com/wiki/OAuth_Helper/[/url] it needs to be included if you want to use this library as it does all of the signing. Also read what I posted about it for some helpful tips/sites.
+This library uses a helper I wrote in conjunction and have already posted on this wiki. It can be found at  [[http://codeigniter.com/wiki/OAuth_Helper/]] it needs to be included if you want to use this library as it does all of the signing. Also read what I posted about it for some helpful tips/sites.
 
 
 In theory you can use this library to authenticate with all of the different services google offers that use OAuth however I have not tested this the only service that I have tested against is YouTube. That aside though supposedly all you would need to do to authenticate with a different service would be to specify a different 'scope' constant. All of the other constants would remain the same. 
 
 
-For those not familiar with OAuth it is a means of authenticating with another web service without having to store the users username and password for the other service on your site. You can read more about it at [url]http://oauth.net/[/url] 
+For those not familiar with OAuth it is a means of authenticating with another web service without having to store the users username and password for the other service on your site. You can read more about it at  [[http://oauth.net/]] 
 
 
 To do this action requires first that a site sends a request to the service in question to retrieve a request token. The site must then redirect to the service and provide the request token to have the user authorize it. Once the user authorizes the request token they are redirected back to your site which is then given authorized oauth token as well as the oauth verifer. These values can then be exchanged for an access token which is what is used to make authenticated requests on the users behalf. This might seem like a lot and to some degree it is but the user only sees a fraction of this, and the whole experience is pretty seamless. 

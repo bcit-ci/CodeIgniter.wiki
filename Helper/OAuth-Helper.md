@@ -2,7 +2,7 @@
 
 
 [strong]NOTE: I have moved the code for this project to GitHub the url is:
-[url]https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library[/url]
+ [[https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library]]
 Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.[/strong]
 
 
@@ -11,17 +11,17 @@ I wrote this helper to assist with OAuth authentication for the youtube api but 
 
 One thing to note. It seems that google does not correctly build their HMAC-SHA1 hashes so if you are authenticating with them it is recommended that you use RSA-SHA1. Visit this link: 
 
-[url]http://code.google.com/apis/gdata/docs/auth/authsub.html#Registered[/url]
+ [[http://code.google.com/apis/gdata/docs/auth/authsub.html#Registered]]
 
 to learn how to create an RSA-SHA1 certificate that you can upload to google.
 
 Here is the OAuth section of the youtube api: 
 
-[url]http://code.google.com/apis/youtube/2.0/developers_guide_protocol_oauth.html[/url]
+ [[http://code.google.com/apis/youtube/2.0/developers_guide_protocol_oauth.html]]
 
 And here is a helpful tool google provides to see what your OAuth header should look like: 
 
-[url]http://googlecodesamples.com/oauth_playground/[/url]
+ [[http://googlecodesamples.com/oauth_playground/]]
 
 To generate the authorization header portion, something like this:
 ```php

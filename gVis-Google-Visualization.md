@@ -4,7 +4,7 @@ Hello all, so I have been working with Google Visualizations quite a bit in a nu
 <b>Usage</b>
 By no means is this  library complete, but it does provide a good framework of quickly creating a google visualization chart.  
 
-For more information on Google Visualization: [url]http://code.google.com/apis/visualization/documentation/index.html[/url]
+For more information on Google Visualization:  [[http://code.google.com/apis/visualization/documentation/index.html]]
 
 Add the Google AJAX Library to the header of your page:
 ```php

@@ -3,7 +3,7 @@ Hello all, so I have been working with Google Visualizations in quite a number o
 
 By no means is this  library complete, but it does provide a good framework of quickly creating a Google visualizations.  
 
-For more information on Google Visualization: [url]http://code.google.com/apis/visualization/documentation/index.html[/url]
+For more information on Google Visualization:  [[http://code.google.com/apis/visualization/documentation/index.html]]
 
 
 <b>Download</b>

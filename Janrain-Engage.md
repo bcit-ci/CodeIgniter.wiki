@@ -1,4 +1,4 @@
-Janrain Engage (RPX) is a OpenID based login system for websites ([url]http://www.janrain.com/products/engage[/url]).  I have created a CodeIgniter Library for Engage logins (including the mapping functions, which are only available to plus members).  It is based on the example code from RPX ([url]https://rpxnow.com/examples/RPX.php[/url]) and the OpenIDRpx Library ([url]http://codeigniter.com/wiki/OpenIDRpx/[/url]).
+Janrain Engage (RPX) is a OpenID based login system for websites ( [[http://www.janrain.com/products/engage]]).  I have created a CodeIgniter Library for Engage logins (including the mapping functions, which are only available to plus members).  It is based on the example code from RPX ( [[https://rpxnow.com/examples/RPX.php]]) and the OpenIDRpx Library ( [[http://codeigniter.com/wiki/OpenIDRpx/]]).
 
 This library requires PHP 5, JSON, and cURL to function.  For this library to work with Codeigniter, you should set the token to be sent to you via POST in the settings on the Janrain site.
 
