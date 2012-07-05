@@ -1,1 +1,0 @@
-Get hold of <a href="http://www.affordable-essays.com">affordable essays</a> on any topic written by expert writers, within your deadline at an affordable price.
