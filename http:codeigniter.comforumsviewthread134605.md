@@ -1,1 +1,0 @@
-See: http://codeigniter.com/forums/viewthread/134605/
