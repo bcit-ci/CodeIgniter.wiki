@@ -1,0 +1,23 @@
+## Welcome to the CodeIgniter Wiki
+
+Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to
+
+The wiki is intended as a source of contribution for the community, and by the community.  Articles are added, categorized, and modified by the community, with little to no moderation by EllisLab staff.
+
+We encourage you to post your tutorials, tidbits, examples, and other resources on the wiki and to help expand and clarify existing resources.
+
+### Policies and guidelines
+
+If you would like to contribute to the wiki, please start by reading the Getting Started page.  Only registered members can contribute, so if you don’t have an account yet, please sign up by using the links at the top of the page.
+
+### Copyrights and Content License
+
+All of the content in the CodeIgniter Wiki is licensed by [EllisLab, Inc.](http://ellislab.com/) under the [Creative Commons Attribution-Share Alike License](http://creativecommons.org/licenses/by-sa/3.0/).
+
+By contributing content to the CodeIgniter Wiki you are agreeing to license it under the Creative Commons Attribution-Share Alike License.  In order to grant this right you must have either produced this content yourself, or acquired it from the public domain or a source that allows this licensing.
+
+CodeIgniter Wiki content can be copied, modified, and redistributed so long as the new version acknowledges the authors and is licensed under the Creative Commons Attribution-Share Alike License
+
+EllisLab, Inc. reserves the right to remove any content, for any reason, particularly if it is deemed that the content does not meet the licensing criteria.
+
+'[[_TOC_]]
