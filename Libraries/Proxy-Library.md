@@ -33,7 +33,7 @@ This class enables you to make call to internal and external site with general H
 
 ### VERSION HISTORY AND DESCRIPTION
 
-[i][from pre-beta version][/i]
+*[from pre-beta version]*
 When i develop some project, i need to have a simple way to call another controller, or even an external resource (ex. api from google). I create a simple cURL class to do that. This is the (almost) stable version of that, this enough for my needs. I'll take it to higher level, as soon as i had a long holiday from my work. 
 
 For now, enjoy!
@@ -62,7 +62,7 @@ $this->proxy->controller('your_target_controller_name/target_function/some_id');
 
 ```
 ============================================================================
-[i][from version 1.0.1][/i]
+*[from version 1.0.1]*
 **MORE FEATURES(All old feature still there):**
 
 1. Get Full HTTP Header.
@@ -90,10 +90,10 @@ $this->proxy->site('twitter.com',TRUE);
 
 ```
 ============================================================================
-[i][from version 1.0.2][/i]
+*[from version 1.0.2]*
 cleaning (some debug crap) and fixing structure alse adding ReadMe.txt
 ============================================================================
-[i][from version 1.0.3][/i]
+*[from version 1.0.3]*
 **MORE FEATURES(All old feature still there):**
 
 1. Get Crawled web content.
@@ -107,7 +107,7 @@ $this->proxy->crawl('codeigniter.com/forums',TRUE);
 
 ```
 ============================================================================
-[i][from version 1.0.4][/i]
+*[from version 1.0.4]*
 **MORE FEATURES(All old feature still there):**
 
 1. Google Geocoding Functionality.
@@ -124,10 +124,10 @@ $map_data = $this->proxy->geocode(array(40.714224,-73.961452),'XML',TRUE);
 
 ```
 ============================================================================
-[i][from version 1.0.5][/i]
+*[from version 1.0.5]*
 Fixing URL Schema Builder bug for multiple call
 ============================================================================
-[i][from version 1.0.6][/i]
+*[from version 1.0.6]*
 **All General HTTP Method Support(All old feature still there):**
 
 HTTP (GET, POST, PUT, DELETE), REST and HTTP Authentfication.
@@ -164,7 +164,7 @@ echo $this->proxy->http('PUT','api.yourdomain.com/api/users', $new_user, array('
 
 ```
 ============================================================================
-[i][from version 1.0.7][/i]
+*[from version 1.0.7]*
 **Set HTTP Parameter Support(All old feature still there):**
 
 ```php
@@ -180,7 +180,7 @@ echo $this->proxy->http('DELETE','api.yourdomain.com/api/users');
 
 ```
 ============================================================================
-[i]Hope you find this object useful, Cheers![/i]
+*Hope you find this object useful, Cheers!*
 Taufan Aditya A.K.A **Toopay**
 
 [[Category:Contributions::Libraries::Networking]]

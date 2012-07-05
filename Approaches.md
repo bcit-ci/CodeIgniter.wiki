@@ -8,7 +8,7 @@
 
 This section is in response to the handful of regular forum posts that either cover old ground, or cover subjects for which there is no agreed Right Way of doing something.
 
-What you'll find here is a bunch of [i]very subjective[/i] descriptions of different ways of doing things.  It's unlikely that you'll find complete solutions to things, but rather extracts from existing projects that demonstrate a particular approach.
+What you'll find here is a bunch of *very subjective* descriptions of different ways of doing things.  It's unlikely that you'll find complete solutions to things, but rather extracts from existing projects that demonstrate a particular approach.
 
 Under each '**How can you do this**?' sub-category, each page belongs to one person, and consequently describes exactly one way of approaching a task or problem.
 

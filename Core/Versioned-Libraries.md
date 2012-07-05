@@ -17,7 +17,7 @@ CI first checks to see if a **method** is defined for loading that library. In t
 
 If it doesn't find that, it will search for a **file** within application/init called "init_samplelib" (with EXT as the extension).
 
-The advantage of both of these techniques is that you can then load a library with [i]any name that you desire[/i]. Why is this cool? Because it simplifies **version management**.
+The advantage of both of these techniques is that you can then load a library with *any name that you desire*. Why is this cool? Because it simplifies **version management**.
 
 With a growing community and access to new tools for distributing add-ons for Code Igniter, versioning is going to become really important.
 
@@ -32,7 +32,7 @@ application/libraries/SampleLib-1.0.php
 application/libraries/SampleLib-1.3.php
 ```
 
-Since you [i]need[/i] to use an init method or file to load a library in the first place, this is where you'll specify the version number you want.
+Since you *need* to use an init method or file to load a library in the first place, this is where you'll specify the version number you want.
 
 Hard-coding the version number in the init method or file:```
 include_once(APPPATH.'libraries/SampleLib-1.0'.EXT);

@@ -28,10 +28,10 @@ http://yoursite.com/ajax.php?test/test
 
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
-[i]**20+ ** [/i]**Demos:**
+***20+ ** ***Demos:**
 [quote][url]https://sourceforge.net/projects/cjax/files/Demos/[/url] [/quote] 
 
-[i]Usage of demos: [/i]just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
+*Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
 <h3>Friendly URLS</h3>
 

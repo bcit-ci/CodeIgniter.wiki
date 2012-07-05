@@ -66,7 +66,7 @@ What we want is this:
 
 The steps to set this up, from the default setup folder, are quite simple:
 
-1. Move the [i]system[/i] folder from the [i]public_html[/i] directory up one level to your home directory.
+1. Move the *system* folder from the *public_html* directory up one level to your home directory.
 
 ```php
 
@@ -74,7 +74,7 @@ The steps to set this up, from the default setup folder, are quite simple:
 
 ```
 
-2. Move the [i]system/application[/i] folder up one level to  your home directory.
+2. Move the *system/application* folder up one level to  your home directory.
 
 ```php
 
@@ -82,7 +82,7 @@ The steps to set this up, from the default setup folder, are quite simple:
 
 ```
 
-3. Rename the [i]system[/i] folder to [i]ci[/i] (or whatever you want; something more descriptive is good)
+3. Rename the *system* folder to *ci* (or whatever you want; something more descriptive is good)
 
 ```php
 
@@ -90,7 +90,7 @@ The steps to set this up, from the default setup folder, are quite simple:
 
 ```
 
-4. Edit the [i]index.php[/i] file in your public_html directory, and change the following lines:
+4. Edit the *index.php* file in your public_html directory, and change the following lines:
 
 From: 
 

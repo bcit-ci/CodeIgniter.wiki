@@ -14,7 +14,7 @@ Download the spaw2.zip file and unzip its contents into your libraries directory
 
 Move the spaw.php file within the spaw2 directory into the libraries directory.
 
-[i]Note: as of CodeIgniter_1.5.3 the loader class cannot recurse directory structures in the libraries directory, spaw.php needs to be directly inside it.[/i]
+*Note: as of CodeIgniter_1.5.3 the loader class cannot recurse directory structures in the libraries directory, spaw.php needs to be directly inside it.*
 
 Then, inside your controller do something like this:
 [code]class Test extends Controller

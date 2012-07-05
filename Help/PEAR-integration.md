@@ -109,7 +109,7 @@ class Pearloader{
 Thats it!
 
 You can use the Pearloader in a codeigniter style. Load the Library and call 
-$this->pearloader->load('[i]Packagename[/i]','[i]Classname[/i]');
+$this->pearloader->load('*Packagename*','*Classname*');
 
 The example performes a HTTP_REQUEST to yahoo:
 ```php

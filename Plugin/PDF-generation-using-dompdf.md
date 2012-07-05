@@ -40,7 +40,7 @@ function pdf()
 }
 
 ```
-[i]A few notes:[/i]
+*A few notes:*
 - It is PHP 5 only.  Sorry, I know that goes against what CI is doing here... but the level of support for CSS in the other projects wasn't acceptable for my app
 - You might find that there is limited or no support for a specific CSS style you want (ie: floating) and you'll need to work around with old-school tables.  Ugh <shutter>..... Sorry for that...
 - I in no way can claim credit for writing this fine code.  dompdf was released under an lgpl license, and you'll obviously need to respect that in your apps if you choose to use it.
@@ -49,7 +49,7 @@ Based on my forum post at [url=http://www.codeigniter.com/forums/viewthread/4511
 
 
 
-[i]Another small note: [/i]
+*Another small note: *
 ```php
 $this->load->helper('file'); 
 ```

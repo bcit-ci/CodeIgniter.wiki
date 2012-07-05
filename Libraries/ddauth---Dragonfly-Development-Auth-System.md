@@ -28,7 +28,7 @@ The core security principles were inspired by [url=http://cookies.lcs.mit.edu/pu
  * ddauth does not attempt to handle any authorization, only authentication.
  * ddauth does not handle registration or manage users in any way.
 
-If you are looking "kitchen sink" functionality, ddauth is not for you. If you want to have the flexibility to handle all of the user management and authorization yourself but not worry about having to reinvent the basic authentication wheel for every project, ddauth [i]may[/i] be for you!
+If you are looking "kitchen sink" functionality, ddauth is not for you. If you want to have the flexibility to handle all of the user management and authorization yourself but not worry about having to reinvent the basic authentication wheel for every project, ddauth *may* be for you!
 
 ### Project
 

@@ -10,9 +10,9 @@ We assume here that you have an understanding of CI and MVC fundamentals.  You w
 
 The subject of extending core controllers is discussed briefly in a few places in the manual - specifically in the [url="user_guide/general/core_classes.html"]Core Classes[/url] and [url="user_guide/general/creating_libraries.html"]Creating Libraries[/url] pages.
 
-The **intent** of extending the core Controller is to provide methods and attributes to all your normal Controllers.  There are other ways of providing this kind of pervasive functionality - including [url="/user_guide/general/hooks.html"]Hooks[/url], [url="/user_guide/general/creating_libraries.html"]Libraries[/url] and [url="/user_guide/general/helpers.html"]Helpers[/url].  You should familiarise yourself with the methods and benefits of those alternatives before assuming the following is [i]the[/i] answer to your question.
+The **intent** of extending the core Controller is to provide methods and attributes to all your normal Controllers.  There are other ways of providing this kind of pervasive functionality - including [url="/user_guide/general/hooks.html"]Hooks[/url], [url="/user_guide/general/creating_libraries.html"]Libraries[/url] and [url="/user_guide/general/helpers.html"]Helpers[/url].  You should familiarise yourself with the methods and benefits of those alternatives before assuming the following is *the* answer to your question.
 
-Finally, it's assumed that you have an application that does [i]something[/i] - it doesn't matter what, merely that you have an existing Controller that we can work with here.
+Finally, it's assumed that you have an application that does *something* - it doesn't matter what, merely that you have an existing Controller that we can work with here.
 
 
 
@@ -41,7 +41,7 @@ class  MY_Controller  extends  Controller  {
 
 ```
 
-Save and quit.  Obviously this file doesn't actually [i]do anything useful[/i] but we'll get back to that in a minute.
+Save and quit.  Obviously this file doesn't actually *do anything useful* but we'll get back to that in a minute.
 
 
 
@@ -85,9 +85,9 @@ class  Forum  extends  MY_Controller  {
 
 ```
 
-Now test your application - it will work exactly the same as it did previously.  MY_Controller [i]is[/i] being loaded - the extra processing time would be difficult to detect, so you'll just have to trust me here.
+Now test your application - it will work exactly the same as it did previously.  MY_Controller *is* being loaded - the extra processing time would be difficult to detect, so you'll just have to trust me here.
 
-[i]If you don't trust me - and good for you if so - you can edit the MY_Controller briefly and introduce an obvious syntax error, such as changing **parent** to **patent** for example, and then try reloading your page.  Revert your error before continuing.[/i]
+*If you don't trust me - and good for you if so - you can edit the MY_Controller briefly and introduce an obvious syntax error, such as changing **parent** to **patent** for example, and then try reloading your page.  Revert your error before continuing.*
 
 
 ### Theory side note

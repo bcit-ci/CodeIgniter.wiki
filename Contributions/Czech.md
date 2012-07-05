@@ -11,7 +11,7 @@
 [quote]
 by Petr Pulc, [url=http://ci.pulc.eu]http://ci.pulc.eu[/url]:
 
-[i]I assume that only Czech people have a particular interest in Czech User Guide and so I'll now write for a while in Czech.[/i]
+*I assume that only Czech people have a particular interest in Czech User Guide and so I'll now write for a while in Czech.*
 
 S překladem jsem se snažil začít. Znáte to, nebyl čas, motivace, ... Ale za chvíli budu mít z krku školu (gympl) a plánuji se o prázdninách nenudit (tedy něco dělat).
 

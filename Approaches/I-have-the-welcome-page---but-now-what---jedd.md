@@ -52,11 +52,11 @@ $config['index_page'] = "";
 ### Nomenclature standards
 
 
-I [i]really dislike[/i] using a **_model** suffix on my Model names, so instead I shop around for synonyms (where applicable) or just rely on the fact that my models (which typically front several database tables) don't really need to clash with my controllers (which present a user perspective of a particular resource).
+I *really dislike* using a **_model** suffix on my Model names, so instead I shop around for synonyms (where applicable) or just rely on the fact that my models (which typically front several database tables) don't really need to clash with my controllers (which present a user perspective of a particular resource).
 
 Model and Controller names, as well as table and column names in my DB, are consistently singular.
 
-Controllers tend to be **nouns**, and their methods tend to be **verbs**.  This aligns with the 'controller is a resource manager', as well as the 'method is a way of doing something' approaches.  People who don't follow this approach, as a [i]very[/i] general rule, at least if the forums are indicative - are usually much more confused about their controller design.
+Controllers tend to be **nouns**, and their methods tend to be **verbs**.  This aligns with the 'controller is a resource manager', as well as the 'method is a way of doing something' approaches.  People who don't follow this approach, as a *very* general rule, at least if the forums are indicative - are usually much more confused about their controller design.
 
 
 
@@ -84,7 +84,7 @@ There's two popular PHP documentation utilities out there, and I happen to have 
 
 It is a script, that uses the PHP command line interpreter, that runs through your code and produces a set of web pages that describe all your functions and classes and stuff.
 
-All that's required on your end is to put in those comment blocks that you've probably seen used everywhere already - they look like this.  If you don't put these blocks in, you'll still get some useful pages out of phpdoc, but they won't be [i]as[/i] useful.
+All that's required on your end is to put in those comment blocks that you've probably seen used everywhere already - they look like this.  If you don't put these blocks in, you'll still get some useful pages out of phpdoc, but they won't be *as* useful.
 
 ```php
 
@@ -102,7 +102,7 @@ All that's required on your end is to put in those comment blocks that you've pr
 
 ```
 
-With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have [i]your[/i] code doco make sense without overloading it with the framework's methods and classes.  In my case I want CI's Controller and Model, but none of the other CI libraries included in my documentation set.
+With CodeIgniter, or I guess any framework, the trick is to only include the bits of the framework that you need to in order to have *your* code doco make sense without overloading it with the framework's methods and classes.  In my case I want CI's Controller and Model, but none of the other CI libraries included in my documentation set.
 
 My phpdoc shell script (for Debian GNU/Linux, but would work on any distro I guess, and probably OSX - but no idea how you'd go about doing this on MS-Windows) lives in my project root directory, and the output is to a peer directory.  In this case my project is in **/var/www/devel/pdb** and my phpdoc dumps its output into **/var/www/devel/pdbdoc**.
 

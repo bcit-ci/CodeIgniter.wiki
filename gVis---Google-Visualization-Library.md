@@ -53,7 +53,7 @@ Choose your visualization.  The available visualizations so far are:
 -ScatterChart
 -Table
 
-[i]Please note some of the visualizations require special parameters. Example: GepMap requires country names or abbreviations.[/i]
+*Please note some of the visualizations require special parameters. Example: GepMap requires country names or abbreviations.*
 
 ```php
 $this->gvis->set_visualization('ColumnChart'); 

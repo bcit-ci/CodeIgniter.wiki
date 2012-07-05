@@ -24,7 +24,7 @@ Place the javascript files in your www root directory. For example:
 www-root/javascript/
 ```
 
-If you use mod_rewrite, make sure you allow the javascript directory to be accessed. To do this, set up your [i].htaccess[/i] file to look something like this:
+If you use mod_rewrite, make sure you allow the javascript directory to be accessed. To do this, set up your *.htaccess* file to look something like this:
 ```php
 RewriteEngine on
 RewriteCond $1 !^(index\.php|images|stylesheets|javascript)
@@ -44,12 +44,12 @@ Finally, load up the AJAX library as you would with any other CodeIgniter librar
 $this->load->library('ajax');
 ```
 
-Or, auto-load the AJAX library from within [i]system/application/config/autoload.php[/i]:
+Or, auto-load the AJAX library from within *system/application/config/autoload.php*:
 ```php
 $autoload['libraries'] = array('database', 'session', 'ajax');
 ```
 
-Then all you need to do to use an AJAX helper is to call [i]$this->ajax[/i]. For example:
+Then all you need to do to use an AJAX helper is to call *$this->ajax*. For example:
 ```php
 echo $this->ajax->link_to_remote("Login", array('url' => '/login', 'update' => 'divblock'));
 ```

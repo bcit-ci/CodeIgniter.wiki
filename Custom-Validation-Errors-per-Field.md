@@ -68,7 +68,7 @@ $this->validation->set_errors(array('email' => "'%s' is not a valid email addres
 // "'colin@website' is not a valid email address."
 ```
 
-[i]Remember to use %1$s if the field value appears more than once in your message.[/i]
+*Remember to use %1$s if the field value appears more than once in your message.*
 
 --- Notes: ---------------------------------------------------------------------
 

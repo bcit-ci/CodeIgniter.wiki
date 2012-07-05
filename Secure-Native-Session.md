@@ -6,7 +6,7 @@ What's new?
 **Config**
 [u]sess_expiration[/u] - 0 -> never expire (2 years), -1 -> browser session, greater 0 -> your special expire
 [u]sess_revalidate_id[/u] - TRUE or FALSE
-[i]Warning![/i]
+*Warning!*
 [u]public data[/u] has never expire setting
 It's works with database store enabled only!
 

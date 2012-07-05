@@ -61,7 +61,7 @@ $this->_inputdata
 ``` 
 
 
-**4.** in [i]set_rules()[/i] function add one line just before foreach :
+**4.** in *set_rules()* function add one line just before foreach :
 
 ```php
 

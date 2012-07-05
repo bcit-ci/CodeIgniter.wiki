@@ -7,7 +7,7 @@ If you have a standard "CRUD" aspect in your web application, you will probably 
 
 When you call the **add** or **edit/<id>** functions of the controller, the **add** view is loaded. If you call **edit/<id>** however, the information for the item is retrived from the database and also passed to the view.
 
-The view is configured in such a way that it can handle adding [i]and[/i] editing of information. It achieves this by checking the values of data that is passed to it, and is helped by a function called **field()** (listed at the end of this page) which just makes it easier.
+The view is configured in such a way that it can handle adding *and* editing of information. It achieves this by checking the values of data that is passed to it, and is helped by a function called **field()** (listed at the end of this page) which just makes it easier.
 
 Part of the magic is in setting/getting the ID value. The view first checks to see if an ID is present (it will be if you are editing an item). If one is present, the hidden ID field will be set this ID. If, however, no ID is set, the hidden ID field is set to 'X'.
 

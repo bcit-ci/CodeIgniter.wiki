@@ -5,29 +5,29 @@ After having rewritten the same function for different controllers and only chan
 The helper is tested but not yet fully. I created a thread in the forums, and added **[url=http://codeigniter.com/forums/viewreply/490938/]some more advanced examples in the 3rd post[/url]**.
 
 This helper contains one function:
-**[i]string[/i] generate_list([i]array/object[/i] $resource, [i]array[/i] $options, [i]string[/i] $template)**
+***string* generate_list(*array/object* $resource, *array* $options, *string* $template)**
 
-**[i]array/object[/i] $resource**
+***array/object* $resource**
 Takes either an array or an object and uses it as the data for its list, it can contain arrays which it will either accept as an associative array (to create a single entry with multiple parameters) or just multiple values to create a sublist which will be nested.
 
-**[i]array[/i] $options**
+***array* $options**
 Takes the following values:
-- [i]int[/i] level (defaults to 0)
+- *int* level (defaults to 0)
 Keeps track of the level, the toplist gets 0 and a nested list gets 1, a list nested in the nested list gets 2, etc...
-- [i]string[/i] indent (defaults to '')
+- *string* indent (defaults to '')
 Takes a string that will be added $option['level'] times where you put {INDENT}
-- [i]string[/i] link (defaults to '')
+- *string* link (defaults to '')
 Will be added between items, but not before the first or after the last.
-- [i]array[/i] ignore (defaults to array())
+- *array* ignore (defaults to array())
 Takes an associated array where the values may be arrays. It checks each key/value in the $resource against this list if it is set and ignores any key/value(s) that match (which also ignores the children of this node).
-- [i]string[/i] template_head (defaults to '')
+- *string* template_head (defaults to '')
 Will be added before each list (for example <ul>), can be ignored for the top list.
-- [i]string[/i] template_foot (defaults to '')
+- *string* template_foot (defaults to '')
 Will be added after each list (for example </ul>), can be ignored for the top list.
-- [i]array[/i] alternate (defaults to array())
+- *array* alternate (defaults to array())
 Takes multiple values that will alternate to replace the {ALTERNATE} tag.
-- [i]array[/i] functions
-Takes an array that contains array with 2 values like this [i]array(method_name, object_name)[/i], if there's no such method in the object or the object isn't set it also checks the general namespace for a function by the method_name. When called it passes the level and the number to the called function. It replaces a tag by the function name uppercase: {METHOD_NAME}
+- *array* functions
+Takes an array that contains array with 2 values like this *array(method_name, object_name)*, if there's no such method in the object or the object isn't set it also checks the general namespace for a function by the method_name. When called it passes the level and the number to the called function. It replaces a tag by the function name uppercase: {METHOD_NAME}
 
 The following example:
 ```php

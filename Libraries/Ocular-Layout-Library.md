@@ -37,7 +37,7 @@ Once the files are installed, you should create the basic template for your site
 &lt;?= ocular::yield() ?&gt;
 ```
 
-The yield() function will automatically insert a view based on the controller and function listed in the uri. If you’re writing a blog, you might have a uri that looks like: [i]http://www.my-app.com/blog/post/id[/i]. Ocular will look in the views directory for a directory named [i]blog[/i] and a view named [i]post.php[/i]. This view will be automatically inserted.
+The yield() function will automatically insert a view based on the controller and function listed in the uri. If you’re writing a blog, you might have a uri that looks like: *http://www.my-app.com/blog/post/id*. Ocular will look in the views directory for a directory named *blog* and a view named *post.php*. This view will be automatically inserted.
 
 A sample application.php view file might look like this:
 
@@ -64,7 +64,7 @@ A sample application.php view file might look like this:
 ### The Blog Post view
 
 
-The file [i]views/blog/posts.php[/i] might look something like this:
+The file *views/blog/posts.php* might look something like this:
 
 ```php
 
@@ -83,7 +83,7 @@ There are two important things to note from this. The first is that we’re usin
 &lt;?= render_partial("post") ?&gt;
 ```
 
-This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named [i]views/blog/_post.php[/i].
+This tells Ocular to render a partial. A partial is a small snippet of html/php that is used to keep us from repeating lots of code, and helps keep everything simple and organized. The partial should be located in the same directory as the view that is calling it (blog in this case) and must have a name that starts with an underscore. So our post partial that is called here would be named *views/blog/_post.php*.
 
 ### Inserting Stylesheets and Scripts
 
@@ -92,23 +92,23 @@ The following commands provide easy ways to insert scripts and stylesheets into 
 
 **stylesheet_link_tag(“file1”, “file2”)** This inserts two external stylesheet links, one for “file1.css” and another for “file2.css”. The ”.css” extension is optional for files passed in. If no arguments are passed with the file, it inserts a link for a stylesheet named “application.css”. This allows for as much separation (and code reuse) in your stylesheets as you want, without slowing down page display time. Since most browsers only allow 2 simultaneous connections to a server, this helps to speed up the display of your page.
 
-**javascript_include_tag(“file1”, “file2”)** This inserts the external javascript links. The ”.js” extension is optional for filenames. If no arguments are passed in, it inserts a link for a javascript named “application.js”. One of the benefits of this tag is that you can place it toward the bottom of your template page, and then [i]set_view_data[/i] (see below) with a variable that holds your javascript files. This will increase page display time, since the browser pauses it’s display while downloading scripts.
+**javascript_include_tag(“file1”, “file2”)** This inserts the external javascript links. The ”.js” extension is optional for filenames. If no arguments are passed in, it inserts a link for a javascript named “application.js”. One of the benefits of this tag is that you can place it toward the bottom of your template page, and then *set_view_data* (see below) with a variable that holds your javascript files. This will increase page display time, since the browser pauses it’s display while downloading scripts.
 
-Note: Both of the above functions generate code that helps to optimize your page load times. It does this by creating a link to the [i]assets[/i] controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
+Note: Both of the above functions generate code that helps to optimize your page load times. It does this by creating a link to the *assets* controller which simply combines all of the files into one file. This reduces load on the server by reducing page hits, and speeds up display of your pages by only having to wait for 1 call to the server. This is especially helpful on slow or busy servers.
 
 ### Passing Data to Your Views
 
 
-Passing data into your views is easy. The data is stored in the [i]$this->ocular[/i] object and is automatically passed into the views during render.
+Passing data into your views is easy. The data is stored in the *$this->ocular* object and is automatically passed into the views during render.
 
-**set_view_data($name, $data)** You can pass an array of data, just like you would for any standard Code Igniter Views, into this function. [i]$name[/i] is the index in the $vars array. Inside your views, this will be the variable to access to display or work with this data. [i]$data[/i] is a string or an array that you want made available within your views.
+**set_view_data($name, $data)** You can pass an array of data, just like you would for any standard Code Igniter Views, into this function. *$name* is the index in the $vars array. Inside your views, this will be the variable to access to display or work with this data. *$data* is a string or an array that you want made available within your views.
 
-**get_view_data($name)** Retrieves the contents of the variable named [i]$name[/i] that you set earlier. This won’t be needed very often, but it is here if you need it.
+**get_view_data($name)** Retrieves the contents of the variable named *$name* that you set earlier. This won’t be needed very often, but it is here if you need it.
 
 ## Displaying your pages.
 
 
-In your controllers, instead of using [i]$this->load->view(‘view_name’)[/i] just call [i]$this->ocular->render();[/i] instead. If you want to use a different template for that page, just pass [i]path/to/layout[/i] into the function. For example, you might call [i]$this->ocular->render(‘admin’)[/i] for your admin pages.
+In your controllers, instead of using *$this->load->view(‘view_name’)* just call *$this->ocular->render();* instead. If you want to use a different template for that page, just pass *path/to/layout* into the function. For example, you might call *$this->ocular->render(‘admin’)* for your admin pages.
 
 ## Auto Pages
 
@@ -139,9 +139,9 @@ class Help extends Controller {
 
 ```
 
-Now, just put the html partials that you want displayed for your help files in the [i]views/help/[/i] directory, and they'll immediately be accessible by the name of the partial. 
+Now, just put the html partials that you want displayed for your help files in the *views/help/* directory, and they'll immediately be accessible by the name of the partial. 
 
-So, if you had a [i]views/help/formatting.php[/i] file, it could be accessed by going to [i]http://your-site.com/help/formatting[/i]. 
+So, if you had a *views/help/formatting.php* file, it could be accessed by going to *http://your-site.com/help/formatting*. 
 
 ## Remap Example
 

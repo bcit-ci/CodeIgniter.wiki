@@ -8,7 +8,7 @@ Please se the [url=http://www.kromack.com/acicrud-english/]Acicrud project's hom
 
 Please note that currently, Acicrud can fully (and only) manage a table for which at least the first normal form is applicable.
 
-[i]I know this library is less powerfull that an ORM library, but Acicrud can be very suitable for rapid developpement, so I'm sharing ![/i]
+*I know this library is less powerfull that an ORM library, but Acicrud can be very suitable for rapid developpement, so I'm sharing !*
 
 Some exemples are available below :
 

@@ -10,7 +10,7 @@
 Original Author: **Jérôme Jaglale**.
 Original Post (and instructions): [url]http://maestric.com/doc/php/codeigniter_i18n[/url].
 Modifications by **Yeb Reitsma**
-[i]Placeholders substitution in language strings[/i]: **[url=http://codeigniter.com/member/40637]alvil[/url]** (original wiki page: [url]http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/[/url])
+*Placeholders substitution in language strings*: **[url=http://codeigniter.com/member/40637]alvil[/url]** (original wiki page: [url]http://codeigniter.com/wiki/Placeholders_substitution_in_language_strings/[/url])
 ## What it does:
 
 Use [url=http://codeigniter.com/user_guide/libraries/language.html]CodeIgniter's Language Class[/url] through the language in the URI:

@@ -22,7 +22,7 @@ This effect can be achieved using various methods, both server and client-side u
 
 **View**
 
-Make sure the string helper is loaded. It contains a function called [i]alternator()[/i], which is exactly what we need here. This function allows two or more items to be alternated between when cycling through a loop.
+Make sure the string helper is loaded. It contains a function called *alternator()*, which is exactly what we need here. This function allows two or more items to be alternated between when cycling through a loop.
 
 ```php
 

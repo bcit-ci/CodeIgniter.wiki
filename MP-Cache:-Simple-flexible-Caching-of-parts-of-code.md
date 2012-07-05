@@ -38,24 +38,24 @@ The downsides are:
 - Of course it's not really caching the code but the output, which means that in reusing cache you also have to reuse the code which generates it.
 
 **FUNCTION OVERVIEW**
-[i]$this->mp_cache->get($filename)[/i]
+*$this->mp_cache->get($filename)*
 Retrieves the cache from the file set by the $filename variable, the actual files are suffixed by '.cache' which you don't include in the variable. Directories are allowed, so a filename like 'pages/page1' actually links to a file 'page1.cache' in the subdirectory 'pages' of your main cache directory.
-[i]Optional second parameter $use_expires: Ignores an expires time set with write() when set to false, defaults to true.[/i]
+*Optional second parameter $use_expires: Ignores an expires time set with write() when set to false, defaults to true.*
 
-[i]$this->mp_cache->write($values, $filename)[/i]
+*$this->mp_cache->write($values, $filename)*
 Writes the cache by serializing the $values array to a file set by the $filename variable. For the $filename variable the same rules apply as with get(). You don't have to create subdirectories in advance, any specified subdirectory will be created if it doesn't exist.
 Note: This isn't tested with PHP4. PHP5 allows for directly creating a subdirectory of a subdirectory, like creating 'example/sub/sub' in an empty directory - PHP4 doesn't allow this and would need to create each subdirectory recursively.
-[i]Optional third parameter $expires: time in seconds after which this cache expires and should be refreshed. Defaults to 0 and doesn't expire when set to 0.[/i]
+*Optional third parameter $expires: time in seconds after which this cache expires and should be refreshed. Defaults to 0 and doesn't expire when set to 0.*
 
-[i]$this->mp_cache->delete($filename)[/i]
+*$this->mp_cache->delete($filename)*
 Deletes the cache file specified by $filename.
 
-[i]$this->mp_cache->delete_all($dirname)[/i]
+*$this->mp_cache->delete_all($dirname)*
 Deletes the full cache if no $dirname is set. Deletes a subdirectory and everything in it if a directory is set by $dirname.
 
 **INSTALLATION REQUIREMENTS**
-- Just put the library code in a file [i]MP_Cache.php[/i] and put it in your [i]application/libraries[/i] directory.
-- You can load the library with [i]$this->load->library('MP_Cache')[/i]
+- Just put the library code in a file *MP_Cache.php* and put it in your *application/libraries* directory.
+- You can load the library with *$this->load->library('MP_Cache')*
 - You have to add a config setting in an autoloaded config file &#40;like config.php&#41; which sets the main cache directory relative to your application directory. For example:```php
 $config['mp_cache_dir'] = APPPATH.'mp_cache/';
 ```

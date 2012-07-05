@@ -1,11 +1,11 @@
 (Originally posted in this topic [url=http://www.codeigniter.com/forums/viewthread/312/]pagination and post variables[/url])
 
 
-If the values from the [i]**$_POST**[/i] array are used in a database query to extract a subset of records from the main database.
+If the values from the**$_POST**array are used in a database query to extract a subset of records from the main database.
 and if this subset consists of more records than can be displayed on one page.
-Then, when a pagination link is clicked to create another *page* of records, the  [i]**$_POST**[/i] array is returned empty and the values are not available to replicate the filtering.
+Then, when a pagination link is clicked to create another *page* of records, the **$_POST**array is returned empty and the values are not available to replicate the filtering.
 
-Therefore the problem is to make the  [i]**$_POST**[/i] array values persistent.
+Therefore the problem is to make the **$_POST**array values persistent.
 
 My way of doing this is involves extending the session class with an adaption of the code posted in this thread [url=http://www.codeigniter.com/forus/viewthread/337/]http://www.codeigniter.com/forums/viewthread/337/[/url] by Kelvin Luck.
 
@@ -169,7 +169,7 @@ $this->session->get_last_post(); // (the parameter defaults to TRUE)
 
 ```
 
-If [i]**get_last_post()**[/i] is passed [i]**TRUE**[/i] parameter or left void then the [i]**lastpost_data**[/i] field in the sessions database will be cleared before the a new  [i]**$_POST**[/i] array is inserted ( [i]**$_POST**[/i] is left unmodified)
-If the function is passed  [i]**FALSE**[/i] parameter then the existing [i]**lastpost_data**[/i] will be amalgamated with the fresh  [i]**$_POST**[/i] data (exising keys are updated new ones added) and this amalgam is passed back into  [i]**$_POST**[/i] for the application to use.
+If**get_last_post()**is passed**TRUE**parameter or left void then the**lastpost_data**field in the sessions database will be cleared before the a new **$_POST**array is inserted (**$_POST**is left unmodified)
+If the function is passed **FALSE**parameter then the existing**lastpost_data**will be amalgamated with the fresh **$_POST**data (exising keys are updated new ones added) and this amalgam is passed back into **$_POST**for the application to use.
 
 **DISCLAIMER** I am new to php/mysql and anyone using this code should bear that in mind.

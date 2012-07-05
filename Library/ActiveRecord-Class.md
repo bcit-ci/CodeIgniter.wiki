@@ -169,7 +169,7 @@ function view($title)
 
 ```
 
-That's right - you can use **find_by_[i]fieldname[/i]()** to query your data using any field name you want! (Actually there are probably encoding issues, or at the very least you'd want to prevent the use of spaces or special characters in the **title** field, but the principle is sound.)
+That's right - you can use **find_by_*fieldname*()** to query your data using any field name you want! (Actually there are probably encoding issues, or at the very least you'd want to prevent the use of spaces or special characters in the **title** field, but the principle is sound.)
 
 With both of the above **view()** functions, the View file you load would look something like this:
 
@@ -213,12 +213,12 @@ endforeach;
 
 ```
 
-With one additional line, we have retrieved an array of **Person** objects representing all the people linked to the current page. (NB: The **fetch_related_[i]objecttype[/i]()** method only needs an argument if the singular of the object cannot be divined from the plural.)
+With one additional line, we have retrieved an array of **Person** objects representing all the people linked to the current page. (NB: The **fetch_related_*objecttype*()** method only needs an argument if the singular of the object cannot be divined from the plural.)
 
 ### Other ways to find with ActiveRecord
 
 
-So we can use **find()** and pass in an id, or use **find_by_[i]fieldname[/i]()** and pass in anything we want - what other ways are there to get a set of objects?
+So we can use **find()** and pass in an id, or use **find_by_*fieldname*()** and pass in anything we want - what other ways are there to get a set of objects?
 
 ```php
 
@@ -226,7 +226,7 @@ $all_pages = $this->Page->find(ALL);
 
 ```
 
-By using the [i]ALL[/i] constant, you can retrieve an array of all the records in the table - useful for an index listing.
+By using the *ALL* constant, you can retrieve an array of all the records in the table - useful for an index listing.
 
 ```php
 
@@ -234,7 +234,7 @@ $people_called_john = $this->Person->find_all_by_first_name('John');
 
 ```
 
-Where **find_by_[i]fieldname[/i]()** will only return a single record, you can use **find_all_by_[i]fieldname[/i]()** to get an array of all the matching records.
+Where **find_by_*fieldname*()** will only return a single record, you can use **find_all_by_*fieldname*()** to get an array of all the matching records.
 
 What about if you want to apply a more complicated query?
 
@@ -394,7 +394,7 @@ echo "Hooray! I wrote everything!";
 
 ### Keep Active Record from escaping MySQL functions
 
-By default, [i]Active Record[/i] escapes your select statements in order to protect against malicious attacks, like [i]SQL injections[/i]. However, the select method has a second optional boolean parameter that you can set to **FALSE** to keep [i]Active Record[/i] from escaping the statement:
+By default, *Active Record* escapes your select statements in order to protect against malicious attacks, like *SQL injections*. However, the select method has a second optional boolean parameter that you can set to **FALSE** to keep *Active Record* from escaping the statement:
 
 ```php
 

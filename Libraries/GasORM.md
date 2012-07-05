@@ -25,7 +25,7 @@ A lighweight and easy-to-use ORM for CodeIgniter. Gas was built specifically for
 13. Transaction, and other CI AR goodness.
 14. Included phpunit test suite, to ensure most of API consistency.
 
-[i]Cheers.[/i]
+*Cheers.*
 Taufan Aditya A.K.A **Toopay**
 
 

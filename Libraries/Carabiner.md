@@ -1,9 +1,9 @@
 [[Category:Libraries]]
 
-Carabiner is a library for managing JavaScript and CSS assets.  It's different from others that currently exist (for CodeIgniter, anyway) in that it acts differently depending on whether it is in a [i]production[/i] or [i]development[/i] environment.  In a production environment, it will combine, minify, and cache assets. (As files are changed, new cache files will be generated.) In a development environment, it will simply include references to the original assets.
+Carabiner is a library for managing JavaScript and CSS assets.  It's different from others that currently exist (for CodeIgniter, anyway) in that it acts differently depending on whether it is in a *production* or *development* environment.  In a production environment, it will combine, minify, and cache assets. (As files are changed, new cache files will be generated.) In a development environment, it will simply include references to the original assets.
 
 [size=3]**Requirements**[/size]
-Carabiner requires the [url=http://codeigniter.com/forums/viewthread/103039/]JSMin[/url] and [url=http://codeigniter.com/forums/viewthread/103269/]CSSMin[/url] libraries that I previously ported.  They're both included in this release.  You don't need to load them, unless you'll be using them elsewhere.  Carabiner will load them automatically as needed. [i](Note: the only reason they're included as separate libraries is that it allows you to use them independently of Carabiner.  If desired, you could probably include them in the carabiner.php file itself.  You'd have to edit the Carabiner functions, but it could work.)[/i]
+Carabiner requires the [url=http://codeigniter.com/forums/viewthread/103039/]JSMin[/url] and [url=http://codeigniter.com/forums/viewthread/103269/]CSSMin[/url] libraries that I previously ported.  They're both included in this release.  You don't need to load them, unless you'll be using them elsewhere.  Carabiner will load them automatically as needed. *(Note: the only reason they're included as separate libraries is that it allows you to use them independently of Carabiner.  If desired, you could probably include them in the carabiner.php file itself.  You'd have to edit the Carabiner functions, but it could work.)*
 
 
 [size=3]**GZIP, Packer, etc.**[/size]

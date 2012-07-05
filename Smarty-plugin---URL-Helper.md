@@ -130,7 +130,7 @@ This will return the URL with http:// if it's missing.
 Whats-wrong-with-CSS
 
 ```
-Create a human-friendly URL string. You can use **mode** parameter to determine the word delimiter, it can be [i]dash[/i] or [i]underscore[/i], and you can also pass the **lower** parameter to lowercase the string, it can be [i]1[/i] or [i]0[/i]. (If it's 1 then the string will be lowercase)
+Create a human-friendly URL string. You can use **mode** parameter to determine the word delimiter, it can be *dash* or *underscore*, and you can also pass the **lower** parameter to lowercase the string, it can be *1* or *0*. (If it's 1 then the string will be lowercase)
 
 
 ### auto_link()
@@ -143,7 +143,7 @@ Create a human-friendly URL string. You can use **mode** parameter to determine 
 <a href="http://example.com">http://example.com</a>
 
 ```
-Converts URLs and e-mail addresses into links. You can use **mode** parameter to determine if only emails or urls are converted, or both, it can be [i]email[/i] and [i]url[/i]. You can also pass the **new** parameter which determines if the link is opened in a new window or not. (If it's one then the link will be shown in a new window)
+Converts URLs and e-mail addresses into links. You can use **mode** parameter to determine if only emails or urls are converted, or both, it can be *email* and *url*. You can also pass the **new** parameter which determines if the link is opened in a new window or not. (If it's one then the link will be shown in a new window)
 
 
 ### anchor()

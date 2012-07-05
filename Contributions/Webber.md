@@ -24,7 +24,7 @@ At it's core, Webber starts as a membership manager but it can take any form and
 
 ### eCommerce capabilities
 
-Selling digital files like ebooks, PDF's, scripts or any other intangible goods? We have great news for you: Webber can take care of that and much more. Advanced charts, order history, order status, exports etc. ([i]Commercial license required[/i])
+Selling digital files like ebooks, PDF's, scripts or any other intangible goods? We have great news for you: Webber can take care of that and much more. Advanced charts, order history, order status, exports etc. (*Commercial license required*)
 
 ### Advanced orders charting
 
@@ -70,7 +70,7 @@ Wanna let your members send invitations to their friends and spread the news abo
 
 Easily contact all your members or a full group of members by using the mass mailing page. You can also send emails to non existent members.
 
-[i]And many more[/i]
+*And many more*
 
 
 [[Category:Contributions::Applications::User administration]]

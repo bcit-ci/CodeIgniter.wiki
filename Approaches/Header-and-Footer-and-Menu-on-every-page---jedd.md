@@ -8,7 +8,7 @@ I have three things that I want to see everywhere:
  **o**  footer - links, page rendering stats, and some advertising back to the CI site!
  **o**  menu - generated from an array (not DB) containing only category and sub-category levels 
 
-Because I want to see them all on pretty much every page, and I consider the creation of these data to be inexpensive, I am happy to have them generated on [i]every[/i] page load.
+Because I want to see them all on pretty much every page, and I consider the creation of these data to be inexpensive, I am happy to have them generated on *every* page load.
 
 If you don't want this, say because you only want to show these snippets on some of your pages, you could modify this approach by putting some smarts into MY_Controller to identify whether to create the vars or not - but I think this might be messier than other [[Approaches | basic approaches]] to the problem.
  
@@ -127,7 +127,7 @@ You'll also notice that in the **primary view** file, shown earlier, there is a 
 
 
 **Actual page content:**
-You might be asking - [i]But how do I generate my actual interesting and different-on-each page data?![/i] -- and it's a good question, and shows that you've been paying some attention.
+You might be asking - *But how do I generate my actual interesting and different-on-each page data?!* -- and it's a good question, and shows that you've been paying some attention.
 
 The hint is in the code above - in my **primary view** file, where I do this:
 ```php
@@ -140,7 +140,7 @@ The hint is in the code above - in my **primary view** file, where I do this:
 
 So, in each of my normal Controllers, my logic is heading towards the generation of a **$this->data['main_content_view']** variable, which is then passed out to the primary view, and it gets displayed just like the other prepared data.
 
-Here's a [i]very basic[/i] example from one of my  [color=green]**Controller's index methods**[/color] that I haven't worked out what I want to do in yet - it's a place-holder, in other words, but demonstrates the situation nicely enough:
+Here's a *very basic* example from one of my  [color=green]**Controller's index methods**[/color] that I haven't worked out what I want to do in yet - it's a place-holder, in other words, but demonstrates the situation nicely enough:
 
 ```php
 

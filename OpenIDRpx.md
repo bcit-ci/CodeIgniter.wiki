@@ -33,4 +33,4 @@ function openidverify()
 
 Forum thread: [url]http://codeigniter.com/forums/viewthread/126012/[/url]
 
-[i]NOTE: The library requires PHP5 and CURL to work.[/i]
+*NOTE: The library requires PHP5 and CURL to work.*

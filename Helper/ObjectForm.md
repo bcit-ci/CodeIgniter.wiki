@@ -18,7 +18,7 @@ $viewdata['form'] = new Form();
 ```
 Then you can use the public methods, which are for most of them equivalents to the original form helper.
 
-The second big difference is that its methods don't have the double [i]list of parameters/one array[/i] syntax. The second one isn't useful for me (it may be for you of course :-)).
+The second big difference is that its methods don't have the double *list of parameters/one array* syntax. The second one isn't useful for me (it may be for you of course :-)).
 
 ### Changelog
 

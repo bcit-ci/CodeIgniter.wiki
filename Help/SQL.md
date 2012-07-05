@@ -1,34 +1,34 @@
 ## About this SQL FAQ
 
-CodeIgniter users [i]tend[/i] to use a SQL database for many of their projects.  While there are a bunch of very good resources on the Intergoogle and in your local book store that describe how to use databases, the CI Forums are sometimes where people come first.  
+CodeIgniter users *tend* to use a SQL database for many of their projects.  While there are a bunch of very good resources on the Intergoogle and in your local book store that describe how to use databases, the CI Forums are sometimes where people come first.  
 
 This page is where we should be able to point those people, and hopefully reduce the SQL noise in the forums.
 
 
 **[color=green]SQL FAQ : Table of Contents[/color]**
-[color=grey][i](Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)[/i][/color]
+[color=grey]*(Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)*[/color]
 
 
 **Basic trouble-shooting**
-* [i]Something is going wrong[/i]
+* *Something is going wrong*
 
 **Complex trouble-shooting**
-* [i]How do I limit the memory usage?[/i]
+* *How do I limit the memory usage?*
 
 **SELECT queries**
-* [i]How do I see the raw SQL query that AR is generating?[/i]
-* [i]How do I do a COUNT('foo') using AR?[/i]
-* [i]How do I JOIN two tables, using AR, if both tables have a common column, eg. **id**?[/i]
-* [i]How do I emulate a **BETWEEN** clause using AR?[/i]
+* *How do I see the raw SQL query that AR is generating?*
+* *How do I do a COUNT('foo') using AR?*
+* *How do I JOIN two tables, using AR, if both tables have a common column, eg. **id**?*
+* *How do I emulate a **BETWEEN** clause using AR?*
 
 **INSERT queries**
-* [i]How do I find out the ID of the row I just inserted?[/i]
+* *How do I find out the ID of the row I just inserted?*
 
 **UPDATE queries**
-* [i]How can I tell if an UPDATE was successful, or how many rows were updated?[/i]
+* *How can I tell if an UPDATE was successful, or how many rows were updated?*
 
 **DELETE queries**
-* [i]How can I tell if a DELETE was successful, or how many rows were deleted?[/i]
+* *How can I tell if a DELETE was successful, or how many rows were deleted?*
 
 
 
@@ -54,9 +54,9 @@ In general, the process is simple:
 
 ### How do I limit the memory usage?
 
-You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as **INSERTs**) do not return a database object, so you can't free() them.  With [i]very many[/i] INSERTs this can really bite you, as CI defaults to saving all your queries.
+You can use [url="/user_guide/database/results.html"]$result->free_result()[/url] to free the results, but sometimes this isn't the root cause of excessive memory usage.  Also, some calls (such as **INSERTs**) do not return a database object, so you can't free() them.  With *very many* INSERTs this can really bite you, as CI defaults to saving all your queries.
 
-An [i]undocumented[/i] CI feature is available to turn this off:
+An *undocumented* CI feature is available to turn this off:
 ```php
 
 $this->db->save_queries = false;
@@ -122,9 +122,9 @@ $this->db->select ("foo.id AS foo_id, bar.id AS bar_id, ... ");
 
 ```
 
-In [i]general[/i] terms you should strive to specify all your SELECT fields - it reduces load on the database and network, memory requirements, and (arguably) also contentions and bugs.  SELECT(*) constructs are, by definition, heavier.  However there are times when, for various reasons, you want to use a SELECT(*).
+In *general* terms you should strive to specify all your SELECT fields - it reduces load on the database and network, memory requirements, and (arguably) also contentions and bugs.  SELECT(*) constructs are, by definition, heavier.  However there are times when, for various reasons, you want to use a SELECT(*).
 
-You can work around the problem by redefining your AS casts [i]after[/i] the SELECT(*) - these have been shown in separate function calls to highlight what we're doing here.
+You can work around the problem by redefining your AS casts *after* the SELECT(*) - these have been shown in separate function calls to highlight what we're doing here.
 ```php
 
 // A select("*") is the assumed default, but ONLY ABSENT any other ->select() calls
@@ -205,7 +205,7 @@ $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
 
 ### How do I find out the ID of the row I just inserted?
 
-[i][color=grey](Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)[/color][/i]
+*[color=grey](Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)[/color]*
 
 This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
 ```php
@@ -262,7 +262,7 @@ This page also provides a caveat for MySQL users.  The affected_rows() function 
 
 ```
 
-Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] reveals the underlying function has its own caveats.  Btw, the [i]delete hack[/i] mentioned is located at line 47 of the **mysql_driver.php** file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
+Consulting the [url="http://php.net/manual/en/function.mysql-affected-rows.php"]PHP.net documentation for mysql_affected_rows()[/url] reveals the underlying function has its own caveats.  Btw, the *delete hack* mentioned is located at line 47 of the **mysql_driver.php** file &#40;in 1.7.2&#41;, and the hack is implemented within _prep_query() in the same file.
 
 
 

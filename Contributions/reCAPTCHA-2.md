@@ -1,6 +1,6 @@
-[i]reCAPTCHA[/i] addon is originally written by [url=http://codeigniter.com/forums/member/69892/]vendiddy[/url] ([url=http://codeigniter.com/forums/viewthread/94299/]T[/url]) but, it's using old validation class.
+*reCAPTCHA* addon is originally written by [url=http://codeigniter.com/forums/member/69892/]vendiddy[/url] ([url=http://codeigniter.com/forums/viewthread/94299/]T[/url]) but, it's using old validation class.
 This one is packed and it uses new version of validation class.
-[i]reCAPTCHA **2**[/i] is rewritten version of old reCAPTCHA and it uses new version of validation class (form_validation).
+*reCAPTCHA **2*** is rewritten version of old reCAPTCHA and it uses new version of validation class (form_validation).
 This package includes ReadMe and with Quick Start guide.
 
 

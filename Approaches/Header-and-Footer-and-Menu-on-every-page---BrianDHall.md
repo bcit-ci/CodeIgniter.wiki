@@ -3,7 +3,7 @@
 
 **Overview:**
 
- [i] ... yet to be updated ... [/i]
+ * ... yet to be updated ... *
 
  
  
@@ -17,4 +17,4 @@ When adding information to views you just always add them to $this->data - great
  
 **Approach (in detail):**
 
- [i] ... yet to be updated ... [/i]
+ * ... yet to be updated ... *

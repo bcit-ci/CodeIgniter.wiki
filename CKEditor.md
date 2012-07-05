@@ -1,6 +1,6 @@
 **Please note that the wiki tutorial is outdated, please visit the [url=http://kromack.com/developpement-php/codeigniter/ckeditor-helper-for-codeigniter/]CKEditor helper homepage[/url] to read the up-to-date tutorial.**
 
-[i]Changelog[/i]
+*Changelog*
 
     * 2010-08-28: Ronan’s patch for custom toolbar definition added (thanks dude!).
     * 2010-08-28: Configuration options are now only applied on the associated CKEditor.

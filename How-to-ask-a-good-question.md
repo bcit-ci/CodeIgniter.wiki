@@ -24,7 +24,7 @@ Before you post
 Check if the question is already answered in the FAQ
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]The [url=/wiki/FAQ]FAQ[/url] contains lots of good information - including links to existing forum posts, and other wiki articles.  Be [i]very[/i] sure that your question isn't already answered by the FAQ, or you'll cop some serious grief.
+[color=GREY;inherited;display:block;margin-left:1em]The [url=/wiki/FAQ]FAQ[/url] contains lots of good information - including links to existing forum posts, and other wiki articles.  Be *very* sure that your question isn't already answered by the FAQ, or you'll cop some serious grief.
 [/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
@@ -65,7 +65,7 @@ Don't forget to ask the question, and ask it early
 Keep Fact & Observations separate from Opinions & Beliefs
 [/color]
 
-[color=GREY;inherited;display:block;margin-left:1em]This is easy stuff - start out by describing exactly what happens, as you see it on the screen or in your log files, with code snippets and error messages.  Once you've done that, [i]then[/i] you can tell us what you think might be going on, what you suspect has happened, making sure to identify these two types of information clearly.  Precisely what is going on is much more useful to us than what you think is going on - not being rude, but if what you think is going on is actually going on, you probably wouldn't be posting here, right?[/color]
+[color=GREY;inherited;display:block;margin-left:1em]This is easy stuff - start out by describing exactly what happens, as you see it on the screen or in your log files, with code snippets and error messages.  Once you've done that, *then* you can tell us what you think might be going on, what you suspect has happened, making sure to identify these two types of information clearly.  Precisely what is going on is much more useful to us than what you think is going on - not being rude, but if what you think is going on is actually going on, you probably wouldn't be posting here, right?[/color]
 
 [color=BLACK;font-size:150%;font-weight:bold]
 Describe what you've done so far

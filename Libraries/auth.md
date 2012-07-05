@@ -12,16 +12,16 @@ The user authorization system that handles login and registration of users based
 
 **The Auth system is made up of the following components:**
 * AuthLib core library class in the system\application\libraries
-[i]AuthLib core library handles the heavy lifting of performing the security functions.[/i]
+*AuthLib core library handles the heavy lifting of performing the security functions.*
 
 * The configuration in the system\application\config\authconfig.php
-[i]The configuration allows you to set various configuration options and tailor the auth library to your system without a lot of reworking of code.[/i]
+*The configuration allows you to set various configuration options and tailor the auth library to your system without a lot of reworking of code.*
 
 * The auth helper file in system\helper\auth_helper.php
-[i]Auth helper wraps AuthLib calls to make them easier to use from views.[/i]
+*Auth helper wraps AuthLib calls to make them easier to use from views.*
 
 * The Auth controller class in the system\application\controllers\auth.php
-[i]System controller class routes calls to the AuthLib library.[/i]
+*System controller class routes calls to the AuthLib library.*
 
 * View in the system\application\views\auth
 

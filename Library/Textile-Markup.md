@@ -79,7 +79,7 @@ When processing large Textile pages, it may take longer than desired to load a p
 
 *** Method one - caching**. Use the native Code Igniter caching facility to cache the HTML output (obviously the page has to be loaded atleast once). However, you must consider how you will handle changes to the page.
 
-*** Method two - database**. Have a form to handle the editing of pages - take the Textile input and store it [i]and the HTML output[/i] in a database. When the page is loaded - only retrieve the HTML field for the given page; but when editing the page [i]retrieve the Textile source[/i] so that it can be changed and updated.
+*** Method two - database**. Have a form to handle the editing of pages - take the Textile input and store it *and the HTML output* in a database. When the page is loaded - only retrieve the HTML field for the given page; but when editing the page *retrieve the Textile source* so that it can be changed and updated.
 
 Consider the following basic example code.
 

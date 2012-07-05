@@ -5,7 +5,7 @@ First I download nusoap:
 
 [url]http://sourceforge.net/project/downloading.php?group_id=57663&use_mirror=internap&filename=nusoap-0.7.3.zip&12547277;[/url]
 
-I opened the zip file &#40;nusoap-0.7.3.zip&#41; and copied the lib folder to my [i]application/libraries[/i] folder.
+I opened the zip file &#40;nusoap-0.7.3.zip&#41; and copied the lib folder to my *application/libraries* folder.
 
 I renamed the lib folder: [quote]application/libraries/[strong]lib[/strong][/quote] to [quote]application/libraries/[strong]nusoap[/strong][/quote]
 

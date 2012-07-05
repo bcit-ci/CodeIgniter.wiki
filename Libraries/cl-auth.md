@@ -2,7 +2,7 @@
 
 Developed as a lightweight and fully featured authentication system.
 
-**Note:** CL Auth implements it's own [i]system/libraries/Session.php[/i].
+**Note:** CL Auth implements it's own *system/libraries/Session.php*.
 
 
 ### Project Details

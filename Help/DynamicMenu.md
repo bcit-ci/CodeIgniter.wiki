@@ -20,7 +20,7 @@ $menu = $this->menu->mkmenu();
 
 ```
 I use a header.php and footer.php so I have to do this only once in my header.php. In any case where ever in the view file you like to have your menu you would enter this:
-[i]Make sure you also load the html helper for ul[/i]
+*Make sure you also load the html helper for ul*
 ```php
 
 &lt;?=ul($menu,array('class' => 'Navbar','id' => 'Navbar'));?&gt;

@@ -1,6 +1,6 @@
 **Overview**
 
-The RB-Menu handles one or more menu bars on your web pages. It supports [i]horizontally[/i] or [i]vertically[/i] oriented menus optionally showing [i]one level of sub menu items[/i]. RB-Menu selects one menu item according to the current request URI. The selected menu item can be highlighted.
+The RB-Menu handles one or more menu bars on your web pages. It supports *horizontally* or *vertically* oriented menus optionally showing *one level of sub menu items*. RB-Menu selects one menu item according to the current request URI. The selected menu item can be highlighted.
 
 The RB-Menu package allows you to setup the menu items and sub items independently from the visual appearance attributes. The loaded instance of the Rb_menu library class stores all these setup data and uses them as soon as menu rendering is requested - usually within a view class.
 
@@ -37,14 +37,14 @@ All files necessary for the RB Menu are here:
 
     - a **helper** (helpers/menu_helper.php) that configures the menu items for your web site. Please adapt this for your application.
 
-    - a **controller** (controllers/welcome.php) with RB-Menu support - its constructor loads the [i]url_helper[/i], the [i]menu_helper[/i], the [i]acl library[/i], and defines the [i]menu items[/i]. This file shows how to integrate RB Menu.
+    - a **controller** (controllers/welcome.php) with RB-Menu support - its constructor loads the *url_helper*, the *menu_helper*, the *acl library*, and defines the *menu items*. This file shows how to integrate RB Menu.
 
     - a page header **view** (views/pageheader.php) that renders the menu.  This file shows how to integrate RB Menu.
 
-  * For a detailed description of the methods of the [i]Rb_menu[/i] library class please refer to the inline documentation inside the file **libraries/Rb_menu.php**.
+  * For a detailed description of the methods of the *Rb_menu* library class please refer to the inline documentation inside the file **libraries/Rb_menu.php**.
 
-  * The archive also contains an example [i]RB-Menu configuration file[/i] (config/Rb_menu.php) that shows which values you can modify to adapt RB-Menu to your web application's visual appearance.
+  * The archive also contains an example *RB-Menu configuration file* (config/Rb_menu.php) that shows which values you can modify to adapt RB-Menu to your web application's visual appearance.
 
   * If you plan to use sub menu items, you need to load a **CodeIgniter Session** class since the name of the open parent menu item is stored in the session's user data. Please note, that the standard CodeIgniter Session needs a non-empty 'encryption_key' value (in config/config.php).
 
-  * Parent menu items are marked with a [i]small arrow icon[/i]. The associated image files are located in the [i]img[/i] directory of the archive. Feel free to choose other icons appropriate to your web design. The names of both icons for the selected and the unselected parent menu item can be configured in [i]config/Rb_menu.php[/i].
+  * Parent menu items are marked with a *small arrow icon*. The associated image files are located in the *img* directory of the archive. Feel free to choose other icons appropriate to your web design. The names of both icons for the selected and the unselected parent menu item can be configured in *config/Rb_menu.php*.

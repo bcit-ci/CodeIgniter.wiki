@@ -6,7 +6,7 @@
 
    All required CI files: [[File:OpenID-Library.zip]]
    PHP OpenID (Auth) package from: [url=http://www.openidenabled.com/php-openid/]http://www.openidenabled.com/php-openid/[/url] 
-   [i](extract & add 'Auth' folder to your libraries folder as OpenID-Library.zip is dependent on it.)[/i]
+   *(extract & add 'Auth' folder to your libraries folder as OpenID-Library.zip is dependent on it.)*
   ### Complete 'How To' get this working:
 
    [url=http://thinkmoult.com/2009/02/22/use-codeigniter-openid-library-to-integrate-openid/]http://thinkmoult.com/2009/02/22/use-codeigniter-openid-library-to-integrate-openid/[/url]
@@ -17,7 +17,7 @@
 
 
 ## Source:
- ([i]from [[File:OpenID-Library.zip]][/i])
+ (*from [[File:OpenID-Library.zip]]*)
 
 libraries/Openid.php
 ```php

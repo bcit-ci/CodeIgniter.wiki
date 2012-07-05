@@ -70,7 +70,7 @@ Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager
 
 **[url=https://www.mindzinger.com/]MindZinger[/url]** is mainly a question-answer site for students and tutors. Also it has a section that is pretty similar to hotornot.com, and a forum (based on phpbb2), etc. Registration is free. All created on top of a plain code igniter installation by [url=http://www.pengekcs.com]www.pengekcs.com[/url] - you can reach me on yahoo at pengekcs [at] yahoo [dot] com
 
-**[url=http://www.bambooinvoice.org/]BambooInvoice[/url]** is free open-source invoicing software intended for small businesses and independent contractors. [i]code is available[/i] Also see this [url=http://www.codeigniter.com/forums/viewthread/705/]forum thread[/url].
+**[url=http://www.bambooinvoice.org/]BambooInvoice[/url]** is free open-source invoicing software intended for small businesses and independent contractors. *code is available* Also see this [url=http://www.codeigniter.com/forums/viewthread/705/]forum thread[/url].
 
 **[url=http://www.motortopia.com/]Motortopia[/url]**. A motor enthusiast social networking site focused on peoples passion for motor vehicles. Site features Web 2.0 interface, cross-browser compatability, degradability, accessability and web standards compliance.
 

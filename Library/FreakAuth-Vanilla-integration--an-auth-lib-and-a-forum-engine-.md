@@ -49,7 +49,7 @@ $DatabaseColumns['User']['modified'] = 'modified';
 
 #### Other Needed Columns
 
-Now you have to add all of the fields from the Vanilla User table, that your [i]fa_user[/i] table doesn't already have.
+Now you have to add all of the fields from the Vanilla User table, that your *fa_user* table doesn't already have.
 VANILLA (LUM_User)
 ```php
 +-------------------------------+---------------+------+-----+---------------------+---------------+

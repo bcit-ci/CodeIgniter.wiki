@@ -46,10 +46,10 @@ http://localhost/ajaxapp/module/file
  
 And will put the $CI->router->format to the specific  format. The formats I care in this example:
 [u]
-[i]json[/i]
-[i]js[/i]
-[i]xml[/i]
-[i]pdf[/i]
+*json*
+*js*
+*xml*
+*pdf*
 [/u]
  
 So we could decide to show the wanted output like for example return a json outoput or a table made in html, like this:
