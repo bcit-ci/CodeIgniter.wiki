@@ -1,8 +1,8 @@
 Country codes are defined by the International Standard [ISO 3166-1-alpha-2]("http://en.wikipedia.org/wiki/Iso_3166").  When writing an application that has to recognise and handle different countries, it's handy to have a drop-down helper for users to nominate a country.
 
 There are two useful components on this page:
- **o** - the country code array (which you can easily use for your own applications) and
- **o** - a helper to generates the HTML for a drop-down box, and takes a few parameters.
+**o** - the country code array (which you can easily use for your own applications) and
+**o** - a helper to generates the HTML for a drop-down box, and takes a few parameters.
 
 **Watermark Studios** originally published a country code array in [thread 141781]("http://codeigniter.com/forums/viewthread/141781/") on 2010-01-17:
 
@@ -272,6 +272,7 @@ function  country_dropdown ( $name="country", $top_countries=array(), $selection
         }
 
     if(!empty($top_countries))  {
+		$html .= "<optgroup label='Top Countries'>";
         foreach($top_countries as $value)  {
             if(array_key_exists($value, $countries))  {
                 if($value === $top_selection)  {
@@ -281,10 +282,11 @@ function  country_dropdown ( $name="country", $top_countries=array(), $selection
                 $selected = NULL;
                 }
             }
-        $html .= "<option>----------</option>";
+        $html .= "</optgroup>";
         }
 
     if($show_all)  {
+		$html .= "<optgroup label='All Countries'>";
         foreach($countries as $key => $country)  {
             if($key === $all_selection)  {
                 $selected = "SELECTED";
@@ -292,6 +294,7 @@ function  country_dropdown ( $name="country", $top_countries=array(), $selection
             $html .= "<option value='{$key}' {$selected}>{$country}</option>";
             $selected = NULL;
             }
+		$html .= "</optgroup>";
         }
 
     $html .= "</select>";
