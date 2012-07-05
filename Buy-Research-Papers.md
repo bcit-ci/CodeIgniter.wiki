@@ -1,1 +1,0 @@
-Buy <a href="http://www.professays.com/">essay help</a> Online you can buy custom-written research papers that are qualitative, economical and delivered within your timeline.<a href="http://www.hqessays.com/">buy essay</a> papers
