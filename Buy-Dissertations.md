@@ -1,1 +1,0 @@
-At Buy <a href="http://www.buy-dissertations.com">Dissertations</a> you can buy custom-written dissertations that are qualitative, economical and delivered within your timeline!
