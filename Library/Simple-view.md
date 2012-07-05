@@ -1,6 +1,6 @@
 [[Category:Library::Community]] | [[Category:Library::Template Engine]]
 
-[color=red]**(abandoned code)**[/color]
+**(abandoned code)**
 
 ### Introduction
 

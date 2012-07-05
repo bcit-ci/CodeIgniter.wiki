@@ -1,4 +1,4 @@
-[color=red]**Redux Auth has been discontinued but a fork has picked up the torch going by the name [url=/wiki/Ion_Auth_-_Lightweight_Auth_System/]Ion Auth[/url].**[/color]
+**Redux Auth has been discontinued but a fork has picked up the torch going by the name [url=/wiki/Ion_Auth_-_Lightweight_Auth_System/]Ion Auth[/url].**
 
 Redux Authentication is a great CodeIgniter Auth library. It's light, easy to use and fully featured. It's a great choice for your new or existing project due to the power it gives to the developer.
 

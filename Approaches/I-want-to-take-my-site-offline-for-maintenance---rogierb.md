@@ -118,4 +118,4 @@ To put the site online again, change it back to: $config['is_offline'] = FALSE;
 
 Just edit the echo statement in the function show_site_offline(). This function is located in application/hooks/site_offline_hook.php
 
-*[color=purple]**Note to PHP4 users** This is build for PHP5, if you want to use this, then rename the contructor to "site_offline_hook". That should be all, but this is untested![/color]*
+***Note to PHP4 users** This is build for PHP5, if you want to use this, then rename the contructor to "site_offline_hook". That should be all, but this is untested!*

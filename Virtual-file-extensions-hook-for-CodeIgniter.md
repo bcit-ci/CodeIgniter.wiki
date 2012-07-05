@@ -75,4 +75,4 @@ $this-load->view('generic_tables',$data);  //The html standard output (.php arch
  
 This is a example of a functionality that’s could be request by ajax or by a normal request(html). Not all  functions could need  this issue, only use it when you have different ways to output this; for example some function will have the case 'xml': instruction for "based xml Ajax call" or for a regular  RSS and the arguments defines the rest.
 Thanks to anybody who reads this article, I hope it would be useful for you. I will thanks feedback to [email=eliecerhdz@gmail.com]me[/email].
-Greetings,(**[color=red]EliuX[/color]**)
+Greetings,(**EliuX**)

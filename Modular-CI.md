@@ -47,4 +47,4 @@ Alternatively, you can download the latest version directly [url=http://bitbucke
 See this [url=http://codeigniter.com/forums/viewthread/164350/]forum thread[/url].
 
 
-[color=red]**Developed by WanWizard**[/color]
+**Developed by WanWizard**

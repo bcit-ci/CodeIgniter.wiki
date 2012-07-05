@@ -18,7 +18,7 @@ Co-Author:    Pat Andrew  ( [url]http://patandrew.com[/url] )
 [b]
 ----------------------------------------------------------------------
 --
---  [color=red]UPDATE![/color]
+--  UPDATE!
 --  Cookie user authentication has been fixed.   5/2/2009
 --
 ----------------------------------------------------------------------[/b]

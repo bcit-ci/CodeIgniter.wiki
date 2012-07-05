@@ -33,4 +33,4 @@ echo "var $key_name='$key_value';\n";
 So in your view file you could put:
 [removed][removed] and keep the HTML code optimized and clean, and this fake script file adapts to the server configuration because is in fact a server script. It's very useful to those like me who develops application with javascript libraries like ExtJS, JQuery, Dojo and his friends ;)…
 Thanks to anybody who reads this article, I hope it would be useful for you. I will thanks feedback to [email=eliecerhdz@gmail.com]me[/email].
-Greetings, Eliecer (**[color=red]EliuX[/color]**) Hdz. Garbey.
+Greetings, Eliecer (**EliuX**) Hdz. Garbey.

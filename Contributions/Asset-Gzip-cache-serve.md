@@ -18,7 +18,7 @@ The only area you need to change is the settings area at the beginning of the  c
 
 set for true to output all the settings instead of the asset
 
-Hence the name [color=red]debug[/color]
+Hence the name debug
 ```php
     var $headers = array();
     var $target_file = array();

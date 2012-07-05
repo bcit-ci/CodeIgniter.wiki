@@ -2,7 +2,7 @@ Removing index.php in codeigniter xampp for windows
 
 
 
-[color=green]*****STEP 1:**Create .htaccess using command prompt[/color]
+*****STEP 1:**Create .htaccess using command prompt
 
 To create .htaccess file in windows:
 
@@ -49,7 +49,7 @@ C:\xampp\htdocs\site_folder copy con .htaccess
 5.) Type the following code
 
 [quote]
-[color=blue]
+
 ```php
 
 RewriteEngine On
@@ -69,29 +69,29 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)$ index.php/$1 [PT,L]
 
 ```
-[/color]
+
 [/quote]
 
-[color=red]
-NOTE: RewriteBase must be set to the folder or directory in which you place your CI folder [/color]
+
+NOTE: RewriteBase must be set to the folder or directory in which you place your CI folder 
 
 
 [quote]
-[color=purple]If your URL is www.example.com/
+If your URL is www.example.com/
 then use 
 [b] RewriteBase / 
 [/b]
-[/color]
-[color=purple]
+
+
 If your URL is www.example.com/site_folder/
 then use
 [b] RewriteBase /site_folder/ 
 [/b]
-[/color]
+
 [/quote]
 
 6.) After typing the code above type 
-** [color=blue] [ctrl]+Z [/color] **
+**  [ctrl]+Z  **
 
 ^Z will appear on the cmd line
  
@@ -103,7 +103,7 @@ then use
 
 
 
-[color=green] ** ***STEP 2: ** Configure mod_rewrite in httpd.conf [/color]
+ ** ***STEP 2: ** Configure mod_rewrite in httpd.conf 
 
 1.) Locate your httpd.conf
 
@@ -125,7 +125,7 @@ LoadModule rewrite_module modules/mod_rewrite.so
 ```
 4.) Save Changes.
 
-[color=green] ** ***STEP 3: ** Configure config in you site_folder (codeigniter) folder[/color]
+ ** ***STEP 3: ** Configure config in you site_folder (codeigniter) folder
 
 1.) Locate your config.php
 

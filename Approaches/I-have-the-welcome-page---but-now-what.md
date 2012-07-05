@@ -7,7 +7,7 @@
 
 You've got the base system installed - you can see the Welcome to CodeIgniter page on your browser, but now you're a bit stuck.
 
-What are you meant to do next?  [color=grey]*(Well, obviously you're meant to code your masterpiece, but you know what I mean.)*[/color]
+What are you meant to do next?  *(Well, obviously you're meant to code your masterpiece, but you know what I mean.)*
 
 You want to know the kinds of things that long-time CodeIgniter users set up on all their new installs.  These are the add-ons, the changes they make to config files and directory layouts.
 
@@ -38,8 +38,8 @@ Things you can expect to learn in here:
 
 
 
-[color=purple]**Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?[/color]
+**Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?
 
 
 
-**[color=grey]*We probably *don't* want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.[/color]***
+***We probably *don't* want to automatically insert category/subcategory listing here - as it'd be nice for each of us to summarise / differentiate our approach - git .v. svn , netbeans .v. eclipse , phpdoc .v. whatever others user, etc.***

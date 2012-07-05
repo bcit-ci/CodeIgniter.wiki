@@ -6,12 +6,12 @@ define('PROGRESS', 'less work for myself :)');
 
 ```
 
-* [color=red]Get Everything Everywhere[/color]: No more get_instance() for use CI inside model, library, helper, or view
-* [color=red]Lazy-load support[/color]: No more $this->load->something(). Resources automatically loads (only first time, only if needed)
-* [color=red]100% Back\Forward CI Compatibility[/color]: All the logic work delegated to standard CI Core
-* [color=red]More concise syntax[/color]: Faster code typing style, better read style that make more sense. Bye bye $this->
-* [color=red]Non-obtrusive[/color]: If you wish, you can switch syntax modes, or even use them both. No refactor needed for "pre-plugin" code 
-* [color=red]No core hacking is required[/color]: Simply download and load it just like any other plugin.
+* Get Everything Everywhere: No more get_instance() for use CI inside model, library, helper, or view
+* Lazy-load support: No more $this->load->something(). Resources automatically loads (only first time, only if needed)
+* 100% Back\Forward CI Compatibility: All the logic work delegated to standard CI Core
+* More concise syntax: Faster code typing style, better read style that make more sense. Bye bye $this->
+* Non-obtrusive: If you wish, you can switch syntax modes, or even use them both. No refactor needed for "pre-plugin" code 
+* No core hacking is required: Simply download and load it just like any other plugin.
 
 ### Download\Userguide:
 

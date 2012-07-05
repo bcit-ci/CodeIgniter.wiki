@@ -1,4 +1,4 @@
-[color=red]Sentry is not compatible with CodeIgniter 1.5+.[/color] See [url]http://codeigniter.com/forums/viewthread/45791/P75/[/url] for discussion. This page exists for historical purposes only.
+Sentry is not compatible with CodeIgniter 1.5+. See [url]http://codeigniter.com/forums/viewthread/45791/P75/[/url] for discussion. This page exists for historical purposes only.
 
 
 

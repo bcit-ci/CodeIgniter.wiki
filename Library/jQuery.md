@@ -1,6 +1,6 @@
 [[Category:Library::External]] | [[Category:Library::jQuery]]
 
-[color=red]**WARNING**: THIS PAGE IS OUT OF DATE. The example provided doesn't work because the author's site no longer contains all of the content. The library may work, but you'll have to spend some time to test it yourself.[/color] 
+**WARNING**: THIS PAGE IS OUT OF DATE. The example provided doesn't work because the author's site no longer contains all of the content. The library may work, but you'll have to spend some time to test it yourself. 
 ### Introduction
 
 For all my fancy Web 2.0 stuff I use [url=http://www.jquery.com]jQuery[/url]. It's lean, it's easy, it's fast and it's fun. Anyway, to speed up production I put some stuff into a jQuery class. It's far from complete, probably has bugs, error handling broke but I'll post it anyway. Knowledge of jQuery is necessary to work with it, it might be helpful for some. Using [url=http://www.visualjquery.com/index.xml]VisualjQuery[/url] is very much recommended, the jquery API is on it.

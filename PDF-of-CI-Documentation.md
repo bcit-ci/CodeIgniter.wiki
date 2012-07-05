@@ -4,17 +4,17 @@
   
 [url=http://www.pixelsandcode.net/downloads]http://www.pixelsandcode.net/downloads[/url]
   
-[color=red]NOTE: This PDF is strictly for CI 1.6.1.[/color]
+NOTE: This PDF is strictly for CI 1.6.1.
 
-[color=green]**UPDATED: The file has been restored, and the link corrected above.**[/color]
+**UPDATED: The file has been restored, and the link corrected above.**
 
 
-[color=red]Here is a PDF for CI 1.7.[/color]
+Here is a PDF for CI 1.7.
 (The topics are alphabeticaly ordered.)
 [url=http://juliendesrosiers.ca/share/CodeIgniter_1_7_manual.pdf]http://juliendesrosiers.ca/share/CodeIgniter_1_7_manual.pdf[/url]
 
 
-[color=red]NEW: Alternative PDF manual for CI 1.7[/color]
+NEW: Alternative PDF manual for CI 1.7
 Differences between this and the version above:
 - Less pages because it doesn't have white pages and the context menu is not expanded on every page (252 versus 285)
 - PDF bookmarks

@@ -5,7 +5,7 @@
 Hello Everyone,
 I've been working with CI for 3 months now and as soon as I built my first project, I noticed that something was missing: A backend generator. So I started working on one for my own project then I noticed that it was generic enough and flexible enough to reworked as a bunch of libraries working together. Then while browsing the forums, I kept seeing requests from people who need a way to generate a backend for themselves, or their clients. After seeing how my client reacted to the system, I decided to release the system and share it with everyone, so, here goes:
 
-**[size=4][color=blue]Current Release: 1.2.1[/color][/size]**
+**[size=4]Current Release: 1.2.1[/size]**
 
 **IMPORTANT NOTE:** Please make sure you have the latest version, the previous versions had bugs which could possible present security holes.
 

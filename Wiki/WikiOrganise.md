@@ -1,5 +1,5 @@
 [[Category:Wiki]]
-[color=red]**We need to agree on the organization of the wiki, category names, and special subcategories.**[/color]
+**We need to agree on the organization of the wiki, category names, and special subcategories.**
 
 Don't hesitate to help out or join the [url=http://codeigniter.com/forums/viewthread/82044/]discussion[/url].
 
@@ -15,27 +15,27 @@ When this has been decided, you will need to choose a subcategory. It is prefera
 
 [strong]This is the general structure that the wiki should adhere to (including a few example subcategories and articles).[/strong]
 
-[color=#f93d00][size=5]Core[/size][/color]
+[size=5]Core[/size]
 .... Tips
 .... Intergration
 .... Help
-[color=#f93d00][size=5]Applications[/size][/color]
-.... [color=#f93d00][size=4]Invoicing[/size][/color]
+[size=5]Applications[/size]
+.... [size=4]Invoicing[/size]
 ........ [size=3]BambooInvoice[/size]
-[color=#f93d00][size=5]Libraries[/size][/color]
-.... [color=#f93d00][size=4]AJAX[/size][/color]
-.... [color=#f93d00][size=4]Authentication[/size][/color]
+[size=5]Libraries[/size]
+.... [size=4]AJAX[/size]
+.... [size=4]Authentication[/size]
 ........ [size=3]FreakAuth[/size]
 ........ [size=3]RA Auth[/size]
 ........ [size=3]Simplelogin[/size]
-.... [color=#f93d00][size=4]Caching[/size][/color]
-.... [color=#f93d00][size=4]Sessions[/size][/color]
-[color=#f93d00][size=5]Helpers[/size][/color]
-.... [color=#f93d00][size=4]Forms[/size][/color]
-[color=#f93d00][size=5]Configs[/size][/color]
-[color=#f93d00][size=5]Models[/size][/color]
-[color=#f93d00][size=5]Views[/size][/color]
-[color=#f93d00][size=5]Controllers[/size][/color]
+.... [size=4]Caching[/size]
+.... [size=4]Sessions[/size]
+[size=5]Helpers[/size]
+.... [size=4]Forms[/size]
+[size=5]Configs[/size]
+[size=5]Models[/size]
+[size=5]Views[/size]
+[size=5]Controllers[/size]
 
 ### Example
 

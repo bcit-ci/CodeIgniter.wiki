@@ -182,7 +182,7 @@ If we would include "destroyer_guitar.php" now instead of "main_template.php" or
 ```
 ... now isn't that just beautiful? :)
 
-**[color=red]CAUTION[/color]**
+**CAUTION**
 EVERY block within the inheritance hierarchy will be executed ONCE - whether its contents will be used or not.
 That means that if some base template block contains anything, it will always be executed, whether its output will be used or not.
 If this calculation would be too expensive, there is a function you can call to check if the current block's content is required or if it only will be overridden by the child templates anyways. Call block_rendering_neccessary() to find out if the block you're currently crafting will be rendered to avoid unneccessary computation. Like this:```php

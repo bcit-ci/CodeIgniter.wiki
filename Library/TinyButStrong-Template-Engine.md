@@ -116,7 +116,7 @@ class Tbswrapper{
 ```
 
 
-Besides tbswrapper.php, [color=green]tbs_class_php5.php[/color] (for PHP5) or [color=green]tbs_class_php4.php[/color] (for PHP4) must be present in **application/libraries/** folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
+Besides tbswrapper.php, tbs_class_php5.php (for PHP5) or tbs_class_php4.php (for PHP4) must be present in **application/libraries/** folder; also tbs_plugin_cache.php for caching presentation layer (it's different from CI caching system).
 
 ### Usage
 

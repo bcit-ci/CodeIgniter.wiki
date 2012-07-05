@@ -5,8 +5,8 @@ CodeIgniter users *tend* to use a SQL database for many of their projects.  Whil
 This page is where we should be able to point those people, and hopefully reduce the SQL noise in the forums.
 
 
-**[color=green]SQL FAQ : Table of Contents[/color]**
-[color=grey]*(Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)*[/color]
+**SQL FAQ : Table of Contents**
+*(Absent an automagic ToC feature in the CI-wiki, this is here for convenience only.  Do NOT assume all the SQL FAQ's that are described here are also in this ToC (people are lazy and often forget to update the ToC when they add a section to the main page).  So - please read through the whole page, and use Ctrl-F to to find key words, before posting to the forums.)*
 
 
 **Basic trouble-shooting**
@@ -205,7 +205,7 @@ $this->db->where('field_name BETWEEN ' . $lower_value. ' AND ' . $higher_value);
 
 ### How do I find out the ID of the row I just inserted?
 
-*[color=grey](Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)[/color]*
+*(Just so that people searching for this will be more likely to find it, we'll mention that this is comparable to the native PHP mysql_insert_id() function.)*
 
 This is covered in the [url="http://codeigniter.com/user_guide/database/helpers.html"]Query Helper Functions[/url] section of the CI User Guide - the function you're looking for is:
 ```php

@@ -4,16 +4,16 @@ This page will keep track of all Regex improvements. Once the code improvement h
 DO NOT EDIT SUBMITTED CODE. IF YOU THINK OF A BETTER IMPROVEMENT, MARK THE CURRENT CODE AS "NOT APPROVED" AND SUBMIT YOUR OWN.
 
 ****************************************************************************************************
-**[color=red]NOT ADDED[/color]** **system/helpers/string_helper.php - line 70**
+**NOT ADDED** **system/helpers/string_helper.php - line 70**
 ****************************************************************************************************
-**[color=green]SUGGESTED BY:[/color]** Geert De Deckere
+**SUGGESTED BY:** Geert De Deckere
 ****************************************************************************************************
-**[color=green]APPROVED BY:[/color]** 
+**APPROVED BY:** 
 ****************************************************************************************************
-**[color=red]NOT APPROVED BY:[/color]** 
+**NOT APPROVED BY:** 
 ****************************************************************************************************
 
-**[color=red]BEFORE:[/color]** 10000 iterations take about **0.0873 seconds**
+**BEFORE:** 10000 iterations take about **0.0873 seconds**
 ```php
 
 function reduce_double_slashes($str)
@@ -24,7 +24,7 @@ function reduce_double_slashes($str)
 ```
 
 
-**[color=green]AFTER:[/color]** 10000 iterations take about **0.0429 seconds**
+**AFTER:** 10000 iterations take about **0.0429 seconds**
 ```php
 
 function reduce_double_slashes($str)
@@ -40,15 +40,15 @@ function reduce_double_slashes($str)
 **Just copy and paste the template below to add your own addition.**
 
 ****************************************************************************************************
-**[color=red]NOT ADDED[/color]** **system/REPLACE/REPLACE.php - line ??**
+**NOT ADDED** **system/REPLACE/REPLACE.php - line ??**
 ****************************************************************************************************
-**[color=green]SUGGESTED BY:[/color]** 
+**SUGGESTED BY:** 
 ****************************************************************************************************
-**[color=green]APPROVED BY:[/color]** 
+**APPROVED BY:** 
 ****************************************************************************************************
-**[color=red]NOT APPROVED BY:[/color]** 
+**NOT APPROVED BY:** 
 ****************************************************************************************************
-**[color=red]BEFORE:[/color]**
+**BEFORE:**
 ```php
 
 //put the original code here
@@ -56,7 +56,7 @@ function reduce_double_slashes($str)
 ```
 
 
-**[color=green]AFTER:[/color]**
+**AFTER:**
 ```php
 
 //put the replaced code here

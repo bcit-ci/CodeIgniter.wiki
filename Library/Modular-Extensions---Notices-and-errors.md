@@ -3,7 +3,7 @@
 If you are new to the Modular Extensions HMVC library you might get some error-messages or notices that you don't understand. This page may provide some clues.
 
 **Modules output stops working after upgrade from 4.0**
-If your module seems to stop working after updating to latest 4.2.x version, check this and [color=red]remove the return[/color] first.
+If your module seems to stop working after updating to latest 4.2.x version, check this and remove the return first.
 ```php
 return $this->load->view('partial', $data)
 ```

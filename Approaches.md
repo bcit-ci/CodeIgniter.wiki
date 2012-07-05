@@ -1,6 +1,6 @@
 [[Category:Community]]
 
-**[color=green]Different approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.[/color]**
+**Different approaches to common problems - user-supplied methods of achieving a goal, where no 'official CodeIgniter' approach is provided or obvious.**
 
 
 ## Explanation
@@ -28,14 +28,14 @@ Here's the current list of approaches:
  **o**  [[How do I handle images and thumbnails]]
 
 Suggestions:
- **o**  [color=grey]Roll-your-own basic user authentication system - perhaps using thody's user-library as base[/color]
- **o**  [color=grey]Setting up a debugging suite - firebug, dump() helper function, others[/color]
+ **o**  Roll-your-own basic user authentication system - perhaps using thody's user-library as base
+ **o**  Setting up a debugging suite - firebug, dump() helper function, others
 
 
-[color=purple]**Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?[/color]
+**Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?
 
 
 
 
 
-[color=grey][i]Note: this page created 2009-08-23 by jedd, and is very much a work in progress.  The category/sub-category system of the wiki seems unnecessarily convoluted and difficult to revert changes to, plus I don't have a clear end-goal here - so I'm being especially cautious.[i][/color]
+[i]Note: this page created 2009-08-23 by jedd, and is very much a work in progress.  The category/sub-category system of the wiki seems unnecessarily convoluted and difficult to revert changes to, plus I don't have a clear end-goal here - so I'm being especially cautious.[i]

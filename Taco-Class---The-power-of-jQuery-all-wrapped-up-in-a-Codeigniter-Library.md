@@ -1,9 +1,9 @@
-[color=green][size=4]**The Taco class for codeigniter.** [/size][/color]
-[color=green]&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-[/color]
+[size=4]**The Taco class for codeigniter.** [/size]
+&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-
 You can see a demonstration of this libaray at http://findmeonthe.net/TACONITE/ 
 It has lots of examples.
-[color=green]&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-[/color]
-[size=3][color=blue]Updated to version:- 4.06[/color][/size]
+&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-
+[size=3]Updated to version:- 4.06[/size]
 
 What does this class do:
 
@@ -162,7 +162,7 @@ For this to work you need the [url=http://jquery.com]JQUERY [/url]library and th
 
 This example shows how you can easily manipulate the structure of the DOM. The markup is as follows.
 
-[color=red][size=3]In the view file[/size][/color]
+[size=3]In the view file[/size]
 
 ```php
 <div id="example1" style="background-color: #ffa; padding:10px; border:1px solid #ccc"> 
@@ -177,7 +177,7 @@ $('#MYBUTTON').click(function() {$.get('http://findmeonthe.net/TACONITE/index.ph
 
 ```
 
-[color=red][size=3]In the controller the php code[/size][/color]
+[size=3]In the controller the php code[/size]
 ```php
 
 function example1()
@@ -191,7 +191,7 @@ function example1()
 
 ```
 
-[color=red][size=3]The browser ouput is[/size][/color]
+[size=3]The browser ouput is[/size]
  ```php
 
  <div>This div will go BEFORE the example div.</div>

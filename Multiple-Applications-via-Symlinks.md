@@ -42,7 +42,7 @@ My situation is unique to me perhaps. I happen to own the box my sites are being
 
 **MY SOLUTION**
 
-[color=red]I found I was able to share a (parent) application folder (located outside each site's root) with a specific site's (local) application folder ... I did this by creating a series of symbolic links in each (local) application folder to represent the corresponding folders in my (parent) application folder ... [/color]
+I found I was able to share a (parent) application folder (located outside each site's root) with a specific site's (local) application folder ... I did this by creating a series of symbolic links in each (local) application folder to represent the corresponding folders in my (parent) application folder ... 
 
 I literally matched symbolic links to parent folders exactly ... EXCEPT for the (local) application's 'controllers' folder, which was really the meat of each website. 
 
@@ -244,6 +244,6 @@ class MySmarty extends Smarty{
 
 ```
 
-[color=red]I hope this is helpful for some, I appreciated having the forums as a resource to gather information from. CodeIgniter has a great community here. [/color]
+I hope this is helpful for some, I appreciated having the forums as a resource to gather information from. CodeIgniter has a great community here. 
 
 Peace. :)

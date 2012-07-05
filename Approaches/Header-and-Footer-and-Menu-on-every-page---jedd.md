@@ -19,7 +19,7 @@ I [url="http://codeigniter.com/user_guide/general/core_classes.html"]extend the 
 
 If you don't know what that means, then you should definitely read the [url="/wiki/MY_Controller"]MY_Controller[/url] wiki page first - it explains the concept in lurid detail.
 
-Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the **load->view('view', $data, [color=red]TRUE[/color])** feature - described in detail at the [url="http://codeigniter.com/user_guide/general/views.html"]very bottom of the Views[/url] page in the CI User Guide.
+Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the **load->view('view', $data, TRUE)** feature - described in detail at the [url="http://codeigniter.com/user_guide/general/views.html"]very bottom of the Views[/url] page in the CI User Guide.
 
 These view outputs are stored into variables within the **$this->data** array.  The primary view file then just displays these data using simple echo statements.
   
@@ -29,7 +29,7 @@ These view outputs are stored into variables within the **$this->data** array.  
 
 Let's work backwards from the end result - I think this will make more sense.
 
-This is roughly what my [color=green]**primary view file &#40;default.php&#41;**[/color] looks like.  Note that this is what **all** my pages are rendered through.
+This is roughly what my **primary view file &#40;default.php&#41;** looks like.  Note that this is what **all** my pages are rendered through.
 
 ```php
 
@@ -107,7 +107,7 @@ Now let's look at what goes into one of those view snippets that I'm echo'ing th
 
 
 
-In [color=green]**MY_Controller**[/color] I have the following code:
+In **MY_Controller** I have the following code:
 ```php
 
 $tmp_data['menu_data'] = $this->_generate_menu_data();
@@ -140,7 +140,7 @@ The hint is in the code above - in my **primary view** file, where I do this:
 
 So, in each of my normal Controllers, my logic is heading towards the generation of a **$this->data['main_content_view']** variable, which is then passed out to the primary view, and it gets displayed just like the other prepared data.
 
-Here's a *very basic* example from one of my  [color=green]**Controller's index methods**[/color] that I haven't worked out what I want to do in yet - it's a place-holder, in other words, but demonstrates the situation nicely enough:
+Here's a *very basic* example from one of my  **Controller's index methods** that I haven't worked out what I want to do in yet - it's a place-holder, in other words, but demonstrates the situation nicely enough:
 
 ```php
 
@@ -157,7 +157,7 @@ Of course, in some of my more complex methods I'm actually building up my **$dis
 
 **Additional material:**
 
-For the sake of completeness I'll show you now my private  [color=green]**MY_Controller functions**[/color] to generate my menu data - though it's perhaps not hugely germane to this subject, it does show how you can generate subtly different information on each page load, depending on certain conditions.
+For the sake of completeness I'll show you now my private  **MY_Controller functions** to generate my menu data - though it's perhaps not hugely germane to this subject, it does show how you can generate subtly different information on each page load, depending on certain conditions.
 
 ```php
 

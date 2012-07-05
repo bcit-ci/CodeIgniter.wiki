@@ -1,5 +1,5 @@
 <br />
-[size=6][color=#F93D00]→ IMPORTANT! DON'T USE THIS[/color][/size]
+[size=6]→ IMPORTANT! DON'T USE THIS[/size]
 <br />
 
 This code is from June 2009. It is as of now (December 2011) untested and unmantained.
@@ -10,7 +10,7 @@ I recommend using a simpler solution that doesn't imply hacking any core file:
 [url=http://codeigniter.com/forums/viewthread/205469/]http://codeigniter.com/forums/viewthread/205469/[/url]
 
 <br />
-[size=6][color=#F93D00]Description[/color][/size]
+[size=6]Description[/size]
 <br />
 
 The aim of this library is to allow a simple (simplistic!) way of storing Validation Callbacks into Models. With minimal modifications to the Form validation library and resembling as much as possible the CI conventions for validation rules.
@@ -21,7 +21,7 @@ If no model is specified, it is assumed that the callback resides in the request
 
 
 
-[size=6][color=#F93D00]Example[/color][/size]
+[size=6]Example[/size]
 
 
 
@@ -59,7 +59,7 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 
 
 
-[size=6][color=#F93D00]Installation[/color][/size]
+[size=6]Installation[/size]
 
 
 1. [url=http://bit.ly/codeigniter-simple-callbacks-into-models]Download the latest version[/url]
@@ -67,7 +67,7 @@ $this->form_validation->set_rules('authcode', 'Authorization Code', 'callback__v
 
 
 
-[size=6][color=#F93D00]Source[/color][/size]
+[size=6]Source[/size]
 
 
 
@@ -171,7 +171,7 @@ if ($callback === TRUE)
 
 
 
-[size=6][color=#F93D00]Resources[/color][/size]
+[size=6]Resources[/size]
 
 
 

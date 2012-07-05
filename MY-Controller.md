@@ -1,6 +1,6 @@
-[color=green]This page describes a standard feature of the CodeIgniter framework - the ability to extend core libraries.  It concerns itself with extending **Controller** only - as this is the most common application of this feature - but the concepts shown here also apply to the other core libraries.[/color]
+This page describes a standard feature of the CodeIgniter framework - the ability to extend core libraries.  It concerns itself with extending **Controller** only - as this is the most common application of this feature - but the concepts shown here also apply to the other core libraries.
 
-[color=green]Take care - these instructions are for CodeIgniter **1.7.x** - the **2.x** release sees MY_ class extenders relocated to app/core - see the relevant documentation for 2.x.  CI 2.x controllers also extend CI_Controller instead of just Controller.[/color]
+Take care - these instructions are for CodeIgniter **1.7.x** - the **2.x** release sees MY_ class extenders relocated to app/core - see the relevant documentation for 2.x.  CI 2.x controllers also extend CI_Controller instead of just Controller.
 
 
 [h2]

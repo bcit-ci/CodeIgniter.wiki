@@ -1,6 +1,6 @@
-[size=5][color=blue]Managing Multiple Applications[/color][/size]
+[size=5]Managing Multiple Applications[/size]
 
-CodeIgniter is distributed with one application in mind, but is ready to accommodate multiple applications on a given site. However, because the [color=blue]/application/[/color] folder is inside of the [color=blue]/system/[/color] folder, this leads some to think you need to have multiple installations of the system files. Let's look at how this can be done.
+CodeIgniter is distributed with one application in mind, but is ready to accommodate multiple applications on a given site. However, because the /application/ folder is inside of the /system/ folder, this leads some to think you need to have multiple installations of the system files. Let's look at how this can be done.
 
 Support for multiple applications is simply a matter of:
 [b]
@@ -25,11 +25,11 @@ For the following examples, we'll create two applications.
 1. a **frontend** application (public site)
 2. a **backend** application (admin site)
 
-[size=4][color=red]Method #1 - Application Subfolders[/color][/size]
+[size=4]Method #1 - Application Subfolders[/size]
 
-Inside the [color=blue]/system/[/color] folder lives the [color=blue]/application/[/color], by default. The User Guide describes a technique for having multiple applications by following this process.
+Inside the /system/ folder lives the /application/, by default. The User Guide describes a technique for having multiple applications by following this process.
 
-Duplicate the contents of your [color=blue]/application/[/color] folder, and put the copies into separate subfolders, so you may end up with this layout:
+Duplicate the contents of your /application/ folder, and put the copies into separate subfolders, so you may end up with this layout:
 ```php
 
 /system/application/
@@ -38,15 +38,15 @@ Duplicate the contents of your [color=blue]/application/[/color] folder, and put
 
 ```
 
-You would need one index.php file per application, and you would simply update the [color=blue]$application_folder[/color] variable in each to point to the respective folder.
+You would need one index.php file per application, and you would simply update the $application_folder variable in each to point to the respective folder.
 
-The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. According to the [url=http://www.bestessays.ca/][color=black]term paper[/color][/url] written, you can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
+The disadvantage of this approach is that your applications are still inside of the system folder, so upgrading must be done carefully. According to the [url=http://www.bestessays.ca/]term paper[/url] written, you can't just drop a new version of CodeIgniter into your system folder because you risk overwriting the application folder (which contains your two applications).
 
 A better way would be to move the applications out of the system folder.
 
-[size=4][color=red]Method #2 - Separate Application Folders[/color][/size]
+[size=4]Method #2 - Separate Application Folders[/size]
 
-This method involves changing the default layout of the files by moving the [color=blue]/application/[/color] folder **out** of the [color=blue]/system/[/color] folder.
+This method involves changing the default layout of the files by moving the /application/ folder **out** of the /system/ folder.
 
 We still need to duplicate the application folder.
 
@@ -70,7 +70,7 @@ or like this:
 
 So long as you update your index.php files to map to the correct folders, everything will continue to work correctly.
 
-[size=4][color=red]Accessing The Application[/color][/size]
+[size=4]Accessing The Application[/size]
 ```php
 
 /frontend/
@@ -81,7 +81,7 @@ backend.php
 
 ```
 
-Both [color=blue]frontend.php[/color] & [color=blue]backend.php[/color] are duplicate of the [color=blue]index.php[/color], where you'll need to update the [color=blue]$application_folder[/color] in each file pointed to the corresponding folder
+Both frontend.php & backend.php are duplicate of the index.php, where you'll need to update the $application_folder in each file pointed to the corresponding folder
 
 and your url to access each application will be
 ```php
@@ -92,7 +92,7 @@ http://domain.com/backend.php
 ```
 
 
-[size=4][color=red]Review & Some Final Thoughts[/color][/size]
+[size=4]Review & Some Final Thoughts[/size]
 Now you know how to:
 - create multiple application folders
 - rearrange the folders without breaking the framework
@@ -102,7 +102,7 @@ There are some final points I'd like to include, which I hope will help to solid
 
 CodeIgniter suggests putting the files into the webroot of your website, because that covers the widest range of web servers in use today. However, many servers have the webroot as a subfolder of the account folder. This lets you store files outside the webroot, primarily for added security. Those files won't be accessible through a web browser, but they will be accessible to your PHP code.
 
-Therefore, you can technically move your entire [color=blue]/system/[/color] and [color=blue]/application/[/color] folders out of the webroot, while leaving the [color=blue]index.php[/color] file in the webroot (obviously). You just need to adjust the settings in the index file to map correctly and you're all set.
+Therefore, you can technically move your entire /system/ and /application/ folders out of the webroot, while leaving the index.php file in the webroot (obviously). You just need to adjust the settings in the index file to map correctly and you're all set.
 ```php
 
 /application/
@@ -113,7 +113,7 @@ Therefore, you can technically move your entire [color=blue]/system/[/color] and
     index.php
 
 ```
-Another step that I take is keeping the CodeIgniter_x.x.x folder as part of my layout, so I always know which version I have installed. Instead of just [color=blue]/system/[/color], I instead use [color=blue]CodeIgniter_x.x.x/system/[/color], as shown here:
+Another step that I take is keeping the CodeIgniter_x.x.x folder as part of my layout, so I always know which version I have installed. Instead of just /system/, I instead use CodeIgniter_x.x.x/system/, as shown here:
 ```php
 
 /CodeIgniter_x.x.x/

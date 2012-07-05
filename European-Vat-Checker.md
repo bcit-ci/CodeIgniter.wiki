@@ -1,6 +1,6 @@
-[color=gray]**@description:**[/color] Vat number ID validation for Europe, it can validate with regex acording to this: http://ec.europa.eu/taxation_customs/vies/faqvies.do and also using their online database http://ec.europa.eu/taxation_customs/vies/
+**@description:** Vat number ID validation for Europe, it can validate with regex acording to this: http://ec.europa.eu/taxation_customs/vies/faqvies.do and also using their online database http://ec.europa.eu/taxation_customs/vies/
 
-[color=gray]**@depends on:**[/color] http://codeigniter.com/wiki/Curl_library/
+**@depends on:** http://codeigniter.com/wiki/Curl_library/
 
 **Config:**
 ```php

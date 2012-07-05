@@ -1,6 +1,6 @@
 (Now with **_iterated** support)
 
-**[color=red]ATTENTION:[/color]** this extension is third-party, so don't bother Phill with questions about it.
+**ATTENTION:** this extension is third-party, so don't bother Phill with questions about it.
 
 Features are:
 
@@ -22,7 +22,7 @@ Docs are included in [url=http://codeigniter.com/wiki/File:dmz_htmltable_0_1_1.z
 
 **Installation:** To make HTML Table available, copy application folder’s content from distrib into your application folder. 
 
-**[color=red]WARNING![/color]**
+**WARNING!**
      If you have your own MY_html_helper, be careful not to rewrite it with same file from this distrib, just append your own with it’s content. 
 
 MY_html_helper contains one single function wrap() that makes output of optional parts of page more convinient. It’s used in table templates.

@@ -39,4 +39,4 @@ Enjoy ^_^
 
 Thanks... 
 
-**[color=black]dezafu[/color].[color=red]redline[/color]**
+**dezafu.redline**

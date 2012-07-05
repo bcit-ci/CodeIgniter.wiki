@@ -27,11 +27,11 @@ Broadly speaking there are a handful of approaches to this challenge:
  **o**  [[Header and Footer and Menu on every page - BrianDHall | BrianDHall's take]] - (*summary yet to be provided*)
  **o**  [url=http://maestric.com/en/doc/php/codeigniter_template] Jérôme Jaglale's take (off-site)[/url]  Summary - most simple template library
  **o**  [[Chuck Son's take | Chuck Son's take]] - Hooks
- **o** [[{Your CI login-name goes here}'s take?]] - summary of your approach goes here - [color=grey]COPY-THIS-LINE-WHEN-ADDING-YOURS[/color]
+ **o** [[{Your CI login-name goes here}'s take?]] - summary of your approach goes here - COPY-THIS-LINE-WHEN-ADDING-YOURS
 
 
 
-*[color=purple]**Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?[/color]*
+***Note to would-be contributors** - it'd be just fantastic if you'd spend the time sharing your approaches with the world, but please resist the temptation to provide a link to another site.  First, sites come and go, and dead links are a real pain in the proverbial.  Second, off-site material doesn't get discovered by searches within the wiki.  Third, the world has enough web pages that are 'lists of links' - we don't need to add to the collection.  And finally - the whole idea of this collection of Approaches is so that users can see what **you** do - so can you please put your name on anything you contribute, so people can PM you if they want to clarify something?*
 
 
-***[color=grey]Need to automatically insert category/subcategory listing here somehow, later - for the moment I'll handcode in the first couple of links[/color]***
+***Need to automatically insert category/subcategory listing here somehow, later - for the moment I'll handcode in the first couple of links***
