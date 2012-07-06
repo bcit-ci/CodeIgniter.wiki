@@ -78,6 +78,15 @@ You can contribute to your own language. This way everybody can download the lat
 
     When you send a contribute request, send the languages you want to edit.
 
+### Language Pack Repositories
+
+FRENCH [ci-french-language-set](https://github.com/tomcode/ci-french-language-set) (tomcode)
+Github repo with versions 1.6.1 up to current 2.1.2  
+
+GERMAN [ci-german-language-set](https://github.com/tomcode/ci-german-language-set) (tomcode)
+Github repo with versions 1.6.1 up to current 2.1.2  
+
+
 ### Version Language packs
 
 
