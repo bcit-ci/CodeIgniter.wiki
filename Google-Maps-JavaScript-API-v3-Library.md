@@ -58,3 +58,6 @@ Google Maps JavaScript API v3 Library allows you to generate Google map on your 
 **icon ->** Marker icon image path.
 
 **markers ->** Any number of markers as an array array('Marker Title' => 'latitude,longitude');
+
+## Download Library
+* [Version 1.01](http://cdn.mozzat.net/downloads/ci/google-maps/google-map-v1.01.zip)
