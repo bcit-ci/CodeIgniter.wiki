@@ -37,9 +37,17 @@ Google Maps JavaScript API v3 Library allows you to generate Google map on your 
 
 **sensor ->** The sensor parameter of the URL must be included, and indicates whether this application uses a sensor (such as a GPS locator) to determine the user's location. _true or false_
 
-**div_id ->** div tag id > <div id="value"> your map </div>
+**div_id ->** div tag id
 
-**div_class ->** div tag class > <div class="value"> your map </div>
+> <.div id="value"> 
+>      // your map 
+> </.div>
+
+**div_class ->** div tag class
+  
+> <.div class="value"> 
+>      // your map 
+> </.div>
 
 **zoom ->** The initial resolution at which to display the map is set by the zoom property, where zoom 0 corresponds to a map of the Earth fully zoomed out, and higher zoom levels zoom in at a higher resolution.
 
