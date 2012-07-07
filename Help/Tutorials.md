@@ -5,6 +5,7 @@
 
 #### Video tutorials on external sites
 
+* [Beginners Guide to Codeigniter](http://tutorialcodeigniter.com/)
 * [Derek Allard's Tutorial using AJAX, Scriptaculous, and Models](http://video.derekallard.com/)
 * [Elliot Haughin's 1st screencast: Basic Pages Module & App Structure](http://www.filepanda.com/get/pelzttpw/) (See also: [his blog post](http://www.haughin.com/2007/03/23/codeigniter-screencast-1-basic-pages-module-app-structure/) and [CI forum thread](http://codeigniter.com/forums/viewthread/49148/))
 * [Elliot Haughin's 2nd screencast: Dynamic Routing, Models and Page Navigation](http://www.filepanda.com/get/gdvfyee3/) (See also: [his blog post](http://www.haughin.com/2007/03/28/codeigniter-screencast-2-dynamic-routing-models-and-page-navigation/) and [CI forum thread](http://codeigniter.com/forums/viewthread/49489/))
