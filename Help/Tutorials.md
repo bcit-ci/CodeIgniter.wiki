@@ -11,6 +11,7 @@
 * [Elliot Haughin's 2nd screencast: Dynamic Routing, Models and Page Navigation](http://www.filepanda.com/get/gdvfyee3/) (See also: [his blog post](http://www.haughin.com/2007/03/28/codeigniter-screencast-2-dynamic-routing-models-and-page-navigation/) and [CI forum thread](http://codeigniter.com/forums/viewthread/49489/))
 * [Elliot Haughin's Screencast Page](http://www.haughin.com/screencasts/) Includes four CodeIgniter Quick Time movies.
 * [Michael Wales' Ignited: The Screencast](http://www.revver.com/video/366983/ignited-the-screencast-configuration/) - Episode 1: Configuration
+* [Video Course on Codeigniter](http://www.udemy.com/codeigniter-learn-it-correct/)
 
 #### Written tutorials
 
