@@ -52,6 +52,9 @@ The PHP Code generator generates PHP code for using with Codeigniter framework. 
 **[PliantCMS](http://www.pliantcms.com/)**
 Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager and seo specialist.
 
+**[eShilling](http://www.eshilling.com/)**
+Bridging the gap between Mobile money transactions and online payments via PayPal.
+
 **[Osmek](http://osmek.com)** A new kind of CMS, built in the cloud so your content is available where and how you need it. It's a beautiful interface for creating content, and a powerful set of APIs for retrieving it.
 
 **[EscroWizard](http://www.escrowizard.com)** Escrow and Title Insurance quote issuing system, intended for small to medium sized escrow companies and title companies.
