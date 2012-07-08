@@ -50,7 +50,7 @@ This library overwrites normal native sassion functions too save user data direc
 ### **Extras**
 ***
 
-* **Write and Access session data from database: **
+* **Write and Access session data from database:**
  ```php
 $_SESSION['Data'] = 'Value'; // Access, same as $this->session->userdata('Data');
 $_SESSION['Data];  // Write, same as $this->session->set_userdata('Data', 'Value');
@@ -142,8 +142,10 @@ $config['cookie_path'] = '/';
 
 If any issues, mistakes or bugs report them on BitBucket ... 
 
+##  Download
+***
 
-
+[Download](https://bitbucket.org/Molchy/ndb-session-class-for-codeigniter/downloads)
 
 ***
 
