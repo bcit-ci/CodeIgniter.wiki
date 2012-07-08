@@ -1,13 +1,13 @@
-= NDB Session Class for CodeIgniter (Version 2.1)=
- ---- 
-Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. \\
+# NDB Session Class for CodeIgniter (Version 2.1)
+***
+
+Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. 
 Saving user session data into database is more secure on any type of hosting (Shared ... ). \\
 This library overwrites normal native sassion functions too save user data directly into database and gives us some extra functions over CI Session.
-\\
-\\
-== Overview ==
- ---- 
-\\
+
+
+## Overview
+***
 * Is based on Native Session but has database functionality built in.
 * Compatible with CodeIgniter 1.7 +.
 * Drop-in replacement for CI’s Session library.
@@ -15,36 +15,41 @@ This library overwrites normal native sassion functions too save user data direc
 * When using with a database, only the session_id is stored in a cookie. Any other data is stored in the database (Nativly would be stored to server /tmp ).
 * Tested IE6, IE7, IE8, IE9, Firefox 4, Chrome
 * PHP5+
-\\
-\\
-== Donations ==
- ---- 
-\\
-\\
-[[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7PU3YDFYME2JU|{{https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif|Support development}}]]
-\\
-\\
+
+
+## Donations
+***
+
+
+[![Support Development](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7PU3YDFYME2JU)
+
+
 * Support the developer and u may see more stuff coming
 * PayPal Support and Verified
-\\
-\\
-== Licence ==
- ---- 
-\\
-[[http://www.opensource.org/licenses/gpl-2.0.php|GPL 2.0]] and [[http://www.opensource.org/licenses/lgpl-2.1.php|LGPL 2.1]]
-\\
-\\
-== Usage ==
- ---- 
-\\
-=== **Same usage as CI Session** ===
- ---- 
-\\
-[[http://codeigniter.com/user_guide/libraries/sessions.html|CI Session Docs]]
-\\
-\\
-=== **Extras ** ===
- ---- 
+
+
+## Licence
+***
+
+
+
+[GPL 2.0](http://www.opensource.org/licenses/gpl-2.0.php) and [LGPL 2.1](http://www.opensource.org/licenses/lgpl-2.1.php)
+
+
+
+## Usage 
+***
+
+### **Same usage as CI Session**
+***
+
+
+[Codeigniter Docs](http://codeigniter.com/user_guide/libraries/sessions.html)
+
+
+### **Extras**
+***
+
 * **Write and Access session data from database: **
 {{{
 #!php
