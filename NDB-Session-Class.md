@@ -50,7 +50,7 @@ This library overwrites normal native sassion functions too save user data direc
 ### **Extras**
 ***
 
-**Write and Access session data from database: **
+* **Write and Access session data from database: **
  ```php
 $_SESSION['Data'] = 'Value'; // Access, same as $this->session->userdata('Data');
 $_SESSION['Data];  // Write, same as $this->session->set_userdata('Data', 'Value');
@@ -59,7 +59,7 @@ $_SESSION['Data];  // Write, same as $this->session->set_userdata('Data', 'Value
  ```php
 $count = $this->session->users_online(300); // Returns all user which are or were active in last 5 min
  ```
-**Parsing session data:**
+* **Parsing session data:**
  ```php
 // Enable us to access any session data and manage it, usefull for session management system
 // We just past session data from database into session parse function and parse function will return session data in array style so we can access it
