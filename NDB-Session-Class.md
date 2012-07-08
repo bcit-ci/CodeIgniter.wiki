@@ -149,4 +149,4 @@ If any issues, mistakes or bugs report them on BitBucket ...
 
 ***
 
-Copyright 2011 - 2012 by Denis Molan. All Rights Reserved
+Copyright 2011 - 2012 by Denis Molan. All Rights Reserved 
