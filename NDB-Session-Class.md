@@ -51,23 +51,22 @@ This library overwrites normal native sassion functions too save user data direc
 ***
 
 **Write and Access session data from database: **
-`
+ ```php
 $_SESSION['Data'] = 'Value'; // Access, same as $this->session->userdata('Data');
 $_SESSION['Data];  // Write, same as $this->session->set_userdata('Data', 'Value');
-`
+ ```
 * **Get User Online Count:**
-{{{
-#!php
+ ```php
 $count = $this->session->users_online(300); // Returns all user which are or were active in last 5 min
-}}}
+ ```
 **Parsing session data:**
-`
+ ```php
 // Enable us to access any session data and manage it, usefull for session management system
 // We just past session data from database into session parse function and parse function will return session data in array style so we can access it
 
 $arr_data = $this->session->parse($session_data);
 $some_val = $arry_data['session_key'];
-`
+ ```
 
 ## Install
 ***
@@ -98,7 +97,7 @@ $some_val = $arry_data['session_key'];
 ### Required Database Structure 
 ***
 
-`
+ ```mysql
 CREATE  TABLE IF NOT EXISTS `Sessions` (
   `sess_id` VARCHAR(40) NOT NULL ,
   `sess_ip` VARCHAR(16) NOT NULL ,
@@ -109,13 +108,12 @@ CREATE  TABLE IF NOT EXISTS `Sessions` (
   `sess_data` TEXT NOT NULL ,
   PRIMARY KEY (`sess_id`) )
 ENGINE = InnoDB
-
-`
+ ```
 
 ### Example Configuration (/system/application/config/config.php) 
 ***
 
-`
+ ```php
 $config['sess_cookie_name']     = 'ci_session';
 $config['sess_expiration']      = 3600;  // 1 H
 $config['sess_expire_on_close'] = TRUE;
@@ -129,7 +127,7 @@ $config['sess_time_to_update']  = 600;  // 10 min
 $config['cookie_prefix'] = '';
 $config['cookie_domain'] = '';
 $config['cookie_path'] = '/';
-`
+ ```
 
 
 # Changelog
