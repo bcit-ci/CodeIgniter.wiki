@@ -1,5 +1,5 @@
 <code>
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
 * This class is written based entirely on the work found below
@@ -162,5 +162,5 @@ class RSSParser
 
 }
 
-?&gt;
+?>
 </code>
