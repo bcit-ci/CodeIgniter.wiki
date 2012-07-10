@@ -22,4 +22,4 @@ EllisLab, Inc. reserves the right to remove any content, for any reason, particu
 
 ### A note about uploaded files
 
-The old wiki utilized file uploads, and some imported content from the wiki refers to uploaded files. These files have not been imported as the majority of the content was stale, with a vert high percentage being spam. We highly suggest that any files associated with articles use GitHub repos or Gists. Article authors are welcome to replace the dead file references with links to the content's current home.
+The old wiki utilized file uploads, and some imported content from the wiki refers to uploaded files. These files have not been imported as the majority of the content was stale, with a very high percentage being spam. We highly suggest that any files associated with articles use GitHub repos or Gists. Article authors are welcome to replace the dead file references with links to the content's current home.
