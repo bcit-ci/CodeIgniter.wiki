@@ -1,10 +1,8 @@
-Download:  [[https://github.com/ericbarnes/ci-minify]]
-Release Date: January 6, 2011
-Author: [Eric Barnes](http://ericlbarnes.com)
-Issues: [Bug Tracker](https://github.com/ericbarnes/ci-minify/issues)
+* Download:  [CodeIgniter Minify](http://ericlbarnes.com/blog/codeigniter-minify)
+* Author: [Eric Barnes](http://ericlbarnes.com)
+* Issues: [Bug Tracker](https://github.com/ericbarnes/ci-minify/issues)
 
 ## Overview
-
 
 The goal of this project is to provide a simple way to minify and combine js and css files inside a CodeIgniter application. Currently other systems exists but I wanted to the compression to be part of my build process. So on deployments I compress and minify all the js and css. Then push off to s3 but this could also be useful to write them to a single file.
 
@@ -14,9 +12,7 @@ Upload the Minify folder to your libraries folder. This is built using CI2 packa
 
 ## Usage
 
-
 Below is an overview of different usages:
-
 
 **Minify JS file**
 
@@ -66,5 +62,3 @@ $this->load->driver('minify');
 $this->minify->combine_directory('test/css/, array('all.css'));
 
 ```
-
-[[Category:Contributions]] | [[Category:Contributions::Libraries]] |
