@@ -3,8 +3,7 @@
 
 The best way to learn about Doctrine is to read about it in the manual. Here are some important links.
 
-[Doctrine 0.10 Manual](http://www.phpdoctrine.org/documentation/manual/0_10)
-[Doctrine 0.10 API Docs](http://www.phpdoctrine.org/documentation/api/0_10)
+[Doctrine 2 Documentation](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/index.html)
 
 ### Download Doctrine
 
@@ -26,7 +25,7 @@ $ svn propedit svn:externals database
 
 ```
 
-Check [Doctrine download page](http://www.doctrine-project.org/download) for the latest version
+Check [Doctrine download page](http://www.doctrine-project.org/projects/orm.html) for the latest version
 
 ### Setup Doctrine
 
