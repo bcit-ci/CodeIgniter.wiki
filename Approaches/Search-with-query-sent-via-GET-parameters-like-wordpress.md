@@ -10,7 +10,7 @@ In this example the text input box is named "s":
 
 ```php
 
-&lt;input type='text' name='s' value='$searchStr'&gt;
+<input type='text' name='s' value='$searchStr'>
 
 ```
 
@@ -20,7 +20,7 @@ The browser does this automaticly if you set method="get" in the form. But codei
 
 ```php
 
-echo '&lt;form method="get" action="'. base_url() . 'my_controller/my_function/"&gt;'
+echo '<form method="get" action="'. base_url() . 'my_controller/my_function/">'
 
 ```
 
@@ -51,11 +51,11 @@ function search() {
     $array = explode('?s=',  $_SERVER['REQUEST_URI']);
     $searchStr = isset($array[1]) ? addslashes($this->input->xss_clean(urldecode(trim($arr[1])))) : '';
     
-    echo '&lt;form method="get" action="'. base_url() . 'my_controller/my_function/"&gt;'
+    echo '<form method="get" action="'. base_url() . 'my_controller/my_function/">'
     ."Search for phrase:<br />" 
-    ."&lt;input type='text' name='s' value='$searchStr'&gt;"
+    ."<input type='text' name='s' value='$searchStr'>"
     . "<br />"
-    .'&lt;input type="submit" Search&gt;';
+    .'<input type="submit" value="Search">';
 
 
     /*
