@@ -8,7 +8,7 @@ We encourage you to post your tutorials, tidbits, examples, and other resources 
 
 ### Policies and guidelines
 
-If you would like to contribute to the wiki, please start by reading the Getting Started page.  Only registered members can contribute, so if you don’t have an account yet, please sign up by using the links at the top of the page.
+If you would like to contribute to the wiki, please start by reading the [Getting Started](https://github.com/EllisLab/CodeIgniter/wiki/Getting-Started) page.  Only registered members can contribute, so if you don’t have an account yet, please sign up by using the links at the top of the page.
 
 ### Copyrights and Content License
 
