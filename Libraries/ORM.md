@@ -1,13 +1,14 @@
 ### Under Active Development
 
-[ActiveRecord](http://codeigniter.com/wiki/ActiveRecord_Class/)
-[ActiveRecord Mod](http://codeigniter.com/wiki/ActiveRecord_Class_Mod/)
-[DataMapper](http://codeigniter.com/wiki/DataMapper/)
-[Doctrine](http://codeigniter.com/wiki/Using_Doctrine_with_Code_Igniter/)
-[Gas ORM](http://codeigniter.com/wiki/GasORM/)
-[IgnitedRecord](http://codeigniter.com/wiki/IgnitedRecord/)
+[ActiveRecord](https://github.com/EllisLab/CodeIgniter/wiki/ActiveRecord-Class)
+[ActiveRecord Mod](https://github.com/EllisLab/CodeIgniter/wiki/ActiveRecord-Class-Mod)
+[DataMapper](https://github.com/EllisLab/CodeIgniter/wiki/DataMapper)
+[DataMapper ORM](https://github.com/EllisLab/CodeIgniter/wiki/DataMapper-ORM)
+[Doctrine](https://github.com/EllisLab/CodeIgniter/wiki/Using-Doctrine-with-Code-Igniter)
+[Gas ORM](https://github.com/EllisLab/CodeIgniter/wiki/GasORM)
+[IgnitedRecord](https://github.com/EllisLab/CodeIgniter/wiki/IgnitedRecord)
 [Outlet](http://codeigniter.com/forums/viewthread/95565/)
-[Propel](http://codeigniter.com/wiki/Using_Propel_as_Model/)
+[Propel](https://github.com/EllisLab/CodeIgniter/wiki/Using-Propel-as-Model)
 
 ### Deceased
 
