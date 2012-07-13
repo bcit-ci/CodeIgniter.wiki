@@ -6,9 +6,9 @@ So here's how to implement it in your own project.
 1) Get a copy from [http://code.google.com/p/dompdf/](http://code.google.com/p/dompdf/)
 
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/helpers/dompdf
-3) Create the plugin.  I've named it "dompdf_helper.php"```php
-
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+3) Create the plugin.  I've named it "dompdf_helper.php"
+```php
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 function pdf_create($html, $filename='', $stream=TRUE) 
 {
     require_once("dompdf/dompdf_config.inc.php");
@@ -22,11 +22,13 @@ function pdf_create($html, $filename='', $stream=TRUE)
         return $dompdf->output();
     }
 }
-?&gt;
-
+?>
 ```
-4) use it in your controllers like this```php
 
+4) use it in your controllers like this
+
+```php
+<?php
 function pdf()
 {
      $this->load->helper(array('dompdf', 'file'));
@@ -35,11 +37,12 @@ function pdf()
      pdf_create($html, 'filename');
      or
      $data = pdf_create($html, '', false);
-     write_file&#40;'name', $data&#41;;
+     write_file('name', $data);
      //if you want to write it to disk and/or send it as an attachment    
 }
-
+?>
 ```
+
 *A few notes:*
 - It is PHP 5 only.  Sorry, I know that goes against what CI is doing here... but the level of support for CSS in the other projects wasn't acceptable for my app
 - You might find that there is limited or no support for a specific CSS style you want (ie: floating) and you'll need to work around with old-school tables.  Ugh <shutter>..... Sorry for that...
@@ -49,13 +52,11 @@ Based on my forum post at [http://www.codeigniter.com/forums/viewthread/45118/](
 
 
 
-*Another small note: *
+*Another small note:
 ```php
 $this->load->helper('file'); 
 ```
-needed if you use ```php
-write_file&#40;&#41;
-``` above.
+needed if you use write_file()
 
 
 ### Related
