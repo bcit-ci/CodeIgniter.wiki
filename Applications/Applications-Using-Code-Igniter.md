@@ -47,7 +47,7 @@ Simple multiple website manager.
 
 
 **[PHP Code Generator](http://www.thephpcode.com/)**
-The PHP Code generator generates PHP code for using with Codeigniter framework. The generator itself powered by Codeigniter.
+The PHP Code generator also called PCG generates complete Codeigniter website with many features such as role based user access, user management, rich text editor and more. The instant demo for the generated website before downloading. The generator itself powered by the great Codeigniter framework.
 
 **[PliantCMS](http://www.pliantcms.com/)**
 Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager and seo specialist.
