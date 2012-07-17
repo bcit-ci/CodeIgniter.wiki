@@ -1,3 +1,5 @@
+*DEPRECATED*: This plugin has been replaced by [loaders](http://getsparks.org/packages/loaders/versions/HEAD/show) on [getsparks.org](http://getsparks.org).
+
 ## Plugin Introduction
 
 
