@@ -2,6 +2,8 @@
 
 Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to
 
+Looking for the threads that used to attached to this wiki when it was part of the CI website? Me too. Where did they go? and How can the valuable information in those threads be recouped?
+
 The wiki is intended as a source of contribution for the community, and by the community.  Articles are added, categorized, and modified by the community, with little to no moderation by EllisLab staff.
 
 We encourage you to post your tutorials, tidbits, examples, and other resources on the wiki and to help expand and clarify existing resources.
