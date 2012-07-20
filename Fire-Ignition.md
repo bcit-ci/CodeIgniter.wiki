@@ -54,7 +54,8 @@ $config['fireignition_enabled'] = TRUE;
 
 and your controllers needs to extend MY_Controller instead of Controller.
 
-Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [[File:fireignition_screenshot2_0.1.1.gif]]
+Then, you will have to load the page, open firebug, go to FirePHP console and voilà, you will be facing something like [[File:fireignition_screenshot2_0.1:LIk
+;.lj/k.1.gif]]
 
 ### Tips
 
