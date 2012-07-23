@@ -1,7 +1,8 @@
-<h2>New version</h2>
+<img src="http://www.cecilieo.com/techblog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left; padding: 0 20px 20px 0; " />
+<h2>Kaimonokago 2.0</h2>
 <a href="http://www.cecilieo.com/techblog/codeigniter/2806/" >Please read this.</a>
 <h2>Kaimono Kago v1.1a Beta</h2>
-<img src="http://www.cecilieo.com/techblog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left; padding: 0 20px 20px 0; " />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.<br /><br /><br />
+This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.<br /><br /><br />
 
 <h3>Some Features</h3>
 Email order notice to admin and cutomer
