@@ -2,7 +2,7 @@
 
 [[Category:Contributions::Applications::E-Commerce]]
 <h2>Kaimono Kago v1.1a Beta</h2>
-<img src="http://www.okadadesign.no/blog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left; padding: 0 20px 20px 0; " />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.<br /><br /><br />
+<img src="http://www.cecilieo.com/techblog/wp-content/uploads/2010/04/shopping_cart1.jpg" alt="" title="shopping_cart" width="200" height="200" style="float:left; padding: 0 20px 20px 0; " />This shopping cart is built on Codeigniter. We use BackendPro for the administration and Ajax file manager for file management.<br /><br /><br />
 
 <a href="http://sourceforge.net/donate/index.php?group_id=314447"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Support This Project" /></a>
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
@@ -50,24 +50,24 @@ or http://localhost/kaimonokago/index.php/auth/login
 login email: admin@gmail.com
 password: admin
 
-Strongly recommended <a href="http://www.okadadesign.no/blog/?p=1701#addpw">to add password in Ajax filemanagement</a>. 
+Strongly recommended <a href="http://www.cecilieo.com/techblog/?p=1701#addpw">to add password in Ajax filemanagement</a>. 
 <h4><a href="http://www.okadadesign.no/blog/?p=665">Read Article</a></h4>
 
-<a href="http://www.okadadesign.no/blog/?page_id=1712">READ DETAILS OF UPDATE LOG</a>
+<a href="http://www.cecilieo.com/techblog/?page_id=1712">READ DETAILS OF UPDATE LOG</a>
 <h3>Related articles</h3>
-<p><a href="http://www.okadadesign.no/blog/?p=1572">Shopping cart v1.1 Part 17: Newsletter</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=1572">Shopping cart v1.1 Part 17: Newsletter</a></p>
 ...
 (many articles about this)
 ...
-<p><a href="http://www.okadadesign.no/blog/?p=1090">Shopping cart v1.1 Part 8: customers  module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=1057">Shopping cart v1.1 Part 7: orders  module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=970">Shopping cart v1.1 Part 6: products  module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=995">Shopping cart v1.1 Part 5: subscribers module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=956">Shopping cart v1.1 Part 4: pages module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=872">Shopping cart v1.1 Part 3: menus module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=677">Shopping cart v1.1 Part 2: categories module</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=665">Shopping cart v1.1 Part 1: Codeigniter  + BackendPro</a></p>
-<p><a href="http://www.okadadesign.no/blog/?p=402">Shopping cart v1.0 code updates</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=1090">Shopping cart v1.1 Part 8: customers  module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=1057">Shopping cart v1.1 Part 7: orders  module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=970">Shopping cart v1.1 Part 6: products  module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=995">Shopping cart v1.1 Part 5: subscribers module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=956">Shopping cart v1.1 Part 4: pages module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=872">Shopping cart v1.1 Part 3: menus module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=677">Shopping cart v1.1 Part 2: categories module</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=665">Shopping cart v1.1 Part 1: Codeigniter  + BackendPro</a></p>
+<p><a href="http://www.cecilieo.com/techblog/?p=402">Shopping cart v1.0 code updates</a></p>
 
 
 
@@ -95,7 +95,7 @@ I obtained <a href="http://p2p.wrox.com/book-professional-codeigniter-isbn-978-0
 As I stated it before the author's final code did not make the printed edition. So there are some mistakes and typos. So I corrected as much as possible. I don't say that it is complete, but nearly.
 
 <h3> Added captcha to newsletter subscribe.</h3>
-I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> about it.
+I wrote a small post <a href="http://www.cecilieo.com/techblog/?p=384">here</a> about it.
 
 <h3>Added a contact page with captcha.</h3>
 
@@ -117,7 +117,7 @@ I wrote a small post <a href="http://www.okadadesign.no/blog/?p=384">here</a> ab
 <h3>Added table-sort function (jQuery) to all the backend pages</h3><p>This enables to sort in both ways, including show rows (10, 20, 30, etc) as well.
 I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for this.
 <h3>Scroll to top</h3>
-<a href="http://www.okadadesign.no/blog/?p=48">Here is how.</a>
+<a href="http://www.cecilieo.com/techblog/?p=48">Here is how.</a>
 
 <h3>And more</h3>
 <p>I changed other small items which I don't remember.</p>
@@ -128,11 +128,11 @@ I used <a href="http://datatables.net/index">jQuery Data tables</a> plugin for t
 <h2>Download</h2>
 
 <a href="http://www.box.net/shared/8svdaaay28">Click here to take you to download v1.0</a>
-<a href="http://www.okadadesign.no/blog/?page_id=1061">Download Page for v1.1</a>
+<a href="http://www.cecilieo.com/techblog/?page_id=1061">Download Page for v1.1</a>
 
 <h2>Back-end</h2>
 <p>http://127.0.0.1/codeigniter_shopping/index.php/welcome/verify</p>
 <p>login name: admin<br />
 password: admin</p>
 
-<a href="http://www.okadadesign.no/blog">More articles</a>
+<a href="http://www.cecilieo.com/techblog">More articles</a>
