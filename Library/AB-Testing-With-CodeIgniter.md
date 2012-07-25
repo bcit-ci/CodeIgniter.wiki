@@ -8,6 +8,8 @@ When I laid out the requirements I realized that there were two possible approac
 
 Serving up two different versions of the site from two different application folders was easy. CodeIgniter was designed to allow you to move or change the name of your application folders. The application folder name is stored in a global variable set in the site’s front controller (index.php) file. The variable $application_folder holds your application folder path referenced from the document root of your site. Here is the portion of the index.php file that does this: 
 
+```php
+
 /*
 |---------------------------------------------------------------
 | APPLICATION FOLDER NAME
@@ -78,5 +80,7 @@ else
     $application_folder = "application_b";
     $_SESSION['subsite'] = 'b';
 }
+
+```php
 
 This little snippet of code is all that is needed to server up multiple sites from different application folders. Next you will need to create to complete versions of the application and add one to the application_a folder and one to the application_b folder. If you need more than two versions of the site simply create application folders _c, _d, etc. and add then in an if or switch statement above.
