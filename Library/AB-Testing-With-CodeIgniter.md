@@ -79,5 +79,4 @@ else
     $_SESSION['subsite'] = 'b';
 }
 
-
 This little snippet of code is all that is needed to server up multiple sites from different application folders. Next you will need to create to complete versions of the application and add one to the application_a folder and one to the application_b folder. If you need more than two versions of the site simply create application folders _c, _d, etc. and add then in an if or switch statement above.
