@@ -1,23 +1,3 @@
-**CodeIgniter language packs**
-[quote]
-PT-BR
-[[File:pt-br_2.1.0_utf8.zip | Version 2.1.0 (pt-br)]] | Revised 29.11.2011 | UTF-8 | by Matheus G. Bombonato
-[[File:pt-br_2.1.0.zip | Version 2.1.0 (pt-br)]] | Revised 29.11.2011 | ANSI | by Matheus G. Bombonato
+**CodeIgniter Portuguese language packs**
 
-Deprecated
-[[File:pt-br_1.7.2_utf8.zip | Version 1.7.2 (pt-br)]] | Revised 03.12.2009 | UTF-8 + Fixes | by Matheus G. Bombonato
-[[File:pt-br_1.7.1_.zip | Version 1.7.2 (pt-br)]] fixed file bugs by [Fernando E. Borba](http://www.controledereservas.com.br/) - Revised 02-10-2009
-[[File:pt-br_1.7.1.zip | Version 1.7.1 (pt-br)]] translated by [AVRO – Sistemas e Normas de Tradução Ltda.](http://www.avro.com.br/)
-
-PT-PT
-[[File:pt-pt_1.7.1_utf8.zip | Version 1.7.1 (pt-pt)]] | 14.8.2009 | UTF-8 | by Alexandre Parra da Silva
-[[File:pt-pt_1.7.0.zip | Version 1.7.0 (pt-pt)]] translated by Sofia Peixoto
-
-[/quote]
-
-**User Guide translations**
-[quote]
-None available.
-[/quote]
-
-[[Category:Contributions::Languages]]
+[Version 2.1.2 (PT-BR)](https://github.com/Nom4d3/Codeigniter_pt-br) - Revised 26.07.2012
