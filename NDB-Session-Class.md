@@ -5,7 +5,6 @@ This library overwrites normal native sassion functions too save user data direc
 
 
 ## Overview
-***
 * Is based on Native Session but has database functionality built in.
 * Compatible with CodeIgniter 1.7 +.
 * Drop-in replacement for CI’s Session library.
