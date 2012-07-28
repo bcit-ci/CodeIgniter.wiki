@@ -132,7 +132,7 @@ $config['cookie_path'] = '/';
 
 # Changelog
 ***
-
+* From 2.1 to 2.12 - Fixed agent issue
 * From 2.0 to 2.1 - Change database structure and Session Class
 
 
