@@ -1,6 +1,4 @@
 ## NDB Session Class for CodeIgniter (Version 2.12)
-***
-
 Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. 
 Saving user session data into database is more secure on any type of hosting (Shared ... ). \\
 This library overwrites normal native sassion functions too save user data directly into database and gives us some extra functions over CI Session.
