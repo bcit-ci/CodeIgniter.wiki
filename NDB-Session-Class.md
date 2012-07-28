@@ -1,4 +1,4 @@
-# NDB Session Class for CodeIgniter (Version 2.1)
+# NDB Session Class for CodeIgniter (Version 2.12)
 ***
 
 Native Session makes good use of PHP’s native session handling abilities, but it does not allow the use of a database for session storage. 
