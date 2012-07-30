@@ -7,6 +7,7 @@ Version 1.0 (05.08.2009): Initial release
 
 ## Download
 
+[phpBB library 1.2](https://github.com/almirsarajcic/CI-phpBB3-library/zipball/master)
 [[File:phpbb_library_1.1.zip]]
 [[File:phpbb_library_1.0.zip]]
 
