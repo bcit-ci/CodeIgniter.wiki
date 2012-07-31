@@ -1,7 +1,7 @@
-codeigniter-gcm, [github.com/antongorodezkiy/codeigniter-gcm](https://github.com/antongorodezkiy/codeigniter-gcm)
 ===============
-
 Codeigniter library for working with Google Cloud Messaging
+
+codeigniter-gcm, [github.com/antongorodezkiy/codeigniter-gcm](https://github.com/antongorodezkiy/codeigniter-gcm)
 
 Based on code of c2dm package, (c) 2011 lytsing.org & 2012 thebub.net
 
