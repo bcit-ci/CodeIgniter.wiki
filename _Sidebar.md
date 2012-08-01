@@ -1,4 +1,3 @@
-
 Categories
 
 @todo - make ToC from/for directories, and reorganize
