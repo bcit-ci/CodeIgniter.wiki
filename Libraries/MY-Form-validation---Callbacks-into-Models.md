@@ -393,3 +393,8 @@ class MY_Form_validation extends CI_Form_validation
 /* Location: ./system/application/libraries/MY_Form_validation.php */
 
 ```
+<h3>Data Validation within Models Using Jamie Rumblelow's Base Model</h3>
+
+It is also possible to link to [Jamie Rumblelow's Base Model](https://github.com/jamierumbelow/codeigniter-base-model) and perform data validation directly in the model that way - with next to no additional effort required, as validation callbacks are already built into that model for you to use. 
+
+The process of validating data directly in CodeIgniter Models is explained and includes an example describing how to link this validation to your controllers and views. Read the full post at: [validating data directly in CodeIgniter Models](http://www.web-design-talk.co.uk/501/validate-data-within-models-codeigniter/)
