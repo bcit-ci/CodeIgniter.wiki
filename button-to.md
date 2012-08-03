@@ -8,7 +8,8 @@ It has great value in lists of records that have options that are not "elegant" 
 
 
     <!-- Simple button -->
-    <?php echo button_to('Button value' , 'controller/action' , array('hidden_name' => 'value' )) ?>
+    <?php echo button_to('Button value' , 'controller/action' ,
+                 array('hidden_name' => 'value' )) ?>
     
     <!-- Personalized -->
     <?php echo button_to( array('value' => 'Button value', 'class' => 'css Class') ,
