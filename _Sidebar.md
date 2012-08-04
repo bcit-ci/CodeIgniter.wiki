@@ -2,28 +2,33 @@ Categories
 
 @todo - make ToC from/for directories, and reorganize
 
-Analytics
-Applications
-Approaches
-Books
-Config
-Contributions
-Contributions - Modifications
-Controller
-Core
-DMZ_Extensions
-Help
-Help:TipsAndTricks
-Helper
-IIS
-Internationalization
-Libraries
-Libraries:Permissions
-Library
-Library:Views
-Links
-Models
-Module
-Plugin
-Views
-Wiki
+### Repository
+[Applications]
+[Controller]
+[Core]
+[DMZ_Extensions]
+[Helper]
+[Internationalization]
+[Libraries]
+[Libraries:Permissions]
+[Library]
+[Library:Views]
+[Models]
+[Module]
+[Plugin]
+[Views]
+### Training
+[Analytics]
+[Approaches]
+[Books]
+[Config]
+[Getting Started]
+[Help]
+[Help:TipsAndTricks]
+[IIS]
+### Communities
+[Contributions]
+[Contributions - Modifications]
+[Groups]
+[Links]
+[Wiki]
