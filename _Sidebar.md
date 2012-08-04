@@ -3,7 +3,7 @@ Categories
 @todo - make ToC from/for directories, and reorganize
 
 ### Repository
-[Applications]
+[[Applications]]
 [Controller]
 [Core]
 [DMZ_Extensions]
