@@ -1,3 +1,5 @@
+**ereg_replace() is not deprecated, this helper will need to be updated**
+
 [[Category:Helper::CreditCard]] | [[Category:Helper::Community]] |
 
 Helper module which provides a few functions to make working with credit card easier.
