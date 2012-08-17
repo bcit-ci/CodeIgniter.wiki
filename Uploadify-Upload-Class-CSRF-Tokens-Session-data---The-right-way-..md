@@ -189,18 +189,18 @@ class Uploadify{
 
         if( ! $mimes = $this->ci->upload->mimes_types($ext) )
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             return $this->set_error('invalid_mime_type');
         }
         
         if( ! empty($mimes[$ext]) && ! is_array($mimes[$ext]) && $data['file_type'] != $mimes[$ext])
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             return $this->set_error('invalid_mime_type');
         }
         elseif( ! empty($mimes[$ext]) && is_array($mimes[$ext]) && ! in_array($data['file_type'],$mimes[$ext]))
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             return $this->set_error('invalid_mime_type');
         }
         
@@ -212,7 +212,7 @@ class Uploadify{
         **/
         if( ! $userdata = $this->ci->input->post('userdata',TRUE) )
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             return $this->set_error('invalid_userdata');
         }
         $userdata = base64_decode($userdata);
@@ -221,7 +221,7 @@ class Uploadify{
         
         if($userdata == NULL || ! is_object($userdata))
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             if(function_exists('json_last_error'))
             {
                 switch(json_last_error())
@@ -254,7 +254,7 @@ class Uploadify{
             $post_token    = $this->ci->input->post('token',TRUE);
             if($session_token != $post_token)
             {
-                @unlink&#40;$data['full_path']&#41;;
+                @unlink($data['full_path']);
                 return $this->set_error('invalid_token');
             }
         }
@@ -263,12 +263,12 @@ class Uploadify{
         // 0 = FALSE = EMPTY.
         if($this->_only_logged_in && empty($userdata->logged_in))
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             return $this->set_error('not_logged_in');
         }
         if($this->_only_admin && empty($userdata->is_admin))
         {
-            @unlink&#40;$data['full_path']&#41;;
+            @unlink($data['full_path']);
             return $this->set_error('only_admin');
         }
         
@@ -341,9 +341,9 @@ $("#upload_image").uploadify({
         scriptData : {userdata:'<?php echo $userdata;?>','token':'<?php echo $token['value'];?>'},
         'onError' : function (a, b, c, d) {
             if (d.type === "File Size")
-                alert&#40;c.name+' '+d.type+' Limit: '+Math.round(d.sizeLimit/1024&#41;+'KB');
+                alert(c.name+' '+d.type+' Limit: '+Math.round(d.sizeLimit/1024)+'KB');
              else
-                alert&#40;'error '+d.type+": "+d.text&#41;;
+                alert('error '+d.type+": "+d.text);
             },
         'onComplete'   : function (event, queueID, fileObj, response, data) {
             var object = $(event.currentTarget); 
