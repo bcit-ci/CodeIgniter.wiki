@@ -1,3 +1,5 @@
-Categories
+Github Repo
+https://github.com/haseydesign/flexi-cart
 
-Frok it https://github.com/minakoltaa/CI-Factory-Model  
+Demo Site
+http://haseydesign.com/flexi-cart/
