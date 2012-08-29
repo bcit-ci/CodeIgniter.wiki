@@ -90,8 +90,8 @@ $this->curl->error_string;
 // Information
 $this->curl->info; // array
 
-
 ```
 #### Known errors
 CURLOPT_TIMEOUT_MS does not work setting (due to an error in Curl.php, see line 268). Use CURLOPT_TIMEOUT instead.
+
 [[Category:Contributions::Libraries::Networking]]
