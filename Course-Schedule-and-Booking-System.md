@@ -19,7 +19,7 @@ You can play around with the demo. The demo will be reset every thirty minutes.
 <a href="http://websiteclub.skagerak.org/booking/index.php/auth/login" target="_blank">Back-end Demo</a></h4> 
 <h4>
 <a href="http://websiteclub.skagerak.org/booking/index.php/fitness" target="_blank">Front-end Demo</a></h4> 
-<h4><a href="http://www.cecilieo.com/techblog/downloads/#booking">Download page</a></h4> 
+<h4><a href="http://sourceforge.net/projects/cibooking/">Download page</a></h4> 
 <p>Login details
 admin: admin(at)gmail.com and pw: admin007 <br />
 email 1: cus7(at)gmail.com and pw: anneanne <br /> 
