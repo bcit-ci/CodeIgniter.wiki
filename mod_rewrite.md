@@ -1,7 +1,8 @@
 Create a .htaccess file in your app folder.
 Copy and paste this to the content of that file:
 
-`<IfModule mod_rewrite.c>
+***
+<IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
 
@@ -10,21 +11,21 @@ Copy and paste this to the content of that file:
     #previously this would not have been possible.
     #'system' can be replaced if you have renamed your system folder.
     RewriteCond %{REQUEST_URI} ^system.*
-    RewriteRule ^(.*)$ /index.php?/$1 [L]
+    RewriteRule ^(.*)$ /index.php?/ [L]
     
     #When your application folder isn't in the system folder
     #This snippet prevents user access to the application folder
     #Submitted by: Fabdrol
     #Rename 'application' to your applications folder name.
     RewriteCond %{REQUEST_URI} ^application.*
-    RewriteRule ^(.*)$ /index.php?/$1 [L]
+    RewriteRule ^(.*)$ /index.php?/ [L]
 
     #Checks to see if the user is attempting to access a valid file,
     #such as an image or css document, if this isn't true it sends the
     #request to index.php
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^(.*)$ index.php?/$1 [L]
+    RewriteRule ^(.*)$ index.php?/ [L]
 </IfModule>
 
 <IfModule !mod_rewrite.c>
@@ -33,4 +34,4 @@ Copy and paste this to the content of that file:
     # Submitted by: ElliotHaughin
 
     ErrorDocument 404 /index.php
-</IfModule> `
+</IfModule>
