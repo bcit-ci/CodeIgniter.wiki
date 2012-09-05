@@ -63,6 +63,8 @@ You can contribute to your own language. This way everybody can download the lat
 
  * Persian - fa -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/]]
 
+ * Polish - pl - [[https://github.com/codeigniter-polska/polish-language]]
+
  * Other languages (30+) -  [[http://mygengo.com/string/p/codeigniter-2-1]]
 
 
