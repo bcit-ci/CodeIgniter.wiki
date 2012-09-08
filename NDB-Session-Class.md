@@ -18,7 +18,7 @@ This library overwrites normal native sassion functions too save user data direc
 ***
 
 
-[![Support Development](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7PU3YDFYME2JU)
+[![Support Development](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=V98N6ZSC3HN3L)
 
 
 * Support the developer and u may see more stuff coming
