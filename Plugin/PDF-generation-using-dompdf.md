@@ -6,6 +6,7 @@ So here's how to implement it in your own project.
 1) Get a copy from [http://code.google.com/p/dompdf/](http://code.google.com/p/dompdf/)
 
 2) Uncompress it.  You'll get a folder (I renamed it "dompdf"), and put the whole thing into your plugins folder, ie: /system/helpers/dompdf
+
 3) Create the plugin.  I've named it "dompdf_helper.php"
 ```php
 <?php if (!defined('BASEPATH')) exit('No direct script access allowed');
