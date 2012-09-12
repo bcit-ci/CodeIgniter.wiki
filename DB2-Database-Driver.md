@@ -1,7 +1,4 @@
-Don't read any further. Driver files are untreaceable.
-Don't read any further. Driver files are untreaceable.
-Don't read any further. Driver files are untreaceable.
-============== Warning over ==========================
+# Don't read any further. Driver files are untreaceable.
 
 I've created some IBM DB2 drivers for CodeIgniter 1.5.4 (I'm sure you can adapt them to earlier versions too), and figured I'd let others who were searching for the same thing have access to them. I've got two different versions, one is a driver for cataloged databases on your local host, and the other is for uncataloged remote database connections. These two versions are almost identical except for the the method they use to connect. There are a few things that are required for these drivers to work successfully.
 
