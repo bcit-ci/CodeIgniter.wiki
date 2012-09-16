@@ -1,6 +1,6 @@
-**July 7, 2012**
+**September 16, 2012**
 
-Community Auth has just been updated to use CI 2.1.2. The download available at Bitbucket comes pre-installed in CI 2.1.2. All you need to do is look through the config files ( application/config ), make sure they are all set to your liking, use the sql dump file to create a database ( /sql ), and then edit / run the controller named init.php. No further instructions are available, but usage is easy to see in the provided controllers.
+Community Auth has just been updated to use CI 2.1.2. Repositories and downloads are available here on Github, and also at Bitbucket. The repo tip comes pre-installed in CI 2.1.2, while an "isolated" version, available under downloads, provides files necessary to merge with an existing application. All documentation is available at the official Community Auth website.
 
 Blessings,
 Brian Gottier
@@ -8,6 +8,9 @@ Brian Gottier
 
 Offical Website:
 [Community Auth](http://community-auth.com)
+
+Repository and Download here at Github:
+ [[https://github.com/skunkbad/Community-Auth]]
 
 Repository and Download at Bitbucket:
  [[https://bitbucket.org/skunkbad/community-auth-ci-session-version]]
