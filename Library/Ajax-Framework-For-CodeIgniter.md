@@ -3,16 +3,16 @@
 [[Category:Ajax applications]]
 [[Category:Applications]]
 
+(For more examples and docs visit http://cjax.sourceforge.net)
 
 A very basic but powerful implementation of Ajax Framework that complements Codeigniter.
 
 New Download Location:
 **Download here**
-[quote]
+
+
 **Current Version** AJAXFW_4CI_5.0-RC3.zip
  [[https://sourceforge.net/projects/cjax/files/CodeIgnater/]]
-[/quote]
-
 
 
 Cjax Framework separates your ajax controllers from your regular controllers. While your normal controllers reside in application/controllers, your ajax controllers will reside in application/response.
@@ -29,7 +29,7 @@ http://yoursite.com/ajax.php?test/test
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
 ***20+ ** ***Demos:**
-[quote] [[https://sourceforge.net/projects/cjax/files/Demos/]] [/quote] 
+[[https://sourceforge.net/projects/cjax/files/Demos/]]
 
 *Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
