@@ -17,7 +17,7 @@ Cheers
 
 ## Instructions
 
-In order to make use of this library simply copy and paste this class into a php file called RSSParser.php and save it into your libraries file &#40;system/application/libraries/&#41;. You can then load this library as you would any other library within your application.
+In order to make use of this library simply copy and paste this class into a php file called RSSParser.php and save it into your libraries file (system/application/libraries/). You can then load this library as you would any other library within your application.
 
 ## Example
 
@@ -113,7 +113,7 @@ class RSSParser
                 if ($timedif < ( $this->cache_life * 60))
                 {
                     //its ok - so we can skip all the parsing and just return the cached array here
-                    $this->data = unserialize(implode('', file&#40;$filename&#41;));
+                    $this->data = unserialize(implode('', file($filename)));
                     return true;
                 }
                //So raise the falg
@@ -127,7 +127,7 @@ class RSSParser
 
 
       //Parse the document
-      $rawFeed = file_get_contents&#40;$this->feed_uri&#41;;
+      $rawFeed = file_get_contents($this->feed_uri);
       $xml = new SimpleXmlElement($rawFeed);
 
       //Assign the channel data
@@ -148,7 +148,7 @@ class RSSParser
       //Do we need to write the cache file?
       if ($this->write_cache_flag)
       {
-            if ( ! $fp = @fopen&#40;$filename, 'wb'&#41;)
+            if ( ! $fp = @fopen($filename, 'wb'))
             {
                 echo "ERROR";
                 log_message('error', "Unable to write cache file: ".$cache_path);
