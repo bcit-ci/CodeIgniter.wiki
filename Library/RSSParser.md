@@ -39,7 +39,7 @@ The constructor expects the url of the rss feed, and the lifetime of the cache f
 ## Source
 
 ```php
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
  * This class is written based entirely on the work found below
@@ -79,7 +79,7 @@ class RSSParser
     // ================ //
     function RSSParser($params) {
           $this->CI =& get_instance();
-          $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? BASEPATH.'cache/' : $this->CI->config->item('cache_path');
+          $this->cache_dir = ($this->CI->config->item('cache_path') == '') ? FCPATH.APPPATH.'cache/' : $this->CI->config->item('cache_path');
 
           //$this->cache_dir = '/system/cache';
           $this->cache_life = $params['life'];
@@ -138,10 +138,10 @@ class RSSParser
       foreach ($xml->channel->item as $item)
       {
            $data = array();
-           $data['title'] = $item->title;
-           $data['description'] = $item->description;
-           $data['pubDate'] = $item->pubDate;
-           $data['link'] = $item->link;
+           $data['title'] = (string)$item->title;
+           $data['description'] = (string)$item->description;
+           $data['pubDate'] = (string)$item->pubDate;
+           $data['link'] = (string)$item->link;
            $this->data[] = $data;
       }
 
@@ -195,5 +195,5 @@ class RSSParser
 
 }
 
-?&gt;
+?>;
 ```
