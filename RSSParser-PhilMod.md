@@ -1,4 +1,4 @@
-<code>
+```php
 <?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
@@ -161,6 +161,4 @@ class RSSParser
     }
 
 }
-
-?>
-</code>
+```
