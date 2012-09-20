@@ -4,7 +4,8 @@ By using Asset Helper they can be easily stored on the site in a seperate folder
 
 **Folder Structure**
 
-[quote]/
+```
+/
 -- css/
 -- image/
 -- js/
@@ -17,12 +18,12 @@ By using Asset Helper they can be easily stored on the site in a seperate folder
 ------ css/
 ------ image/
 ------ js/
-[/quote]
+```
 
 This folder structure should make sense to you. Basically you have your generic files (logos, general stylesheets, banners, buttons, etc) and you have page specific ones, such as sub-page backgrounds and section headers. These go in a module in the asset folder named whatever you want (makes sense to give it the same name as your controller though eh?).
 
  
-**Useage**
+**Usage**
 ```php
 $this->load->helper('asset');
 
