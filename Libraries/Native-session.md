@@ -71,11 +71,11 @@ var $session_id_ttl;
 
 ###  Files 
 
-Contents of system/application/libraries/native_session.php:
+####Contents of system/application/libraries/native_session.php:
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Code Igniter
  *
@@ -316,15 +316,15 @@ class Native_session {
         }
     }
 }
-?&gt;
+?>
 
 ```
 
-Contents of system/application/init/init_native_session.php:
+####Contents of system/application/init/init_native_session.php:
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * Loads and instantiates native session class
@@ -343,7 +343,7 @@ $obj =& get_instance();
 $obj->session = new Native_session();
 $obj->ci_is_loaded[] = 'session';
 
-?&gt;
+?>
 
 ```
 
