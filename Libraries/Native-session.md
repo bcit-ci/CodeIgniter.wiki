@@ -61,21 +61,15 @@ $session_id_ttl = $this->object->config->item('sess_expiration');
 
 * Remove the number set at the top of the class implementation:
 ```php
+
 var $session_id_ttl;
 ```
 
-* Add ```php
-$this->object =& get_instance();
-``` to the top of the Native_session() function
+* Add `$this->object =& get_instance();` to the top of the Native_session() function
 
-* It should now pick up the ```php
-$config['sess_expiration'] = 7200;
-``` line in your config.php file.
-
-- Added by HushPe
+* It should now pick up the `$config['sess_expiration'] = 7200;` line in your config.php file.
 
 ###  Files 
-
 
 Contents of system/application/libraries/native_session.php:
 
