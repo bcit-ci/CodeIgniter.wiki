@@ -1,3 +1,4 @@
+
 [[Category:Links::Rant]]
 ### A project using CodeIgniter and ajax
 
