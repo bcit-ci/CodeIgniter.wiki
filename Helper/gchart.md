@@ -8,7 +8,7 @@ Currently, the only function in the helper is extendedencode(). To use the gChar
 ### Source
 
 ```php
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter
