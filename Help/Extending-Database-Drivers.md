@@ -66,14 +66,15 @@ class MY_Loader extends CI_Loader {
     }
 ```
 
-**Please note** if you are using CI 2.x.x then you need to comment out the last statement:- ```php
-//$this->_ci_assign_to_models();
+**Please note** if you are using CI 2.x.x then you need to comment out the last statement:-
+```php
+// $this->_ci_assign_to_models();
 ```
 
 **3)** Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!). Put this file also in your applications libraries directory:
+
 ```php
 &lt;?php
-
 class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 
   function __construct($params){
@@ -155,4 +156,4 @@ You can use the same trick to extend the functionality of the DB_Cache library. 
         // call the parent method to retain the CI functionality
         parent::database($params, $return, $active_record);
     }
-```abase_Drivers
+```
