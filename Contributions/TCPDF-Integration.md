@@ -10,7 +10,7 @@ I struggled some some strange nuances on the other TCPDF-CI integration, so I th
 3. Create a new file: /application/libraries/Pdf.php:
 
 ```php
-&lt;?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+<?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 require_once dirname(__FILE__) . '/tcpdf/tcpdf.php';
 
@@ -22,7 +22,7 @@ class Pdf extends TCPDF
     }
 }
 
-?&gt;
+?>
 /* End of file Pdf.php */
 /* Location: ./application/libraries/Pdf.php */
 
