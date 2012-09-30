@@ -1,60 +1,59 @@
 [[Category:Approaches::Header and Footer and Menu on every page]]
 
-
-**Overview:**
+# Overview:
 
 I have three things that I want to see everywhere:
- **o**  header - page title, login status, and maybe some links
- **o**  footer - links, page rendering stats, and some advertising back to the CI site!
- **o**  menu - generated from an array (not DB) containing only category and sub-category levels 
+*  header - page title, login status, and maybe some links
+* footer - links, page rendering stats, and some advertising back to the CI site!
+* menu - generated from an array (not DB) containing only category and sub-category levels 
 
 Because I want to see them all on pretty much every page, and I consider the creation of these data to be inexpensive, I am happy to have them generated on *every* page load.
 
 If you don't want this, say because you only want to show these snippets on some of your pages, you could modify this approach by putting some smarts into MY_Controller to identify whether to create the vars or not - but I think this might be messier than other [[Approaches | basic approaches]] to the problem.
  
  
-**Approach (brief):**
+# Approach (brief):
 
-I [extend the core Controller]("http://codeigniter.com/user_guide/general/core_classes.html") and make **MY_Controller.php**.
+I [[extend the core Controller | http://codeigniter.com/user_guide/general/core_classes.html" ]] and make `MY_Controller.php`.
 
-If you don't know what that means, then you should definitely read the [MY_Controller]("/wiki/MY_Controller") wiki page first - it explains the concept in lurid detail.
+If you don't know what that means, then you should definitely read the [[MY Controller]] wiki page first - it explains the concept in lurid detail.
 
-Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the **load->view('view', $data, TRUE)** feature - described in detail at the [very bottom of the Views]("http://codeigniter.com/user_guide/general/views.html") page in the CI User Guide.
+Within MY_Controller I call out to view files that generate sub-sets, typically <div>'s or <table>'s, and perhaps a few dozen lines of HTML.  These are called using the `load->view('view', $data, TRUE)` feature - described in detail at the [[very bottom of the Views | http://codeigniter.com/user_guide/general/views.html ]] page in the CI User Guide.
 
-These view outputs are stored into variables within the **$this->data** array.  The primary view file then just displays these data using simple echo statements.
+These view outputs are stored into variables within the `$this->data` array.  The primary view file then just displays these data using simple echo statements.
   
  
  
-**Approach (in detail):**
+# Approach (in detail):
 
 Let's work backwards from the end result - I think this will make more sense.
 
-This is roughly what my **primary view file &#40;default.php&#41;** looks like.  Note that this is what **all** my pages are rendered through.
+This is roughly what my **primary view file ( `default.php` )** looks like.  Note that this is what **all** my pages are rendered through.
 
 ```php
 
-&lt;html&gt;
-&lt;head&gt;
-&lt;?php
+<html>
+<head>
+<?php
     echo "\n". link_tag('assets/stylesheets/COMMON.css');
     echo "\n". link_tag('assets/stylesheets/'. $theme .'.css');
-?&gt;
+?>
 
 
-&lt;title&gt;
-    &lt;?php echo $title; ?&gt;
-&lt;/title&gt;
-&lt;/head&gt;
+<title>
+    <?php echo $title; ?>
+</title>
+</head>
 
-&lt;body&gt;
+<body>
 
-&lt;?php
-?&gt;
+<?php
+?>
 
 <div id="div_everything_wrapper">
 
     <div id="div_topbar_wrapper">
-        &lt;?php echo $top_bar_view; ?&gt;
+        <?php echo $top_bar_view; ?>
     </div>
 
     <div class="break">
@@ -63,11 +62,11 @@ This is roughly what my **primary view file &#40;default.php&#41;** looks like. 
     <div id="div_torso_wrapper">
 
         <div id="div_navigation_menu">
-            &lt;?php echo $main_menu_view; ?&gt;
+            <?php echo $main_menu_view; ?>
         </div>
 
         <div id="div_main_content">
-            &lt;?php echo $main_content_view;  ?&gt;
+            <?php echo $main_content_view;  ?>
         </div>
 
     </div>
@@ -80,7 +79,7 @@ This is roughly what my **primary view file &#40;default.php&#41;** looks like. 
             <tr width="100%">
             <td width="25%" align="left">
                 <b>
-                &lt;!-- Can't pre-render this, as it'll throw the reported results --&gt;
+                <!-- Can't pre-render this, as it'll throw the reported results -->
                 Rendered in {elapsed_time}s, and {memory_usage}.
                 </b>
             </td>
@@ -89,7 +88,7 @@ This is roughly what my **primary view file &#40;default.php&#41;** looks like. 
             </td>
             <td width="25%" align="right">
                 Developed using
-                &lt;?php echo anchor_popup ("http://codeigniter.com/", "Code Igniter"); ?&gt;
+                <?php echo anchor_popup ("http://codeigniter.com/", "Code Igniter"); ?>
             </td>
             </tr>
         </table>
@@ -97,8 +96,8 @@ This is roughly what my **primary view file &#40;default.php&#41;** looks like. 
 </div>
 
 
-&lt;/body&gt;
-&lt;/html&gt;
+</body>
+</html>
 
 ```
 
@@ -107,7 +106,7 @@ Now let's look at what goes into one of those view snippets that I'm echo'ing th
 
 
 
-In **MY_Controller** I have the following code:
+In `MY_Controller` I have the following code:
 ```php
 
 $tmp_data['menu_data'] = $this->_generate_menu_data();
@@ -117,23 +116,23 @@ $this->data['main_menu_view'] = $this->load->view ('common/create_table_main_men
 
 Things to note here:
 
-I'm using a private (to MY_Controller) function called **_generate_menu_data** that just produces a big array of menu data.  No normal controllers will use that function.
+I'm using a private (to MY_Controller) function called `_generate_menu_data` that just produces a big array of menu data.  No normal controllers will use that function.
 
 I generate the physical - the HTML version - of my menu by throwing that data out to my view **create_table_main_menu**, which lives in a directory of common view components.  (Most of my view files live in a sub-directory denoting the controller they belong to.)
 
-The **TRUE** on that second line means that the view isn't rendered to the screen at this point - instead, CI returns the HTML back to me - and it's put into **$this->data['main_menu_view']**.
+The `TRUE` on that second line means that the view isn't rendered to the screen at this point - instead, CI returns the HTML back to me - and it's put into `$this->data['main_menu_view']`.
 
-You'll also notice that in the **primary view** file, shown earlier, there is a line that is simply an **echo $main_menu_view**.
+You'll also notice that in the `primary view` file, shown earlier, there is a line that is simply an `echo $main_menu_view`.
 
 
-**Actual page content:**
+# Actual page content:
 You might be asking - *But how do I generate my actual interesting and different-on-each page data?!* -- and it's a good question, and shows that you've been paying some attention.
 
 The hint is in the code above - in my **primary view** file, where I do this:
 ```php
 
 <div id="div_main_content">
-     &lt;?php echo $main_content_view;  ?&gt;
+     <?php echo $main_content_view;  ?>
 </div>
 
 ```
