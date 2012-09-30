@@ -15,19 +15,19 @@ The problem is that you don't want to cut-and-paste that code into each of your 
 
 Broadly speaking there are a handful of approaches to this challenge:
 
- **o**  Prepare the common view-snippets early on, and display them in one go with the page-specific data using a generic or main view file.
- **o**  ... ?
+*  Prepare the common view-snippets early on, and display them in one go with the page-specific data using a generic or main view file.
+*  ... ?
 
 
 
 
 ## The approaches
 
- **o**  [[Header and Footer and Menu on every page - jedd | Jedd's take]] - (summary - a master view, extending with MY_Controller),
- **o**  [[Header and Footer and Menu on every page - BrianDHall | BrianDHall's take]] - (*summary yet to be provided*)
- **o**  [ Jérôme Jaglale's take (off-site)](http://maestric.com/en/doc/php/codeigniter_template)  Summary - most simple template library
- **o**  [[Chuck Son's take | Chuck Son's take]] - Hooks
- **o** [[{Your CI login-name goes here}'s take?]] - summary of your approach goes here - COPY-THIS-LINE-WHEN-ADDING-YOURS
+*  [[Jedd's take | Header and Footer and Menu on every page - jedd]] - (summary - a master view, extending with MY_Controller),
+*  [[BrianDHall's take | Header and Footer and Menu on every page - BrianDHall]] - (*summary yet to be provided*)
+* [ Jérôme Jaglale's take (off-site)](http://maestric.com/en/doc/php/codeigniter_template)  Summary - most simple template library
+* [[Chuck Son's take | Chuck Son's take]] - Hooks
+* [[{Your CI login-name goes here}'s take?]] - summary of your approach goes here - COPY-THIS-LINE-WHEN-ADDING-YOURS
 
 
 
