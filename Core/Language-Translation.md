@@ -57,7 +57,7 @@ You can contribute to your own language. This way everybody can download the lat
 
  * Dutch - nl -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/nl/]]
 
- * German - de -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/de/]]
+ * German - de -  [[https://github.com/MetalMatze/codeigniter-german]]
 
  * Italian - it -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/it/]]
 
