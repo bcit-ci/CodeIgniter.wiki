@@ -43,6 +43,9 @@ An easy, flexible, empowering Content Management System for rapid development th
 **[CODEFIGHT CMS](http://codefight.org)**
 Simple multiple website manager.
 
+**[CodeAnalytic](http://www.codeanalytic.com)**
+is a Content Management System base on CodeIgniter. One Touch In All Solutions - live coding, easy installation, powerful, SEO friendly, faster.
+
 ### Projects using Code Igniter
 
 
