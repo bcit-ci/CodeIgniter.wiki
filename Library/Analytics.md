@@ -8,20 +8,20 @@ It is based on [Felix](http://debuggable.com/posts/new-google-analytics-api:480f
 
 ### Usage
 
-
-[pre]$analytics = new wb_analytics;
+`
+`$analytics = new wb_analytics;
 $analytics->config [ 'user' ] = 'analytics username';
 $analytics->config [ 'password' ] = 'analytics password';
 
 $report = array
 (
-    'profile'    => 11040536,
-    'from'        => '2009-01-22',
-    'to'        => '2009-02-22',
-    'report'    => 'Dashboard'
+'profile'    => 11040536,
+ 'from'        => '2009-01-22',
+'to'        => '2009-02-22',
+'report'    => 'Dashboard'
 );
-    
-echo $analytics->report ( $report );//    output is XML[/pre]
+
+echo $analytics->report ( $report );//    output is XML
 
 In the above example we're fetching the dashboard. There are other report types such as **Visits, UniqueVisitors, Resolutions, content.TopContent, Keywords, ReferringSources, TrafficSources, Speeds** and many others.
 
