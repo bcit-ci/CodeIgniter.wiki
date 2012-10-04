@@ -1,9 +1,9 @@
 [[Category:Helper::OAuth]]
 
 
-[strong]NOTE: I have moved the code for this project to GitHub the url is:
- [[https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library]]
-Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.[/strong]
+**NOTE: I have moved the code for this project to GitHub the url is:**
+ **[[https://github.com/jimdoescode/CodeIgniter-YouTube-API-Library]]**
+**Please use this wiki page as a reference for how to implement the library but make sure you get the latest version from GitHub.**
 
 
 
