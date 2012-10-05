@@ -1,7 +1,7 @@
 #### Official video tutorials
 
 * [Hello World! Introduction to Code Igniter](http://codeigniter.com/tutorials/watch/intro/)
-* [Create a Blog in 20 Minutes](http://codeigniter.com/tutorials/watch/blog/)
+* [Create a Blog in 20 Minutes](http://codeigniter.com/tutorials/watch/blog/) (For Codeigniter 1.x)
 
 #### Video tutorials on external sites
 
