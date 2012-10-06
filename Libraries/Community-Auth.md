@@ -1,4 +1,4 @@
-**September 16, 2012**
+**October 6, 2012**
 
 Community Auth has just been updated to use CI 2.1.2. Repositories and downloads are available here on Github, and also at Bitbucket. The repo tip comes pre-installed in CI 2.1.2, while an "isolated" version, available under downloads, provides files necessary to merge with an existing application. All documentation is available at the official Community Auth website.
 
