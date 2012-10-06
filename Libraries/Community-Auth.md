@@ -13,7 +13,7 @@ Repository and Download here at Github:
  [[https://github.com/skunkbad/Community-Auth]]
 
 Repository and Download at Bitbucket:
- [[https://bitbucket.org/skunkbad/community-auth-ci-session-version]]
+ [[https://bitbucket.org/skunkbad/community-auth]]
 
 
 Categories:
