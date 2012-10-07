@@ -7,13 +7,13 @@ Much complaints about not being able to extend the CI database class. In the doc
  
 **1)** Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
 ```php
-&lt;?php
+<?php
 
 class MY_Loader extends CI_Loader {
 
 }
       
-?&gt;
+?>
 
 ```
  
@@ -74,7 +74,7 @@ class MY_Loader extends CI_Loader {
 **3)** Create your Database driver extension class, that you name MY_DB_mysql_driver.php (or substitute the mysql part for whatever driver you use - do that also for the classnames in the code below!). Put this file also in your applications libraries directory:
 
 ```php
-&lt;?php
+<?php
 class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 
   function __construct($params){
@@ -87,7 +87,7 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
   }
 
 }
-?&gt;
+?>
 ```
  
 **Congrats, now you can use your own db functions!**
