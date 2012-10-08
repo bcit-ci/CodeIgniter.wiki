@@ -77,7 +77,7 @@ Using this class, the cookie only stores a unique session identifier. Everything
 
 ```php
 
-&lt;?php
+<?php
 /**
  The EckoTools Session Library
 
@@ -597,7 +597,7 @@ function _gc($maxlifetime)
     }
 
 }
-?&gt;
+?>
 
 
 ```
