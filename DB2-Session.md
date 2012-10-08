@@ -30,7 +30,7 @@ There may be some final improvements and they will be logged on this wiki page. 
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
@@ -650,6 +650,6 @@ class DB2_Session {
 
 }
 // END Session Class
-?&gt;
+?>
 
 ```
