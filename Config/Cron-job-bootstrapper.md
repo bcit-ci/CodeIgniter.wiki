@@ -23,21 +23,19 @@ You can use this file to call any controller function:
 
 ### Command options
 
-```php
---run=/controller/method
-```
+`--run=/controller/method`
 (Required) The controller and method you want to run.
 
-[pre]--show-output[/pre]
+`--show-output`
 (Optional) Display CodeIgniter's output on the console (default: don't display)
 
-[pre]--log-file=logfile[/pre]
+`--log-file=logfile`
 (Optional) Log the date/time this was run, along with CodeIgniter's output
 
-[pre]--time-limit=N[/pre]
+`--time-limit=N`
 (Optional) Stop running after N seconds (default=0, no time limit)
 
-[pre]--server=http_server_name[/pre]
+`--server=http_server_name`
 (Optional) Set the $_SERVER['SERVER_NAME'] system variable (useful if your application needs to know what the server name is)
 
 
