@@ -33,7 +33,7 @@ Contribute on Github
 
 
 Download for version 1.7+ 
- [[https://github.com/eyoosuf/DX-Auth/zipball/version-1.0.6]]
+ [[https://github.com/eyoosuf/DX-Auth/zipball/initial]]
 
 
 
