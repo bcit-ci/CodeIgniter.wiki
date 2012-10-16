@@ -57,6 +57,7 @@ $config['sess_time_to_update']        = 300;
 
 ## Changelog
 
+** October 31, 2012:**  Added init when you use GET method to pass in a sessition_id (when you use some flash plugin upload,it could not pass the session_id)
 **March 31, 2008:** Added ability for values to be retrieved from single-dimensional arrays in the session
 **April 10, 2008:** Added ability for values to be retrieved from objects in the session
 
@@ -144,6 +145,13 @@ class CI_Session {
       session_set_save_handler(array(&$this, "_open"), array(&$this, "_close"), array(&$this, "_read"),
                    array(&$this, "_write"),array(&$this, "_destroy"),array(&$this, "_gc"));
     }
+    
+    $sess_id = $this->object->input->GET(session_name());
+    
+    if ($sess_id) {
+      //setcookie(session_name(), $sess_id,0,"/");
+      session_id($sess_id);
+    } 
 
     session_start();
 
