@@ -57,7 +57,7 @@ $config['sess_time_to_update']        = 300;
 
 ## Changelog
 
-** October 31, 2012:**  Added init when you use GET method to pass in a sessition_id (when you use some flash plugin upload,it could not pass the session_id)
+**October 31, 2012:**  Added init when you use GET method to pass in a sessition_id (when you use some flash plugin upload,it could not pass the session_id)
 **March 31, 2008:** Added ability for values to be retrieved from single-dimensional arrays in the session
 **April 10, 2008:** Added ability for values to be retrieved from objects in the session
 
