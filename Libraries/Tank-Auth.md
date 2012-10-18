@@ -50,7 +50,7 @@ Project repository:
 
 Forum discussion:
  [[http://codeigniter.com/forums/viewthread/110993/]]
-[Write My Essay]("http://www.rushessay.com/")
+[L. Arnibal](http://www.best-weightlossdiets.com/)
 [Translater]("http://www.ukulc.com")
 
 Categories:
