@@ -7,7 +7,7 @@ This is a compilation of community contributed resources. Most of the text is st
 
 Current list only includes the wiki and CIForge.  Might be good to post links to contributions posted in the forums as well.
 
-[Essay Writing](http://www.custom-made-paper.com)
+[Essay Writing](http://www.essaywriter.co.uk/essay-writing.aspx)
 
 PDF version of this page: [[File:ignitedcode.zip]]
 ### Libraries
@@ -40,7 +40,7 @@ Simplelogin is designed to give you a quick and simple login library that will g
 Library: [ Simple Authorization Lib ](http://codeigniter.com/wiki/Simple_Authorization_Lib/)
 
 
-[Essay Writing](http://www.custom-made-paper.com)
+[Essay](http://www.essaywriter.co.uk/services.aspx)
 
 
 Library: [Erkana Authorization Lib ](http://codeigniter.com/wiki/Erkana/)
@@ -158,7 +158,7 @@ This is a template library that wraps around TinyButStrong.
 Library: [ Catalyst Model ](http://www.ciforge.com/projects/catalystmodel)
 An extension to the CI Model class that provides some functionality similar to what can be found in Django and Rails (among others). 
 
-Library: [research papers](http://www.term-paper-research.com/)
+Library: [Weight Loss](http://www.best-weightlossdiets.com/)
 Collection of writing and research templates useful in your projects.
 
 Library: [ Simple view library](http://codeigniter.com/forums/viewthread/52211/)
