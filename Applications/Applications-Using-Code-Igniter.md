@@ -259,6 +259,8 @@ A website with reviews about restaurants in Athens, Greece.
 
 **Autolink Media** - Large group of [Used Car](http://www.autolinkmedia.com) websites / Marque dedicated car portals.
 
+**[Weight Loss](http://www.best-weightlossdiets.com/)** - A website that offers weight loss supplements or pills that are very effective.
+
 **[Faveone](http://faveone.com)** - A fun site to vote on this vs thats and learn more about your friends.
 
 **[Online Machinist](http://www.onlinemachinist.com)** - Create custom parts online.
