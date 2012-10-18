@@ -74,7 +74,7 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 ```php
 
 #!/usr/bin/php
-&lt;?php
+<?php
 
 /*
 |--------------------------------------------------------------
@@ -201,6 +201,6 @@ Apparently some authentication libraries, such as Michael Wales' Erkana authenti
 
 echo "\n\n";
 
-?&gt;
+?>
 
 ```
