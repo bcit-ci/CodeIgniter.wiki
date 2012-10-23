@@ -8,6 +8,7 @@
 * [Version 1.3.3](http://www.semjanelas.net/codeigniter/ci_spanish_1.3.3.zip) translated by ReynierPM
 
 **User Guide translations**
+* [Version 2.1.3](http://www.areadepruebas.com.ar/) translated by seacat
 * [Version 2.1.2](http://www.areadepruebas.com.ar/) translated by seacat
 * [Version 2.1.0](http://www.areadepruebas.com.ar/) translated by seacat
 * [Version 2.0.3](http://www.areadepruebas.com.ar/) translated by seacat
