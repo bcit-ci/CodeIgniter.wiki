@@ -98,7 +98,8 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 (order by version and country name)
 
-
+###  [2.1.3]
+ - Spanish Translation [[File:https://github.com/paquitodev/spanish_ci/archive/master.zip]], Repo: https://github.com/paquitodev/spanish_ci (Reynier Perez Mira aka Paquitodev)
 
 #### [1.7.2]
 
