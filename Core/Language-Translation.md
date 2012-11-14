@@ -82,6 +82,8 @@ You can contribute to your own language. This way everybody can download the lat
     When you send a contribute request, send the languages you want to edit.
 
 ### Language Pack Repositories
+SPANISH [spanish_ci] (https://github.com/paquitodev/spanish_ci) (paquitodev)
+Github repo with version 2.1.3
 
 FRENCH [ci-french-language-set](https://github.com/tomcode/ci-french-language-set) (tomcode)
 Github repo with versions 1.6.1 up to current 2.1.2  
@@ -97,10 +99,6 @@ See also [[Category:Contributions::Languages]] for more language packs.
 
 
 (order by version and country name)
-
-###  [2.1.3]
- - Spanish Translation: https://github.com/paquitodev/spanish_ci (Reynier Perez Mira aka Paquitodev)
-
 #### [1.7.2]
 
 
