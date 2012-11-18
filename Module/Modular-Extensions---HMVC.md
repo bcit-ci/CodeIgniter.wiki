@@ -2,7 +2,7 @@
  
 ### [Modular Extensions - HMVC has been relocated to BitBucket](http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc)
 
-For the most up to date documentation, read the [BitBucket Wiki](http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc/wiki/Home),
+For the most up to date documentation, read the [BitBucket Overview](http://bitbucket.org/wiredesignz/codeigniter-modular-extensions-hmvc),
 ### Support development of Modular Extensions - HMVC
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FK79XNCUE9P5C"><img src="https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif" alt="Support development" /></a>
