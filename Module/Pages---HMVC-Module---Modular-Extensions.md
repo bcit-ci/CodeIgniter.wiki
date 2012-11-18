@@ -8,7 +8,7 @@ To use, create a new module directory called "pages" and put these files into pa
 
 the parent controller class
 ```php
-&lt;?php
+<?php
 
 class Page_base extends Controller {
 
@@ -51,7 +51,7 @@ class Page_base extends Controller {
 
 the child class
 ```php
-&lt;?php
+<?php
 
 require_once('Page_base.php');
 
@@ -74,24 +74,21 @@ class Pages extends Page_base {
 ```
 
 This is the index.php view file &#40;called by default in the _remap setup&#41;
-```php
-&lt;?php echo date('Ymd H:i:s'&#41;; ?&gt;
-<br>this is an INDEX PAGE!<br>
-&lt;?php echo anchor('pages/another'&#41;; ?&gt;<br>
-&lt;?php echo anchor('pages/page_method_in_child'&#41;; ?&gt;<br>
-&lt;?php echo anchor('pages/page_method_in_parent'); ?&gt;
-&lt;?php // Location: ./application/modules/pages/views/index.php ?&gt;
-```
+
+    <?php echo date('Ymd H:i:s'); ?><br />
+     this is an INDEX PAGE!<br />
+    <?php echo anchor('pages/another'); ?>;<br />
+    <?php echo anchor('pages/page_method_in_child'); ?><br />
+    <?php echo anchor('pages/page_method_in_parent'); ?>
+    <?php // Location: ./application/modules/pages/views/index.php ?>
 
 Start at this url:
-```php
-http://domain.com/pages
-```
+
+    http://domain.com/pages
 
 or even this url:
-```php
-http://domain.com/pages/index
-```
+
+    http://domain.com/pages/index  
 
 and it loads the index page ( in the index page is the link: http://domain.com/pages/another )
 
