@@ -151,7 +151,8 @@ class Native_session {
     */
     function destroy()
     {
-        unset($_SESSION);
+        //unset($_SESSION);
+        session_unset();
         if ( isset( $_COOKIE[session_name()] ) )
         {
               setcookie(session_name(), '', time()-42000, '/');
