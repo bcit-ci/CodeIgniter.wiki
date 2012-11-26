@@ -1,3 +1,4 @@
+```php
 <?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -277,8 +278,9 @@ class Ajax_pagination {
 }
 // END Pagination Class
 ?>
-
+```
 //controller
+```php
 <?php class My_data_page extends CI_Controller{
    
     function __construct() {
@@ -344,9 +346,9 @@ class Ajax_pagination {
     }
 } 
 ?>
-
+```
 ///View
-
+```php
 <script type="text/javascript" src="<?php echo base_url(); ?>login/js/prototype.js"></script>
 
 
@@ -368,3 +370,4 @@ echo $this->ajax_pagination->create_links();
 print $this->table->generate($makeColums);
 ?>
 </div> 
+```
