@@ -1,3 +1,4 @@
+### Library
 ```php
 <?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
@@ -279,7 +280,7 @@ class Ajax_pagination {
 // END Pagination Class
 ?>
 ```
-//controller
+###controller
 ```php
 <?php class My_data_page extends CI_Controller{
    
@@ -347,7 +348,7 @@ class Ajax_pagination {
 } 
 ?>
 ```
-///View
+###View
 ```php
 <script type="text/javascript" src="<?php echo base_url(); ?>login/js/prototype.js"></script>
 
