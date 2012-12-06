@@ -9,14 +9,14 @@ An entry:
 ```php
 RewriteCond %{SERVER_PORT} 80 
 RewriteCond %{REQUEST_URI} controller/function
-RewriteRule ^(.*)$ https://www.yourdomain.com/controller/function[R=301,L]
+RewriteRule ^(.*)$ https://www.yourdomain.com/controller/function [R=301,L]
 ```
 
 An exit:
 ```php
 RewriteCond %{SERVER_PORT} !80 
 RewriteCond %{REQUEST_URI} controller/function
-RewriteRule ^(.*)$ http://www.yourdomain.com/controller/function[R=301,L]
+RewriteRule ^(.*)$ http://www.yourdomain.com/controller/function [R=301,L]
 ```
 
 Duplicate the code for various entry and exit points.
