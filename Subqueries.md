@@ -38,16 +38,3 @@ $sub->select('4 AS test2', false);
 $this->subquery->end_subquery('testing2');
 
 ```
-
-Methods:
-[quote]start_subquery($statement, $join_type, $join_on) - Opens a subquery, and returns a DB object.  Call all active record methods on this object.
-  Parameters:
-    $statement - SQL statement to put subquery into (select, from, join, etc.)
-    $join_type - JOIN type (only for join statements)
-    $join_on - JOIN ON clause (only for join statements)
-  Return:
-    database object
-
-end_subquery($alias) - Closes a subquery.
-  Parameters:
-    $alias - Alias to use for subquery[/quote]
