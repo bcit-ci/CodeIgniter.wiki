@@ -60,4 +60,4 @@ Google Maps JavaScript API v3 Library allows you to generate Google map on your 
 **markers ->** Any number of markers as an array array('Marker Title' => 'latitude,longitude');
 
 ## Download Library
-* [Latest Version 1.01](http://mozzat.net/infinite/ci/google_maps)
+* [Latest Version 1.01](http://ci.w3capsule.org/google-map-v1.01.zip)
