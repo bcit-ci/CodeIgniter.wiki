@@ -1,4 +1,4 @@
-Persona is a password less login system created by Mozilla ([read more](http://www.mozilla.org/en-US/persona/)). For additional information, look at the [Mozilla developer site]https://developer.mozilla.org/en-US/docs/persona).
+Persona is a password less login system created by Mozilla ([read more](http://www.mozilla.org/en-US/persona/)). For additional information, look at the [Mozilla developer site](https://developer.mozilla.org/en-US/docs/persona).
 ***
 First step to integrate it is, creating a library (+helpers) which does all the complicated stuff
 ```php
