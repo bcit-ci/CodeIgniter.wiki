@@ -31,7 +31,7 @@ $basepath = dirname(FCPATH);
 
 foreach($filenames as $key=>$filename)
 {
-    $this->fpdf->initialize('P','mm','A4')
+    $this->fpdf->initialize('P','mm','A4');
     $this->fpdf->AddPage();
     $this->fpdf->SetFont('Arial','B',16);
     $this->fpdf->Cell(40,10,$filecontents[$key]);
