@@ -50,17 +50,19 @@ Models:
 ### Database
 
 Let's start with the 'links' table in your site database.  It will need the following fields:
+```
 id - autoincrement
 link_title - varchar(50)
 link_url - varchar(255)
-
+```
 Feel free to add a few sample data into the database.
 
 Create a user for the database.  Try avoiding using the 'root' (sa) account to ensure a level of security is maintained.
 
 ### Code Igniter Database Configuration
 
-Using a default CI installation, open the system/application/config/database.php file:```php
+Using a default CI installation, open the system/application/config/database.php file:
+```php
 
 $db['default']['hostname'] = "localhost";
 $db['default']['username'] = "username"; //don't use root
@@ -96,44 +98,48 @@ Here's the easiest approach that I've found:
 #### The view(s)
 
 I've gone ahead with an ultra-super-simple view.  It's almost insulting; but bear with me.
-application/views/layout/main.php```php
+application/views/layout/main.php
+```php
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-&lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
-&lt;head&gt;
-&lt;meta http-equiv="Content-Type" content="text/html; charset=utf-8" /&gt;
-&lt;title&gt;&lt;?= $title ?&gt;&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-<h1>&lt;?= $current_page ?&gt;</h1>
-<div>&lt;?= $navigation ?&gt;</div>
-<div>&lt;?= $content ?&gt;</div>
-&lt;/body&gt;
-&lt;/html&gt;
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title><?= $title ?></title>
+</head>
+<body>
+<h1><?= $current_page ?></h1>
+<div><?= $navigation ?></div>
+<div><?= $content ?></div>
+</body>
+</html>
 
 ```
 You can see that there are three variables:
+```
 title - the page title
 current_page - a header tag indicating the page title
 navigation - a block for page navigation
 content - a block for code fragments
-
-application/views/navigation/nav_main.php```php
+```
+application/views/navigation/nav_main.php
+```php
 
 <ul id="navigation">
-  <li>&lt;?= anchor("","Home") ?&gt;</li>
-  <li>&lt;?= anchor("links","Links") ?&gt;</li>
+  <li><?= anchor("","Home") ?></li>
+  <li><?= anchor("links","Links") ></li>
 </ul>
 
 ```
 I'm using the URL helper in that view to make my links
 
 Finally, some content:
-application/views/content/link_list.php```php
+application/views/content/link_list.php
+```php
 
-&lt;?php foreach($links as $link): ?&gt;
-<p>&lt;?= anchor($link->link_url,$link->link_title) ?&gt;&lt;?= anchor('edit/'.$link->id,"Edit") ?&gt;</p>
-&lt;?php endforeach; ?&gt;
+<?php foreach($links as $link): ?>
+<p><?= anchor($link->link_url,$link->link_title) ?><?= anchor('edit/'.$link->id,"Edit") ?></p>
+<?php endforeach; ?>
 
 ```
 Notice the similarity between this view and the database?
@@ -141,8 +147,8 @@ Notice the similarity between this view and the database?
 #### The controller
 
 Let's use the controller to put some of it together:
-application/controllers/welcome.php```php
-
+application/controllers/welcome.php
+```php
 
 //function Welcome() (php4, php5 below)
 function __construct()
@@ -171,9 +177,10 @@ You'll also notice that I left the 'content' blank. (I'll get to that in a minut
 #### The model
 
 To get the list of links from the database, we need to build a model:
-application/models/links.php (lowercase 'L' for the file name)```php
+application/models/links.php (lowercase 'L' for the file name)
+```php
 
-&lt;?php
+<?php
 //capital L for class name
 class Links extends Model {
 
@@ -186,13 +193,14 @@ class Links extends Model {
    return $query->result();
   }
 }
-?&gt;
+?>
 
 ```
 This model provides a simple function - get_links - to get all records from the links database we created earlier.
 
 Now, let's update the controller:
-application/controllers/welcome.php```php
+application/controllers/welcome.php
+```php
 
 function index() 
 {
