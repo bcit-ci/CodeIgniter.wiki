@@ -5,7 +5,7 @@ Trick for implement easily an Autocomplete Ajax. **This requires jQuery!**
 <b>Advantages!</b>
 
 * You dont need other plugin for use autocomplete
-* Works whit all browsers
+* Works with all browsers
 * Faster
 * Customizable with css
 * Easy implementation in CI.
