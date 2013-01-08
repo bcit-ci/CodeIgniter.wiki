@@ -277,6 +277,8 @@ A website with reviews about restaurants in Athens, Greece.
 
 **[DocSuggest](http://www.docsuggest.com/)**. Online doctors appointment booking system in India.
 
+**[Festival Sudety](http://sudety.tapointa.cz/)**- Website based on CI 2.1.3
+
 ### Other Helpful Links
 
 
