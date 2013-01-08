@@ -16,7 +16,7 @@ PHP 5
 ### Installation
 
 Create a MY_Controller.php, insert the class that follows and store it in
-**APPPATH/libraries/** folder
+**APPPATH/core folder
 
 ### Download
 
@@ -33,7 +33,7 @@ Create a MY_Controller.php, insert the class that follows and store it in
  *         3. Uses the _output method for controling the controllers output.
  *         4. Can load relative content with in the form of modules (views)
  */
-class MY_Controller extends Controller {
+class MY_Controller extends CI_Controller {
     /* Output control constants */
     const OUTPUT_TEMPLATE = 10;
     const OUTPUT_NORMAL = 11;
@@ -85,7 +85,7 @@ class MY_Controller extends Controller {
      * The MY_Controller constructor method.
      */
     function __construct(){
-        parent::Controller();
+        parent::__construct();
                 
         //Initializing the controller
         //Get the default charset from the config file.
@@ -189,7 +189,7 @@ class MY_Controller extends Controller {
      * @param boolean $custom_url Default FALSE. A flag to determine if the given $file is an url or just a file inside the public/js/ folder.
      * @return bool
      */
-    public function _add_js_file&#40;$file, $custom_url=false&#41;{
+    public function _add_js_file($file, $custom_url=false){
         
         if($custom_url===false){
             $filepath = $this->public_folder . $this->js_folder . str_replace('.js','',$file) . ".js";
@@ -221,7 +221,7 @@ class MY_Controller extends Controller {
      * @param boolean $custom_url Default FALSE. A flag to determine if the given $file is an url or just a file insite the public/js/ folder.
      * @return bool
      */
-    public function _add_css_file&#40;$file, $custom_url=false&#41;{
+    public function _add_css_file($file, $custom_url=false){
         if(!$custom_url){
             
             $filepath = $this->public_folder . $this->css_folder . str_replace('.css','',$file) . ".css";
