@@ -31,7 +31,7 @@ b) In **.application/config/config.php** set to blank
 
 ```php
 
-&lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
+<?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 
 // Originaly CodeIgniter i18n library by Jérôme Jaglale
 // http://maestric.com/en/doc/php/codeigniter_i18n
@@ -49,120 +49,120 @@ load the MX_Loader class */
 class MY_Lang extends CI_Lang {
 
 
-    /**************************************************
-     configuration
-    ***************************************************/
-   
-    // languages
-    private $languages = array(
-        'en' => 'english',
-        'de' => 'german',
-        'fr' => 'french',
-        'nl' => 'dutch'
-    );
-   
-    // special URIs (not localized)
-    private $special = array (
-        "admin"
-    );
+  /**************************************************
+   configuration
+  ***************************************************/
+ 
+  // languages
+  private $languages = array(
+    'en' => 'english',
+    'de' => 'german',
+    'fr' => 'french',
+    'nl' => 'dutch'
+  );
+ 
+  // special URIs (not localized)
+  private $special = array (
+    "admin"
+  );
+  
+  // where to redirect if no language in URI
+  private $uri;
+  private $default_uri;
+  private $lang_code;
+ 
+  /**************************************************/
     
-    // where to redirect if no language in URI
-    private $uri;
-    private $default_uri;
-    private $lang_code;
-   
-    /**************************************************/
     
+  function MY_Lang()
+  {
+    parent::__construct();
     
-    function MY_Lang()
+    global $CFG;
+    global $URI;
+    global $RTR;
+    
+    $this->uri = $URI->uri_string();
+    $this->default_uri = $RTR->default_controller;
+    
+    $uri_segment = $this->get_uri_lang($this->uri);
+    $this->lang_code = $uri_segment['lang'] ;
+    
+    $url_ok = false;
+    if ((!empty($this->lang_code)) && (array_key_exists($this->lang_code, $this->languages)))
     {
-        parent::__construct();
-        
-        global $CFG;
-        global $URI;
-        global $RTR;
-        
-        $this->uri = $URI->uri_string();
-        $this->default_uri = $RTR->default_controller;
-        
-        $uri_segment = $this->get_uri_lang($this->uri);
-        $this->lang_code = $uri_segment['lang'] ;
-        
-        $url_ok = false;
-        if ((!empty($this->lang_code)) && (array_key_exists($this->lang_code, $this->languages)))
-        {
-            $language = $this->languages[$this->lang_code];
-            $CFG->set_item('language', $language);
-            $url_ok = true;
-        }
-        
-     if ((!$url_ok) && (!$this->is_special($uri_segment['parts'][0]))) // special URI -> no redirect
-     {
+        $language = $this->languages[$this->lang_code];
+        $CFG->set_item('language', $language);
+        $url_ok = true;
+    }
+      
+    if ((!$url_ok) && (!$this->is_special($uri_segment['parts'][0]))) // special URI -> no redirect
+    { 
       // set default language
       $CFG->set_item('language', $this->languages[$this->default_lang()]);
       
       $uri = (!empty($this->uri)) ? $this->uri: $this->default_uri;
-          $uri = ($uri[0] != '/') ? '/'.$uri : $uri;
+      $uri = ($uri[0] != '/') ? '/'.$uri : $uri;
       $new_url = $CFG->config['base_url'].$this->default_lang().$uri;
       
       header("Location: " . $new_url, TRUE, 302);
       exit;
-     }
     }
+  }
 
     
     
-    // get current language
-    // ex: return 'en' if language in CI config is 'english' 
-    function lang()
+  // get current language
+  // ex: return 'en' if language in CI config is 'english' 
+  function lang()
+  {
+    global $CFG;        
+    $language = $CFG->item('language');
+    
+    $lang = array_search($language, $this->languages);
+    if ($lang)
     {
-        global $CFG;        
-        $language = $CFG->item('language');
-        
-        $lang = array_search($language, $this->languages);
-        if ($lang)
-        {
-            return $lang;
-        }
-        
-        return NULL;    // this should not happen
+      return $lang;
     }
     
+    return NULL;    // this should not happen
+  }
     
-    function is_special($lang_code)
-    {
-        if ((!empty($lang_code)) && (in_array($lang_code, $this->special)))
-            return TRUE;
-        else
-            return FALSE;
-    }
+    
+  function is_special($lang_code)
+  {
+    if ((!empty($lang_code)) && (in_array($lang_code, $this->special)))
+      return TRUE;
+    else
+      return FALSE;
+  }
+ 
    
-   
-    function switch_uri($lang)
-     {
-         if ((!empty($this->uri)) && (array_key_exists($lang, $this->languages)))
-         {
-
-          if ($uri_segment = $this->get_uri_lang($this->uri))
-          {
-           $uri_segment['parts'][0] = $lang;
-           $uri = implode('/',$uri_segment['parts']);
-          }
-          else
-          {
-           $uri = $lang.'/'.$this->uri;
-          }
-         }
-
-         return $uri;
-     }
-    
- //check if the language exists
- //when true returns an array with lang abbreviation + rest
-    function get_uri_lang($uri = '')
+  function switch_uri($lang)
+  {
+    if ((!empty($this->uri)) && (array_key_exists($lang, $this->languages)))
     {
-     if (!empty($uri))
-     {
+
+      if ($uri_segment = $this->get_uri_lang($this->uri))
+      {
+        $uri_segment['parts'][0] = $lang;
+        $uri = implode('/',$uri_segment['parts']);
+      }
+      else
+      {
+        $uri = $lang.'/'.$this->uri;
+      }
+    }
+
+    return $uri;
+  }
+    
+  //check if the language exists
+  //when true returns an array with lang abbreviation + rest
+  function get_uri_lang($uri = '')
+  {
+    if (!empty($uri))
+    {
       $uri = ($uri[0] == '/') ? substr($uri, 1): $uri;
       
       $uri_expl = explode('/', $uri, 2);
@@ -171,41 +171,41 @@ class MY_Lang extends CI_Lang {
       
       if (array_key_exists($uri_expl[0], $this->languages))
       {
-       $uri_segment['lang'] = $uri_expl[0];
+        $uri_segment['lang'] = $uri_expl[0];
       }
       return $uri_segment;
-     }
-     else
-      return FALSE;
     }
+    else
+      return FALSE;
+  }
 
     
-    // default language: first element of $this->languages
-     function default_lang()
- {
-  $browser_lang = !empty($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? strtok(strip_tags($_SERVER['HTTP_ACCEPT_LANGUAGE']), ',') : '';
-  $browser_lang = substr($browser_lang, 0,2);
-  return (array_key_exists($browser_lang, $this->languages)) ? $browser_lang: 'en';
- }
+  // default language: first element of $this->languages
+  function default_lang()
+  {
+    $browser_lang = !empty($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? strtok(strip_tags($_SERVER['HTTP_ACCEPT_LANGUAGE']), ',') : '';
+    $browser_lang = substr($browser_lang, 0,2);
+    return (array_key_exists($browser_lang, $this->languages)) ? $browser_lang: 'en';
+  }
     
     
-    // add language segment to $uri (if appropriate)
-    function localized($uri)
+  // add language segment to $uri (if appropriate)
+  function localized($uri)
+  {
+    if (!empty($uri))
     {
-     if (!empty($uri))
-     {
       $uri_segment = $this->get_uri_lang($uri);
       if (!$uri_segment['lang'])
       {
 
-       if ((!$this->is_special($uri_segment['parts'][0])) && (!preg_match('/(.+)\.[a-zA-Z0-9]{2,4}$/', $uri)))
-       {
-                 $uri = $this->lang() . '/' . $uri;
-                }
-            }
-     }
-        return $uri;
+        if ((!$this->is_special($uri_segment['parts'][0])) && (!preg_match('/(.+)\.[a-zA-Z0-9]{2,4}$/', $uri)))
+        {
+          $uri = $this->lang() . '/' . $uri;
+        }
+      }
     }
+    return $uri;
+  }
 } 
 
 // END MY_Lang Class
@@ -233,7 +233,7 @@ Now, links to "admin" won't be prefixed by the current language.
 
 ```php
 
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 // Originaly CodeIgniter i18n library by Jérôme Jaglale
 // http://maestric.com/en/doc/php/codeigniter_i18n
@@ -279,7 +279,8 @@ class MY_Config extends CI_Config {
 
 In case you are going to use **placeholders** (add dynamic variables to your language strings), you'll need to modify the language helper in order to substitute each placeholder ("%s") with its correspondent value.
 ```php
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
  function lang($line, $id = '')
  {
@@ -321,17 +322,20 @@ In case you are going to use **placeholders** (add dynamic variables to your lan
 
 /* End of file MY_language_helper.php */
 /* Location: ./application/helpers/MY_language_helper */
+
 ```
 
 ### 5. Add routes
 
 Add these lines to **./application/config/routes.php**:
 ```php
+
 // URI like '/en/about' -> use controller 'about'
 $route['^(en|de|fr|nl)/(.+)$'] = "$2";
 
 // '/en', '/de', '/fr' and '/nl' URIs -> use default controller
 $route['^(en|de|fr|nl)$'] = $route['default_controller'];
+
 ```
 where **en|de|fr|nl** are the same languages as in your "MY_Lang"'s "$languages" array.
 
@@ -341,7 +345,9 @@ As explained in [CodeIgniter's Language Class user guide](http://codeigniter.com
 
 You can add **placeholders** inside your strings. For instance, if you like to add the "username" to a string, you can by writing this lang string:
 ```php
+
 $lang['welcome'] = "Welcome, %s.";
+
 ```
 
 See **8. Create View** for further reference.
@@ -349,7 +355,8 @@ See **8. Create View** for further reference.
 ### 7. Create Controller
 
 ```php
-&lt;?php
+
+<?php
 class About extends Controller {
  
  function index()
@@ -368,15 +375,18 @@ class About extends Controller {
  
 /* End of file about.php */
 /* Location: ./application/controllers/about.php */
+
 ```
 
 ### 8. Create View
 
 To fetch a lang line or add an anchor:
 ```php
-<p>&lt;?=lang('about.gender')?&gt;</p>
+
+<p><?=lang('about.gender')?></p>
  
-<p>&lt;?=anchor('music','Shania Twain')?&gt;</p>
+<p><?=anchor('music','Shania Twain')?></p>
+
 ```
 
 Read [CodeIgniter's Language Helper user guide](http://codeigniter.com/user_guide/helpers/language_helper.html) to learn more on how to fetch language lines.
@@ -384,13 +394,19 @@ Read [CodeIgniter's Language Helper user guide](http://codeigniter.com/user_guid
 
 In case you use placeholders inside your language strings, you can use them like this:
 ```php
-<p>&lt;?php $username = "John Doe";
-echo lang('welcome', $username)?&gt;</p>
+
+<p><?php $username = "John Doe";
+echo lang('welcome', $username)?></p>
+
 ```
 
-This should appear like: ```php
+This should appear like: 
+```php
+
 Welcome, John Doe.
-``` (Using the language string of step 6)
+
+``` 
+(Using the language string of step 6)
 
 
 
@@ -402,22 +418,28 @@ That's all. Try it, it should work!
 
 - Links to internal pages are prefixed by the current language, but links to files are not:
 ```php
+
 site_url('about/my_work');
 // http://mywebsite.com/en/about/my_work
 
 site_url('css/styles.css');
 // http://mywebsite.com/css/styles.css
+
 ```
 
 - Get the current language:
 ```php
+
 $this->lang->lang();
 // en
+
 ```
 
 - Switch to another language:
 ```php
+
 anchor($this->lang->switch_uri('fr'),'Display current page in French');
+
 ```
 
 ## Further information and useful modifications
