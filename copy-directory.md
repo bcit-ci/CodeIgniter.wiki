@@ -1,4 +1,4 @@
-My first contribution :).... My function to copy all directory's content, use it as you want but the best way would be to include it in the directory helper because it uses directory_map function or to load both directory helper and whatever helper this function would be in
+My first contribution :).... My function to copy a directory (and its contents) recursively. Use it as you want, but the best way would be to extend the _directory_ helper because it uses the _directory_map_ method. Or, you could load the _directory_ helper and whatever helper this function would be in. See http://ellislab.com/codeigniter/user-guide/general/helpers.html for how to extend helpers.
 
 ```php
 
@@ -20,8 +20,8 @@ if(!function_exists('directory_copy'))
         $srcdir=rtrim($srcdir,'/');
         $dstdir=rtrim($dstdir,'/');
 
-        //creating the destenation directory
-        if(!is_dir($dstdir))mkdir($dstdir);
+        //creating the destination directory
+        if(!is_dir($dstdir))mkdir($dstdir, 0777, true);
         
         //Mapping the directory
         $dir_map=directory_map($srcdir);
@@ -31,7 +31,7 @@ if(!function_exists('directory_copy'))
             if(is_numeric($object_key))
                 copy($srcdir.'/'.$object_value,$dstdir.'/'.$object_value);//This is a File not a directory
             else
-                directory_copy($srcdir.'/'.$object_key,$dstdir.'/'.$object_key);//this is a dirctory
+                directory_copy($srcdir.'/'.$object_key,$dstdir.'/'.$object_key);//this is a directory
         }
     }
 }
