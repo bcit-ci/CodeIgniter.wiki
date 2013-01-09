@@ -1,4 +1,4 @@
-My first contribution :).... My function to copy a directory (and its contents) recursively. Use it as you want, but the best way would be to extend the _directory_ helper because it uses the _directory_map_ method. Or, you could load the _directory_ helper and whatever helper this function would be in. See http://ellislab.com/codeigniter/user-guide/general/helpers.html for how to extend helpers.
+Copy a directory (and its contents) recursively. The best way to use this would be to extend the _directory_ helper because it uses the _directory_map_ method. Or, you could load the _directory_ helper and whatever helper this function would be in.
 
 ```php
 
