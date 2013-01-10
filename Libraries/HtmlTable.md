@@ -8,7 +8,7 @@ HTML Table Extension integrates the original HTML Table Library.
 Although it is a extention it generate very simple tables. If there is a need it can become more flexible i think.
 
 It generate full HTML-Table like this:
-```php
+```html
 
 <table ...> <!-- start the table -->
   <thead>  <!-- one row for table header -->
