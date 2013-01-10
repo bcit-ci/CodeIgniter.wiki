@@ -3,7 +3,7 @@ I created a Download helper (CI 2.0) for LARGE files (without increasing your ph
 MY_download_helper.php (place it in, application > helpers)
 ```php
 
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * Force Download
  *
