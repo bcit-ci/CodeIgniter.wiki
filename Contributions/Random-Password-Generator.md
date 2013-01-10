@@ -7,7 +7,7 @@ This helper will help you get a random password, written by [bjornbjorn](http://
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 
 if ( ! function_exists('get_random_password'))
