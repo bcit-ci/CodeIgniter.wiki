@@ -14,7 +14,7 @@ I use [[ADODB]] as a database backend instead of CI's database library, because 
 ### Basic layout
 
 ```php
-&lt;?php
+<?php
 
 class user_model extends SuperModel {
   var $fields = array(
@@ -52,7 +52,7 @@ class user_model extends SuperModel {
     'fulllist' = array('username');
   );
 }
-?&gt;
+?>
 ```
 
 For more information on fields, see [[SuperModel::Fields]]. For types and their corresponding HTML controls, see [[SuperModel::Controls]].
