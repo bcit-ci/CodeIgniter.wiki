@@ -10,19 +10,19 @@ If you need help or even better have improvements let me know, please.
 
 This will create a row with a single item and the key will be the heading:
 ```php
-$form['Group'] = '&lt;input type="text" name="group" /&gt;';
+$form['Group'] = '<input type="text" name="group" />';
 ```
 This will create a row with two itens and the second keys will be the headings:
 Note the [1]. Numeric keys will be multi item rows. You can add as many items to a row as you need.
 ```php
-$form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
-$form[1]['Group'] = '&lt;input type="text" name="group" /&gt;';
+$form[1]['slug'] =  '<input type="text" name="slug" />';
+$form[1]['Group'] = '<input type="text" name="group" />';
 ```
 3 items:
 ```php
-$form[2]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
-$form[2]['Group'] = '&lt;input type="text" name="group" /&gt;';
-$form[2]['Template'] = '&lt;input type="text" name="Template" /&gt;';
+$form[2]['slug'] =  '<input type="text" name="slug" />';
+$form[2]['Group'] = '<input type="text" name="group" />';
+$form[2]['Template'] = '<input type="text" name="Template" />';
 ```
 
 This will create the form and the table:
@@ -31,14 +31,14 @@ This will create the form and the table:
 function addPage()
 {
         $data =  form_open('admin/addPage', $attributes);
-        $form['Title'] = '&lt;input type="text" name="Title" value="" maxlength="200" size="50" /&gt;';
-        $form[1]['slug'] =  '&lt;input type="text" name="slug" /&gt;';
+        $form['Title'] = '<input type="text" name="Title" value="" maxlength="200" size="50" />';
+        $form[1]['slug'] =  '<input type="text" name="slug" />';
         $form[1]['Group'] =  form_dropdown('groups', user_groups(), 'User');
-        $form['Body'] =  '&lt;textarea name="Body" rows="20" cols="80" /&gt;&lt;/textarea&gt;';
-        $form[''] =  '&lt;input type="submit" name="submit_page" value="Submit" /&gt;';
-$this->load->library('table');
-$data .= $this->table->form_table($form);
-        $data .= '&lt;/form&gt;';
+        $form['Body'] =  '<textarea name="Body" rows="20" cols="80" /></textarea>';
+        $form[''] =  '<input type="submit" name="submit_page" value="Submit" />';
+        $this->load->library('table');
+        $data .= $this->table->form_table($form);
+        $data .= '</form>';
         $this->load->view('layout/blank', $data);
 }
 ```
@@ -46,7 +46,7 @@ $data .= $this->table->form_table($form);
 
 **/system/application/libraries/MY_Table.php**
 ```php
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class MY_Table extends CI_Table {
     
@@ -103,12 +103,13 @@ class MY_Table extends CI_Table {
     
 }
 
-?&gt;
+?>
 ```
 ### Example
 
 Here is one more sample with hidden fields and radio buttons:
 ```php
+<?php
 function Form()
 {
     $action = $this->uri->segment(3);
@@ -134,8 +135,8 @@ function Form()
     $this->load->library('table');
     $this->tpl['body'] .= $this->table->form_table($form);
     $this->tpl['body'] .= form_hidden('id', $id);
-    $this->tpl['body'] .= '<div style="text-align: right;">&lt;input type="submit" name="submit_vehicle" value="Submit" /&gt;</div>';
-    $this->tpl['body'] .= '&lt;/form&gt;';
+    $this->tpl['body'] .= '<div style="text-align: right;"><input type="submit" name="submit_vehicle" value="Submit" /></div>';
+    $this->tpl['body'] .= '</form>';
     $this->load->view('layout/blank', $this->tpl);
 }
 ```
