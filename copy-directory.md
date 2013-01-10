@@ -1,7 +1,7 @@
 Copy a directory (and its contents) recursively. The best way to use this would be to extend the _directory_ helper because it uses the _directory_map_ method. Or, you could load the _directory_ helper and whatever helper this function would be in.
 
 ```php
-
+<?php
 /**
  * Copy a whole Directory
  *
