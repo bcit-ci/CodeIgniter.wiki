@@ -12,12 +12,13 @@ Code can be found at [https://github.com/ollierattue/codeigniter-sagepay-form](h
 **Setup instructions**
 
 
-$_GET variables need to be enabled because Sage Pay returns a url like payment_status/failure/?crypt=ByQZExM . To enable make these changes to applicaton/config/config.php
+$_GET variables need to be enabled because Sage Pay returns a url like `payment_status/failure/?crypt=ByQZExM` . To enable make these changes to applicaton/config/config.php
 
+```php
 $config['uri_protocol'] = "PATH_INFO";
 $config['permitted_uri_chars'] = 'a-z 0-9~%.:_\-?'; // Added ?
 $config['enable_query_strings'] = TRUE;
-
+```
 
 **Usage**
 
