@@ -4,23 +4,23 @@
 
 
 Form Generation Class integrates the native form helper (with two added functions) and the validation library. It uses Code Igniter 1.5.x. 
-**IMPORTANT:** To run this class in UNIX enviroment you must rename /system/application/config/form_generation.php to /system/application/config/**F**orm_generation.php
+**IMPORTANT:** To run this class in UNIX enviroment you must rename `/system/application/config/form_generation.php` to `/system/application/config/Form_generation.php`
 
 ### Included files
 
 
 **Core**
 
-/application/config/form_generation.php - Config file. Allowed attributes for each input type and autovalidation.
-/application/libraries/Form_generation.php - The library itself.
-/application/libraries/MY_Validation.php - Extension for validation library. Allows Javascript validation and Validation for linked dropdowns.
-/helper/form_helper.php Native helper with two extra methods.
+`/application/config/form_generation.php` - Config file. Allowed attributes for each input type and autovalidation.
+`/application/libraries/Form_generation.php` - The library itself.
+`/application/libraries/MY_Validation.php` - Extension for validation library. Allows Javascript validation and Validation for linked dropdowns.
+`/helper/form_helper.php` Native helper with two extra methods.
 
 **Example**
 
-/application/controllers/forms.php - Example controller
-/application/forms/form_test.php - Example form sintaxis
-/application/views/form_test.php - Example view
+`/application/controllers/forms.php` - Example controller
+`/application/forms/form_test.php` - Example form sintaxis
+`/application/views/form_test.php` - Example view
 
 ### Class Methods
 
@@ -62,12 +62,12 @@ Inside the view you have to use the open() method for the form and then print ea
 
 ```php
 
-&lt;?php echo $this->form_generation->open(); ?&gt;
-&lt;?php echo $this->form_generation->get_label("name"); ?&gt;
-&lt;?php echo $this->form_generation->get_input("name"); ?&gt;
-&lt;?php echo $this->form_generation->get_label("pass"); ?&gt;
-&lt;?php echo $this->form_generation->get_input("pass"); ?&gt;
-&lt;?php echo $this->form_generation->close(); ?&gt;
+<?php echo $this->form_generation->open(); ?>
+<?php echo $this->form_generation->get_label("name"); ?>
+<?php echo $this->form_generation->get_input("name"); ?>
+<?php echo $this->form_generation->get_label("pass"); ?>
+<?php echo $this->form_generation->get_input("pass"); ?>
+<?php echo $this->form_generation->close(); ?>
 
 ```
 
