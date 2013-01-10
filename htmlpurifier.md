@@ -11,7 +11,7 @@ htmlpurifier_helper.php
 
 ```php
 
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 function purify($dirty_html)
 {
@@ -41,14 +41,14 @@ function purify($dirty_html)
     return HTMLPurifier($dirty_html, $config);
 
 }
-?&gt;
+?>
 
 ```
 From the controller:
 
 ```php
 
-&lt;?php
+<?php
     public function cleanmyhtml()
     {
            $this->load->helper('htmlpurifier');
@@ -57,6 +57,6 @@ From the controller:
            echo $clean_html;
     }
 
-?&gt;
+?>
 
 ```
