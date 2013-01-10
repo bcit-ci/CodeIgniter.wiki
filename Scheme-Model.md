@@ -5,7 +5,7 @@ For simplification development I've created model which has basic methods for cr
 Here is example showing how we can create entity like text blocks:
 ```php
 
-&lt;?php
+<?php
 include_once("SchemeModel.php");
 
 class TextBlockModel extends SchemeModel {
