@@ -10,25 +10,25 @@ Although it is a extention it generate very simple tables. If there is a need it
 It generate full HTML-Table like this:
 ```php
 
-<table ...> &lt;!-- start the table --&gt;
-  <thead>  &lt;!-- one row for table header --&gt;
+<table ...> <!-- start the table -->
+  <thead>  <!-- one row for table header -->
     <tr>
       <th>yada</th>
       ...
     </tr>
   </thead>
   <tbody>
-    <tr>  &lt;!-- one row for table sub header --&gt;
+    <tr>  <!-- one row for table sub header -->
       <th>sub yada</th>
       ...
     </tr>
-    <td>  &lt;!-- the n table rows --&gt;
+    <td>  <!-- the n table rows -->
       <th>row1-cell1</th>
       ...
     </td>
     ...
   </tbody>
-  <tfoot> &lt;!-- one row for table footer --&gt;
+  <tfoot> <!-- one row for table footer -->
     <tr>
       <td>end of table</td>
       ...
@@ -79,7 +79,7 @@ To set the subheading. Works exactly like "set_heading".
 ### file: MY_Table.php
 
 ```php
-&lt;?php
+<?php
 /**
 * Based on the original library
 *
@@ -176,7 +176,7 @@ class MY_Table extends CI_Table {
     // Is there a table heading to display?
     if (count($this->heading) > 0)
     {
-      $out .= "&lt;!-- Heading --&gt;";
+      $out .= "<!-- Heading -->";
       $out .= $this->newline;
       $out .= $this->template['heading_open'];
       $out .= $this->newline;
@@ -205,7 +205,7 @@ class MY_Table extends CI_Table {
       // Is there a table heading to display?
       if (count($this->subheading) > 0)
       {
-        $out .= "&lt;!-- Sub Heading --&gt;";
+        $out .= "<!-- Sub Heading -->";
         $out .= $this->newline;
         $out .= $this->template['sub_heading_row_start'];
         $out .= $this->newline;
@@ -224,7 +224,7 @@ class MY_Table extends CI_Table {
       // Build the table rows
       if (count($this->rows) > 0)
       {
-        $out .= "&lt;!-- Table Rows --&gt;";
+        $out .= "<!-- Table Rows -->";
         $out .= $this->newline;
         $i = 1;
         foreach($this->rows as $row)
@@ -268,7 +268,7 @@ class MY_Table extends CI_Table {
     // Is there a table footing to display?
     if (count($this->footing) > 0)
     {
-      $out .= "&lt;!-- Footing --&gt;";
+      $out .= "<!-- Footing -->";
       $out .= $this->newline;
       $out .= $this->template['footing_open'];
       $out .= $this->newline;
