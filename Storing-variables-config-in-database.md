@@ -4,7 +4,7 @@
 Simplifies storing variables in database, for example configuration variables.
 This library is for php5 only.
 
-```php
+```sql
 
 CREATE TABLE IF NOT EXISTS `config` (
   `key` varchar(255) NOT NULL,
@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS `config` (
 
 ```php
 
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
 * Dbvars Library
 * Simplifies storing variables in database, for example configuration variables.
@@ -90,6 +90,6 @@ class Dbvars {
         unset($this->data[$key]);
     }    
 }
-?&gt;
+?>
 
 ```
