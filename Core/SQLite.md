@@ -24,14 +24,17 @@ More information can be found at  [[http://us.php.net/manual/en/sqlite.installat
 ###  Getting Started 
 
 Create a /sqlite/ subdirectory, as in: 
-```php
- CodeIgniter/system/database/sqlite/ 
-``` 
+```
+
+CodeIgniter/system/database/sqlite/
+
+```
 
 Open your **system/application/config/database.php** file for editing.
 
 You only need to define two things here, the database filename and the database driver:
-[pre]
+```php
+
 $db['default']['hostname'] = "";
 $db['default']['username'] = "";
 $db['default']['password'] = "";
@@ -44,14 +47,15 @@ $db['default']['cache_on'] = FALSE;
 $db['default']['cachedir'] = "";2
 $db['default']['char_set'] = "utf8";
 $db['default']['dbcollat'] = "utf8_general_ci";
-[/pre]
+
+```
 
 SQLite databases do not require username/password/host.
 And you also do not have to create the file first, but instead it will create it automatically if it doesn't exist.
 
 ###  File Permissions 
 
-You <strong>MUST</strong> ensure that PHP has proper read/write permissions to that directory or else it will cause errors.  
+You **MUST** ensure that PHP has proper read/write permissions to that directory or else it will cause errors.  
 I recommend using 774 for Linux or g+w and change the group to the correct user.
 In Ubuntu, the group is <strong>www-data</strong> and you would use this:
 ```php
