@@ -6,7 +6,7 @@ A while ago i was wild about [customizing codeigniter.php](http://codeigniter.co
 config/defaults.php :
 ```php
 
-&lt;?php
+<?php
 // set suffixes for the models
 $config['default_model_suffix'] = '_model';
 $config['default_validation_suffix'] = '_validation';
@@ -21,7 +21,7 @@ $config['default_master_view'] = '';
 hooks/defaults.php :
 ```php
 
-&lt;?php
+<?php
 
 class Defaults
 {
