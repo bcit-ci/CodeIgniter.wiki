@@ -1,4 +1,4 @@
-[size=4]Sparks: The caching view library[/size]
+# Sparks: The caching view library
 
 **Goals**
 
@@ -14,7 +14,7 @@ Write your templates with the following syntax:
 
 ```php
 
-&lt;?php echo('This block is cachable'); ?&gt;
+<?php echo('This block is cachable'); ?>
 <$?php echo('This block is not cachable'); ?$>
 
 ```
@@ -35,11 +35,11 @@ Also, within your templates you can use the sparks helpers:
 
 ```php
 
-&lt;html&gt;
-&lt;body&gt;
-&lt;?php sparks_include('another/view/file.php');?&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+<html>
+<body>
+<?php sparks_include('another/view/file.php');?>
+</body>
+</html>
 
 ```
 
@@ -89,15 +89,15 @@ Template view file: (wrapper)
 
 ```php
 
-&lt;html&gt;
-&lt;body&gt;
+<html>
+<body>
 
     <h1>Template header!</h1>
     
-    &lt;?php sparks_content(); ?&gt;
+    <?php sparks_content(); ?>
 
-&lt;/body&gt;
-&lt;/html&gt; 
+</body>
+</html> 
 
 ```
 
@@ -105,10 +105,10 @@ Content page view file:
 
 ```php
 
-<h4>Content file. Todays headline: &lt;?= $headline ?&gt;</h4>
+<h4>Content file. Todays headline: <?= $headline ?></h4>
 
 Username <$?= $username ?$> <br/>
-Cache file generated at: &lt;?= $generate_time ?&gt;, this page generated at: <$?= $view_time ?$> 
+Cache file generated at: <?= $generate_time ?>, this page generated at: <$?= $view_time ?$> 
 
 ```
 
@@ -116,23 +116,23 @@ This example demonstrates automatically wrapping files with a 'wrapper template'
 
 **What actually happens:**
 
-In the first pass, when the cache file is written, the php view file is eval'ed and the <$? ?$> tags are rewritten as &lt;? ?&gt; tags. I.e. the cache file for the example is:
+In the first pass, when the cache file is written, the php view file is eval'ed and the <$? ?$> tags are rewritten as <? ?> tags. I.e. the cache file for the example is:
 
 ```php
 
 
-&lt;html&gt;
-&lt;body&gt;
+<html>
+<body>
 
     <h1>Template header!</h1>
     
 <h4>Content file. Todays headline: Welcome to Sparks!</h4>
 
-Username &lt;?= $username ?&gt; <br/>
-Cache file generated at: 11343243255, this page generated at: &lt;?= $view_time ?&gt; 
+Username <?= $username ?> <br/>
+Cache file generated at: 11343243255, this page generated at: <?= $view_time ?> 
 
-&lt;/body&gt;
-&lt;/html&gt; 
+</body>
+</html> 
 
 ```
 
