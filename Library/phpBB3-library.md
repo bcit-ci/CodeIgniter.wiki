@@ -18,7 +18,7 @@ Version 1.0 (05.08.2009): Initial release
 ## Code
 
 ```php
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter phpBB3 Library
@@ -337,7 +337,7 @@ class Phpbb_library
 This really short and simple example will display the username, user ID and the groups which the currently logged-in user belongs to (I'm sure you get the idea).
 
 ```php
-&lt;?php
+<?php
 
 class Phpbb_library_test extends Controller
 {
@@ -371,5 +371,4 @@ class Phpbb_library_test extends Controller
     }
 }
 
-?&gt;
 ```
