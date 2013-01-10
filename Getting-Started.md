@@ -18,7 +18,7 @@ The text in your articles will be formatted automatically.  Any text separated w
 To create a link to an article you'll use double brackets, like this:
 
 ```php
-A mug of &#91;&#91;hot chocolate&#93;&#93; goes great with this sandwich.
+A mug of [[hot chocolate]] goes great with this sandwich.
 ```
 
 Which would display this:
@@ -42,20 +42,20 @@ To edit an article click on the **edit link**. This puts the article in "edit mo
 Assigning an article to a category is easily accomplished with **wiki syntax**. For example, to assign an article a category called **sandwiches** you would click on the **edit link** to enter the article's edit mode and add the following anywhere in the article:
 
 ```php
-&#91;&#91;Category:Sandwiches&#93;&#93;
+[[Category:Sandwiches]]
 ```
 
 This would automatically assign the article to the **Sandwiches** category. If the category doesn't exist, the wiki will create it automatically. To add multiple categories just add an additional category like so:
 
 ```php
-&#91;&#91;Category:Sandwiches&#93;&#93;
-&#91;&#91;Category:Peanut Butter&#93;&#93;
+[[Category:Sandwiches]]
+[[Category:Peanut Butter]]
 ```
 
 This would assign the article to the **Sandwiches** and **Peanut Butter** categories. And finally, you can add sub-categories. For example, let's say you want to create a "breakfast" sub-category for the main (also called "parent") **Sandwiches** category. The following would do that:
 
 ```php
-&#91;&#91;Category:Sandwiches::Breakfast&#93;&#93;
+[[Category:Sandwiches::Breakfast]]
 ```
 
 Now the article is assigned to the **Sandwiches** parent category and the **Breakfast** sub-category.
