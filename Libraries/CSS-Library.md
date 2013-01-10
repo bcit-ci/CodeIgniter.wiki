@@ -5,10 +5,11 @@ So this is actually attempt number two for this library.  The first one worked O
 Here's what it does:  It collects CSS files into 'bundles,' it allows you to add CSS files from any model/controller/library/sub-view/wherever, it makes sure you never include the same CSS file more than once on the same page, and (depending on config) it will compress and GZIP your CSS.
 
 'Bundles' are new in this version.  Bundles are very similar to using a 'master CSS file.'  For those who are unfamiliar, a master CSS looks something like this:
-
+```css
 @import url("reset.css");
 @import url("form.css");
 // etc...
+```
 
 The purpose of a master CSS file is to allow you to break your CSS up into more meaningful chunks.
 
@@ -26,27 +27,28 @@ Here's how it works.  The library maintains a queue (as opposed to a stack) of C
 
 Ignoring multiple requests is a great feature.  I use it to advantage all the time in my form library... every form field simply links a CSS file that contains what it needs, I have a bundle of CSS files for general forms and a couple other CSS files for form field types that use a lot of CSS but are rarely used (like file uploads).  The CSS Library keeps it all sorted out for me.
 
-When you call $this->css->getlinks(), the Library does it's thing.  If bundling and gzipping are both turned off, then it just produces links to all the CSS files - use this for debugging your CSS.  If bundling OR gzipping is turned on, then it   writes files into the the css subdirectory of the cache directory (a little foreshadowing of a future Library).  If gzipping is turned on, then these are PHP files, otherwise they are CSS files.  Finally, it generates links to the files just created.
+When you call `$this->css->getlinks()`, the Library does it's thing.  If bundling and gzipping are both turned off, then it just produces links to all the CSS files - use this for debugging your CSS.  If bundling OR gzipping is turned on, then it   writes files into the the css subdirectory of the cache directory (a little foreshadowing of a future Library).  If gzipping is turned on, then these are PHP files, otherwise they are CSS files.  Finally, it generates links to the files just created.
 
 Getting started:
 
-1) put config/css.php in your config directory
-2) put libraries/css.php in your libraries directory
-3) edit config/css.php - there are lots of comments in there
-4) create directories for the cached files like this:
-your_cache_directory_path/css
+1. put config/css.php in your config directory
+2. put libraries/css.php in your libraries directory
+3. edit config/css.php - there are lots of comments in there
+4. create directories for the cached files like this:
+`your_cache_directory_path/css`
 and change the permissions so PHP can write to it
-5) autoinclude the css library (if you are using the Site Library, be sure to include the Site Library before the CSS Library)
-6) add CSS links from your controllers/models/libraries/subviews/wherever like this:
-
+5. autoinclude the css library (if you are using the Site Library, be sure to include the Site Library before the CSS Library)
+6. add CSS links from your controllers/models/libraries/subviews/wherever like this:
+```
 $this->css->addlink('form');
-
-7) add the following code to your template (where you would normally put the links to your CSS files)
-
-&lt;?php
+```
+7. add the following code to your template (where you would normally put the links to your CSS files)
+```php
+<?php
 $ci=& get_instance();
 echo $ci->site->getlinks();
-?&gt;
+?>
+```
 
 That's it.  If you like this Library, stay tuned because I'm working on one to do the same sorts of things for javascript...
 
