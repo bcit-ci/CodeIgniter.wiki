@@ -4,18 +4,18 @@ In the new Code Igniter the older plugin for generate captcha don't exist; i hav
 The code of captcha library
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
- * Code Igniter
+ * CodeIgniter
  *
  * An open source application development framework for PHP 4.3.2 or newer
  *
- * @package        CodeIgniter
- * @author        Rick Ellis
- * @copyright    Copyright (c) 2006, pMachine, Inc.
- * @license        http://www.codeignitor.com/user_guide/license.html
+ * @package     CodeIgniter
+ * @author      Rick Ellis
+ * @copyright   Copyright (c) 2006, pMachine, Inc.
+ * @license     http://www.codeignitor.com/user_guide/license.html
  * @link        http://www.codeigniter.com
- * @since        Version 1.0
+ * @since       Version 1.0
  * @filesource
  */
 
@@ -127,7 +127,7 @@ On the page where the captcha will be shown you'll have something like this:
 
     echo 'Submit the word you see below:';
     echo $cap['image'];
-    echo '&lt;input type="text" name="captcha" value="" /&gt;';
+    echo '<input type="text" name="captcha" value="" />';
 
 
 Then, on the page that accepts the submission you'll have something like this:
@@ -356,22 +356,22 @@ function create_captcha($data = '', $img_path = '', $img_url = '', $font_path = 
     return array('word' => $word, 'time' => $now, 'image' => $img);
 }
 }
-?&gt;
+?>
 
 ```
 
 For us ethe librarie (put it in the application librarie) create a db table as this code
 
-```php
+```sql
 
-    CREATE TABLE captcha (
+CREATE TABLE captcha (
      captcha_id bigint(13) unsigned NOT NULL auto_increment,
      captcha_time int(10) unsigned NOT NULL,
      ip_address varchar(16) default '0' NOT NULL,
      word varchar(20) NOT NULL,
      PRIMARY KEY (captcha_id),
      KEY (word)
-    )
+)
 
 ```
 
@@ -446,31 +446,31 @@ function prova(){
 and the view as
 ```php
 
-&lt;html&gt;
-&lt;head&gt;
-&lt;title&gt;My Form&lt;/title&gt;
+<html>
+<head>
+<title>My Form</title>
 
-&lt;/head&gt;
-&lt;body&gt;
+</head>
+<body>
 
-&lt;?=$this->validation->error_string; ?&gt;
+<?=$this->validation->error_string; ?>
 
-&lt;?=form_open('XXXXXXXXX type your controller'); ?&gt;
+<?=form_open('XXXXXXXXX type your controller'); ?>
 
 <h5>Username</h5>
-&lt;?=$this->validation->user_error; ?&gt;
-&lt;input type="text" name="user" value="&lt;?php echo ($this-&gt;validation->user) ;?&gt;"  size="50" />
+<?=$this->validation->user_error; ?>
+<input type="text" name="user" value="<?php echo ($this->validation->user) ;?>"  size="50" />
 <br/>
-&lt;?=$image;?&gt;
+<?=$image;?>
 <br/>
-&lt;?=$this->validation->captcha_error; ?&gt;
-&lt;input type="text" name="captcha" value="" /&gt;
+<?=$this->validation->captcha_error; ?>
+<input type="text" name="captcha" value="" />
 <br/>
-<div>&lt;input type="submit" value="Submit" /&gt;</div>
+<div><input type="submit" value="Submit" /></div>
 
-&lt;/form&gt;
+</form>
 
-&lt;/body&gt;
-&lt;/html&gt;
+</body>
+</html>
 
 ```
