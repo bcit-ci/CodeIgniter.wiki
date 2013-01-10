@@ -4,15 +4,15 @@ Originally introduced here:  [[http://codeigniter.com/forums/viewthread/71537/]]
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
  * @package    Rapidauth
- * @author        Darren Nolan -  Rapid Hosting - Based on Erkana: CodeIgniter Authorization Library
- * @copyright    Copyright (c) 2008, Rapid Hosting
-  * @link        http://www.rapidhosting.com.au
- * @since        Version 1.0
+ * @author     Darren Nolan -  Rapid Hosting - Based on Erkana: CodeIgniter Authorization Library
+ * @copyright  Copyright (c) 2008, Rapid Hosting
+ * @link       http://www.rapidhosting.com.au
+ * @since      Version 1.0
  * @filesource
  */
  
@@ -57,7 +57,6 @@ class RA_Auth
         $this->CI->ra_session->sess_destroy();
     }
 }
-?&gt;
 
 ```
 
