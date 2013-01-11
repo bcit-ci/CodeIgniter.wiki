@@ -72,7 +72,7 @@ Continuing the example above, let's create our Page model:
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Page extends ActiveRecord {
 
@@ -86,7 +86,7 @@ class Page extends ActiveRecord {
 
 }
 
-?&gt;
+?>
 
 ```
 
@@ -96,7 +96,7 @@ Models for non-standard plurals are only slightly different - here's our Person 
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Person extends ActiveRecord {
 
@@ -110,7 +110,7 @@ class Person extends ActiveRecord {
 
 }
 
-?&gt;
+?>
 
 ```
 
@@ -123,7 +123,7 @@ Now that we have created models to represent our pages and people, let's use the
 
 ```php
 
-&lt;?php
+<?php
 
 class Wiki extends Controller {
 
@@ -139,7 +139,7 @@ class Wiki extends Controller {
         echo "Welcome to my wiki!";
     }
 }
-?&gt;
+?>
 
 ```
 
@@ -175,9 +175,9 @@ With both of the above **view()** functions, the View file you load would look s
 
 ```php
 
-<h1>&lt;?= $page->title ?&gt;</h1>
+<h1><?= $page->title ?></h1>
 
-&lt;?= auto_typography($page->content) ?&gt;
+<?= auto_typography($page->content) ?>
 
 ```
 
@@ -201,15 +201,15 @@ And now in our view file:
 
 ```php
 
-<h1>&lt;?= $page->title ?&gt;</h1>
+<h1><?= $page->title ?></h1>
 
-&lt;?= auto_typography($page->content) ?&gt;
+<?= auto_typography($page->content) ?>
 
-<p>Authors: &lt;?php
+<p>Authors: <?php
 foreach ($page->people as $person):
     echo $person->first_name . ' ' . $person->last_name . ', ';
 endforeach;
-?&gt;</p>
+?></p>
 
 ```
 
@@ -299,7 +299,7 @@ For example, let's add a shortcut for retrieving the full name of a person to ou
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Person extends ActiveRecord {
 
@@ -318,7 +318,7 @@ class Person extends ActiveRecord {
 
 }
 
-?&gt;
+?>
 
 ```
 
