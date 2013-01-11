@@ -139,8 +139,9 @@ You no longer need to specify your $this->_class_name and $this->_table, unless 
 
 * CodeIgniter's own ActiveRecord library is no longer required. Use  **where()**, **like()**, **having()**, **limit()**, **group_by()**, order_by() methods to set query clauses, group and sort.
 
-* You can **count**,**sum**,**average**,**concatenate** any number of columns. You can also count only those records that satisfy an arbitrary condition.```php
+* You can **count**, **sum**, **average**, **concatenate** any number of columns. You can also count only those records that satisfy an arbitrary condition.
 
+```php
 
 $this->book
     ->concatenate_authors('name');    // $record->author_names           
@@ -149,23 +150,28 @@ $this->book
     ->sum_stock('quantity','stock');  // $record->stock_quantity_sum
     ->find_all();
 
-
 ```
 
-* You can no longer create() a record. Use the following pattern instead: ```php
+* You can no longer create() a record. Use the following pattern instead: 
+
+```php
 
 $this->book->set_values(array('name' => 'Book name', 'year' => 1990));
 $this->book->save();
 
 ```
 
-* You can specify whether to return results fount as plain objects or ActiveRecord instances. ```php
+* You can specify whether to return results fount as plain objects or ActiveRecord instances. 
+
+```php
 
 $books = $this->book->find_all(PLAIN_OBJECT); // will return an array of stdclass objects instead of ActiveRecord objects.
 
 ```
 
-* You can either return a single record found using find() method or assign it to self.```php
+* You can either return a single record found using find() method or assign it to self.
+
+```php
 
 $this->book->find_by_id(12,ASSIGN_SELF);
 echo $this->book->name;
@@ -174,7 +180,9 @@ echo $this->book->name;
 
 * You can specify columns to be selected using **select()** method. **select(null)** returns nothing.
 
-* You can create vary complex join statements, join distant relatives, perform count_*(), sum_*() and other operations on joined tables using new join syntax: ```php
+* You can create vary complex join statements, join distant relatives, perform count_*(), sum_*() and other operations on joined tables using new join syntax: 
+
+```php
 
 $this->load->model('member');
 $this->load->model('user_account','user');
@@ -195,7 +203,9 @@ $member = $this->member
 
 ```
 
-* Implement **serialize()** and **unserialize()** methods in your own model to serialize data when you save() or update() and unserialize it when retrieved from the database using find_*() methods. ```php
+* Implement **serialize()** and **unserialize()** methods in your own model to serialize data when you save() or update() and unserialize it when retrieved from the database using find_*() methods. 
+
+```php
  
 function serialize ( &$data )
 {
