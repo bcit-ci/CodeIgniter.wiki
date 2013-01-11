@@ -16,7 +16,7 @@ Some exemples are available below :
 
 ```php
 
-&lt;?php
+<?php
 
 class Exemple extends Acicrud {
 
@@ -31,7 +31,7 @@ class Exemple extends Acicrud {
      
 }
 
-?&gt;
+?>
 
 ```
 
@@ -39,7 +39,7 @@ class Exemple extends Acicrud {
 
 ```php
 
-&lt;?php
+<?php
  
 $this->load->model('exemple');
  
@@ -65,14 +65,14 @@ object(stdClass) (4) {
 }
 */
  
-?&gt;
+?>
 ```
 
 ### Reading 10 rows
 
 ```php
 
-&lt;?php
+<?php
  
 $this->load->model('exemple');
  
@@ -102,13 +102,13 @@ try {
     echo $e->getMessage();
 }
  
-?&gt;
+?>
 ```
 ### Creating a row (with form_validation)
 
 ```php
 
-&lt;?php
+<?php
  
 class Form extends Controller {
  
@@ -138,13 +138,13 @@ class Form extends Controller {
         }
     }
     }
-?&gt;
+?>
 ```
 ### Deleting a row
 
 ```php
 
-&lt;?php
+<?php
  
 class Element extends Controller {
  
@@ -172,5 +172,5 @@ class Element extends Controller {
     }
  
 }
-?&gt;
+?>
 ```
