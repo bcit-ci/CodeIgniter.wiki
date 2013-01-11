@@ -57,7 +57,7 @@ $this->db->ar_order['default'] = FALSE;
 Here is a piece of the code of this new file.
 
 ```php
-&lt;?php
+<?php
 /**
  * Active Record Class
  *
