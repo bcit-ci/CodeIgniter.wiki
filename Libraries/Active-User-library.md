@@ -34,12 +34,12 @@ $autoload['helper'] = array('url');
 3. Create (if need) file "system/application/config/email.php"
    and insert you REAL setting:
 ```php
-&lt;?php
+<?php
   $config['protocol'] = 'smtp';
   $config['smtp_host'] = 'smtp.provider.com';  
   $config['smtp_user'] = '';
   $config['smtp_pass'] = ''; 
-?&gt;
+?>
 ```
 
 4. In main controller insert line:
