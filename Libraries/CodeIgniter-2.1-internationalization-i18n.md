@@ -278,6 +278,9 @@ class MY_Config extends CI_Config {
 ### 4. Replace original Language helper
 
 In case you are going to use **placeholders** (add dynamic variables to your language strings), you'll need to modify the language helper in order to substitute each placeholder ("%s") with its correspondent value.
+
+Create **application/helpers/MY_language_helper.php**:
+
 ```php
 
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
