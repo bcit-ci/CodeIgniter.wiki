@@ -162,6 +162,8 @@ A website with reviews about restaurants in Athens, Greece.
 
 **[Tracks](http://www.buildtracks.com/)** - An add-on for Highrise CRM (37signals) that allows users to manage and forecast their sales pipeline. Currently in Alpha. Built and styled with JQuery Mobile for primary use on tablets and smart phones. Works on desktops too. CI version 2.1.0.
 
+**[WallScript](http://wallscript.amkosys.com/)** - Facebook Style Wall comments, Like/Dislike, Photo sharing, Url Sharing, Embeded Youtube Video sharing features. 
+
 ### Websites using Code Igniter
 
 
