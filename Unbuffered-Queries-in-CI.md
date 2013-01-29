@@ -50,6 +50,21 @@ function simple_query($sql,$buffered=TRUE)
 
 ```
 
+Then update the return of the that same simple_query() method from...
+```php
+
+return $this->_execute($sql);
+
+```
+
+to:
+```php
+
+return $buffered ? $this->_execute($sql) : $this->_execute_unbuffered($sql);
+
+```
+
+
 Next, in the Code Igniter system/database/drivers/mysql/mysql_driver.php file, make the following change:
 
 About line 165, after the definition of the _execute($sql) method, add a new method, _execute_unbuffered($sql), looking like this:
