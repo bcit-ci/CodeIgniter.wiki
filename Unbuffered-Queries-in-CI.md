@@ -50,7 +50,7 @@ function simple_query($sql,$buffered=TRUE)
 
 ```
 
-Then update the return of the that same simple_query() method from...
+Then update the return of that same simple_query() method from:
 ```php
 
 return $this->_execute($sql);
