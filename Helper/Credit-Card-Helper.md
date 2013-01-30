@@ -14,7 +14,7 @@ Hope this is useful to others.
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
 This File licensed under the terms of the BSD License:
@@ -131,7 +131,7 @@ function card_number_valid ($card_number) {
     // If the total has no remainder it's OK
     return ($sum % 10 == 0);
 }
-?&gt;
+?>
 
 ```
 
