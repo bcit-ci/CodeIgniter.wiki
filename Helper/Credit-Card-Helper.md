@@ -1,7 +1,5 @@
 [[Category:Helper::CreditCard]] | [[Category:Helper::Community]] |
 
-**Attention: ereg_replace() is now deprecated, this helper will need to be updated**
-
 Helper module which provides a few functions to make working with credit card easier.
 
 Functions:
@@ -97,7 +95,7 @@ function card_expiry_valid($month, $year) {
  * @return string The stripped down card number.
  */
 function card_number_clean($number) {
-    return ereg_replace("[^0-9]", "", $number); 
+    return preg_replace("/[^0-9]/", "", $number); 
 }
 
 
