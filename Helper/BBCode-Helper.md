@@ -4,7 +4,7 @@ Use this helper to parse strings and turn BBCode style tags into basic HTML with
 
 ```php
 
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
 * CodeIgniter BBCode Helpers
@@ -64,5 +64,5 @@ return preg_replace($find, $replace, $str);
 
 }
 
-?&gt;
+?>
 ```
