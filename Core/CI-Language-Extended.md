@@ -1,7 +1,7 @@
 [[Category:Core]] | [[Category:Core::Community]] | [[Category:Core::Language]] 
 
-I am using a lot the Language library and i realized that it needs some improvments to be more effecient.
-So i have done some modifications to it by extending the CI_Language library and overloading the CI_Language::line() method.
+I am using a lot the Language library and realized that it needs some improvements to be more effecient.
+So I have done some modifications to it by extending the CI_Language library and overloading the CI_Language::line() method.
 I have added two more features to it:
 1) echo a "language string" (key) when it isn't exists rather than echoing null
 so we can realize which lang strings hasn't translated yet
