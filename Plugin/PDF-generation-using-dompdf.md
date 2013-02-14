@@ -62,4 +62,4 @@ needed if you use write_file()
 
 ### Related
 
-- [Generating PDF files using CodeIgniter](http://www.christophermonnat.com/2008/08/generating-pdf-files-using-codeigniter/) by Chris Monnat from CodeIgniter Community Voice
+- [Generating PDF files using CodeIgniter](http://codeigniter.com/news/codeigniter_community_voice_generating_pdf_files_using_codeigniter/ ) by Chris Monnat from CodeIgniter Community Voice
