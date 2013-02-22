@@ -198,3 +198,15 @@
 
         /* End of file MY_Table.php */
         /* Location: ./application/libraries/MY_Table.php */
+
+#### Addendum
+
+This code worked for me, but when generating multiple tables, I needed to add the following method to MY_Table.php, otherwise the row classes fell out of sync with the rows:
+
+    function clear()
+    {
+        $this->row_class       = array();
+        parent::clear();
+    } 
+
+Apologies if edit this page directly isn't the best way to suggest improvements, but I couldn't see a better way to do so.
