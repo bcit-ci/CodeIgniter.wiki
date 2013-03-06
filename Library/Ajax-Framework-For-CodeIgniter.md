@@ -11,7 +11,7 @@ New Download Location:
 **Download here**
 
 
-**Current Version** AJAXFW_4CI_5.0-RC3.zip
+**Get  the latest Version** 
  [[https://sourceforge.net/projects/cjax/files/CodeIgnater/]]
 
 
