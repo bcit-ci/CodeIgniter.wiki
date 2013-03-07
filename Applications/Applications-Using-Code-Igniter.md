@@ -47,6 +47,7 @@ is a Content Management System base on CodeIgniter. One Touch In All Solutions -
 
 **[phSite CMS](http://phsite.peterhebert.com/)**
 phSite CMS is designed for ease of use and development.
+
 Features:
 * extremely flexible and accessible
 * multilingual capable
@@ -54,6 +55,7 @@ Features:
 * simple templating using basic PHP and HTML/CSS
 * integrated image / media gallery functionality
 * extensible
+
 Visit the [phSite project page on Launchpad](https://launchpad.net/phsite).
 
 ### Projects using Code Igniter
