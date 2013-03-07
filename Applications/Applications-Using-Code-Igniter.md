@@ -2,7 +2,6 @@
 
 ### Projects using CodeIgniter (source code available)
 
-
 **[PyroCMS](http://www.pyrocms.com/)**
 PyroCMS is the CMS built for everyone: your clients, your designer and you - the developer. Built by some of the same people who maintain CodeIgniter, PyroCMS is always using the latest and greatest CodeIgniter features - even ones you don't know about yet.
 
@@ -45,6 +44,17 @@ Simple multiple website manager.
 
 **[CodeAnalytic](http://www.codeanalytic.com)**
 is a Content Management System base on CodeIgniter. One Touch In All Solutions - live coding, easy installation, powerful, SEO friendly, faster.
+
+**[phSite CMS](http://phsite.peterhebert.com/)**
+phSite CMS is designed for ease of use and development.
+Features:
+* extremely flexible and accessible
+* multilingual capable
+* fully customizable content types and fields
+* simple templating using basic PHP and HTML/CSS
+* integrated image / media gallery functionality
+* extensible
+Visit the [phSite project page on Launchpad](https://launchpad.net/phsite).
 
 ### Projects using Code Igniter
 
