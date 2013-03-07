@@ -45,8 +45,7 @@ Simple multiple website manager.
 **[CodeAnalytic](http://www.codeanalytic.com)**
 is a Content Management System base on CodeIgniter. One Touch In All Solutions - live coding, easy installation, powerful, SEO friendly, faster.
 
-**[phSite CMS](http://phsite.peterhebert.com/)**
-phSite CMS is designed for ease of use and development.
+**[phSite CMS](http://phsite.peterhebert.com/)** is designed for ease of use and development.
 
 Features:
 * extremely flexible and accessible
