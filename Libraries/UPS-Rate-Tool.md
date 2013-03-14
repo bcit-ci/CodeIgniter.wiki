@@ -1,7 +1,8 @@
 ### V1 - October 18, 2009
 
+The following library was corrupted by Ellislab when they moved it from the CI Wiki to github. 
 
-The following library can be used to get shipping rates from UPS (United Parcel Service). You will need an account with UPS to get a developer's account and access key. Put your access key and account username/password into the configuration at the top of the class. The output is an array of services/prices from your zip code to the destination.
+Formerly, it could be used to get shipping rates from UPS (United Parcel Service). It had been improved by Dan Frist, but that improvement was corrupted as well, so the original is now the only one available. You will need an account with UPS to get a developer's account and access key. Put your access key and account username/password into the configuration at the top of the class. The output is an array of services/prices from your zip code to the destination.
 
 Blessings,
 Brian Gottier
@@ -20,200 +21,16 @@ Brian Gottier
 
 ```php
 
-&lt;?php
+<?php
+
 class United_parcel_service
 {
     // ========== CHANGE THESE VALUES TO MATCH YOUR OWN ===========
-
-    private $access_key =                'your-access-key';        // Your UPS Online Tools Access Key
-    private $ups_account_username =     'your-username';                // Your UPS Account Username
-    private $ups_account_password =     'your-password';            // Your UPS Account Password
-    private $zip_code =                 '60504';                // Zipcode you are shipping FROM
-    private $ups_account_number =         'your-account-number';                // Your UPS Account Number
-
-    // ============================================================
-
-    public function get_rate( $destination_zip , $service_type , $weight , $length , $width , $height , $insured_value )
-    {
-        if($service_type == '')
-        {
-            $request_option = 'Shop';
-        }
-        else
-        {
-            $request_option = 'Rate';
-        }
-        $data ="&lt;?xml version=\"1.0\"?&gt;
-                    <AccessRequest xml:lang=\"en-US\">
-                        <AccessLicenseNumber>" . $this->access_key . "</AccessLicenseNumber>
-                        <UserId>" . $this->ups_account_username . "</UserId>
-                        <Password>" . $this->ups_account_password . "</Password>
-                    </AccessRequest>
-                    &lt;?xml version=\"1.0\"?&gt;
-                    <RatingServiceSelectionRequest xml:lang=\"en-US\">
-                        <Request>
-                            <TransactionReference>
-                                <CustomerContext>Rate Request From " . $_SERVER['HTTP_HOST'] . "</CustomerContext>
-                                <XpciVersion>1.0001</XpciVersion>
-                            </TransactionReference>
-                            <RequestAction>Rate</RequestAction>
-                            <RequestOption>$request_option</RequestOption>
-                        </Request>
-                        <PickupType>
-                            <Code>01</Code>
-                        </PickupType>
-                        <Shipment>
-                            <Shipper>
-                                <Address>
-                                    <PostalCode>" . $this->zip_code . "</PostalCode>
-                                    <CountryCode>US</CountryCode>
-                                </Address>
-                                <ShipperNumber>" . $this->ups_account_number . "</ShipperNumber>
-                            </Shipper>
-                            <ShipTo>
-                                <Address>
-                                    <PostalCode>$destination_zip</PostalCode>
-                                    <CountryCode>US</CountryCode>
-                                    <ResidentialAddressIndicator/>
-                                </Address>
-                            </ShipTo>
-                            <ShipFrom>
-                                <Address>
-                                    <PostalCode>" . $this->zip_code . "</PostalCode>
-                                    <CountryCode>US</CountryCode>
-                                </Address>
-                            </ShipFrom>
-                            <Service>
-                                <Code>$service_type</Code>
-                            </Service>
-                            <Package>
-                                <PackagingType>
-                                    <Code>02</Code>
-                                </PackagingType>
-                                <Dimensions>
-                                    <UnitOfMeasurement>
-                                        <Code>IN</Code>
-                                    </UnitOfMeasurement>
-                                    <Length>$length</Length>
-                                    <Width>$width</Width>
-                                    <Height>$height</Height>
-                                </Dimensions>
-                                <PackageWeight>
-                                    <UnitOfMeasurement>
-                                        <Code>LBS</Code>
-                                    </UnitOfMeasurement>
-                                    <Weight>$weight</Weight>
-                                </PackageWeight>
-                                <PackageServiceOptions>
-                                <InsuredValue>
-                                    <CurrencyCode>USD</CurrencyCode>
-                                    <MonetaryValue>$insured_value</MonetaryValue>
-                                </InsuredValue>
-                            </PackageServiceOptions>
-                            </Package>
-                        </Shipment>
-                    </RatingServiceSelectionRequest>";
-
-        $ch = curl_init("https://www.ups.com/ups.app/xml/Rate");
-        curl_setopt($ch, CURLOPT_HEADER, 1);
-        curl_setopt($ch,CURLOPT_POST,1);
-        curl_setopt($ch,CURLOPT_TIMEOUT, 60);
-        curl_setopt($ch,CURLOPT_RETURNTRANSFER,1);
-        curl_setopt ($ch, CURLOPT_SSL_VERIFYPEER, 0);
-        curl_setopt ($ch, CURLOPT_SSL_VERIFYHOST, 0);
-        curl_setopt($ch,CURLOPT_POSTFIELDS,$data);
-        $result=curl_exec &#40;$ch&#41;;
-
-        //echo '&lt;!-- '. $result. ' --&gt;'; // uncomment to debug
-
-        $data = strstr($result, '&lt;?');
-        $shipping_types = array(
-            '01' => 'UPS Next Day Air',
-            '02' => 'UPS Second Day Air',
-            '03' => 'UPS Ground',
-            '07' => 'UPS Worldwide Express',
-            '08' => 'UPS Worldwide Expedited',
-            '11' => 'UPS Standard',
-            '12' => 'UPS Three-Day Select',
-            '13' => 'Next Day Air Saver',
-            '14' => 'UPS Next Day Air Early AM',
-            '54' => 'UPS Worldwide Express Plus',
-            '59' => 'UPS Second Day Air AM',
-            '65' => 'UPS Saver'
-            );
-        $xml = new SimpleXMLElement($data);
-        if($xml->Response->ResponseStatusCode == '1')
-        {
-            foreach($xml->RatedShipment as $shipping_choice)
-            {
-                $k = $shipping_types[(string) $shipping_choice->Service->Code];
-                $shipping_choices[$k] = (string) $shipping_choice->TotalCharges->MonetaryValue;
-            }
-            return $shipping_choices;
-        }
-        else
-        {
-            return FALSE;
-        }
-    }
-}
-
-```
-
-**Usage**
-
-```php
-
-&lt;?php
-// parameters are in order
-// 1. Zip code shipping TO
-// 2. A UPS service #, or leave empty for shop mode
-// 3. The weight in US pounds
-// 4. The length of the package in inches
-// 5. The width of the package in  inches
-// 6. The height of the package in inches
-// 7. The insured value of the package in US dollars
-$this->load->library('United_parcel_service');
-$this->united_parcel_service->get_rate(60504,'',1,6,6,6,99);
-
-```
-
-
-
-
-### V2 - December 23, 2009
-
-Added some features like multiple packages, commercial addresses, ship date (to get arrival date), etc.
-Enjoy,
-Dan Frist
-twitter.com/danfrist
-
-```php
-
-&lt;?php
-/*
-
-EXAMPLE:
-// parameters are in order
-// 1. Zip code shipping TO
-// 2. A UPS service #, or leave empty for shop mode
-// 3. Number of packages
-// 4. Total weight of all packages in US pounds
-// 5. Ship date (unix or string)
-// 6. Residential (boolean)
-
-$this->load->library('United_parcel_service');
-$resultArr = $this->united_parcel_service->get_rate(60504,'',1,2,'12/25/09',true);
-
-*/
-class United_parcel_service
-{
-    // ========== CHANGE THESE VALUES TO MATCH YOUR OWN ===========
-    private $access_key='your-access-key';// Your UPS Online Tools Access Key
-    private $ups_account_username='your-user-name';// Your UPS Account Username
-    private $ups_account_password='your-password';// Your UPS Account Password
-    private $zip_code='29615';// Zipcode you are shipping FROM
-    private $ups_account_number='your-acount-number';// Your UPS Account Number
+    private $access_key           = 'XXXXXXXXXXXXXXXX';  // Your UPS Online Tools Access Key
+    private $ups_account_username = 'XXXX';              // Your UPS Account Username
+    private $ups_account_password = 'XXXXXXXXXXX';       // Your UPS Account Password
+    private $zip_code             = 'XXXXX';             // Zipcode you are shipping FROM
+    private $ups_account_number   = 'XXXXXX';            // Your UPS Account Number
     // ============================================================
     public function get_rate($destination_zip, $service_type, $number_of_packages, $weight, $ship_date, $residential)
     {
@@ -288,13 +105,13 @@ class United_parcel_service
         $from_zip = getstatefromzip($this->zip_code);
 
         $data ="
-            &lt;?xml version=\"1.0\"?&gt;
+            <?xml version=\"1.0\"?>
             <AccessRequest xml:lang=\"en-US\">
                 <AccessLicenseNumber>" . $this->access_key . "</AccessLicenseNumber>
                 <UserId>" . $this->ups_account_username . "</UserId>
                 <Password>" . $this->ups_account_password . "</Password>
             </AccessRequest>
-            &lt;?xml version=\"1.0\"?&gt;
+            <?xml version=\"1.0\"?>
             <RatingServiceSelectionRequest xml:lang=\"en-US\">
                 <Request>
                     <TransactionReference>
@@ -346,7 +163,7 @@ class United_parcel_service
             </RatingServiceSelectionRequest>
         ";
         
-        $ch = curl_init("https://www.ups.com/ups.app/xml/Rate");
+        $ch = curl_init("https://onlinetools.ups.com/ups.app/xml/Rate");
         curl_setopt($ch, CURLOPT_HEADER, 1);
         curl_setopt($ch, CURLOPT_POST, 1);
         curl_setopt($ch, CURLOPT_TIMEOUT, 60);
@@ -354,9 +171,11 @@ class United_parcel_service
         curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, 0);
         curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 0);
         curl_setopt($ch, CURLOPT_POSTFIELDS, $data);
-        $result=curl_exec&#40;$ch&#41;;
+        $result=curl_exec($ch);
         //echo '&lt;!-- '. $result. ' --&gt;'; // uncomment to debug
-        $data = strstr($result, '&lt;?');
+        //
+        $data = strstr($result,'<');
+
         $xml = new SimpleXMLElement($data);
 
         if ($xml->Response->ResponseStatusCode == '1')
