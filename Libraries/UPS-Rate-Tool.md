@@ -19,8 +19,7 @@ Brian Gottier
 1) **CodeIgniter 1.7.2**
 2) PHP versions greater than 5.2.0
 
-```php
-
+`
 <?php
 
 class United_parcel_service
@@ -228,9 +227,7 @@ class United_parcel_service
         }
     }
 }
-
-
-```
+`
 
 ### Wiki Categories
 
