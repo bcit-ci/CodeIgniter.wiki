@@ -1,7 +1,5 @@
 # Welcome to the CodeIgniter Wiki
 
-***
-
 Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to
 
 The wiki is intended as a source of contribution for the community, and by the community. Articles are added, categorized, and modified by the community, with little to no moderation by EllisLab staff.
