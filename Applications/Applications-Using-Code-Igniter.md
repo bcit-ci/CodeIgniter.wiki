@@ -75,7 +75,7 @@ Bridging the gap between Mobile money transactions and online payments via PayPa
 
 **[TimeCamp](http://www.timecamp.com)** Automatic time-tracking software, that tracks projects, websites and applications usage, users' productivity and helps understand how the time is spend.
 
-**[codiApi-gen](http://apps.codilabs.com/codiapi-gen)** An easy way to create a webservice (REST and SOAP) to publish your applications access. [Fork me](https://github.com/codiLabs/codiApi-gen)!
+**[codiApi-gen](http://projects.codilabs.com/codiapi-gen)** An easy way to create a webservice (REST and SOAP) to publish your applications access. [Fork me](https://github.com/codiLabs/codiApi-gen)!
 
 **[Visikid](http://www.visikid.com)** Parental control application. Visikid is taking the educative role in regards to your child’s safety on the internet.
 
