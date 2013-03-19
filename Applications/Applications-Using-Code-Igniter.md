@@ -81,6 +81,8 @@ Bridging the gap between Mobile money transactions and online payments via PayPa
 
 **[LinkFuu](http://linkfuu.com/)** is a URL management tool for webmasters. CI is used along side JQuery with great effect. 
 
+**[codiApi-gen](http://codiapi-gen.apps.codilabs.com)** An easy way to create a webservice (REST and SOAP) to publish your applications access.
+
 **[Wittygraphy](http://www.wittygraphy.com)** is a social network dedicated to caricaturists and caricature lovers. It's a place to share, discuss, and promote the art of caricature. Caricaturists get free webspace to build their homepage, get listed in our directory, publish their portfolios to promote their artwork. In addition Wittygraphy is also a marketplace helping artists to sell their services.
 
 **[BlogFrog](http://blogfrog.pl/)** blog aggegate service
