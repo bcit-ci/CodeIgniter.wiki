@@ -75,13 +75,13 @@ Bridging the gap between Mobile money transactions and online payments via PayPa
 
 **[TimeCamp](http://www.timecamp.com)** Automatic time-tracking software, that tracks projects, websites and applications usage, users' productivity and helps understand how the time is spend.
 
+**[codiApi-gen](http://apps.codilabs.com/codiapi-gen)** An easy way to create a webservice (REST and SOAP) to publish your applications access.
+
 **[Visikid](http://www.visikid.com)** Parental control application. Visikid is taking the educative role in regards to your child’s safety on the internet.
 
 **[Narien Teas](http://narien.com)** Online Tea Store built with CI. Site features shopping cart, blog, reward points, coupon system, affiliate and referrals, ebay integration, keyword tracking, mailing list, pdf invoices, product label creation, etc.
 
 **[LinkFuu](http://linkfuu.com/)** is a URL management tool for webmasters. CI is used along side JQuery with great effect. 
-
-**[codiApi-gen](http://codiapi-gen.apps.codilabs.com)** An easy way to create a webservice (REST and SOAP) to publish your applications access.
 
 **[Wittygraphy](http://www.wittygraphy.com)** is a social network dedicated to caricaturists and caricature lovers. It's a place to share, discuss, and promote the art of caricature. Caricaturists get free webspace to build their homepage, get listed in our directory, publish their portfolios to promote their artwork. In addition Wittygraphy is also a marketplace helping artists to sell their services.
 
