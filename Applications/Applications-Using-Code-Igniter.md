@@ -69,13 +69,13 @@ Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager
 **[eShilling](http://www.eshilling.com/)**
 Bridging the gap between Mobile money transactions and online payments via PayPal.
 
+**[codiApi-gen](http://workshop.codilabs.com/codiapi-gen)** An easy way to create a webservice (REST and SOAP) to publish your applications access. [Fork me](https://github.com/codiLabs/codiApi-gen)!
+
 **[Osmek](http://osmek.com)** A new kind of CMS, built in the cloud so your content is available where and how you need it. It's a beautiful interface for creating content, and a powerful set of APIs for retrieving it.
 
 **[EscroWizard](http://www.escrowizard.com)** Escrow and Title Insurance quote issuing system, intended for small to medium sized escrow companies and title companies.
 
 **[TimeCamp](http://www.timecamp.com)** Automatic time-tracking software, that tracks projects, websites and applications usage, users' productivity and helps understand how the time is spend.
-
-**[codiApi-gen](http://projects.codilabs.com/codiapi-gen)** An easy way to create a webservice (REST and SOAP) to publish your applications access. [Fork me](https://github.com/codiLabs/codiApi-gen)!
 
 **[Visikid](http://www.visikid.com)** Parental control application. Visikid is taking the educative role in regards to your child’s safety on the internet.
 
