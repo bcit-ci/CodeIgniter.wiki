@@ -44,6 +44,8 @@ shows Ajax with Prototype and script.aculo.us, models, sessions
 
 * [devshed - Introduction to the CodeIgniter Framework Part 1](http://www.devshed.com/c/a/PHP/Introduction-to-the-CodeIgniter-PHP-Framework/)
 
+* [codesamplez - A Complete CodeIgniter Tutorials Series](http://codesamplez.com/codeigniter-tutorials)
+
 ### All CodeIgniter resources in 1 place:
 
 [www.codeigniterdirectory.com](http://www.codeigniterdirectory.com/)
