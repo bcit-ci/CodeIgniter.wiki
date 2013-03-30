@@ -26,6 +26,8 @@ $this->firephp->log('ding');
 
 [[File:fireignition_0.1.1.zip]] (Fire Ignition code + example)
 
+The complete zip with examples I couldn't find anymore. But I retrieved these files from one of my former projects. Since the preferred way to share code nowadays seems to be gists ;) https://gist.github.com/reingroot/5276177 
+
 ### Included files
 
 
