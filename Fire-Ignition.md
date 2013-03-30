@@ -1,7 +1,7 @@
 ### Introduction
 
 
-Fire Ignition allows you to see log messages and special messages on the fly, using Mozilla Firefox. Developed using CI 1.6.2. Probably compatible with CI 1.5.x and 1.6.x.
+Fire Ignition allows you to see log messages and special messages on the fly, using Mozilla Firefox. Developed using CI 1.6.2. Probably compatible with CI 1.5.x and 1.6.x. It seems not to be compatible with CI 2.1.3
 
 ### UPDATE
  
