@@ -153,14 +153,14 @@ $example = $this->view->render(TRUE) // assign to a variable
 #### Example usage in layout using partials
 
 ```php
-&lt;?php $header->render(); ?&gt;
+<?php $header->render(); ?>
 
-&lt;body&gt;
-   &lt;?php echo $menu; ?&gt;
+<body>
+   <?php echo $menu; ?>
    <div id="mainContent">
-      &lt;?php echo $content; ?&gt;
+      <?php echo $content; ?>
    </div>
-&lt;/body&gt;
+</body>
 
-&lt;?php $footer->render(); ?&gt;
+<?php $footer->render(); ?>
 ```
