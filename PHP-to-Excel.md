@@ -13,8 +13,7 @@ If you don't want to use the CodeIgniter way (why and who doesn't want to use it
 `<?php
 function file_xls()
 {
-        require (dirname (__FILE__) . "/class-excel-xml.inc.php");
-
+        include("./class-excel-xml.inc.php");
         $myarray =  array (        
 		1 => array ("Oliver", "Peter", "Paul"),             
 		array ("Marlene", "Mica", "Lina")     
