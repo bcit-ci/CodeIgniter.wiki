@@ -9,9 +9,10 @@ I know there's a lot of classes that do the same thing, but I had no success wit
 ## Method 1: PHP classical way
 
 If you don't want to use the CodeIgniter way (why and who doesn't want to use it?), you can code withing your Controller:
+
 `function file_xls() 	
 { 
-	require (dirname (__FILE__) . "/class-excel-xml.inc.php");		
+	require (dirname (__FILE__) . "/class-excel-xml.inc.php");
 	$myarray =  array (        
 		1 => array ("Oliver", "Peter", "Paul"),             
 		array ("Marlene", "Mica", "Lina")     
