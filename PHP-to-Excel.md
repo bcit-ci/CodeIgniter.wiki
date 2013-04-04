@@ -22,7 +22,7 @@ function file_xls()
 	$xls->addArray ($myarray); 		
 	$xls->generateXML ( "filename" ); 	
 }
-?>
+?>`
 
 The only thing you must do is to download the file and copy it where you like, but remember to indicate the right path where your application can find it.
 
