@@ -1,6 +1,6 @@
 # Introduction
 
-In [php-to-excel](https://code.google.com/p/php-excel/) you can find a very simple class to convert easily a two dimensional array in a .XLS file.
+In [php-to-excel](https://code.google.com/p/php-excel/) you can find a very simple class to convert easily a two dimensional array into a .XLS file.
 
 I know there's a lot of classes that do the same thing, but I had no success with them. I'm going to write down how I adapted the code to make it working in CodeIgniter.
 
