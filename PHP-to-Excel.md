@@ -10,10 +10,10 @@ I know there's a lot of classes that do the same thing, but I had no success wit
 
 If you don't want to use the CodeIgniter way (why and who doesn't want to use it?), you can code withing your Controller:
 
-`function file_xls() 	
-{ 
-	require (dirname (__FILE__) . "/class-excel-xml.inc.php");
-	$myarray =  array (        
+`function file_xls()
+{
+        require (dirname (__FILE__) . "/class-excel-xml.inc.php");
+        $myarray =  array (        
 		1 => array ("Oliver", "Peter", "Paul"),             
 		array ("Marlene", "Mica", "Lina")     
 	);		 	
@@ -79,3 +79,5 @@ Of course, you can combine the _array method_ with the _query method_, because t
 }`
 
 I hope you find it useful. Cheers.
+
+Thanks to Oliver Schwarz for such a simple, clean and great class.
