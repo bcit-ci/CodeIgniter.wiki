@@ -10,7 +10,8 @@ I know there's a lot of classes that do the same thing, but I had no success wit
 
 If you don't want to use the CodeIgniter way (why and who doesn't want to use it?), you can code withing your Controller:
 
-`function file_xls()
+`<?php
+function file_xls()
 {
         require (dirname (__FILE__) . "/class-excel-xml.inc.php");
         $myarray =  array (        
@@ -20,7 +21,8 @@ If you don't want to use the CodeIgniter way (why and who doesn't want to use it
 	$xls = new Excel_XML; 		
 	$xls->addArray ($myarray); 		
 	$xls->generateXML ( "filename" ); 	
-}`
+}
+?>
 
 The only thing you must do is to download the file and copy it where you like, but remember to indicate the right path where your application can find it.
 
