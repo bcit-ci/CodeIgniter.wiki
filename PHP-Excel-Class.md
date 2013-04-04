@@ -71,9 +71,9 @@ Of course, you can combine the _array method_ with the _query method_, because t
     {
        $this->load->helper('php-excel');
        $query = $this->db->get('table_name');
-
+       $field_array = (
        $field_array[] = array ("ID", "Name", "Surname"),
-                               );
+                       );
        foreach ($query->result() as $row)
              {
              $data_array[] = array( $row->id, $row->name, $row->surname );
