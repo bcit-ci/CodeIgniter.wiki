@@ -19,7 +19,7 @@ Updated to use the more reliable fgetcsv() native function in a php4 compatible 
 
 
 ```php
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CSVReader Class
  * 
@@ -70,9 +70,9 @@ class CSVReader {
      * @param    boolean
      * @return    array
      */
-    function parse_file&#40;$p_Filepath, $p_NamedFields = true&#41; {
+    function parse_file($p_Filepath, $p_NamedFields = true) {
         $content = false;
-        $file = fopen&#40;$p_Filepath, 'r'&#41;;
+        $file = fopen($p_Filepath, 'r');
         if($p_NamedFields) {
             $this->fields = fgetcsv($file, $this->max_row_size, $this->separator, $this->enclosure);
         }
@@ -100,7 +100,7 @@ class CSVReader {
         return $content;
     }
 }
-?&gt;
+?>
 
 ```
 
