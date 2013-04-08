@@ -20,7 +20,7 @@ Download from Github: https://github.com/compwright/codeigniter_classmap
 
 To install, copy the contents of this package into your CodeIgniter application directory and define a `pre_system` hook to call `Classmapper::register()`:
 
-```
+```php
 $hook['pre_system'] = array(
 	'class'    => 'Classmapper',
 	'function' => 'register',
@@ -36,7 +36,7 @@ Usage
 
 Once Classmapper is installed, you have to manually configure the `config/classmap.php` file for each of the classes that you want to be able to autoload:
 
-```
+```php
 $classmap = array(
 	'Foolib'          => APPPATH . 'libraries/Foolib.php',
 	'ThirdPartyClass' => APPPATH . 'third_party/package/Class.php',
@@ -45,7 +45,7 @@ $classmap = array(
 
 You may now instantiate objects from the classes you defined without having to manually `require` or call `$this->load`, and the required file will be loaded automatically.
 
-```
+```php
 $foo = new Foolib();
 ```
 
