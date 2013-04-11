@@ -86,10 +86,10 @@ SPANISH [spanish_ci] (https://github.com/paquitodev/spanish_ci) (paquitodev)
 Github repo with version 2.1.3
 
 FRENCH [ci-french-language-set](https://github.com/tomcode/ci-french-language-set) (tomcode)
-Github repo with versions 1.6.1 up to current 2.1.2  
+Github repo with versions 1.6.1 up to current 
 
 GERMAN [ci-german-language-set](https://github.com/tomcode/ci-german-language-set) (tomcode)
-Github repo with versions 1.6.1 up to current 2.1.2  
+Github repo with versions 1.6.1 up to current  
 
 
 ### Version Language packs
