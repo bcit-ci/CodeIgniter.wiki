@@ -25,7 +25,7 @@ a) With Apache it's usually achieved with **mod_rewrite** through an .htaccess. 
 
 
 b) In **.application/config/config.php** set to blank
-[pre]$config['index_page'] = ””[/pre]
+$config['index_page'] = ””
 
 ### 2. Create **application/core/MY_Lang.php**:
 
