@@ -41,11 +41,11 @@ Library home:
 
 
 Download link:
- [[http://konyukhov.com/soft/tank_auth/tank_auth.zip]]
+ [[https://github.com/TankAuth/Tank-Auth/archive/master.zip]]
 
 
 Project repository:
- [[https://github.com/ilkon/Tank-Auth/]]
+ [[https://github.com/TankAuth/Tank-Auth]]
 
 
 Forum discussion:
