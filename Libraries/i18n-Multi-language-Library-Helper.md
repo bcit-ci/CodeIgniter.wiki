@@ -12,7 +12,7 @@ Version 0.9 (optimization tips are welcome, CI not in root is not tested)
 
 This library / helper uses the default way CI stores language-files.
 
-[size=4]**This tutorial is about four language things:**[/size]
+## **This tutorial is about language things:**
 
 
 **1) Using multi-language websites**
