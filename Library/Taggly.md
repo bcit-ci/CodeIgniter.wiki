@@ -22,6 +22,7 @@ You can find more information in the User Guide included in the Taggly download 
 
 The syntax in its very basic form is this:
 ```php
+<?php
 $myArray = array (
     array(10, 'PHP', 'http://php.com'),
     array(32, 'MySQL', 'http://mysql.com'),
