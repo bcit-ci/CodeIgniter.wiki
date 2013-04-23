@@ -55,7 +55,7 @@ echo $this->taggly->cloud($myArray, $configArray);
 Taggly creates and returns links with defined sizes based on the data given in your array.
 
 An example output:
-```php
+```html
 <a style="font-size: 21px" class="taggly bold" href="http://example.com" title="PHP">PHP</a>
 <a style="font-size: 18px" class="taggly" href="http://example.com" title="Image Ready">Image Ready</a>
 <a style="font-size: 33px" class="taggly" href="http://example.com" title="Background">Background</a>
