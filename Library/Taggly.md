@@ -9,13 +9,8 @@ A tag-cloud is a collection of text links with varying size (and sometimes color
 
 
 ***
-
 ### Alternative to Taggly
 As this class abandoned this I underwent reproduce it and post here for everyone to use.
-
-## Download Alternative Taggly 1.0
-[Alternative Taggly 1.0](https://github.com/rannysilva/taggly)
-
 
 _By Ranielly Ferreira_
 ***
