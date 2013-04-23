@@ -34,7 +34,7 @@ echo $this->taggly->cloud($myArray);
 
 You can get more complex by passing configuration parameters:
 ```php
-
+<?php
 $matchTags = array ('PHP','CodeIgniter');
 
 $configArray = array (
