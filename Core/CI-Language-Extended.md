@@ -60,14 +60,12 @@ class MY_Language extends CI_Language{
         $params = is_array($params) ? $params : array($params);   
         
         $search = array();
-        $cnt = 1;
+        $cnt = 0;
         foreach($params as $param){
-            $search[$cnt] = "/\\\${$cnt}/";
+            $search[$cnt] = '/\\$'.($cnt + 1).'/';
             $cnt++;
         }
-                
-        unset($search[0]);
-        
+
         $return = preg_replace($search, $params, $return);
         
         return $return;
