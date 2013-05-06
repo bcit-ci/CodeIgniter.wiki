@@ -114,7 +114,7 @@ Advanced users listing
     Simple example on how to list the online members
 
     $users = $this->onlineusers->get_info(); //prefer using reference to best memory usage
-    foreach($user as $users) 
+    foreach($users as $user) 
     {
         if(isset($user['data']['username'])) { print $user['data']['username']; } 
     }
