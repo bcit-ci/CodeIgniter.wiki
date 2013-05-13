@@ -207,6 +207,39 @@ class MY_Lang extends CI_Lang {
     }
     return $uri;
   }
+
+
+/**
+     * Same behavior as the parent method, but it can load the first defined 
+     * lang configuration to fill other languages gaps. This is very useful
+     * because you don't have to update all your lang files during development
+     * each time you update a text. If a constant is missing it will load
+     * it in the first language configured in the array $languages. (OPB)
+     * 
+     * 
+     * @param boolean $load_first_lang false to keep the old behavior. Please
+     * modify the default value to true to use this feature without having to 
+     * modify your code 
+     */
+    function load($langfile = '', $idiom = '', $return = FALSE, $add_suffix = TRUE, $alt_path = '', $load_first_lang = false) {
+        reset($this->languages);
+        $firstKey = key($this->languages);
+        $firstValue = $this->languages[$firstKey];
+
+        if ($load_first_lang && $this->lang_code != $firstKey) {
+            $addedLang = parent::load($langfile, $firstValue, $return, $add_suffix, $alt_path);
+            if ($addedLang) {
+                if ($add_suffix) {
+                    $langfileToRemove = str_replace('.php', '', $langfile);
+                    $langfileToRemove = str_replace('_lang.', '', $langfileToRemove) . '_lang';
+                    $langfileToRemove .= '.php';
+                }
+                $this->is_loaded = array_diff($this->is_loaded, array($langfileToRemove));
+            }
+        }
+        return parent::load($langfile, $idiom, $return, $add_suffix, $alt_path);
+    }
+
 } 
 
 // END MY_Lang Class
