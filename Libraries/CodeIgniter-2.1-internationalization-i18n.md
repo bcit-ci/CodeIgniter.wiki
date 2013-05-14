@@ -222,19 +222,21 @@ class MY_Lang extends CI_Lang {
      * modify your code 
      */
     function load($langfile = '', $idiom = '', $return = FALSE, $add_suffix = TRUE, $alt_path = '', $load_first_lang = false) {
-        reset($this->languages);
-        $firstKey = key($this->languages);
-        $firstValue = $this->languages[$firstKey];
+        if ($load_first_lang) {
+            reset($this->languages);
+            $firstKey = key($this->languages);
+            $firstValue = $this->languages[$firstKey];
 
-        if ($load_first_lang && $this->lang_code != $firstKey) {
-            $addedLang = parent::load($langfile, $firstValue, $return, $add_suffix, $alt_path);
-            if ($addedLang) {
-                if ($add_suffix) {
-                    $langfileToRemove = str_replace('.php', '', $langfile);
-                    $langfileToRemove = str_replace('_lang.', '', $langfileToRemove) . '_lang';
-                    $langfileToRemove .= '.php';
+            if ($this->lang_code != $firstKey) {
+                $addedLang = parent::load($langfile, $firstValue, $return, $add_suffix, $alt_path);
+                if ($addedLang) {
+                    if ($add_suffix) {
+                        $langfileToRemove = str_replace('.php', '', $langfile);
+                        $langfileToRemove = str_replace('_lang.', '', $langfileToRemove) . '_lang';
+                        $langfileToRemove .= '.php';
+                    }
+                    $this->is_loaded = array_diff($this->is_loaded, array($langfileToRemove));
                 }
-                $this->is_loaded = array_diff($this->is_loaded, array($langfileToRemove));
             }
         }
         return parent::load($langfile, $idiom, $return, $add_suffix, $alt_path);
