@@ -1,2 +1,2 @@
-* Original author: [Derek Jones](https://github.com/derekjones)
-* How to extend helpers: [See User Guide](http://ellislab.com/codeigniter/user-guide/general/helpers.html)
+* Original author: [hice3000](https://github.com/hice3000)
+* Example Plugin: [Gist](https://gist.github.com/hice3000/5645726)
