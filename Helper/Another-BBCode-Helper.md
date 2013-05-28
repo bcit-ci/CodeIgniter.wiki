@@ -9,7 +9,7 @@ This helper can actualy :
 - Generate an array of bbCode buttons that can be clicked to be inserted 
 
 ```php
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
@@ -50,11 +50,11 @@ This helper can actualy :
 
 function js_insert_bbcode($form_name = '', $form_field = '')
 {
-    ?&gt;
-    &lt;script type="text/javascript"&gt;
+    ?>
+    <script type="text/javascript">
     function insert_bbcode(bbopen, bbclose)
     {
-        var input = window.document.&lt;?=$form_name.'.'.$form_field; ?&gt;;
+        var input = window.document.<?=$form_name.'.'.$form_field; ?>;
         input.focus();
         
         /* for Internet Explorer )*/
@@ -113,8 +113,8 @@ function js_insert_bbcode($form_name = '', $form_field = '')
             input.value = input.value.substr(0, pos) + bbopen + insText + bbclose + input.value.substr(pos);
         }
     } 
-    &lt;/script&gt; 
-    &lt;?php 
+    </script> 
+    <?php 
 } 
 
 // ------------------------------------------------------------------------
@@ -189,7 +189,7 @@ function get_bbcode_buttons($bbcode = NULL)
 
     foreach ($bbcode as $key => $val)
     {
-        $button[] = '&lt;input type="button" class="button" id="'.$key.'" name="'.$key.'" value="'.$key.'" onClick="'.$val.'" /&gt;';
+        $button[] = '<input type="button" class="button" id="'.$key.'" name="'.$key.'" value="'.$key.'" onClick="'.$val.'" />';
     }
     
     return $button;
@@ -249,13 +249,13 @@ function _get_bbcode_to_parse_array()
     return $bbcode_to_parse;
 }
 
-?&gt;
+?>
 ```
 
 And here is the config/bbcode.php file :
 
 ```php
-&lt;?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /*
 | -------------------------------------------------------------------
 | BBCODE
@@ -308,5 +308,5 @@ $bbcode_to_parse = array(
     "#\[q=(.+)\](.+)\[/q\]#isU"                =>        array("<blockquote cite=\"$1\">$2</blockquote>",            "\"$2\" ($1)",        5),
         );
 
-?&gt;
+?>
 ```
