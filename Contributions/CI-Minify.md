@@ -1,4 +1,4 @@
-* Download:  [CodeIgniter Minify](http://ericlbarnes.com/blog/codeigniter-minify)
+* Download:  [CodeIgniter Minify](http://ericlbarnes.com/posts/codeigniter-minify/)
 * Author: [Eric Barnes](http://ericlbarnes.com)
 * Issues: [Bug Tracker](https://github.com/ericbarnes/ci-minify/issues)
 
