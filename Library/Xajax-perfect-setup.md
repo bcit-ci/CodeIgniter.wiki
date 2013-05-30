@@ -29,6 +29,7 @@ $obj->ci_is_loaded[] = 'xajax';
 >
 ```
 **5.** Copy the folder **xajax_js/** and all its contents to the main root folder of your web application (*example httpdocs/*), and do not change the folder name.
+
 **6.** OPTIONAL - If you are using mod_rewrite which was my case, add the xajax_js in your .htaccess rule to look something like this:
 ```php
 RewriteEngine on
@@ -37,8 +38,8 @@ RewriteCond $1 !^(index\.php|img|css|public|tmp|download|javascript|rte|document
 RewriteRule ^(.*)$ /index.php/$1 [L] 
 ```
 
-**7.** If you need to test it, create a controller testxajax and write this code inside```php
-<php
+**7.** If you need to test it, create a controller testxajax and write this code inside
+```php
 class Testxajax extends Controller
 {
  
@@ -66,13 +67,10 @@ class Testxajax extends Controller
    
     }
    
- 
-}
->
-
 ```
 **8.** Then create a index file in the view folder and place this inside, in my case I place it under the template folder in my view folder.
 ```php
+
 <html>
 <head>
     <title>Xajax 0.5 test</title>
