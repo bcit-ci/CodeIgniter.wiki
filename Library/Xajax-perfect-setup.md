@@ -13,7 +13,7 @@ After trying to install Xajax newest version in CI and found a view articles her
 **4.**Create the folder **/application/init** and place a newly created that you should call: init_ajax.php
 ```php
 //example of init_ajax file
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<php if (!defined('BASEPATH')) exit('No direct script access allowed');
 if ( ! class_exists('xajax'))
 {
     require_once(APPPATH.'libraries/xajax'.EXT);
@@ -23,7 +23,7 @@ $obj =& get_instance();
 $obj->xajax = new xajax();
 $obj->ci_is_loaded[] = 'xajax';
 
-?&gt;
+>
 ```
 **5.** Copy the folder **xajax_js/** and all its contents to the main root folder of your web application (*example httpdocs/*), and do not change the folder name.
 **6.** OPTIONAL - If you are using mod_rewrite which was my case, add the xajax_js in your .htaccess rule to look something like this:
