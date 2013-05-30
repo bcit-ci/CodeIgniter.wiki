@@ -8,8 +8,11 @@ After trying to install Xajax newest version in CI and found a view articles her
 ### Installation
 
 **1.**Download the latest version on [Xajax](http://www.xajaxproject.org/).
+
 **2.**After unzipping the downloaded folder, move all files and sub folders under folder **xajax_core/** to **/application/libraries**
+
 **3.**Rename the file **xajax.inc.php** to **xajax.php** to look more like a codeigniter file.
+
 **4.**Create the folder **/application/init** and place a newly created that you should call: init_ajax.php
 ```php
 //example of init_ajax file
@@ -35,7 +38,7 @@ RewriteRule ^(.*)$ /index.php/$1 [L]
 ```
 
 **7.** If you need to test it, create a controller testxajax and write this code inside```php
-&lt;?php
+<php
 class Testxajax extends Controller
 {
  
@@ -57,7 +60,7 @@ class Testxajax extends Controller
     {
         $template['xajax_js'] = $this->xajax->getJavascript(base_url());
  
-        $template['content'] = '<div id="SomeElementId"></div>&lt;input type="button" value="test" onclick="xajax_test_function(2);"&gt;';
+        $template['content'] = '<div id="SomeElementId"></div>&lt;input type="button" value="test"  onclick="xajax_test_function(2);"&gt;';
  
         $this->load->view('template/index', $template);
    
@@ -65,20 +68,21 @@ class Testxajax extends Controller
    
  
 }
-?&gt;
+>
+
 ```
 **8.** Then create a index file in the view folder and place this inside, in my case I place it under the template folder in my view folder.
 ```php
-&lt;html&gt;
-&lt;head&gt;
-    &lt;title&gt;Xajax 0.5 test&lt;/title&gt;
-    &lt;?=$xajax_js?&gt;
-&lt;/head&gt;
+<html>
+<head>
+    <title>Xajax 0.5 test</title>
+    <?=$xajax_js?>;
+</head>
 
-&lt;body&gt;
-  <h1>&lt;?=$content?&gt;</h1>
-&lt;/body&gt;
-&lt;/html&gt;
+<body>
+  <h1><?=$content?></h1>
+</body>
+</html>
 ```     
 **9.** And you are done you should be able to view a working example of xajax.
 
