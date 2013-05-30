@@ -46,26 +46,23 @@ class Testxajax extends Controller
     function Testxajax()
     {
       parent::controller();
-            $this->load->library('xajax');
-          $this->xajax->registerFunction(array('test_function',&$this,'test_function'));
-          $this->xajax->processRequest();
+      $this->load->library('xajax');
+      $this->xajax->registerFunction(array('test_function',&$this,'test_function'));
+      $this->xajax->processRequest();
     }
    
     function test_function($number)
     {
-              $objResponse = new xajaxResponse();
-          $objResponse->Assign("SomeElementId","innerHTML", "Xajax is working. Lets add: ".($number+3));
-                  return $objResponse;
+      $objResponse = new xajaxResponse();
+      $objResponse->Assign("SomeElementId","innerHTML", "Xajax is working. Lets add: ".($number+3));
+      return $objResponse;
     }
     function index()
     {
-        $template['xajax_js'] = $this->xajax->getJavascript(base_url());
- 
-        $template['content'] = '<div id="SomeElementId"></div>&lt;input type="button" value="test"  onclick="xajax_test_function(2);"&gt;';
- 
-        $this->load->view('template/index', $template);
-   
-    }
+      $template['xajax_js'] = $this->xajax->getJavascript(base_url());
+      $template['content'] = '<div id="SomeElementId"></div>&lt;input type="button" value="test"  onclick="xajax_test_function(2);"&gt;';
+      $this->load->view('template/index', $template);
+     }
    
 ```
 **8.** Then create a index file in the view folder and place this inside, in my case I place it under the template folder in my view folder.
