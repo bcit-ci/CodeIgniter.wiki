@@ -1,8 +1,8 @@
 <b>Now Develop for Joomla in CodeIgniter, xCIDeveloper 0.6 released on 28 july 2011. installs in Joomla 1.5, 1.6 and 1.7 in same way and components developed in xCI works same in any of joomla version. http://www.xavoc.com/</b>
 [EDIT]
 Now its a Registered Component in Joomla
-http://extensions.joomla.org/extensions/miscellaneous/development/16143
-V0.4 released ...
+http://archive.extensions.joomla.org/extensions/miscellaneous/development/16143
+V1.0 released ...
 [/EDIT]
 This is our first contribution to community infect it’s for two communities CI (Codeigniter) and Joomla. It’s a merging of best of both. Currently its in beta release so there can be some problems, so don't forget to post a email about that.
 XCIDEVELOPER USER GUIDE
@@ -37,6 +37,6 @@ INSTALL BOTH COMPONENTS (in any order) FOR DEVELOPMENT
 
 Download URL 
 
-http://xavoc.com/index.php?option=com_rokdownloads&view=folder&Itemid=156&id=3:xcideveloper
+http://www.xavoc.com/?page=xcideveloper
 
 **EDIT: v 0.3 is released as Component and modules both can be developed by xCIDeveloper**
