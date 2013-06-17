@@ -22,7 +22,6 @@ class Pdf extends TCPDF
     }
 }
 
-?>
 /* End of file Pdf.php */
 /* Location: ./application/libraries/Pdf.php */
 
