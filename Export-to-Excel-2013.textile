@@ -1,8 +1,8 @@
 I found that some of the export to excel plugin's here are outdated for Codeigniter newer versions (didn't  do a huge search so sorry if missed something that does work) 
 so I tweaked an older version of "this code":https://github.com/EllisLab/CodeIgniter/wiki/Excel-Plugin and simplified it to be the most basic as it gets. 
 
-<pre><code>in a library file export.php
-if (!defined('BASEPATH')) exit('No direct script access allowed');
+in a library file export.php
+<pre><code>if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /*
 * Excel library for Code Igniter applications
