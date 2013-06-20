@@ -4,8 +4,8 @@
 
   ### Download the following files:
 
-   All required CI files: [[File:OpenID-Library.zip]]
-   PHP OpenID (Auth) package from: [http://www.openidenabled.com/php-openid/](http://www.openidenabled.com/php-openid/) 
+   * All required CI files: [[File:OpenID-Library.zip]]
+   * PHP OpenID (Auth) package from: [http://www.openidenabled.com/php-openid/](http://www.openidenabled.com/php-openid/) 
    *(extract & add 'Auth' folder to your libraries folder as OpenID-Library.zip is dependent on it.)*
   ### Complete 'How To' get this working:
 
