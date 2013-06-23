@@ -50,7 +50,7 @@ $this->minify->combine_files(array('test/css/calendar.css', 'test/css/colorbox.c
 $this->load->driver('minify');
 $file = 'test/css/colorbox.css';
 $contents = $this->minify->js->min($file);
-$this->minify->save_file&#40;$contents, 'test/css/all.css'&#41;;
+$this->minify->save_file($contents, 'test/css/all.css');
 
 ```
 
