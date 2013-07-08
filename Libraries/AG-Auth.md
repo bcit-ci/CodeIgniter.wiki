@@ -1,4 +1,4 @@
-You can find the code for AG Auth [here](http://github.com/adamgriffiths/ag-auth/) and the user guide is available from [here](http://adamgriffiths.co.uk/user_guide/auth/installation.html)
+You can find the code for AG Auth [here](http://github.com/adamgriffiths/ag-auth/).
 
 AG Auth is a small but powerful authentication library for CodeIgniter.
 
