@@ -1,1 +1,1 @@
-Please see the primary article at: [MY_Controller]("/wiki/MY_Controller")
+Please see the primary article at: [MY_Controller](/wiki/MY_Controller)
