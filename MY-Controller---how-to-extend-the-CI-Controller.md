@@ -1,1 +1,1 @@
-Please see the primary article at: [MY_Controller](/wiki/MY-Controller)
+Please see the primary article at: [MY_Controller](/EllisLab/CodeIgniter/wiki/MY-Controller)
