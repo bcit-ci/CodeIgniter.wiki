@@ -52,30 +52,36 @@ You can use it in two ways. First and obvious is to place the following line in 
 ```php
 $this->load->library('layout', 'layout_main');
 ```
-The second is by enabling codeIgniter to autoload the library by editing **/application/config/autoload.php**```php
+The second is by enabling codeIgniter to autoload the library by editing **/application/config/autoload.php**
+```php
 $autoload['libraries'] = array('layout');
-```After you do either of the above, and the library is loaded, in your controller you may do this: ```php
+```
+
+After you do either of the above, and the library is loaded, in your controller you may do this: 
+```php
 $this->layout->view('/shop/view_cart', $data);
 ```
-[h4]Master layout[/h2]
+
+#### Master Layout
+```
 **/application/views/layout_main.php**
 Your view file must use $content_for_layout. For example:```php
-&lt;html&gt;
-&lt;head&gt;
-&lt;title&gt;&lt;?=$title_for_layout?&gt;&lt;/title&gt;
-&lt;meta http-equiv="content-type" content="text/html;charset=utf-8" /&gt;
-&lt;link rel="stylesheet" href="/css/main.css" type="text/css" /&gt;
-&lt;/head&gt;
-&lt;body&gt;
+<html>
+<head>
+<title><?php $title_for_layout ?></title>
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+<link rel="stylesheet" href="/css/main.css" type="text/css" />
+</head>
+<body>
 <div id="pagewidth" >
   <div id="header" ><img src="/images/header.jpg" width="700" height="200"></div>
   <div id="wrapper" class="clearfix" >
     <div id="twocols" class="clearfix">
-      &lt;?php echo $content_for_layout?&gt;
+      <?php echo $content_for_layout ?>
     </div>
   </div>
   <div id="footer" > Footer </div>
 </div>
-&lt;/body&gt;
-&lt;/html&gt;
+</body>
+</html>
 ```
