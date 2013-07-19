@@ -6,7 +6,7 @@ This is a cake-like layout/view system...
 ### Source
 **/application/libraries/Layout.php**
 ```php
-&lt;?php  
+<?php  
 if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Layout
@@ -42,7 +42,7 @@ class Layout
         }
     }
 }
-?&gt; 
+?> 
 ```
 ### Usage
 
