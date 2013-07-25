@@ -63,9 +63,9 @@ $this->layout->view('/shop/view_cart', $data);
 ```
 
 #### Master Layout
-```
+
 **/application/views/layout_main.php**
-Your view file must use $content_for_layout. For example:
+Your view file must use `$content_for_layout`. For example:
 
 ```php
 <html>
