@@ -101,7 +101,7 @@ And to prevent a file from being combined:
 $this->carabiner->js('wymeditor/wymeditor.js', 'wymeditor.pack.js', FALSE );
 
 // CSS: pass a boolean FALSE as the fourth attribute of the method
-$this->carabiner->css('framework/type.css', 'screen', 'framework/type.pack.css', FALSE);;
+$this->carabiner->css('framework/type.css', 'screen', 'framework/type.pack.css', FALSE);
 ```
 
 
