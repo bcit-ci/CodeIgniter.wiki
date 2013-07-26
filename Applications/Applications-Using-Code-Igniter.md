@@ -57,6 +57,9 @@ Features:
 
 Visit the [phSite project page on Launchpad](https://launchpad.net/phsite).
 
+**[GroceryCRUD](http://grocerycrud.com/)** Create a full stable CRUD in just 30 seconds.
+grocery CRUD is a library that makes a developer's life easier. Just few lines of code and you can create a full stable CRUD with nice views. A totally automatic system that even a newbie in PHP can work with.
+
 ### Projects using Code Igniter
 
 
