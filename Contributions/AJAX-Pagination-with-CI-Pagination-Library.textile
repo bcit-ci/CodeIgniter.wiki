@@ -1,3 +1,4 @@
+```php
 <?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
@@ -277,4 +278,4 @@ class Ajax_pagination {
 }
 // END Pagination Class
 ?>
-
+```
