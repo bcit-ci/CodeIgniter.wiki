@@ -104,7 +104,7 @@ class MY_Lang extends CI_Lang {
       $uri = (!empty($this->uri)) ? $this->uri: $this->default_uri;
       //OPB - modification to use i18n also without changing the .htaccess (without pretty url) 
       $index_url = empty($CFG->config['index_page']) ? '' : $CFG->config['index_page']."/";
-      $new_url = $CFG->config['base_url'].$index_url.$this->default_lang().$uri;
+      $new_url = $CFG->config['base_url'].$index_url.$this->default_lang().'/'.$uri;
       
       header("Location: " . $new_url, TRUE, 302);
       exit;
@@ -186,7 +186,12 @@ class MY_Lang extends CI_Lang {
   {
     $browser_lang = !empty($_SERVER['HTTP_ACCEPT_LANGUAGE']) ? strtok(strip_tags($_SERVER['HTTP_ACCEPT_LANGUAGE']), ',') : '';
     $browser_lang = substr($browser_lang, 0,2);
-    return (array_key_exists($browser_lang, $this->languages)) ? $browser_lang: 'en';
+    if(array_key_exists($browser_lang, $this->languages))
+        return $browser_lang;
+    else{
+        reset($this->languages);
+        return key($this->languages);
+    }
   }
     
     
