@@ -59,3 +59,16 @@ DirectoryIndex index.php
 </IfModule>
 
 ```
+
+### Solution 4
+
+Create a file called .htaccess at the root web directory, paste the following code into it.
+```php
+
+RewriteEngine On
+RewriteBase /
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule .* index.php?/$0 [PT,L,QSA]
+
+```
