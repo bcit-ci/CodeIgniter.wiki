@@ -38,7 +38,7 @@ assets/shared/flash[/pre]
 
 **application>config>assets.php**
 ```php
-&lt;?php
+<?php
 $config["assets_folder"] = "assets";
 $config["assets_path"] = $_SERVER["DOCUMENT_ROOT"]."/".$config["assets_folder"];
 $config["default_level"] = "public";
@@ -53,12 +53,12 @@ $config["asset_types"] = array(
                                 "js"        =>    "js",
                                 "css"        =>    "css"
                                 );
-?&gt;
+?>
 ```
 
 **application>controllers>asset_controller.php**
 ```php
-&lt;?php
+<?php
 
 class Asset_controller extends Controller {
     function Asset_controller()
@@ -82,12 +82,12 @@ class Asset_controller extends Controller {
         require_once($files_path.$file.$ext);
     }
 }
-?&gt;
+?>
 ```
 
 **application>libraries>Assets.php**
 ```php
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 class Assets {
     
@@ -172,7 +172,7 @@ class Assets {
     }
 }
 
-?&gt;
+?>
 ```
 
 ## Onto the fun stuff
@@ -180,7 +180,7 @@ class Assets {
 Now lets take a look at how we would actually go about using this asset manager. You can use the functions below in any controller, view, or model as long as you load the asset library.
 
 ```php
-&lt;?php
+<?php
 $this->load->library("assets");
 
 /*
@@ -229,7 +229,7 @@ $this->assets->load("style.css");
 $this->assets->load("calendar.css","shared");
 echo $this->assets->display_header_assets();
 // Javascript will work too but won't render in this wiki
-?&gt;
+?>
 ```
 
 Well, there you have it. I hope that this helps someone out there as it has saved me tons of time.
