@@ -1,5 +1,10 @@
 # Google URL Shortener API Class for Codeigniter
 
+***
+[Google URL Shortener library for CodeIgniter](https://github.com/gowsram/Google-URL-Shortener-CodeIgniter)
+
+***
+
 ## Usage:
 ```php
 $apiKey = "<< Your Google API Key >>";
