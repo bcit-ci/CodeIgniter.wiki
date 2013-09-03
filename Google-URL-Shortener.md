@@ -1,7 +1,7 @@
 # Google URL Shortener API Class for Codeigniter
 
 ## Usage:
- `
+```php
 $apiKey = "<< Your Google API Key >>";
 //load the library
 $this->load->library('GoogleURL');
@@ -10,4 +10,5 @@ $this->googleurl->_initialize($apiKey);
 //for shortening 
 echo $this->googleurl->shorten('http://www.google.com');
 //for expanding
-echo $this->googleurl->expand('http://googl.com/FgFHGf');`
+echo $this->googleurl->expand('http://googl.com/FgFHGf');
+    ```
