@@ -15,6 +15,7 @@ On other pages:
 
 (order by country name)
 
+**Catalan** (2.1.4) http://acacha.org/mediawiki/index.php/CodeIgniter#Traduccions_en_catal.C3.A0
 
 **Chinese** (1.7.2) HTML(Wiki) -  [[http://codeigniter.org.cn/user_guide]]
 
