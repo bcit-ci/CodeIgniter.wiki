@@ -74,6 +74,8 @@ Below is the content for about page.
 
 Likewise make your `header.php` and `footer.php` in `modules/site/views/blocks/header.php` and `modules/site/views/blocks/footer.php`. check the image above.
 
+** In the header.php don't forget to `echo $template['title']`.
+
 The output will look like this .. don't mind the complicated looking header and footer I have got in the picture.
 
 ![phil sturgeon template library example output](http://www.hellothupten.com/wp-content/uploads/2013/09/phil_template_output.png)
