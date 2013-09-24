@@ -60,6 +60,8 @@ if ( ! function_exists('when'))
     }
 
     return $output;
+  }
+
 }
 
 ```
