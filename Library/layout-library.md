@@ -15,10 +15,10 @@ class Layout
     var $obj;
     var $layout;
     
-    function Layout($layout = "layout_main")
+    function __construct()
     {
         $this->obj =& get_instance();
-        $this->layout = $layout;
+        $this->layout = 'layout_main';
     }
 
     function setLayout($layout)
@@ -87,3 +87,11 @@ Your view file must use `$content_for_layout`. For example:
 </body>
 </html>
 ```
+
+#### Setting a different layout
+
+To use a different layout simply use the following. This could be useful if you have a different style for your general users and your administrators: 
+```php
+$this->layout->setLayout('layout_other');
+```
+The above example assumes you have a file in **/application/views/** named **layout_other**.
