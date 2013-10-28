@@ -86,6 +86,9 @@ You can contribute to your own language. This way everybody can download the lat
 SPANISH [spanish_ci] (https://github.com/paquitodev/spanish_ci) (paquitodev)
 Github repo with version 2.1.3
 
+SPANISH (FORMAL) [spanish_ci] (https://github.com/alejandroivan/spanish_ci) (alejandroivan)
+Github repo with version 2.1.4, based on paquitodev's repo
+
 FRENCH [ci-french-language-set](https://github.com/tomcode/ci-french-language-set) (tomcode)
 Github repo with versions 1.6.1 up to current 
 
