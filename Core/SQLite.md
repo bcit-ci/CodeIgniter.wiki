@@ -84,3 +84,15 @@ That's it for the setup.
 If you're looking for a phpmyadmin equivalent for sqlite, the best I've found yet is  [[http://sqliteadmin.orbmu2k.de/]].  
 
 I also recommend reading the notes on SQLite databases on the [[PDO_SQLite3]] page of this wiki.
+
+### New: For CodeIgniter 2.x use this to make SQLite work.
+
+```php
+$db['default']['hostname'] = 'sqlite:/var/my.db';
+$db['default']['username'] = '';
+$db['default']['password'] = '';
+$db['default']['database'] = '';
+$db['default']['dbdriver'] = 'pdo';
+$db['default']['dbprefix'] = '';
+```
+Credit: http://stackoverflow.com/questions/8715041/using-sqlite-with-codeigniter-strange-error
