@@ -29,7 +29,7 @@
 Otra version 
 <IfModule mod_rewrite.c>
 	
-	RegriteEngine On
+	RewriteEngine On
 	RewriteBase /
 
 	#Removes access to the system folder by users.
