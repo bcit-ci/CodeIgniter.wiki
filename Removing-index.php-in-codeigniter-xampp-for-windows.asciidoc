@@ -1,5 +1,4 @@
 Removing index.php in codeigniter xampp for Windows
-(This was originally posted in previous codeigniter.com by Aldever Calvo)
 
 STEP 1: Create .htaccess using command prompt
 To create .htaccess file in windows:
@@ -87,4 +86,3 @@ $config['index_page'] = "index.php";
 to
 
 $config['index_page'] = "";
-
