@@ -19,7 +19,7 @@ http://example.com/es/welcome[/pre]
 with the possibility to add placeholders ("%s") inside your language strings, to make it more dinamic.
 ## Installation and configuration:
 
-### 1. Use pretty URLs (without index.php)
+### 1. Use pretty URLs (without index.php, not mandatory)
 
 a) With Apache it's usually achieved with **mod_rewrite** through an .htaccess. (See [CodeIgniter User Guide for URLs](http://codeigniter.com/user_guide/general/urls.html) for more information about this)
 
