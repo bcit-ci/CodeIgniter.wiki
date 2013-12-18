@@ -35,7 +35,7 @@ This may allow us to browse files that are outside your web root, forcing the br
 
 ```php
 
-&lt;?php
+<?php
 
 // may only work if this controller is not in a subfolder
 
@@ -43,8 +43,8 @@ class Browser extends Controller {
 
     var $roots = array(
         'test' => '/home'
-        );
-    
+    );
+
     function Browser()
     {
         parent::Controller();
@@ -123,7 +123,7 @@ class Browser extends Controller {
         else
         {
             // it's not a directory, but is it a file ?
-            if ( is_file&#40; $absolute_path &#41;)
+            if ( is_file( $absolute_path ))
             {
                 // let's serve the file
                 header ('Cache-Control: no-store, no-cache, must-revalidate');
@@ -136,7 +136,7 @@ class Browser extends Controller {
                 header('Content-Length: ' . filesize( $absolute_path ));
                 header('Content-Disposition: attachment; filename=' . basename( $absolute_path ));
                 
-                @readfile&#40; $absolute_path &#41;;
+                @readfile( $absolute_path );
             }
             else
             {
@@ -152,15 +152,15 @@ class Browser extends Controller {
 
 ```php
 
-<h1>&lt;?=$virtual_root?&gt;</h1>
-<h2>&lt;?='/'.$path_in_url?&gt;</h2>
-&lt;?php
+<h1><?=$virtual_root?></h1>
+<h2><?='/'.$path_in_url?></h2>
+<?php
     $prefix = $controller.'/'.$virtual_root.'/'.$path_in_url;
     if (!empty($dirs)) foreach( $dirs as $dir )
         echo 'd '.anchor($prefix.$dir['name'], $dir['name']).'<br>';
 
     if (!empty($files)) foreach( $files as $file )
         echo anchor($prefix.$file['name'], $file['name']).'<br>';
-?&gt;
+?>
 
 ```
