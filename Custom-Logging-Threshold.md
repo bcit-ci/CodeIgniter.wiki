@@ -9,7 +9,7 @@ Create a file named Log.php in application/libraries/ and paste the script below
 
 ```php
 
-&lt;?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 /**
  * CodeIgniter
  *
@@ -142,7 +142,7 @@ class CI_Log {
 // END Log Class
 
 /* End of file Log.php */
-/* Location: ./system/libraries/Log.php */
+/* Location: ./application/libraries/Log.php */
 
 ```
 
