@@ -1,5 +1,5 @@
 **Current Version:** v1.0 (initial stable release)  
-**Open Issues:** [https://github.com/donjakobo/A3M/issues?state=open](https://github.com/donjakobo/A3M/issues?state=open)
+**Open Issues:** [https://github.com/donjakobo/A3M/issues?state=open](https://github.com/donjakobo/A3M/issues?state=open)  
 **Project on GitHub:** [https://github.com/donjakobo/A3M/](https://github.com/donjakobo/A3M/)
 
 ## Description
