@@ -3,7 +3,8 @@ An object oriented approach to building a monthly calendar.
 This code assumes a database table with event dates specified in a datetime field. It also helps to have a CSS file that defines a few table classes. you can see my example below.
 
 The controller:
-[CODE]function cal($y,$m)
+[CODE]
+    function cal($y,$m)
     {
         $this->load->helper('url');
         $this->load->model('Month_model');
