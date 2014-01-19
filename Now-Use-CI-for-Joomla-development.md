@@ -1,3 +1,7 @@
+## xCIDEveloper is now updated to work with Joomla 3.0+
+on 18 Jan 2014
+### [Download xCIDeveloper_J3 (For Joomla 3.0+)](http://xcideveloper.epan.in)
+
 <b>Now Develop for Joomla in CodeIgniter, xCIDeveloper 0.6 released on 28 july 2011. installs in Joomla 1.5, 1.6 and 1.7 in same way and components developed in xCI works same in any of joomla version. http://www.xavoc.com/</b>
 [EDIT]
 Now its a Registered Component in Joomla
