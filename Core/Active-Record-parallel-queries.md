@@ -166,10 +166,7 @@ Loved this added feature, so I had to update it
 
 
 
-updated by LevZabudko
-
-modified this file for 2.1.3 version.
-
+## updated by LevZabudko - modified this file for 2.1.3 version.
 Here is the new source. Hope this helps smbdy:
 ```php
 if (!defined('BASEPATH'))
