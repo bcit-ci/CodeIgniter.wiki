@@ -168,6 +168,12 @@ Loved this added feature, so I had to update it
 
 ## updated by LevZabudko - modified this file for 2.1.3 version.
 Here is the new source. Hope this helps smbdy:
+
+don't forget to change (error in line 712 in 2.1.3) in file database/driver/mysql/mysql_driver.php to:
+```php
+$conditions .= implode("\n", $where);
+```
+
 ```php
 if (!defined('BASEPATH'))
 	exit('No direct script access allowed');
