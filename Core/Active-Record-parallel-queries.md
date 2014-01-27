@@ -169,8 +169,7 @@ Loved this added feature, so I had to update it
 updated by LevZabudko
 modified this file for 2.1.3 version.
 Here is the new source. Hope this helps smbdy:
-<?php
-
+```php
 if (!defined('BASEPATH'))
 	exit('No direct script access allowed');
 /**
@@ -2249,3 +2248,4 @@ class CI_DB_active_record extends CI_DB_driver
 
 /* End of file DB_active_rec.php */
 /* Location: ./system/database/DB_active_rec.php */
+```
