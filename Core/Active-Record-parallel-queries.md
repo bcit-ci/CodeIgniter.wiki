@@ -169,7 +169,7 @@ Loved this added feature, so I had to update it
 ## updated by LevZabudko - modified this file for 2.1.3 version.
 Here is the new source. Hope this helps smbdy:
 
-don't forget to change (Codeigniter bug in line 712 in 2.1.3) in file database/driver/mysql/mysql_driver.php to:
+don't forget to change (seems it's a Codeigniter bug in line 712 in 2.1.3) in _delete function in all db_driver files like database/driver/mysql/mysql_driver.php to:
 ```php
 $conditions .= implode("\n", $where);
 ```
