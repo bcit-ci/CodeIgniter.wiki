@@ -177,6 +177,8 @@ or delete function will not work.
 
 Main code:
 ```php
+<?php
+
 if (!defined('BASEPATH'))
 	exit('No direct script access allowed');
 /**
@@ -226,6 +228,7 @@ class CI_DB_active_record extends CI_DB_driver
 	var $ar_wherein = array('default' => array());
 	var $ar_aliased_tables = array('default' => array());
 	var $ar_store_array = array('default' => array());
+	var $ar_no_escape =  array('default' => array());
 	// Active Record Caching variables
 	var $ar_caching = FALSE;
 	var $ar_cache_exists = array();
@@ -238,7 +241,6 @@ class CI_DB_active_record extends CI_DB_driver
 	var $ar_cache_having = array();
 	var $ar_cache_orderby = array();
 	var $ar_cache_set = array();
-	var $ar_no_escape = array();
 	var $ar_cache_no_escape = array();
 
 	/**
@@ -274,6 +276,7 @@ class CI_DB_active_record extends CI_DB_driver
 			$this->ar_offset [$identifier] = FALSE;
 			$this->ar_order [$identifier] = FALSE;
 			$this->ar_orderby [$identifier] = array();
+			$this->ar_set [$identifier] = array();
 			$this->ar_keys [$identifier] = array();
 			$this->ar_wherein [$identifier] = array();
 			$this->ar_aliased_tables [$identifier] = array();
@@ -306,7 +309,7 @@ class CI_DB_active_record extends CI_DB_driver
 			if ($val != '')
 			{
 				$this->ar_select[$this->ar_identifier][] = $val;
-				$this->ar_no_escape[] = $escape;
+				$this->ar_no_escape[$this->ar_identifier][] = $escape;
 
 				if ($this->ar_caching === TRUE)
 				{
@@ -614,6 +617,7 @@ class CI_DB_active_record extends CI_DB_driver
 	 */
 	protected function _where($key, $value = NULL, $type = 'AND ', $escape = NULL)
 	{
+		
 		if (!is_array($key))
 		{
 			$key = array($key => $value);
@@ -652,16 +656,15 @@ class CI_DB_active_record extends CI_DB_driver
 			{
 				$k = $this->_protect_identifiers($k, FALSE, $escape);
 			}
-
+			
 			$this->ar_where[$this->ar_identifier][] = $prefix . $k . $v;
-
+			
 			if ($this->ar_caching === TRUE)
 			{
 				$this->ar_cache_where[] = $prefix . $k . $v;
 				$this->ar_cache_exists[] = 'where';
 			}
 		}
-
 		return $this;
 	}
 
@@ -1759,7 +1762,7 @@ class CI_DB_active_record extends CI_DB_driver
 		{
 			$this->limit($limit);
 		}
-
+		
 		if (count($this->ar_where[$this->ar_identifier]) == 0 && count($this->ar_wherein[$this->ar_identifier]) == 0 && count($this->ar_like[$this->ar_identifier]) == 0)
 		{
 			if ($this->db_debug)
@@ -1769,7 +1772,6 @@ class CI_DB_active_record extends CI_DB_driver
 
 			return FALSE;
 		}
-
 		$sql = $this->_delete($table, $this->ar_where[$this->ar_identifier], $this->ar_like[$this->ar_identifier], $this->ar_limit[$this->ar_identifier]);
 
 		if ($reset_data)
@@ -1895,7 +1897,7 @@ class CI_DB_active_record extends CI_DB_driver
 				// is because until the user calls the from() function we don't know if there are aliases
 				foreach ($this->ar_select[$this->ar_identifier] as $key => $val)
 				{
-					$no_escape = isset($this->ar_no_escape[$key]) ? $this->ar_no_escape[$key] : NULL;
+					$no_escape = isset($this->ar_no_escape[$this->ar_identifier][$key]) ? $this->ar_no_escape[$this->ar_identifier][$key] : NULL;
 					$this->ar_select[$this->ar_identifier][$key] = $this->_protect_identifiers($val, FALSE, $no_escape);
 				}
 
@@ -2152,7 +2154,7 @@ class CI_DB_active_record extends CI_DB_driver
 			$this->_track_aliases($this->ar_from[$this->ar_identifier]);
 		}
 
-		$this->ar_no_escape = $this->ar_cache_no_escape;
+		$this->ar_no_escape[$this->ar_identifier] = $this->ar_cache_no_escape;
 	}
 
 	// --------------------------------------------------------------------
@@ -2215,7 +2217,7 @@ class CI_DB_active_record extends CI_DB_driver
 				$ar_reset_items['ar_orderby'][$ident] = $this->ar_orderby[$ident];
 				$ar_reset_items['ar_wherein'][$ident] = $this->ar_wherein[$ident];
 				$ar_reset_items['ar_aliased_tables'][$ident] = $this->ar_aliased_tables[$ident];
-				$ar_reset_items['ar_no_escape'] = $this->ar_no_escape;
+				$ar_reset_items['ar_no_escape'][$ident] = $this->ar_no_escape[$ident];
 				$ar_reset_items['ar_distinct'][$ident] = $this->ar_distinct[$ident];
 				$ar_reset_items['ar_limit'][$ident] = $this->ar_limit[$ident];
 				$ar_reset_items['ar_offset'][$ident] = $this->ar_offset[$ident];
