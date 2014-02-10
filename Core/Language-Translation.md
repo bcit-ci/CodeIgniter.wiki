@@ -17,6 +17,8 @@ On other pages:
 
 **Catalan** (2.1.4) http://acacha.org/mediawiki/index.php/CodeIgniter#Traduccions_en_catal.C3.A0
 
+**Traditional Chinese** (2.1.4) HTML -  [[http://www.codeigniter.org.tw/user_guide]]
+
 **Chinese** (1.7.2) HTML(Wiki) -  [[http://codeigniter.org.cn/user_guide]]
 
 **German** (1.7.1) HTML -  [[http://codeigniter.ch/user_guide]]
