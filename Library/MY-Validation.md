@@ -132,7 +132,7 @@ class MY_Validation extends CI_Validation
        $year = $explode2[$yearpart];
        $month = $explode2[$monthpart];
        $day = $explode2[$daypart];
-       if(checkdate($month,$day,$str))
+       if(checkdate($month,$day,$year))
        {
            return true;
        }
