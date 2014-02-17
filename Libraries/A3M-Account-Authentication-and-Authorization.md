@@ -1,13 +1,10 @@
-**Current Version:** v1.0 (initial stable release)  
+**Current Version:** v2.0.1
 **Open Issues:** [https://github.com/donjakobo/A3M/issues?state=open](https://github.com/donjakobo/A3M/issues?state=open)  
 **Project on GitHub:** [https://github.com/donjakobo/A3M/](https://github.com/donjakobo/A3M/)
 
 ## Description
 
-A3M (Account Authentication & Authorization) is a CodeIgniter 2.x package that leverages bleeding edge web technologies 
-like OpenID and OAuth to create a user-friendly user experience. It gives you the CRUD to get working right away 
-without too much fuss and tinkering! Designed for building webapps from scratch without all that tiresome 
-login / logout / admin stuff thats always required.
+A3M (Account Authentication & Authorization) is a CodeIgniter 2.x and 3.x package that leverages bleeding edge web technologies like OpenID and OAuth to create a user-friendly user experience. It gives you the CRUD to get working right away without too much fuss and tinkering! Designed for building webapps from scratch without all that tiresome login / logout / admin stuff thats always required.
 
 ## Original Authors
 
@@ -18,23 +15,16 @@ login / logout / admin stuff thats always required.
 
 * Native Sign Up, Sign In with 'Remember me' and Sign Out  
 * Native account Forgot Password and Reset Password  
-* Facebook/Twitter/Google/Yahoo/OpenID Sign Up, Sign In and Sign Out  
+* Facebook/Twitter/Google/Yahoo/OpenID (and many more) Sign Up, Sign In and Sign Out  
 * Manage Account Details, Profile Details and Linked Accounts  
 * reCAPTCHA Support, SSL Support, Language Files Support  
-* Gravatar support for picture selection (via account profile) **(NEW)**
+* Gravatar support for picture selection (via account profile)
 * Create a painless user experience for sign up and sign in  
 * Create code that is easily understood and re-purposed  
 * Utilize Twitter Bootstrap (a fantastic CSS / JS library)  
 * Graceful degradation of JavaScript and CSS  
 * Proper usage of CodeIgniter's libraries, helpers and plugins  
 * Easily Configurable via config file  
-
-## Folder structure  
-
-* `/application/` - what you should be editing / creating in    
-* `/system/` - default CodeIgniter system folder (don't touch!)   
-* `/resource/` - css / images / javascript (folder configurable via `constants.php`)   
-* `/user_guide/` - latest guide for CI (can be deleted, just for CI reference)
 
 ## 3rd Party Libraries & Plugins
 
@@ -61,11 +51,40 @@ for help on getting started.
 * Go to StackOverflow under the tag `codeigniter-a3m` http://stackoverflow.com/questions/tagged/codeigniter-a3m if you have implementation issues (installation problems, etc;)
 
 ## Change Log
+## v2.0.0
+* New feature: #78, #59, #27 HybridAuth was integrated into A3M, which means that the old social logins no longer work.
+* New feature: #30 Verify e-mail upon sign-up (can be now enabled in config).
+* New feature: Default user group can be set in config.
+* New feature: Added jQuery validation to sign up page.
+* New feature: #74 Force user to reset password upon next sign-in
+* New feature: #75 Option to send user credentials to new user created via administration
+* Update: Update to jQuery 2.1.0
+* Update: Updated Twitter Bootstrap to 3.1.0
+* Update: #70 Updated to Twitter Bootstrap 3.0.3
+* Update: #47 Updated to CodeIgniter 3.
+* Change: #70 Changed the naming structure for A3M.
+* Change: #56 Removed full name and postal code from user details and DB.
+* Change: Changed how views are called. Now using a template into which all views are inserted.
 
-### v1.0
+## v1.0.1
+* New Feature: First created user automatically becomes admin (https://github.com/donjakobo/A3M/commit/2d79aa3)
 
-**1.** Bug fixes  
-**2.** Setup on github and taken over by new users from original project codebase.
+## v1.0.0
+* New feature: Admin panel
+* New feature: #9 Changed the markup to bootstrap.
+* Update: #40 Updated Twitter Bootstrap to version 2.3.2
+* Update: #50 Updating social media icons.
+* Update: #43 Twitter API updated to 1.1
+* Update: #45 Updating jQuery to 2.0.2
+* Update: #45 Fixing remaining pages for HTML5 and Bootstrap.
+* Update: #18 Reformatted project style to match CI's guidelines.
+* Fix: #51 Timezones table now has additional column for CodeIgniter friendly timezone format.
+* Fix: #29 XSS on forgot password, also added missing validation.
+* Fix: #21, #22 XSS Vulnerabilities fixed.
+* Fix: #12 Removed insecure SSL configuration.
+* Fix: #10 Correct twitter config & helper location.
+* Fix: #8 Fixed twitter_model reference.
+* Fix: #5 Fixed some wrong load->view references and included missing headers in some views.
 
 [[Category:Libraries::Authorization]]
 [[Category:Libraries::Authentication]]
