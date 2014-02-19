@@ -78,7 +78,7 @@ The steps to set this up, from the default setup folder, are quite simple:
 
 ```php
 
-  ~# mv system/application ./app
+  ~# mv public_html/application ./app
 
 ```
 
