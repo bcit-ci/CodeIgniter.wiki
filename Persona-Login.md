@@ -155,6 +155,8 @@ Library, helpers and the controller is setup, now let's add the HTML / js stuff.
 </script>
 </body>
 ```
+Note: in a stock installation, the onlogin/onlogout AJAX URLs should include `index.php/` before `auth/`.
+
 Note: [CSS button style](https://developer.mozilla.org/en-US/docs/persona/branding)
 ***
 The last thing we need to do, is to add our new library as well as the session library to the autoload variable inside the config.
