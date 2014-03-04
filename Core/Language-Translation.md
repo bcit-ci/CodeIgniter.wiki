@@ -50,27 +50,27 @@ You can contribute to your own language. This way everybody can download the lat
 
 33 / 54 languages are 95% - 100% ready
 
- * Download -  [[http://mygengo.com/string/p/codeigniter-2-1]]
+ * ~~Download -  [[http://mygengo.com/string/p/codeigniter-2-1]]~~
 
- * Download all -  [[http://mygengo.com/string/p/codeigniter-2-1/export/all/]]
+ * ~~Download all -  [[http://mygengo.com/string/p/codeigniter-2-1/export/all/]]~~
 
- * Contribute request -  [[http://mygengo.com/string/p/codeigniter-2-1/access/request]]
+ * ~~Contribute request -  [[http://mygengo.com/string/p/codeigniter-2-1/access/request]]~~
 
     When you send a contribute request, send the languages you want to edit.
 
- * Dutch - nl -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/nl/]]
+ * ~~Dutch - nl -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/nl/]]~~
 
  * German - de -  [[https://github.com/MetalMatze/codeigniter-german]]
 
- * Italian - it -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/it/]]
+ * ~~Italian - it -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/it/]]~~
 
- * Persian - fa -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/]]
+ * ~~Persian - fa -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/]]~~
 
  * Polish - pl - [[https://github.com/codeigniter-polska/polish-language]]
  * Kurdish - ku - [[https://github.com/Xoshbin/Codeigniter-Kurdish-Language-set]]
  * Cambodia - Khmer [[https://github.com/Chanthoeun/Codeigniter-khmer]]
 
- * Other languages (30+) -  [[http://mygengo.com/string/p/codeigniter-2-1]]
+ * ~~Other languages (30+) -  [[http://mygengo.com/string/p/codeigniter-2-1]]~~
 
 
 
@@ -79,9 +79,9 @@ You can contribute to your own language. This way everybody can download the lat
 
 20 / 21 languages 95% - 100% ready
 
- * Download -  [[http://mygengo.com/string/p/codeigniter-language-packs-1]]
+ * ~~Download -  [[http://mygengo.com/string/p/codeigniter-language-packs-1]]~~
 
- * Download all -  [[http://mygengo.com/string/p/codeigniter-language-packs-1/export/all/]]
+ * ~~Download all -  [[http://mygengo.com/string/p/codeigniter-language-packs-1/export/all/]]~~
 
     When you send a contribute request, send the languages you want to edit.
 
