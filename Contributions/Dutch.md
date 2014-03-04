@@ -1,6 +1,6 @@
 **CodeIgniter language packs**
 [quote]
-See [[Language_Translations]]
+See [[Language Translations]]
 [/quote]
 
 **User Guide translations**
