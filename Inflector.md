@@ -9,7 +9,7 @@ The example will only provide the inflector (plural or singular) as more control
 
 ```php
 
-&lt;?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed'); 
 
 /**
 * Inflector Library for CodeIgniter 
@@ -228,7 +228,7 @@ class Inflector
 }
 
 
-?&gt;
+?>
 ```
 
 **Example Usage**
