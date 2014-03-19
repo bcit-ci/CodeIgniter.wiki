@@ -492,4 +492,4 @@ anchor($this->lang->switch_uri('fr'),'Display current page in French');
 
 ## Disclaimer
 
-It works on a scratch installation of CodeIgniter 2.0.3, on MAPM 2.0.3 (localhost) in Mac OS X 10.7.2 (2011-10-23)
+It works on a scratch installation of CodeIgniter 2.0.3, on MAMP 2.0.3 (localhost) in Mac OS X 10.7.2 (2011-10-23)
