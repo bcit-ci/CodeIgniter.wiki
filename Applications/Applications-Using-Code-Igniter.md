@@ -126,6 +126,8 @@ Bridging the gap between Mobile money transactions and online payments via PayPa
 
 **[Reggae Planet](http://www.reggaeplanet.pl/)**, **[Metal Town](http://www.metaltown.pl/)**, **[Punk Space](http://www.punkspace.pl/)**. Polish e-shops for reggae, metal and punk music fans.
 
+**[ReadytoBook.net](http://www.readytoboo.net/)** An Internet Booking Engine for hotels and villa.
+
 **[Gayticketshop.nl](http://www.gayticketshop.nl/)** - Dutch webshop for ordering tickets for (gay) parties and events. Built and maintained in latest CI version.
 
 **[Solid.lt](http://www.solid.lt/)**. Lithuanian hosting provider.
