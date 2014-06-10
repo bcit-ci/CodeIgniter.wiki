@@ -14,6 +14,7 @@ On other pages:
 
 
 (order by country name)
+**French** (2.2) http://github.com/ferniwob/Codeigniter-2.2-french-languaje-/
 
 **Catalan** (2.1.4) http://acacha.org/mediawiki/index.php/CodeIgniter#Traduccions_en_catal.C3.A0
 
