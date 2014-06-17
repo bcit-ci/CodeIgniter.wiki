@@ -17,6 +17,8 @@ On other pages:
 
 **French** (2.2) http://github.com/ferniwob/Codeigniter-2.2-french-languaje-/
 
+**Italian** (2.2) https://github.com/bellisanogiu/ciDocIta
+
 **Catalan** (2.1.4) http://acacha.org/mediawiki/index.php/CodeIgniter#Traduccions_en_catal.C3.A0
 
 **Traditional Chinese** (2.1.4) HTML -  [[http://www.codeigniter.org.tw/user_guide]]
