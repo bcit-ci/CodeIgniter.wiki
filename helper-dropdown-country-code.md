@@ -1,8 +1,8 @@
 Country codes are defined by the International Standard [ISO 3166-1-alpha-2](http://en.wikipedia.org/wiki/Iso_3166).  When writing an application that has to recognise and handle different countries, it's handy to have a drop-down helper for users to nominate a country.
 
 There are two useful components on this page:
-**o** - the country code array (which you can easily use for your own applications) and
-**o** - a helper to generates the HTML for a drop-down box, and takes a few parameters.
+* the country code array (which you can easily use for your own applications) and
+* a helper to generates the HTML for a drop-down box, and takes a few parameters.
 
 **Watermark Studios** originally published a country code array in [thread 141781](http://codeigniter.com/forums/viewthread/141781) on 2010-01-17:
 
