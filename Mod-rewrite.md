@@ -27,6 +27,7 @@
     </IfModule> 
 
 Otra version 
+
     <IfModule mod_rewrite.c>
 	
 	RewriteEngine On
