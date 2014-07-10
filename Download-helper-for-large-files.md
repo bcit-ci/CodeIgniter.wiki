@@ -91,7 +91,7 @@ if ( ! function_exists('readfile_chunked'))
        $buffer = '';
        $cnt =0;
 
-       $handle = fopen&#40;$file, 'r'&#41;;
+       $handle = fopen($file, 'r');
        if ($handle === FALSE)
        {
            return FALSE;
