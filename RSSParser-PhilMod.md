@@ -73,7 +73,7 @@ class RSSParser
                 if ($timedif < ( $this->cache_life * 60))
                 {
                     //its ok - so we can skip all the parsing and just return the cached array here
-                    $this->xml_to_object(implode('', file($filename)));
+                    $this->xml_to_object(implode('', file&#40;$filename&#41;));
                     return true;
                 }
                //So raise the falg
@@ -87,13 +87,13 @@ class RSSParser
 
 
       //Parse the document
-      $rawFeed = file_get_contents($this->feed_uri);
+      $rawFeed = file_get_contents&#40;$this->feed_uri&#41;;
       $this->xml_to_object($rawFeed);
 
       //Do we need to write the cache file?
       if ($this->write_cache_flag)
       {
-            if ( ! $fp = @fopen($filename, 'wb'))
+            if ( ! $fp = @fopen&#40;$filename, 'wb'&#41;)
             {
                 echo "ERROR";
                 log_message('error', "Unable to write cache file: ".$cache_path);
@@ -159,5 +159,6 @@ class RSSParser
         
         //return $this->data;
     }
+
 }
 ```
