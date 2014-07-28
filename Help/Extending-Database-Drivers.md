@@ -93,7 +93,7 @@ class MY_DB_mysql_driver extends CI_DB_mysql_driver {
 **Congrats, now you can use your own db functions!**
 Eg. get_first($table), the sample function from above, now fetches the first entry from your table:```php
 $this->db->get_first('sometable');
-
+```
 #### Other Example Functions
 
 (put them also in your Extended DB driver class)
