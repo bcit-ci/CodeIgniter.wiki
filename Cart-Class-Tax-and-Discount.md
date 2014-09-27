@@ -7,14 +7,14 @@ First create a configuration file with the following contents.
 You can call this whatever you like, but I called it payment_config.php
 ```php
 
-&lt;?php
+<?php
 if (!defined("BASEPATH")) exit("No direct script access allowed");
 $config['discount_multiple_items'] = '2';
 $config['discount_multi_percent'] = '15';
 $config['hst_tax'] = '7';
 $config['flat_shipping'] = true;
 $config['flat_shipping_price'] = '15.00';
-?&gt;
+?>
 
 ```
 
@@ -24,7 +24,7 @@ Now Create another new file called MY_Cart.php and paste the following in this f
 
 ```php
 
-&lt;?php (defined('BASEPATH')) OR exit('No direct script access allowed');
+<?php (defined('BASEPATH')) OR exit('No direct script access allowed');
 /* The MX_Controller class is autoloaded as required */
 class MY_Cart extends CI_Cart
 {
@@ -302,12 +302,12 @@ class MY_Cart extends CI_Cart
 For a view file you can use this as a starting point show_cart.php
 ```php
 
-&lt;?
+<?
 $hst_tax = $this->config->item('hst_tax');
 $hst_calc = 100 - $hst_tax;
 $hst_dec = '0.'.$hst_calc;
-?&gt;
-&lt;style type="text/css"&gt;
+?>
+<style type="text/css">
 .cart{border: 2px solid #fff;
     border-collapse: collapse;
     border-spacing: 0;
@@ -322,9 +322,9 @@ $hst_dec = '0.'.$hst_calc;
     font-size: 1.3em;
  font-weight:bold;
     padding: 5px;}
-&lt;/style&gt;
-<h6>&lt;?=$heading?&gt;</h6><br />
-&lt;?php echo form_open('paypal_gateway/updatecart'); ?&gt;
+</style>
+<h6><?=$heading?></h6><br />
+<?php echo form_open('paypal_gateway/updatecart'); ?>
 <table class="cart">
 <tr>
   <th>QTY</th>
@@ -334,64 +334,64 @@ $hst_dec = '0.'.$hst_calc;
   <th>Sub-Total</th>
   <th>Sub-Total-Discount</th>
 </tr>
-&lt;?php $i = 1; ?&gt;
-&lt;?php foreach($this->cart->contents() as $items): ?&gt;
- &lt;?php echo form_hidden($i.'[rowid]', $items['rowid']); ?&gt;
+<?php $i = 1; ?>
+<?php foreach($this->cart->contents() as $items): ?>
+ <?php echo form_hidden($i.'[rowid]', $items['rowid']); ?>
  <tr>
-   <td><fieldset>&lt;?php echo form_input(array('class' => 'field', 'name' => $i.'[qty]', 'value' => $items['qty'], 'maxlength' => '3', 'size' => '5', 'style' => 'font-size:1.2em;')); ?&gt;</fieldset></td>
+   <td><fieldset><?php echo form_input(array('class' => 'field', 'name' => $i.'[qty]', 'value' => $items['qty'], 'maxlength' => '3', 'size' => '5', 'style' => 'font-size:1.2em;')); ?></fieldset></td>
    <td>
-  &lt;?php echo $items['name']; ?&gt;
-   &lt;?php if ($this->cart->has_options($items['rowid']) == TRUE): ?&gt;
+  <?php echo $items['name']; ?>
+   <?php if ($this->cart->has_options($items['rowid']) == TRUE): ?>
     <p>
-     &lt;?php foreach ($this->cart->product_options($items['rowid']) as $option_name => $option_value): ?&gt;
+     <?php foreach ($this->cart->product_options($items['rowid']) as $option_name => $option_value): ?>
       
-      <strong>&lt;?php echo $option_name; ?&gt;:</strong> &lt;?php echo $option_value; ?&gt;<br />
+      <strong><?php echo $option_name; ?>:</strong> <?php echo $option_value; ?><br />
           
-     &lt;?php endforeach; ?&gt;
+     <?php endforeach; ?>
     </p>
     
-   &lt;?php endif; ?&gt;
-   &lt;?php if($items['qty'] >= $this->config->item('discount_multiple_items') OR $this->cart->total_items() >= $this->config->item('discount_multiple_items')):?&gt;
-   <span>&lt;?=$this->config->item('discount_multi_percent');?&gt;% Off!</span>
-   &lt;?php endif;?&gt;
+   <?php endif; ?>
+   <?php if($items['qty'] >= $this->config->item('discount_multiple_items') OR $this->cart->total_items() >= $this->config->item('discount_multiple_items')):?>
+   <span><?=$this->config->item('discount_multi_percent');?>% Off!</span>
+   <?php endif;?>
    </td>
-   &lt;?php
+   <?php
    $tax_diff = $this->cart->format_number($items['price'] * $hst_dec);
    $tax_total = $this->cart->format_number($items['price'] - $tax_diff);
-   ?&gt;
-   <td>&lt;?php echo $this->cart->format_number($items['price']); ?&gt;</td>
-   <td>&lt;?php echo $tax_total;?&gt;</td>
-   <td>$&lt;?php echo $this->cart->format_number($items['subtotal']); ?&gt;</td>
-   <td>$&lt;?php echo $this->cart->format_number($items['subtotal_discount']); ?&gt;</td>
+   ?>
+   <td><?php echo $this->cart->format_number($items['price']); ?></td>
+   <td><?php echo $tax_total;?></td>
+   <td>$<?php echo $this->cart->format_number($items['subtotal']); ?></td>
+   <td>$<?php echo $this->cart->format_number($items['subtotal_discount']); ?></td>
  </tr>
-&lt;?php $i++; ?&gt;
+<?php $i++; ?>
 
-&lt;?php endforeach; ?&gt;
+<?php endforeach; ?>
 <tr>
   <td colspan="2"><fieldset>
-&lt;input name="update" class="submit" type="submit" value="Update Cart" /&gt;
+<input name="update" class="submit" type="submit" value="Update Cart" />
 </fieldset>
-&lt;?php echo form_close();?&gt;
-&lt;?=form_open('paypal_gateway/place_order');?&gt;
+<?php echo form_close();?>
+<?=form_open('paypal_gateway/place_order');?>
 <fieldset>
-&lt;?php if($this->cart->total_items() >= $this->config->item('discount_multiple_items')):?&gt;
-&lt;input type="hidden" name="amount" value="&lt;?php if ($this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total_discount()) == ''):?&gt;0.00&lt;?php else:?&gt;&lt;?php echo $this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total_discount()); ?&gt;&lt;?php endif;?&gt;"&gt;
-&lt;?php else:?&gt;
-&lt;input type="hidden" name="amount" value="&lt;?php if ($this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total()) == ''):?&gt;0.00&lt;?php else:?&gt;&lt;?php echo $this-&gt;cart-&gt;format_number($this-&gt;cart-&gt;total()); ?&gt;&lt;?php endif;?&gt;"&gt;
-&lt;?php endif;?&gt;
-&lt;input type="submit" class="submit" name="checkout" value="Place Order" /&gt;
+<?php if($this->cart->total_items() >= $this->config->item('discount_multiple_items')):?>
+<input type="hidden" name="amount" value="<?php if ($this->cart->format_number($this->cart->total_discount()) == ''):?>0.00<?php else:?><?php echo $this->cart->format_number($this->cart->total_discount()); ?><?php endif;?>">
+<?php else:?>
+<input type="hidden" name="amount" value="<?php if ($this->cart->format_number($this->cart->total()) == ''):?>0.00<?php else:?><?php echo $this->cart->format_number($this->cart->total()); ?><?php endif;?>">
+<?php endif;?>
+<input type="submit" class="submit" name="checkout" value="Place Order" />
 </fieldset>
-&lt;?=form_close();?&gt;</td>
+<?=form_close();?></td>
   <td class="right"><strong>Total</strong></td>
-  <td class="right">$&lt;?php echo $this->cart->format_number($this->cart->total()); ?&gt;</td>
+  <td class="right">$<?php echo $this->cart->format_number($this->cart->total()); ?></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
   <td class="right"><strong>Discount Total (2 + Items)</strong></td>
-  <td class="right">$&lt;?php echo $this->cart->format_number($this->cart->total_discount()); ?&gt;</td>
+  <td class="right">$<?php echo $this->cart->format_number($this->cart->total_discount()); ?></td>
 </tr>
-&lt;?php echo $this->cart->total_items();?&gt;
+<?php echo $this->cart->total_items();?>
 </table>
 </div>
 
