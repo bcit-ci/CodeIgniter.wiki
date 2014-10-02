@@ -65,6 +65,9 @@ grocery CRUD is a library that makes a developer's life easier. Just few lines o
 ### Projects using Code Igniter
 
 
+**[Bitlanders](http://www.bitlanders.com/)**
+BitLanders, formerly known as the Film Annex, is a social media site that pays its users in Bitcoin. Bitlanders is written with Codeigniter, Angular.js, MySQL and MongoDB. It has about 350000 users, you can redeem amazon cards or paypal credit, has customized svg avatars and a good community.
+
 **[PHP Code Generator](http://www.thephpcode.com/)**
 The PHP Code generator also called PCG generates complete Codeigniter website with many features such as role based user access, user management, rich text editor and more. The instant demo for the generated website before downloading. The generator itself powered by the great Codeigniter framework.
 
