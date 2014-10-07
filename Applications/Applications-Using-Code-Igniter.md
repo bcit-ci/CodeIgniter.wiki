@@ -150,6 +150,12 @@ Lanka matters is a real estate completely free website offers to deal with prope
 **[AthensMenu](http://www.athensmenu.gr/)**
 A website with reviews about restaurants in Athens, Greece.
 
+**[Hisabdaily](http://www.hisabdaily.com/)**
+An Ethiopian app to manage daily book with invoicing and payment features.
+
+**[Ajebnew](http://www.ajebnew.com/)**
+A website that manages, aggregates and ranks news, blogs and other contents written about Ethiopia based on "Ajeb Rank". "Ajeb" means something out of ordinary and strange. Hence the site ranks contents with the help of user's vote and online trends to determine the "Ajebnew" articles.
+
 ### Work-in-progress projects using Code Igniter
 
 
