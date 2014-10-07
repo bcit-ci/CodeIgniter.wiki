@@ -278,6 +278,8 @@ A website that manages, aggregates and ranks news, blogs and other contents writ
 
 **[MoyVkus.ru](http://www.moyvkus.ru/)**. Food Social Network.
 
+**[BusinessTYC](http://www.businesstyc.com/)**. A website to introduce cloud based applications in Ethiopia.
+
 **[DrimR.com](http://www.drimr.com/)**. Music Social Network
 
 **[thebuzz.co.il](http://www.thebuzz.co.il/)**. Real-time news aggregation of financial and business news in Israeli media (in Hebrew).
