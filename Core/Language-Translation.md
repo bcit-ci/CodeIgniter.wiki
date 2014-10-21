@@ -66,7 +66,7 @@ You can contribute to your own language. This way everybody can download the lat
 
  * German - de -  [[https://github.com/MetalMatze/codeigniter-german]]
 
- * ~~Italian - it -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/it/]]~~
+ * Italian - it -  [[https://github.com/markxeasy/codeigniter-italian]]
 
  * ~~Persian - fa -  [[http://mygengo.com/string/p/codeigniter-2-1/export/language/fa/]]~~
 
