@@ -1,10 +1,10 @@
-## [[Getting started]]
+## [[Getting started]]»
 * [[FAQ|Getting started#wiki-faq]]
 * [[Tutorials|Getting started#wiki-tutorials]]
 * [[User Guide|Getting started#wiki-user-guide]]
 * [[Approaches|Getting started#wiki-approaches]]
 
-## [[Contributions]]
+## [[Contributions]]»
 * [[Applications|Contributions#wiki-applications]]
 * [[Controllers|Contributions#wiki-controllers]]
 * [[Helpers|Contributions#wiki-helpers]]
@@ -13,7 +13,7 @@
 * [[Modifications|Contributions#wiki-modifications]]
 * [[Plugins|Contributions#wiki-plugins]]
 
-## [[Community]]
+## [[Community]]»
 * [[How to ask a good question]]
 * [Forums](http://forum.codeigniter.com/)
 * [IRC](http://webchat.freenode.net/?channels=%23codeigniter&uio=d4%22)
