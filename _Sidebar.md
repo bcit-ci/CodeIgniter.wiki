@@ -1,3 +1,19 @@
-* Original author: [Derek Jones](https://github.com/derekjones)
-* How to extend helpers: [See User Guide](http://ellislab.com/codeigniter/user-guide/general/helpers.html)
-* Modified by: [Thomas Stapleton](https://github.com/thomasjohnstapleton) (id, classes, selected country option and all option)
+## [[Getting started]] »
+* [[FAQ|Getting started#wiki-faq]]
+* [[Tutorials|Getting started#wiki-tutorials]]
+* [[User Guide|Getting started#wiki-user-guide]]
+* [[Approaches|Getting started#wiki-approaches]]
+
+## [[Contributions]] »
+* [[Applications|Contributions#wiki-applications]]
+* [[Controllers|Contributions#wiki-controllers]]
+* [[Helpers|Contributions#wiki-helpers]]
+* [[Languages|Contributions#wiki-languages]]
+* [[Libraries|Contributions#wiki-libraries]]
+* [[Modifications|Contributions#wiki-modifications]]
+* [[Plugins|Contributions#wiki-plugins]]
+
+## [[Community]] »
+* [[How to ask a good question]]
+* [Forums](http://forum.codeigniter.com/)
+* [IRC](http://webchat.freenode.net/?channels=%23codeigniter&uio=d4%22)
