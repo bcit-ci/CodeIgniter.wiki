@@ -8,17 +8,17 @@ We encourage you to post your tutorials, tidbits, examples, and other resources 
 
 ### Policies and guidelines
 
-If you would like to contribute to the wiki, please start by reading the [Getting Started](https://github.com/EllisLab/CodeIgniter/wiki/Getting-Started) page. Only registered members can contribute, so if you don’t have an account yet, please sign up by using the links at the top of the page.
+If you would like to contribute to the wiki, please start by reading the [Getting Started](https://github.com/bcit-ci/CodeIgniter/wiki/Getting-Started) page. Only registered members can contribute, so if you don’t have an account yet, please sign up by using the links at the top of the page.
 
 ### Copyrights and Content License
 
-All of the content in the CodeIgniter Wiki is licensed by EllisLab, Inc. under the Creative Commons Attribution-Share Alike License.
+All of the content in the CodeIgniter Wiki is licensed by the British Columbia Institute of Technology (BCIT), under the Creative Commons Attribution-Share Alike License.
 
 By contributing content to the CodeIgniter Wiki you are agreeing to license it under the Creative Commons Attribution-Share Alike License. In order to grant this right you must have either produced this content yourself, or acquired it from the public domain or a source that allows this licensing.
 
 CodeIgniter Wiki content can be copied, modified, and redistributed so long as the new version acknowledges the authors and is licensed under the Creative Commons Attribution-Share Alike License
 
-EllisLab, Inc. reserves the right to remove any content, for any reason, particularly if it is deemed that the content does not meet the licensing criteria.
+BCIT reserves the right to remove any content, for any reason, particularly if it is deemed that the content does not meet the licensing criteria.
 
 ### A note about uploaded files
 
