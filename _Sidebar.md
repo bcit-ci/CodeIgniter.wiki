@@ -3,7 +3,7 @@
 * [[Tutorials|Getting started#wiki-tutorials]]
 * [[User Guide|Getting started#wiki-user-guide]]
 
-## [[Contributions]]»
+## Contributions»
 * Applications
 * [[Controllers|Contributions#wiki-controllers]]
 * [[Helpers|Contributions#wiki-helpers]]
