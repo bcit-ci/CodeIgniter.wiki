@@ -2,12 +2,12 @@
 * [[FAQ|Getting started#wiki-faq]]
 * [[Tutorials|Getting started#wiki-tutorials]]
 * [[User Guide|Getting started#wiki-user-guide]]
-* [[Installation|Installation]]
 
 ## Contributions»
 * Applications
 * [[Controllers|Contributions#wiki-controllers]]
 * [[Helpers|Contributions#wiki-helpers]]
+* [[Installation|Installation]]
 * [[Languages|Contributions#wiki-languages]]
 * Libraries
 * [[Modifications|Contributions#wiki-modifications]]
