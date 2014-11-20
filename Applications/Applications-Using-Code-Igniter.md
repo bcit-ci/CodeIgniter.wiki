@@ -11,8 +11,8 @@ Kickstart your web apps with this powerful, flexible app framework built on top 
 **[Egypt CMS](http://blazeeboy.github.com/Codeigniter-Egypt/)**
 An easy to use base for designers with a default auth system, database and more.
 
-**[Warehouse 2.0](http://www.warehouse.encrypted.pl/)**
-Warehouse by Encrypted.pl is free for non commercial use PHP software based on CodeIgniter 2.2 that allows you to manage warehouse. Project covers users managments, products and list managment, flow of products, reports, search engine and easy backups. Demo is available online: [url="http://warehouse.encrypted.pl"]Warehouse Demo[/url], also sources are on GitHub: [url="https://github.com/Wampirue/Warehouse"]Warehouse GitHub Codes[/url]
+**[Warehouse](http://www.warehouse.encrypted.pl/)**
+Warehouse is free for non commercial use PHP software based on CodeIgniter 2.2 that allows you to manage warehouse. Project covers users managments, products and list managment, flow of products, reports, search engine and easy backups. Demo is available online: [Demo available here](http://warehouse.encrypted.pl/), also sources are on GitHub: [Warehouse Sources on GitHub](https://github.com/Wampirue/Warehouse)
 
 **[BambooInvoice](http://www.bambooinvoice.org/)**
 
@@ -23,7 +23,7 @@ Room booking system for schools.
 Web-based personal financial management system.
 
 **[Ionize CMS](http://www.ionizecms.com)**
-Ionize is a Content Management System base on CodeIgniter. Easy, powerful and modular, Ionize is build by webdesigners for webdesigners. [url="http://demo.ionizecms.com"]Demo of Ionize[/url]
+Ionize is a Content Management System base on CodeIgniter. Easy, powerful and modular, Ionize is build by webdesigners for webdesigners. [Demo of Ionize](http://demo.ionizecms.com)
 
 **[68 Knowledge Base](http://68kb.com)**
 68KB is a knowledge base script.  It was built with the site owner in mind and to be as simple to work with as possible.
