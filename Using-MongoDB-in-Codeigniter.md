@@ -16,7 +16,7 @@ Thats it. Installation and Configuration completed. By default library connect t
 
 Now you can access the methods using **$this->mongo_db->** in your controller as well as in model.
 
-## Need more then one database connection in mongo ??
+## Need more then one mongo database connection in codeigniter ??
 
 You can have more then one database in your application and you can use them simultaneously in your app just like Codeigniter Active Data Record.
 
