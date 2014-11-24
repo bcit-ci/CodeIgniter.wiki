@@ -16,7 +16,7 @@
 ```php
 application/pear
 ```
-        what is in the attachment?? nothing but just a MDB2 files with all supported database driver, provided by pear.php.net with latest version. So that's you wont need to copy each driver separately in that folder.
+what is in the attachment?? nothing but just a MDB2 files with all supported database driver, provided by pear.php.net with latest version. So that's you wont need to copy each driver separately in that folder.
     Now your file structure like 
 ```php
 application/pear/MDB2/MDB2.php //(mdb2 class file)
