@@ -315,11 +315,4 @@ A website that manages, aggregates and ranks news, blogs and other contents writ
 
 **[Festival Sudety](http://sudety.tapointa.cz/)**- Website based on CI 2.1.3
 
-### Other Helpful Links
-
-
-**[Social Media](http://en.wikipedia.org/wiki/Social_media)** - media designed to be disseminated through social interaction
-
-**[Social Media Marketing](http://www.seop.com/social-media-marketing/)** -  help your site gain more visibility, popularity, solidify your brand and promote your products and services
-
 **[Deskhot.com](http://deskhot.com/)**- Deskhot is a free bookmark manager with a focus on speed.
