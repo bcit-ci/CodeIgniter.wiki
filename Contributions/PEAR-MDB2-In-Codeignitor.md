@@ -38,7 +38,7 @@ application/pear/MDB2/MDB2/ //(all database driver in it)
         return $mdb2;    
     }
 }
-<?php
+?>
 ```
 HERE adjust $dsn value as per your setting
 <b>Setp 6</b> : Create new controller name Welcome
