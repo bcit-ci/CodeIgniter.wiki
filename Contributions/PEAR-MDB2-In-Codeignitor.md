@@ -24,9 +24,8 @@ application/pear/MDB2/MDB2/ //(all database driver in it)
 ```
 
 <b>Step 5</b> : Create file named 'Mdb2loader.php' in application/libraries folder. Add below code in the same file
-
-    ```php
-&lt;?php
+```php
+<?php
         if (!defined('BASEPATH')) exit('No direct script access allowed');
     class Mdb2loader{        
       function connectdb(){
@@ -39,7 +38,7 @@ application/pear/MDB2/MDB2/ //(all database driver in it)
         return $mdb2;    
     }
 }
-?&gt;
+<?php
 ```
     HERE adjust $dsn value as per your setting
 
