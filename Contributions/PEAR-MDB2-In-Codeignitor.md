@@ -40,13 +40,12 @@ application/pear/MDB2/MDB2/ //(all database driver in it)
 }
 <?php
 ```
-    HERE adjust $dsn value as per your setting
-
+HERE adjust $dsn value as per your setting
 <b>Setp 6</b> : Create new controller name Welcome
 Add below codes in that file
 
 ```php
-&lt;?php
+<?php
 class Welcome extends Controller {
 private $db2;
     function __construct()
