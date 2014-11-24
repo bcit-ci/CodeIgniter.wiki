@@ -293,8 +293,6 @@ A website that manages, aggregates and ranks news, blogs and other contents writ
 
 **[dennismonsewicz.com](http://www.dennismonsewicz.com)** - Personal blog about PHP, terminal and weight loss
 
-**Autolink Media** - Large group of [Used Car](http://www.autolinkmedia.com) websites / Marque dedicated car portals.
-
 **[Weight Loss](http://www.best-weightlossdiets.com/)** - A website that offers weight loss supplements or pills that are very effective.
 
 **[Faveone](http://faveone.com)** - A fun site to vote on this vs thats and learn more about your friends.
