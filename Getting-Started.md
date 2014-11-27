@@ -2,7 +2,6 @@ Creating new articles, editing existing articles, and organizing articles into c
 
 ### Create an Article
 
-
 Creating an article in a wiki is as simple as finding something that doesn't exist. A wiki assumes that whenever someone searches for an article and no results are found or clicks on a link to an article that doesn't exist, that someone will want to create that information for the community.
 
 To add an article you will use the **Create or Find a Page** search tool in the sidebar to see if an article with the same title exists. If it does not exist you can add it by clicking the **Edit** link. Once you click edit, the article is instantly created and available for others to view.
