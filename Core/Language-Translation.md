@@ -91,6 +91,10 @@ You can contribute to your own language. This way everybody can download the lat
     When you send a contribute request, send the languages you want to edit.
 
 ### Language Pack Repositories
+
+SPANISH (LATIN) [spanish-la] (https://github.com/danielh989/codeigniter_spanish-la) (danielh989)
+Github repo with version 2.2.0
+
 SPANISH [spanish_ci] (https://github.com/paquitodev/spanish_ci) (paquitodev)
 Github repo with version 2.1.3
 
