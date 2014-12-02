@@ -1,5 +1,5 @@
 **CodeIgniter language packs**
-* ~~[Version 2.2.0](https://github.com/danielh989/codeigniter_spanish-la) translated by danielh989~~
+* [Version 2.2.0](https://github.com/danielh989/codeigniter_spanish-la) translated by danielh989
 * ~~[Version 1.7.2](http://dl-web.dropbox.com/get/common/spanish_ci_1.7.2.rar?w=1aa52722) translated by ReyPM (aka ReynierPM)~~
 * ~~[Version 1.6.3](http://www.4shared.com/file/57477180/a1c0f41f/163_spanish.html) translated by Miguel Herrero~~
 * ~~[Version 1.6.1](http://www.derekallard.com/img/post_resources/spanish_1_6_1.zip) translated by ReynierPM, fdog~~
