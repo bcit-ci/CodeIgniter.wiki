@@ -43,14 +43,8 @@ if ( ! function_exists('get_random_password'))
             $password .=  $current_letter;
         }                
         
-        return $password;
+      //  return $password;
     }
 
 }
-
-```
-
-
-[[Category:Contributions::Helpers::Miscallenous]]
-
 
