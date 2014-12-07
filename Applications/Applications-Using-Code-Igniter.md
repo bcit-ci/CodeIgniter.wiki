@@ -12,7 +12,7 @@ Kickstart your web apps with this powerful, flexible app framework built on top 
 An easy to use base for designers with a default auth system, database and more.
 
 **[Warehouse](http://www.warehouse.encrypted.pl/)**
-Warehouse is free for non commercial use PHP software based on CodeIgniter 2.2 that allows you to manage warehouse. Project covers users managments, products and list managment, flow of products, reports, search engine and easy backups. Demo is available online: [Demo available here](http://warehouse.encrypted.pl/), also sources are on GitHub: [Warehouse Sources on GitHub](https://github.com/Wampirue/Warehouse)
+Warehouse is free for non commercial use PHP software based on CodeIgniter 2.2 that allows you to manage warehouse. Project covers users managments, products and list managment, flow of products, reports, search engine and easy backups. Demo is available online: [Demo available here](http://warehouse.encrypted.pl/), also sources are on GitHub: [Warehouse Sources on GitHub](https://github.com/encrypted-systems/Warehouse)
 
 **[BambooInvoice](http://www.bambooinvoice.org/)**
 
