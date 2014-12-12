@@ -1,4 +1,4 @@
-[[Category:Library::Tests]]
+[[Category:Libraries::Tests]]
 
 A/B Market Testing with CodeIgniter
 
