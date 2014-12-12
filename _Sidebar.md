@@ -4,7 +4,7 @@
 * [[User Guide|Getting started#wiki-user-guide]]
 
 ## Contributions»
-* [[Applications|Applications]]
+* [[Applications|Applications#Subcategory]]
 * [[Controllers|Contributions#wiki-controllers]]
 * [[Helpers|Contributions#wiki-helpers]]
 * [[Installation|Installation]]
