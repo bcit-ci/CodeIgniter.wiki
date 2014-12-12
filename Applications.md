@@ -1,3 +1,3 @@
 ### Subcategory
 
-* [[CMS|CMS-like-applications]]
+* [[CMS|CMS]]
