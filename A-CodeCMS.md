@@ -9,3 +9,5 @@ Admin:
 http://codecms.jsdecena.me/admin <br />
 Email: admin@admin.com <br />
 Pw: 123123123
+
+[[Category:Applications::CMS]]
