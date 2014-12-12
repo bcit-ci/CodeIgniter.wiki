@@ -1,3 +1,3 @@
-# Applications
-Applications subcategory:
+# Subcategory
+
 * [[CMS|CMS-like-applications]]
