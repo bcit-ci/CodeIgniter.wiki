@@ -1,2 +1,2 @@
 ### Subcategory:
-* [[Auth|Auth]]
+* [[Authentication Library|Authentication Library]]
