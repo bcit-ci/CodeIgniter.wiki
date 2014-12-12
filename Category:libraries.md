@@ -1,3 +1,3 @@
 ### Subcategory:
-* [[authentication|Category:libraries::authentication]]
-* [[ajax|Category:libraries::ajax]]
+* [[Authentication|Category:Libraries::Authentication]]
+* [[Ajax|Category:Libraries::Ajax]]
