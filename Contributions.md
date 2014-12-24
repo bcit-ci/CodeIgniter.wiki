@@ -1,13 +1,13 @@
-## wiki-applications
+### Applications
 1.  [[Applications Using Code Igniter]]
 
 1. CMS:
    * [[A-CodeCMS]]
 
-## wiki-controllers
+### Controllers
    
 
-## wiki-helpers
+### Helpers
 1. Asset:
    * [[Asset Helper]]
 
@@ -20,10 +20,10 @@
 1. Text:
    * [[Another BBCode Helper]]
 
-## wiki-languages
+### Languages
 1. [[Arabic]]
 
-## wiki-libraries
+### Libraries
 1. Active Record:
    * [[ActiveRecord Class]]
    * [[ActiveRecord Class Mod]]
@@ -80,13 +80,13 @@
    * [[Amazon Services API Integration]]
    * [[another Excel Reader]]
 
-## wiki-modifications
+### Modifications
 1. Active Record:
    * [[Active Record parallel queries]]
 
 1. Calendar:
    * [[Add events to Specific date Calendar Class ]]
 
-## wiki-plugins
+### Plugins
 1. Data_Presentation:
    * [[Adding Layouts c.q. data format to CI]]
