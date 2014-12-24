@@ -18,7 +18,7 @@
 * Helps
 
 ## [[Community]]»
-* Approaches
+* [[Approaches'|Approaches]]
 * [[How to ask a good question]]
 * [Forums](http://forum.codeigniter.com/)
 * [IRC](http://webchat.freenode.net/?channels=%23codeigniter&uio=d4%22)
