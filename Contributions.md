@@ -14,8 +14,17 @@
 1. Cache:
    * [[Asset Gzip cache serve]]
 
+1. Date:
+   * [[Australian Date Helper]]
+
+1. Form:
+   * [[Auto Form Fields]]
+
+1. Link:
+   * [[Auto link]]
+
 1. GET:
-   * [[alternative to GET]]
+   * [[Alternative to GET]]
 
 1. Text:
    * [[Another BBCode Helper]]
@@ -57,6 +66,7 @@
    * [[Aauth-User-Authorization-and-Authentication-Library-for-CodeIgniter-2.x-(version-2)]]
    * [[Active User library]]
    * [[AG Auth]]
+   * [[Auth]]
 
 1. CRUD:
    * [[Acicrud library]]
@@ -69,6 +79,7 @@
 
 1. Miscallenous:
    * [[Application Variables]]
+   * [[Assosiative Arrays via POST]]
 
 1. Pagination:
    * [[Alternate Pagination class]]
@@ -78,11 +89,20 @@
 
 1. External:
    * [[Amazon Services API Integration]]
-   * [[another Excel Reader]]
+   * [[Another Excel Reader]]
+   * [[Authorize.net AIM Integration]]
+   * [[Authorize.net CIM]]
 
 ### Modifications
 1. Active Record:
    * [[Active Record parallel queries]]
+
+1. Autoloading:
+   * [[Autoloading with Classmapper]]
+
+1. Base Url:
+   * [[Automatic base url]]
+   * [[Automatic configbase url]]
 
 1. Calendar:
    * [[Add events to Specific date Calendar Class ]]
