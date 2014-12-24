@@ -4,14 +4,14 @@
 * [[User Guide|Getting started#wiki-user-guide]]
 
 ## Contributions»
-* [[Applications'|Contributions#wiki-applications]]
-* [[Controllers|Contributions#wiki-controllers]]
-* [[Helpers|Contributions#wiki-helpers]]
+* [[Applications'|Contributions#applications]]
+* [[Controllers|Contributions#controllers]]
+* [[Helpers|Contributions#helpers]]
 * [[Installation|Installation]]
-* [[Languages|Contributions#wiki-languages]]
-* [[Libraries'|Contributions#wiki-libraries]]
-* [[Modifications|Contributions#wiki-modifications]]
-* [[Plugins|Contributions#wiki-plugins]]
+* [[Languages|Contributions#languages]]
+* [[Libraries'|Contributions#libraries]]
+* [[Modifications|Contributions#modifications]]
+* [[Plugins|Contributions#plugins]]
 
 ## Tutorials»
 * Installation
