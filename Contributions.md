@@ -4,6 +4,9 @@
 1. CMS:
    * [[A-CodeCMS]]
 
+1. Invoicing
+   * [[Bamboo Invoice]]
+
 ### Controllers
    
 
@@ -19,6 +22,7 @@
 
 1. Form:
    * [[Auto Form Fields]]
+   * [[Button To]]
 
 1. Link:
    * [[Auto link]]
@@ -28,9 +32,15 @@
 
 1. Text:
    * [[Another BBCode Helper]]
+   * [[BBCode Helper]]
+   * [[BBCode Helper 2]]
 
 ### Languages
 1. [[Arabic]]
+1. [[Bashkir]]
+1. [[Bashkirian]]
+1. [[Basque]]
+1. [[Bulgarian]]
 
 ### Libraries
 1. Active Record:
@@ -67,6 +77,10 @@
    * [[Active User library]]
    * [[AG Auth]]
    * [[Auth]]
+   * [[BackendPro]]
+
+1. Calendar:
+   * [[BBQQ Calendar]]
 
 1. CRUD:
    * [[Acicrud library]]
@@ -77,9 +91,13 @@
 1. Layout:
    * [[Advanced Layout Library]]
 
+1. Loader:
+   * [[bizLoader]]
+
 1. Miscallenous:
    * [[Application Variables]]
    * [[Assosiative Arrays via POST]]
+   * [[Barlcays ePDQ CPI library]]
 
 1. Pagination:
    * [[Alternate Pagination class]]
@@ -92,6 +110,7 @@
    * [[Another Excel Reader]]
    * [[Authorize.net AIM Integration]]
    * [[Authorize.net CIM]]
+   * [[bit.ly Library]]
 
 ### Modifications
 1. Active Record:
@@ -103,6 +122,9 @@
 1. Base Url:
    * [[Automatic base url]]
    * [[Automatic configbase url]]
+
+1. Cache:
+   * [[Cache headers]]
 
 1. Calendar:
    * [[Add events to Specific date Calendar Class ]]
