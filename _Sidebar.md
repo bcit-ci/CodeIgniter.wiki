@@ -7,14 +7,13 @@
 * [[Applications'|Contributions#applications]]
 * [[Controllers|Contributions#controllers]]
 * [[Helpers|Contributions#helpers]]
-* [[Installation|Installation]]
 * [[Languages|Contributions#languages]]
 * [[Libraries'|Contributions#libraries]]
 * [[Modifications|Contributions#modifications]]
 * [[Plugins|Contributions#plugins]]
 
 ## Tutorials»
-* Installation
+* [[Installation|Installation]]
 * Helps
 
 ## [[Community]]»
