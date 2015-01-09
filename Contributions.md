@@ -69,6 +69,7 @@
    * [[Asset Library]]   
    * [[Asset Linker]]
    * [[Asset Manager]]
+   * [[Carabiner]]
 
 1. Authentication:
    * [[A3M Account Authentication and Authorization]]
@@ -81,6 +82,14 @@
 
 1. Calendar:
    * [[BBQQ Calendar]]
+   * [[Calendar]]
+
+1. Captcha
+    * [[Captcha]]
+    * [[Captcha simple maths for HMVC 4.1.x]]
+
+1. Cart
+   * [[Cart Class Tax and Discount]]
 
 1. CRUD:
    * [[Acicrud library]]
@@ -128,6 +137,15 @@
 
 1. Calendar:
    * [[Add events to Specific date Calendar Class ]]
+
+1. Cart:
+   * [[Cart Library Update]]
+
+1. Model:
+   * [[Calling CI models from outside script]]
+
+1. Server Side Includes(SSI):
+   * [[Calling page chunks from SSI]]
 
 ### Plugins
 1. Data_Presentation:
