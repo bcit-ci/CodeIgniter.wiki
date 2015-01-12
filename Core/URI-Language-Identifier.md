@@ -185,4 +185,4 @@ function t($line) {
 
 Added translation helper t() to the library.
  
-Use the $config['language'] value or $config['lang_abbr'] to determine the active language when loading your application or module.
+Use the $config['language'] value or $config['language_abbr'] to determine the active language when loading your application or module.
