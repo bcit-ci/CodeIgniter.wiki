@@ -143,17 +143,17 @@ You can use the same trick to extend the functionality of the DB_Cache library. 
      * @param    bool    whether to enable active record (this allows us to override the config setting)
      * @return    object
      */
-    function database($params = '', $return = FALSE, $active_record = FALSE)
+    function database($params = '', $return = FALSE, $active_record = NULL)
     {
         // load our version of the CI_DB_Cache class. The database library checks
         // if this class is already loaded before instantiating it. Loading it now
         // makes sure our version is used when a controller enables query caching
         if ( ! class_exists('CI_DB_Cache'))
         {
-            @include(APPPATH.'libraries/DB_Cache'.EXT);
+            @include(APPPATH.'libraries/DB_cache'.EXT);
         }
 
         // call the parent method to retain the CI functionality
-        parent::database($params, $return, $active_record);
+        return parent::database($params, $return, $active_record);
     }
 ```
