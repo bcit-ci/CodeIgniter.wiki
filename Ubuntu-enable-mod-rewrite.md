@@ -1,5 +1,5 @@
 1. >sudo a2enmod rewrite
-2. >sudo gedit /etc/apache2/apache2.cof
+2. >sudo gedit /etc/apache2/apache2.conf
 3. >change the AllowOverride value to "All"
 4. >sudo service apache2 restart
 
