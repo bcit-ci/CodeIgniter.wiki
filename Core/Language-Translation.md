@@ -77,7 +77,7 @@ You can contribute to your own language. This way everybody can download the lat
 
  * ~~Other languages (30+) -  [[http://mygengo.com/string/p/codeigniter-2-1]]~~
 
-
+ * Hungarian - hu - [[http://codeigniter.hu/letoltes/hungarian-2.1.0.zip]]
 
 #### [1.x.x] Live contribution
 
