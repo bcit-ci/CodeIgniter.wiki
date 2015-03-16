@@ -2,7 +2,7 @@
 
 This page details an implementation of Active Record for CodeIgniter that more accurately mimics the way Ruby on Rails works with models. It allows you to abstract large amounts of the querying and creation code out of your models, and can help with streamlining your controller code as well.
 
-[[File:Activerecord.0.3.2.php.zip | Download Version 0.3.2 of the ActiveRecord class ]]
+[Download Version 0.3.2 of the ActiveRecord class](https://gist.github.com/krisnoble/8802695ce371885e8283)
 
 **NOTE! Due to some of the code this technique uses, it will only work if you are running PHP5!** But, check [the forum thread](http://codeigniter.com/forums/viewthread/61192/) for the changes needed to make a partly-working PHP4 version.
 
