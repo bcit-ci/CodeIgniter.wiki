@@ -21,7 +21,7 @@ This is a parent/child controller combination to help you migrate html/php sites
 
 Base controller - the parent class
 ```php
-&lt;?php
+<?php
 // DESCRIPTION: 
 // use _remap() method to call up view files
 // via uri if they exist in a subdir of views dir
@@ -105,7 +105,7 @@ class Site_migrate_base extends CI_Controller {
 extended controller - the child class
 
 ```php
-&lt;?php
+<?php
 
 require_once('Site_migrate_base.php');
 
