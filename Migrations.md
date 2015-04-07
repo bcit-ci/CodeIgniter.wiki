@@ -69,7 +69,7 @@ Then we open our editor and start coding for a change:
 
 ```php
 
-&lt;?php
+<?php
 class Create_articles_schema {
 
     function up() {
@@ -119,7 +119,7 @@ class Create_articles_schema {
     }
 }
 
-?&gt;
+?>
 
 ```
 
@@ -148,7 +148,7 @@ A new migration is required for this change.
 **002_rename_articles.php**
 ```php
 
-&lt;?php
+<?php
 class Rename_articles {
 
     function up() {
@@ -168,7 +168,7 @@ class Rename_articles {
     }
 
 }
-?&gt;
+?>
 
 ```
 
