@@ -283,6 +283,7 @@ function view($name)
     {
         $this->load->view('single_page', $data);
     }
+    else
     {
         show_404();
     }
