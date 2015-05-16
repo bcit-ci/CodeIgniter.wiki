@@ -42,26 +42,23 @@ The original concept:
 
 * Locate the _sess_run() function.  Add this at the start of the function:
 ```php
-
 $session_id_ttl = $this->object->config->item('sess_expiration');
         
-        if (is_numeric($session_id_ttl))
-        {
-            if ($session_id_ttl > 0)
-            {
-                $this->session_id_ttl = $this->object->config->item('sess_expiration');
-            }
-            else
-            {
-                $this->session_id_ttl = (60*60*24*365*2);
-            }
-        }
-
+if (is_numeric($session_id_ttl))
+{
+    if ($session_id_ttl > 0)
+    {
+        $this->session_id_ttl = $this->object->config->item('sess_expiration');
+    }
+    else
+    {
+        $this->session_id_ttl = (60*60*24*365*2);
+    }
+}
 ```
 
 * Remove the number set at the top of the class implementation:
 ```php
-
 var $session_id_ttl;
 ```
 
@@ -74,8 +71,8 @@ var $session_id_ttl;
 ####Contents of system/application/libraries/native_session.php:
 
 ```php
-
 <?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+
 /**
  * Code Igniter
  *
@@ -317,19 +314,16 @@ class Native_session {
         }
     }
 }
-?>
-
 ```
 
 ####Contents of system/application/init/init_native_session.php:
 
 ```php
-
 <?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
 
 /**
-* Loads and instantiates native session class
-*/    
+ * Loads and instantiates native session class
+ */    
 
 if ( ! class_exists('Native_session'))
 {
@@ -343,9 +337,6 @@ ini_set('session.use_only_cookies', 1);
 $obj =& get_instance();
 $obj->session = new Native_session();
 $obj->ci_is_loaded[] = 'session';
-
-?>
-
 ```
 
 ### Modifications for Version 1.5 
@@ -366,16 +357,13 @@ class  CI_Session {
     {
         log_message('debug', "Native_session Class Initialized");
         $this->_sess_run();
-   }
-
+    }
 ```
 
 * In your application code, change your native session loading code as follows:
 ```php
-
-      // $this->load->library('Native_session');      //  USE THE LINE BELOW INSTEAD
-      $this->load->library('session');
-
+// $this->load->library('Native_session');      //  USE THE LINE BELOW INSTEAD
+$this->load->library('session');
 ```
 
 ### Downloads
