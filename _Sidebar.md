@@ -14,7 +14,7 @@
 
 ## Tutorials»
 * [[Installation|Installation]]
-* Helps
+* [[Helps]]
 
 ## Community»
 * [[Approaches'|Approaches]]
