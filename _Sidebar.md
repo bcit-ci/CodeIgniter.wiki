@@ -16,7 +16,7 @@
 * [[Installation|Installation]]
 * Helps
 
-## [[Community]]»
+## Community»
 * [[Approaches'|Approaches]]
 * [[How to ask a good question]]
 * [Forums](http://forum.codeigniter.com/)
