@@ -12,7 +12,7 @@ If you would like to contribute to the wiki, please start by reading the [Gettin
 
 ### Copyrights and Content License
 
-All of the content in the CodeIgniter Wiki is licensed by the British Columbia Institute of Technology (BCIT), under the Creative Commons Attribution-Share Alike License.
+All of the content in the CodeIgniter Wiki is licensed by the British Columbia Institute of Technology (BCIT), under the [Creative Commons Attribution-Share Alike License](http://creativecommons.org/licenses/by-sa/3.0/).
 
 By contributing content to the CodeIgniter Wiki you are agreeing to license it under the Creative Commons Attribution-Share Alike License. In order to grant this right you must have either produced this content yourself, or acquired it from the public domain or a source that allows this licensing.
 
