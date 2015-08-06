@@ -2,9 +2,6 @@
 
 ### Projects using CodeIgniter (source code available)
 
-**[PyroCMS](http://www.pyrocms.com/)**
-PyroCMS is the CMS built for everyone: your clients, your designer and you - the developer. Built by some of the same people who maintain CodeIgniter, PyroCMS is always using the latest and greatest CodeIgniter features - even ones you don't know about yet.
-
 **[Bonfire](http://cibonfire.com)**
 Kickstart your web apps with this powerful, flexible app framework built on top of CI 2. Provides auth, user management, admin area, email queue, system events, modules, HMVC, database backup, migrations, and more.
 
