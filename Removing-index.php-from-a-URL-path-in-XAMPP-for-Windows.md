@@ -35,9 +35,10 @@
 
 1. Locate the httpd.conf file in the Apache sub-directory
 
-    ```C:\xampp\apache\conf\httpd.conf```
+   ```C:\xampp\apache\conf\httpd.conf```
 
-2. Uncomment the following line from...
+
+2. Uncomment the following line from:
 
     ```#LoadModule rewrite_module modules/mod_rewrite.so```
 
@@ -45,7 +46,9 @@
 
     ```LoadModule rewrite_module modules/mod_rewrite.so```
 
+
 3. Save the changes to the file
+
 
 ## STEP 3: Configure config.php in you site_folder (CodeIgniter) folder
 
@@ -53,7 +56,7 @@
 
     ```C:\xampp\htdocs\site_folder\system\application\config```
 
-2. Change the following line from...
+2. Change the following line from:
 
     ```$config['index_page'] = 'index.php';```
 
