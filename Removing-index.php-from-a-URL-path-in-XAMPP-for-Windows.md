@@ -1,6 +1,6 @@
 # Removing index.php from a URL path in XAMPP for Windows
 
-## STEP 1: Create .htaccess using the command prompt in Windows
+### STEP 1: Create .htaccess using the command prompt in Windows
 
 1. Open command prompt
 
@@ -31,16 +31,12 @@
 
 6. Finally, enter CTRL + Z to append the data to the .htaccess file and hit [ENTER] to save
 
-## STEP 2: Configure mod_rewrite in httpd.conf 
+### STEP 2: Configure mod_rewrite in httpd.conf 
 
-1. Locate the httpd.conf file in the Apache sub-directory
-
-   ```C:\xampp\apache\conf\httpd.conf```
+1. Locate the httpd.conf file in the Apache sub-directory  ```C:\xampp\apache\conf\httpd.conf```
 
 
-2. Uncomment the following line from:
-
-    ```#LoadModule rewrite_module modules/mod_rewrite.so```
+2. Uncomment the following line from: ```#LoadModule rewrite_module modules/mod_rewrite.so```
 
     to
 
@@ -49,16 +45,11 @@
 
 3. Save the changes to the file
 
+### STEP 3: Configure config.php in you site_folder (CodeIgniter) folder
 
-## STEP 3: Configure config.php in you site_folder (CodeIgniter) folder
+1. Locate config.php ```C:\xampp\htdocs\site_folder\system\application\config```
 
-1. Locate config.php
-
-    ```C:\xampp\htdocs\site_folder\system\application\config```
-
-2. Change the following line from:
-
-    ```$config['index_page'] = 'index.php';```
+2. Change the following line from: ```$config['index_page'] = 'index.php';```
 
     to
 
