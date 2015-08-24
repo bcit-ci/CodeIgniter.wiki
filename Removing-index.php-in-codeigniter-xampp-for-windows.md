@@ -42,7 +42,7 @@ To create .htaccess file in windows:
 
 6. After typing the code above press:
     ```[CTRL]+ [Z]```
-    ^Z will appean the cmd l
+    ^Z will append the cmd l
 
     ^Z
 
@@ -65,7 +65,7 @@ To create .htaccess file in windows:
 
 4. Save Changes.
 
-    STEP 3: Configure config in you site_folder (codeigniter) folder
+    STEP 3: Configure config in you site_folder (CodeIgniter) folder
 
 1. Locate your config.php
 
