@@ -74,8 +74,8 @@ To create .htaccess file in windows:
 
 2. Change 
 
-    ```$config['index_page'] = "index.php";```
+    ```$config['index_page'] = 'index.php';```
 
     to
 
-    ```$config['index_page'] = "";```
+    ```$config['index_page'] = '';```
