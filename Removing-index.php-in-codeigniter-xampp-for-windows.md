@@ -1,6 +1,6 @@
 Removing index.php in codeigniter xampp for Windows
 
-STEP 1: Create .htaccess using command prompt
+### STEP 1: Create .htaccess using command prompt
 To create .htaccess file in windows:
 
 1.) Open Command Prompt.
@@ -19,14 +19,14 @@ C:\xampp\htdocs\site_folder copy con .htaccess
 Example in Command Prompt console:
 C:\xampp\htdocs\site_folder copy con .htaccess
 
-5.) Type the following code:
-
+5.) Type the following  code:
+```
 RewriteEngine On
 # Put your installation directory here:
 # If your URL is www.example.com/, use /
 # If your URL is www.example.com/site_folder/, use /site_folder/
-
 RewriteBase /
+
 # Do not enable rewriting for files or directories that exist
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -34,29 +34,22 @@ RewriteCond %{REQUEST_FILENAME} !-d
 # For reuests that are not actual files or directories,
 # Rewrite to index.php/URL
 RewriteRule ^(.*)$ index.php/$1 [PT,L]
-
-#------------------------------------------------------------------------------------------
-NOTE: RewriteBase must be set to the folder or directory in which you place your CI folder 
-
-If your URL is www.example.com/
-then use 
-
-RewriteBase / 
-
-If your URL is www.example.com/site_folder/
-then use
-[b] RewriteBase /site_folder/ 
-#------------------------------------------------------------------------------------------
+```
+**NOTE**: RewriteBase must be 
+set to the folder or directory in which you place your CI folder:
+* If your URL is www.example.com/ then use `RewriteBase /`
+* If your URL is www.example.com/site_folder/ then use `RewriteBase /site_folder/ `
 
 6.) After typing the code above press:
-[CTRL]+ [Z]
-^Z will appear on the cmd line
+```[CTRL]+ [Z]```
+^Z will appean the cmd l
 
 ^Z
 
 7.) Press [enter]. The .htaccess file is now saved in your site_folder not as a text file but as a .htaccess file.
 
-STEP 2: Configure mod_rewrite in httpd.conf 
+## STEP 2: Configure mod_rewrite in httpd.conf 
+
 1.) Locate your httpd.conf
 
 Example:
@@ -64,11 +57,11 @@ C:\xampp\apache\conf\httpd.conf[/quote]
 
 2.) Search for the line
 
-#LoadModule rewrite_module modules/mod_rewrite.so
+```#LoadModule rewrite_module modules/mod_rewrite.so```
 
 3.) Uncomment the line, into:
 
-LoadModule rewrite_module modules/mod_rewrite.so
+```LoadModule rewrite_module modules/mod_rewrite.so```
 
 4.) Save Changes.
 
@@ -81,8 +74,8 @@ C:\xampp\htdocs\site_folder\system\application\config
 
 2.) Change 
 
-$config['index_page'] = "index.php";
+```$config['index_page'] = "index.php";```
 
 to
 
-$config['index_page'] = "";
+```$config['index_page'] = "";```
