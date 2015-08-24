@@ -1,28 +1,22 @@
-Removing index.php in codeigniter xampp for Windows
+Removing index.php in Codeigniter for XAMPP Windows
 
-### STEP 1: Create .htaccess using command prompt
-To create .htaccess file in windows:
+### STEP 1: Create .htaccess using the command prompt in Windows
 
-1. Open Command Prompt.
-2. In the command line, navigate the directory where you placed your root folder or CodeIgniter directory.
+1. Open command prompt
 
-    Example in Command Prompt console:
-    C:\xampp\htdocs\site_folder
+2. In the command prompt, change the working directory to the CodeIgniter directory i.e. the directory that contains the application and system directories.
 
-3. Type copy con .htaccess to create a .htaccess file in the folder
+    ```cd C:\xampp\htdocs\site_folder```
 
-    Example in Command Prompt console:
-    C:\xampp\htdocs\site_folder copy con .htaccess
+3. Type ```copy con .htaccess``` to create a .htaccess file in the current working directory
 
-4. Press [ENTER]. A blank line after the command line appears
-
-    Example in Command Prompt console:
-    C:\xampp\htdocs\site_folder copy con .htaccess
+4. Press [ENTER] to append an empty line
 
 5. Type the following  code:
     ```
     RewriteEngine On
-    # Put your installation directory here:
+
+    # Put the site path here:
     # If your URL is www.example.com/, use /
     # If your URL is www.example.com/site_folder/, use /site_folder/
     RewriteBase /
@@ -31,41 +25,35 @@ To create .htaccess file in windows:
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME} !-f
 
-    # For requests that aren't actually files or directories,
-    # Rewrite to index.php/URL_PATH
+    # For requests that aren't actually files or directories, Rewrite to index.php/URL_PATH
     RewriteRule ^(.*)$ index.php/$1 [PT,L]
     ```
 
-6. After typing the code above press:
-    ```[CTRL] + [Z]``` ^Z will append the command
-
-7. Press [ENTER]. The .htaccess file is now saved in your site_folder not as a text file but as a .htaccess file.
+6. Finally, enter CTRL + Z to append the data to the .htaccess file and hit [ENTER] to save
 
 ## STEP 2: Configure mod_rewrite in httpd.conf 
 
-1. Locate your httpd.conf
+1. Locate httpd.conf file
 
-    Example:
     ```C:\xampp\apache\conf\httpd.conf```
 
-2. Search for the line
+2. Uncomment the following from...
 
     ```#LoadModule rewrite_module modules/mod_rewrite.so```
 
-3. Uncomment the line, into:
+    to
 
     ```LoadModule rewrite_module modules/mod_rewrite.so```
 
-4. Save Changes.
+3. Save the changes to the file
 
-    STEP 3: Configure config in you site_folder (CodeIgniter) folder
+### STEP 3: Configure config in you site_folder (CodeIgniter) folder
 
-1. Locate your config.php
+1. Locate config.php
 
-    Example:
     ```C:\xampp\htdocs\site_folder\system\application\config```
 
-2. Change 
+2. Change the following line from...
 
     ```$config['index_page'] = 'index.php';```
 
