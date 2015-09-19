@@ -311,3 +311,5 @@ A website that manages, aggregates and ranks news, blogs and other contents writ
 **[Festival Sudety](http://sudety.tapointa.cz/)**- Website based on CI 2.1.3
 
 **[Deskhot.com](http://deskhot.com/)**- Deskhot is a free bookmark manager with a focus on speed.
+
+**[Home Of Honesty](http://nowayo.smart-it.com.ng/)**- Website designed based on CI 3.0. 
