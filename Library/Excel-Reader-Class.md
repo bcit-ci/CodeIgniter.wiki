@@ -21,7 +21,7 @@ $worksheet = $this->excel_reader->worksheets[0];
 Excel_reader.php:
 ```php
 
-&lt;?php
+<?php
 
 /**
  * Excel reader class
@@ -634,7 +634,7 @@ class Excel_reader
     }
 }
 
-?&gt;
+?>
 
 
 ```
