@@ -156,6 +156,9 @@ An Ethiopian app to manage daily book with invoicing and payment features.
 **[Ajebnew](http://www.ajebnew.com/)**
 A website that manages, aggregates and ranks news, blogs and other contents written about Ethiopia based on "Ajeb Rank". "Ajeb" means something out of ordinary and strange. Hence the site ranks contents with the help of user's vote and online trends to determine the "Ajebnew" articles.
 
+**[Homesync](https://www.homesync.com/)**
+A social media dashboard which allows users to post to all their social networks. Homesync aggregates content from websites, RSS feeds, and public social media feeds to provide to its customers. Available as a website, mobile friendly dashboard, android/iphone applications.
+
 ### Work-in-progress projects using Code Igniter
 
 
