@@ -36,18 +36,21 @@ class MY_Loader extends CI_Loader {
             return FALSE;
             }
 
-            require_once(BASEPATH.'database/DB'.EXT);
+            require_once(BASEPATH.'database/DB'.'.php');
 
             // Load the DB class
             $db =& DB($params, $active_record);
 
             $my_driver = config_item('subclass_prefix').'DB_'.$db->dbdriver.'_driver';
-            $my_driver_file = APPPATH.'libraries/'.$my_driver.EXT;
+            $my_driver_file = APPPATH.'libraries/'.$my_driver.'php';
 
             if (file_exists($my_driver_file))
             {
                 require_once($my_driver_file);
-                $db =& new $my_driver(get_object_vars($db));
+                $db_obj = new $my_driver(get_object_vars($db));
+                $db=& $db_obj;
+
+                
             }
 
             if ($return === TRUE)
