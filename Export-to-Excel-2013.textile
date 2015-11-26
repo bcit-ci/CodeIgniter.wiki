@@ -15,7 +15,7 @@ class Export{
         header('Content-type: application/vnd.ms-excel');
         header('Content-Disposition: attachment; filename='.$filename.'.xls');
 
-         Filter all keys, they'll be table headers
+         //Filter all keys, they'll be table headers
         $h = array();
         foreach($array->result_array() as $row){
             foreach($row as $key=>$val){
