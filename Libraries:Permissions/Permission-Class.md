@@ -79,13 +79,21 @@ class Permission {
     // get permissions from for this group
     function get_user_permissions($groupID)
     {
-        // grab keys
+        // grab keys Update
+        /*
         $this->CI->db->select('key');
         $this->CI->db->join('permissions', 'permissions.permissionID = permission_map.permissionID');
 
         // get groups
         $this->CI->db->where('groupID', $groupID);
+        */
 
+        $this->CI->db->select('key');
+        $this->CI->db->from('permissions');
+        $this->CI->db->join('permission_map', 'permission_map.permissionID = permissions.permissionID');
+        $this->CI->db->where('groupID', $groupID);
+        // get groups
+        $query = $this->CI->db->get();
         // set permissions array and return
         if ($query->num_rows())
         {
