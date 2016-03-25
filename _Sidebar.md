@@ -7,7 +7,7 @@
 * [[Applications.|Contributions#applications]]
 * [[Controllers|Contributions#controllers]]
 * [[Helpers.|Contributions#helpers]]
-* [[Languages|Contributions#languages]]
+* [[Languages.|Contributions#languages]]
 * [[Libraries|Contributions#libraries]]
 * [[Modifications|Contributions#modifications]]
 * [[Plugins|Contributions#plugins]]
