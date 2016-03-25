@@ -4,9 +4,9 @@
 * [[User Guide|Getting started#wiki-user-guide]]
 
 ## Contributions»
-* [[Applications|Contributions#applications]]
+* [[Applications.|Contributions#applications]]
 * [[Controllers|Contributions#controllers]]
-* [[Helpers|Contributions#helpers]]
+* [[Helpers.|Contributions#helpers]]
 * [[Languages|Contributions#languages]]
 * [[Libraries|Contributions#libraries]]
 * [[Modifications|Contributions#modifications]]
