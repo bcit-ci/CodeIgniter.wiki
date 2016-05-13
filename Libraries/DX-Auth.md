@@ -29,11 +29,11 @@ DX Auth is tested in CI 1.7.0, but should be working for above version.
 
 
 Contribute on Github
- [[https://github.com/eyoosuf/DX-Auth]]
+ [[https://github.com/yoosuf/DX-Auth]]
 
 
 Download for version 1.7+ 
- [[https://github.com/eyoosuf/DX-Auth/zipball/initial]]
+ [[https://github.com/yoosuf/DX-Auth/zipball/initial]]
 
 
 
