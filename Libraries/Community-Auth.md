@@ -1,6 +1,6 @@
-**October 6, 2012**
+**May 22, 2016**
 
-Community Auth has just been updated to use CI 2.1.2. Repositories and downloads are available here on Github, and also at Bitbucket. The repo tip comes pre-installed in CI 2.1.2, while an "isolated" version, available under downloads, provides files necessary to merge with an existing application. All documentation is available at the official Community Auth website.
+Community Auth is an authentication package, and has been updated for use with CodeIgniter 3. Repository and download are available on BitBucket.
 
 Blessings,
 Brian Gottier
@@ -9,11 +9,8 @@ Brian Gottier
 Offical Website:
 [Community Auth](http://community-auth.com)
 
-Repository and Download here at Github:
- [[https://github.com/skunkbad/Community-Auth]]
-
 Repository and Download at Bitbucket:
- [[https://bitbucket.org/skunkbad/community-auth]]
+ [[https://bitbucket.org/skunkbad/community-auth-for-codeigniter-3]]
 
 
 Categories:
