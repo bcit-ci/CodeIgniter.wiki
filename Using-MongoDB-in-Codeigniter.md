@@ -4,7 +4,7 @@
 
 Download the [Codeigniter-mongo-library](https://github.com/intekhabrizvi/Codeigniter-mongo-library) and unzip it. You will see 2 folder config and libraries. Paste those 2 folders into your codeigniter application folder.
 
-Afadadadadadadaadaodb login details.
+login details.
 
  2) Open config/autoload.php file and add 'mongo_db' in `$autoload['libraries']` array.
 
