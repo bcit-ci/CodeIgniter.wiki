@@ -8,7 +8,7 @@ In order to get PHPExcel http://www.codeplex.com/PHPExcel working with CodeIgnit
 $this->load->library('PHPExcel/iofactory');
 
 
-An simple use case of PHPExcel would look like:
+A simple use case of PHPExcel would look like:
 ```php
 $this->load->library('phpexcel');
 $this->load->library('PHPExcel/iofactory');
