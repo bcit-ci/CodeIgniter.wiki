@@ -54,7 +54,7 @@ class Xml {
       return false;
     }
 
-    $this->document = utf8_encode (file_get_contents&#40;$file&#41;);
+    $this->document = utf8_encode (file_get_contents($file));
     $this->filename = $file;
 
     return true;
