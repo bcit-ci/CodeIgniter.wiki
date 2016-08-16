@@ -22,7 +22,7 @@ New Download Location:
 
 
 **Get  the latest Version** 
- [[https://sourceforge.net/projects/cjax/files/CodeIgnater/]]
+ [[https://github.com/ajaxboy/cjax]]
 
 
 Cjax Framework separates your ajax controllers from your regular controllers. While your normal controllers reside in application/controllers, your ajax controllers will reside in application/response.
@@ -38,8 +38,8 @@ http://yoursite.com/ajax.php?test/test
 
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
-***20+ ** ***Demos:**
-[[https://sourceforge.net/projects/cjax/files/Demos/]]
+***70+ ** ***Demos:**
+[[https://github.com/ajaxboy/cjax]]
 
 *Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
