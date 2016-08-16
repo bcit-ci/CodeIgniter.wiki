@@ -31,7 +31,9 @@ Cjax Framework separates your ajax controllers from your regular controllers. Wh
 <h2>Install</h2>Download and unzip the Ajax Framework package, then just overwrite everything  from the zip into your CodeIgniter base installation (will not replace any of your files)
 
 
-<h2>Test</h2> just go to: 
+##Test##
+just go to: 
+
 http://yoursite.com/ajax.php?test/test
 
 (replace http://yoursite.com with the base directory where your CodeIgniter installation resides)
