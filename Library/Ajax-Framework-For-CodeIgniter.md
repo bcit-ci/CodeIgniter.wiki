@@ -4,10 +4,13 @@
 [[Category:Applications]]
 ````
 ***IMPORTANT UPDATE***
-For Codeigniter 3.x,  you need to use CJAX 5.9 (You can download straight from Github (https://github.com/ajaxboy/cjax)
+For Codeigniter 3.x,  you need to use CJAX 5.9 (You can download straight 
+from Github (https://github.com/ajaxboy/cjax)
 
 
-Cjax 5.8 is not compatible with CI 3.x,  but there are instructions available how you can make it compatible. See instructions: http://forum.codeigniter.com/thread-65918-post-335584.html 
+Cjax 5.8 is not compatible with CI 3.x,  but there are instructions 
+available how you can make it compatible. 
+See instructions: http://forum.codeigniter.com/thread-65918-post-335584.html 
 ````
 
 (For more examples and docs visit http://cjax.sourceforge.net)
