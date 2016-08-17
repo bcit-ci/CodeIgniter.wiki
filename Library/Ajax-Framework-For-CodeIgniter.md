@@ -28,7 +28,8 @@ New Download Location:
 Cjax Framework separates your ajax controllers from your regular controllers. While your normal controllers reside in application/controllers, your ajax controllers will reside in application/response.
 
 
-<h2>Install</h2>Download and unzip the Ajax Framework package, then just overwrite everything  from the zip into your CodeIgniter base installation (will not replace any of your files)
+<h2>Install</h2>
+Download and unzip the Ajax Framework package, then just overwrite everything  from the zip into your CodeIgniter base installation (will not replace any of your files)
 
 
 <h2>Test</h2>
@@ -40,7 +41,7 @@ http://yoursite.com/ajax.php?test/test
 
 To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
-### 70+ ** ***Demos:
+<h2>Demos</h2>
 [[https://github.com/ajaxboy/cjax]]
 
 *Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
