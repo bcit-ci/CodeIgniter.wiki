@@ -44,6 +44,9 @@ To this point you are done, successfully installing and using Cjax, if the test 
 <h2>Demos</h2>
 [[https://github.com/ajaxboy/cjax]]
 
+The demos, have samples codes that you can use. There is also documentation available on the demos page.
+[[http://cjax.sourceforge.net/examples/]]
+
 *Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
 ### Friendly URLS
@@ -185,10 +188,9 @@ $ajax->init() will print the script tag of cjax.js. As of version 5.0-beta, By d
 
 Simply include file in the head of your HTML document:
 ```php
-cjax/core/js/cjax-[version].min.js
+cjax/core/js/cjax.min.js
 ```
-
-Replace [version] with the current  version of the framework you are using (for full none minified version remove the '.min' suffix).
+(for full none minified version remove the '.min' suffix).
 
 
 <h3>Event Request</h3>
@@ -201,9 +203,9 @@ You may use this Framework to create ajax requests or you may use any other meth
 
 <h3>Framework Usage of JavaScript</h3>
 
-This framework does not make use of JavaScript directly. It does however uses the js lib indirectly, by creating XML or Json commands that are later passes to the interpreter which executes the XML commands which fires functions included in the js library (cjax.min.js).
+This framework does not make use of JavaScript directly. It does however uses the js lib indirectly, by creating XML or Json commands that are later passes to the interpreter which executes commands which fires functions included in the js library (cjax.min.js).
 
-This allows you to create all your ajax framework code in a php environment, rather than a JavaScript one.
+This allows you to create all your ajax framework code in a php environment, rather than a JavaScript one. But also gives you a lot of tools and the environment for you create your custom JavaScript, and execute with Cjax.
 
 
 <h3>Create ajax request</h3>
