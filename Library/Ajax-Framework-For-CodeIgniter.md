@@ -212,7 +212,7 @@ Within your main controller, include file ajaxfw.php
 
 in your main controller:
 ```php
-$this->load->file&#40;FCPATH.'ajaxfw.php'&#41;;
+$this->load->file(FCPATH.'application/libraries/ajax.php');
 ```
 
 Then you can make full use of the ajax framework in a local scope within your controller. 
