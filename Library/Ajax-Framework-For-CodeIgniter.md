@@ -21,7 +21,7 @@ New Download Location:
 **Download here**
 
 
-**Get  the latest Version** 
+ ### Get  the latest Version
  [[https://github.com/ajaxboy/cjax]]
 
 
