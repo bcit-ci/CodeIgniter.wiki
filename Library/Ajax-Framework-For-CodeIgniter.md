@@ -39,7 +39,7 @@ http://yoursite.com/ajax.php?test/test
 
 (replace http://yoursite.com with the base directory where your CodeIgniter installation resides)
 
-To this point you are done, successfully installing and using Cjax, if the test above prints "Ajax View..". You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
+To this point you are done, successfully installing and using Cjax, if the test above prints shows a success message. You can find this text inside file application/views/test.php, and its controller in application/response/test.php.
 
 <h2>Demos</h2>
 [[http://cjax.sourceforge.net/examples/]]
