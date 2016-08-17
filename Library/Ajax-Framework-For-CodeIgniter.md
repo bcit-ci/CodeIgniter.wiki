@@ -43,6 +43,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 
 <h2>Demos</h2>
 [[http://cjax.sourceforge.net/examples/]]
+
 [[https://github.com/ajaxboy/cjax]]
 
 The demos, have samples codes that you can use. There is also documentation available on the demos page.
