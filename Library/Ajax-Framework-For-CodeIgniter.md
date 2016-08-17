@@ -45,7 +45,7 @@ To this point you are done, successfully installing and using Cjax, if the test 
 
 *Usage of demos: *just place the “Examples” directory that comes in the zip, into your CI installation, and go to the URL:  /examples in your CI Installation, make sure to install the AJAX Framework first..
 
-<h3>Friendly URLS</h3>
+###Friendly URLS
 
 Full support for friendly URLS.
 
@@ -53,7 +53,6 @@ Friendly URLS are supported, but not required to use Cjax.
 You may access your controllers in any of the following ways; these examples make use of controller file application/response/test.php.
 
 ```php
-
 //ajax.php?controller=$controller&function;=$function
 ajax.php?controller=test&function=test
 //ajax.php?$controller/$function
@@ -65,7 +64,6 @@ ajax.php/$controller/$function
 
 #This one requires mod_rewrite
 ajax/test/test
-
 ```
 
 The last url above, will require you to enable mod_rewrite in your server and rename the accompanied file htaccess.txt  [[File:htaccess.txt]] to .htacccess
