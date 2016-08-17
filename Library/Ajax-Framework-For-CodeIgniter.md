@@ -171,12 +171,13 @@ So far you have experienced the basic power of this framework through a php envi
 
 To initialize the JavaScript library included with Cjax,  have the <b>$ajax</b> Object do it for you, simply in the <b>HEAD</b> of the HTML page do:
 
-```php
-
-&lt;head&gt;
-&lt;?php echo $ajax->init(); ?&gt;
-&lt;/head&gt;
-
+```html
+<!doctype html>
+<head>
+    <title>Test</title>
+    <?php echo $ajax->init();?>
+</head>
+<body>
 ```
 $ajax->init() will print the script tag of cjax.js. As of version 5.0-beta, By default the minified version of cjax.js is invoked, but you can change that by passing false in the init function, eg:  $ajax->init(false), then the full version would be used.
 
