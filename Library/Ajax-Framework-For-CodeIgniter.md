@@ -236,7 +236,7 @@ $ajax = ajax();
 
 If you are using a previous version, you will need to do it this way:
 ```php
-$ajax = CJAX::getInstance();
+$ajax = ajax();
 ```
 
 
