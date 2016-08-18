@@ -111,7 +111,7 @@ The  above URL is passing two parameters arg2 and someID, test/test indicates th
 <h3>Example</h3>
 application/response/test.php
 ```php
-class controller_test extends CI_Controller {
+class Test extends CI_Controller {
 
     function test($arg1, $arg2)
     {
