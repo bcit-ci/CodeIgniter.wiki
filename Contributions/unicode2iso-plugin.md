@@ -44,7 +44,7 @@ echo unicode2iso($yourString);
      */
     function unicode2iso($str) {
         
-        //Define HTML elements to retrive after conversion
+        //Define HTML elements to retrieve after conversion
         $retrieve = array('<br>', '<br />', '<br/>', '<u>',    '</u>', '<i>', '</i>', '<b>', '</b>');
         
         //HTML special chars conversion
