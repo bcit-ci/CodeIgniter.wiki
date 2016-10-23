@@ -42,7 +42,7 @@ class MY_Loader extends CI_Loader {
             $db =& DB($params, $active_record);
 
             $my_driver = config_item('subclass_prefix').'DB_'.$db->dbdriver.'_driver';
-            $my_driver_file = APPPATH.'libraries/'.$my_driver.'php';
+            $my_driver_file = APPPATH.'libraries/'.$my_driver.'.php';
 
             if (file_exists($my_driver_file))
             {
