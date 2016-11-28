@@ -64,6 +64,8 @@ grocery CRUD is a library that makes a developer's life easier. Just few lines o
 
 ### Projects using Code Igniter
 
+**[Amioakjon](http://www.amioakjon.com/)**
+Amioakjon is a social media site in Bangladesh. Day by day it's gaining popularity. Mainly it's a portfolio or directory type social media.
 
 **[Bitlanders](http://www.bitlanders.com/)**
 BitLanders is a social media site that pays its users in Bitcoin. It's written with Codeigniter, Angular.js, MySQL and MongoDB. It has ~350000 users, you can redeem amazon cards or paypal credit, has customizable svg avatars and a good community.
