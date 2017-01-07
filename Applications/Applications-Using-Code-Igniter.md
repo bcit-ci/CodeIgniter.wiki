@@ -97,55 +97,17 @@ A website that manages, aggregates and ranks news, blogs and other contents writ
 **[Homesync](https://www.homesync.com/)**
 A social media dashboard which allows users to post to all their social networks. Homesync aggregates content from websites, RSS feeds, and public social media feeds to provide to its customers. Available as a website, mobile friendly dashboard, android/iphone applications.
 
-### Work-in-progress projects using Code Igniter
-
-
-**[Lumberjack App](http://lumberjackapp.com/)** - A remote logging server which allows web apps to transmit logs for tracking and analyzing.
-
-**[morel cornnery](http://cornnery.kelio.org/)**. a project Meeting site based on CI  1.5.4 from dakar senegal  .
-
-**[Franchise Bean](http://franchisebean.com/)**. An online resource for franchise companies that allows to set up profiles and generate leads.
-
 **[Digital Design](http://www.digital-design.it/)** a website built on CI 1.4.1, jquery js/ajax library and some google api flavour. Still under construction. They plan to release the source when they are done.
-
-**[Interlink Airlines](http://www.interlinkairlines.com/)** Still under construction, due for release soon. Complete rewrite of Airline booking system + admin facility + major features upgrade.
-
-**[GranitiWorld](http://www.granitiworld.com/)** - Just a personal site about Graniti, Italy.
-
-**[Lovetech](http://www.lovetech.net/)**  - Personal website. Started Dec 06. Heading for commerical cms. Or for charity. Or both. Still practicing, Finland.
-
-**[ SLVouge ](http://3m2.net/sl/vouge/) ** - Web Site for an already active Second Life Fashion Magazine. Not yet finished and still in development.
-
-**[ overfood.com ](http://www.overfood.com/) ** - The site currently features a restaurant search of the Chefmoz database with restaurants mapped using Google Maps. The search uses xajax for an autocomplete when searching by city. It also uses the mootools accordion effect to switch between search types. 
-
-**[Mobilu.lt](http://www.mobilu.lt/)**. Lithuanian site. It's cell phones classifieds system. Built on CI 1.5.3. Uses a little bit of XAJAX library.
-
-**[Blog System](http://www.dwi.web.id/)**. An Indonesian CMS Blog, will release the source when it have done.
-
-**[Beezwaxx!](http://www.beezwaxx.com/)**. Safe, secure, online email app for kids. Currently in closed beta.
-
-**[itemio](http://itemio.de/)**. Social Bookmarking site for products based on CI
-
-**[ufashion](http://ufashion.de/)**. German Fashion Community using CodeIgniter and JQuery
 
 **[Gravial](http://gravial.com/)** - Community oriented content publishing platform. Under development.
 
 **[Tracks](http://www.buildtracks.com/)** - An add-on for Highrise CRM (37signals) that allows users to manage and forecast their sales pipeline. Currently in Alpha. Built and styled with JQuery Mobile for primary use on tablets and smart phones. Works on desktops too. CI version 2.1.0.
 
-**[WallScript](http://wallscript.amkosys.com/)** - Facebook Style Wall comments, Like/Dislike, Photo sharing, Url Sharing, Embeded Youtube Video sharing features. 
-
-### Websites using Code Igniter
-
-
 **[Portaimprese](http://www.portaimprese.it)**. Directory site for companies in and around Rome based on CodeIgniter 2.0.
-
-**[EdgeTube Cellular](http://edgetube.com)**. Online cell phone store based on CodeIgniter 2.0.
 
 **[Rate My Mechanic](http://ratemymechanic.us)**. Rate My Mechanic is a website based on helping people find mechanics they can trust based on user ratings and reviews.
 
 **[Applied Coding Technologies](http://appliedcodingtech.com)**. Applied Coding Technologies is a company that specializes in printing and coding machinery for industrial use.
-
-**[Mainichi Kanji](http://kanji.ligona.org/)** Is a Kanji dictionary based on CI 1.7.2.
 
 **[BienTek](http://www.bientek.com/)** is a computer repair business with a contractor job dispatch system written from the ground-up in CI 1.7.2.
 
@@ -159,33 +121,13 @@ A social media dashboard which allows users to post to all their social networks
 
 **[Pulsar Capital Limited](http://pulsarcap.com/)**. An International Proprietary Trading Firm.
 
-**[News Update and Bussines Center - UnggulNews](http://unggulnews.com/)**. An online News website.
-
-**[Site2Text.com - 2-Way Site to Text](http://site2text.com/)**. A service allowing customers to send you a SMS text message via your site and allowing you to respond like any normal SMS text back to the customer on your site. Chat using just a SMS text message. No gateways fees. 
-
-**[TCTransit.mobi - Twin Cities Transit: Mobile](http://tctransit.mobi/)**. Provide transit data to Twin Cities (Minnesota, USA) commuters in a manner friendly to iPhone and Android devices. Based on CI 1.7.2.
-
 **[News Online - PanturaNews](http://panturanews.com/)**. An online News website.
-
-**[The Islamic Boarding Schools](http://ponpesassalafiyah.com/)**.Pondok Pesantren Assalafiyah
-
-**[The IT Solution](http://www.unggulresearch.com/)**.Unggul Research
-
-**[Prodotti Tipici](http://www.operamage.com)** - Vendita online di prodotti tipici | Italian special alimentar products e-Commerce
 
 **[Party Ideas and Party Planning](http://bestpartyever.com)** - at bestpartyever.com - CI,1.6.1
 
 **[Rumah Sakit Ciranjang](http://www.rsciranjang.com)** - Ciranjang Hospital Website. Based on CI 1.6
 
-**[Dik's Photography](http://www.diksphoto.com)** - Indonesian Photographer Website. Based on CI 1.5
-
-**[SpicY Web+Design](http://www.spiceit.co.uk/)** - Website based on CI 1.5
-
-**[Network Artisan](http://www.networkartisan.co.uk/)** - UK catering supplier based on CI 1.5.
-
 **[422 South](http://www.422south.com/)** - VFX House website based on CI 1.5
-
-**[Michel-Ange Kuntz - Photo blog](http://www.michel-ange.fr/)** - Built using CI 1.5. Back-office : "Partikule CMS" based on CI 1.5.
 
 **[Wissam Joubran website](http://www.wissamjoubran.com/)** - Wissam Joubran luthier web site. Front-end based on Code Igniter. Back-office : "Partikule CMS" based on Code Igniter.
 
@@ -195,13 +137,9 @@ A social media dashboard which allows users to post to all their social networks
 
 **[c7 mobile blog](http://c7.se/)** - Personal moblog, updated to Code Igniter over one evening.
 
-**[BrownieTheCow.org](http://browniethecow.org/)** - School testing activist web site. All Code Igniter (front and backend) and a bit of jQuery.
-**[Wissahickon Restoration Volunteers](http://wissahickon.patrails.org/)** - Environmental group / member-supported, volunteer-driven nonprofit. All CI.
 **[www.theclientele.co.uk](http://www.theclientele.co.uk/)** - web site for the band 'the clientele' (merge records). 
 
 **[pipasforthepeople.com](http://pipasforthepeople.com/)** - band web site. tour dates, blog stuff and the rest of the site all done with CI.
-
-**[Pixels and Code, LLC](http://www.pixelsandcode.net/)** - Forward-thinking web design and development
 
 **[Systematix Computer Training](http://www.systematix.co.uk/)** - UK commercial training website rewritten in CI 1.5.1
 
@@ -213,33 +151,19 @@ A social media dashboard which allows users to post to all their social networks
 
 **[RMCreative](http://rmcreative.ru/)**. Sam Dark's custom blog written from scratch with CI.
 
-**[Lirikita](http://www.lirikita.com/)**. Lyric and  video download written from scratch with CI.
-
 **[Scholl](http://www.scholl.com.pl/)**. Shoes and foot care company - polish version written from scratch with CI.
 
 **[MoyVkus.ru](http://www.moyvkus.ru/)**. Food Social Network.
 
 **[BusinessTYC](http://www.businesstyc.com/)**. A website to introduce cloud based applications in Ethiopia.
 
-**[DrimR.com](http://www.drimr.com/)**. Music Social Network
-
-**[thebuzz.co.il](http://www.thebuzz.co.il/)**. Real-time news aggregation of financial and business news in Israeli media (in Hebrew).
-
 **[Backabuddy](http://www.backabuddy.co.za/)**. Online fundraising -  speedy solution to donating and raising money for charity!, .
 
 **[OpenOpp](http://www.openopp.ca)** - Specializing in Job Marketing and Perpetual Sourcing of top talent, our careers microsites can fully integrate with your existing corporate website, they are available instantly, and they enable millions of active, passive, and future job seekers to find your jobs first.
 
-**[dennismonsewicz.com](http://www.dennismonsewicz.com)** - Personal blog about PHP, terminal and weight loss
-
-**[Weight Loss](http://www.best-weightlossdiets.com/)** - A website that offers weight loss supplements or pills that are very effective.
-
 **[Faveone](http://faveone.com)** - A fun site to vote on this vs thats and learn more about your friends.
 
-**[Online Machinist](http://www.onlinemachinist.com)** - Create custom parts online.
-
 **[Vinos.com](http://www.vinos.com)** - The site for wine enthusiasts and professionals.
-
-**[New York Nightlife](http://www.goingclubing.com/)**. An event listing site.  Featuring nightlife events in the NY area.
 
 **[Southside Sales and Rental](http://www.southsidesalesandrental.com/)** - Manages the online inventory for the car dealership.
 
@@ -249,8 +173,3 @@ A social media dashboard which allows users to post to all their social networks
 
 **[DocSuggest](http://www.docsuggest.com/)**. Online doctors appointment booking system in India.
 
-**[Festival Sudety](http://sudety.tapointa.cz/)**- Website based on CI 2.1.3
-
-**[Deskhot.com](http://deskhot.com/)**- Deskhot is a free bookmark manager with a focus on speed.
-
-**[Home Of Honesty](http://nowayo.smart-it.com.ng/)**- Website designed based on CI 3.0. 
