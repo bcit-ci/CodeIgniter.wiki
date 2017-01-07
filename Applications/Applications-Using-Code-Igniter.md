@@ -1,23 +1,23 @@
 [[Category:Applications]]
 
-### Projects using CodeIgniter (source code available)
+## Projects using CodeIgniter 3 (source code available)
 
 **[Bonfire](http://cibonfire.com)**
 Kickstart your web apps with this powerful, flexible app framework built on top of CI 2. Provides auth, user management, admin area, email queue, system events, modules, HMVC, database backup, migrations, and more.
 
+**[GroceryCRUD](http://grocerycrud.com/)** Create a full stable CRUD in just 30 seconds.
+grocery CRUD is a library that makes a developer's life easier. Just few lines of code and you can create a full stable CRUD with nice views. A totally automatic system that even a newbie in PHP can work with.
+
+### Projects using Legacy or unknown version of CodeIgniter
+
 **[Egypt CMS](http://blazeeboy.github.com/Codeigniter-Egypt/)**
 An easy to use base for designers with a default auth system, database and more.
 
-**[Warehouse](http://www.warehouse.encrypted.pl/)**
-Warehouse is free for non commercial use PHP software based on CodeIgniter 2.2 that allows you to manage warehouse. Project covers users managments, products and list managment, flow of products, reports, search engine and easy backups. Demo is available online: [Demo available here](http://warehouse.encrypted.pl/), also sources are on GitHub: [Warehouse Sources on GitHub](https://github.com/encrypted-systems/Warehouse)
-
-**[BambooInvoice](http://www.bambooinvoice.org/)**
+**[Warehouse](https://github.com/Wampirue/Warehouse)**
+Warehouse is free for non commercial use PHP software based on CodeIgniter 2.2 that allows you to manage warehouse. Project covers users managments, products and list managment, flow of products, reports, search engine and easy backups. 
 
 **[Classroombookings](http://classroombookings.com/)**
 Room booking system for schools.
-
-**[MyFina](http://myfina.ridinglinux.org/)**
-Web-based personal financial management system.
 
 **[Ionize CMS](http://www.ionizecms.com)**
 Ionize is a Content Management System base on CodeIgniter. Easy, powerful and modular, Ionize is build by webdesigners for webdesigners. [Demo of Ionize](http://demo.ionizecms.com)
@@ -33,36 +33,16 @@ WordPress-like blog CMS. In heavy development. Documentation is in Russian only 
 **[Planet CI](http://code.google.com/p/planet-ci/)**
 Planet CI is a Feed/RSS agregator reader using PHP. Its similar to [planetplanet](http://www.planetplanet.org/) but its on perl langguage. Planet CI using codeigniter and simple pie. you can se the demo at [planet.ilkom.org](http://planet.ilkom.org/).
 
-**[MyClientBase](http://myclientbase.com/)**
-Invoice management.
-
 **[FUEL CMS](http://www.getfuelcms.com)**
 An easy, flexible, empowering Content Management System for rapid development that transforms your CodeIgniter projects into client manageable brilliance.
 
 **[CODEFIGHT CMS](http://codefight.org)**
 Simple multiple website manager.
 
-**[CodeAnalytic](http://www.codeanalytic.com)**
-is a Content Management System base on CodeIgniter. One Touch In All Solutions - live coding, easy installation, powerful, SEO friendly, faster.
-
-**[phSite CMS](http://phsite.peterhebert.com/)** is designed for ease of use and development.
-
-Features:
-* extremely flexible and accessible
-* multilingual capable
-* fully customizable content types and fields
-* simple templating using basic PHP and HTML/CSS
-* integrated image / media gallery functionality
-* extensible
-
-Visit the [phSite project page on Launchpad](https://launchpad.net/phsite).
-
-**[GroceryCRUD](http://grocerycrud.com/)** Create a full stable CRUD in just 30 seconds.
-grocery CRUD is a library that makes a developer's life easier. Just few lines of code and you can create a full stable CRUD with nice views. A totally automatic system that even a newbie in PHP can work with.
-
 **[Crono Time Tracker](http://github.com/bianchins/crono/)** is an open source time tracking application written in Codeigniter (APIs side) and Bootstrap / jQuery (frontend side)
 
-### Projects using Code Igniter
+
+-------------------------------------------
 
 **[Amioakjon](http://www.amioakjon.com/)**
 Amioakjon is a social media site in Bangladesh. Day by day it's gaining popularity. Mainly it's a portfolio or directory type social media.
