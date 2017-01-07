@@ -83,27 +83,13 @@ Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager
 
 **[More Chevrolet](http://www.morechevrolet.com/)**. Auto dealer site build completely with Code Igniter, with full administrative and CMS.
 
-**[Gayticketshop.nl](http://www.gayticketshop.nl/)** - Dutch webshop for ordering tickets for (gay) parties and events. Built and maintained in latest CI version.
-
-**[Solid.lt](http://www.solid.lt/)**. Lithuanian hosting provider.
-
-**[WebHostNinja.com](http://www.webhostninja.com/)**. Price and feature comparison for web hosting.
-
-**[Music News Generator](http://d.sumy.ua/mng/)** - lets you generate music release news code (BB-Code, XHTML code and any other) for blogs, forums etc. using data recieved from [Discogs](http://www.discogs.com/) and [Last.fm](http://www.last.fm/) music community sites.
-
 **[Random Text Generator](http://randomtextgenerator.com/)** An online tool for generating random text to use in web pages designs, site templates and typography demos. Plain text or HTML output.
-
-**[TweetRoost](http://www.mediaroost.com/)**
-TweetRoost helps individuals and groups efficiently monitor, assign, categorize, save and analyze tweets from one or multiple Twitter accounts.
 
 **[Lanka Matters](http://www.lankamatters.com/)**
 Lanka matters is a real estate completely free website offers to deal with property dealings in Sri Lanka.
 
 **[AthensMenu](http://www.athensmenu.gr/)**
 A website with reviews about restaurants in Athens, Greece.
-
-**[Hisabdaily](http://www.hisabdaily.com/)**
-An Ethiopian app to manage daily book with invoicing and payment features.
 
 **[Ajebnew](http://www.ajebnew.com/)**
 A website that manages, aggregates and ranks news, blogs and other contents written about Ethiopia based on "Ajeb Rank". "Ajeb" means something out of ordinary and strange. Hence the site ranks contents with the help of user's vote and online trends to determine the "Ajebnew" articles.
