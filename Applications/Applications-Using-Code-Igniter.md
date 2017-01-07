@@ -41,12 +41,6 @@ Simple multiple website manager.
 
 **[Crono Time Tracker](http://github.com/bianchins/crono/)** is an open source time tracking application written in Codeigniter (APIs side) and Bootstrap / jQuery (frontend side)
 
-
--------------------------------------------
-
-**[Amioakjon](http://www.amioakjon.com/)**
-Amioakjon is a social media site in Bangladesh. Day by day it's gaining popularity. Mainly it's a portfolio or directory type social media.
-
 **[Bitlanders](http://www.bitlanders.com/)**
 BitLanders is a social media site that pays its users in Bitcoin. It's written with Codeigniter, Angular.js, MySQL and MongoDB. It has ~350000 users, you can redeem amazon cards or paypal credit, has customizable svg avatars and a good community.
 
@@ -56,12 +50,7 @@ The PHP Code generator also called PCG generates complete Codeigniter website wi
 **[PliantCMS](http://www.pliantcms.com/)**
 Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager and seo specialist.
 
-**[eShilling](http://www.eshilling.com/)**
-Bridging the gap between Mobile money transactions and online payments via PayPal.
-
-**[codiApi-gen](http://workshop.codilabs.com/codiapi-gen)** An easy way to create a webservice (REST and SOAP) to publish your applications access. [Fork me](https://github.com/codiLabs/codiApi-gen)!
-
-**[Osmek](http://osmek.com)** A new kind of CMS, built in the cloud so your content is available where and how you need it. It's a beautiful interface for creating content, and a powerful set of APIs for retrieving it.
+###Projects Claiming to Use CodeIgniter
 
 **[EscroWizard](http://www.escrowizard.com)** Escrow and Title Insurance quote issuing system, intended for small to medium sized escrow companies and title companies.
 
@@ -71,9 +60,9 @@ Bridging the gap between Mobile money transactions and online payments via PayPa
 
 **[Narien Teas](http://narien.com)** Online Tea Store built with CI. Site features shopping cart, blog, reward points, coupon system, affiliate and referrals, ebay integration, keyword tracking, mailing list, pdf invoices, product label creation, etc.
 
-**[LinkFuu](http://linkfuu.com/)** is a URL management tool for webmasters. CI is used along side JQuery with great effect. 
-
 **[Wittygraphy](http://www.wittygraphy.com)** is a social network dedicated to caricaturists and caricature lovers. It's a place to share, discuss, and promote the art of caricature. Caricaturists get free webspace to build their homepage, get listed in our directory, publish their portfolios to promote their artwork. In addition Wittygraphy is also a marketplace helping artists to sell their services.
+
+---------------------
 
 **[BlogFrog](http://blogfrog.pl/)** blog aggegate service
 
