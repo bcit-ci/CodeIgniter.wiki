@@ -50,6 +50,9 @@ The PHP Code generator also called PCG generates complete Codeigniter website wi
 **[PliantCMS](http://www.pliantcms.com/)**
 Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager and seo specialist.
 
+**[Motortopia](http://www.motortopia.com/)**. A motor enthusiast social networking site focused on peoples passion for motor vehicles. Site features Web 2.0 interface, cross-browser compatability, degradability, accessability and web standards compliance.
+
+
 ###Projects Claiming to Use CodeIgniter
 
 **[EscroWizard](http://www.escrowizard.com)** Escrow and Title Insurance quote issuing system, intended for small to medium sized escrow companies and title companies.
@@ -62,15 +65,7 @@ Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager
 
 **[Wittygraphy](http://www.wittygraphy.com)** is a social network dedicated to caricaturists and caricature lovers. It's a place to share, discuss, and promote the art of caricature. Caricaturists get free webspace to build their homepage, get listed in our directory, publish their portfolios to promote their artwork. In addition Wittygraphy is also a marketplace helping artists to sell their services.
 
----------------------
-
 **[BlogFrog](http://blogfrog.pl/)** blog aggegate service
-
-**[MindZinger](https://www.mindzinger.com/)** is mainly a question-answer site for students and tutors. Also it has a section that is pretty similar to hotornot.com, and a forum (based on phpbb2), etc. Registration is free. All created on top of a plain code igniter installation by [www.pengekcs.com](http://www.pengekcs.com) - you can reach me on yahoo at pengekcs [at] yahoo [dot] com
-
-**[BambooInvoice](http://www.bambooinvoice.org/)** is free open-source invoicing software intended for small businesses and independent contractors. *code is available* Also see this [forum thread](http://www.codeigniter.com/forums/viewthread/705/).
-
-**[Motortopia](http://www.motortopia.com/)**. A motor enthusiast social networking site focused on peoples passion for motor vehicles. Site features Web 2.0 interface, cross-browser compatability, degradability, accessability and web standards compliance.
 
 **[ToDlaCiebie.pl](http://www.todlaciebie.pl/)** - website built entirely with CI, collects best gift ideas from Polish e-shops ('to dla ciebie' means 'this is for you').
 
@@ -80,27 +75,13 @@ Themeable, dynamic, seo optimized CMS for codeigniter designers, content manager
 
 **[FreeStuffWave](http://freestuffwave.com)** A community freebie site built using the latest released CI version.
 
-**[Snowshoe Conditions](http://www.snowshoeconditions.com/)** - A site for people to check back-country snow conditions before heading out for the day, everything is user-submitted.
-
 **[Creatieve-Cursussen.nl](http://www.creatieve-cursussen.nl)** - Dutch website listing creative courses. Also uses Jquery and a google maps api class.
 
 **[BritCaster.com](http://britcaster.com)** - An aggregator and hub for podcasts - UK focused. Generates aggregated RSS feeds for serialised content and a unique custom keyword RSS creator (FeedMe!).
 
-**[Sign-Up-Sheet](http://www.sign-up-sheet.com)** - Super simple web based sign-up-sheet program.
-
 **[BadgeTracker](http://www.badgetracker.com)** - A web app, built using CI, that handles activity registration and camp management for summer camps.
 
-**[Classroombookings](http://classroombookings.com/)**. An open-source easy to use web-based room booking system for schools.
-
-**[Zoekipedia](http://www.zoekipedia.nl/)**. Dutch Wikipedia searchengine. build in CI 1.5.2 Project from Auke Jongbloed and under constant development.
-
-**[Webacana](http://www.webacana.com.br/)**. Brazilian movie rental service (like Netflix). build in CI 1.5.1 Project from Jesse Jr and under constant development too.
-
 **[More Chevrolet](http://www.morechevrolet.com/)**. Auto dealer site build completely with Code Igniter, with full administrative and CMS.
-
-**[Reggae Planet](http://www.reggaeplanet.pl/)**, **[Metal Town](http://www.metaltown.pl/)**, **[Punk Space](http://www.punkspace.pl/)**. Polish e-shops for reggae, metal and punk music fans.
-
-**[ReadytoBook.net](http://www.readytoboo.net/)** An Internet Booking Engine for hotels and villa.
 
 **[Gayticketshop.nl](http://www.gayticketshop.nl/)** - Dutch webshop for ordering tickets for (gay) parties and events. Built and maintained in latest CI version.
 
