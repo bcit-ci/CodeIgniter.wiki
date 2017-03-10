@@ -125,8 +125,6 @@ A social media dashboard which allows users to post to all their social networks
 
 **[Party Ideas and Party Planning](http://bestpartyever.com)** - at bestpartyever.com - CI,1.6.1
 
-**[Rumah Sakit Ciranjang](http://www.rsciranjang.com)** - Ciranjang Hospital Website. Based on CI 1.6
-
 **[422 South](http://www.422south.com/)** - VFX House website based on CI 1.5
 
 **[Wissam Joubran website](http://www.wissamjoubran.com/)** - Wissam Joubran luthier web site. Front-end based on Code Igniter. Back-office : "Partikule CMS" based on Code Igniter.
