@@ -335,7 +335,7 @@ class RA_Session {
         /**************************************************
         // Persistant Session Usage (must be entered in as seconds)
         // persistant_session ('3600');        //sets this session length to 1 hour (60 * 60) 
-        // persistant_session ($session_length);    //sets this session legnth to $session_length
+        // persistant_session ($session_length);    //sets this session length to $session_length
         // persistant_session ();                //returns this session length time
         //
         // Default Action - RETURN CURRENT SETTING
