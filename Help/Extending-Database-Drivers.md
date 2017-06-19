@@ -5,7 +5,7 @@ Much complaints about not being able to extend the CI database class. In the doc
 #### The solution comes in 3 simple steps:
 
  
-**1)** Extend your loader class by creating the file MY_Loader.php. Put it into your libraries directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
+**1)** Extend your loader class by creating the file MY_Loader.php. Put it into your core directory in the application path (or if you are using CI 2.x.x then put it into application\core\ path):
 ```php
 <?php
 
