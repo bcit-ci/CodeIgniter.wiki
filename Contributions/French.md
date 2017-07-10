@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 
 * [Version v3.0-dev] https://github.com/deathart/Language-System-Codeigniter-3.0-dev-FR
