@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [[File:CI-Russian-2.0.0.zip|Version 2.0]]
