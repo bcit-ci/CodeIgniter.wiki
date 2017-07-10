@@ -1,1 +1,0 @@
-A newbie of CodeIgniter
