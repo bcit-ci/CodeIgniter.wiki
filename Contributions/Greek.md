@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [Version 1.7.2](/wiki/File:greek_v1_1.7.2.zip/) translated by Iraklis Mathiopoulos
