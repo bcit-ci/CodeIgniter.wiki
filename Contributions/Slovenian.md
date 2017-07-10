@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 
 From now on the language pack is available on [GitHub](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter), this is a direct download link to [latest available translation](https://github.com/Coccodrillo/Slovenski-prevod-za-Codeigniter/tarball/master). I will use tags to keep track of versions, and post them below.
