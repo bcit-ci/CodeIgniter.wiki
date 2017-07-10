@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [[File:chinese_traditional_1.7.2.zip]] Chinese Traditional translated by achi
