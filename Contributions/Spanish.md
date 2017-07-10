@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 * [Version 2.2.0](https://github.com/danielh989/codeigniter_spanish-la) translated by danielh989
 * ~~[Version 1.7.2](http://dl-web.dropbox.com/get/common/spanish_ci_1.7.2.rar?w=1aa52722) translated by ReyPM (aka ReynierPM)~~
