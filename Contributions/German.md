@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [Version v2.1.2](https://github.com/tomcode/ci-german-language-set/zipball/v2.1.2) Version 2.1.2 same as Version 2.1.0
