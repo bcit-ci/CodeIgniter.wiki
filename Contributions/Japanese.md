@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [Version 2.0.1](http://codeigniter.jp/download)
