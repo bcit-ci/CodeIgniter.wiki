@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 <p align="right">البداية العربية لهذا الفرامورك . سنبدأ بإذن الله ترجمته للغة العربية بلإظافة إلى ترجمة ملفات اللغة الأساسية </p>
 
 <p align="right">الملفات المعربة لغاية الأن يمكن التعديل عليها لغاية أن ننتهي من تعريب جميع الملفات: </p>
