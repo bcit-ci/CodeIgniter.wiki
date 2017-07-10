@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [Version 1.7.2 UTF-8 1.0](http://www.codeigniter-kr.org/source/download/373/682) ([[File:CI-1.7.2-Korean-UTF8-1.0.zip]]) | [cleansugar](http://www.codeigniter-kr.org/source/view/373/page/1) 번역
