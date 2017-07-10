@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [[File:basque_2.0.2.zip|Version 2.0.2]] translated by Ander Goñi
