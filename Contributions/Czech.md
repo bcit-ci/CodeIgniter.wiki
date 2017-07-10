@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [Version 1.7.1](http://file.pulc.eu/ci_czech_1.7.1.zip) translated by Petr Pulc (UTF8)
