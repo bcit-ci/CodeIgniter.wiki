@@ -1,1 +1,0 @@
-turkçe dil dosyası
