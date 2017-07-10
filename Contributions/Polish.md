@@ -1,3 +1,5 @@
+NOTE: official translations are at https://github.com/bcit-ci/codeigniter3-translations
+
 **CodeIgniter language packs**
 [quote]
 [Version 1.3.3](http://prdownloads.sourceforge.net/rkcmf/polish_code_igniter.zip?download) translated by riklaunim, groadin
