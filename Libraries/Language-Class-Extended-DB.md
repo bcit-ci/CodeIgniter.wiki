@@ -1,7 +1,4 @@
 [[Category:Libraries::Extended]]
-
-### For latest version of CodeIgniter 3, please follow this GIST -> https://gist.github.com/cyberfly/885b320fdf914ae15f7316b22cc72f32
-
 ### Extending Language Class
 
 This is more or less an example on how to extend the core language class to fetch language lines from a database if the language file doesn't exist. 
