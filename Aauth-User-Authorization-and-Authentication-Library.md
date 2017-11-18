@@ -36,7 +36,7 @@ thats it. now we have two users.
 Lets Create two group governors and commons :)
 ```php
 $this->aauth->create_group('governors');
-$this->aauth->create_user('commons');
+$this->aauth->create_group('commons');
 ```  
 
 ok now we have two groups.
