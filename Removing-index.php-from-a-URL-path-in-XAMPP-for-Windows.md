@@ -15,11 +15,11 @@
 5. Type the following  code:
     ```
    <IfModule mod_rewrite.c>
-RewriteEngine On
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ index.php/$1 [L]
-</IfModule>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+   </IfModule>
     ```
 
 6. Finally, enter CTRL + Z to append the data to the .htaccess file and hit [ENTER] to save
