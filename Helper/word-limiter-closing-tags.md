@@ -35,12 +35,12 @@ function closeTags($string)
     
     //prepare the close-tags for output
     for($x=0;$x<count($tags);$x++) {
-    $add=strtolower(trim($tags[$x]));
-    if(!in_array($add,$donotclose)) $tagstoclose.='</'.$add.'>';
-}
+        $add=strtolower(trim($tags[$x]));
+        if(!in_array($add,$donotclose)) $tagstoclose.='</'.$add.'>';
+    }
 
-//and finally
-return $string . $tagstoclose;
+    //and finally
+    return $string . $tagstoclose;
 }
 ```
 Then change the word_limiter() function to this:
