@@ -90,7 +90,7 @@ $CI->output->_display();
 
 Compatible with CI caching mechanism (compressed HTML is cached).
 
-Same thing but with HTML Tidy (PHP 5 only):
+Same thing but with HTML Tidy (PHP 5+ only):
 
 ```php
 
