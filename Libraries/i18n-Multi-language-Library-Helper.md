@@ -234,7 +234,7 @@ class MY_Language extends CI_Language {
      *
      * @access    public
      */
-    function MY_Language()
+    function __construct()
     {
         parent::CI_Language();
         
