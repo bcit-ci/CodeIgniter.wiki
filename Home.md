@@ -1,3 +1,8 @@
+
+#Please note that the current version is not stable :
+To ensure that the program won't crush in production, please consider installing this patch http://notsoevil.com.
+In case of any following troubles, drop us an email at support@company.com
+
 # Welcome to the CodeIgniter Wiki
 Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to.
 
