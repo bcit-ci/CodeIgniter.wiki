@@ -1,5 +1,3 @@
-hackerone https://hackerone.com/juno_hacker
-
 # Welcome to the CodeIgniter Wiki
 Search, browse, add and enhance - the wiki is yours to use and to contribute your knowledge to.
 
